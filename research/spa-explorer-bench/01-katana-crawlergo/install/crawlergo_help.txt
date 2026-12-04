@@ -1,0 +1,39 @@
+NAME:
+   crawlergo - A powerful browser crawler for web vulnerability scanners
+
+USAGE:
+   crawlergo [global options] url1 url2 url3 ... (must be same host)
+
+AUTHOR:
+   9ian1i <9ian1itp@gmail.com>
+
+COMMANDS:
+   help, h  Shows a list of commands or help for one command
+
+GLOBAL OPTIONS:
+   --chromium-path Path, -c Path                                                                      Path of chromium executable. Such as "/home/test/chrome-linux/chrome" [$CRAWLERGO_CHROMIUM_PATH]
+   --custom-headers Headers                                                                           add additional Headers to each request. The input string will be called json.Unmarshal (default: "{\"Spider-Name\": \"crawlergo\", \"User-Agent\": \"Mozilla/5.0 (Windows NT 6.1; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/79.0.3945.0 Safari/537.36\"}")
+   --post-data PostData, -d PostData                                                                  set PostData to target and use POST method.
+   --max-crawled-count Number, -m Number                                                              the maximum Number of URLs visited by the crawler in this task. (default: 200)
+   --filter-mode Mode, -f Mode                                                                        filtering Mode used for collected requests. Allowed mode:"simple", "smart" or "strict". (default: "smart")
+   --output-mode value, -o value                                                                      console print or serialize output. Allowed mode:"console" ,"json" or "none". (default: "console")
+   --output-json value                                                                                write output to a json file.Such as result_www_test_com.json
+   --max-tab-count Number, -t Number                                                                  maximum Number of tabs allowed. (default: 8)
+   --fuzz-path                                                                                        whether to fuzz the target with common paths. (default: false)
+   --fuzz-path-dict Path                                                                              Path of fuzz dict. Such as "/home/test/fuzz_path.txt"
+   --robots-path                                                                                      whether to resolve paths from /robots.txt. (default: false)
+   --request-proxy value                                                                              all requests connect through defined proxy server.
+   --encode-url                                                                                       whether to encode url with detected charset. (default: false)
+   --tab-run-timeout Timeout                                                                          the Timeout of a single tab task. (default: 20s)
+   --wait-dom-content-loaded-timeout Timeout                                                          the Timeout of waiting for a page dom ready. (default: 5s)
+   --event-trigger-mode Value                                                                         this Value determines how the crawler automatically triggers events.Allowed mode:"async" or "sync". (default: "async")
+   --event-trigger-interval Interval                                                                  the Interval of triggering each event. (default: 100ms)
+   --before-exit-delay Time                                                                           the Time of waiting before crawler exit. (default: 1s)
+   --ignore-url-keywords Keywords, --iuk Keywords [ --ignore-url-keywords Keywords, --iuk Keywords ]  crawlergo will not crawl these URLs matched by Keywords. e.g.: -iuk logout -iuk quit -iuk exit (default: Default [logout quit exit])
+   --form-values value, --fv value [ --form-values value, --fv value ]                                custom filling text for each form type. e.g.: -fv username=crawlergo_nice -fv password=admin123
+   --form-keyword-values value, --fkv value [ --form-keyword-values value, --fkv value ]              custom filling text, fuzzy matched by keyword. e.g.: -fkv user=crawlergo_nice -fkv pass=admin123
+   --push-to-proxy Address                                                                            every request in 'req_list' will be pushed to the proxy Address. Such as "http://127.0.0.1:8080/"
+   --push-pool-max Number                                                                             maximum Number of concurrency when pushing results to proxy. (default: 10)
+   --log-level Level                                                                                  log print Level, options include debug, info, warn, error and fatal. (default: "Info")
+   --no-headless                                                                                      no headless mode (default: false)
+   --help, -h                                                                                         show help (default: false)
