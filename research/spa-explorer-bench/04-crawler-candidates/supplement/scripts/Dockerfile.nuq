@@ -1,0 +1,11 @@
+ARG PG_MAJOR=17
+FROM postgres:${PG_MAJOR}
+COPY ccr-ca.crt /ccr-ca.crt
+RUN set -eux; printf 'Acquire::https::CaInfo "/ccr-ca.crt";\nAcquire::https::Proxy "http://127.0.0.1:40397";\n' > /etc/apt/apt.conf.d/99ccr; \
+    sed -i 's#http://deb.debian.org#https://deb.debian.org#g' /etc/apt/sources.list.d/* /etc/apt/sources.list 2>/dev/null || true; \
+    apt-get update; apt-get install -y --no-install-recommends postgresql-${PG_MAJOR}-cron; rm -rf /var/lib/apt/lists/*
+RUN set -eux; \
+    conf_sample="/usr/share/postgresql/${PG_MAJOR}/postgresql.conf.sample"; \
+    sed -ri "s/^#?shared_preload_libraries\s*=.*/shared_preload_libraries = 'pg_cron'/" "$conf_sample"; \
+    printf "\n# Added for pg_cron\ncron.database_name = 'postgres'\n" >> "$conf_sample"
+COPY nuq.sql /docker-entrypoint-initdb.d/010-nuq.sql
