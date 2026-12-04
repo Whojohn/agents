@@ -1,0 +1,35 @@
+{
+ "http_requests_llm": 599,
+ "http_requests_embeddings_nonllm": 0,
+ "endpoints": {
+  "/v1/responses": 599
+ },
+ "status": {
+  "200": 598,
+  "500": 1
+ },
+ "claude_p_calls": 606,
+ "retries_due_to_invalid_output": 7,
+ "claude_p_errors": 0,
+ "requests_with_images": 26,
+ "requests_with_tools": 441,
+ "requests_with_json_schema": 83,
+ "requests_with_json_object": 0,
+ "request_elapsed_s": {
+  "sum": 1917.8,
+  "median": 2.63,
+  "p90": 4.55,
+  "max": 30.76
+ },
+ "claude_p_elapsed_s": {
+  "median": 2.62,
+  "max": 30.76
+ },
+ "req_bytes": {
+  "median": 77515,
+  "max": 2388074,
+  "sum": 60615637
+ },
+ "first_ts": "2026-12-04T03:51:06",
+ "last_ts": "2026-12-04T04:31:04"
+}

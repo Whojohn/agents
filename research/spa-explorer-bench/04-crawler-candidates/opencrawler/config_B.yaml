@@ -1,0 +1,15 @@
+# OpenCrawler variant B: same as CLI defaults (DefaultConfig) except form login with an explicit submit selector.
+# The target's Login button is <button type="button" class="el-button el-button--primary ...">, so the built-in
+# submit selectors (button[type='submit'], input[type='submit']) never match and rod's page.Element waits forever (variant A).
+# AuthCredentials has only json tags, so yaml.v3 uses lower-cased field names (loginurl, formfields).
+auth:
+  type: form
+  username: admin
+  password: "111111"
+  loginurl: "http://127.0.0.1:9530/vue-element-admin/#/login"
+  formfields:
+    submit_button: "button.el-button--primary"
+output:
+  format: json
+  filepath: /root/bench/runs/D/opencrawler/out_B.json
+  pretty: true

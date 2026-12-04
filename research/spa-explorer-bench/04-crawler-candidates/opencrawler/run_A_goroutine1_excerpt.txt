@@ -1,0 +1,44 @@
+
+╔══════════════════════════════════════════════════════════════╗
+║                      OpenCrawler v1.0                        ║
+╚══════════════════════════════════════════════════════════════╝
+
+Target:     http://127.0.0.1:9530/vue-element-admin/#/dashboard
+Workers:    50
+Max Depth:  10
+Rate Limit: 100 req/s
+
+Starting crawl...
+
+... (SIGQUIT at 1142 s; goroutine 1 stack below, trimmed)
+goroutine 1 gp=0xc000002380 m=nil [select]:
+runtime.gopark(0xc000045160?, 0x2?, 0x8?, 0xf1?, 0xc00004512c?)
+	/usr/local/go1.24.7/src/runtime/proc.go:435 +0xce
+runtime.selectgo(0xc000045160, 0xc000045128, 0x2?, 0x0, 0x0?, 0x1)
+	/usr/local/go1.24.7/src/runtime/select.go:351 +0x837
+github.com/go-rod/rod.init.func1.BackoffSleeper.1({0xf54ba0, 0xc00032c410})
+	/root/go/pkg/mod/github.com/go-rod/rod@v0.114.5/lib/utils/sleeper.go:91 +0x165
+github.com/go-rod/rod/lib/utils.Retry(...)
+	/root/go/pkg/mod/github.com/go-rod/rod@v0.114.5/lib/utils/sleeper.go:143
+github.com/go-rod/rod.(*Page).ElementByJS(0xc00037e2c0, 0xc000133280)
+	/root/go/pkg/mod/github.com/go-rod/rod@v0.114.5/query.go:167 +0xf1
+github.com/go-rod/rod.(*Page).Element(0xc00037e2c0, {0xbf60db?, 0x6?})
+	/root/go/pkg/mod/github.com/go-rod/rod@v0.114.5/query.go:143 +0x19b
+github.com/PentesterFlow/OpenCrawler/internal/auth.(*FormLoginAuth).performLogin(0xc0000e2000, {0xf54ba0?, 0xc0001ba640?})
+	/root/bench/src/opencrawler/repo/internal/auth/formlogin.go:166 +0xa25
+github.com/PentesterFlow/OpenCrawler/internal/auth.(*FormLoginAuth).Authenticate(0xc0000e2000, {0xf54ba0, 0xc0001ba640}, 0xc000212510)
+	/root/bench/src/opencrawler/repo/internal/auth/formlogin.go:80 +0x158
+github.com/PentesterFlow/OpenCrawler/pkg/crawler.(*Crawler).Start(0xc0001306e0, {0xf54ba0, 0xc0001ba5f0})
+	/root/bench/src/opencrawler/repo/pkg/crawler/crawler.go:328 +0x356
+main.runCrawl(0xc00021c308, {0xc00014e240?, 0x4?, 0xbe4dd4?})
+	/root/bench/src/opencrawler/repo/cmd/crawler/main.go:300 +0xc9e
+github.com/spf13/cobra.(*Command).execute(0xc00021c308, {0xc00014e180, 0xc, 0xc})
+	/root/go/pkg/mod/github.com/spf13/cobra@v1.8.0/command.go:983 +0xad4
+github.com/spf13/cobra.(*Command).ExecuteC(0xc00021c008)
+	/root/go/pkg/mod/github.com/spf13/cobra@v1.8.0/command.go:1115 +0x44f
+github.com/spf13/cobra.(*Command).Execute(...)
+	/root/go/pkg/mod/github.com/spf13/cobra@v1.8.0/command.go:1039
+main.main()
+	/root/bench/src/opencrawler/repo/cmd/crawler/main.go:152 +0xa05
+runtime.main()
+	/usr/local/go1.24.7/src/runtime/proc.go:283 +0x28b
