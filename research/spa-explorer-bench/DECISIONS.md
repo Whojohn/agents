@@ -5,4 +5,4 @@
 3. **crawlergo E3（51/55、49/49、5/5）：** 写入总表，单独一行，标"改源码（删去 javascript.go:136-158）+ 浏览器内注入 Cookie，非官方行为"。crawlergo 的官方成绩是 E 的 1/55。
 4. **下拉选项可见性冲突：** C 组实测（展开后 4/4 可见）与已有结论（AX/aria 为 0）冲突。以 05-adjudication/dropdown-visibility.md 的裁决为准；已有结论那句推论要按裁决结果加限定条件，或改正。
 5. **子 agent 没有 Agent 工具：** 各组都由组长独立完成，没有分派组员。终稿要如实说明这一点。
-6. **LLM 驱动的工具：** 环境中没有 LLM API key，一律标"未实跑（无 key）"。
+6. **LLM 驱动的工具（按用户最新要求修订）：** 环境中虽然没有 LLM API key，但不再一律标"未实跑"。改由 E 组用本地 shim 转发给官方 `claude -p`（Claude Sonnet）作为模型实跑，结果在 06-llm-tools/。E 组实跑过的工具，以 E 组结果为准，覆盖 D 组的"未实跑"标注；表中注明"LLM = Claude Sonnet via claude -p shim"，并说明这不是这些工具的默认模型。
