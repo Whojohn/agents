@@ -7,3 +7,4 @@
 5. **子 agent 没有 Agent 工具：** 各组都由组长独立完成，没有分派组员。终稿要如实说明这一点。
 6. **LLM 驱动的工具（按用户最新要求修订）：** 环境中虽然没有 LLM API key，但不再一律标"未实跑"。改由 E 组用本地 shim 转发给官方 `claude -p`（Claude Sonnet）作为模型实跑，结果在 06-llm-tools/。E 组实跑过的工具，以 E 组结果为准，覆盖 D 组的"未实跑"标注；表中注明"LLM = Claude Sonnet via claude -p shim"，并说明这不是这些工具的默认模型。
 7. **下拉冲突的裁决结论（见 05-adjudication/dropdown-visibility.md）：** 两边的数据都对，差别在状态（收起还是展开）和分母口径（整页 13 个还是单个下拉 4 个）。终稿里把"下游 agent 点不到"改写为带条件的表述：收起时一步枚举或点击选项，AX/aria/cdm 为 0/13；先点开触发器、再重取快照，就能看到并点中（pw aria-ref 10/10，cdm uid 9/10）。同时列出两个例外：远程搜索下拉收起时 DOM 里没有选项，监听器法也是 0；checkbox 选项没有 click 监听，监听器法是 0/3，而 aria 展开后是 3/3。由此得出的方法论：探索器在发现阶段宜用监听器法，下游执行时则按"先展开、再取快照"操作。
+8. **Browsertrix `--scopeType page-spa`（D9，51/55）计为正式成绩：** 官方文档 docs/docs/user-guide/crawl-scope.md 第 15 行写明 page-spa “Useful for single-page apps”，属于文档推荐用法。Scrapy 用的是自写的 fingerprinter 类（保留片段），属于改参数和改代码，仍算变体（V4）。
