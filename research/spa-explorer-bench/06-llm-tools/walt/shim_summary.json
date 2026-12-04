@@ -1,0 +1,35 @@
+{
+ "http_requests_llm": 677,
+ "http_requests_embeddings_nonllm": 0,
+ "endpoints": {
+  "/v1/chat/completions": 677
+ },
+ "status": {
+  "200": 674,
+  "500": 3
+ },
+ "claude_p_calls": 685,
+ "retries_due_to_invalid_output": 6,
+ "claude_p_errors": 2,
+ "requests_with_images": 634,
+ "requests_with_tools": 634,
+ "requests_with_json_schema": 0,
+ "requests_with_json_object": 0,
+ "request_elapsed_s": {
+  "sum": 9354.0,
+  "median": 12.01,
+  "p90": 23.18,
+  "max": 308.21
+ },
+ "claude_p_elapsed_s": {
+  "median": 6.13,
+  "max": 300.12
+ },
+ "req_bytes": {
+  "median": 182521,
+  "max": 5225555,
+  "sum": 162540315
+ },
+ "first_ts": "2026-12-04T06:34:52",
+ "last_ts": "2026-12-04T07:05:24"
+}

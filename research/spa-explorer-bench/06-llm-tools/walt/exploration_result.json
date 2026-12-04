@@ -1,0 +1,400 @@
+{
+    "tools": [
+        {
+            "name": "search_articles",
+            "start_url": "http://127.0.0.1:9530/vue-element-admin/#/table/complex-table",
+            "description": "Search and filter the article list by title keyword, importance, country/type and sort order, and browse results by page",
+            "elements": [
+                {
+                    "type": "input",
+                    "purpose": "enter title keyword"
+                },
+                {
+                    "type": "select",
+                    "purpose": "choose importance",
+                    "options": [
+                        "1",
+                        "2",
+                        "3"
+                    ]
+                },
+                {
+                    "type": "select",
+                    "purpose": "choose type",
+                    "options": [
+                        "China(CN)",
+                        "USA(US)",
+                        "Japan(JP)",
+                        "Eurozone(EU)"
+                    ]
+                },
+                {
+                    "type": "select",
+                    "purpose": "choose sort order",
+                    "options": [
+                        "ID Ascending",
+                        "ID Descending"
+                    ]
+                },
+                {
+                    "type": "checkbox",
+                    "purpose": "toggle reviewer column"
+                },
+                {
+                    "type": "button",
+                    "purpose": "Search"
+                },
+                {
+                    "type": "select",
+                    "purpose": "choose page size",
+                    "options": [
+                        "10/page",
+                        "20/page",
+                        "30/page",
+                        "50/page"
+                    ]
+                },
+                {
+                    "type": "input",
+                    "purpose": "go to page number"
+                }
+            ]
+        },
+        {
+            "name": "create_article",
+            "start_url": "http://127.0.0.1:9530/vue-element-admin/#/example/create",
+            "description": "Create a new article with user-provided title, author, publish time, importance, summary and content, then publish it or save it as a draft",
+            "elements": [
+                {
+                    "type": "input",
+                    "purpose": "enter title"
+                },
+                {
+                    "type": "input",
+                    "purpose": "enter author"
+                },
+                {
+                    "type": "input",
+                    "purpose": "set publish time"
+                },
+                {
+                    "type": "slider",
+                    "purpose": "set importance (star rating)"
+                },
+                {
+                    "type": "textarea",
+                    "purpose": "enter summary"
+                },
+                {
+                    "type": "editor",
+                    "purpose": "enter article content"
+                },
+                {
+                    "type": "select",
+                    "purpose": "choose platforms",
+                    "options": [
+                        "a-platform",
+                        "b-platform",
+                        "c-platform"
+                    ]
+                },
+                {
+                    "type": "input",
+                    "purpose": "enter link URL"
+                },
+                {
+                    "type": "select",
+                    "purpose": "comment setting",
+                    "options": [
+                        "Open comment",
+                        "Close comment"
+                    ]
+                },
+                {
+                    "type": "button",
+                    "purpose": "Publish"
+                },
+                {
+                    "type": "button",
+                    "purpose": "Draft"
+                }
+            ]
+        },
+        {
+            "name": "add_article_dialog",
+            "start_url": "http://127.0.0.1:9530/vue-element-admin/#/table/complex-table",
+            "description": "Add a new article record from the table page using the Add dialog",
+            "elements": [
+                {
+                    "type": "button",
+                    "purpose": "Add"
+                },
+                {
+                    "type": "input",
+                    "purpose": "enter title"
+                },
+                {
+                    "type": "select",
+                    "purpose": "choose type, importance and status"
+                },
+                {
+                    "type": "button",
+                    "purpose": "Confirm or Cancel"
+                }
+            ]
+        },
+        {
+            "name": "update_article_status",
+            "start_url": "http://127.0.0.1:9530/vue-element-admin/#/table/complex-table",
+            "description": "Change a given article's status between draft and published using the row action button",
+            "elements": [
+                {
+                    "type": "button",
+                    "purpose": "Publish (on draft rows) or Draft (on published rows)"
+                }
+            ]
+        },
+        {
+            "name": "edit_article",
+            "start_url": "http://127.0.0.1:9530/vue-element-admin/#/example/list",
+            "description": "Open a given article from the Article List by ID and edit its fields",
+            "elements": [
+                {
+                    "type": "button",
+                    "purpose": "Edit on the article row"
+                },
+                {
+                    "type": "input",
+                    "purpose": "modify title, author, summary or content"
+                },
+                {
+                    "type": "button",
+                    "purpose": "Publish or Draft to save"
+                }
+            ]
+        },
+        {
+            "name": "delete_article",
+            "start_url": "http://127.0.0.1:9530/vue-element-admin/#/table/complex-table",
+            "description": "Delete a given article from the table by ID or title",
+            "elements": [
+                {
+                    "type": "button",
+                    "purpose": "Delete on the row"
+                }
+            ]
+        },
+        {
+            "name": "quick_edit_article_title",
+            "start_url": "http://127.0.0.1:9530/vue-element-admin/#/table/inline-edit-table",
+            "description": "Edit an article's title inline in the table and confirm or cancel the change",
+            "elements": [
+                {
+                    "type": "button",
+                    "purpose": "Edit on the row"
+                },
+                {
+                    "type": "input",
+                    "purpose": "new title"
+                },
+                {
+                    "type": "button",
+                    "purpose": "Ok to save"
+                },
+                {
+                    "type": "button",
+                    "purpose": "cancel to discard"
+                }
+            ]
+        },
+        {
+            "name": "list_roles",
+            "start_url": "http://127.0.0.1:9530/vue-element-admin/#/permission/role",
+            "description": "View all admin roles with their key, name and description",
+            "elements": [
+                {
+                    "type": "table",
+                    "purpose": "roles list with Role Key, Role Name, Description and Operations"
+                }
+            ]
+        },
+        {
+            "name": "create_role",
+            "start_url": "http://127.0.0.1:9530/vue-element-admin/#/permission/role",
+            "description": "Create a new role with a user-provided name, description and accessible menus",
+            "elements": [
+                {
+                    "type": "button",
+                    "purpose": "New Role"
+                },
+                {
+                    "type": "input",
+                    "purpose": "enter role name"
+                },
+                {
+                    "type": "input",
+                    "purpose": "enter description"
+                },
+                {
+                    "type": "tree",
+                    "purpose": "select permitted menus",
+                    "options": [
+                        "Dashboard",
+                        "Documentation",
+                        "Guide",
+                        "Permission",
+                        "Icons",
+                        "Components",
+                        "Charts",
+                        "Nested Routes",
+                        "Example",
+                        "Tab",
+                        "Error Pages",
+                        "Error Log",
+                        "Excel",
+                        "Zip",
+                        "PDF",
+                        "Theme",
+                        "Clipboard",
+                        "I18n",
+                        "External Link"
+                    ]
+                },
+                {
+                    "type": "button",
+                    "purpose": "Confirm or Cancel"
+                }
+            ]
+        },
+        {
+            "name": "edit_role_permissions",
+            "start_url": "http://127.0.0.1:9530/vue-element-admin/#/permission/role",
+            "description": "Edit an existing role's description and menu permissions",
+            "elements": [
+                {
+                    "type": "button",
+                    "purpose": "Edit on the role row"
+                },
+                {
+                    "type": "input",
+                    "purpose": "modify name or description"
+                },
+                {
+                    "type": "tree",
+                    "purpose": "toggle menu permissions"
+                },
+                {
+                    "type": "button",
+                    "purpose": "Confirm"
+                }
+            ]
+        },
+        {
+            "name": "delete_role",
+            "start_url": "http://127.0.0.1:9530/vue-element-admin/#/permission/role",
+            "description": "Delete a given role",
+            "elements": [
+                {
+                    "type": "button",
+                    "purpose": "Delete on the role row"
+                },
+                {
+                    "type": "button",
+                    "purpose": "confirm deletion"
+                }
+            ]
+        },
+        {
+            "name": "switch_view_role",
+            "start_url": "http://127.0.0.1:9530/vue-element-admin/#/permission/page",
+            "description": "Switch the current role view to check which pages each role can access",
+            "elements": [
+                {
+                    "type": "radio",
+                    "purpose": "choose role",
+                    "options": [
+                        "admin",
+                        "editor"
+                    ]
+                }
+            ]
+        },
+        {
+            "name": "export_data_to_excel",
+            "start_url": "http://127.0.0.1:9530/vue-element-admin/#/excel/export-excel",
+            "description": "Export table data to a file with a user-provided filename, auto-width setting and format",
+            "elements": [
+                {
+                    "type": "input",
+                    "purpose": "enter filename"
+                },
+                {
+                    "type": "radio",
+                    "purpose": "cell auto-width",
+                    "options": [
+                        "True",
+                        "False"
+                    ]
+                },
+                {
+                    "type": "select",
+                    "purpose": "book type",
+                    "options": [
+                        "xlsx",
+                        "csv",
+                        "txt"
+                    ]
+                },
+                {
+                    "type": "button",
+                    "purpose": "Export Excel"
+                }
+            ]
+        },
+        {
+            "name": "export_data_to_zip",
+            "start_url": "http://127.0.0.1:9530/vue-element-admin/#/zip/download",
+            "description": "Export the article table data as a zip file with a user-provided filename",
+            "elements": [
+                {
+                    "type": "input",
+                    "purpose": "enter filename"
+                },
+                {
+                    "type": "button",
+                    "purpose": "Export Zip"
+                }
+            ]
+        },
+        {
+            "name": "upload_excel_data",
+            "start_url": "http://127.0.0.1:9530/vue-element-admin/#/excel/upload-excel",
+            "description": "Upload an Excel file in bulk and preview the parsed rows in a table",
+            "elements": [
+                {
+                    "type": "dropzone",
+                    "purpose": "drag and drop a file"
+                },
+                {
+                    "type": "button",
+                    "purpose": "Browse to select a file"
+                }
+            ]
+        },
+        {
+            "name": "view_error_log",
+            "start_url": "http://127.0.0.1:9530/vue-element-admin/#/error-log/log",
+            "description": "View captured application errors (message, info, URL, stack) and clear them",
+            "elements": [
+                {
+                    "type": "button",
+                    "purpose": "bug icon in header to open the error log dialog"
+                },
+                {
+                    "type": "button",
+                    "purpose": "Clear All"
+                }
+            ]
+        }
+    ]
+}

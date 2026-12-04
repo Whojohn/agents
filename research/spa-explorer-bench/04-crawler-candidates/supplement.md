@@ -69,3 +69,37 @@
 
 - 四个工具都缺“登录态注入”这一步，需要在能设置 `document.cookie` 的层面解决（例如给靶子加一个只读的免登录开关，或用能预置 storage_state 的工具）。本次未做，因为任务要求靶子保持原样。
 - Wapiti 在不运行 `playwright install firefox` 的前提下无法启动无头模式。
+
+## 5. 带登录态重跑（Firecrawl、Brozzler）
+
+靶子用 js-cookie 读 `document.cookie`，必须让浏览器自己带上 `Admin-Token=admin-token`。Wapiti、Maxun 本轮不再跑。文件：`supplement/firecrawl_login_*`、`supplement/brozzler_login*`，脚本在 `supplement/scripts/`。登录是否生效都看输出里有没有非登录页的路由。
+
+| 工具 / 配置 | 登录方式 | 改源码 | 耗时 | 自行结束 | 全部 | 菜单 | 嵌套 | missed |
+|---|---|---|---|---|---|---|---|---|
+| Firecrawl A：默认（只有 `formats:["links"]` 和 Cookie 头） | `scrapeOptions.headers.Cookie`，URL 主机名换成 `spa.example.com` | 否 | 10.1 秒 | 是 | 1/55 | 1/49 | 0/5 | 54 个 |
+| Firecrawl B：`crawlEntireDomain:true, maxDiscoveryDepth:5, limit:100` | 同上 | 否 | 15.1 秒 | 是 | 1/55 | 1/49 | 0/5 | 54 个 |
+| **Firecrawl C：B 再加 `scrapeOptions.waitFor:3000`** | 同上 | 否 | 60.2 秒（70 页） | 是 | **51/55** | **49/49** | **5/5** | /login、/auth-redirect、/404、/401 |
+| Brozzler 官方表单登录（seed 加 `username: admin`、`password: "111111"`） | 官方 `try-login.js.j2` | 否 | 240 秒被杀（退出码 124） | 否 | 未改变（页面仍是单页，`0 new links`） | | | 同第 3 节 |
+| **Brozzler 用 site 的 `cookie_db`** | 在 RethinkDB 的 site 记录里写入 Chrome 的 Cookies sqlite | 否（改的是数据，不是源码） | 首页 brozzle 约 21 秒；worker 240 秒被杀（退出码 124） | 否 | 49/55 | 49/49 | 5/5 | /login、/auth-redirect、/404、/401、/example/edit/:id、/pdf/download |
+
+### Firecrawl
+
+- 官方 API 里没有 cookies 参数。`actions`（executeJavascript、click）在 `scrapeURL/index.ts` 第 298–299 行会加 `actions` 标志，自托管只有 playwright 和 fetch 引擎，我没有继续试。
+- 官方参数能做到：`scrapeOptions.headers.Cookie`。上一轮失败原因找到了：`apps/playwright-service-ts/api.ts` 第 426–480 行把 Cookie 头拆开 `context.addCookies`，域名取“主机名的最后两段”（第 450 行 `labels.slice(-2).join('.')`）。对 `127.0.0.1` 得到 `.0.1`，cookie 根本没落到靶子上；上一轮的失败是这个，不是“头不进 `document.cookie`”。
+- 做法：`/etc/hosts` 加 `127.0.0.1 spa.example.com`，请求 URL 用 `http://spa.example.com:9530/vue-element-admin/#/dashboard`（域名取 `.example.com`，cookie 生效；直接用 `localhost` 会被 API 校验拒绝：“URL must have a valid top-level domain or be an IP address”）。分数按路由算，主机名不同不影响。
+- 登录生效的证据：C 的 70 个页面里 0 个是登录页，`links` 含全部侧栏 hash 路由；单页 scrape 时 `metadata.url` 保持 `#/dashboard`。
+- 为什么 A、B 没发现链接：不加 `waitFor` 时 `links` 为空（页面抓得太早，菜单还没渲染）；加 `waitFor:3000` 才出现 51 个链接。结论：Firecrawl 保留 `#/` hash 路由（`crawl-redis.ts` 第 667–681 行）是对的，但必须配 `waitFor`。
+- URL 抽取字段同前：`data[].metadata.sourceURL`、`data[].metadata.url`、`data[].links[]`。C 只看 `metadata.url` 访问到的页面也是 51/55（`firecrawl_login_LC_visited.*`），所以这 51 个是真正被抓取的页面，不只是提取到的链接。
+- 栈的启动脚本：`scripts/fc_up.sh`（重启后重起 redis、rabbitmq、nuq-postgres 容器和本地 api、playwright-service）。没有改 Firecrawl 或 playwright-service 的源码。
+
+### Brozzler
+
+- 官方登录支持有两条：
+  1. seed 的 `username`/`password`（`job_schema.yaml` 第 92–96 行）。`browser.py` 第 616 行调用 `try_login`，用 `js-templates/try-login.js.j2`：只处理 `form.method == 'post'`、且恰有一个文本框和一个密码框的 `<form>`，再 `requestSubmit()`。靶子的登录表单没有 method 属性（默认 get），模板直接跳过，日志有 `trying to login` 约 30 秒后超时，结果 `0 new links`，登录没生效；
+  2. site 的 `cookie_db`（`worker.py` 第 554 行读 `site.get("cookie_db")`，`chrome.py` 第 102–112 行把它写到 Chrome 用户目录的 `Default/Cookies`）。没有命令行或 job 的 yaml 入口，只能直接写 RethinkDB 的 site 记录。
+- 做法：`scripts/mkcookies.js` 用 Playwright 的持久化上下文（Chrome 158）写入 `Admin-Token`（`expires` 30 天），产出 `Default/Cookies`（Chrome 自己写的 sqlite，值是加密的，同一台机器同一密钥能解）；`scripts/set_cookie_db.py` 把文件作为 `r.binary` 写入 job `spa-bench5` 的 site；再用同样的 worker 命令跑。
+- 登录生效的证据：`brozzler-list-pages` 里这个 page 的 `hashtags` 有 50 个，覆盖整个侧栏（含 `#/nested/...`、`#/error/404`）；未登录时只有 `#/dashboard`。
+- **如何计分要说明**：49/55 是“页面 URL + 该页面抽取出的所有 `hashtags`”。brozzler 只把这些 hashtag 记在同一个 page 上，没有为每个 hashtag 建新 page（`brozzle_count=1`，日志里只对 `#/dashboard` 做了 `navigating to hashtag`，`0 new links added, 6 links rejected`）。所以这是“发现”，不是“逐个访问”。
+- worker 跑满 240 秒不退出（`nothing to claim`，退出码 124），记为不能自行结束。
+- 表示：Page 记录加 `hashtags` 数组；`url` 去掉了 fragment（`model.py` 第 134–152 行）。
+- 本节没有改 Brozzler 源码，沿用第 3 节的两个辅助（Chrome 版本包装脚本、warcprox 放行回环）。RethinkDB 的 8080 和 Maxun 不会再同时运行。
