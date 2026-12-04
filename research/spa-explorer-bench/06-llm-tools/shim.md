@@ -70,3 +70,38 @@
 
 原始响应在 `/root/bench/runs/E/selftest/resp_*.json`，调用日志在 `/root/bench/runs/E/selftest/shim-calls.jsonl`（r00001–r00013）。
 注意：r00014–r00017 是第一次启动 Explorbot 时误连到这个自测 shim 留下的记录。那次运行在 2 分钟内就被手动停掉，不计成绩。
+
+## 后来对 shim 的修改（都在 shim.py 里，按时间顺序）
+1. **宽松解析强制调用的工具**：`interpret()` 第 448–460 行，在 WALT 第 3 次运行之后加入。起因是 WALT 第 3 次运行的 r00078：tool_choice 强制调用 AgentOutput，模型却直接输出了参数对象，没有包成 `{"type":"tool_calls",…}`，3 次重试都没通过。现在接受两种写法，参数仍要用 jsonschema 校验：
+   - `{"name","arguments"}`；
+   - 只强制一个工具时，直接给出的参数对象。
+2. **出错就停**：`generate()` 第 597–610 行和 `write_stop()` 第 575–581 行，在 SkillWeaver 第 3 次运行之后加入。
+   - claude -p 报 `safeguards flagged` 时，该请求不再重试，直接返回 502。
+   - 累计被拒次数达到 `--max-flags` 时，在日志目录写一个 `STOP` 文件。
+   - claude -p 报 `suspended`、`hit your` 或 `usage limit` 时，立即写 `STOP`，也不重试。
+   - `run_skillweaver.sh` 每 5 s 检查一次 STOP；发现后向工具发 SIGINT，20 s 后再发 SIGKILL。
+3. **各次运行的 shim 参数**（`start_shim.sh` 由环境变量 `SHIM_CONC`、`SHIM_TIMEOUT`、`SHIM_MAX_FLAGS` 控制）：
+
+| 运行 | 并发 | 单次超时 | 重试 | max-flags |
+|---|---|---|---|---|
+| Explorbot（03:51） | 4 | 300 s | 3 | —（当时还没有） |
+| WALT 第 4 次（06:34） | 4 | 300 s | 3 | —（当时还没有） |
+| SkillWeaver 第 4 次（08:24） | **1**（主 agent 要求：同一时刻只跑 1 个 claude -p） | 150 s | 3 | 30 |
+
+## 重新探测（额度重置和停用解除之后）
+| 时间 | 探测 | 结果 | 耗时 | 文件 |
+|---|---|---|---|---|
+| 06:33 | `claude -p "reply with OK" --model sonnet --no-session-persistence` | `OK` | 2.82 s | `/root/bench/runs/E/selftest2/probe1.out` |
+| 06:33–06:34 | shim：tools / json_schema / tools+json_schema | 3 个都是 200，输出通过校验 | 1.69 / 1.83 / 2.13 s | `selftest2/resp_*.json`、`shim-calls.jsonl` r00001–r00003 |
+| 08:23 | `claude -p "reply with OK" --model sonnet --no-session-persistence` | `OK` | 约 4.3 s | `/root/bench/runs/E/selftest3/probe1.out` |
+| 08:24 | shim（并发 1）：tools+json_schema（`selftest_req_both.json`） | 调用 get_weather `{"city":"Paris","unit":"c"}` | 3.04 s | `selftest3/resp_both.json`、`shim-calls.jsonl` r00001 |
+
+selftest2 的 r00004（06:34:02）是一次 HTTP 500，报错 `Invalid base64-encoded string`：请求里的图片 data URL 是截短的。它不属于上表的探测，来源未核实。
+
+## 模型侧拒绝与停用（原文）
+- WALT 第 3 次运行，04:45:54 起：`You've hit your 5-hour limit · resets 6:30am (UTC)`，共 315 个请求返回 502。
+- SkillWeaver 第 3 次运行，07:07–07:19：
+  - 48 次 `API Error: Sonnet 5.5's safeguards flagged this message (https://www.anthropic.com/legal/aup). … Details: [reasoning_extraction]`；
+  - 接着 63 次 `403 … model: "claude-sonnet-5-5" is suspended for this organization until 2026-12-04T08:14:13Z`。
+  - SkillWeaver 的 `cot_schema()`（skillweaver/util/J.py 第 1–14 行，字段在第 8 行）要求输出 `step_by_step_reasoning`，`skillweaver/` 下的 .py 文件共有 13 处引用这个字段名。这可能和 `[reasoning_extraction]` 有关，但**未核实**。
+- SkillWeaver 第 4 次运行（并发 1），08:41:42–08:43:58：24 个请求被拒，报错同上，都是 `[reasoning_extraction]`。这次没有出现停用。被拒的请求按 fail-fast 规则没有在 shim 内重试，但客户端自己反复重发（见 results.md §3.3）。累计还没到 max-flags 30，组长在 08:43:55 手动写了 STOP。
