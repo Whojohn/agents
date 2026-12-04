@@ -1,0 +1,204 @@
+- text: 
+- heading "Page style setting" [level=3]
+- text: Theme Color  Open Tags-View
+- switch [checked]:
+  - checkbox [checked]
+- text: Fixed Header
+- switch:
+  - checkbox
+- text: Sidebar Logo
+- switch:
+  - checkbox
+- img
+- link "ads via Carbon":
+  - /url: https://srv.carbonads.net/ads/click/x/GTND4277CY7I52JECYS4YKQUF6SDL537C6SDTZ3JCAAI5KQWCV7DV27KC6AD62JUCVSIT27UCYSDKKQNCABD62JEHEYI55QNCKBICKJECTNCYBZ52K
+  - img "ads via Carbon"
+- link "Easily create and run online VMs on high-performance, reliable cloud infrastructure.":
+  - /url: https://srv.carbonads.net/ads/click/x/GTND4277CY7I52JECYS4YKQUF6SDL537C6SDTZ3JCAAI5KQWCV7DV27KC6AD62JUCVSIT27UCYSDKKQNCABD62JEHEYI55QNCKBICKJECTNCYBZ52K
+- link "ads via Carbon":
+  - /url: http://carbonads.net/?utm_source=panjiachengithubio&utm_medium=ad_via_link&utm_campaign=in_unit&utm_term=carbon
+- menubar:
+  - link "Dashboard":
+    - /url: "#/dashboard"
+    - menuitem "Dashboard"
+  - link "Documentation":
+    - /url: "#/documentation/index"
+    - menuitem "Documentation"
+  - link "Guide":
+    - /url: "#/guide/index"
+    - menuitem "Guide"
+  - menuitem "Permission "
+  - link "Icons":
+    - /url: "#/icon/index"
+    - menuitem "Icons"
+  - menuitem "Components "
+  - menuitem "Charts "
+  - menuitem "Nested Routes "
+  - menuitem "Table "
+  - menuitem " Example " [expanded]:
+    - text:  Example 
+    - menu:
+      - link "Create Article":
+        - /url: "#/example/create"
+        - menuitem "Create Article"
+      - link "Article List":
+        - /url: "#/example/list"
+        - menuitem "Article List"
+  - link "Tab":
+    - /url: "#/tab/index"
+    - menuitem "Tab"
+  - menuitem "Error Pages "
+  - link "Error Log":
+    - /url: "#/error-log/log"
+    - menuitem "Error Log"
+  - menuitem "Excel "
+  - menuitem "Zip "
+  - link "PDF":
+    - /url: "#/pdf/index"
+    - menuitem "PDF"
+  - link "Theme":
+    - /url: "#/theme/index"
+    - menuitem "Theme"
+  - link "Clipboard":
+    - /url: "#/clipboard/index"
+    - menuitem "Clipboard"
+  - link "I18n":
+    - /url: "#/i18n/index"
+    - menuitem "I18n"
+  - link "External Link":
+    - /url: https://github.com/PanJiaChen/vue-element-admin
+    - menuitem "External Link"
+  - link "Donate":
+    - /url: https://panjiachen.gitee.io/vue-element-admin-site/zh/donate/
+    - menuitem "Donate"
+- img
+- navigation "Breadcrumb":
+  - link "Dashboard"
+  - text: /
+  - link "Example"
+  - text: /
+  - link "Create Article"
+- textbox "Search"
+- button
+- button
+- button "":
+  - img
+  - text: 
+- text: Dashboard Documentation Create Article 
+- 'button "Comment: opened "'
+- button "Platfroms(1) "
+- button "Link "
+- button "Publish"
+- button "Draft"
+- complementary:
+  - text: Creating and editing pages cannot be cached by keep-alive because keep-alive include does not currently support caching based on routes, so it is currently cached based on component name. If you want to achieve a similar caching effect, you can use a browser caching scheme such as localStorage. Or do not use keep-alive include to cache all pages directly. See details
+  - link "Document":
+    - /url: https://panjiachen.github.io/vue-element-admin-site/guide/essentials/tags-view.html
+- textbox
+- text: "Title Author:"
+- textbox "Search user"
+- text: "Publish Time:"
+- textbox "Select date and time"
+- text: " Importance:"
+- slider:   
+- text: "Summary:"
+- textbox "Please enter the content"
+- application:
+  - menubar:
+    - menuitem "File":
+      - button "File"
+    - menuitem "Edit":
+      - button "Edit"
+    - menuitem "Insert":
+      - button "Insert"
+    - menuitem "View":
+      - button "View"
+    - menuitem "Format":
+      - button "Format"
+    - menuitem "Table":
+      - button "Table"
+  - group:
+    - toolbar:
+      - group:
+        - button "Find and replace":
+          - button ""
+        - button "Bold":
+          - button ""
+        - button "Italic":
+          - button ""
+        - button "Underline":
+          - button ""
+        - button "Strikethrough":
+          - button ""
+        - button "Align left":
+          - button ""
+        - button "Align center":
+          - button ""
+        - button "Align right":
+          - button ""
+        - button "Decrease indent":
+          - button ""
+        - button "Increase indent":
+          - button ""
+        - button "Blockquote":
+          - button ""
+        - button "Undo" [disabled]:
+          - button "" [disabled]
+        - button "Redo" [disabled]:
+          - button "" [disabled]
+        - button "Clear formatting":
+          - button ""
+        - button "Subscript":
+          - button ""
+        - button "Superscript":
+          - button ""
+        - button "Source code":
+          - button ""
+        - button "Insert/Edit code sample":
+          - button ""
+    - toolbar:
+      - group:
+        - button "Horizontal line":
+          - button ""
+        - button "Bullet list":
+          - button ""
+          - button
+        - button "Numbered list":
+          - button ""
+          - button
+        - button "Insert/edit link":
+          - button ""
+        - button "Insert/edit image":
+          - button ""
+        - button "Preview":
+          - button ""
+        - button "Anchor":
+          - button ""
+        - button "Page break":
+          - button ""
+        - button "Insert date/time":
+          - button ""
+          - button
+        - button "Insert/edit media":
+          - button ""
+        - button "Table":
+          - button ""
+        - button "Emoticons":
+          - button ""
+        - button "Text color":
+          - button ""
+          - button
+        - button "Background color":
+          - button ""
+          - button
+        - button "Fullscreen":
+          - button ""
+  - group:
+    - iframe
+  - group:
+    - text: 0 words  Powered by
+    - link "Tiny":
+      - /url: https://www.tiny.cloud/?utm_campaign=editor_referral&utm_medium=poweredby&utm_source=tinymce
+- button " upload"
+- text:  将文件拖到此处，或
+- emphasis: 点击上传

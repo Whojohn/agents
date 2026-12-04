@@ -128,15 +128,15 @@
      "div.el-select-dropdown.el-popper display=none vis=visible"
     ]
    },
-   "pwDefault": 3,
-   "pwAiText": 3,
+   "pwDefault": 0,
+   "pwAiText": 0,
    "pwAiRef": 0,
-   "pwAiRefsTotal": 0,
-   "axNodesAll": 1486,
-   "axNodesNonIgnored": 1351,
+   "pwAiRefsTotal": 456,
+   "axNodesAll": 1497,
+   "axNodesNonIgnored": 1353,
    "axOptNodeInAll": 0,
    "axOptNodeNonIgnored": 0,
-   "axLabelAsName": 3,
+   "axLabelAsName": 0,
    "listeners": {
     "hookOpts": 3,
     "cdpOpts": 3,
@@ -152,7 +152,7 @@
     },
     "hookTotalClickEls": 362
    },
-   "cdm": 3
+   "cdm": 0
   },
   "expanded": {
    "domOptionsPresent": 3,
@@ -215,10 +215,10 @@
    },
    "pwDefault": 3,
    "pwAiText": 3,
-   "pwAiRef": 0,
-   "pwAiRefsTotal": 0,
-   "axNodesAll": 1504,
-   "axNodesNonIgnored": 1368,
+   "pwAiRef": 3,
+   "pwAiRefsTotal": 460,
+   "axNodesAll": 1515,
+   "axNodesNonIgnored": 1370,
    "axOptNodeInAll": 3,
    "axOptNodeNonIgnored": 3,
    "axLabelAsName": 3,
@@ -241,35 +241,2546 @@
   },
   "clickTests": {
    "target": {
-    "idx": 2,
-    "label": "3"
+    "pwIdx": 2,
+    "pwLabel": "3",
+    "cdmIdx": 2,
+    "cdmLabel": "3"
    },
-   "pwRef": null,
+   "pwRef": "f2e835",
    "pw": {
-    "ok": false,
-    "err": "no ref for option"
-   },
-   "cdmCandidateLines": [
-    "  uid=3_112 \"3\"",
-    "  uid=3_297 \"3\"",
-    "  uid=3_305 \"3\""
-   ],
-   "cdmUid": "3_112",
-   "cdm": {
-    "result": "Input validation error: Invalid arguments for tool click: pageId: Invalid input: expected number, received undefined",
+    "ok": true,
     "before": {
      "size": "medium",
      "language": "en",
      "hash": "#/table/complex-table",
      "selectVals": "|||ID Ascending|20/page",
-     "checked": 0
+     "checked": 0,
+     "ddText": "||"
     },
     "after": {
      "size": "medium",
      "language": "en",
      "hash": "#/table/complex-table",
+     "selectVals": "|3||ID Ascending|20/page",
+     "checked": 0,
+     "ddText": "||"
+    }
+   },
+   "cdmCandidateLines": [
+    "  uid=3_305 \"QQ2QQ\""
+   ],
+   "cdmUid": "3_305",
+   "cdm": {
+    "result": "Successfully clicked on the element",
+    "before": {
+     "size": "medium",
+     "language": "en",
+     "hash": "#/table/complex-table",
      "selectVals": "|||ID Ascending|20/page",
-     "checked": 0
+     "checked": 0,
+     "ddText": "||"
+    },
+    "after": {
+     "size": "medium",
+     "language": "en",
+     "hash": "#/table/complex-table",
+     "selectVals": "|3||ID Ascending|20/page",
+     "checked": 0,
+     "ddText": "||"
+    }
+   }
+  }
+ },
+ {
+  "id": "ct-type",
+  "desc": "complex-table filter: Type el-select",
+  "route": "#/table/complex-table",
+  "trigger": "click",
+  "labels": [
+   "China(CN)",
+   "USA(US)",
+   "Japan(JP)",
+   "Eurozone(EU)"
+  ],
+  "denominator": 4,
+  "expandedVisibleDom": 4,
+  "collapsed": {
+   "domOptionsPresent": 4,
+   "domOptionsVisible": 0,
+   "popperInBody": false,
+   "popperDisplay": "none",
+   "chain": {
+    "connected": true,
+    "chain": [
+     {
+      "el": "li.el-select-dropdown__item",
+      "display": "list-item",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "ul.el-scrollbar__view.el-select-dropdown__list",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.el-select-dropdown__wrap.el-scrollbar__wrap.el-scrollbar__wrap--hidden-default",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.el-scrollbar",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": ""
+     },
+     {
+      "el": "div.el-select-dropdown.el-popper",
+      "display": "none",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": "display: none; min-width: 130px;"
+     },
+     {
+      "el": "div.el-select.filter-item.el-select--medium",
+      "display": "inline-block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": "width: 130px;"
+     },
+     {
+      "el": "div.filter-container",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.app-container",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "section.app-main",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.main-container.hasTagsView",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.app-wrapper.openSidebar",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "body",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     }
+    ],
+    "hiddenBy": [
+     "div.el-select-dropdown.el-popper display=none vis=visible"
+    ]
+   },
+   "pwDefault": 0,
+   "pwAiText": 0,
+   "pwAiRef": 0,
+   "pwAiRefsTotal": 456,
+   "axNodesAll": 1487,
+   "axNodesNonIgnored": 1343,
+   "axOptNodeInAll": 0,
+   "axOptNodeNonIgnored": 0,
+   "axLabelAsName": 0,
+   "listeners": {
+    "hookOpts": 4,
+    "cdpOpts": 4,
+    "perOptClickListeners": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "consoleAPIScan": {
+     "total": 362,
+     "onOpt": 4,
+     "optAncestorOrSelf": 4
+    },
+    "hookTotalClickEls": 362
+   },
+   "cdm": 0
+  },
+  "expanded": {
+   "domOptionsPresent": 4,
+   "domOptionsVisible": 4,
+   "popperInBody": true,
+   "popperDisplay": "block",
+   "chain": {
+    "connected": true,
+    "chain": [
+     {
+      "el": "li.el-select-dropdown__item",
+      "display": "list-item",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "ul.el-scrollbar__view.el-select-dropdown__list",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.el-select-dropdown__wrap.el-scrollbar__wrap.el-scrollbar__wrap--hidden-default",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.el-scrollbar",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": ""
+     },
+     {
+      "el": "div.el-select-dropdown.el-popper",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": "min-width: 130px; position: absolute; top: 140px; left: 520px; transform-origin: center top; z-index: 2001;"
+     },
+     {
+      "el": "body",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     }
+    ],
+    "hiddenBy": []
+   },
+   "pwDefault": 4,
+   "pwAiText": 4,
+   "pwAiRef": 4,
+   "pwAiRefsTotal": 461,
+   "axNodesAll": 1508,
+   "axNodesNonIgnored": 1363,
+   "axOptNodeInAll": 4,
+   "axOptNodeNonIgnored": 4,
+   "axLabelAsName": 4,
+   "listeners": {
+    "hookOpts": 4,
+    "cdpOpts": 4,
+    "perOptClickListeners": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "consoleAPIScan": {
+     "total": 363,
+     "onOpt": 4,
+     "optAncestorOrSelf": 4
+    },
+    "hookTotalClickEls": 363
+   },
+   "cdm": 4
+  },
+  "clickTests": {
+   "target": {
+    "pwIdx": 3,
+    "pwLabel": "Eurozone(EU)",
+    "cdmIdx": 3,
+    "cdmLabel": "Eurozone(EU)"
+   },
+   "pwRef": "f5e836",
+   "pw": {
+    "ok": true,
+    "before": {
+     "size": "medium",
+     "language": "en",
+     "hash": "#/table/complex-table",
+     "selectVals": "|||ID Ascending|20/page",
+     "checked": 0,
+     "ddText": "||"
+    },
+    "after": {
+     "size": "medium",
+     "language": "en",
+     "hash": "#/table/complex-table",
+     "selectVals": "||Eurozone(EU)|ID Ascending|20/page",
+     "checked": 0,
+     "ddText": "||"
+    }
+   },
+   "cdmCandidateLines": [
+    "  uid=6_306 \"QQ3QQ\""
+   ],
+   "cdmUid": "6_306",
+   "cdm": {
+    "result": "Successfully clicked on the element",
+    "before": {
+     "size": "medium",
+     "language": "en",
+     "hash": "#/table/complex-table",
+     "selectVals": "|||ID Ascending|20/page",
+     "checked": 0,
+     "ddText": "||"
+    },
+    "after": {
+     "size": "medium",
+     "language": "en",
+     "hash": "#/table/complex-table",
+     "selectVals": "||Eurozone(EU)|ID Ascending|20/page",
+     "checked": 0,
+     "ddText": "||"
+    }
+   }
+  }
+ },
+ {
+  "id": "ct-sort",
+  "desc": "complex-table filter: Sort el-select",
+  "route": "#/table/complex-table",
+  "trigger": "click",
+  "labels": [
+   "ID Ascending",
+   "ID Descending"
+  ],
+  "denominator": 2,
+  "expandedVisibleDom": 2,
+  "collapsed": {
+   "domOptionsPresent": 2,
+   "domOptionsVisible": 0,
+   "popperInBody": false,
+   "popperDisplay": "none",
+   "chain": {
+    "connected": true,
+    "chain": [
+     {
+      "el": "li.el-select-dropdown__item.selected",
+      "display": "list-item",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "ul.el-scrollbar__view.el-select-dropdown__list",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.el-select-dropdown__wrap.el-scrollbar__wrap.el-scrollbar__wrap--hidden-default",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.el-scrollbar",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": ""
+     },
+     {
+      "el": "div.el-select-dropdown.el-popper",
+      "display": "none",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": "display: none; min-width: 140px;"
+     },
+     {
+      "el": "div.el-select.filter-item.el-select--medium",
+      "display": "inline-block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": "width: 140px;"
+     },
+     {
+      "el": "div.filter-container",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.app-container",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "section.app-main",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.main-container.hasTagsView",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.app-wrapper.openSidebar",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "body",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     }
+    ],
+    "hiddenBy": [
+     "div.el-select-dropdown.el-popper display=none vis=visible"
+    ]
+   },
+   "pwDefault": 0,
+   "pwAiText": 0,
+   "pwAiRef": 0,
+   "pwAiRefsTotal": 456,
+   "axNodesAll": 1502,
+   "axNodesNonIgnored": 1356,
+   "axOptNodeInAll": 0,
+   "axOptNodeNonIgnored": 0,
+   "axLabelAsName": 0,
+   "listeners": {
+    "hookOpts": 2,
+    "cdpOpts": 2,
+    "perOptClickListeners": [
+     1,
+     1
+    ],
+    "consoleAPIScan": {
+     "total": 362,
+     "onOpt": 2,
+     "optAncestorOrSelf": 2
+    },
+    "hookTotalClickEls": 362
+   },
+   "cdm": 0
+  },
+  "expanded": {
+   "domOptionsPresent": 2,
+   "domOptionsVisible": 2,
+   "popperInBody": true,
+   "popperDisplay": "block",
+   "chain": {
+    "connected": true,
+    "chain": [
+     {
+      "el": "li.el-select-dropdown__item.selected",
+      "display": "list-item",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "ul.el-scrollbar__view.el-select-dropdown__list",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.el-select-dropdown__wrap.el-scrollbar__wrap.el-scrollbar__wrap--hidden-default",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.el-scrollbar",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": ""
+     },
+     {
+      "el": "div.el-select-dropdown.el-popper",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": "min-width: 140px; position: absolute; top: 140px; left: 650px; transform-origin: center top; z-index: 2001;"
+     },
+     {
+      "el": "body",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     }
+    ],
+    "hiddenBy": []
+   },
+   "pwDefault": 2,
+   "pwAiText": 2,
+   "pwAiRef": 2,
+   "pwAiRefsTotal": 459,
+   "axNodesAll": 1517,
+   "axNodesNonIgnored": 1370,
+   "axOptNodeInAll": 2,
+   "axOptNodeNonIgnored": 2,
+   "axLabelAsName": 2,
+   "listeners": {
+    "hookOpts": 2,
+    "cdpOpts": 2,
+    "perOptClickListeners": [
+     1,
+     1
+    ],
+    "consoleAPIScan": {
+     "total": 363,
+     "onOpt": 2,
+     "optAncestorOrSelf": 2
+    },
+    "hookTotalClickEls": 363
+   },
+   "cdm": 2
+  },
+  "clickTests": {
+   "target": {
+    "pwIdx": 1,
+    "pwLabel": "ID Descending",
+    "cdmIdx": 1,
+    "cdmLabel": "ID Descending"
+   },
+   "pwRef": "f8e838",
+   "pw": {
+    "ok": true,
+    "before": {
+     "size": "medium",
+     "language": "en",
+     "hash": "#/table/complex-table",
+     "selectVals": "|||ID Ascending|20/page",
+     "checked": 0,
+     "ddText": "||"
+    },
+    "after": {
+     "size": "medium",
+     "language": "en",
+     "hash": "#/table/complex-table",
+     "selectVals": "|||ID Descending|20/page",
+     "checked": 0,
+     "ddText": "||"
+    }
+   },
+   "cdmCandidateLines": [
+    "  uid=9_304 \"QQ1QQ\""
+   ],
+   "cdmUid": "9_304",
+   "cdm": {
+    "result": "Successfully clicked on the element",
+    "before": {
+     "size": "medium",
+     "language": "en",
+     "hash": "#/table/complex-table",
+     "selectVals": "|||ID Ascending|20/page",
+     "checked": 0,
+     "ddText": "||"
+    },
+    "after": {
+     "size": "medium",
+     "language": "en",
+     "hash": "#/table/complex-table",
+     "selectVals": "|||ID Descending|20/page",
+     "checked": 0,
+     "ddText": "||"
+    }
+   }
+  }
+ },
+ {
+  "id": "ct-page",
+  "desc": "complex-table pagination page-size el-select",
+  "route": "#/table/complex-table",
+  "trigger": "click",
+  "labels": [
+   "10/page",
+   "20/page",
+   "30/page",
+   "50/page"
+  ],
+  "denominator": 4,
+  "expandedVisibleDom": 4,
+  "collapsed": {
+   "domOptionsPresent": 4,
+   "domOptionsVisible": 0,
+   "popperInBody": false,
+   "popperDisplay": "none",
+   "chain": {
+    "connected": true,
+    "chain": [
+     {
+      "el": "li.el-select-dropdown__item",
+      "display": "list-item",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "ul.el-scrollbar__view.el-select-dropdown__list",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.el-select-dropdown__wrap.el-scrollbar__wrap.el-scrollbar__wrap--hidden-default",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.el-scrollbar",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": ""
+     },
+     {
+      "el": "div.el-select-dropdown.el-popper",
+      "display": "none",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": "display: none; min-width: 110px;"
+     },
+     {
+      "el": "div.el-select.el-select--mini",
+      "display": "inline-block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "span.el-pagination__sizes",
+      "display": "inline-block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.el-pagination.is-background",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.pagination-container",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": ""
+     },
+     {
+      "el": "div.app-container",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "section.app-main",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.main-container.hasTagsView",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.app-wrapper.openSidebar",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "body",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     }
+    ],
+    "hiddenBy": [
+     "div.el-select-dropdown.el-popper display=none vis=visible"
+    ]
+   },
+   "pwDefault": 0,
+   "pwAiText": 0,
+   "pwAiRef": 0,
+   "pwAiRefsTotal": 456,
+   "axNodesAll": 1495,
+   "axNodesNonIgnored": 1352,
+   "axOptNodeInAll": 0,
+   "axOptNodeNonIgnored": 0,
+   "axLabelAsName": 0,
+   "listeners": {
+    "hookOpts": 4,
+    "cdpOpts": 4,
+    "perOptClickListeners": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "consoleAPIScan": {
+     "total": 362,
+     "onOpt": 4,
+     "optAncestorOrSelf": 4
+    },
+    "hookTotalClickEls": 362
+   },
+   "cdm": 0
+  },
+  "expanded": {
+   "domOptionsPresent": 4,
+   "domOptionsVisible": 4,
+   "popperInBody": true,
+   "popperDisplay": "block",
+   "chain": {
+    "connected": true,
+    "chain": [
+     {
+      "el": "li.el-select-dropdown__item",
+      "display": "list-item",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "ul.el-scrollbar__view.el-select-dropdown__list",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.el-select-dropdown__wrap.el-scrollbar__wrap.el-scrollbar__wrap--hidden-default",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.el-scrollbar",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": ""
+     },
+     {
+      "el": "div.el-select-dropdown.el-popper",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": "min-width: 110px; position: absolute; top: 2221px; left: 321px; transform-origin: center bottom; z-index: 2001;"
+     },
+     {
+      "el": "body",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     }
+    ],
+    "hiddenBy": []
+   },
+   "pwDefault": 4,
+   "pwAiText": 4,
+   "pwAiRef": 4,
+   "pwAiRefsTotal": 461,
+   "axNodesAll": 1516,
+   "axNodesNonIgnored": 1372,
+   "axOptNodeInAll": 4,
+   "axOptNodeNonIgnored": 4,
+   "axLabelAsName": 4,
+   "listeners": {
+    "hookOpts": 4,
+    "cdpOpts": 4,
+    "perOptClickListeners": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "consoleAPIScan": {
+     "total": 363,
+     "onOpt": 4,
+     "optAncestorOrSelf": 4
+    },
+    "hookTotalClickEls": 363
+   },
+   "cdm": 4
+  },
+  "clickTests": {
+   "target": {
+    "pwIdx": 3,
+    "pwLabel": "50/page",
+    "cdmIdx": 3,
+    "cdmLabel": "50/page"
+   },
+   "pwRef": "f11e834",
+   "pw": {
+    "ok": true,
+    "before": {
+     "size": "medium",
+     "language": "en",
+     "hash": "#/table/complex-table",
+     "selectVals": "|||ID Ascending|20/page",
+     "checked": 0,
+     "ddText": "||"
+    },
+    "after": {
+     "size": "medium",
+     "language": "en",
+     "hash": "#/table/complex-table",
+     "selectVals": "|||ID Ascending|50/page",
+     "checked": 0,
+     "ddText": "||"
+    }
+   },
+   "cdmCandidateLines": [
+    "  uid=12_306 \"QQ3QQ\""
+   ],
+   "cdmUid": "12_306",
+   "cdm": {
+    "result": "Successfully clicked on the element",
+    "before": {
+     "size": "medium",
+     "language": "en",
+     "hash": "#/table/complex-table",
+     "selectVals": "|||ID Ascending|20/page",
+     "checked": 0,
+     "ddText": "||"
+    },
+    "after": {
+     "size": "medium",
+     "language": "en",
+     "hash": "#/table/complex-table",
+     "selectVals": "|||ID Ascending|50/page",
+     "checked": 0,
+     "ddText": "||"
+    }
+   }
+  }
+ },
+ {
+  "id": "cr-user",
+  "desc": "create: remote-search user el-select (type \"a\")",
+  "route": "#/example/create",
+  "trigger": "click",
+  "labels": [
+   "Donald",
+   "Donna",
+   "Richard",
+   "Anthony",
+   "Ronald",
+   "Jason",
+   "Susan",
+   "Margaret",
+   "Richard",
+   "Sharon",
+   "Charles",
+   "Donald",
+   "Brian",
+   "Daniel",
+   "Sandra",
+   "Barbara",
+   "Anna",
+   "Anthony",
+   "Thomas",
+   "Anthony",
+   "Paul",
+   "Sharon",
+   "Richard",
+   "Deborah",
+   "Edward",
+   "Karen",
+   "Sharon",
+   "Jason",
+   "Anna",
+   "Karen",
+   "Gary",
+   "Sandra",
+   "Margaret",
+   "Laura",
+   "Amy",
+   "Jessica",
+   "Karen",
+   "Larry",
+   "Jason",
+   "Nancy",
+   "Amy",
+   "Barbara",
+   "Thomas",
+   "Barbara",
+   "Gary",
+   "Jessica",
+   "Karen",
+   "Deborah",
+   "Deborah",
+   "Ronald",
+   "Anthony",
+   "Thomas",
+   "Deborah",
+   "Susan",
+   "Laura",
+   "William",
+   "Karen",
+   "William",
+   "Daniel",
+   "Cynthia",
+   "Paul",
+   "Susan",
+   "Sharon",
+   "mock-Pan"
+  ],
+  "denominator": 64,
+  "expandedVisibleDom": 64,
+  "collapsed": {
+   "domOptionsPresent": 0,
+   "domOptionsVisible": 0,
+   "popperInBody": false,
+   "popperDisplay": "none",
+   "chain": null,
+   "pwDefault": 0,
+   "pwAiText": 0,
+   "pwAiRef": 0,
+   "pwAiRefsTotal": 263,
+   "axNodesAll": 849,
+   "axNodesNonIgnored": 676,
+   "axOptNodeInAll": 0,
+   "axOptNodeNonIgnored": 0,
+   "axLabelAsName": 0,
+   "listeners": {
+    "hookOpts": 0,
+    "cdpOpts": 0,
+    "perOptClickListeners": [],
+    "consoleAPIScan": {
+     "total": 180,
+     "onOpt": 0,
+     "optAncestorOrSelf": 0
+    },
+    "hookTotalClickEls": 180
+   },
+   "cdm": 0
+  },
+  "expanded": {
+   "domOptionsPresent": 72,
+   "domOptionsVisible": 72,
+   "popperInBody": true,
+   "popperDisplay": "block",
+   "chain": {
+    "connected": true,
+    "chain": [
+     {
+      "el": "li.el-select-dropdown__item.hover",
+      "display": "list-item",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "ul.el-scrollbar__view.el-select-dropdown__list",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.el-select-dropdown__wrap.el-scrollbar__wrap.el-scrollbar__wrap--hidden-default",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.el-scrollbar",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": ""
+     },
+     {
+      "el": "div.el-select-dropdown.el-popper",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": "min-width: 228px; position: absolute; top: 483px; left: 320px; transform-origin: center top; z-index: 2003;"
+     },
+     {
+      "el": "body",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     }
+    ],
+    "hiddenBy": []
+   },
+   "pwDefault": 64,
+   "pwAiText": 64,
+   "pwAiRef": 72,
+   "pwAiRefsTotal": 338,
+   "axNodesAll": 1076,
+   "axNodesNonIgnored": 903,
+   "axOptNodeInAll": 72,
+   "axOptNodeNonIgnored": 72,
+   "axLabelAsName": 64,
+   "listeners": {
+    "hookOpts": 72,
+    "cdpOpts": 72,
+    "perOptClickListeners": [
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1,
+     1
+    ],
+    "consoleAPIScan": {
+     "total": 253,
+     "onOpt": 72,
+     "optAncestorOrSelf": 72
+    },
+    "hookTotalClickEls": 253
+   },
+   "cdm": 64
+  },
+  "clickTests": {
+   "target": {
+    "pwIdx": 71,
+    "pwLabel": "mock-Pan",
+    "cdmIdx": 71,
+    "cdmLabel": "mock-Pan"
+   },
+   "pwRef": "f15e522",
+   "pw": {
+    "ok": true,
+    "before": {
+     "size": "medium",
+     "language": "en",
+     "hash": "#/example/create",
+     "selectVals": "|a",
+     "checked": 1,
+     "ddText": "|||Comment: opened|Platfroms(1)|Link"
+    },
+    "after": {
+     "size": "medium",
+     "language": "en",
+     "hash": "#/example/create",
+     "selectVals": "|mock-Pan",
+     "checked": 1,
+     "ddText": "|||Comment: opened|Platfroms(1)|Link"
+    }
+   },
+   "cdmCandidateLines": [
+    "  uid=15_263 \"QQ71QQ\""
+   ],
+   "cdmUid": "15_263",
+   "cdm": {
+    "result": "Successfully clicked on the element",
+    "before": {
+     "size": "medium",
+     "language": "en",
+     "hash": "#/example/create",
+     "selectVals": "|a",
+     "checked": 1,
+     "ddText": "|||Comment: opened|Platfroms(1)|Link"
+    },
+    "after": {
+     "size": "medium",
+     "language": "en",
+     "hash": "#/example/create",
+     "selectVals": "|Angela",
+     "checked": 1,
+     "ddText": "|||Comment: opened|Platfroms(1)|Link"
+    }
+   }
+  }
+ },
+ {
+  "id": "cr-comment",
+  "desc": "create: Comment el-dropdown (click; app uses trigger=click)",
+  "route": "#/example/create",
+  "trigger": "click",
+  "labels": [
+   "Close comment\n Open comment"
+  ],
+  "denominator": 1,
+  "expandedVisibleDom": 1,
+  "collapsed": {
+   "domOptionsPresent": 1,
+   "domOptionsVisible": 0,
+   "popperInBody": false,
+   "popperDisplay": "none",
+   "chain": {
+    "connected": true,
+    "chain": [
+     {
+      "el": "li.el-dropdown-menu__item",
+      "display": "list-item",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "ul.el-dropdown-menu.el-popper.no-padding.el-dropdown-menu--medium",
+      "display": "none",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": "display: none;"
+     },
+     {
+      "el": "div.el-dropdown",
+      "display": "inline-block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.sub-navbar.draft",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": "z-index: 10; height: 50px;"
+     },
+     {
+      "el": "div",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": "z-index: 10; height: 50px;"
+     },
+     {
+      "el": "form.el-form.form-container",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.createPost-container",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "section.app-main",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.main-container.hasTagsView",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.app-wrapper.openSidebar",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "body",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     }
+    ],
+    "hiddenBy": [
+     "ul.el-dropdown-menu.el-popper.no-padding.el-dropdown-menu--medium display=none vis=visible"
+    ]
+   },
+   "pwDefault": 0,
+   "pwAiText": 0,
+   "pwAiRef": 0,
+   "pwAiRefsTotal": 263,
+   "axNodesAll": 847,
+   "axNodesNonIgnored": 675,
+   "axOptNodeInAll": 0,
+   "axOptNodeNonIgnored": 0,
+   "axLabelAsName": 0,
+   "listeners": {
+    "hookOpts": 1,
+    "cdpOpts": 1,
+    "perOptClickListeners": [
+     1
+    ],
+    "consoleAPIScan": {
+     "total": 180,
+     "onOpt": 1,
+     "optAncestorOrSelf": 1
+    },
+    "hookTotalClickEls": 180
+   },
+   "cdm": 0
+  },
+  "expanded": {
+   "domOptionsPresent": 1,
+   "domOptionsVisible": 1,
+   "popperInBody": true,
+   "popperDisplay": "block",
+   "chain": {
+    "connected": true,
+    "chain": [
+     {
+      "el": "li.el-dropdown-menu__item",
+      "display": "list-item",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "ul.el-dropdown-menu.el-popper.no-padding.el-dropdown-menu--medium",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": "position: absolute; top: 135px; left: 662px; transform-origin: center top; z-index: 2001;"
+     },
+     {
+      "el": "body",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     }
+    ],
+    "hiddenBy": []
+   },
+   "pwDefault": 1,
+   "pwAiText": 1,
+   "pwAiRef": 1,
+   "pwAiRefsTotal": 270,
+   "axNodesAll": 852,
+   "axNodesNonIgnored": 689,
+   "axOptNodeInAll": 1,
+   "axOptNodeNonIgnored": 1,
+   "axLabelAsName": 1,
+   "listeners": {
+    "hookOpts": 1,
+    "cdpOpts": 1,
+    "perOptClickListeners": [
+     1
+    ],
+    "consoleAPIScan": {
+     "total": 181,
+     "onOpt": 1,
+     "optAncestorOrSelf": 1
+    },
+    "hookTotalClickEls": 181
+   },
+   "cdm": 1
+  },
+  "clickTests": {
+   "target": {
+    "pwIdx": 0,
+    "pwLabel": "Close comment  Open comment",
+    "cdmIdx": 0,
+    "cdmLabel": "Close comment  Open comment"
+   },
+   "pwRef": "f21e448",
+   "pw": {
+    "ok": true,
+    "before": {
+     "size": "medium",
+     "language": "en",
+     "hash": "#/example/create",
+     "selectVals": "|",
+     "checked": 1,
+     "ddText": "|||Comment: opened|Platfroms(1)|Link"
+    },
+    "after": {
+     "size": "medium",
+     "language": "en",
+     "hash": "#/example/create",
+     "selectVals": "|",
+     "checked": 1,
+     "ddText": "|||Comment: closed|Platfroms(1)|Link"
+    }
+   },
+   "cdmCandidateLines": [
+    "    uid=18_193 radio \"QQ0QQ\""
+   ],
+   "cdmUid": "18_193",
+   "cdm": {
+    "result": "Successfully clicked on the element",
+    "before": {
+     "size": "medium",
+     "language": "en",
+     "hash": "#/example/create",
+     "selectVals": "|",
+     "checked": 1,
+     "ddText": "|||Comment: opened|Platfroms(1)|Link"
+    },
+    "after": {
+     "size": "medium",
+     "language": "en",
+     "hash": "#/example/create",
+     "selectVals": "|",
+     "checked": 1,
+     "ddText": "|||Comment: closed|Platfroms(1)|Link"
+    }
+   }
+  }
+ },
+ {
+  "id": "cr-platform",
+  "desc": "create: Platforms el-dropdown (click; items are el-checkbox, not li)",
+  "route": "#/example/create",
+  "trigger": "click",
+  "labels": [
+   "a-platform",
+   "b-platform",
+   "c-platform"
+  ],
+  "denominator": 3,
+  "expandedVisibleDom": 3,
+  "collapsed": {
+   "domOptionsPresent": 3,
+   "domOptionsVisible": 0,
+   "popperInBody": false,
+   "popperDisplay": "none",
+   "chain": {
+    "connected": true,
+    "chain": [
+     {
+      "el": "label.el-checkbox.is-checked",
+      "display": "inline-block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.el-checkbox-group",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": "padding: 5px 15px;"
+     },
+     {
+      "el": "ul.el-dropdown-menu.el-popper.no-border.el-dropdown-menu--medium",
+      "display": "none",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": "display: none;"
+     },
+     {
+      "el": "div.el-dropdown",
+      "display": "inline-block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.sub-navbar.draft",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": "z-index: 10; height: 50px;"
+     },
+     {
+      "el": "div",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": "z-index: 10; height: 50px;"
+     },
+     {
+      "el": "form.el-form.form-container",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.createPost-container",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "section.app-main",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.main-container.hasTagsView",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.app-wrapper.openSidebar",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "body",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     }
+    ],
+    "hiddenBy": [
+     "ul.el-dropdown-menu.el-popper.no-border.el-dropdown-menu--medium display=none vis=visible"
+    ]
+   },
+   "pwDefault": 0,
+   "pwAiText": 0,
+   "pwAiRef": 0,
+   "pwAiRefsTotal": 263,
+   "axNodesAll": 848,
+   "axNodesNonIgnored": 675,
+   "axOptNodeInAll": 3,
+   "axOptNodeNonIgnored": 0,
+   "axLabelAsName": 0,
+   "listeners": {
+    "hookOpts": 0,
+    "cdpOpts": 0,
+    "perOptClickListeners": [
+     0,
+     0,
+     0
+    ],
+    "consoleAPIScan": {
+     "total": 180,
+     "onOpt": 0,
+     "optAncestorOrSelf": 0
+    },
+    "hookTotalClickEls": 180
+   },
+   "cdm": 0
+  },
+  "expanded": {
+   "domOptionsPresent": 3,
+   "domOptionsVisible": 3,
+   "popperInBody": true,
+   "popperDisplay": "block",
+   "chain": {
+    "connected": true,
+    "chain": [
+     {
+      "el": "label.el-checkbox.is-checked",
+      "display": "inline-block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.el-checkbox-group",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": "padding: 5px 15px;"
+     },
+     {
+      "el": "ul.el-dropdown-menu.el-popper.no-border.el-dropdown-menu--medium",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": "position: absolute; top: 135px; left: 672px; transform-origin: center top; z-index: 2001;"
+     },
+     {
+      "el": "body",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     }
+    ],
+    "hiddenBy": []
+   },
+   "pwDefault": 3,
+   "pwAiText": 3,
+   "pwAiRef": 3,
+   "pwAiRefsTotal": 274,
+   "axNodesAll": 857,
+   "axNodesNonIgnored": 702,
+   "axOptNodeInAll": 3,
+   "axOptNodeNonIgnored": 3,
+   "axLabelAsName": 3,
+   "listeners": {
+    "hookOpts": 0,
+    "cdpOpts": 0,
+    "perOptClickListeners": [
+     0,
+     0,
+     0
+    ],
+    "consoleAPIScan": {
+     "total": 181,
+     "onOpt": 0,
+     "optAncestorOrSelf": 0
+    },
+    "hookTotalClickEls": 181
+   },
+   "cdm": 3
+  },
+  "clickTests": {
+   "target": {
+    "pwIdx": 2,
+    "pwLabel": "c-platform",
+    "cdmIdx": 2,
+    "cdmLabel": "c-platform"
+   },
+   "pwRef": "f27e457",
+   "pw": {
+    "ok": true,
+    "before": {
+     "size": "medium",
+     "language": "en",
+     "hash": "#/example/create",
+     "selectVals": "|",
+     "checked": 1,
+     "ddText": "|||Comment: opened|Platfroms(1)|Link"
+    },
+    "after": {
+     "size": "medium",
+     "language": "en",
+     "hash": "#/example/create",
+     "selectVals": "|",
+     "checked": 2,
+     "ddText": "|||Comment: opened|Platfroms(2)|Link"
+    }
+   },
+   "cdmCandidateLines": [
+    "  uid=21_196 checkbox \"QQ2QQ\"",
+    "  uid=21_197 \"QQ2QQ\""
+   ],
+   "cdmUid": "21_196",
+   "cdm": {
+    "result": "Error: Failed to interact with the element with uid 21_196. The element did not become interactive within the configured timeout.",
+    "before": {
+     "size": "medium",
+     "language": "en",
+     "hash": "#/example/create",
+     "selectVals": "|",
+     "checked": 1,
+     "ddText": "|||Comment: opened|Platfroms(1)|Link"
+    },
+    "after": {
+     "size": "medium",
+     "language": "en",
+     "hash": "#/example/create",
+     "selectVals": "|",
+     "checked": 1,
+     "ddText": "|||Comment: opened|Platfroms(1)|Link"
+    }
+   }
+  }
+ },
+ {
+  "id": "hd-avatar",
+  "desc": "header: avatar el-dropdown (click)",
+  "route": "#/dashboard",
+  "trigger": "click",
+  "labels": [
+   "Profile",
+   "Dashboard",
+   "Github",
+   "Docs",
+   "Log Out"
+  ],
+  "denominator": 5,
+  "expandedVisibleDom": 5,
+  "collapsed": {
+   "domOptionsPresent": 5,
+   "domOptionsVisible": 0,
+   "popperInBody": false,
+   "popperDisplay": "none",
+   "chain": {
+    "connected": true,
+    "chain": [
+     {
+      "el": "li.el-dropdown-menu__item",
+      "display": "list-item",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "a",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "ul.el-dropdown-menu.el-popper.el-dropdown-menu--medium",
+      "display": "none",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": "display: none;"
+     },
+     {
+      "el": "div.avatar-container.right-menu-item.hover-effect.el-dropdown",
+      "display": "inline-block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.right-menu",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.navbar",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.main-container.hasTagsView",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.app-wrapper.openSidebar",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "body",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     }
+    ],
+    "hiddenBy": [
+     "ul.el-dropdown-menu.el-popper.el-dropdown-menu--medium display=none vis=visible"
+    ]
+   },
+   "pwDefault": 0,
+   "pwAiText": 0,
+   "pwAiRef": 0,
+   "pwAiRefsTotal": 206,
+   "axNodesAll": 672,
+   "axNodesNonIgnored": 536,
+   "axOptNodeInAll": 0,
+   "axOptNodeNonIgnored": 0,
+   "axLabelAsName": 0,
+   "listeners": {
+    "hookOpts": 5,
+    "cdpOpts": 5,
+    "perOptClickListeners": [
+     1,
+     1,
+     1,
+     1,
+     2
+    ],
+    "consoleAPIScan": {
+     "total": 193,
+     "onOpt": 5,
+     "optAncestorOrSelf": 5
+    },
+    "hookTotalClickEls": 193
+   },
+   "cdm": 0
+  },
+  "expanded": {
+   "domOptionsPresent": 5,
+   "domOptionsVisible": 5,
+   "popperInBody": true,
+   "popperDisplay": "block",
+   "chain": {
+    "connected": true,
+    "chain": [
+     {
+      "el": "li.el-dropdown-menu__item",
+      "display": "list-item",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "a",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "ul.el-dropdown-menu.el-popper.el-dropdown-menu--medium",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": "position: absolute; top: 50px; left: 1162px; transform-origin: center top; z-index: 2001;"
+     },
+     {
+      "el": "body",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     }
+    ],
+    "hiddenBy": []
+   },
+   "pwDefault": 5,
+   "pwAiText": 5,
+   "pwAiRef": 5,
+   "pwAiRefsTotal": 217,
+   "axNodesAll": 694,
+   "axNodesNonIgnored": 557,
+   "axOptNodeInAll": 5,
+   "axOptNodeNonIgnored": 5,
+   "axLabelAsName": 5,
+   "listeners": {
+    "hookOpts": 5,
+    "cdpOpts": 5,
+    "perOptClickListeners": [
+     1,
+     1,
+     1,
+     1,
+     2
+    ],
+    "consoleAPIScan": {
+     "total": 194,
+     "onOpt": 5,
+     "optAncestorOrSelf": 5
+    },
+    "hookTotalClickEls": 194
+   },
+   "cdm": 5
+  },
+  "clickTests": {
+   "target": {
+    "pwIdx": 0,
+    "pwLabel": "Profile",
+    "cdmIdx": 0,
+    "cdmLabel": "Profile"
+   },
+   "pwRef": "f32e421",
+   "pw": {
+    "ok": true,
+    "before": {
+     "size": "medium",
+     "language": "en",
+     "hash": "#/dashboard",
+     "selectVals": "",
+     "checked": 0,
+     "ddText": "||"
+    },
+    "after": {
+     "size": "medium",
+     "language": "en",
+     "hash": "#/profile/index",
+     "selectVals": "",
+     "checked": 0,
+     "ddText": "||"
+    }
+   },
+   "cdmCandidateLines": [
+    "  uid=24_124 link \"QQ0QQ\" url=\"http://127.0.0.1:9530/vue-element-admin/#/profile/index\"",
+    "      uid=24_126 \"QQ0QQ\""
+   ],
+   "cdmUid": "24_124",
+   "cdm": {
+    "result": "Successfully clicked on the element\nPage navigated to http://127.0.0.1:9530/vue-element-admin/#/profile/index within the same document.",
+    "before": {
+     "size": "medium",
+     "language": "en",
+     "hash": "#/dashboard",
+     "selectVals": "",
+     "checked": 0,
+     "ddText": "||"
+    },
+    "after": {
+     "size": "medium",
+     "language": "en",
+     "hash": "#/profile/index",
+     "selectVals": "",
+     "checked": 0,
+     "ddText": "||"
+    }
+   }
+  }
+ },
+ {
+  "id": "hd-size",
+  "desc": "header: size el-dropdown (click)",
+  "route": "#/dashboard",
+  "trigger": "click",
+  "labels": [
+   "Default",
+   "Medium",
+   "Small",
+   "Mini"
+  ],
+  "denominator": 4,
+  "expandedVisibleDom": 4,
+  "collapsed": {
+   "domOptionsPresent": 4,
+   "domOptionsVisible": 0,
+   "popperInBody": false,
+   "popperDisplay": "none",
+   "chain": {
+    "connected": true,
+    "chain": [
+     {
+      "el": "li.el-dropdown-menu__item",
+      "display": "list-item",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "ul.el-dropdown-menu.el-popper.el-dropdown-menu--medium",
+      "display": "none",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": "display: none;"
+     },
+     {
+      "el": "div.el-tooltip.right-menu-item.hover-effect.el-dropdown",
+      "display": "inline-block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.right-menu",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.navbar",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.main-container.hasTagsView",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.app-wrapper.openSidebar",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "body",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     }
+    ],
+    "hiddenBy": [
+     "ul.el-dropdown-menu.el-popper.el-dropdown-menu--medium display=none vis=visible"
+    ]
+   },
+   "pwDefault": 0,
+   "pwAiText": 0,
+   "pwAiRef": 0,
+   "pwAiRefsTotal": 206,
+   "axNodesAll": 672,
+   "axNodesNonIgnored": 536,
+   "axOptNodeInAll": 0,
+   "axOptNodeNonIgnored": 0,
+   "axLabelAsName": 0,
+   "listeners": {
+    "hookOpts": 4,
+    "cdpOpts": 4,
+    "perOptClickListeners": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "consoleAPIScan": {
+     "total": 193,
+     "onOpt": 4,
+     "optAncestorOrSelf": 4
+    },
+    "hookTotalClickEls": 193
+   },
+   "cdm": 0
+  },
+  "expanded": {
+   "domOptionsPresent": 4,
+   "domOptionsVisible": 4,
+   "popperInBody": true,
+   "popperDisplay": "block",
+   "chain": {
+    "connected": true,
+    "chain": [
+     {
+      "el": "li.el-dropdown-menu__item",
+      "display": "list-item",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "ul.el-dropdown-menu.el-popper.el-dropdown-menu--medium",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": "position: absolute; top: 50px; left: 1072px; transform-origin: center top; z-index: 2003;"
+     },
+     {
+      "el": "body",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     }
+    ],
+    "hiddenBy": []
+   },
+   "pwDefault": 4,
+   "pwAiText": 4,
+   "pwAiRef": 3,
+   "pwAiRefsTotal": 211,
+   "axNodesAll": 690,
+   "axNodesNonIgnored": 554,
+   "axOptNodeInAll": 4,
+   "axOptNodeNonIgnored": 4,
+   "axLabelAsName": 4,
+   "listeners": {
+    "hookOpts": 4,
+    "cdpOpts": 4,
+    "perOptClickListeners": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "consoleAPIScan": {
+     "total": 195,
+     "onOpt": 4,
+     "optAncestorOrSelf": 4
+    },
+    "hookTotalClickEls": 195
+   },
+   "cdm": 4
+  },
+  "clickTests": {
+   "target": {
+    "pwIdx": 3,
+    "pwLabel": "Mini",
+    "cdmIdx": 2,
+    "cdmLabel": "Small"
+   },
+   "pwRef": "f35e424",
+   "pw": {
+    "ok": true,
+    "before": {
+     "size": "medium",
+     "language": "en",
+     "hash": "#/dashboard",
+     "selectVals": "",
+     "checked": 0,
+     "ddText": "||"
+    },
+    "after": {
+     "size": "mini",
+     "language": "en",
+     "hash": "#/dashboard",
+     "selectVals": "",
+     "checked": 0,
+     "ddText": "||"
+    }
+   },
+   "cdmCandidateLines": [
+    "    uid=27_130 \"QQ2QQ\""
+   ],
+   "cdmUid": "27_130",
+   "cdm": {
+    "result": "Successfully clicked on the element\nPage navigated to http://127.0.0.1:9530/vue-element-admin/#/redirect/dashboard within the same document.",
+    "before": {
+     "size": "mini",
+     "language": "en",
+     "hash": "#/dashboard",
+     "selectVals": "",
+     "checked": 0,
+     "ddText": "||"
+    },
+    "after": {
+     "size": "small",
+     "language": "en",
+     "hash": "#/dashboard",
+     "selectVals": "",
+     "checked": 0,
+     "ddText": "||"
+    }
+   }
+  }
+ },
+ {
+  "id": "hd-lang",
+  "desc": "header: language el-dropdown (click)",
+  "route": "#/dashboard",
+  "trigger": "click",
+  "labels": [
+   "中文",
+   "English",
+   "Español",
+   "日本語"
+  ],
+  "denominator": 4,
+  "expandedVisibleDom": 4,
+  "collapsed": {
+   "domOptionsPresent": 4,
+   "domOptionsVisible": 0,
+   "popperInBody": false,
+   "popperDisplay": "none",
+   "chain": {
+    "connected": true,
+    "chain": [
+     {
+      "el": "li.el-dropdown-menu__item",
+      "display": "list-item",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "ul.el-dropdown-menu.el-popper.el-dropdown-menu--small",
+      "display": "none",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": "display: none;"
+     },
+     {
+      "el": "div.international.right-menu-item.hover-effect.el-dropdown",
+      "display": "inline-block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.right-menu",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.navbar",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.main-container.hasTagsView",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div.app-wrapper.openSidebar",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "div",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "body",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     }
+    ],
+    "hiddenBy": [
+     "ul.el-dropdown-menu.el-popper.el-dropdown-menu--small display=none vis=visible"
+    ]
+   },
+   "pwDefault": 0,
+   "pwAiText": 0,
+   "pwAiRef": 0,
+   "pwAiRefsTotal": 206,
+   "axNodesAll": 671,
+   "axNodesNonIgnored": 535,
+   "axOptNodeInAll": 0,
+   "axOptNodeNonIgnored": 0,
+   "axLabelAsName": 0,
+   "listeners": {
+    "hookOpts": 4,
+    "cdpOpts": 4,
+    "perOptClickListeners": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "consoleAPIScan": {
+     "total": 193,
+     "onOpt": 4,
+     "optAncestorOrSelf": 4
+    },
+    "hookTotalClickEls": 193
+   },
+   "cdm": 0
+  },
+  "expanded": {
+   "domOptionsPresent": 4,
+   "domOptionsVisible": 4,
+   "popperInBody": true,
+   "popperDisplay": "block",
+   "chain": {
+    "connected": true,
+    "chain": [
+     {
+      "el": "li.el-dropdown-menu__item",
+      "display": "list-item",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     },
+     {
+      "el": "ul.el-dropdown-menu.el-popper.el-dropdown-menu--small",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": "position: absolute; top: 50px; left: 1114px; transform-origin: center top; z-index: 2001;"
+     },
+     {
+      "el": "body",
+      "display": "block",
+      "visibility": "visible",
+      "opacity": "1",
+      "ariaHidden": null,
+      "inline_style": null
+     }
+    ],
+    "hiddenBy": []
+   },
+   "pwDefault": 4,
+   "pwAiText": 4,
+   "pwAiRef": 3,
+   "pwAiRefsTotal": 210,
+   "axNodesAll": 685,
+   "axNodesNonIgnored": 549,
+   "axOptNodeInAll": 4,
+   "axOptNodeNonIgnored": 4,
+   "axLabelAsName": 4,
+   "listeners": {
+    "hookOpts": 4,
+    "cdpOpts": 4,
+    "perOptClickListeners": [
+     1,
+     1,
+     1,
+     1
+    ],
+    "consoleAPIScan": {
+     "total": 194,
+     "onOpt": 4,
+     "optAncestorOrSelf": 4
+    },
+    "hookTotalClickEls": 194
+   },
+   "cdm": 4
+  },
+  "clickTests": {
+   "target": {
+    "pwIdx": 3,
+    "pwLabel": "日本語",
+    "cdmIdx": 1,
+    "cdmLabel": "English"
+   },
+   "pwRef": "f38e422",
+   "pw": {
+    "ok": true,
+    "before": {
+     "size": "small",
+     "language": "en",
+     "hash": "#/dashboard",
+     "selectVals": "",
+     "checked": 0,
+     "ddText": "||"
+    },
+    "after": {
+     "size": "small",
+     "language": "ja",
+     "hash": "#/dashboard",
+     "selectVals": "",
+     "checked": 0,
+     "ddText": "||"
+    }
+   },
+   "cdmCandidateLines": [
+    "    uid=30_127 \"QQ1QQ\""
+   ],
+   "cdmUid": "30_127",
+   "cdm": {
+    "result": "Successfully clicked on the element",
+    "before": {
+     "size": "small",
+     "language": "ja",
+     "hash": "#/dashboard",
+     "selectVals": "",
+     "checked": 0,
+     "ddText": "||"
+    },
+    "after": {
+     "size": "small",
+     "language": "en",
+     "hash": "#/dashboard",
+     "selectVals": "",
+     "checked": 0,
+     "ddText": "||"
     }
    }
   }
