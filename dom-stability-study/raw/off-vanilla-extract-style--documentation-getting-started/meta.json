@@ -1,0 +1,65 @@
+{
+ "slug": "off-vanilla-extract-style--documentation-getting-started",
+ "url": "https://vanilla-extract.style/documentation/getting-started",
+ "measure_url": "",
+ "started": "2026-12-10T08:01:53.890Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://vanilla-extract.style/documentation/getting-started/",
+   "log": [
+    "goto 200 786ms",
+    "load: networkidle 966ms",
+    "load: quiet 0ms"
+   ],
+   "n": 623,
+   "roots": 2,
+   "inter": 68,
+   "ms": 195
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://vanilla-extract.style/documentation/getting-started/",
+   "log": [
+    "goto 200 222ms",
+    "load: networkidle 946ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 3495ms",
+    "run3-forward: quiet 0ms",
+    "run3-back: networkidle 679ms",
+    "run3-back: quiet 0ms"
+   ],
+   "n": 623,
+   "roots": 2,
+   "inter": 68,
+   "ms": 230
+  },
+  "run3": {
+   "status": "captured",
+   "spa": false,
+   "choice": {
+    "kind": "a",
+    "href": "https://vanilla-extract.style/",
+    "text": ""
+   },
+   "backMethod": "history.back",
+   "endUrl": "https://vanilla-extract.style/documentation/getting-started/",
+   "startUrl": "https://vanilla-extract.style/documentation/getting-started/",
+   "cap": {
+    "n": 623,
+    "roots": 2,
+    "inter": 68,
+    "ms": 221
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:02:13.029Z",
+ "result": "ok"
+}

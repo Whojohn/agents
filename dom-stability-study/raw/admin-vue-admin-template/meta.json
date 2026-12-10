@@ -1,0 +1,71 @@
+{
+ "slug": "admin-vue-admin-template",
+ "url": "https://panjiachen.github.io/vue-admin-template/#/login",
+ "measure_url": "",
+ "started": "2026-12-10T07:59:06.077Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://panjiachen.github.io/vue-admin-template/#/dashboard",
+   "log": [
+    "goto 200 370ms",
+    "load: networkidle 1211ms",
+    "load: quiet 0ms",
+    "login click ok",
+    "after-login: networkidle 1ms",
+    "after-login: quiet 1103ms"
+   ],
+   "n": 173,
+   "roots": 2,
+   "inter": 35,
+   "ms": 120
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://panjiachen.github.io/vue-admin-template/#/dashboard",
+   "log": [
+    "goto 200 390ms",
+    "load: networkidle 1055ms",
+    "load: quiet 0ms",
+    "login click ok",
+    "after-login: networkidle 0ms",
+    "after-login: quiet 801ms",
+    "run3-forward: networkidle 0ms",
+    "run3-forward: quiet 807ms",
+    "run3-back: networkidle 1ms",
+    "run3-back: quiet 0ms"
+   ],
+   "n": 173,
+   "roots": 2,
+   "inter": 35,
+   "ms": 98
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://panjiachen.github.io/vue-admin-template/#/form/index",
+    "text": "Form"
+   },
+   "backMethod": "click-nav-link",
+   "endUrl": "https://panjiachen.github.io/vue-admin-template/#/dashboard",
+   "startUrl": "https://panjiachen.github.io/vue-admin-template/#/dashboard",
+   "cap": {
+    "n": 173,
+    "roots": 2,
+    "inter": 35,
+    "ms": 128
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T07:59:27.483Z",
+ "result": "ok"
+}

@@ -1,0 +1,600 @@
+- generic [ref=e3]:
+  - link "Skip to content" [ref=e4] [cursor=pointer]:
+    - /url: "#VPContent"
+  - banner [ref=e5]:
+    - generic [ref=e7]:
+      - link "Vue.js" [ref=e8] [cursor=pointer]:
+        - /url: /
+      - generic [ref=e13]:
+        - button "Search" [ref=e16] [cursor=pointer]:
+          - generic [ref=e21]:
+            - generic [ref=e22]: Ctrl
+            - generic [ref=e23]: K
+        - navigation "Main Navigation" [ref=e24]:
+          - button "Docs" [ref=e27] [cursor=pointer]
+          - link "Playground" [ref=e31] [cursor=pointer]:
+            - /url: https://play.vuejs.org
+          - button "Ecosystem" [ref=e33] [cursor=pointer]
+          - button "About" [ref=e38] [cursor=pointer]
+          - button "Support" [ref=e43] [cursor=pointer]
+          - button "Select Language" [ref=e48] [cursor=pointer]
+        - switch "Toggle dark mode" [ref=e54] [cursor=pointer]
+        - generic [ref=e69]:
+          - link "github" [ref=e70] [cursor=pointer]:
+            - /url: https://github.com/vuejs/
+          - link "twitter" [ref=e74] [cursor=pointer]:
+            - /url: https://x.com/vuejs
+          - link "discord" [ref=e78] [cursor=pointer]:
+            - /url: https://discord.com/invite/vue
+  - complementary [ref=e82]:
+    - navigation "Sidebar Navigation" [ref=e83]:
+      - generic [ref=e84]:
+        - button "preference switches toggle" [expanded] [ref=e85] [cursor=pointer]:
+          - generic [ref=e86]: API Preference
+        - generic [ref=e90]:
+          - generic [ref=e91] [cursor=pointer]: Options
+          - switch "prefer composition api" [checked] [ref=e92] [cursor=pointer]
+          - generic [ref=e94] [cursor=pointer]: Composition
+          - link "?" [ref=e95] [cursor=pointer]:
+            - /url: /guide/introduction#api-styles
+          - generic [ref=e96]:
+            - text: ⓘ
+            - paragraph [ref=e97]: API style now defaults to Composition API.
+            - paragraph [ref=e98]: Some pages contain different content based on the API style chosen. Use this switch to toggle between APIs styles.
+            - paragraph [ref=e99]:
+              - link "Learn more" [ref=e100] [cursor=pointer]:
+                - /url: /guide/introduction#api-styles
+              - button "Got it" [ref=e101] [cursor=pointer]
+      - generic [ref=e106]:
+        - heading "Getting Started" [level=2] [ref=e108]
+        - link [ref=e109] [cursor=pointer]:
+          - /url: /guide/introduction.html
+          - paragraph [ref=e110]: Introduction
+        - link [ref=e111] [cursor=pointer]:
+          - /url: /guide/quick-start.html
+          - paragraph [ref=e112]: Quick Start
+      - generic [ref=e114]:
+        - heading "Essentials" [level=2] [ref=e116]
+        - link [ref=e117] [cursor=pointer]:
+          - /url: /guide/essentials/application.html
+          - paragraph [ref=e118]: Creating an Application
+        - link [ref=e119] [cursor=pointer]:
+          - /url: /guide/essentials/template-syntax.html
+          - paragraph [ref=e120]: Template Syntax
+        - link [ref=e121] [cursor=pointer]:
+          - /url: /guide/essentials/reactivity-fundamentals.html
+          - paragraph [ref=e122]: Reactivity Fundamentals
+        - link [ref=e123] [cursor=pointer]:
+          - /url: /guide/essentials/computed.html
+          - paragraph [ref=e124]: Computed Properties
+        - link [ref=e125] [cursor=pointer]:
+          - /url: /guide/essentials/class-and-style.html
+          - paragraph [ref=e126]: Class and Style Bindings
+        - link [ref=e127] [cursor=pointer]:
+          - /url: /guide/essentials/conditional.html
+          - paragraph [ref=e128]: Conditional Rendering
+        - link [ref=e129] [cursor=pointer]:
+          - /url: /guide/essentials/list.html
+          - paragraph [ref=e130]: List Rendering
+        - link [ref=e131] [cursor=pointer]:
+          - /url: /guide/essentials/event-handling.html
+          - paragraph [ref=e132]: Event Handling
+        - link [ref=e133] [cursor=pointer]:
+          - /url: /guide/essentials/forms.html
+          - paragraph [ref=e134]: Form Input Bindings
+        - link [ref=e135] [cursor=pointer]:
+          - /url: /guide/essentials/watchers.html
+          - paragraph [ref=e136]: Watchers
+        - link [ref=e137] [cursor=pointer]:
+          - /url: /guide/essentials/template-refs.html
+          - paragraph [ref=e138]: Template Refs
+        - link [ref=e139] [cursor=pointer]:
+          - /url: /guide/essentials/component-basics.html
+          - paragraph [ref=e140]: Components Basics
+        - link [ref=e141] [cursor=pointer]:
+          - /url: /guide/essentials/lifecycle.html
+          - paragraph [ref=e142]: Lifecycle Hooks
+      - generic [ref=e144]:
+        - heading "Components In-Depth" [level=2] [ref=e146]
+        - link [ref=e147] [cursor=pointer]:
+          - /url: /guide/components/registration.html
+          - paragraph [ref=e148]: Registration
+        - link [ref=e149] [cursor=pointer]:
+          - /url: /guide/components/props.html
+          - paragraph [ref=e150]: Props
+        - link [ref=e151] [cursor=pointer]:
+          - /url: /guide/components/events.html
+          - paragraph [ref=e152]: Events
+        - link [ref=e153] [cursor=pointer]:
+          - /url: /guide/components/v-model.html
+          - paragraph [ref=e154]: Component v-model
+        - link [ref=e155] [cursor=pointer]:
+          - /url: /guide/components/attrs.html
+          - paragraph [ref=e156]: Fallthrough Attributes
+        - link [ref=e157] [cursor=pointer]:
+          - /url: /guide/components/slots.html
+          - paragraph [ref=e158]: Slots
+        - link [ref=e159] [cursor=pointer]:
+          - /url: /guide/components/provide-inject.html
+          - paragraph [ref=e160]: Provide / inject
+        - link [ref=e161] [cursor=pointer]:
+          - /url: /guide/components/async.html
+          - paragraph [ref=e162]: Async Components
+      - generic [ref=e164]:
+        - heading "Reusability" [level=2] [ref=e166]
+        - link [ref=e167] [cursor=pointer]:
+          - /url: /guide/reusability/composables.html
+          - paragraph [ref=e168]: Composables
+        - link [ref=e169] [cursor=pointer]:
+          - /url: /guide/reusability/custom-directives.html
+          - paragraph [ref=e170]: Custom Directives
+        - link [ref=e171] [cursor=pointer]:
+          - /url: /guide/reusability/plugins.html
+          - paragraph [ref=e172]: Plugins
+      - generic [ref=e174]:
+        - heading "Built-in Components" [level=2] [ref=e176]
+        - link [ref=e177] [cursor=pointer]:
+          - /url: /guide/built-ins/transition.html
+          - paragraph [ref=e178]: Transition
+        - link [ref=e179] [cursor=pointer]:
+          - /url: /guide/built-ins/transition-group.html
+          - paragraph [ref=e180]: TransitionGroup
+        - link [ref=e181] [cursor=pointer]:
+          - /url: /guide/built-ins/keep-alive.html
+          - paragraph [ref=e182]: KeepAlive
+        - link [ref=e183] [cursor=pointer]:
+          - /url: /guide/built-ins/teleport.html
+          - paragraph [ref=e184]: Teleport
+        - link [ref=e185] [cursor=pointer]:
+          - /url: /guide/built-ins/suspense.html
+          - paragraph [ref=e186]: Suspense
+      - generic [ref=e188]:
+        - heading "Scaling Up" [level=2] [ref=e190]
+        - link [ref=e191] [cursor=pointer]:
+          - /url: /guide/scaling-up/sfc.html
+          - paragraph [ref=e192]: Single-File Components
+        - link [ref=e193] [cursor=pointer]:
+          - /url: /guide/scaling-up/tooling.html
+          - paragraph [ref=e194]: Tooling
+        - link [ref=e195] [cursor=pointer]:
+          - /url: /guide/scaling-up/routing.html
+          - paragraph [ref=e196]: Routing
+        - link [ref=e197] [cursor=pointer]:
+          - /url: /guide/scaling-up/state-management.html
+          - paragraph [ref=e198]: State Management
+        - link [ref=e199] [cursor=pointer]:
+          - /url: /guide/scaling-up/testing.html
+          - paragraph [ref=e200]: Testing
+        - link [ref=e201] [cursor=pointer]:
+          - /url: /guide/scaling-up/ssr.html
+          - paragraph [ref=e202]: Server-Side Rendering (SSR)
+      - generic [ref=e204]:
+        - heading "Best Practices" [level=2] [ref=e206]
+        - link [ref=e207] [cursor=pointer]:
+          - /url: /guide/best-practices/production-deployment.html
+          - paragraph [ref=e208]: Production Deployment
+        - link [ref=e209] [cursor=pointer]:
+          - /url: /guide/best-practices/performance.html
+          - paragraph [ref=e210]: Performance
+        - link [ref=e211] [cursor=pointer]:
+          - /url: /guide/best-practices/accessibility.html
+          - paragraph [ref=e212]: Accessibility
+        - link [ref=e213] [cursor=pointer]:
+          - /url: /guide/best-practices/security.html
+          - paragraph [ref=e214]: Security
+      - generic [ref=e216]:
+        - heading "TypeScript" [level=2] [ref=e218]
+        - link [ref=e219] [cursor=pointer]:
+          - /url: /guide/typescript/overview.html
+          - paragraph [ref=e220]: Overview
+        - link [ref=e221] [cursor=pointer]:
+          - /url: /guide/typescript/composition-api.html
+          - paragraph [ref=e222]: TS with Composition API
+        - link [ref=e223] [cursor=pointer]:
+          - /url: /guide/typescript/options-api.html
+          - paragraph [ref=e224]: TS with Options API
+      - generic [ref=e226]:
+        - heading "Extra Topics" [level=2] [ref=e228]
+        - link [ref=e229] [cursor=pointer]:
+          - /url: /guide/extras/ways-of-using-vue.html
+          - paragraph [ref=e230]: Ways of Using Vue
+        - link [ref=e231] [cursor=pointer]:
+          - /url: /guide/extras/composition-api-faq.html
+          - paragraph [ref=e232]: Composition API FAQ
+        - link [ref=e233] [cursor=pointer]:
+          - /url: /guide/extras/reactivity-in-depth.html
+          - paragraph [ref=e234]: Reactivity in Depth
+        - link [ref=e235] [cursor=pointer]:
+          - /url: /guide/extras/rendering-mechanism.html
+          - paragraph [ref=e236]: Rendering Mechanism
+        - link [ref=e237] [cursor=pointer]:
+          - /url: /guide/extras/render-function.html
+          - paragraph [ref=e238]: Render Functions & JSX
+        - link [ref=e239] [cursor=pointer]:
+          - /url: /guide/extras/web-components.html
+          - paragraph [ref=e240]: Vue and Web Components
+        - link [ref=e241] [cursor=pointer]:
+          - /url: /guide/extras/animation.html
+          - paragraph [ref=e242]: Animation Techniques
+      - link "Get Security Updates for Vue 2" [ref=e244] [cursor=pointer]:
+        - /url: https://www.herodevs.com/support/nes-vue?utm_source=vuejs_org&utm_medium=sidebar_link&utm_campaign=vue2eol
+  - generic [ref=e249]:
+    - generic [ref=e251]:
+      - generic [ref=e252]:
+        - generic [ref=e254]: On this page
+        - navigation "Table of Contents for current page" [ref=e255]:
+          - list [ref=e257]:
+            - listitem [ref=e258]:
+              - link "What is Vue?" [ref=e259] [cursor=pointer]:
+                - /url: "#what-is-vue"
+            - listitem [ref=e260]:
+              - link "The Progressive Framework" [ref=e261] [cursor=pointer]:
+                - /url: "#the-progressive-framework"
+            - listitem [ref=e262]:
+              - link "Single-File Components" [ref=e263] [cursor=pointer]:
+                - /url: "#single-file-components"
+            - listitem [ref=e264]:
+              - link "API Styles" [ref=e265] [cursor=pointer]:
+                - /url: "#api-styles"
+            - listitem [ref=e266]:
+              - link "Still Got Questions?" [ref=e267] [cursor=pointer]:
+                - /url: "#still-got-questions"
+            - listitem [ref=e268]:
+              - link "Pick Your Learning Path" [ref=e269] [cursor=pointer]:
+                - /url: "#pick-your-learning-path"
+      - generic [ref=e270]:
+        - link "Sponsors" [ref=e271] [cursor=pointer]:
+          - /url: /sponsor/
+        - link "Inquire about Special Sponsorship" [ref=e273] [cursor=pointer]:
+          - /url: /sponsor/#tier-benefits
+        - generic [ref=e274]:
+          - link [ref=e275] [cursor=pointer]:
+            - /url: https://www.vuemastery.com/
+            - img "VueMastery" [ref=e277]
+          - link [ref=e278] [cursor=pointer]:
+            - /url: https://vehikl.com/
+            - img "Vehikl" [ref=e280]
+          - link [ref=e281] [cursor=pointer]:
+            - /url: https://vuejs.amsterdam/
+            - img "Vue.js Amsterdam" [ref=e283]
+          - link [ref=e284] [cursor=pointer]:
+            - /url: https://www.storyblok.com
+            - img "Storyblok" [ref=e286]
+          - link [ref=e287] [cursor=pointer]:
+            - /url: https://opencollective.com/2021-frameworks-fund
+            - img "Chrome Frameworks Fund" [ref=e289]
+          - link [ref=e290] [cursor=pointer]:
+            - /url: https://certificates.dev/javascript/?ref=vuejs-sponsor&friend=VUEJS
+            - img "JavaScript Certification" [ref=e291]
+          - link [ref=e292] [cursor=pointer]:
+            - /url: https://www.coderabbit.ai?utm_source=github&utm_medium=sponsors&utm_campaign=evan_you_2025
+            - img "CodeRabbit" [ref=e294]
+          - link [ref=e295] [cursor=pointer]:
+            - /url: https://imagekit.io/?utm_source=vuejs&utm_medium=referral&utm_campaign=oss-sponsorship&utm_content=homepage
+            - img "ImageKit.io" [ref=e296]
+          - link [ref=e297] [cursor=pointer]:
+            - /url: https://www.greptile.com/?utm_source=vuejs&utm_medium=sponsorship&utm_campaign=vue_sponsor_page
+            - img "Greptile" [ref=e299]
+          - link [ref=e300] [cursor=pointer]:
+            - /url: https://serpapi.com/?utm_source=vuejs
+            - img "SerpApi" [ref=e302]
+          - link "Become a Sponsor" [ref=e303] [cursor=pointer]:
+            - /url: /sponsor/
+      - generic [ref=e306]:
+        - generic [ref=e307]:
+          - link [ref=e308] [cursor=pointer]:
+            - /url: https://srv.carbonads.net/ads/click/x/GTND4277CYAI627MCKB4YKQUF6SDV23WCVBDEZ3JCAAIK2JLC6AITK3KC6SD4537CEADPK7EF6BDT5QUCAADT23IHEYI55QNFTADL2JECTNCYBZ52K
+            - img "ads via Carbon" [ref=e309]
+          - link "Start building with $300 in credit. No charges until you activate a pay-as-you-go account." [ref=e310] [cursor=pointer]:
+            - /url: https://srv.carbonads.net/ads/click/x/GTND4277CYAI627MCKB4YKQUF6SDV23WCVBDEZ3JCAAIK2JLC6AITK3KC6SD4537CEADPK7EF6BDT5QUCAADT23IHEYI55QNFTADL2JECTNCYBZ52K
+        - link "ads via Carbon" [ref=e311] [cursor=pointer]:
+          - /url: http://carbonads.net/?utm_source=vuejsorg&utm_medium=ad_via_link&utm_campaign=in_unit&utm_term=carbon
+    - main [ref=e313]:
+      - generic [ref=e315]:
+        - heading [level=1] [ref=e316]:
+          - text: Introduction
+          - link "Permalink to “Introduction”" [ref=e317] [cursor=pointer]:
+            - /url: "#introduction"
+            - text: "#"
+        - generic [ref=e318]:
+          - text: ⓘ
+          - paragraph [ref=e319]: You are reading the documentation for Vue 3!
+          - list [ref=e320]:
+            - listitem [ref=e321]:
+              - text: Vue 2 support has ended on
+              - strong [ref=e322]: Dec 31, 2023
+              - text: . Learn more about
+              - link "Vue 2 EOL" [ref=e323] [cursor=pointer]:
+                - /url: https://v2.vuejs.org/eol/
+              - text: .
+            - listitem [ref=e324]:
+              - text: Upgrading from Vue 2? Check out the
+              - link "Migration Guide" [ref=e325] [cursor=pointer]:
+                - /url: https://v3-migration.vuejs.org/
+              - text: .
+        - link [ref=e327] [cursor=pointer]:
+          - /url: https://www.vuemastery.com/courses/
+          - img "Vue Mastery banner" [ref=e329]
+          - paragraph [ref=e330]: Learn Vue with video tutorials on VueMastery.com
+          - img "Vue Mastery Logo" [ref=e332]
+        - heading [level=2] [ref=e333]:
+          - text: What is Vue?
+          - link "Permalink to “What is Vue?”" [ref=e334] [cursor=pointer]:
+            - /url: "#what-is-vue"
+            - text: "#"
+        - paragraph [ref=e335]:
+          - text: Vue (pronounced /vjuː/, like
+          - strong [ref=e336]: view
+          - text: ) is a JavaScript framework for building user interfaces. It builds on top of standard HTML, CSS, and JavaScript and provides a declarative, component-based programming model that helps you efficiently develop user interfaces of any complexity.
+        - paragraph [ref=e337]: "Here is a minimal example:"
+        - generic [ref=e339]:
+          - button "Copy Code" [ref=e340] [cursor=pointer]
+          - generic [ref=e341]: js
+          - code [ref=e343]:
+            - generic [ref=e344]: "import { createApp, ref } from 'vue'"
+            - generic [ref=e345]: "createApp({"
+            - generic [ref=e346]: "setup() {"
+            - generic [ref=e347]: "return {"
+            - generic [ref=e348]: "count: ref(0)"
+            - generic [ref=e349]: "}"
+            - generic [ref=e350]: "}"
+            - generic [ref=e351]: "}).mount('#app')"
+        - generic [ref=e352]:
+          - button "Copy Code" [ref=e353] [cursor=pointer]
+          - generic [ref=e354]: template
+          - code [ref=e356]:
+            - generic [ref=e357]: <div id="app">
+            - generic [ref=e358]: <button @click="count++">
+            - generic [ref=e359]: "Count is: {{ count }}"
+            - generic [ref=e360]: </button>
+            - generic [ref=e361]: </div>
+        - paragraph [ref=e362]:
+          - strong [ref=e363]: Result
+        - 'button "Count is: 0" [ref=e365] [cursor=pointer]'
+        - paragraph [ref=e366]: "The above example demonstrates the two core features of Vue:"
+        - list [ref=e367]:
+          - listitem [ref=e368]:
+            - paragraph [ref=e369]:
+              - strong [ref=e370]: Declarative Rendering
+              - text: ": Vue extends standard HTML with a template syntax that allows us to declaratively describe HTML output based on JavaScript state."
+          - listitem [ref=e371]:
+            - paragraph [ref=e372]:
+              - strong [ref=e373]: Reactivity
+              - text: ": Vue automatically tracks JavaScript state changes and efficiently updates the DOM when changes happen."
+        - paragraph [ref=e374]: You may already have questions - don't worry. We will cover every little detail in the rest of the documentation. For now, please read along so you can have a high-level understanding of what Vue offers.
+        - generic [ref=e375]:
+          - text: ⓘ
+          - paragraph [ref=e376]: Prerequisites
+          - paragraph [ref=e377]:
+            - text: The rest of the documentation assumes basic familiarity with HTML, CSS, and JavaScript. If you are totally new to frontend development, it might not be the best idea to jump right into a framework as your first step - grasp the basics and then come back! You can check your knowledge level with these overviews for
+            - link "JavaScript" [ref=e378] [cursor=pointer]:
+              - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/A_re-introduction_to_JavaScript
+            - text: ","
+            - link "HTML" [ref=e379] [cursor=pointer]:
+              - /url: https://developer.mozilla.org/en-US/docs/Learn/HTML/Introduction_to_HTML
+            - text: and
+            - link "CSS" [ref=e380] [cursor=pointer]:
+              - /url: https://developer.mozilla.org/en-US/docs/Learn/CSS/First_steps
+            - text: if needed. Prior experience with other frameworks helps, but is not required.
+        - heading [level=2] [ref=e381]:
+          - text: The Progressive Framework
+          - link "Permalink to “The Progressive Framework”" [ref=e382] [cursor=pointer]:
+            - /url: "#the-progressive-framework"
+            - text: "#"
+        - paragraph [ref=e383]: "Vue is a framework and ecosystem that covers most of the common features needed in frontend development. But the web is extremely diverse - the things we build on the web may vary drastically in form and scale. With that in mind, Vue is designed to be flexible and incrementally adoptable. Depending on your use case, Vue can be used in different ways:"
+        - list [ref=e384]:
+          - listitem [ref=e385]: Enhancing static HTML without a build step
+          - listitem [ref=e386]: Embedding as Web Components on any page
+          - listitem [ref=e387]: Single-Page Application (SPA)
+          - listitem [ref=e388]: Fullstack / Server-Side Rendering (SSR)
+          - listitem [ref=e389]: Jamstack / Static Site Generation (SSG)
+          - listitem [ref=e390]: Targeting desktop, mobile, WebGL, and even the terminal
+        - paragraph [ref=e391]: If you find these concepts intimidating, don't worry! The tutorial and guide only require basic HTML and JavaScript knowledge, and you should be able to follow along without being an expert in any of these.
+        - paragraph [ref=e392]:
+          - text: If you are an experienced developer interested in how to best integrate Vue into your stack, or you are curious about what these terms mean, we discuss them in more detail in
+          - link "Ways of Using Vue" [ref=e393] [cursor=pointer]:
+            - /url: /guide/extras/ways-of-using-vue
+          - text: .
+        - paragraph [ref=e394]: "Despite the flexibility, the core knowledge about how Vue works is shared across all these use cases. Even if you are just a beginner now, the knowledge gained along the way will stay useful as you grow to tackle more ambitious goals in the future. If you are a veteran, you can pick the optimal way to leverage Vue based on the problems you are trying to solve, while retaining the same productivity. This is why we call Vue \"The Progressive Framework\": it's a framework that can grow with you and adapt to your needs."
+        - heading [level=2] [ref=e395]:
+          - text: Single-File Components
+          - link "Permalink to “Single-File Components”" [ref=e396] [cursor=pointer]:
+            - /url: "#single-file-components"
+            - text: "#"
+        - paragraph [ref=e397]:
+          - text: In most build-tool-enabled Vue projects, we author Vue components using an HTML-like file format called
+          - strong [ref=e398]: Single-File Component
+          - text: (also known as
+          - code [ref=e399]: "*.vue"
+          - text: files, abbreviated as
+          - strong [ref=e400]: SFC
+          - text: "). A Vue SFC, as the name suggests, encapsulates the component's logic (JavaScript), template (HTML), and styles (CSS) in a single file. Here's the previous example, written in SFC format:"
+        - generic [ref=e402]:
+          - button "Copy Code" [ref=e403] [cursor=pointer]
+          - generic [ref=e404]: vue
+          - code [ref=e406]:
+            - generic [ref=e407]: <script setup>
+            - generic [ref=e408]: "import { ref } from 'vue'"
+            - generic [ref=e409]: const count = ref(0)
+            - generic [ref=e410]: </script>
+            - generic [ref=e411]: <template>
+            - generic [ref=e412]: "<button @click=\"count++\">Count is: {{ count }}</button>"
+            - generic [ref=e413]: </template>
+            - generic [ref=e414]: <style scoped>
+            - generic [ref=e415]: "button {"
+            - generic [ref=e416]: "font-weight: bold;"
+            - generic [ref=e417]: "}"
+            - generic [ref=e418]: </style>
+        - paragraph [ref=e419]:
+          - text: SFC is a defining feature of Vue and is the recommended way to author Vue components
+          - strong [ref=e420]: if
+          - text: your use case warrants a build setup. You can learn more about the
+          - link "how and why of SFC" [ref=e421] [cursor=pointer]:
+            - /url: /guide/scaling-up/sfc
+          - text: in its dedicated section - but for now, just know that Vue will handle all the build tools setup for you.
+        - heading [level=2] [ref=e422]:
+          - text: API Styles
+          - link "Permalink to “API Styles”" [ref=e423] [cursor=pointer]:
+            - /url: "#api-styles"
+            - text: "#"
+        - paragraph [ref=e424]:
+          - text: "Vue components can be authored in two different API styles:"
+          - strong [ref=e425]: Options API
+          - text: and
+          - strong [ref=e426]: Composition API
+          - text: .
+        - heading [level=3] [ref=e427]:
+          - text: Options API
+          - link "Permalink to “Options API”" [ref=e428] [cursor=pointer]:
+            - /url: "#options-api"
+            - text: "#"
+        - paragraph [ref=e429]:
+          - text: With Options API, we define a component's logic using an object of options such as
+          - code [ref=e430]: data
+          - text: ","
+          - code [ref=e431]: methods
+          - text: ", and"
+          - code [ref=e432]: mounted
+          - text: . Properties defined by options are exposed on
+          - code [ref=e433]: this
+          - text: "inside functions, which points to the component instance:"
+        - generic [ref=e434]:
+          - button "Copy Code" [ref=e435] [cursor=pointer]
+          - generic [ref=e436]: vue
+          - code [ref=e438]:
+            - generic [ref=e439]: <script>
+            - generic [ref=e440]: "export default {"
+            - generic [ref=e441]: // Properties returned from data() become reactive state
+            - generic [ref=e442]: "// and will be exposed on `this`."
+            - generic [ref=e443]: "data() {"
+            - generic [ref=e444]: "return {"
+            - generic [ref=e445]: "count: 0"
+            - generic [ref=e446]: "}"
+            - generic [ref=e447]: "},"
+            - generic [ref=e448]: // Methods are functions that mutate state and trigger updates.
+            - generic [ref=e449]: // They can be bound as event handlers in templates.
+            - generic [ref=e450]: "methods: {"
+            - generic [ref=e451]: "increment() {"
+            - generic [ref=e452]: this.count++
+            - generic [ref=e453]: "}"
+            - generic [ref=e454]: "},"
+            - generic [ref=e455]: // Lifecycle hooks are called at different stages
+            - generic [ref=e456]: // of a component's lifecycle.
+            - generic [ref=e457]: // This function will be called when the component is mounted.
+            - generic [ref=e458]: "mounted() {"
+            - generic [ref=e459]: "console.log(`The initial count is ${this.count}.`)"
+            - generic [ref=e460]: "}"
+            - generic [ref=e461]: "}"
+            - generic [ref=e462]: </script>
+            - generic [ref=e463]: <template>
+            - generic [ref=e464]: "<button @click=\"increment\">Count is: {{ count }}</button>"
+            - generic [ref=e465]: </template>
+        - paragraph [ref=e466]:
+          - link "▶ Try it in the Playground" [ref=e467] [cursor=pointer]:
+            - /url: https://play.vuejs.org/#eNptkMFqxCAQhl9lkB522ZL0HNKlpa/Qo4e1ZpLIGhUdl5bgu9es2eSyIMio833zO7NP56pbRNawNkivHJ25wV9nPUGHvYiaYOYGoK7Bo5CkbgiBBOFy2AkSh2N5APmeojePCkDaaKiBt1KnZUuv3Ky0PppMsyYAjYJgigu0oEGYDsirYUAP0WULhqVrQhptF5qHQhnpcUJD+wyQaSpUd/Xp9NysVY/yT2qE0dprIS/vsds5Mg9mNVbaDofL94jZpUgJXUKBCvAy76ZUXY53CTd5tfX2k7kgnJzOCXIF0P5EImvgQ2olr++cbRE4O3+t6JxvXj0ptXVpye1tvbFY+ge/NJZt
+        - heading [level=3] [ref=e468]:
+          - text: Composition API
+          - link "Permalink to “Composition API”" [ref=e469] [cursor=pointer]:
+            - /url: "#composition-api"
+            - text: "#"
+        - paragraph [ref=e470]:
+          - text: With Composition API, we define a component's logic using imported API functions. In SFCs, Composition API is typically used with
+          - link [ref=e471] [cursor=pointer]:
+            - /url: /api/sfc-script-setup
+            - code [ref=e472]: <script setup>
+          - text: . The
+          - code [ref=e473]: setup
+          - text: attribute is a hint that makes Vue perform compile-time transforms that allow us to use Composition API with less boilerplate. For example, imports and top-level variables / functions declared in
+          - code [ref=e474]: <script setup>
+          - text: are directly usable in the template.
+        - paragraph [ref=e475]:
+          - text: Here is the same component, with the exact same template, but using Composition API and
+          - code [ref=e476]: <script setup>
+          - text: "instead:"
+        - generic [ref=e477]:
+          - button "Copy Code" [ref=e478] [cursor=pointer]
+          - generic [ref=e479]: vue
+          - code [ref=e481]:
+            - generic [ref=e482]: <script setup>
+            - generic [ref=e483]: "import { ref, onMounted } from 'vue'"
+            - generic [ref=e484]: // reactive state
+            - generic [ref=e485]: const count = ref(0)
+            - generic [ref=e486]: // functions that mutate state and trigger updates
+            - generic [ref=e487]: "function increment() {"
+            - generic [ref=e488]: count.value++
+            - generic [ref=e489]: "}"
+            - generic [ref=e490]: // lifecycle hooks
+            - generic [ref=e491]: "onMounted(() => {"
+            - generic [ref=e492]: "console.log(`The initial count is ${count.value}.`)"
+            - generic [ref=e493]: "})"
+            - generic [ref=e494]: </script>
+            - generic [ref=e495]: <template>
+            - generic [ref=e496]: "<button @click=\"increment\">Count is: {{ count }}</button>"
+            - generic [ref=e497]: </template>
+        - paragraph [ref=e498]:
+          - link "▶ Try it in the Playground" [ref=e499] [cursor=pointer]:
+            - /url: https://play.vuejs.org/#eNpNkMFqwzAQRH9lMYU4pNg9Bye09NxbjzrEVda2iLwS0spQjP69a+yYHnRYad7MaOfiw/tqSliciybqYDxDRE7+qsiM3gWGGQJ2r+DoyyVivEOGLrgRDkIdFCmqa1G0ms2EELllVKQdRQa9AHBZ+PLtuEm7RCKVd+ChZRjTQqwctHQHDqbvMUDyd7mKip4AGNIBRyQujzArgtW/mlqb8HRSlLcEazrUv9oiDM49xGGvXgp5uT5his5iZV1f3r4HFHvDprVbaxPhZf4XkKub/CDLaep1T7IhGRhHb6WoTADNT2KWpu/aGv24qGKvrIrr5+Z7hnneQnJu6hURvKl3ryL/ARrVkuI=
+        - heading [level=3] [ref=e500]:
+          - text: Which to Choose?
+          - link "Permalink to “Which to Choose?”" [ref=e501] [cursor=pointer]:
+            - /url: "#which-to-choose"
+            - text: "#"
+        - paragraph [ref=e502]: Both API styles are fully capable of covering common use cases. They are different interfaces powered by the exact same underlying system. In fact, the Options API is implemented on top of the Composition API! The fundamental concepts and knowledge about Vue are shared across the two styles.
+        - paragraph [ref=e503]:
+          - text: The Options API is centered around the concept of a "component instance" (
+          - code [ref=e504]: this
+          - text: as seen in the example), which typically aligns better with a class-based mental model for users coming from OOP language backgrounds. It is also more beginner-friendly by abstracting away the reactivity details and enforcing code organization via option groups.
+        - paragraph [ref=e505]: The Composition API is centered around declaring reactive state variables directly in a function scope and composing state from multiple functions together to handle complexity. It is more free-form and requires an understanding of how reactivity works in Vue to be used effectively. In return, its flexibility enables more powerful patterns for organizing and reusing logic.
+        - paragraph [ref=e506]:
+          - text: You can learn more about the comparison between the two styles and the potential benefits of Composition API in the
+          - link "Composition API FAQ" [ref=e507] [cursor=pointer]:
+            - /url: /guide/extras/composition-api-faq
+          - text: .
+        - paragraph [ref=e508]: "If you are new to Vue, here's our general recommendation:"
+        - list [ref=e509]:
+          - listitem [ref=e510]:
+            - paragraph [ref=e511]: For learning purposes, go with the style that looks easier to understand to you. Again, most of the core concepts are shared between the two styles. You can always pick up the other style later.
+          - listitem [ref=e512]:
+            - paragraph [ref=e513]: "For production use:"
+            - list [ref=e514]:
+              - listitem [ref=e515]:
+                - paragraph [ref=e516]: Go with Options API if you are not using build tools, or plan to use Vue primarily in low-complexity scenarios, e.g. progressive enhancement.
+              - listitem [ref=e517]:
+                - paragraph [ref=e518]: Go with Composition API + Single-File Components if you plan to build full applications with Vue.
+        - paragraph [ref=e519]:
+          - text: You don't have to commit to only one style during the learning phase. The rest of the documentation will provide code samples in both styles where applicable, and you can toggle between them at any time using the
+          - strong [ref=e520]: API Preference switches
+          - text: at the top of the left sidebar.
+        - heading [level=2] [ref=e521]:
+          - text: Still Got Questions?
+          - link "Permalink to “Still Got Questions?”" [ref=e522] [cursor=pointer]:
+            - /url: "#still-got-questions"
+            - text: "#"
+        - paragraph [ref=e523]:
+          - text: Check out our
+          - link "FAQ" [ref=e524] [cursor=pointer]:
+            - /url: /about/faq
+          - text: .
+        - heading [level=2] [ref=e525]:
+          - text: Pick Your Learning Path
+          - link "Permalink to “Pick Your Learning Path”" [ref=e526] [cursor=pointer]:
+            - /url: "#pick-your-learning-path"
+            - text: "#"
+        - paragraph [ref=e527]: Different developers have different learning styles. Feel free to pick a learning path that suits your preference - although we do recommend going over all of the content, if possible!
+        - generic [ref=e528]:
+          - link [ref=e529] [cursor=pointer]:
+            - /url: /tutorial/
+            - paragraph [ref=e530]: Try the Tutorial
+            - paragraph [ref=e531]: For those who prefer learning things hands-on.
+          - link [ref=e532] [cursor=pointer]:
+            - /url: /guide/quick-start
+            - paragraph [ref=e533]: Read the Guide
+            - paragraph [ref=e534]: The guide walks you through every aspect of the framework in full detail.
+          - link [ref=e535] [cursor=pointer]:
+            - /url: /examples/
+            - paragraph [ref=e536]: Check out the Examples
+            - paragraph [ref=e537]: Explore examples of core features and common UI tasks.
+      - paragraph [ref=e538]:
+        - link "Edit this page on GitHub" [ref=e541] [cursor=pointer]:
+          - /url: https://github.com/vuejs/docs/edit/main/src/guide/introduction.md
+  - generic [ref=e542]: Introduction has loaded

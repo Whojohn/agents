@@ -1,0 +1,65 @@
+{
+ "slug": "off-svelte-dev--docs",
+ "url": "https://svelte.dev/docs",
+ "measure_url": "",
+ "started": "2026-12-10T08:00:37.065Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://svelte.dev/docs",
+   "log": [
+    "goto 200 457ms",
+    "load: networkidle 937ms",
+    "load: quiet 0ms"
+   ],
+   "n": 176,
+   "roots": 1,
+   "inter": 31,
+   "ms": 132
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://svelte.dev/docs",
+   "log": [
+    "goto 200 482ms",
+    "load: networkidle 1125ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 1ms",
+    "run3-forward: quiet TIMEOUT 15000ms (inflight 1)",
+    "run3-back: networkidle 1ms",
+    "run3-back: quiet TIMEOUT 15000ms (inflight 0)"
+   ],
+   "n": 176,
+   "roots": 1,
+   "inter": 31,
+   "ms": 131
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://svelte.dev/",
+    "text": "Svelte"
+   },
+   "backMethod": "click-nav-link",
+   "endUrl": "https://svelte.dev/docs",
+   "startUrl": "https://svelte.dev/docs",
+   "cap": {
+    "n": 176,
+    "roots": 1,
+    "inter": 31,
+    "ms": 106
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:01:21.743Z",
+ "result": "ok"
+}

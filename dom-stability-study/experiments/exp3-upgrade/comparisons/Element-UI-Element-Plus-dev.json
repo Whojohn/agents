@@ -1,0 +1,613 @@
+{
+ "a": {
+  "file": "/home/user/agents/dom-stability-study/experiments/exp3-upgrade/captures/element-ui-dev.json",
+  "snapshot": "settled",
+  "variant": "element-ui-dev"
+ },
+ "b": {
+  "file": "/home/user/agents/dom-stability-study/experiments/exp3-upgrade/captures/element-plus-dev.json",
+  "snapshot": "settled",
+  "variant": "element-plus-dev"
+ },
+ "regions": {
+  "topnav": {
+   "countA": 5,
+   "countB": 5,
+   "aligned": 5,
+   "alignedBy": {
+    "path": 5,
+    "tagText": 0,
+    "pathTag": 0
+   },
+   "unalignedA": 0,
+   "unalignedB": 0,
+   "unalignedExamplesA": [],
+   "unalignedExamplesB": [],
+   "elementsWithAnyAttrChange": 0,
+   "kinds": {
+    "classTokens": {
+     "changed": 0,
+     "presentA": 5,
+     "presentB": 5,
+     "examples": []
+    },
+    "id": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "dataV": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "dataOther": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "aria": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "idref": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "role": {
+     "changed": 0,
+     "presentA": 5,
+     "presentB": 5,
+     "examples": []
+    },
+    "text": {
+     "changed": 0,
+     "presentA": 5,
+     "presentB": 5,
+     "examples": []
+    },
+    "otherAttrs": {
+     "changed": 0,
+     "presentA": 4,
+     "presentB": 4,
+     "examples": []
+    },
+    "styleLen": {
+     "changed": 4,
+     "presentA": 3,
+     "presentB": 1,
+     "examples": [
+      {
+       "path": "ul:1",
+       "tag": "ul",
+       "text": "Home Products Pricing About",
+       "before": "0",
+       "after": "19"
+      },
+      {
+       "path": "ul:1>li:2",
+       "tag": "li",
+       "text": "Products",
+       "before": "33",
+       "after": "0"
+      },
+      {
+       "path": "ul:1>li:3",
+       "tag": "li",
+       "text": "Pricing",
+       "before": "33",
+       "after": "0"
+      },
+      {
+       "path": "ul:1>li:4",
+       "tag": "li",
+       "text": "About",
+       "before": "33",
+       "after": "0"
+      }
+     ]
+    }
+   },
+   "tokenStats": {
+    "tokensA": 7,
+    "tokensB": 7,
+    "removed": 0,
+    "added": 0,
+    "kept": 7,
+    "reassigned": 0,
+    "distinctA": 4,
+    "distinctB": 4,
+    "distinctCommon": 4,
+    "onlyA": [],
+    "onlyB": []
+   },
+   "structure": {
+    "lenA": 5,
+    "lenB": 5,
+    "lcs": 5,
+    "lcsRatio": 1,
+    "identical": true,
+    "maxDepthA": 1,
+    "maxDepthB": 1,
+    "tagsA": {
+     "ul": 1,
+     "li": 4
+    },
+    "tagsB": {
+     "ul": 1,
+     "li": 4
+    },
+    "rolesA": {
+     "menubar": 1,
+     "menuitem": 4
+    },
+    "rolesB": {
+     "menubar": 1,
+     "menuitem": 4
+    },
+    "idsA": 0,
+    "idsB": 0
+   }
+  },
+  "sidemenu": {
+   "countA": 11,
+   "countB": 13,
+   "aligned": 11,
+   "alignedBy": {
+    "path": 11,
+    "tagText": 0,
+    "pathTag": 0
+   },
+   "unalignedA": 0,
+   "unalignedB": 2,
+   "unalignedExamplesA": [],
+   "unalignedExamplesB": [
+    "ul:1>li:3>div:1>i:1>svg:1 <svg> \"\"",
+    "ul:1>li:3>div:1>i:1>svg:1>path:1 <path> \"\""
+   ],
+   "elementsWithAnyAttrChange": 4,
+   "kinds": {
+    "classTokens": {
+     "changed": 4,
+     "presentA": 11,
+     "presentB": 11,
+     "examples": [
+      {
+       "path": "ul:1",
+       "tag": "ul",
+       "text": "Dashboard Orders Customers Act",
+       "before": "el-menu",
+       "after": "el-menu el-menu--vertical"
+      },
+      {
+       "path": "ul:1>li:3",
+       "tag": "li",
+       "text": "Customers Active Archived",
+       "before": "el-submenu is-opened",
+       "after": "el-sub-menu is-opened"
+      },
+      {
+       "path": "ul:1>li:3>div:1",
+       "tag": "div",
+       "text": "Customers",
+       "before": "el-submenu__title",
+       "after": "el-sub-menu__title"
+      },
+      {
+       "path": "ul:1>li:3>div:1>i:1",
+       "tag": "i",
+       "text": "",
+       "before": "el-icon-arrow-down el-submenu__icon-arrow",
+       "after": "el-icon el-sub-menu__icon-arrow"
+      }
+     ]
+    },
+    "id": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "dataV": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "dataOther": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "aria": {
+     "changed": 1,
+     "presentA": 1,
+     "presentB": 1,
+     "examples": [
+      {
+       "path": "ul:1>li:3",
+       "tag": "li",
+       "text": "Customers Active Archived",
+       "before": "aria-expanded=true | aria-haspopup=true",
+       "after": "aria-expanded=true"
+      }
+     ]
+    },
+    "idref": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "role": {
+     "changed": 0,
+     "presentA": 9,
+     "presentB": 9,
+     "examples": []
+    },
+    "text": {
+     "changed": 0,
+     "presentA": 10,
+     "presentB": 10,
+     "examples": []
+    },
+    "otherAttrs": {
+     "changed": 1,
+     "presentA": 6,
+     "presentB": 7,
+     "examples": [
+      {
+       "path": "ul:1>li:3",
+       "tag": "li",
+       "text": "Customers Active Archived",
+       "before": "",
+       "after": "ariahaspopup=true"
+      }
+     ]
+    },
+    "styleLen": {
+     "changed": 10,
+     "presentA": 7,
+     "presentB": 3,
+     "examples": [
+      {
+       "path": "ul:1",
+       "tag": "ul",
+       "text": "Dashboard Orders Customers Act",
+       "before": "0",
+       "after": "19"
+      },
+      {
+       "path": "ul:1>li:1",
+       "tag": "li",
+       "text": "Dashboard",
+       "before": "19",
+       "after": "0"
+      },
+      {
+       "path": "ul:1>li:2",
+       "tag": "li",
+       "text": "Orders",
+       "before": "19",
+       "after": "0"
+      },
+      {
+       "path": "ul:1>li:3>div:1",
+       "tag": "div",
+       "text": "Customers",
+       "before": "19",
+       "after": "0"
+      },
+      {
+       "path": "ul:1>li:3>div:1>i:1",
+       "tag": "i",
+       "text": "",
+       "before": "0",
+       "after": "27"
+      },
+      {
+       "path": "ul:1>li:3>ul:1",
+       "tag": "ul",
+       "text": "Active Archived",
+       "before": "0",
+       "after": "19"
+      },
+      {
+       "path": "ul:1>li:3>ul:1>li:1",
+       "tag": "li",
+       "text": "Active",
+       "before": "19",
+       "after": "0"
+      },
+      {
+       "path": "ul:1>li:3>ul:1>li:2",
+       "tag": "li",
+       "text": "Archived",
+       "before": "19",
+       "after": "0"
+      },
+      {
+       "path": "ul:1>li:4",
+       "tag": "li",
+       "text": "Reports",
+       "before": "19",
+       "after": "0"
+      },
+      {
+       "path": "ul:1>li:5",
+       "tag": "li",
+       "text": "Settings",
+       "before": "19",
+       "after": "0"
+      }
+     ]
+    }
+   },
+   "tokenStats": {
+    "tokensA": 15,
+    "tokensB": 16,
+    "removed": 4,
+    "added": 5,
+    "kept": 11,
+    "reassigned": 0,
+    "distinctA": 9,
+    "distinctB": 10,
+    "distinctCommon": 5,
+    "onlyA": [
+     "el-submenu",
+     "el-submenu__title",
+     "el-submenu__icon-arrow",
+     "el-icon-arrow-down"
+    ],
+    "onlyB": [
+     "el-menu--vertical",
+     "el-sub-menu",
+     "el-sub-menu__title",
+     "el-icon",
+     "el-sub-menu__icon-arrow"
+    ]
+   },
+   "structure": {
+    "lenA": 11,
+    "lenB": 13,
+    "lcs": 11,
+    "lcsRatio": 0.917,
+    "identical": false,
+    "maxDepthA": 3,
+    "maxDepthB": 5,
+    "tagsA": {
+     "ul": 2,
+     "li": 7,
+     "div": 1,
+     "i": 1
+    },
+    "tagsB": {
+     "ul": 2,
+     "li": 7,
+     "div": 1,
+     "i": 1,
+     "svg": 1,
+     "path": 1
+    },
+    "rolesA": {
+     "menubar": 1,
+     "menuitem": 7,
+     "menu": 1
+    },
+    "rolesB": {
+     "menubar": 1,
+     "menuitem": 7,
+     "menu": 1
+    },
+    "idsA": 0,
+    "idsB": 0
+   }
+  },
+  "content": {
+   "countA": 6,
+   "countB": 6,
+   "aligned": 6,
+   "alignedBy": {
+    "path": 6,
+    "tagText": 0,
+    "pathTag": 0
+   },
+   "unalignedA": 0,
+   "unalignedB": 0,
+   "unalignedExamplesA": [],
+   "unalignedExamplesB": [],
+   "elementsWithAnyAttrChange": 3,
+   "kinds": {
+    "classTokens": {
+     "changed": 1,
+     "presentA": 3,
+     "presentB": 3,
+     "examples": [
+      {
+       "path": "button:2",
+       "tag": "button",
+       "text": "Cancel",
+       "before": "el-button el-button--default",
+       "after": "el-button"
+      }
+     ]
+    },
+    "id": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "dataV": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "dataOther": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "aria": {
+     "changed": 3,
+     "presentA": 0,
+     "presentB": 3,
+     "examples": [
+      {
+       "path": "button:1",
+       "tag": "button",
+       "text": "Save",
+       "before": "",
+       "after": "aria-disabled=false"
+      },
+      {
+       "path": "button:2",
+       "tag": "button",
+       "text": "Cancel",
+       "before": "",
+       "after": "aria-disabled=false"
+      },
+      {
+       "path": "button:3",
+       "tag": "button",
+       "text": "Delete",
+       "before": "",
+       "after": "aria-disabled=false"
+      }
+     ]
+    },
+    "idref": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "role": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "text": {
+     "changed": 0,
+     "presentA": 6,
+     "presentB": 6,
+     "examples": []
+    },
+    "otherAttrs": {
+     "changed": 0,
+     "presentA": 3,
+     "presentB": 3,
+     "examples": []
+    },
+    "styleLen": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    }
+   },
+   "tokenStats": {
+    "tokensA": 6,
+    "tokensB": 5,
+    "removed": 1,
+    "added": 0,
+    "kept": 5,
+    "reassigned": 0,
+    "distinctA": 4,
+    "distinctB": 3,
+    "distinctCommon": 3,
+    "onlyA": [
+     "el-button--default"
+    ],
+    "onlyB": []
+   },
+   "structure": {
+    "lenA": 6,
+    "lenB": 6,
+    "lcs": 6,
+    "lcsRatio": 1,
+    "identical": true,
+    "maxDepthA": 1,
+    "maxDepthB": 1,
+    "tagsA": {
+     "button": 3,
+     "span": 3
+    },
+    "tagsB": {
+     "button": 3,
+     "span": 3
+    },
+    "rolesA": {},
+    "rolesB": {},
+    "idsA": 0,
+    "idsB": 0
+   }
+  }
+ },
+ "total": {
+  "countA": 22,
+  "countB": 24,
+  "aligned": 22,
+  "elementsWithAnyAttrChange": 7,
+  "kinds": {
+   "classTokens": {
+    "changed": 5,
+    "presentA": 19
+   },
+   "id": {
+    "changed": 0,
+    "presentA": 0
+   },
+   "dataV": {
+    "changed": 0,
+    "presentA": 0
+   },
+   "dataOther": {
+    "changed": 0,
+    "presentA": 0
+   },
+   "aria": {
+    "changed": 4,
+    "presentA": 1
+   },
+   "idref": {
+    "changed": 0,
+    "presentA": 0
+   },
+   "role": {
+    "changed": 0,
+    "presentA": 14
+   },
+   "text": {
+    "changed": 0,
+    "presentA": 21
+   },
+   "otherAttrs": {
+    "changed": 1,
+    "presentA": 13
+   },
+   "styleLen": {
+    "changed": 14,
+    "presentA": 10
+   }
+  },
+  "tokenStats": {
+   "tokensA": 28,
+   "removed": 5,
+   "added": 5,
+   "kept": 23,
+   "reassigned": 0
+  }
+ }
+}

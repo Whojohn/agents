@@ -1,0 +1,52 @@
+{
+ "slug": "p-putonghuaweb-com",
+ "url": "https://www.putonghuaweb.com/",
+ "measure_url": "",
+ "started": "2026-12-10T08:10:36.863Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://www.putonghuaweb.com/",
+   "log": [
+    "goto 200 3685ms",
+    "load: networkidle 3816ms",
+    "load: quiet 0ms"
+   ],
+   "n": 1464,
+   "roots": 9,
+   "inter": 184,
+   "ms": 383
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://www.putonghuaweb.com/",
+   "log": [
+    "goto 200 2527ms",
+    "load: networkidle 4111ms",
+    "load: quiet 0ms"
+   ],
+   "n": 1464,
+   "roots": 9,
+   "inter": 184,
+   "ms": 379
+  },
+  "run3": {
+   "status": "click-failed",
+   "choice": {
+    "kind": "a",
+    "href": "https://www.putonghuaweb.com/translateDict",
+    "text": "普通話全文翻譯"
+   },
+   "error": "page.click: Timeout 10000ms exceeded."
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:11:09.000Z",
+ "result": "ok"
+}

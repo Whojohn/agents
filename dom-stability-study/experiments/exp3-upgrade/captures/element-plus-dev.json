@@ -1,0 +1,1006 @@
+{
+ "meta": {
+  "exp": "exp3-upgrade",
+  "variant": "element-plus-dev",
+  "url": "http://127.0.0.1:5105/",
+  "finalUrl": "http://127.0.0.1:5105/",
+  "title": "exp3 element-plus",
+  "capturedAt": "2026-12-10T07:56:49.782Z",
+  "playwright": "1.63.0",
+  "browser": "chromium 158.0.8127.88",
+  "project": "element-plus",
+  "mode": "dev",
+  "versions": {
+   "vue": "3.5.47",
+   "element-plus": "2.14.9",
+   "vite": "8.4.2",
+   "@vitejs/plugin-vue": "6.1.1"
+  },
+  "serverPid": 15156,
+  "steps": [
+   {
+    "do": "mouseAway"
+   },
+   {
+    "do": "snapshot",
+    "label": "settled",
+    "settle": 800
+   }
+  ],
+  "consoleMessages": [],
+  "durationMs": 2560
+ },
+ "head": {
+  "styleCount": 1,
+  "styleInHead": 1,
+  "dataStyled": 0,
+  "dataEmotion": [],
+  "dataViteDevId": 1,
+  "dataCssHash": 0,
+  "dataTokenHash": 0,
+  "styleAttrNames": {
+   "type": 1,
+   "data-vite-dev-id": 1
+  },
+  "linkStylesheets": [],
+  "styles": [
+   {
+    "inHead": true,
+    "attrs": {
+     "type": "text/css",
+     "data-vite-dev-id": "/home/user/agents/dom-stability-study/experiments/exp3-upgrade/element-plus/node_modules/element-plus/dist/index.css"
+    },
+    "textLen": 363657,
+    "sheetRules": 2658
+   }
+  ]
+ },
+ "snapshots": {
+  "initial": {
+   "regions": {
+    "topnav": {
+     "selector": "[data-exp-region=\"topnav\"]",
+     "exclude": null,
+     "elementCount": 5,
+     "elements": [
+      {
+       "path": "ul:1",
+       "depth": 0,
+       "tag": "ul",
+       "text": "Home Products Pricing About",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "el-menu",
+        "el-menu--horizontal"
+       ],
+       "attrs": {
+        "role": "menubar",
+        "class": "el-menu el-menu--horizontal"
+       },
+       "styleLen": 19,
+       "visible": true
+      },
+      {
+       "path": "ul:1>li:1",
+       "depth": 1,
+       "tag": "li",
+       "text": "Home",
+       "ownText": "Home",
+       "id": null,
+       "classList": [
+        "el-menu-item",
+        "is-active"
+       ],
+       "attrs": {
+        "class": "el-menu-item is-active",
+        "role": "menuitem",
+        "tabindex": "0"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "ul:1>li:2",
+       "depth": 1,
+       "tag": "li",
+       "text": "Products",
+       "ownText": "Products",
+       "id": null,
+       "classList": [
+        "el-menu-item"
+       ],
+       "attrs": {
+        "class": "el-menu-item",
+        "role": "menuitem",
+        "tabindex": "0"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "ul:1>li:3",
+       "depth": 1,
+       "tag": "li",
+       "text": "Pricing",
+       "ownText": "Pricing",
+       "id": null,
+       "classList": [
+        "el-menu-item"
+       ],
+       "attrs": {
+        "class": "el-menu-item",
+        "role": "menuitem",
+        "tabindex": "0"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "ul:1>li:4",
+       "depth": 1,
+       "tag": "li",
+       "text": "About",
+       "ownText": "About",
+       "id": null,
+       "classList": [
+        "el-menu-item"
+       ],
+       "attrs": {
+        "class": "el-menu-item",
+        "role": "menuitem",
+        "tabindex": "0"
+       },
+       "styleLen": 0,
+       "visible": true
+      }
+     ],
+     "outerHTML": "<div data-exp-region=\"topnav\"><ul role=\"menubar\" class=\"el-menu el-menu--horizontal\" style=\"--el-menu-level: 0;\"><li class=\"el-menu-item is-active\" role=\"menuitem\" tabindex=\"0\">Home</li><li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"0\">Products</li><li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"0\">Pricing</li><li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"0\">About</li></ul></div>",
+     "ariaSnapshot": "- menubar:\n  - menuitem \"Home\"\n  - menuitem \"Products\"\n  - menuitem \"Pricing\"\n  - menuitem \"About\""
+    },
+    "sidemenu": {
+     "selector": "[data-exp-region=\"sidemenu\"]",
+     "exclude": null,
+     "elementCount": 13,
+     "elements": [
+      {
+       "path": "ul:1",
+       "depth": 0,
+       "tag": "ul",
+       "text": "Dashboard Orders Customers Active Archived Reports Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "el-menu",
+        "el-menu--vertical"
+       ],
+       "attrs": {
+        "role": "menubar",
+        "class": "el-menu el-menu--vertical"
+       },
+       "styleLen": 19,
+       "visible": true
+      },
+      {
+       "path": "ul:1>li:1",
+       "depth": 1,
+       "tag": "li",
+       "text": "Dashboard",
+       "ownText": "Dashboard",
+       "id": null,
+       "classList": [
+        "el-menu-item",
+        "is-active"
+       ],
+       "attrs": {
+        "class": "el-menu-item is-active",
+        "role": "menuitem",
+        "tabindex": "-1"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "ul:1>li:2",
+       "depth": 1,
+       "tag": "li",
+       "text": "Orders",
+       "ownText": "Orders",
+       "id": null,
+       "classList": [
+        "el-menu-item"
+       ],
+       "attrs": {
+        "class": "el-menu-item",
+        "role": "menuitem",
+        "tabindex": "-1"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "ul:1>li:3",
+       "depth": 1,
+       "tag": "li",
+       "text": "Customers Active Archived",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "el-sub-menu",
+        "is-opened"
+       ],
+       "attrs": {
+        "class": "el-sub-menu is-opened",
+        "role": "menuitem",
+        "ariahaspopup": "true",
+        "aria-expanded": "true"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "ul:1>li:3>div:1",
+       "depth": 2,
+       "tag": "div",
+       "text": "Customers",
+       "ownText": "Customers",
+       "id": null,
+       "classList": [
+        "el-sub-menu__title"
+       ],
+       "attrs": {
+        "class": "el-sub-menu__title"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "ul:1>li:3>div:1>i:1",
+       "depth": 3,
+       "tag": "i",
+       "text": "",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "el-icon",
+        "el-sub-menu__icon-arrow"
+       ],
+       "attrs": {
+        "class": "el-icon el-sub-menu__icon-arrow"
+       },
+       "styleLen": 27,
+       "visible": true
+      },
+      {
+       "path": "ul:1>li:3>div:1>i:1>svg:1",
+       "depth": 4,
+       "tag": "svg",
+       "text": "",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "xmlns": "http://www.w3.org/2000/svg",
+        "viewBox": "0 0 1024 1024"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "ul:1>li:3>div:1>i:1>svg:1>path:1",
+       "depth": 5,
+       "tag": "path",
+       "text": "",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "fill": "currentColor",
+        "d": "M831.872 340.864 512 652.672 192.128 340.864a30.59 30.59 0 0 0-42.752 0 29.12 29.12 0 0 0 0 41.6L489.664 714.24a32 32 0 0 0 44.672 0l340.288-331.712a29.12 29.12 0 0 0 0-41.728 30.59 30.59 0 0 0-42.752 0z"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "ul:1>li:3>ul:1",
+       "depth": 2,
+       "tag": "ul",
+       "text": "Active Archived",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "el-menu",
+        "el-menu--inline"
+       ],
+       "attrs": {
+        "role": "menu",
+        "class": "el-menu el-menu--inline"
+       },
+       "styleLen": 19,
+       "visible": true
+      },
+      {
+       "path": "ul:1>li:3>ul:1>li:1",
+       "depth": 3,
+       "tag": "li",
+       "text": "Active",
+       "ownText": "Active",
+       "id": null,
+       "classList": [
+        "el-menu-item"
+       ],
+       "attrs": {
+        "class": "el-menu-item",
+        "role": "menuitem",
+        "tabindex": "-1"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "ul:1>li:3>ul:1>li:2",
+       "depth": 3,
+       "tag": "li",
+       "text": "Archived",
+       "ownText": "Archived",
+       "id": null,
+       "classList": [
+        "el-menu-item"
+       ],
+       "attrs": {
+        "class": "el-menu-item",
+        "role": "menuitem",
+        "tabindex": "-1"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "ul:1>li:4",
+       "depth": 1,
+       "tag": "li",
+       "text": "Reports",
+       "ownText": "Reports",
+       "id": null,
+       "classList": [
+        "el-menu-item"
+       ],
+       "attrs": {
+        "class": "el-menu-item",
+        "role": "menuitem",
+        "tabindex": "-1"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "ul:1>li:5",
+       "depth": 1,
+       "tag": "li",
+       "text": "Settings",
+       "ownText": "Settings",
+       "id": null,
+       "classList": [
+        "el-menu-item"
+       ],
+       "attrs": {
+        "class": "el-menu-item",
+        "role": "menuitem",
+        "tabindex": "-1"
+       },
+       "styleLen": 0,
+       "visible": true
+      }
+     ],
+     "outerHTML": "<div data-exp-region=\"sidemenu\" style=\"width: 220px;\"><ul role=\"menubar\" class=\"el-menu el-menu--vertical\" style=\"--el-menu-level: 0;\"><li class=\"el-menu-item is-active\" role=\"menuitem\" tabindex=\"-1\">Dashboard</li><li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">Orders</li><li class=\"el-sub-menu is-opened\" role=\"menuitem\" ariahaspopup=\"true\" aria-expanded=\"true\"><div class=\"el-sub-menu__title\">Customers<i class=\"el-icon el-sub-menu__icon-arrow\" style=\"transform: rotateZ(180deg);\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1024 1024\"><path fill=\"currentColor\" d=\"M831.872 340.864 512 652.672 192.128 340.864a30.59 30.59 0 0 0-42.752 0 29.12 29.12 0 0 0 0 41.6L489.664 714.24a32 32 0 0 0 44.672 0l340.288-331.712a29.12 29.12 0 0 0 0-41.728 30.59 30.59 0 0 0-42.752 0z\"></path></svg></i></div><ul role=\"menu\" class=\"el-menu el-menu--inline\" style=\"--el-menu-level: 1;\"><li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">Active</li><li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">Archived</li></ul></li><li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">Reports</li><li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">Settings</li></ul></div>",
+     "ariaSnapshot": "- menubar:\n  - menuitem \"Dashboard\"\n  - menuitem \"Orders\"\n  - menuitem \"Customers\" [expanded]:\n    - text: Customers\n    - img\n    - menu:\n      - menuitem \"Active\"\n      - menuitem \"Archived\"\n  - menuitem \"Reports\"\n  - menuitem \"Settings\""
+    },
+    "content": {
+     "selector": "[data-exp-region=\"content\"]",
+     "exclude": null,
+     "elementCount": 6,
+     "elements": [
+      {
+       "path": "button:1",
+       "depth": 0,
+       "tag": "button",
+       "text": "Save",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "el-button",
+        "el-button--primary"
+       ],
+       "attrs": {
+        "aria-disabled": "false",
+        "type": "button",
+        "class": "el-button el-button--primary"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "button:1>span:1",
+       "depth": 1,
+       "tag": "span",
+       "text": "Save",
+       "ownText": "Save",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "class": ""
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "button:2",
+       "depth": 0,
+       "tag": "button",
+       "text": "Cancel",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "el-button"
+       ],
+       "attrs": {
+        "aria-disabled": "false",
+        "type": "button",
+        "class": "el-button"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "button:2>span:1",
+       "depth": 1,
+       "tag": "span",
+       "text": "Cancel",
+       "ownText": "Cancel",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "class": ""
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "button:3",
+       "depth": 0,
+       "tag": "button",
+       "text": "Delete",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "el-button",
+        "el-button--danger"
+       ],
+       "attrs": {
+        "aria-disabled": "false",
+        "type": "button",
+        "class": "el-button el-button--danger"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "button:3>span:1",
+       "depth": 1,
+       "tag": "span",
+       "text": "Delete",
+       "ownText": "Delete",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "class": ""
+       },
+       "styleLen": 0,
+       "visible": true
+      }
+     ],
+     "outerHTML": "<div data-exp-region=\"content\" style=\"padding: 24px;\"><button aria-disabled=\"false\" type=\"button\" class=\"el-button el-button--primary\"><!--v-if--><span class=\"\">Save</span></button><button aria-disabled=\"false\" type=\"button\" class=\"el-button\"><!--v-if--><span class=\"\">Cancel</span></button><button aria-disabled=\"false\" type=\"button\" class=\"el-button el-button--danger\"><!--v-if--><span class=\"\">Delete</span></button></div>",
+     "ariaSnapshot": "- button \"Save\"\n- button \"Cancel\"\n- button \"Delete\""
+    }
+   },
+   "head": {
+    "styleCount": 1,
+    "styleInHead": 1,
+    "dataStyled": 0,
+    "dataEmotion": [],
+    "dataViteDevId": 1,
+    "dataCssHash": 0,
+    "dataTokenHash": 0,
+    "styleAttrNames": {
+     "type": 1,
+     "data-vite-dev-id": 1
+    },
+    "linkStylesheets": [],
+    "styles": [
+     {
+      "inHead": true,
+      "attrs": {
+       "type": "text/css",
+       "data-vite-dev-id": "/home/user/agents/dom-stability-study/experiments/exp3-upgrade/element-plus/node_modules/element-plus/dist/index.css"
+      },
+      "textLen": 363657,
+      "sheetRules": 2658
+     }
+    ]
+   }
+  },
+  "settled": {
+   "regions": {
+    "topnav": {
+     "selector": "[data-exp-region=\"topnav\"]",
+     "exclude": null,
+     "elementCount": 5,
+     "elements": [
+      {
+       "path": "ul:1",
+       "depth": 0,
+       "tag": "ul",
+       "text": "Home Products Pricing About",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "el-menu",
+        "el-menu--horizontal"
+       ],
+       "attrs": {
+        "role": "menubar",
+        "class": "el-menu el-menu--horizontal"
+       },
+       "styleLen": 19,
+       "visible": true
+      },
+      {
+       "path": "ul:1>li:1",
+       "depth": 1,
+       "tag": "li",
+       "text": "Home",
+       "ownText": "Home",
+       "id": null,
+       "classList": [
+        "el-menu-item",
+        "is-active"
+       ],
+       "attrs": {
+        "class": "el-menu-item is-active",
+        "role": "menuitem",
+        "tabindex": "0"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "ul:1>li:2",
+       "depth": 1,
+       "tag": "li",
+       "text": "Products",
+       "ownText": "Products",
+       "id": null,
+       "classList": [
+        "el-menu-item"
+       ],
+       "attrs": {
+        "class": "el-menu-item",
+        "role": "menuitem",
+        "tabindex": "0"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "ul:1>li:3",
+       "depth": 1,
+       "tag": "li",
+       "text": "Pricing",
+       "ownText": "Pricing",
+       "id": null,
+       "classList": [
+        "el-menu-item"
+       ],
+       "attrs": {
+        "class": "el-menu-item",
+        "role": "menuitem",
+        "tabindex": "0"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "ul:1>li:4",
+       "depth": 1,
+       "tag": "li",
+       "text": "About",
+       "ownText": "About",
+       "id": null,
+       "classList": [
+        "el-menu-item"
+       ],
+       "attrs": {
+        "class": "el-menu-item",
+        "role": "menuitem",
+        "tabindex": "0"
+       },
+       "styleLen": 0,
+       "visible": true
+      }
+     ],
+     "outerHTML": "<div data-exp-region=\"topnav\"><ul role=\"menubar\" class=\"el-menu el-menu--horizontal\" style=\"--el-menu-level: 0;\"><li class=\"el-menu-item is-active\" role=\"menuitem\" tabindex=\"0\">Home</li><li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"0\">Products</li><li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"0\">Pricing</li><li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"0\">About</li></ul></div>",
+     "ariaSnapshot": "- menubar:\n  - menuitem \"Home\"\n  - menuitem \"Products\"\n  - menuitem \"Pricing\"\n  - menuitem \"About\""
+    },
+    "sidemenu": {
+     "selector": "[data-exp-region=\"sidemenu\"]",
+     "exclude": null,
+     "elementCount": 13,
+     "elements": [
+      {
+       "path": "ul:1",
+       "depth": 0,
+       "tag": "ul",
+       "text": "Dashboard Orders Customers Active Archived Reports Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "el-menu",
+        "el-menu--vertical"
+       ],
+       "attrs": {
+        "role": "menubar",
+        "class": "el-menu el-menu--vertical"
+       },
+       "styleLen": 19,
+       "visible": true
+      },
+      {
+       "path": "ul:1>li:1",
+       "depth": 1,
+       "tag": "li",
+       "text": "Dashboard",
+       "ownText": "Dashboard",
+       "id": null,
+       "classList": [
+        "el-menu-item",
+        "is-active"
+       ],
+       "attrs": {
+        "class": "el-menu-item is-active",
+        "role": "menuitem",
+        "tabindex": "-1"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "ul:1>li:2",
+       "depth": 1,
+       "tag": "li",
+       "text": "Orders",
+       "ownText": "Orders",
+       "id": null,
+       "classList": [
+        "el-menu-item"
+       ],
+       "attrs": {
+        "class": "el-menu-item",
+        "role": "menuitem",
+        "tabindex": "-1"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "ul:1>li:3",
+       "depth": 1,
+       "tag": "li",
+       "text": "Customers Active Archived",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "el-sub-menu",
+        "is-opened"
+       ],
+       "attrs": {
+        "class": "el-sub-menu is-opened",
+        "role": "menuitem",
+        "ariahaspopup": "true",
+        "aria-expanded": "true"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "ul:1>li:3>div:1",
+       "depth": 2,
+       "tag": "div",
+       "text": "Customers",
+       "ownText": "Customers",
+       "id": null,
+       "classList": [
+        "el-sub-menu__title"
+       ],
+       "attrs": {
+        "class": "el-sub-menu__title"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "ul:1>li:3>div:1>i:1",
+       "depth": 3,
+       "tag": "i",
+       "text": "",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "el-icon",
+        "el-sub-menu__icon-arrow"
+       ],
+       "attrs": {
+        "class": "el-icon el-sub-menu__icon-arrow"
+       },
+       "styleLen": 27,
+       "visible": true
+      },
+      {
+       "path": "ul:1>li:3>div:1>i:1>svg:1",
+       "depth": 4,
+       "tag": "svg",
+       "text": "",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "xmlns": "http://www.w3.org/2000/svg",
+        "viewBox": "0 0 1024 1024"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "ul:1>li:3>div:1>i:1>svg:1>path:1",
+       "depth": 5,
+       "tag": "path",
+       "text": "",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "fill": "currentColor",
+        "d": "M831.872 340.864 512 652.672 192.128 340.864a30.59 30.59 0 0 0-42.752 0 29.12 29.12 0 0 0 0 41.6L489.664 714.24a32 32 0 0 0 44.672 0l340.288-331.712a29.12 29.12 0 0 0 0-41.728 30.59 30.59 0 0 0-42.752 0z"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "ul:1>li:3>ul:1",
+       "depth": 2,
+       "tag": "ul",
+       "text": "Active Archived",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "el-menu",
+        "el-menu--inline"
+       ],
+       "attrs": {
+        "role": "menu",
+        "class": "el-menu el-menu--inline"
+       },
+       "styleLen": 19,
+       "visible": true
+      },
+      {
+       "path": "ul:1>li:3>ul:1>li:1",
+       "depth": 3,
+       "tag": "li",
+       "text": "Active",
+       "ownText": "Active",
+       "id": null,
+       "classList": [
+        "el-menu-item"
+       ],
+       "attrs": {
+        "class": "el-menu-item",
+        "role": "menuitem",
+        "tabindex": "-1"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "ul:1>li:3>ul:1>li:2",
+       "depth": 3,
+       "tag": "li",
+       "text": "Archived",
+       "ownText": "Archived",
+       "id": null,
+       "classList": [
+        "el-menu-item"
+       ],
+       "attrs": {
+        "class": "el-menu-item",
+        "role": "menuitem",
+        "tabindex": "-1"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "ul:1>li:4",
+       "depth": 1,
+       "tag": "li",
+       "text": "Reports",
+       "ownText": "Reports",
+       "id": null,
+       "classList": [
+        "el-menu-item"
+       ],
+       "attrs": {
+        "class": "el-menu-item",
+        "role": "menuitem",
+        "tabindex": "-1"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "ul:1>li:5",
+       "depth": 1,
+       "tag": "li",
+       "text": "Settings",
+       "ownText": "Settings",
+       "id": null,
+       "classList": [
+        "el-menu-item"
+       ],
+       "attrs": {
+        "class": "el-menu-item",
+        "role": "menuitem",
+        "tabindex": "-1"
+       },
+       "styleLen": 0,
+       "visible": true
+      }
+     ],
+     "outerHTML": "<div data-exp-region=\"sidemenu\" style=\"width: 220px;\"><ul role=\"menubar\" class=\"el-menu el-menu--vertical\" style=\"--el-menu-level: 0;\"><li class=\"el-menu-item is-active\" role=\"menuitem\" tabindex=\"-1\">Dashboard</li><li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">Orders</li><li class=\"el-sub-menu is-opened\" role=\"menuitem\" ariahaspopup=\"true\" aria-expanded=\"true\"><div class=\"el-sub-menu__title\">Customers<i class=\"el-icon el-sub-menu__icon-arrow\" style=\"transform: rotateZ(180deg);\"><svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 1024 1024\"><path fill=\"currentColor\" d=\"M831.872 340.864 512 652.672 192.128 340.864a30.59 30.59 0 0 0-42.752 0 29.12 29.12 0 0 0 0 41.6L489.664 714.24a32 32 0 0 0 44.672 0l340.288-331.712a29.12 29.12 0 0 0 0-41.728 30.59 30.59 0 0 0-42.752 0z\"></path></svg></i></div><ul role=\"menu\" class=\"el-menu el-menu--inline\" style=\"--el-menu-level: 1;\"><li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">Active</li><li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">Archived</li></ul></li><li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">Reports</li><li class=\"el-menu-item\" role=\"menuitem\" tabindex=\"-1\">Settings</li></ul></div>",
+     "ariaSnapshot": "- menubar:\n  - menuitem \"Dashboard\"\n  - menuitem \"Orders\"\n  - menuitem \"Customers\" [expanded]:\n    - text: Customers\n    - img\n    - menu:\n      - menuitem \"Active\"\n      - menuitem \"Archived\"\n  - menuitem \"Reports\"\n  - menuitem \"Settings\""
+    },
+    "content": {
+     "selector": "[data-exp-region=\"content\"]",
+     "exclude": null,
+     "elementCount": 6,
+     "elements": [
+      {
+       "path": "button:1",
+       "depth": 0,
+       "tag": "button",
+       "text": "Save",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "el-button",
+        "el-button--primary"
+       ],
+       "attrs": {
+        "aria-disabled": "false",
+        "type": "button",
+        "class": "el-button el-button--primary"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "button:1>span:1",
+       "depth": 1,
+       "tag": "span",
+       "text": "Save",
+       "ownText": "Save",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "class": ""
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "button:2",
+       "depth": 0,
+       "tag": "button",
+       "text": "Cancel",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "el-button"
+       ],
+       "attrs": {
+        "aria-disabled": "false",
+        "type": "button",
+        "class": "el-button"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "button:2>span:1",
+       "depth": 1,
+       "tag": "span",
+       "text": "Cancel",
+       "ownText": "Cancel",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "class": ""
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "button:3",
+       "depth": 0,
+       "tag": "button",
+       "text": "Delete",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "el-button",
+        "el-button--danger"
+       ],
+       "attrs": {
+        "aria-disabled": "false",
+        "type": "button",
+        "class": "el-button el-button--danger"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "button:3>span:1",
+       "depth": 1,
+       "tag": "span",
+       "text": "Delete",
+       "ownText": "Delete",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "class": ""
+       },
+       "styleLen": 0,
+       "visible": true
+      }
+     ],
+     "outerHTML": "<div data-exp-region=\"content\" style=\"padding: 24px;\"><button aria-disabled=\"false\" type=\"button\" class=\"el-button el-button--primary\"><!--v-if--><span class=\"\">Save</span></button><button aria-disabled=\"false\" type=\"button\" class=\"el-button\"><!--v-if--><span class=\"\">Cancel</span></button><button aria-disabled=\"false\" type=\"button\" class=\"el-button el-button--danger\"><!--v-if--><span class=\"\">Delete</span></button></div>",
+     "ariaSnapshot": "- button \"Save\"\n- button \"Cancel\"\n- button \"Delete\""
+    }
+   },
+   "head": {
+    "styleCount": 1,
+    "styleInHead": 1,
+    "dataStyled": 0,
+    "dataEmotion": [],
+    "dataViteDevId": 1,
+    "dataCssHash": 0,
+    "dataTokenHash": 0,
+    "styleAttrNames": {
+     "type": 1,
+     "data-vite-dev-id": 1
+    },
+    "linkStylesheets": [],
+    "styles": [
+     {
+      "inHead": true,
+      "attrs": {
+       "type": "text/css",
+       "data-vite-dev-id": "/home/user/agents/dom-stability-study/experiments/exp3-upgrade/element-plus/node_modules/element-plus/dist/index.css"
+      },
+      "textLen": 363657,
+      "sheetRules": 2658
+     }
+    ]
+   }
+  }
+ }
+}

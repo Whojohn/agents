@@ -1,0 +1,65 @@
+{
+ "slug": "p-elevenlabs-io",
+ "url": "https://elevenlabs.io/",
+ "measure_url": "",
+ "started": "2026-12-10T08:27:28.301Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://elevenlabs.io/",
+   "log": [
+    "goto 200 150ms",
+    "load: networkidle 6289ms",
+    "load: quiet 0ms"
+   ],
+   "n": 2220,
+   "roots": 2,
+   "inter": 235,
+   "ms": 1593
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://elevenlabs.io/",
+   "log": [
+    "goto 200 128ms",
+    "load: networkidle 3062ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 0ms",
+    "run3-forward: quiet 4070ms",
+    "run3-back: networkidle 0ms",
+    "run3-back: quiet 3606ms"
+   ],
+   "n": 2186,
+   "roots": 2,
+   "inter": 235,
+   "ms": 2031
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://elevenlabs.io/customer-stories",
+    "text": "Customers"
+   },
+   "backMethod": "click-nav-link",
+   "endUrl": "https://elevenlabs.io/",
+   "startUrl": "https://elevenlabs.io/",
+   "cap": {
+    "n": 2256,
+    "roots": 2,
+    "inter": 235,
+    "ms": 1401
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:28:02.790Z",
+ "result": "ok"
+}

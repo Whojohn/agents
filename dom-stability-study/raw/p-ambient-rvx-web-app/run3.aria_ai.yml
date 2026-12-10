@@ -1,0 +1,363 @@
+- generic [ref=e3]:
+  - text:  
+  - navigation [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - link [active] [ref=e8] [cursor=pointer]:
+          - /url: /
+          - img "Ambient Logo" [ref=e9]
+        - link "by Kevin (Taeyoon) Jin" [ref=e10] [cursor=pointer]:
+          - /url: https://kevintyj.com
+        - link "Playground" [ref=e11] [cursor=pointer]:
+          - /url: /playground/intro
+      - generic [ref=e12]:
+        - link [ref=e13] [cursor=pointer]:
+          - /url: /docs
+          - button "Open Documentation" [ref=e14]: Documentation
+        - link [ref=e15] [cursor=pointer]:
+          - /url: https://github.com/kevintyj/ambient
+          - button "Open Github" [ref=e16]:
+            - generic [ref=e17]: 
+        - button "Dark-mode Toggle" [ref=e19] [cursor=pointer]:
+          - generic [ref=e20]: 
+        - text: 
+  - main [ref=e21]:
+    - generic [ref=e541]:
+      - heading "Ambient Color Generation Tool" [level=1] [ref=e542]
+      - paragraph [ref=e543]: This tool is designed to generate contrast ready color pallets built specifically for UIUX design. Unlike other palette generation tools, Ambient generates the colors based on the primary color. Hues, saturation, and relative lightness adjustments are made automatically using our algorithm. These values can be adjusted by adjusting the base functions.styled.tsx file located inside the styles folder. As ambient relies on the primary color for alternative color generation, primary colors must be contrast compliant. Ambient displays both WACG and APCA definitions of text contrast, a 4.5:1(WACG) or 60Lc(APCA) is recommended for text contrast. Please remember that for the best results, contrast in colors or differences in color should not represent meaningful information in UIUX design to prevent accessability issues.
+      - heading "Color Table" [level=1] [ref=e544]
+      - heading "Color Swatch" [level=1] [ref=e545]
+      - paragraph [ref=e546]: This tool was designed with the Flex Design Colors in mind. This color set can be modified and also exported.
+      - generic [ref=e547]:
+        - link [ref=e548] [cursor=pointer]:
+          - /url: /gen
+          - button "Configure Colors" [ref=e549]
+        - link [ref=e550] [cursor=pointer]:
+          - /url: /#
+          - button "Import Color Set" [ref=e551]: Import Colorset
+        - button "Export Current Colors as Object" [ref=e552] [cursor=pointer]: Export Colorset
+        - button "Export Current Colors as Object" [ref=e553] [cursor=pointer]: Export Colorset as Array
+        - button "Export Current Colors as Object" [ref=e554] [cursor=pointer]: Export Colorset as Array (JS)
+        - button "Export Current Colors as Object" [ref=e555] [cursor=pointer]: Export Colorset as Object (JS)
+        - combobox "Change Color Pallet" [ref=e556]:
+          - option "Flex Design Colors"
+          - option "Flex Design Colors Uniform" [selected]
+    - generic [ref=e558]:
+      - generic [ref=e559]:
+        - heading "Active Color Swatch" [level=2] [ref=e560]
+        - heading "Flex Design Colors Uniform" [level=3] [ref=e561]
+        - generic [ref=e562]:
+          - generic [ref=e563]: "00"
+          - generic [ref=e564]: "01"
+          - generic [ref=e565]: "02"
+          - generic [ref=e566]: "03"
+          - generic [ref=e567]: "04"
+          - generic [ref=e568]: "05"
+          - generic [ref=e569]: "06"
+          - generic [ref=e570]: "07"
+          - generic [ref=e571]: "08"
+          - generic [ref=e572]: "09"
+        - generic [ref=e573]:
+          - generic [ref=e574]: neutral
+          - generic [ref=e575] [cursor=pointer]: "96"
+          - generic [ref=e576] [cursor=pointer]: "87"
+          - generic [ref=e577] [cursor=pointer]: "75"
+          - generic [ref=e578] [cursor=pointer]: "60"
+          - generic [ref=e579] [cursor=pointer]
+          - generic [ref=e580] [cursor=pointer]
+          - generic [ref=e581] [cursor=pointer]
+          - generic [ref=e582] [cursor=pointer]: "-69"
+          - generic [ref=e583] [cursor=pointer]: "-76"
+          - generic [ref=e584] [cursor=pointer]: "-80"
+        - generic [ref=e585]:
+          - generic [ref=e586]: ocean
+          - generic [ref=e587] [cursor=pointer]: "84"
+          - generic [ref=e588] [cursor=pointer]: "80"
+          - generic [ref=e589] [cursor=pointer]: "72"
+          - generic [ref=e590] [cursor=pointer]: "63"
+          - generic [ref=e591] [cursor=pointer]
+          - generic [ref=e592] [cursor=pointer]
+          - generic [ref=e593] [cursor=pointer]
+          - generic [ref=e594] [cursor=pointer]
+          - generic [ref=e595] [cursor=pointer]: "-75"
+          - generic [ref=e596] [cursor=pointer]: "-84"
+        - generic [ref=e597]:
+          - generic [ref=e598]: blue
+          - generic [ref=e599] [cursor=pointer]: "89"
+          - generic [ref=e600] [cursor=pointer]: "82"
+          - generic [ref=e601] [cursor=pointer]: "71"
+          - generic [ref=e602] [cursor=pointer]
+          - generic [ref=e603] [cursor=pointer]
+          - generic [ref=e604] [cursor=pointer]
+          - generic [ref=e605] [cursor=pointer]
+          - generic [ref=e606] [cursor=pointer]: "-64"
+          - generic [ref=e607] [cursor=pointer]: "-71"
+          - generic [ref=e608] [cursor=pointer]: "-75"
+        - generic [ref=e609]:
+          - generic [ref=e610]: indigo
+          - generic [ref=e611] [cursor=pointer]: "92"
+          - generic [ref=e612] [cursor=pointer]: "83"
+          - generic [ref=e613] [cursor=pointer]: "70"
+          - generic [ref=e614] [cursor=pointer]
+          - generic [ref=e615] [cursor=pointer]
+          - generic [ref=e616] [cursor=pointer]
+          - generic [ref=e617] [cursor=pointer]
+          - generic [ref=e618] [cursor=pointer]: "-65"
+          - generic [ref=e619] [cursor=pointer]: "-70"
+          - generic [ref=e620] [cursor=pointer]: "-73"
+        - generic [ref=e621]:
+          - generic [ref=e622]: violet
+          - generic [ref=e623] [cursor=pointer]: "89"
+          - generic [ref=e624] [cursor=pointer]: "81"
+          - generic [ref=e625] [cursor=pointer]: "69"
+          - generic [ref=e626] [cursor=pointer]
+          - generic [ref=e627] [cursor=pointer]
+          - generic [ref=e628] [cursor=pointer]
+          - generic [ref=e629] [cursor=pointer]
+          - generic [ref=e630] [cursor=pointer]: "-63"
+          - generic [ref=e631] [cursor=pointer]: "-70"
+          - generic [ref=e632] [cursor=pointer]: "-73"
+        - generic [ref=e633]:
+          - generic [ref=e634]: pink
+          - generic [ref=e635] [cursor=pointer]: "84"
+          - generic [ref=e636] [cursor=pointer]: "78"
+          - generic [ref=e637] [cursor=pointer]: "70"
+          - generic [ref=e638] [cursor=pointer]
+          - generic [ref=e639] [cursor=pointer]
+          - generic [ref=e640] [cursor=pointer]
+          - generic [ref=e641] [cursor=pointer]
+          - generic [ref=e642] [cursor=pointer]: "-60"
+          - generic [ref=e643] [cursor=pointer]: "-71"
+          - generic [ref=e644] [cursor=pointer]: "-78"
+        - generic [ref=e645]:
+          - generic [ref=e646]: crimson
+          - generic [ref=e647] [cursor=pointer]: "87"
+          - generic [ref=e648] [cursor=pointer]: "81"
+          - generic [ref=e649] [cursor=pointer]: "71"
+          - generic [ref=e650] [cursor=pointer]
+          - generic [ref=e651] [cursor=pointer]
+          - generic [ref=e652] [cursor=pointer]
+          - generic [ref=e653] [cursor=pointer]
+          - generic [ref=e654] [cursor=pointer]: "-62"
+          - generic [ref=e655] [cursor=pointer]: "-72"
+          - generic [ref=e656] [cursor=pointer]: "-77"
+        - generic [ref=e657]:
+          - generic [ref=e658]: wine
+          - generic [ref=e659] [cursor=pointer]: "89"
+          - generic [ref=e660] [cursor=pointer]: "82"
+          - generic [ref=e661] [cursor=pointer]: "70"
+          - generic [ref=e662] [cursor=pointer]
+          - generic [ref=e663] [cursor=pointer]
+          - generic [ref=e664] [cursor=pointer]
+          - generic [ref=e665] [cursor=pointer]
+          - generic [ref=e666] [cursor=pointer]: "-63"
+          - generic [ref=e667] [cursor=pointer]: "-71"
+          - generic [ref=e668] [cursor=pointer]: "-75"
+        - generic [ref=e669]:
+          - generic [ref=e670]: red
+          - generic [ref=e671] [cursor=pointer]: "90"
+          - generic [ref=e672] [cursor=pointer]: "82"
+          - generic [ref=e673] [cursor=pointer]: "72"
+          - generic [ref=e674] [cursor=pointer]
+          - generic [ref=e675] [cursor=pointer]
+          - generic [ref=e676] [cursor=pointer]
+          - generic [ref=e677] [cursor=pointer]
+          - generic [ref=e678] [cursor=pointer]: "-64"
+          - generic [ref=e679] [cursor=pointer]: "-73"
+          - generic [ref=e680] [cursor=pointer]: "-78"
+        - generic [ref=e681]:
+          - generic [ref=e682]: sun
+          - generic [ref=e683] [cursor=pointer]: "88"
+          - generic [ref=e684] [cursor=pointer]: "81"
+          - generic [ref=e685] [cursor=pointer]: "72"
+          - generic [ref=e686] [cursor=pointer]: "60"
+          - generic [ref=e687] [cursor=pointer]
+          - generic [ref=e688] [cursor=pointer]
+          - generic [ref=e689] [cursor=pointer]
+          - generic [ref=e690] [cursor=pointer]: "-62"
+          - generic [ref=e691] [cursor=pointer]: "-74"
+          - generic [ref=e692] [cursor=pointer]: "-81"
+        - generic [ref=e693]:
+          - generic [ref=e694]: orange
+          - generic [ref=e695] [cursor=pointer]: "83"
+          - generic [ref=e696] [cursor=pointer]: "78"
+          - generic [ref=e697] [cursor=pointer]: "70"
+          - generic [ref=e698] [cursor=pointer]: "61"
+          - generic [ref=e699] [cursor=pointer]
+          - generic [ref=e700] [cursor=pointer]
+          - generic [ref=e701] [cursor=pointer]
+          - generic [ref=e702] [cursor=pointer]
+          - generic [ref=e703] [cursor=pointer]: "-73"
+          - generic [ref=e704] [cursor=pointer]: "-84"
+        - generic [ref=e705]:
+          - generic [ref=e706]: amber
+          - generic [ref=e707] [cursor=pointer]: "80"
+          - generic [ref=e708] [cursor=pointer]: "76"
+          - generic [ref=e709] [cursor=pointer]: "71"
+          - generic [ref=e710] [cursor=pointer]: "65"
+          - generic [ref=e711] [cursor=pointer]
+          - generic [ref=e712] [cursor=pointer]
+          - generic [ref=e713] [cursor=pointer]
+          - generic [ref=e714] [cursor=pointer]
+          - generic [ref=e715] [cursor=pointer]: "-75"
+          - generic [ref=e716] [cursor=pointer]: "-90"
+        - generic [ref=e717]:
+          - generic [ref=e718]: yellow
+          - generic [ref=e719] [cursor=pointer]: "77"
+          - generic [ref=e720] [cursor=pointer]: "75"
+          - generic [ref=e721] [cursor=pointer]: "71"
+          - generic [ref=e722] [cursor=pointer]: "66"
+          - generic [ref=e723] [cursor=pointer]
+          - generic [ref=e724] [cursor=pointer]
+          - generic [ref=e725] [cursor=pointer]
+          - generic [ref=e726] [cursor=pointer]
+          - generic [ref=e727] [cursor=pointer]: "-75"
+          - generic [ref=e728] [cursor=pointer]: "-92"
+        - generic [ref=e729]:
+          - generic [ref=e730]: sapling
+          - generic [ref=e731] [cursor=pointer]: "80"
+          - generic [ref=e732] [cursor=pointer]: "76"
+          - generic [ref=e733] [cursor=pointer]: "71"
+          - generic [ref=e734] [cursor=pointer]: "65"
+          - generic [ref=e735] [cursor=pointer]
+          - generic [ref=e736] [cursor=pointer]
+          - generic [ref=e737] [cursor=pointer]
+          - generic [ref=e738] [cursor=pointer]
+          - generic [ref=e739] [cursor=pointer]: "-75"
+          - generic [ref=e740] [cursor=pointer]: "-90"
+        - generic [ref=e741]:
+          - generic [ref=e742]: green
+          - generic [ref=e743] [cursor=pointer]: "87"
+          - generic [ref=e744] [cursor=pointer]: "82"
+          - generic [ref=e745] [cursor=pointer]: "73"
+          - generic [ref=e746] [cursor=pointer]: "63"
+          - generic [ref=e747] [cursor=pointer]
+          - generic [ref=e748] [cursor=pointer]
+          - generic [ref=e749] [cursor=pointer]
+          - generic [ref=e750] [cursor=pointer]: "-62"
+          - generic [ref=e751] [cursor=pointer]: "-76"
+          - generic [ref=e752] [cursor=pointer]: "-85"
+        - generic [ref=e753]:
+          - generic [ref=e754]: aurora
+          - generic [ref=e755] [cursor=pointer]: "85"
+          - generic [ref=e756] [cursor=pointer]: "80"
+          - generic [ref=e757] [cursor=pointer]: "73"
+          - generic [ref=e758] [cursor=pointer]: "63"
+          - generic [ref=e759] [cursor=pointer]
+          - generic [ref=e760] [cursor=pointer]
+          - generic [ref=e761] [cursor=pointer]
+          - generic [ref=e762] [cursor=pointer]
+          - generic [ref=e763] [cursor=pointer]: "-76"
+          - generic [ref=e764] [cursor=pointer]: "-86"
+        - generic [ref=e765]:
+          - generic [ref=e766]: cyan
+          - generic [ref=e767] [cursor=pointer]: "82"
+          - generic [ref=e768] [cursor=pointer]: "79"
+          - generic [ref=e769] [cursor=pointer]: "73"
+          - generic [ref=e770] [cursor=pointer]: "66"
+          - generic [ref=e771] [cursor=pointer]
+          - generic [ref=e772] [cursor=pointer]
+          - generic [ref=e773] [cursor=pointer]
+          - generic [ref=e774] [cursor=pointer]
+          - generic [ref=e775] [cursor=pointer]: "-77"
+          - generic [ref=e776] [cursor=pointer]: "-90"
+      - generic [ref=e777]:
+        - generic [ref=e778]:
+          - heading "Color Name" [level=2] [ref=e779]
+          - heading "pink" [level=2] [ref=e780]
+          - generic [ref=e781]:
+            - generic [ref=e782]: "00"
+            - generic [ref=e783]: "01"
+            - generic [ref=e784]: "02"
+            - generic [ref=e785]: "03"
+            - generic [ref=e786]: "04"
+            - generic [ref=e787]: "05"
+            - generic [ref=e788]: "06"
+            - generic [ref=e789]: "07"
+            - generic [ref=e790]: "08"
+            - generic [ref=e791]: "09"
+          - generic [ref=e792]:
+            - generic [ref=e793] [cursor=pointer]
+            - generic [ref=e794] [cursor=pointer]
+            - generic [ref=e795] [cursor=pointer]
+            - generic [ref=e796] [cursor=pointer]
+            - generic [ref=e797] [cursor=pointer]
+            - generic [ref=e798] [cursor=pointer]
+            - generic [ref=e799] [cursor=pointer]
+            - generic [ref=e800] [cursor=pointer]
+            - generic [ref=e801] [cursor=pointer]
+            - generic [ref=e802] [cursor=pointer]
+        - generic [ref=e803]:
+          - heading "Lightness" [level=2] [ref=e806]
+          - heading "Chroma" [level=2] [ref=e832]
+          - heading "Hue" [level=2] [ref=e858]
+        - generic [ref=e882]:
+          - heading "Color ID" [level=2] [ref=e883]
+          - heading "07" [level=2] [ref=e884]
+          - generic [ref=e885]:
+            - generic [ref=e886]: neutral
+            - generic [ref=e887]: ocean
+            - generic [ref=e888]: blue
+            - generic [ref=e889]: indigo
+            - generic [ref=e890]: violet
+            - generic [ref=e891]: pink
+            - generic [ref=e892]: crimson
+            - generic [ref=e893]: wine
+            - generic [ref=e894]: red
+            - generic [ref=e895]: sun
+            - generic [ref=e896]: orange
+            - generic [ref=e897]: amber
+            - generic [ref=e898]: yellow
+            - generic [ref=e899]: sapling
+            - generic [ref=e900]: green
+            - generic [ref=e901]: aurora
+            - generic [ref=e902]: cyan
+          - generic [ref=e903]:
+            - generic [ref=e904] [cursor=pointer]
+            - generic [ref=e905] [cursor=pointer]
+            - generic [ref=e906] [cursor=pointer]
+            - generic [ref=e907] [cursor=pointer]
+            - generic [ref=e908] [cursor=pointer]
+            - generic [ref=e909] [cursor=pointer]
+            - generic [ref=e910] [cursor=pointer]
+            - generic [ref=e911] [cursor=pointer]
+            - generic [ref=e912] [cursor=pointer]
+            - generic [ref=e913] [cursor=pointer]
+            - generic [ref=e914] [cursor=pointer]
+            - generic [ref=e915] [cursor=pointer]
+            - generic [ref=e916] [cursor=pointer]
+            - generic [ref=e917] [cursor=pointer]
+            - generic [ref=e918] [cursor=pointer]
+            - generic [ref=e919] [cursor=pointer]
+            - generic [ref=e920] [cursor=pointer]
+        - generic [ref=e921]:
+          - heading "Lightness" [level=2] [ref=e924]
+          - heading "Chroma" [level=2] [ref=e964]
+          - heading "Hue" [level=2] [ref=e1004]
+  - contentinfo [ref=e526]:
+    - generic [ref=e527]:
+      - link [ref=e529] [cursor=pointer]:
+        - /url: /
+        - img "Ambient Logo" [ref=e530]
+      - paragraph [ref=e531]:
+        - text: Built with
+        - link "Solidjs" [ref=e532] [cursor=pointer]:
+          - /url: http://solidjs.com/
+        - text: ", with the help of"
+        - link "Chromajs" [ref=e533] [cursor=pointer]:
+          - /url: https://vis4.net/chromajs/
+        - text: ","
+        - link "Felte" [ref=e534] [cursor=pointer]:
+          - /url: https://felte.dev/
+        - text: ","
+        - link "Bootstrap Icons" [ref=e535] [cursor=pointer]:
+          - /url: https://icons.getbootstrap.com/
+        - text: ", and"
+        - link "WCAG APCA" [ref=e536] [cursor=pointer]:
+          - /url: https://github.com/Myndex/SAPC-APCA
+      - paragraph [ref=e537]:
+        - text: Check out the
+        - link " Source Code!" [ref=e538] [cursor=pointer]:
+          - /url: https://github.com/kevintyj/ambient
+          - generic [ref=e539]: 
+          - text: Source Code!

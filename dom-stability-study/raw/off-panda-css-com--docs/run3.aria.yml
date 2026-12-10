@@ -1,0 +1,181 @@
+- alert: Welcome to Panda - Panda CSS
+- link "Skip to content":
+  - /url: "#reach-skip-nav"
+- banner:
+  - link "Want to skip the docs? Check out pandamastery.com - the best way to learn Panda CSS":
+    - /url: https://www.pandamastery.com/?ref=course-banner
+    - img
+    - paragraph: Want to skip the docs? Check out pandamastery.com - the best way to learn Panda CSS
+  - link "Panda CSS home":
+    - /url: /
+    - img
+  - button "Docs version": v2
+  - link "Docs":
+    - /url: /docs
+  - link "Blog":
+    - /url: /blog
+  - link "Showcase":
+    - /url: /showcase
+  - button "Search docs..."
+  - text: Ctrl K
+  - link "Playground (opens in a new tab)":
+    - /url: https://play.panda-css.com/
+  - link "GitHub (opens in a new tab)":
+    - /url: https://github.com/chakra-ui/panda
+    - img "GitHub"
+    - text: (opens in a new tab)
+  - combobox "Change theme":
+    - img
+- navigation "Docs sections":
+  - link "Get Started":
+    - /url: /docs
+    - img
+    - text: Get Started
+  - link "Styling":
+    - /url: /docs/styling/overview
+    - img
+    - text: Styling
+  - link "Recipes":
+    - /url: /docs/recipes/overview
+    - img
+    - text: Recipes
+  - link "Theming":
+    - /url: /docs/theming/theme
+    - img
+    - text: Theming
+  - link "Design Systems":
+    - /url: /docs/design-systems/overview
+    - img
+    - text: Design Systems
+  - link "Reference":
+    - /url: /docs/reference
+    - img
+    - text: Reference
+  - button "Community":
+    - img
+    - text: Community
+    - img
+  - link "Sponsor":
+    - /url: https://opencollective.com/chakra-ui
+    - img
+    - text: Sponsor
+- main:
+  - complementary:
+    - navigation "Get Started pages":
+      - text: Overview
+      - link "Welcome to Panda":
+        - /url: /docs
+      - link "Why Panda":
+        - /url: /docs/get-started/why-panda
+      - link "Thinking in Panda":
+        - /url: /docs/get-started/thinking-in-panda
+      - link "FAQs":
+        - /url: /docs/get-started/faq
+      - link "Upgrading to v2":
+        - /url: /docs/get-started/upgrading-to-v2
+      - text: Installation
+      - link "CLI":
+        - /url: /docs/get-started/cli
+      - link "PostCSS":
+        - /url: /docs/get-started/postcss
+      - link "Framework Guides":
+        - /url: /docs/get-started/framework-guides
+      - link "Storybook":
+        - /url: /docs/get-started/storybook
+      - link "Linting":
+        - /url: /docs/get-started/linting
+      - text: Using AI
+      - link "MCP Server":
+        - /url: /docs/get-started/mcp-server
+      - link "LLMs.txt":
+        - /url: /docs/get-started/llms-txt
+      - link "Agent Skills":
+        - /url: /docs/get-started/agent-skills
+      - text: Migration
+      - link "StyleX":
+        - /url: /docs/get-started/stylex
+      - link "Tailwind CSS":
+        - /url: /docs/get-started/tailwind
+      - link "Styled Components":
+        - /url: /docs/get-started/styled-components
+      - link "Emotion":
+        - /url: /docs/get-started/emotion
+      - link "vanilla-extract":
+        - /url: /docs/get-started/vanilla-extract
+      - link "Chakra UI":
+        - /url: /docs/get-started/chakra-ui
+      - text: Frameworks
+      - link "Next.js":
+        - /url: /docs/get-started/nextjs
+      - link "Vite":
+        - /url: /docs/get-started/vite
+      - link "Bun":
+        - /url: /docs/get-started/bun
+      - link "Vue":
+        - /url: /docs/get-started/vue
+      - link "Nuxt":
+        - /url: /docs/get-started/nuxt
+      - link "Astro":
+        - /url: /docs/get-started/astro
+      - link "Svelte":
+        - /url: /docs/get-started/svelte
+      - link "React Router":
+        - /url: /docs/get-started/react-router
+      - link "Remix":
+        - /url: /docs/get-started/remix
+      - link "SolidJS":
+        - /url: /docs/get-started/solidjs
+      - link "Qwik":
+        - /url: /docs/get-started/qwik
+      - link "Preact":
+        - /url: /docs/get-started/preact
+      - link "Angular":
+        - /url: /docs/get-started/angular
+      - link "Rsbuild":
+        - /url: /docs/get-started/rsbuild
+      - link "Gatsby":
+        - /url: /docs/get-started/gatsby
+      - link "Ember":
+        - /url: /docs/get-started/ember
+      - link "Redwood":
+        - /url: /docs/get-started/redwood
+  - article:
+    - text: Docs
+    - heading "Welcome to Panda" [level=1]
+    - text: Panda is a styling engine that generates atomic CSS from the styles you write, at build time, with no runtime cost.
+    - link "Styling Write styles with css(), style props, conditions, and the styled factory, extracted at build time Write a style":
+      - /url: /docs/styling/overview
+      - img
+      - text: Styling Write styles with css(), style props, conditions, and the styled factory, extracted at build time Write a style
+      - img
+    - link "Recipes Define component styles with variants and compound variants, compiled to atomic CSS Write a recipe":
+      - /url: /docs/recipes/overview
+      - img
+      - text: Recipes Define component styles with variants and compound variants, compiled to atomic CSS Write a recipe
+      - img
+    - link "Theming Set up design tokens, semantic tokens, and multiple themes that stay type-safe end to end Define tokens":
+      - /url: /docs/theming/tokens
+      - img
+      - text: Theming Set up design tokens, semantic tokens, and multiple themes that stay type-safe end to end Define tokens
+      - img
+    - link "Design Systems Ship components, tokens, and recipes as one package every app builds on Build a system":
+      - /url: /docs/design-systems/overview
+      - img
+      - text: Design Systems Ship components, tokens, and recipes as one package every app builds on Build a system
+      - img
+    - heading "Get started" [level=2]
+    - text: Panda runs through the CLI, PostCSS, or your bundler, and generates a typed
+    - code: styled-system
+    - text: directory you import from. New to Panda?
+    - link "Install Panda Pick your framework and install path - CLI, PostCSS, or bundler plugin":
+      - /url: /docs/get-started/cli
+      - img
+      - text: Install Panda Pick your framework and install path - CLI, PostCSS, or bundler plugin
+    - link "Thinking in Panda The mental model behind tokens, recipes, and build-time styles, in about ten minutes":
+      - /url: /docs/get-started/thinking-in-panda
+      - img
+      - text: Thinking in Panda The mental model behind tokens, recipes, and build-time styles, in about ten minutes
+- contentinfo:
+  - text: Copyright © 2026
+  - link "Proudly made by the Chakra team":
+    - /url: /team

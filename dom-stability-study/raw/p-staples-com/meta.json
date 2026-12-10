@@ -1,0 +1,30 @@
+{
+ "slug": "p-staples-com",
+ "url": "https://staples.com/",
+ "measure_url": "",
+ "started": "2026-12-10T08:28:12.617Z",
+ "runs": {
+  "run1": {
+   "status": "blocked",
+   "http": 403,
+   "blocked": true,
+   "reasons": [
+    "http 403",
+    "block text: access denied"
+   ],
+   "title": "Access Denied",
+   "textLen": 191,
+   "log": [
+    "goto 403 205ms",
+    "load: networkidle 499ms",
+    "load: quiet 101ms"
+   ]
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "result": "skipped: http 403; block text: access denied"
+}

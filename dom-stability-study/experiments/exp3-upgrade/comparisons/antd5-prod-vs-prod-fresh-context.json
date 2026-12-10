@@ -1,0 +1,562 @@
+{
+ "a": {
+  "file": "/home/user/agents/dom-stability-study/experiments/exp3-upgrade/captures/antd5-prod.json",
+  "snapshot": "settled",
+  "variant": "antd5-prod"
+ },
+ "b": {
+  "file": "/home/user/agents/dom-stability-study/experiments/exp3-upgrade/captures/antd5-prod-run2.json",
+  "snapshot": "settled",
+  "variant": "antd5-prod-run2"
+ },
+ "regions": {
+  "topnav": {
+   "countA": 16,
+   "countB": 16,
+   "aligned": 16,
+   "alignedBy": {
+    "path": 16,
+    "tagText": 0,
+    "pathTag": 0
+   },
+   "unalignedA": 0,
+   "unalignedB": 0,
+   "unalignedExamplesA": [],
+   "unalignedExamplesB": [],
+   "elementsWithAnyAttrChange": 5,
+   "kinds": {
+    "classTokens": {
+     "changed": 0,
+     "presentA": 13,
+     "presentB": 13,
+     "examples": []
+    },
+    "id": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "dataV": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "dataOther": {
+     "changed": 5,
+     "presentA": 7,
+     "presentB": 7,
+     "examples": [
+      {
+       "path": "ul:1>li:1",
+       "tag": "li",
+       "text": "Home",
+       "before": "data-menu-id=rc-menu-uuid-33685-1-home",
+       "after": "data-menu-id=rc-menu-uuid-28616-1-home"
+      },
+      {
+       "path": "ul:1>li:2",
+       "tag": "li",
+       "text": "Products",
+       "before": "data-menu-id=rc-menu-uuid-33685-1-products",
+       "after": "data-menu-id=rc-menu-uuid-28616-1-products"
+      },
+      {
+       "path": "ul:1>li:3",
+       "tag": "li",
+       "text": "Pricing",
+       "before": "data-menu-id=rc-menu-uuid-33685-1-pricing",
+       "after": "data-menu-id=rc-menu-uuid-28616-1-pricing"
+      },
+      {
+       "path": "ul:1>li:4",
+       "tag": "li",
+       "text": "About",
+       "before": "data-menu-id=rc-menu-uuid-33685-1-about",
+       "after": "data-menu-id=rc-menu-uuid-28616-1-about"
+      },
+      {
+       "path": "ul:1>li:5>div:1",
+       "tag": "div",
+       "text": "",
+       "before": "data-menu-id=rc-menu-uuid-33685-1-rc-menu-more",
+       "after": "data-menu-id=rc-menu-uuid-28616-1-rc-menu-more"
+      }
+     ]
+    },
+    "aria": {
+     "changed": 1,
+     "presentA": 9,
+     "presentB": 9,
+     "examples": [
+      {
+       "path": "ul:1>li:5>div:1",
+       "tag": "div",
+       "text": "",
+       "before": "aria-controls=rc-menu-uuid-33685-1-rc-menu-more-popup | aria-disabled=true | aria-expanded=false | aria-haspopup=true",
+       "after": "aria-controls=rc-menu-uuid-28616-1-rc-menu-more-popup | aria-disabled=true | aria-expanded=false | aria-haspopup=true"
+      }
+     ]
+    },
+    "idref": {
+     "changed": 1,
+     "presentA": 5,
+     "presentB": 5,
+     "examples": [
+      {
+       "path": "ul:1>li:5>div:1",
+       "tag": "div",
+       "text": "",
+       "before": "aria-controls=rc-menu-uuid-33685-1-rc-menu-more-popup",
+       "after": "aria-controls=rc-menu-uuid-28616-1-rc-menu-more-popup"
+      }
+     ]
+    },
+    "role": {
+     "changed": 0,
+     "presentA": 8,
+     "presentB": 8,
+     "examples": []
+    },
+    "text": {
+     "changed": 0,
+     "presentA": 9,
+     "presentB": 9,
+     "examples": []
+    },
+    "otherAttrs": {
+     "changed": 0,
+     "presentA": 7,
+     "presentB": 7,
+     "examples": []
+    },
+    "styleLen": {
+     "changed": 0,
+     "presentA": 6,
+     "presentB": 6,
+     "examples": []
+    }
+   },
+   "tokenStats": {
+    "tokensA": 32,
+    "tokensB": 32,
+    "removed": 0,
+    "added": 0,
+    "kept": 32,
+    "reassigned": 0,
+    "distinctA": 19,
+    "distinctB": 19,
+    "distinctCommon": 19,
+    "onlyA": [],
+    "onlyB": []
+   },
+   "structure": {
+    "lenA": 16,
+    "lenB": 16,
+    "lcs": 16,
+    "lcsRatio": 1,
+    "identical": true,
+    "maxDepthA": 5,
+    "maxDepthB": 5,
+    "tagsA": {
+     "ul": 1,
+     "li": 5,
+     "span": 5,
+     "div": 2,
+     "svg": 1,
+     "path": 1,
+     "i": 1
+    },
+    "tagsB": {
+     "ul": 1,
+     "li": 5,
+     "span": 5,
+     "div": 2,
+     "svg": 1,
+     "path": 1,
+     "i": 1
+    },
+    "rolesA": {
+     "menu": 1,
+     "menuitem": 5,
+     "none": 1,
+     "img": 1
+    },
+    "rolesB": {
+     "menu": 1,
+     "menuitem": 5,
+     "none": 1,
+     "img": 1
+    },
+    "idsA": 0,
+    "idsB": 0
+   }
+  },
+  "sidemenu": {
+   "countA": 19,
+   "countB": 19,
+   "aligned": 19,
+   "alignedBy": {
+    "path": 19,
+    "tagText": 0,
+    "pathTag": 0
+   },
+   "unalignedA": 0,
+   "unalignedB": 0,
+   "unalignedExamplesA": [],
+   "unalignedExamplesB": [],
+   "elementsWithAnyAttrChange": 8,
+   "kinds": {
+    "classTokens": {
+     "changed": 0,
+     "presentA": 18,
+     "presentB": 18,
+     "examples": []
+    },
+    "id": {
+     "changed": 1,
+     "presentA": 1,
+     "presentB": 1,
+     "examples": [
+      {
+       "path": "ul:1>li:3>ul:1",
+       "tag": "ul",
+       "text": "Active Archived",
+       "before": "rc-menu-uuid-33685-2-customers-popup",
+       "after": "rc-menu-uuid-28616-2-customers-popup"
+      }
+     ]
+    },
+    "dataV": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "dataOther": {
+     "changed": 7,
+     "presentA": 9,
+     "presentB": 9,
+     "examples": [
+      {
+       "path": "ul:1>li:1",
+       "tag": "li",
+       "text": "Dashboard",
+       "before": "data-menu-id=rc-menu-uuid-33685-2-dashboard",
+       "after": "data-menu-id=rc-menu-uuid-28616-2-dashboard"
+      },
+      {
+       "path": "ul:1>li:2",
+       "tag": "li",
+       "text": "Orders",
+       "before": "data-menu-id=rc-menu-uuid-33685-2-orders",
+       "after": "data-menu-id=rc-menu-uuid-28616-2-orders"
+      },
+      {
+       "path": "ul:1>li:3>div:1",
+       "tag": "div",
+       "text": "Customers",
+       "before": "data-menu-id=rc-menu-uuid-33685-2-customers",
+       "after": "data-menu-id=rc-menu-uuid-28616-2-customers"
+      },
+      {
+       "path": "ul:1>li:3>ul:1>li:1",
+       "tag": "li",
+       "text": "Active",
+       "before": "data-menu-id=rc-menu-uuid-33685-2-active",
+       "after": "data-menu-id=rc-menu-uuid-28616-2-active"
+      },
+      {
+       "path": "ul:1>li:3>ul:1>li:2",
+       "tag": "li",
+       "text": "Archived",
+       "before": "data-menu-id=rc-menu-uuid-33685-2-archived",
+       "after": "data-menu-id=rc-menu-uuid-28616-2-archived"
+      },
+      {
+       "path": "ul:1>li:4",
+       "tag": "li",
+       "text": "Reports",
+       "before": "data-menu-id=rc-menu-uuid-33685-2-reports",
+       "after": "data-menu-id=rc-menu-uuid-28616-2-reports"
+      },
+      {
+       "path": "ul:1>li:5",
+       "tag": "li",
+       "text": "Settings",
+       "before": "data-menu-id=rc-menu-uuid-33685-2-settings",
+       "after": "data-menu-id=rc-menu-uuid-28616-2-settings"
+      }
+     ]
+    },
+    "aria": {
+     "changed": 1,
+     "presentA": 8,
+     "presentB": 8,
+     "examples": [
+      {
+       "path": "ul:1>li:3>div:1",
+       "tag": "div",
+       "text": "Customers",
+       "before": "aria-controls=rc-menu-uuid-33685-2-customers-popup | aria-expanded=true | aria-haspopup=true",
+       "after": "aria-controls=rc-menu-uuid-28616-2-customers-popup | aria-expanded=true | aria-haspopup=true"
+      }
+     ]
+    },
+    "idref": {
+     "changed": 1,
+     "presentA": 7,
+     "presentB": 7,
+     "examples": [
+      {
+       "path": "ul:1>li:3>div:1",
+       "tag": "div",
+       "text": "Customers",
+       "before": "aria-controls=rc-menu-uuid-33685-2-customers-popup",
+       "after": "aria-controls=rc-menu-uuid-28616-2-customers-popup"
+      }
+     ]
+    },
+    "role": {
+     "changed": 0,
+     "presentA": 10,
+     "presentB": 10,
+     "examples": []
+    },
+    "text": {
+     "changed": 0,
+     "presentA": 17,
+     "presentB": 17,
+     "examples": []
+    },
+    "otherAttrs": {
+     "changed": 0,
+     "presentA": 8,
+     "presentB": 8,
+     "examples": []
+    },
+    "styleLen": {
+     "changed": 0,
+     "presentA": 8,
+     "presentB": 8,
+     "examples": []
+    }
+   },
+   "tokenStats": {
+    "tokensA": 33,
+    "tokensB": 33,
+    "removed": 0,
+    "added": 0,
+    "kept": 33,
+    "reassigned": 0,
+    "distinctA": 15,
+    "distinctB": 15,
+    "distinctCommon": 15,
+    "onlyA": [],
+    "onlyB": []
+   },
+   "structure": {
+    "lenA": 19,
+    "lenB": 19,
+    "lcs": 19,
+    "lcsRatio": 1,
+    "identical": true,
+    "maxDepthA": 4,
+    "maxDepthB": 4,
+    "tagsA": {
+     "ul": 2,
+     "li": 7,
+     "span": 7,
+     "div": 2,
+     "i": 1
+    },
+    "tagsB": {
+     "ul": 2,
+     "li": 7,
+     "span": 7,
+     "div": 2,
+     "i": 1
+    },
+    "rolesA": {
+     "menu": 2,
+     "menuitem": 7,
+     "none": 1
+    },
+    "rolesB": {
+     "menu": 2,
+     "menuitem": 7,
+     "none": 1
+    },
+    "idsA": 1,
+    "idsB": 1
+   }
+  },
+  "content": {
+   "countA": 6,
+   "countB": 6,
+   "aligned": 6,
+   "alignedBy": {
+    "path": 6,
+    "tagText": 0,
+    "pathTag": 0
+   },
+   "unalignedA": 0,
+   "unalignedB": 0,
+   "unalignedExamplesA": [],
+   "unalignedExamplesB": [],
+   "elementsWithAnyAttrChange": 0,
+   "kinds": {
+    "classTokens": {
+     "changed": 0,
+     "presentA": 3,
+     "presentB": 3,
+     "examples": []
+    },
+    "id": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "dataV": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "dataOther": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "aria": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "idref": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "role": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "text": {
+     "changed": 0,
+     "presentA": 6,
+     "presentB": 6,
+     "examples": []
+    },
+    "otherAttrs": {
+     "changed": 0,
+     "presentA": 3,
+     "presentB": 3,
+     "examples": []
+    },
+    "styleLen": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    }
+   },
+   "tokenStats": {
+    "tokensA": 16,
+    "tokensB": 16,
+    "removed": 0,
+    "added": 0,
+    "kept": 16,
+    "reassigned": 0,
+    "distinctA": 10,
+    "distinctB": 10,
+    "distinctCommon": 10,
+    "onlyA": [],
+    "onlyB": []
+   },
+   "structure": {
+    "lenA": 6,
+    "lenB": 6,
+    "lcs": 6,
+    "lcsRatio": 1,
+    "identical": true,
+    "maxDepthA": 1,
+    "maxDepthB": 1,
+    "tagsA": {
+     "button": 3,
+     "span": 3
+    },
+    "tagsB": {
+     "button": 3,
+     "span": 3
+    },
+    "rolesA": {},
+    "rolesB": {},
+    "idsA": 0,
+    "idsB": 0
+   }
+  }
+ },
+ "total": {
+  "countA": 41,
+  "countB": 41,
+  "aligned": 41,
+  "elementsWithAnyAttrChange": 13,
+  "kinds": {
+   "classTokens": {
+    "changed": 0,
+    "presentA": 34
+   },
+   "id": {
+    "changed": 1,
+    "presentA": 1
+   },
+   "dataV": {
+    "changed": 0,
+    "presentA": 0
+   },
+   "dataOther": {
+    "changed": 12,
+    "presentA": 16
+   },
+   "aria": {
+    "changed": 2,
+    "presentA": 17
+   },
+   "idref": {
+    "changed": 2,
+    "presentA": 12
+   },
+   "role": {
+    "changed": 0,
+    "presentA": 18
+   },
+   "text": {
+    "changed": 0,
+    "presentA": 32
+   },
+   "otherAttrs": {
+    "changed": 0,
+    "presentA": 18
+   },
+   "styleLen": {
+    "changed": 0,
+    "presentA": 14
+   }
+  },
+  "tokenStats": {
+   "tokensA": 81,
+   "removed": 0,
+   "added": 0,
+   "kept": 81,
+   "reassigned": 0
+  }
+ }
+}

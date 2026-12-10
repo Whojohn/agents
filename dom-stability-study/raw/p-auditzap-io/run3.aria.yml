@@ -1,0 +1,383 @@
+- paragraph: We use cookies on our site to enhance your user experience, provide personalized content, and analyze our traffic.
+- button "Accept all"
+- button "Reject non-essential"
+- button "Preferences"
+- link "Visit the Silktide Consent Manager page":
+  - /url: https://silktide.com/consent-manager
+  - img
+- alert: "Website Audit Tool: SEO & Performance"
+- navigation "Main navigation":
+  - link "AuditZap":
+    - /url: /
+  - link "Free tools":
+    - /url: /tools
+  - link "Pricing":
+    - /url: /pricing
+  - link "Agencies":
+    - /url: /agencies
+  - link "AI Visibility":
+    - /url: /ai-visibility
+  - link "Demo":
+    - /url: /demo
+  - button "Toggle dark mode"
+  - link "Sign in":
+    - /url: /login
+  - link "Run free audit":
+    - /url: /signup
+- main:
+  - region "Find what's broken on your site. Get the exact fix.":
+    - text: AI fix instructions for WordPress, Shopify, Webflow & more
+    - heading "Find what's broken on your site. Get the exact fix." [level=1]
+    - paragraph: Audit any URL in 2 minutes. We run 40 checks across up to 100 pages on Pro (10 on Free) and write the fix for your platform, ranked by impact.
+    - form "Run a free website audit":
+      - text: Website URL to audit
+      - textbox "Website URL to audit":
+        - /placeholder: yoursite.com
+      - button "Run free audit"
+    - text: 3 free audits a month Results in 2 minutes No card needed
+    - 'img "Sample report: the six highest priority issues on a fictional site, with the AI fix for the first."':
+      - list:
+        - text: Priority Issue Category Status
+        - button "High priority 9/10 Largest Contentful Paint (LCP) Start here Performance FAIL"
+        - button "High priority 8/10 Broken internal links (4xx) 3 internal links return a 404 error. These waste crawl budget and hurt rankings. Affects 3 links. Critical FAIL"
+        - 'button "High priority 8/10 Uncompressed images >100kb 8 images over 100kb and not compressed. Combined excess weight: 4.6MB. Affects 8 images. Performance FAIL"'
+        - button "High priority 8/10 Mobile-friendliness Google PageSpeed flags tap targets on mobile that are too small or too close together. SEO WARN"
+        - button "High priority 7/10 Missing H1 2 pages have no H1 tag. H1 is a primary ranking signal - pages without one are at a structural SEO disadvantage. Affects 2 pages. Critical FAIL"
+        - button "High priority 7/10 Missing Open Graph tags 12 pages are missing og:title, og:description or og:image. These pages show poorly when shared on LinkedIn, Slack or X. Affects 12 pages. SEO FAIL"
+      - text: AI fix · impact 9/10 FAIL
+      - heading "Largest Contentful Paint (LCP)" [level=3]
+      - paragraph: How long until the main part of the page is visible.
+      - text: LCP is 5.2s (poor - should be under 2.5s). Your hero image is the LCP element and loads too slowly.
+      - paragraph:
+        - text: Your hero image (
+        - code: /images/hero-2024.jpg
+        - text: at 1.9MB) is the culprit.
+      - list:
+        - listitem: Convert to WebP - cuts file size ~70%.
+        - listitem:
+          - text: Add
+          - code: width
+          - text: and
+          - code: height
+          - text: attributes to prevent layout shift.
+        - listitem:
+          - text: Add
+          - code: fetchpriority="high"
+          - text: so the browser fetches it first.
+        - listitem: Serve from a CDN with edge caching.
+      - paragraph: "Expected LCP: ~1.8s."
+      - paragraph: This check needs a full crawl. Run a re-audit to verify it.
+      - button "Copy fix"
+    - paragraph:
+      - link "See the full sample report":
+        - /url: /demo
+  - region "Who uses AuditZap": Built for freelancers and consultants small businesses agencies auditing client sites
+  - text: How it works
+  - heading "Three steps. Two minutes. One actionable list." [level=2]
+  - paragraph: No spreadsheets to read. No jargon to translate. Just an audit, with the issues that hurt your search visibility most at the top.
+  - article:
+    - text: 1 CRAWL
+    - heading "Drop in a URL." [level=3]
+    - paragraph: We crawl up to 100 pages on Pro (10 on Free), test your home page in a simulated mobile run, and run all 40 checks across the crawl and your domain.
+  - article:
+    - text: 2 SCAN
+    - heading "40 checks. All of them." [level=3]
+    - paragraph: Critical issues, Core Web Vitals, SEO, security headers, email auth, TLS, and 9 AI Visibility checks that roll up into an AI Visibility score. We run every check on every audit, on every plan.
+  - article:
+    - text: 3 FIX
+    - heading "AI writes the fix." [level=3]
+    - paragraph: On Pro, every issue we could measure gets a plain-English fix, written for your CMS when we detect it, telling you what to change and where, ranked by impact. Free gives you the fix for your highest-impact issue.
+  - text: AI fix instructions tailored to
+  - strong: your CMS
+  - link "WordPress":
+    - /url: /for/wordpress
+  - link "Shopify":
+    - /url: /for/shopify
+  - link "WooCommerce":
+    - /url: /for/woocommerce
+  - link "Webflow":
+    - /url: /for/webflow
+  - link "Squarespace":
+    - /url: /for/squarespace
+  - text: Next.js
+  - link "Wix":
+    - /url: /for/wix
+  - text: Ghost The engine
+  - heading "Every audit runs all 40 checks." [level=2]
+  - paragraph: From broken links to Core Web Vitals to how AI answer engines like ChatGPT and Perplexity see your site. Free and Pro both scan all 40. Pro hands you the AI fix for each one, ranked by impact.
+  - paragraph:
+    - text: See how AuditZap stacks up against other
+    - link "AI answer auditing tools":
+      - /url: /best-ai-website-audit-tools
+    - text: .
+  - link "Critical":
+    - /url: /guides/audit-checklist
+  - text: "09"
+  - list:
+    - listitem: Broken internal links (4xx) Links on your site that lead to a missing page.
+    - listitem: Missing title tag The page has no title for search results and browser tabs.
+    - listitem: Duplicate title tags Several pages share one title, so Google cannot tell them apart.
+  - link "and 6 more":
+    - /url: /checks#category-critical
+  - link "Performance":
+    - /url: /guides/core-web-vitals
+  - text: "06"
+  - list:
+    - listitem: Largest Contentful Paint (LCP) How long until the main part of the page is visible.
+    - listitem: Cumulative Layout Shift (CLS) How much the page jumps around while it loads.
+    - listitem: Interaction to Next Paint (INP) How quickly the page responds to a tap or click.
+  - link "and 3 more":
+    - /url: /checks#category-performance
+  - text: SEO 06
+  - list:
+    - listitem: Missing Open Graph tags The title and picture shown when the page is shared.
+    - listitem: Sitemap.xml valid The list of pages you hand to search engines.
+    - listitem: Mobile-friendliness Whether the page works on a phone.
+  - link "and 3 more":
+    - /url: /checks#category-seo
+  - text: Quick wins 10
+  - list:
+    - listitem: Meta description length Summaries too short or too long to show in full.
+    - listitem: Title tag length Titles too short or too long for the search result.
+    - listitem: Images missing alt text Pictures with no description for screen readers and Google.
+  - link "and 7 more":
+    - /url: /checks#category-quick-wins
+  - link "AI Visibility":
+    - /url: /ai-visibility
+  - text: "09"
+  - list:
+    - listitem: llms.txt file A short plain-text summary of your site written for AI assistants.
+    - listitem: AI crawler access Whether the bots behind ChatGPT, Perplexity and Claude may read your pages.
+    - listitem: AI crawler firewall blocking A firewall or CDN turning AI bots away even when robots.txt allows them.
+  - link "and 6 more":
+    - /url: /checks#category-ai-visibility
+  - link "See all 40 checks":
+    - /url: /checks
+  - text: Customers
+  - heading "What people say after their first audit." [level=2]
+  - paragraph: Real accounts, real sites.
+  - article:
+    - img "5 out of 5 stars"
+    - paragraph: I've been using it on one of mine and client's site for past few days now. Auditzap was able to pick important details that I'd overlooked on the site which have now been implemented thanks to the feedback. Ps. the AI feedback is awesome! it even guides you on what you need to do..! Can't wait for more features to be added!
+    - paragraph: Sami Samiuddin
+    - paragraph: Lead Developer · Finn Partners
+  - text: Pricing
+  - heading "Simple pricing" [level=2]
+  - paragraph: Start free. Upgrade when the AI fixes start paying for themselves.
+  - text: Monthly
+  - switch "Toggle annual billing"
+  - text: Annual Save $99/yr
+  - article:
+    - text: Free · Forever $0 / month
+    - paragraph: Check one site, and we re-check it every week.
+    - link "Start free":
+      - /url: /signup
+    - list:
+      - listitem: 3 audits a month
+      - listitem: All 40 checks with details
+      - listitem: 1 AI fix per audit
+      - listitem: 10 pages per crawl
+      - listitem: Weekly monitoring of 1 site
+      - listitem: "Not included on Free: PDF reports"
+    - paragraph: No card needed
+  - article:
+    - text: RECOMMENDED Pro $29 / month or $249 a year
+    - paragraph: For one business that wants every issue fixed and its site watched.
+    - link "Get Pro":
+      - /url: /signup?plan=pro
+    - list:
+      - listitem: AI fix instructions for every issue
+      - listitem: All 40 checks with details
+      - listitem: Watermark-free PDF reports
+      - listitem: Weekly monitoring of up to 5 sites
+      - listitem: Slack and Zapier notifications
+      - listitem: 100 pages per crawl
+    - link "Sample PDFs":
+      - /url: /sample-report#pro
+    - paragraph: Cancel anytime · No contract
+  - article:
+    - text: Agency $79 / month
+    - paragraph: For people auditing other people's sites.
+    - link "Get Agency · $79/mo":
+      - /url: /signup?plan=agency
+    - list:
+      - listitem: Everything in Pro
+      - listitem: Embeddable audit widget
+      - listitem: White-label PDF reports (your logo and colours)
+      - listitem:
+        - link "REST API access":
+          - /url: /docs/api
+      - listitem: Weekly monitoring of up to 25 sites
+      - listitem: 250 pages per crawl
+      - listitem: Lead capture dashboard
+    - link "Sample PDFs":
+      - /url: /sample-report#agency
+    - link "More for agencies":
+      - /url: /agencies
+    - paragraph: Billed monthly · Cancel anytime
+  - paragraph: Don't want a subscription? Get one full audit report for $9.
+  - paragraph: Up to 100 pages, an AI fix for every issue and a downloadable PDF. One payment, that's it.
+  - link "Get one report · $9":
+    - /url: /signup?plan=report
+  - paragraph:
+    - link "Interactive demo →":
+      - /url: /demo
+  - text: FAQ
+  - heading "Things people ask." [level=2]
+  - group:
+    - heading "Is AuditZap really free?" [level=3]
+  - group:
+    - heading "What does AuditZap check?" [level=3]
+  - group:
+    - heading "Does AuditZap check whether AI search engines can cite my site?" [level=3]
+  - group:
+    - heading "How is this different from Google Search Console?" [level=3]
+  - group:
+    - heading "How is this different from Ahrefs Webmaster Tools?" [level=3]
+  - group:
+    - heading "How long does an audit take?" [level=3]
+  - group:
+    - heading "Do I need technical knowledge?" [level=3]
+  - region "Get started":
+    - heading "Audit your site. Get the fix list." [level=2]
+    - paragraph: AI fixes for every issue, PDF reports and weekly monitoring. From $29 a month.
+    - link "See plans and pricing":
+      - /url: /pricing
+    - text: Run a free audit
+    - form "Run a free website audit from the CTA":
+      - text: Website URL to audit
+      - textbox "Website URL to audit":
+        - /placeholder: yoursite.com
+      - button "Run free audit"
+    - text: Free account No card needed
+- contentinfo:
+  - link "AuditZap":
+    - /url: /
+  - paragraph: AI-powered website audits with fix instructions ranked by impact.
+  - heading "Product" [level=3]
+  - list:
+    - listitem:
+      - link "All checks":
+        - /url: /checks
+    - listitem:
+      - link "AI Visibility":
+        - /url: /ai-visibility
+    - listitem:
+      - link "GEO audit":
+        - /url: /geo-audit
+    - listitem:
+      - link "Pricing":
+        - /url: /pricing
+    - listitem:
+      - link "Interactive demo":
+        - /url: /demo
+    - listitem:
+      - link "Sample PDFs":
+        - /url: /sample-report
+    - listitem:
+      - link "Audit widget":
+        - /url: /embed
+    - listitem:
+      - link "API docs":
+        - /url: /docs/api
+  - heading "Free tools" [level=3]
+  - list:
+    - listitem:
+      - link "Broken link checker":
+        - /url: /tools/broken-link-checker
+    - listitem:
+      - link "404 checker":
+        - /url: /tools/404-checker
+    - listitem:
+      - link "Alt text checker":
+        - /url: /tools/alt-text-checker
+    - listitem:
+      - link "llms.txt checker":
+        - /url: /tools/llms-txt-checker
+    - listitem:
+      - link "llms.txt generator":
+        - /url: /tools/llms-txt-generator
+    - listitem:
+      - link "Core Web Vitals checker":
+        - /url: /tools/core-web-vitals-checker
+    - listitem:
+      - link "All 21 tools":
+        - /url: /tools
+  - heading "Who it is for" [level=3]
+  - list:
+    - listitem:
+      - link "WordPress audit":
+        - /url: /for/wordpress
+    - listitem:
+      - link "Shopify audit":
+        - /url: /for/shopify
+    - listitem:
+      - link "WooCommerce audit":
+        - /url: /for/woocommerce
+    - listitem:
+      - link "Squarespace audit":
+        - /url: /for/squarespace
+    - listitem:
+      - link "Wix audit":
+        - /url: /for/wix
+    - listitem:
+      - link "Webflow audit":
+        - /url: /for/webflow
+    - listitem:
+      - link "Agencies":
+        - /url: /agencies
+  - heading "Learn" [level=3]
+  - list:
+    - listitem:
+      - link "Guides":
+        - /url: /guides
+    - listitem:
+      - link "Blog":
+        - /url: /blog
+    - listitem:
+      - link "What's new":
+        - /url: /changelog
+    - listitem:
+      - link "RSS feed":
+        - /url: /feed.xml
+  - heading "Compare" [level=3]
+  - list:
+    - listitem:
+      - link "Compare tools":
+        - /url: /compare
+    - listitem:
+      - link "Best free audit tools":
+        - /url: /best-free-website-audit-tools
+    - listitem:
+      - link "Best SEO audit tools":
+        - /url: /best-seo-audit-tools
+    - listitem:
+      - link "Best AI audit tools":
+        - /url: /best-ai-website-audit-tools
+  - heading "Company" [level=3]
+  - list:
+    - listitem:
+      - link "Contact":
+        - /url: /contact
+    - listitem:
+      - link "Security":
+        - /url: /security
+    - listitem:
+      - link "Our crawler":
+        - /url: /bot
+    - listitem:
+      - link "Privacy":
+        - /url: /privacy
+    - listitem:
+      - link "Terms":
+        - /url: /terms
+    - listitem:
+      - link "Cookies":
+        - /url: /cookies
+    - listitem:
+      - link "Refunds":
+        - /url: /refund
+  - text: © 2026 AuditZap
+  - link "Sign in":
+    - /url: /login
+  - button "Consent preferences"

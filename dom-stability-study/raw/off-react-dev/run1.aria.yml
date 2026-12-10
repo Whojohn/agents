@@ -1,0 +1,415 @@
+- navigation:
+  - link "React":
+    - /url: /
+    - img
+    - text: React
+  - link "v19.3":
+    - /url: /versions
+  - button "Search Ctrl K":
+    - img
+    - text: Search Ctrl K
+  - link "Learn":
+    - /url: /learn
+  - link "Reference":
+    - /url: /reference/react
+  - link "Community":
+    - /url: /community
+  - link "Blog":
+    - /url: /blog
+  - button "Use Dark Mode":
+    - img
+  - link "Translations":
+    - /url: /community/translations
+    - img
+  - link "Open on GitHub":
+    - /url: https://github.com/react/react/releases
+    - img
+- main:
+  - article:
+    - img
+    - heading "React" [level=1]
+    - paragraph: The library for web and native user interfaces
+    - link "Learn React":
+      - /url: /learn
+    - link "API Reference":
+      - /url: /reference/react
+    - heading "Create user interfaces from components" [level=2]
+    - paragraph:
+      - text: React lets you build user interfaces out of individual pieces called components. Create your own React components like
+      - code: Thumbnail
+      - text: ","
+      - code: LikeButton
+      - text: ", and"
+      - code: Video
+      - text: . Then combine them into entire screens, pages, and apps.
+    - heading "Video.js" [level=3]
+    - code: "function Video({ video }) { return ( <div> <Thumbnail video={video} /> <a href={video.url}> <h3>{video.title}</h3> <p>{video.description}</p> </a> <LikeButton video={video} /> </div> ); }"
+    - heading "My video" [level=3]
+    - paragraph: Video description
+    - button "Save":
+      - img
+      - img
+    - paragraph: Whether you work on your own or with thousands of other developers, using React feels the same. It is designed to let you seamlessly combine components written by independent people, teams, and organizations.
+    - heading "Write components with code and markup" [level=2]
+    - paragraph:
+      - text: React components are JavaScript functions. Want to show some content conditionally? Use an
+      - code: if
+      - text: statement. Displaying a list? Try array
+      - code: map()
+      - text: . Learning React is learning programming.
+    - heading "VideoList.js" [level=3]
+    - code: "function VideoList({ videos, emptyHeading }) { const count = videos.length; let heading = emptyHeading; if (count > 0) { const noun = count > 1 ? 'Videos' : 'Video'; heading = count + ' ' + noun; } return ( <section> <h2>{heading}</h2> {videos.map(video => <Video key={video.id} video={video} /> )} </section> ); }"
+    - heading "3 Videos" [level=2]
+    - heading "First video" [level=3]
+    - paragraph: Video description
+    - button "Save":
+      - img
+      - img
+    - heading "Second video" [level=3]
+    - paragraph: Video description
+    - button "Save":
+      - img
+      - img
+    - heading "Third video" [level=3]
+    - paragraph: Video description
+    - button "Save":
+      - img
+      - img
+    - paragraph: This markup syntax is called JSX. It is a JavaScript syntax extension popularized by React. Putting JSX markup close to related rendering logic makes React components easy to create, maintain, and delete.
+    - heading "Add interactivity wherever you need it" [level=2]
+    - paragraph: React components receive data and return what should appear on the screen. You can pass them new data in response to an interaction, like when the user types into an input. React will then update the screen to match the new data.
+    - heading "SearchableVideoList.js" [level=3]
+    - code: "import { useState } from 'react'; function SearchableVideoList({ videos }) { const [searchText, setSearchText] = useState(''); const foundVideos = filterVideos(videos, searchText); return ( <> <SearchInput value={searchText} onChange={newText => setSearchText(newText)} /> <VideoList videos={foundVideos} emptyHeading={`No matches for “${searchText}”`} /> </> ); }"
+    - img
+    - text: example.com/ videos.html
+    - heading "React Videos" [level=1]
+    - paragraph: A brief history of React
+    - text: Search
+    - img
+    - textbox "Search"
+    - heading "5 Videos" [level=2]
+    - 'link "React: The Documentary The origin story of React"':
+      - /url: https://www.youtube.com/watch?v=8pDqJVdNa44
+      - 'heading "React: The Documentary" [level=3]'
+      - paragraph: The origin story of React
+    - button "Save":
+      - img
+      - img
+    - link "Rethinking Best Practices Pete Hunt (2013)":
+      - /url: https://www.youtube.com/watch?v=x7cQ3mrcKaY
+      - heading "Rethinking Best Practices" [level=3]
+      - paragraph: Pete Hunt (2013)
+    - button "Save":
+      - img
+      - img
+    - link "Introducing React Native Tom Occhino (2015)":
+      - /url: https://www.youtube.com/watch?v=KVZ-P-ZI6W4
+      - heading "Introducing React Native" [level=3]
+      - paragraph: Tom Occhino (2015)
+    - button "Save":
+      - img
+      - img
+    - link "Introducing React Hooks Sophie Alpert and Dan Abramov (2018)":
+      - /url: https://www.youtube.com/watch?v=V-QO-KO90iQ
+      - heading "Introducing React Hooks" [level=3]
+      - paragraph: Sophie Alpert and Dan Abramov (2018)
+    - button "Save":
+      - img
+      - img
+    - link "Introducing Server Components Dan Abramov and Lauren Tan (2020)":
+      - /url: https://www.youtube.com/watch?v=TQQPAU21ZUw
+      - heading "Introducing Server Components" [level=3]
+      - paragraph: Dan Abramov and Lauren Tan (2020)
+    - button "Save":
+      - img
+      - img
+    - paragraph: You don’t have to build your whole page in React. Add React to your existing HTML page, and render interactive React components anywhere on it.
+    - link "Add React to your page":
+      - /url: /learn/add-react-to-an-existing-project
+    - heading "Go full-stack with a framework" [level=2]
+    - paragraph:
+      - text: React is a library. It lets you put components together, but it doesn’t prescribe how to do routing and data fetching. To build an entire app with React, we recommend a full-stack React framework like
+      - link "Next.js":
+        - /url: https://nextjs.org
+      - text: or
+      - link "React Router":
+        - /url: https://reactrouter.com
+      - text: .
+    - heading "confs/[slug].js" [level=3]
+    - code: "import { db } from './database.js'; import { Suspense } from 'react'; async function ConferencePage({ slug }) { const conf = await db.Confs.find({ slug }); return ( <ConferenceLayout conf={conf}> <Suspense fallback={<TalksLoading />}> <Talks confId={conf.id} /> </Suspense> </ConferenceLayout> ); } async function Talks({ confId }) { const talks = await db.Talks.findAll({ confId }); const videos = talks.map(talk => talk.video); return <SearchableVideoList videos={videos} />; }"
+    - img
+    - text: example.com/ confs/react-conf-2021
+    - button "Reload":
+      - img
+    - combobox "Event":
+      - option "React Conf 2021" [selected]
+      - option "React Conf 2019"
+    - text: Search
+    - img
+    - textbox "Search"
+    - heading "19 Videos" [level=2]
+    - link "React 18 Keynote The React Team":
+      - /url: https://www.youtube.com/watch?v=FZ0cG47msEk&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=1
+      - heading "React 18 Keynote" [level=3]
+      - paragraph: The React Team
+    - button "Save":
+      - img
+      - img
+    - link "React 18 for App Developers Shruti Kapoor":
+      - /url: https://www.youtube.com/watch?v=ytudH8je5ko&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=2
+      - heading "React 18 for App Developers" [level=3]
+      - paragraph: Shruti Kapoor
+    - button "Save":
+      - img
+      - img
+    - link "Streaming Server Rendering with Suspense Shaundai Person":
+      - /url: https://www.youtube.com/watch?v=pj5N-Khihgc&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=3
+      - heading "Streaming Server Rendering with Suspense" [level=3]
+      - paragraph: Shaundai Person
+    - button "Save":
+      - img
+      - img
+    - link "The First React Working Group Aakansha Doshi":
+      - /url: https://www.youtube.com/watch?v=qn7gRClrC9U&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=4
+      - heading "The First React Working Group" [level=3]
+      - paragraph: Aakansha Doshi
+    - button "Save":
+      - img
+      - img
+    - link "React Developer Tooling Brian Vaughn":
+      - /url: https://www.youtube.com/watch?v=oxDfrke8rZg&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=5
+      - heading "React Developer Tooling" [level=3]
+      - paragraph: Brian Vaughn
+    - button "Save":
+      - img
+      - img
+    - link "React without memo Xuan Huang (黄玄)":
+      - /url: https://www.youtube.com/watch?v=lGEMwh32soc&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=6
+      - heading "React without memo" [level=3]
+      - paragraph: Xuan Huang (黄玄)
+    - button "Save":
+      - img
+      - img
+    - link "React Docs Keynote Rachel Nabors":
+      - /url: https://www.youtube.com/watch?v=mneDaMYOKP8&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=7
+      - heading "React Docs Keynote" [level=3]
+      - paragraph: Rachel Nabors
+    - button "Save":
+      - img
+      - img
+    - link "Things I Learnt from the New React Docs Debbie O'Brien":
+      - /url: https://www.youtube.com/watch?v=-7odLW_hG7s&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=8
+      - heading "Things I Learnt from the New React Docs" [level=3]
+      - paragraph: Debbie O'Brien
+    - button "Save":
+      - img
+      - img
+    - link "Learning in the Browser Sarah Rainsberger":
+      - /url: https://www.youtube.com/watch?v=5X-WEQflCL0&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=9
+      - heading "Learning in the Browser" [level=3]
+      - paragraph: Sarah Rainsberger
+    - button "Save":
+      - img
+      - img
+    - link "The ROI of Designing with React Linton Ye":
+      - /url: https://www.youtube.com/watch?v=7cPWmID5XAk&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=10
+      - heading "The ROI of Designing with React" [level=3]
+      - paragraph: Linton Ye
+    - button "Save":
+      - img
+      - img
+    - link "Interactive Playgrounds with React Delba de Oliveira":
+      - /url: https://www.youtube.com/watch?v=zL8cz2W0z34&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=11
+      - heading "Interactive Playgrounds with React" [level=3]
+      - paragraph: Delba de Oliveira
+    - button "Save":
+      - img
+      - img
+    - link "Re-introducing Relay Robert Balicki":
+      - /url: https://www.youtube.com/watch?v=lhVGdErZuN4&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=12
+      - heading "Re-introducing Relay" [level=3]
+      - paragraph: Robert Balicki
+    - button "Save":
+      - img
+      - img
+    - link "React Native Desktop Eric Rozell and Steven Moyes":
+      - /url: https://www.youtube.com/watch?v=9L4FFrvwJwY&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=13
+      - heading "React Native Desktop" [level=3]
+      - paragraph: Eric Rozell and Steven Moyes
+    - button "Save":
+      - img
+      - img
+    - link "On-device Machine Learning for React Native Roman Rädle":
+      - /url: https://www.youtube.com/watch?v=NLj73vrc2I8&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=14
+      - heading "On-device Machine Learning for React Native" [level=3]
+      - paragraph: Roman Rädle
+    - button "Save":
+      - img
+      - img
+    - link "React 18 for External Store Libraries Daishi Kato":
+      - /url: https://www.youtube.com/watch?v=oPfSC5bQPR8&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=15
+      - heading "React 18 for External Store Libraries" [level=3]
+      - paragraph: Daishi Kato
+    - button "Save":
+      - img
+      - img
+    - link "Building Accessible Components with React 18 Diego Haz":
+      - /url: https://www.youtube.com/watch?v=dcm8fjBfro8&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=16
+      - heading "Building Accessible Components with React 18" [level=3]
+      - paragraph: Diego Haz
+    - button "Save":
+      - img
+      - img
+    - link "Accessible Japanese Form Components with React Tafu Nakazaki":
+      - /url: https://www.youtube.com/watch?v=S4a0QlsH0pU&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=17
+      - heading "Accessible Japanese Form Components with React" [level=3]
+      - paragraph: Tafu Nakazaki
+    - button "Save":
+      - img
+      - img
+    - link "UI Tools for Artists Lyle Troxell":
+      - /url: https://www.youtube.com/watch?v=b3l4WxipFsE&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=18
+      - heading "UI Tools for Artists" [level=3]
+      - paragraph: Lyle Troxell
+    - button "Save":
+      - img
+      - img
+    - link "Hydrogen + React 18 Helen Lin":
+      - /url: https://www.youtube.com/watch?v=HS6vIYkSNks&list=PLNG_1j3cPCaZZ7etkzWA7JfdmKWT0pMsa&index=19
+      - heading "Hydrogen + React 18" [level=3]
+      - paragraph: Helen Lin
+    - button "Save":
+      - img
+      - img
+    - paragraph: React is also an architecture. Frameworks that implement it let you fetch data in asynchronous components that run on the server or even during the build. Read data from a file or a database, and pass it down to your interactive components.
+    - link "Get started with a framework":
+      - /url: /learn/creating-a-react-app
+    - heading "Use the best from every platform" [level=2]
+    - paragraph: People love web and native apps for different reasons. React lets you build both web apps and native apps using the same skills. It leans upon each platform’s unique strengths to let your interfaces feel just right on every platform.
+    - img
+    - img
+    - img
+    - img
+    - text: example.com
+    - heading "Stay true to the web" [level=4]
+    - paragraph: People expect web app pages to load fast. On the server, React lets you start streaming HTML while you’re still fetching data, progressively filling in the remaining content before any JavaScript code loads. On the client, React can use standard web APIs to keep your UI responsive even in the middle of rendering.
+    - img
+    - img
+    - figure:
+      - text: 12:25 PM
+      - img
+      - img
+      - img
+      - heading "Go truly native" [level=4]
+      - paragraph:
+        - text: People expect native apps to look and feel like their platform.
+        - link "React Native":
+          - /url: https://reactnative.dev
+        - text: and
+        - link "Expo":
+          - /url: https://github.com/expo/expo
+        - text: let you build apps in React for Android, iOS, and more. They look and feel native because their UIs are truly native. It’s not a web view—your React components render real Android and iOS views provided by the platform.
+    - paragraph: With React, you can be a web and a native developer. Your team can ship to many platforms without sacrificing the user experience. Your organization can bridge the platform silos, and form teams that own entire features end-to-end.
+    - link "Build for native platforms":
+      - /url: https://reactnative.dev/
+    - heading "Upgrade when the future is ready" [level=2]
+    - paragraph: React approaches changes with care. Every React commit is tested on business-critical surfaces with over a billion users. Over 100,000 React components at Meta help validate every migration strategy.
+    - paragraph: The React team is always researching how to improve React. Some research takes years to pay off. React has a high bar for taking a research idea into production. Only proven approaches become a part of React.
+    - link "Read more React news":
+      - /url: /blog
+    - paragraph:
+      - img
+      - text: Latest React News
+    - link "React 19.3 September 9, 2026":
+      - /url: /blog/2026/09/09/react-19-3
+      - heading "React 19.3" [level=2]
+      - img
+      - text: September 9, 2026
+    - 'link "The React Foundation: A New Home for React Hosted by the Linux Foundation February 24, 2026"':
+      - /url: /blog/2026/02/24/the-react-foundation
+      - 'heading "The React Foundation: A New Home for React Hosted by the Linux Foundation" [level=2]'
+      - img
+      - text: February 24, 2026
+    - link "Additional Vulnerabilities in RSC December 11, 2025":
+      - /url: /blog/2025/12/11/denial-of-service-and-source-code-exposure-in-react-server-components
+      - heading "Additional Vulnerabilities in RSC" [level=2]
+      - img
+      - text: December 11, 2025
+    - link "Vulnerability in React Server Components December 3, 2025":
+      - /url: /blog/2025/12/03/critical-security-vulnerability-in-react-server-components
+      - heading "Vulnerability in React Server Components" [level=2]
+      - img
+      - text: December 3, 2025
+    - heading "Join a community of millions" [level=2]
+    - paragraph: You’re not alone. Two million developers from all over the world visit the React docs every month. React is something that people and teams can agree on.
+    - img "People singing karaoke at React Conf"
+    - img "Sunil Pai speaking at React India"
+    - img "A hallway conversation between two people at React Conf"
+    - img "A hallway conversation at React India"
+    - img "Elizabet Oliveira speaking at React Conf"
+    - img "People taking a group selfie at React India"
+    - img "Nat Alison speaking at React Conf"
+    - img "Organizers greeting attendees at React India"
+    - paragraph: This is why React is more than a library, an architecture, or even an ecosystem. React is a community. It’s a place where you can ask for help, find opportunities, and meet new friends. You will meet both developers and designers, beginners and experts, researchers and artists, teachers and students. Our backgrounds may be very different, but React lets us all create user interfaces together.
+    - img
+    - heading "Welcome to the React community" [level=2]
+    - link "Take the Tutorial":
+      - /url: /learn
+      - text: Get Started
+  - link "React Foundation":
+    - /url: https://react.foundation/
+  - text: Copyright © React a Series of LF Projects, LLC and its contributors. uwu?
+  - link "Learn React":
+    - /url: /learn
+  - link "Quick Start":
+    - /url: /learn
+  - link "Installation":
+    - /url: /learn/installation
+  - link "Describing the UI":
+    - /url: /learn/describing-the-ui
+  - link "Adding Interactivity":
+    - /url: /learn/adding-interactivity
+  - link "Managing State":
+    - /url: /learn/managing-state
+  - link "Escape Hatches":
+    - /url: /learn/escape-hatches
+  - link "API Reference":
+    - /url: /reference/react
+  - link "React APIs":
+    - /url: /reference/react
+  - link "React DOM APIs":
+    - /url: /reference/react-dom
+  - link "Community":
+    - /url: /community
+  - link "Code of Conduct":
+    - /url: https://github.com/react/react/blob/main/CODE_OF_CONDUCT.md
+  - link "Meet the Team":
+    - /url: /community/team
+  - link "Docs Contributors":
+    - /url: /community/docs-contributors
+  - link "Acknowledgements":
+    - /url: /community/acknowledgements
+  - text: More
+  - link "Blog":
+    - /url: /blog
+  - link "React Native":
+    - /url: https://reactnative.dev/
+  - link "Privacy":
+    - /url: https://lfprojects.org/policies/privacy-policy/
+  - link "Terms":
+    - /url: https://lfprojects.org/policies/terms-of-use/
+  - link "Policies":
+    - /url: https://lfprojects.org/policies/
+  - link "React on Facebook":
+    - /url: https://www.facebook.com/react
+    - img
+  - link "React on Twitter":
+    - /url: https://twitter.com/reactjs
+    - img
+  - link "React on Bluesky":
+    - /url: https://bsky.app/profile/react.dev
+    - img "Bluesky"
+  - link "React on Github":
+    - /url: https://github.com/react/react
+    - img
+- alert

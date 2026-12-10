@@ -1,0 +1,46 @@
+{
+ "slug": "p-jobs-netflix-com",
+ "url": "https://jobs.netflix.com/",
+ "measure_url": "",
+ "started": "2026-12-10T08:05:54.070Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://jobs.netflix.com/",
+   "log": [
+    "goto 200 347ms",
+    "load: networkidle 1966ms",
+    "load: quiet 0ms"
+   ],
+   "n": 685,
+   "roots": 0,
+   "inter": 106,
+   "ms": 592
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://jobs.netflix.com/",
+   "log": [
+    "goto 200 273ms",
+    "load: networkidle 1595ms",
+    "load: quiet 0ms"
+   ],
+   "n": 685,
+   "roots": 0,
+   "inter": 106,
+   "ms": 663
+  },
+  "run3": {
+   "status": "no-nav-link"
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:06:06.724Z",
+ "result": "ok"
+}

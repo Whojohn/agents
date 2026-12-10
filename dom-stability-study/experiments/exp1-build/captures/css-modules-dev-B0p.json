@@ -1,0 +1,743 @@
+{
+ "meta": {
+  "exp": "exp1-build",
+  "variant": "css-modules-dev-B0p",
+  "url": "http://127.0.0.1:5102/",
+  "finalUrl": "http://127.0.0.1:5102/",
+  "title": "exp1 css-modules",
+  "capturedAt": "2026-12-10T07:38:38.870Z",
+  "playwright": "1.63.0",
+  "browser": "chromium 158.0.8127.88",
+  "scheme": "css-modules",
+  "mode": "dev",
+  "state": "B0p",
+  "serverPid": 4115,
+  "steps": [],
+  "consoleMessages": [],
+  "durationMs": 1629
+ },
+ "head": {
+  "styleCount": 4,
+  "styleInHead": 4,
+  "dataStyled": 0,
+  "dataEmotion": [],
+  "dataViteDevId": 4,
+  "dataCssHash": 0,
+  "dataTokenHash": 0,
+  "styleAttrNames": {
+   "type": 4,
+   "data-vite-dev-id": 4
+  },
+  "linkStylesheets": [],
+  "styles": [
+   {
+    "inHead": true,
+    "attrs": {
+     "type": "text/css",
+     "data-vite-dev-id": "/home/user/agents/dom-stability-study/experiments/exp1-build/schemes/css-modules/src/TopNav.module.css"
+    },
+    "textLen": 348,
+    "sheetRules": 5
+   },
+   {
+    "inHead": true,
+    "attrs": {
+     "type": "text/css",
+     "data-vite-dev-id": "/home/user/agents/dom-stability-study/experiments/exp1-build/schemes/css-modules/src/SideMenu.module.css"
+    },
+    "textLen": 466,
+    "sheetRules": 7
+   },
+   {
+    "inHead": true,
+    "attrs": {
+     "type": "text/css",
+     "data-vite-dev-id": "/home/user/agents/dom-stability-study/experiments/exp1-build/schemes/css-modules/src/Content.module.css"
+    },
+    "textLen": 415,
+    "sheetRules": 6
+   },
+   {
+    "inHead": true,
+    "attrs": {
+     "type": "text/css",
+     "data-vite-dev-id": "/home/user/agents/dom-stability-study/experiments/exp1-build/schemes/css-modules/src/Footer.module.css"
+    },
+    "textLen": 386,
+    "sheetRules": 5
+   }
+  ]
+ },
+ "snapshots": {
+  "initial": {
+   "regions": {
+    "topnav": {
+     "selector": "[data-exp-region=\"topnav\"]",
+     "exclude": null,
+     "elementCount": 7,
+     "elements": [
+      {
+       "path": "header:1",
+       "depth": 0,
+       "tag": "header",
+       "text": "Acme Home Products Pricing About",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "_header_kvaix_1"
+       ],
+       "attrs": {
+        "class": "_header_kvaix_1"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "header:1>span:1",
+       "depth": 1,
+       "tag": "span",
+       "text": "Acme",
+       "ownText": "Acme",
+       "id": null,
+       "classList": [
+        "_logo_kvaix_2"
+       ],
+       "attrs": {
+        "class": "_logo_kvaix_2"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "header:1>nav:1",
+       "depth": 1,
+       "tag": "nav",
+       "text": "Home Products Pricing About",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "_links_kvaix_3"
+       ],
+       "attrs": {
+        "class": "_links_kvaix_3"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "header:1>nav:1>a:1",
+       "depth": 2,
+       "tag": "a",
+       "text": "Home",
+       "ownText": "Home",
+       "id": null,
+       "classList": [
+        "_link_kvaix_3",
+        "_active_kvaix_5"
+       ],
+       "attrs": {
+        "class": "_link_kvaix_3 _active_kvaix_5",
+        "href": "#home"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "header:1>nav:1>a:2",
+       "depth": 2,
+       "tag": "a",
+       "text": "Products",
+       "ownText": "Products",
+       "id": null,
+       "classList": [
+        "_link_kvaix_3"
+       ],
+       "attrs": {
+        "class": "_link_kvaix_3",
+        "href": "#products"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "header:1>nav:1>a:3",
+       "depth": 2,
+       "tag": "a",
+       "text": "Pricing",
+       "ownText": "Pricing",
+       "id": null,
+       "classList": [
+        "_link_kvaix_3"
+       ],
+       "attrs": {
+        "class": "_link_kvaix_3",
+        "href": "#pricing"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "header:1>nav:1>a:4",
+       "depth": 2,
+       "tag": "a",
+       "text": "About",
+       "ownText": "About",
+       "id": null,
+       "classList": [
+        "_link_kvaix_3"
+       ],
+       "attrs": {
+        "class": "_link_kvaix_3",
+        "href": "#about"
+       },
+       "styleLen": 0,
+       "visible": true
+      }
+     ],
+     "outerHTML": "<div data-exp-region=\"topnav\"><header class=\"_header_kvaix_1\"><span class=\"_logo_kvaix_2\">Acme</span><nav class=\"_links_kvaix_3\"><a class=\"_link_kvaix_3 _active_kvaix_5\" href=\"#home\">Home</a><a class=\"_link_kvaix_3\" href=\"#products\">Products</a><a class=\"_link_kvaix_3\" href=\"#pricing\">Pricing</a><a class=\"_link_kvaix_3\" href=\"#about\">About</a></nav></header></div>",
+     "ariaSnapshot": "- banner:\n  - text: Acme\n  - navigation:\n    - link \"Home\":\n      - /url: \"#home\"\n    - link \"Products\":\n      - /url: \"#products\"\n    - link \"Pricing\":\n      - /url: \"#pricing\"\n    - link \"About\":\n      - /url: \"#about\""
+    },
+    "sidemenu": {
+     "selector": "[data-exp-region=\"sidemenu\"]",
+     "exclude": null,
+     "elementCount": 17,
+     "elements": [
+      {
+       "path": "nav:1",
+       "depth": 0,
+       "tag": "nav",
+       "text": "Dashboard Orders Customers Active Archived Reports Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "_menu_1nw3e_1"
+       ],
+       "attrs": {
+        "class": "_menu_1nw3e_1",
+        "aria-label": "Side menu"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1",
+       "depth": 1,
+       "tag": "ul",
+       "text": "Dashboard Orders Customers Active Archived Reports Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "_list_1nw3e_2"
+       ],
+       "attrs": {
+        "class": "_list_1nw3e_2"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:1",
+       "depth": 2,
+       "tag": "li",
+       "text": "Dashboard",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "_item_1nw3e_3"
+       ],
+       "attrs": {
+        "class": "_item_1nw3e_3"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:1>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Dashboard",
+       "ownText": "Dashboard",
+       "id": null,
+       "classList": [
+        "_itemLink_1nw3e_4",
+        "_active_1nw3e_5"
+       ],
+       "attrs": {
+        "class": "_itemLink_1nw3e_4 _active_1nw3e_5",
+        "href": "#dashboard"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:2",
+       "depth": 2,
+       "tag": "li",
+       "text": "Orders",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "_item_1nw3e_3"
+       ],
+       "attrs": {
+        "class": "_item_1nw3e_3"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:2>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Orders",
+       "ownText": "Orders",
+       "id": null,
+       "classList": [
+        "_itemLink_1nw3e_4"
+       ],
+       "attrs": {
+        "class": "_itemLink_1nw3e_4",
+        "href": "#orders"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3",
+       "depth": 2,
+       "tag": "li",
+       "text": "Customers Active Archived",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "_item_1nw3e_3"
+       ],
+       "attrs": {
+        "class": "_item_1nw3e_3"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3>span:1",
+       "depth": 3,
+       "tag": "span",
+       "text": "Customers",
+       "ownText": "Customers",
+       "id": null,
+       "classList": [
+        "_itemLink_1nw3e_4"
+       ],
+       "attrs": {
+        "class": "_itemLink_1nw3e_4"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3>ul:1",
+       "depth": 3,
+       "tag": "ul",
+       "text": "Active Archived",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "_submenu_1nw3e_6"
+       ],
+       "attrs": {
+        "class": "_submenu_1nw3e_6"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3>ul:1>li:1",
+       "depth": 4,
+       "tag": "li",
+       "text": "Active",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "_subItem_1nw3e_7"
+       ],
+       "attrs": {
+        "class": "_subItem_1nw3e_7"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3>ul:1>li:1>a:1",
+       "depth": 5,
+       "tag": "a",
+       "text": "Active",
+       "ownText": "Active",
+       "id": null,
+       "classList": [
+        "_itemLink_1nw3e_4"
+       ],
+       "attrs": {
+        "class": "_itemLink_1nw3e_4",
+        "href": "#active"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3>ul:1>li:2",
+       "depth": 4,
+       "tag": "li",
+       "text": "Archived",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "_subItem_1nw3e_7"
+       ],
+       "attrs": {
+        "class": "_subItem_1nw3e_7"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3>ul:1>li:2>a:1",
+       "depth": 5,
+       "tag": "a",
+       "text": "Archived",
+       "ownText": "Archived",
+       "id": null,
+       "classList": [
+        "_itemLink_1nw3e_4"
+       ],
+       "attrs": {
+        "class": "_itemLink_1nw3e_4",
+        "href": "#archived"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:4",
+       "depth": 2,
+       "tag": "li",
+       "text": "Reports",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "_item_1nw3e_3"
+       ],
+       "attrs": {
+        "class": "_item_1nw3e_3"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:4>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Reports",
+       "ownText": "Reports",
+       "id": null,
+       "classList": [
+        "_itemLink_1nw3e_4"
+       ],
+       "attrs": {
+        "class": "_itemLink_1nw3e_4",
+        "href": "#reports"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:5",
+       "depth": 2,
+       "tag": "li",
+       "text": "Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "_item_1nw3e_3"
+       ],
+       "attrs": {
+        "class": "_item_1nw3e_3"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:5>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Settings",
+       "ownText": "Settings",
+       "id": null,
+       "classList": [
+        "_itemLink_1nw3e_4"
+       ],
+       "attrs": {
+        "class": "_itemLink_1nw3e_4",
+        "href": "#settings"
+       },
+       "styleLen": 0,
+       "visible": true
+      }
+     ],
+     "outerHTML": "<div data-exp-region=\"sidemenu\"><nav class=\"_menu_1nw3e_1\" aria-label=\"Side menu\"><ul class=\"_list_1nw3e_2\"><li class=\"_item_1nw3e_3\"><a class=\"_itemLink_1nw3e_4 _active_1nw3e_5\" href=\"#dashboard\">Dashboard</a></li><li class=\"_item_1nw3e_3\"><a class=\"_itemLink_1nw3e_4\" href=\"#orders\">Orders</a></li><li class=\"_item_1nw3e_3\"><span class=\"_itemLink_1nw3e_4\">Customers</span><ul class=\"_submenu_1nw3e_6\"><li class=\"_subItem_1nw3e_7\"><a class=\"_itemLink_1nw3e_4\" href=\"#active\">Active</a></li><li class=\"_subItem_1nw3e_7\"><a class=\"_itemLink_1nw3e_4\" href=\"#archived\">Archived</a></li></ul></li><li class=\"_item_1nw3e_3\"><a class=\"_itemLink_1nw3e_4\" href=\"#reports\">Reports</a></li><li class=\"_item_1nw3e_3\"><a class=\"_itemLink_1nw3e_4\" href=\"#settings\">Settings</a></li></ul></nav></div>",
+     "ariaSnapshot": "- navigation \"Side menu\":\n  - list:\n    - listitem:\n      - link \"Dashboard\":\n        - /url: \"#dashboard\"\n    - listitem:\n      - link \"Orders\":\n        - /url: \"#orders\"\n    - listitem:\n      - text: Customers\n      - list:\n        - listitem:\n          - link \"Active\":\n            - /url: \"#active\"\n        - listitem:\n          - link \"Archived\":\n            - /url: \"#archived\"\n    - listitem:\n      - link \"Reports\":\n        - /url: \"#reports\"\n    - listitem:\n      - link \"Settings\":\n        - /url: \"#settings\""
+    },
+    "content": {
+     "selector": "[data-exp-region=\"content\"]",
+     "exclude": null,
+     "elementCount": 6,
+     "elements": [
+      {
+       "path": "section:1",
+       "depth": 0,
+       "tag": "section",
+       "text": "Dashboard Save Cancel Delete",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "_content_6cfx7_1"
+       ],
+       "attrs": {
+        "class": "_content_6cfx7_1"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "section:1>h1:1",
+       "depth": 1,
+       "tag": "h1",
+       "text": "Dashboard",
+       "ownText": "Dashboard",
+       "id": null,
+       "classList": [
+        "_title_6cfx7_2"
+       ],
+       "attrs": {
+        "class": "_title_6cfx7_2"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "section:1>div:1",
+       "depth": 1,
+       "tag": "div",
+       "text": "Save Cancel Delete",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "_actions_6cfx7_3"
+       ],
+       "attrs": {
+        "class": "_actions_6cfx7_3"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "section:1>div:1>button:1",
+       "depth": 2,
+       "tag": "button",
+       "text": "Save",
+       "ownText": "Save",
+       "id": null,
+       "classList": [
+        "_btn_6cfx7_4",
+        "_primary_6cfx7_5"
+       ],
+       "attrs": {
+        "class": "_btn_6cfx7_4 _primary_6cfx7_5",
+        "type": "button"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "section:1>div:1>button:2",
+       "depth": 2,
+       "tag": "button",
+       "text": "Cancel",
+       "ownText": "Cancel",
+       "id": null,
+       "classList": [
+        "_btn_6cfx7_4"
+       ],
+       "attrs": {
+        "class": "_btn_6cfx7_4",
+        "type": "button"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "section:1>div:1>button:3",
+       "depth": 2,
+       "tag": "button",
+       "text": "Delete",
+       "ownText": "Delete",
+       "id": null,
+       "classList": [
+        "_btn_6cfx7_4",
+        "_danger_6cfx7_6"
+       ],
+       "attrs": {
+        "class": "_btn_6cfx7_4 _danger_6cfx7_6",
+        "type": "button"
+       },
+       "styleLen": 0,
+       "visible": true
+      }
+     ],
+     "outerHTML": "<div data-exp-region=\"content\"><section class=\"_content_6cfx7_1\"><h1 class=\"_title_6cfx7_2\">Dashboard</h1><div class=\"_actions_6cfx7_3\"><button class=\"_btn_6cfx7_4 _primary_6cfx7_5\" type=\"button\">Save</button><button class=\"_btn_6cfx7_4\" type=\"button\">Cancel</button><button class=\"_btn_6cfx7_4 _danger_6cfx7_6\" type=\"button\">Delete</button></div></section></div>",
+     "ariaSnapshot": "- heading \"Dashboard\" [level=1]\n- button \"Save\"\n- button \"Cancel\"\n- button \"Delete\""
+    },
+    "footer": {
+     "selector": "[data-exp-region=\"footer\"]",
+     "exclude": null,
+     "elementCount": 5,
+     "elements": [
+      {
+       "path": "footer:1",
+       "depth": 0,
+       "tag": "footer",
+       "text": "Status All systems operational. © Acme Inc.",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "_footer_2z34a_1"
+       ],
+       "attrs": {
+        "class": "_footer_2z34a_1"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "footer:1>div:1",
+       "depth": 1,
+       "tag": "div",
+       "text": "Status All systems operational.",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "_card_2z34a_2"
+       ],
+       "attrs": {
+        "class": "_card_2z34a_2"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "footer:1>div:1>h3:1",
+       "depth": 2,
+       "tag": "h3",
+       "text": "Status",
+       "ownText": "Status",
+       "id": null,
+       "classList": [
+        "_cardTitle_2z34a_3"
+       ],
+       "attrs": {
+        "class": "_cardTitle_2z34a_3"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "footer:1>div:1>p:1",
+       "depth": 2,
+       "tag": "p",
+       "text": "All systems operational.",
+       "ownText": "All systems operational.",
+       "id": null,
+       "classList": [
+        "_cardBody_2z34a_4"
+       ],
+       "attrs": {
+        "class": "_cardBody_2z34a_4"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "footer:1>small:1",
+       "depth": 1,
+       "tag": "small",
+       "text": "© Acme Inc.",
+       "ownText": "© Acme Inc.",
+       "id": null,
+       "classList": [
+        "_copy_2z34a_5"
+       ],
+       "attrs": {
+        "class": "_copy_2z34a_5"
+       },
+       "styleLen": 0,
+       "visible": true
+      }
+     ],
+     "outerHTML": "<div data-exp-region=\"footer\"><footer class=\"_footer_2z34a_1\"><div class=\"_card_2z34a_2\"><h3 class=\"_cardTitle_2z34a_3\">Status</h3><p class=\"_cardBody_2z34a_4\">All systems operational.</p></div><small class=\"_copy_2z34a_5\">© Acme Inc.</small></footer></div>",
+     "ariaSnapshot": "- contentinfo:\n  - heading \"Status\" [level=3]\n  - paragraph: All systems operational.\n  - text: © Acme Inc."
+    }
+   },
+   "head": {
+    "styleCount": 4,
+    "styleInHead": 4,
+    "dataStyled": 0,
+    "dataEmotion": [],
+    "dataViteDevId": 4,
+    "dataCssHash": 0,
+    "dataTokenHash": 0,
+    "styleAttrNames": {
+     "type": 4,
+     "data-vite-dev-id": 4
+    },
+    "linkStylesheets": [],
+    "styles": [
+     {
+      "inHead": true,
+      "attrs": {
+       "type": "text/css",
+       "data-vite-dev-id": "/home/user/agents/dom-stability-study/experiments/exp1-build/schemes/css-modules/src/TopNav.module.css"
+      },
+      "textLen": 348,
+      "sheetRules": 5
+     },
+     {
+      "inHead": true,
+      "attrs": {
+       "type": "text/css",
+       "data-vite-dev-id": "/home/user/agents/dom-stability-study/experiments/exp1-build/schemes/css-modules/src/SideMenu.module.css"
+      },
+      "textLen": 466,
+      "sheetRules": 7
+     },
+     {
+      "inHead": true,
+      "attrs": {
+       "type": "text/css",
+       "data-vite-dev-id": "/home/user/agents/dom-stability-study/experiments/exp1-build/schemes/css-modules/src/Content.module.css"
+      },
+      "textLen": 415,
+      "sheetRules": 6
+     },
+     {
+      "inHead": true,
+      "attrs": {
+       "type": "text/css",
+       "data-vite-dev-id": "/home/user/agents/dom-stability-study/experiments/exp1-build/schemes/css-modules/src/Footer.module.css"
+      },
+      "textLen": 386,
+      "sheetRules": 5
+     }
+    ]
+   }
+  }
+ }
+}

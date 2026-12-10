@@ -1,0 +1,65 @@
+{
+ "slug": "p-toddle-com-au",
+ "url": "https://toddle.com.au/",
+ "measure_url": "",
+ "started": "2026-12-10T08:03:32.465Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://toddle.com.au/",
+   "log": [
+    "goto 200 4239ms",
+    "load: networkidle 1983ms",
+    "load: quiet 0ms"
+   ],
+   "n": 484,
+   "roots": 1,
+   "inter": 87,
+   "ms": 306
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://toddle.com.au/",
+   "log": [
+    "goto 200 3188ms",
+    "load: networkidle 2254ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 0ms",
+    "run3-forward: quiet 2307ms",
+    "run3-back: networkidle 1ms",
+    "run3-back: quiet 1202ms"
+   ],
+   "n": 484,
+   "roots": 1,
+   "inter": 87,
+   "ms": 373
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://toddle.com.au/child-care-subsidy-calculator?source=Menu",
+    "text": "Subsidy Calculator"
+   },
+   "backMethod": "click-nav-link",
+   "endUrl": "https://toddle.com.au/",
+   "startUrl": "https://toddle.com.au/",
+   "cap": {
+    "n": 487,
+    "roots": 1,
+    "inter": 87,
+    "ms": 514
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:04:00.242Z",
+ "result": "ok"
+}

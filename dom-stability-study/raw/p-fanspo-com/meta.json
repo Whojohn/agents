@@ -1,0 +1,30 @@
+{
+ "slug": "p-fanspo-com",
+ "url": "https://fanspo.com/",
+ "measure_url": "",
+ "started": "2026-12-10T08:24:41.721Z",
+ "runs": {
+  "run1": {
+   "status": "blocked",
+   "http": 403,
+   "blocked": true,
+   "reasons": [
+    "http 403",
+    "block text: just a moment"
+   ],
+   "title": "Just a moment...",
+   "textLen": 258,
+   "log": [
+    "goto 403 528ms",
+    "load: networkidle TIMEOUT after 30000ms",
+    "load: quiet TIMEOUT 1000ms (inflight 2)"
+   ]
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "result": "skipped: http 403; block text: just a moment"
+}

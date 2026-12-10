@@ -1,0 +1,65 @@
+{
+ "slug": "admin-shadcn-admin",
+ "url": "https://shadcn-admin.netlify.app/",
+ "measure_url": "",
+ "started": "2026-12-10T07:59:28.173Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://shadcn-admin.netlify.app/",
+   "log": [
+    "goto 200 401ms",
+    "load: networkidle 920ms",
+    "load: quiet 0ms"
+   ],
+   "n": 434,
+   "roots": 2,
+   "inter": 33,
+   "ms": 228
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://shadcn-admin.netlify.app/",
+   "log": [
+    "goto 200 552ms",
+    "load: networkidle 1099ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 0ms",
+    "run3-forward: quiet 901ms",
+    "run3-back: networkidle 0ms",
+    "run3-back: quiet 601ms"
+   ],
+   "n": 434,
+   "roots": 2,
+   "inter": 33,
+   "ms": 215
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://shadcn-admin.netlify.app/tasks",
+    "text": "Tasks"
+   },
+   "backMethod": "click-nav-link",
+   "endUrl": "https://shadcn-admin.netlify.app/",
+   "startUrl": "https://shadcn-admin.netlify.app/",
+   "cap": {
+    "n": 434,
+    "roots": 2,
+    "inter": 33,
+    "ms": 223
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T07:59:44.650Z",
+ "result": "ok"
+}

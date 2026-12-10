@@ -1,0 +1,65 @@
+{
+ "slug": "p-deces-matchid-io",
+ "url": "https://deces.matchid.io",
+ "measure_url": "",
+ "started": "2026-12-10T08:05:00.097Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://deces.matchid.io/search",
+   "log": [
+    "goto 200 826ms",
+    "load: networkidle 1296ms",
+    "load: quiet 0ms"
+   ],
+   "n": 246,
+   "roots": 1,
+   "inter": 28,
+   "ms": 167
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://deces.matchid.io/search",
+   "log": [
+    "goto 200 598ms",
+    "load: networkidle 1419ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 0ms",
+    "run3-forward: quiet 702ms",
+    "run3-back: networkidle 499ms",
+    "run3-back: quiet 0ms"
+   ],
+   "n": 246,
+   "roots": 1,
+   "inter": 28,
+   "ms": 132
+  },
+  "run3": {
+   "status": "captured",
+   "spa": false,
+   "choice": {
+    "kind": "a",
+    "href": "https://deces.matchid.io/link",
+    "text": "Appariement"
+   },
+   "backMethod": "back-error: page.click: Timeout 10000ms exceeded.",
+   "endUrl": "about:blank",
+   "startUrl": "https://deces.matchid.io/search",
+   "cap": {
+    "n": 1,
+    "roots": 0,
+    "inter": 0,
+    "ms": 50
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:05:27.006Z",
+ "result": "ok"
+}

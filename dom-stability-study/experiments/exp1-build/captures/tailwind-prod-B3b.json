@@ -1,0 +1,755 @@
+{
+ "meta": {
+  "exp": "exp1-build",
+  "variant": "tailwind-prod-B3b",
+  "url": "http://127.0.0.1:5101/",
+  "finalUrl": "http://127.0.0.1:5101/",
+  "title": "exp1 tailwind",
+  "capturedAt": "2026-12-10T07:41:43.226Z",
+  "playwright": "1.63.0",
+  "browser": "chromium 158.0.8127.88",
+  "scheme": "tailwind",
+  "mode": "prod",
+  "state": "B3b",
+  "buildMs": 286,
+  "assets": [
+   "index-DF9PUenN.css",
+   "index-DnkZ3gfm.js"
+  ],
+  "steps": [],
+  "consoleMessages": [],
+  "durationMs": 1582
+ },
+ "head": {
+  "styleCount": 0,
+  "styleInHead": 0,
+  "dataStyled": 0,
+  "dataEmotion": [],
+  "dataViteDevId": 0,
+  "dataCssHash": 0,
+  "dataTokenHash": 0,
+  "styleAttrNames": {},
+  "linkStylesheets": [
+   "/assets/index-DF9PUenN.css"
+  ],
+  "styles": []
+ },
+ "snapshots": {
+  "initial": {
+   "regions": {
+    "topnav": {
+     "selector": "[data-exp-region=\"topnav\"]",
+     "exclude": null,
+     "elementCount": 7,
+     "elements": [
+      {
+       "path": "header:1",
+       "depth": 0,
+       "tag": "header",
+       "text": "Acme Home Products Pricing About",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "flex",
+        "items-center",
+        "gap-6",
+        "px-6",
+        "py-3",
+        "bg-gray-800",
+        "text-white"
+       ],
+       "attrs": {
+        "class": "flex items-center gap-6 px-6 py-3 bg-gray-800 text-white"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "header:1>span:1",
+       "depth": 1,
+       "tag": "span",
+       "text": "Acme",
+       "ownText": "Acme",
+       "id": null,
+       "classList": [
+        "font-bold",
+        "text-xl"
+       ],
+       "attrs": {
+        "class": "font-bold text-xl"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "header:1>nav:1",
+       "depth": 1,
+       "tag": "nav",
+       "text": "Home Products Pricing About",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "flex",
+        "gap-4"
+       ],
+       "attrs": {
+        "class": "flex gap-4"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "header:1>nav:1>a:1",
+       "depth": 2,
+       "tag": "a",
+       "text": "Home",
+       "ownText": "Home",
+       "id": null,
+       "classList": [
+        "text-white",
+        "no-underline",
+        "border-b-2",
+        "border-blue-400"
+       ],
+       "attrs": {
+        "class": "text-white no-underline border-b-2 border-blue-400",
+        "href": "#home"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "header:1>nav:1>a:2",
+       "depth": 2,
+       "tag": "a",
+       "text": "Products",
+       "ownText": "Products",
+       "id": null,
+       "classList": [
+        "text-gray-300",
+        "no-underline"
+       ],
+       "attrs": {
+        "class": "text-gray-300 no-underline",
+        "href": "#products"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "header:1>nav:1>a:3",
+       "depth": 2,
+       "tag": "a",
+       "text": "Pricing",
+       "ownText": "Pricing",
+       "id": null,
+       "classList": [
+        "text-gray-300",
+        "no-underline"
+       ],
+       "attrs": {
+        "class": "text-gray-300 no-underline",
+        "href": "#pricing"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "header:1>nav:1>a:4",
+       "depth": 2,
+       "tag": "a",
+       "text": "About",
+       "ownText": "About",
+       "id": null,
+       "classList": [
+        "text-gray-300",
+        "no-underline"
+       ],
+       "attrs": {
+        "class": "text-gray-300 no-underline",
+        "href": "#about"
+       },
+       "styleLen": 0,
+       "visible": true
+      }
+     ],
+     "outerHTML": "<div data-exp-region=\"topnav\"><header class=\"flex items-center gap-6 px-6 py-3 bg-gray-800 text-white\"><span class=\"font-bold text-xl\">Acme</span><nav class=\"flex gap-4\"><a class=\"text-white no-underline border-b-2 border-blue-400\" href=\"#home\">Home</a><a class=\"text-gray-300 no-underline\" href=\"#products\">Products</a><a class=\"text-gray-300 no-underline\" href=\"#pricing\">Pricing</a><a class=\"text-gray-300 no-underline\" href=\"#about\">About</a></nav></header></div>",
+     "ariaSnapshot": "- banner:\n  - text: Acme\n  - navigation:\n    - link \"Home\":\n      - /url: \"#home\"\n    - link \"Products\":\n      - /url: \"#products\"\n    - link \"Pricing\":\n      - /url: \"#pricing\"\n    - link \"About\":\n      - /url: \"#about\""
+    },
+    "sidemenu": {
+     "selector": "[data-exp-region=\"sidemenu\"]",
+     "exclude": null,
+     "elementCount": 17,
+     "elements": [
+      {
+       "path": "nav:1",
+       "depth": 0,
+       "tag": "nav",
+       "text": "Dashboard Orders Customers Active Archived Reports Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "w-[200px]",
+        "min-h-[300px]",
+        "bg-gray-50",
+        "border-r",
+        "border-gray-200"
+       ],
+       "attrs": {
+        "class": "w-[200px] min-h-[300px] bg-gray-50 border-r border-gray-200",
+        "aria-label": "Side menu"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1",
+       "depth": 1,
+       "tag": "ul",
+       "text": "Dashboard Orders Customers Active Archived Reports Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "list-none",
+        "m-0",
+        "py-2"
+       ],
+       "attrs": {
+        "class": "list-none m-0 py-2"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:1",
+       "depth": 2,
+       "tag": "li",
+       "text": "Dashboard",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "p-0"
+       ],
+       "attrs": {
+        "class": "p-0"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:1>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Dashboard",
+       "ownText": "Dashboard",
+       "id": null,
+       "classList": [
+        "block",
+        "px-4",
+        "py-2",
+        "text-gray-700",
+        "no-underline",
+        "bg-indigo-100",
+        "text-indigo-800"
+       ],
+       "attrs": {
+        "class": "block px-4 py-2 text-gray-700 no-underline bg-indigo-100 text-indigo-800",
+        "href": "#dashboard"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:2",
+       "depth": 2,
+       "tag": "li",
+       "text": "Orders",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "p-0"
+       ],
+       "attrs": {
+        "class": "p-0"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:2>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Orders",
+       "ownText": "Orders",
+       "id": null,
+       "classList": [
+        "block",
+        "px-4",
+        "py-2",
+        "text-gray-700",
+        "no-underline"
+       ],
+       "attrs": {
+        "class": "block px-4 py-2 text-gray-700 no-underline",
+        "href": "#orders"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3",
+       "depth": 2,
+       "tag": "li",
+       "text": "Customers Active Archived",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "p-0"
+       ],
+       "attrs": {
+        "class": "p-0"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3>span:1",
+       "depth": 3,
+       "tag": "span",
+       "text": "Customers",
+       "ownText": "Customers",
+       "id": null,
+       "classList": [
+        "block",
+        "px-4",
+        "py-2",
+        "text-gray-700",
+        "no-underline"
+       ],
+       "attrs": {
+        "class": "block px-4 py-2 text-gray-700 no-underline"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3>ul:1",
+       "depth": 3,
+       "tag": "ul",
+       "text": "Active Archived",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "list-none",
+        "m-0",
+        "pl-4"
+       ],
+       "attrs": {
+        "class": "list-none m-0 pl-4"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3>ul:1>li:1",
+       "depth": 4,
+       "tag": "li",
+       "text": "Active",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "text-sm"
+       ],
+       "attrs": {
+        "class": "text-sm"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3>ul:1>li:1>a:1",
+       "depth": 5,
+       "tag": "a",
+       "text": "Active",
+       "ownText": "Active",
+       "id": null,
+       "classList": [
+        "block",
+        "px-4",
+        "py-2",
+        "text-gray-700",
+        "no-underline"
+       ],
+       "attrs": {
+        "class": "block px-4 py-2 text-gray-700 no-underline",
+        "href": "#active"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3>ul:1>li:2",
+       "depth": 4,
+       "tag": "li",
+       "text": "Archived",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "text-sm"
+       ],
+       "attrs": {
+        "class": "text-sm"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3>ul:1>li:2>a:1",
+       "depth": 5,
+       "tag": "a",
+       "text": "Archived",
+       "ownText": "Archived",
+       "id": null,
+       "classList": [
+        "block",
+        "px-4",
+        "py-2",
+        "text-gray-700",
+        "no-underline"
+       ],
+       "attrs": {
+        "class": "block px-4 py-2 text-gray-700 no-underline",
+        "href": "#archived"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:4",
+       "depth": 2,
+       "tag": "li",
+       "text": "Reports",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "p-0"
+       ],
+       "attrs": {
+        "class": "p-0"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:4>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Reports",
+       "ownText": "Reports",
+       "id": null,
+       "classList": [
+        "block",
+        "px-4",
+        "py-2",
+        "text-gray-700",
+        "no-underline"
+       ],
+       "attrs": {
+        "class": "block px-4 py-2 text-gray-700 no-underline",
+        "href": "#reports"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:5",
+       "depth": 2,
+       "tag": "li",
+       "text": "Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "p-0"
+       ],
+       "attrs": {
+        "class": "p-0"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:5>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Settings",
+       "ownText": "Settings",
+       "id": null,
+       "classList": [
+        "block",
+        "px-4",
+        "py-2",
+        "text-gray-700",
+        "no-underline"
+       ],
+       "attrs": {
+        "class": "block px-4 py-2 text-gray-700 no-underline",
+        "href": "#settings"
+       },
+       "styleLen": 0,
+       "visible": true
+      }
+     ],
+     "outerHTML": "<div data-exp-region=\"sidemenu\"><nav class=\"w-[200px] min-h-[300px] bg-gray-50 border-r border-gray-200\" aria-label=\"Side menu\"><ul class=\"list-none m-0 py-2\"><li class=\"p-0\"><a class=\"block px-4 py-2 text-gray-700 no-underline bg-indigo-100 text-indigo-800\" href=\"#dashboard\">Dashboard</a></li><li class=\"p-0\"><a class=\"block px-4 py-2 text-gray-700 no-underline\" href=\"#orders\">Orders</a></li><li class=\"p-0\"><span class=\"block px-4 py-2 text-gray-700 no-underline\">Customers</span><ul class=\"list-none m-0 pl-4\"><li class=\"text-sm\"><a class=\"block px-4 py-2 text-gray-700 no-underline\" href=\"#active\">Active</a></li><li class=\"text-sm\"><a class=\"block px-4 py-2 text-gray-700 no-underline\" href=\"#archived\">Archived</a></li></ul></li><li class=\"p-0\"><a class=\"block px-4 py-2 text-gray-700 no-underline\" href=\"#reports\">Reports</a></li><li class=\"p-0\"><a class=\"block px-4 py-2 text-gray-700 no-underline\" href=\"#settings\">Settings</a></li></ul></nav></div>",
+     "ariaSnapshot": "- navigation \"Side menu\":\n  - list:\n    - listitem:\n      - link \"Dashboard\":\n        - /url: \"#dashboard\"\n    - listitem:\n      - link \"Orders\":\n        - /url: \"#orders\"\n    - listitem:\n      - text: Customers\n      - list:\n        - listitem:\n          - link \"Active\":\n            - /url: \"#active\"\n        - listitem:\n          - link \"Archived\":\n            - /url: \"#archived\"\n    - listitem:\n      - link \"Reports\":\n        - /url: \"#reports\"\n    - listitem:\n      - link \"Settings\":\n        - /url: \"#settings\""
+    },
+    "content": {
+     "selector": "[data-exp-region=\"content\"]",
+     "exclude": null,
+     "elementCount": 6,
+     "elements": [
+      {
+       "path": "section:1",
+       "depth": 0,
+       "tag": "section",
+       "text": "Dashboard Save Cancel Delete",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "p-6"
+       ],
+       "attrs": {
+        "class": "p-6"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "section:1>h1:1",
+       "depth": 1,
+       "tag": "h1",
+       "text": "Dashboard",
+       "ownText": "Dashboard",
+       "id": null,
+       "classList": [
+        "text-2xl",
+        "mb-4"
+       ],
+       "attrs": {
+        "class": "text-2xl mb-4"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "section:1>div:1",
+       "depth": 1,
+       "tag": "div",
+       "text": "Save Cancel Delete",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "flex",
+        "gap-2"
+       ],
+       "attrs": {
+        "class": "flex gap-2"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "section:1>div:1>button:1",
+       "depth": 2,
+       "tag": "button",
+       "text": "Save",
+       "ownText": "Save",
+       "id": null,
+       "classList": [
+        "px-3.5",
+        "py-1.5",
+        "border",
+        "rounded-md",
+        "cursor-pointer",
+        "bg-blue-600",
+        "border-blue-600",
+        "text-white"
+       ],
+       "attrs": {
+        "class": "px-3.5 py-1.5 border rounded-md cursor-pointer bg-blue-600 border-blue-600 text-white",
+        "type": "button"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "section:1>div:1>button:2",
+       "depth": 2,
+       "tag": "button",
+       "text": "Cancel",
+       "ownText": "Cancel",
+       "id": null,
+       "classList": [
+        "px-3.5",
+        "py-1.5",
+        "border",
+        "rounded-md",
+        "cursor-pointer",
+        "bg-white",
+        "border-gray-300"
+       ],
+       "attrs": {
+        "class": "px-3.5 py-1.5 border rounded-md cursor-pointer bg-white border-gray-300",
+        "type": "button"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "section:1>div:1>button:3",
+       "depth": 2,
+       "tag": "button",
+       "text": "Delete",
+       "ownText": "Delete",
+       "id": null,
+       "classList": [
+        "px-3.5",
+        "py-1.5",
+        "border",
+        "rounded-md",
+        "cursor-pointer",
+        "bg-red-600",
+        "border-red-600",
+        "text-white"
+       ],
+       "attrs": {
+        "class": "px-3.5 py-1.5 border rounded-md cursor-pointer bg-red-600 border-red-600 text-white",
+        "type": "button"
+       },
+       "styleLen": 0,
+       "visible": true
+      }
+     ],
+     "outerHTML": "<div data-exp-region=\"content\"><section class=\"p-6\"><h1 class=\"text-2xl mb-4\">Dashboard</h1><div class=\"flex gap-2\"><button class=\"px-3.5 py-1.5 border rounded-md cursor-pointer bg-blue-600 border-blue-600 text-white\" type=\"button\">Save</button><button class=\"px-3.5 py-1.5 border rounded-md cursor-pointer bg-white border-gray-300\" type=\"button\">Cancel</button><button class=\"px-3.5 py-1.5 border rounded-md cursor-pointer bg-red-600 border-red-600 text-white\" type=\"button\">Delete</button></div></section></div>",
+     "ariaSnapshot": "- heading \"Dashboard\" [level=1]\n- button \"Save\"\n- button \"Cancel\"\n- button \"Delete\""
+    },
+    "footer": {
+     "selector": "[data-exp-region=\"footer\"]",
+     "exclude": null,
+     "elementCount": 5,
+     "elements": [
+      {
+       "path": "footer:1",
+       "depth": 0,
+       "tag": "footer",
+       "text": "Status All systems operational. © Acme Inc.",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "px-6",
+        "py-4",
+        "bg-gray-100",
+        "border-t",
+        "border-gray-200"
+       ],
+       "attrs": {
+        "class": "px-6 py-4 bg-gray-100 border-t border-gray-200"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "footer:1>div:1",
+       "depth": 1,
+       "tag": "div",
+       "text": "Status All systems operational.",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "p-3",
+        "border",
+        "border-gray-300",
+        "rounded-lg",
+        "bg-white",
+        "max-w-80"
+       ],
+       "attrs": {
+        "class": "p-3 border border-gray-300 rounded-lg bg-white max-w-80"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "footer:1>div:1>h3:1",
+       "depth": 2,
+       "tag": "h3",
+       "text": "Status",
+       "ownText": "Status",
+       "id": null,
+       "classList": [
+        "m-0",
+        "mb-1",
+        "text-base"
+       ],
+       "attrs": {
+        "class": "m-0 mb-1 text-base"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "footer:1>div:1>p:1",
+       "depth": 2,
+       "tag": "p",
+       "text": "All systems operational.",
+       "ownText": "All systems operational.",
+       "id": null,
+       "classList": [
+        "m-0",
+        "text-gray-600"
+       ],
+       "attrs": {
+        "class": "m-0 text-gray-600"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "footer:1>small:1",
+       "depth": 1,
+       "tag": "small",
+       "text": "© Acme Inc.",
+       "ownText": "© Acme Inc.",
+       "id": null,
+       "classList": [
+        "block",
+        "mt-2",
+        "text-gray-500"
+       ],
+       "attrs": {
+        "class": "block mt-2 text-gray-500"
+       },
+       "styleLen": 0,
+       "visible": true
+      }
+     ],
+     "outerHTML": "<div data-exp-region=\"footer\"><footer class=\"px-6 py-4 bg-gray-100 border-t border-gray-200\"><div class=\"p-3 border border-gray-300 rounded-lg bg-white max-w-80\"><h3 class=\"m-0 mb-1 text-base\">Status</h3><p class=\"m-0 text-gray-600\">All systems operational.</p></div><small class=\"block mt-2 text-gray-500\">© Acme Inc.</small></footer></div>",
+     "ariaSnapshot": "- contentinfo:\n  - heading \"Status\" [level=3]\n  - paragraph: All systems operational.\n  - text: © Acme Inc."
+    }
+   },
+   "head": {
+    "styleCount": 0,
+    "styleInHead": 0,
+    "dataStyled": 0,
+    "dataEmotion": [],
+    "dataViteDevId": 0,
+    "dataCssHash": 0,
+    "dataTokenHash": 0,
+    "styleAttrNames": {},
+    "linkStylesheets": [
+     "/assets/index-DF9PUenN.css"
+    ],
+    "styles": []
+   }
+  }
+ }
+}

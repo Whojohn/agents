@@ -1,0 +1,65 @@
+{
+ "slug": "p-bethesda-net",
+ "url": "https://bethesda.net/",
+ "measure_url": "",
+ "started": "2026-12-10T08:21:17.217Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://bethesda.net/en-US",
+   "log": [
+    "goto 200 604ms",
+    "load: networkidle 2629ms",
+    "load: quiet 0ms"
+   ],
+   "n": 892,
+   "roots": 4,
+   "inter": 116,
+   "ms": 371
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://bethesda.net/en-US",
+   "log": [
+    "goto 200 553ms",
+    "load: networkidle 2439ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 1533ms",
+    "run3-forward: quiet 0ms",
+    "run3-back: networkidle 1ms",
+    "run3-back: quiet 0ms"
+   ],
+   "n": 892,
+   "roots": 4,
+   "inter": 116,
+   "ms": 332
+  },
+  "run3": {
+   "status": "captured",
+   "spa": false,
+   "choice": {
+    "kind": "a",
+    "href": "https://bethesda.net/",
+    "text": ""
+   },
+   "backMethod": "none-needed(url unchanged)",
+   "endUrl": "https://bethesda.net/en-US",
+   "startUrl": "https://bethesda.net/en-US",
+   "cap": {
+    "n": 864,
+    "roots": 4,
+    "inter": 111,
+    "ms": 284
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:21:37.611Z",
+ "result": "ok"
+}

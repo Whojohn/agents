@@ -1,0 +1,30 @@
+{
+ "slug": "p-nytimes-com",
+ "url": "https://www.nytimes.com",
+ "measure_url": "",
+ "started": "2026-12-10T08:28:37.219Z",
+ "runs": {
+  "run1": {
+   "status": "blocked",
+   "http": 403,
+   "blocked": true,
+   "reasons": [
+    "http 403",
+    "captcha iframe: https://geo.captcha-delivery.com/captcha/?initialCid=AHrlqAAAAAMApq_zDslxt-0AoE9"
+   ],
+   "title": "nytimes.com",
+   "textLen": 0,
+   "log": [
+    "goto 403 287ms",
+    "load: networkidle 1229ms",
+    "load: quiet 0ms"
+   ]
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "result": "skipped: http 403; captcha iframe: https://geo.captcha-delivery.com/captcha/?initialCid=AHrlqAAAAAMApq_zDslxt-0AoE9"
+}

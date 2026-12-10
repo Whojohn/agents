@@ -1,0 +1,65 @@
+{
+ "slug": "p-tech-antfin-com",
+ "url": "https://tech.antfin.com",
+ "measure_url": "",
+ "started": "2026-12-10T08:09:32.046Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://antdigital.com/",
+   "log": [
+    "goto 200 5998ms",
+    "load: networkidle 7184ms",
+    "load: quiet 0ms"
+   ],
+   "n": 441,
+   "roots": 2,
+   "inter": 71,
+   "ms": 276
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://antdigital.com/",
+   "log": [
+    "goto 200 7111ms",
+    "load: networkidle 11000ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 5714ms",
+    "run3-forward: quiet 0ms",
+    "run3-back: networkidle 4218ms",
+    "run3-back: quiet 0ms"
+   ],
+   "n": 441,
+   "roots": 2,
+   "inter": 71,
+   "ms": 203
+  },
+  "run3": {
+   "status": "captured",
+   "spa": false,
+   "choice": {
+    "kind": "a",
+    "href": "https://antdigital.com/scenarios",
+    "text": "应用场景"
+   },
+   "backMethod": "click-nav-link",
+   "endUrl": "https://antdigital.com/",
+   "startUrl": "https://antdigital.com/",
+   "cap": {
+    "n": 441,
+    "roots": 2,
+    "inter": 71,
+    "ms": 239
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:10:30.188Z",
+ "result": "ok"
+}

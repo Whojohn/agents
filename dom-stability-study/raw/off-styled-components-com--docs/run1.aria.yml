@@ -1,0 +1,239 @@
+- navigation "Main":
+  - link "Styled-components home":
+    - /url: /
+    - text: styled-components
+  - navigation "Social links":
+    - link "styled-components on GitHub":
+      - /url: https://github.com/styled-components
+  - button "Switch to light mode"
+- navigation "Documentation sidebar":
+  - navigation "Site navigation":
+    - button "Search (Ctrl+K)":
+      - text: Search
+      - img
+      - text: K
+    - link "Home":
+      - /url: /
+    - link "Agents":
+      - /url: /llms.txt
+    - link "Documentation":
+      - /url: /docs
+    - link "v7 (alpha)":
+      - /url: /docs/v7
+    - link "The Basics":
+      - /url: /docs/basics
+    - link "Advanced":
+      - /url: /docs/advanced
+    - link "API Reference":
+      - /url: /docs/api
+    - link "Tooling":
+      - /url: /docs/tooling
+    - link "FAQs":
+      - /url: /docs/faqs
+    - link "Native CanIUse New":
+      - /url: /docs/compatibility
+    - link "Blog":
+      - /url: /blog
+    - link "Ecosystem":
+      - /url: /ecosystem
+    - link "Releases":
+      - /url: /releases
+    - link "Donate Help Needed":
+      - /url: https://opencollective.com/styled-components
+- main:
+  - heading "Documentation" [level=1]
+  - paragraph: Utilizing tagged template literals (a recent addition to JavaScript) and the power of CSS, styled-components allows you to write actual CSS code to style your components. It also removes the mapping between components and styles – using components as a low-level styling construct could not be easier!
+  - heading "v7 (alpha)" [level=2]:
+    - link "v7 (alpha)":
+      - /url: /docs/v7
+  - heading "What's new in v7" [level=3]:
+    - link "What's new in v7":
+      - /url: /docs/v7#whats-new-in-v7
+  - heading "Migrating from v6" [level=3]:
+    - link "Migrating from v6":
+      - /url: /docs/v7#migrating-from-v6
+  - heading "React Native gets modern CSS" [level=3]:
+    - link "React Native gets modern CSS":
+      - /url: /docs/v7#react-native-gets-modern-css
+  - heading "Plugins moved to a dedicated subpath" [level=3]:
+    - link "Plugins moved to a dedicated subpath":
+      - /url: /docs/v7#plugins-moved-to-a-dedicated-subpath
+  - heading "The Basics" [level=2]:
+    - link "The Basics":
+      - /url: /docs/basics
+  - heading "Motivation" [level=3]:
+    - link "Motivation":
+      - /url: /docs/basics#motivation
+  - heading "Installation" [level=3]:
+    - link "Installation":
+      - /url: /docs/basics#installation
+  - heading "Getting Started" [level=3]:
+    - link "Getting Started":
+      - /url: /docs/basics#getting-started
+  - heading "Adapting based on props" [level=3]:
+    - link "Adapting based on props":
+      - /url: /docs/basics#adapting-based-on-props
+  - heading "Extending styles" [level=3]:
+    - link "Extending styles":
+      - /url: /docs/basics#extending-styles
+  - heading "Styling any component" [level=3]:
+    - link "Styling any component":
+      - /url: /docs/basics#styling-any-component
+  - heading "Passed props" [level=3]:
+    - link "Passed props":
+      - /url: /docs/basics#passed-props
+  - heading "Coming from CSS" [level=3]:
+    - link "Coming from CSS":
+      - /url: /docs/basics#coming-from-css
+  - heading "Attaching additional props" [level=3]:
+    - link "Attaching additional props":
+      - /url: /docs/basics#attaching-additional-props
+  - heading "Animations" [level=3]:
+    - link "Animations":
+      - /url: /docs/basics#animations
+  - heading "React Native" [level=3]:
+    - link "React Native":
+      - /url: /docs/basics#react-native
+  - heading "Advanced" [level=2]:
+    - link "Advanced":
+      - /url: /docs/advanced
+  - heading "Theming" [level=3]:
+    - link "Theming":
+      - /url: /docs/advanced#theming
+  - heading "Server Side Rendering" [level=3]:
+    - link "Server Side Rendering":
+      - /url: /docs/advanced#server-side-rendering
+  - heading "Performance" [level=3]:
+    - link "Performance":
+      - /url: /docs/advanced#performance
+  - heading "Existing CSS" [level=3]:
+    - link "Existing CSS":
+      - /url: /docs/advanced#existing-css
+  - heading "Referring to other components" [level=3]:
+    - link "Referring to other components":
+      - /url: /docs/advanced#referring-to-other-components
+  - heading "Style Objects" [level=3]:
+    - link "Style Objects":
+      - /url: /docs/advanced#style-objects
+  - heading "Accessibility" [level=3]:
+    - link "Accessibility":
+      - /url: /docs/advanced#accessibility
+  - heading "Refs" [level=3]:
+    - link "Refs":
+      - /url: /docs/advanced#refs
+  - heading "Security" [level=3]:
+    - link "Security":
+      - /url: /docs/advanced#security
+  - heading "Tagged Template Literals" [level=3]:
+    - link "Tagged Template Literals":
+      - /url: /docs/advanced#tagged-template-literals
+  - heading "API Reference" [level=2]:
+    - link "API Reference":
+      - /url: /docs/api
+  - heading "Primary" [level=3]:
+    - link "Primary":
+      - /url: /docs/api#primary
+  - heading "Helpers" [level=3]:
+    - link "Helpers":
+      - /url: /docs/api#helpers
+  - heading "Test Utilities" [level=3]:
+    - link "Test Utilities":
+      - /url: /docs/api#test-utilities
+  - heading "Supported CSS" [level=3]:
+    - link "Supported CSS":
+      - /url: /docs/api#supported-css
+  - heading "TypeScript" [level=3]:
+    - link "TypeScript":
+      - /url: /docs/api#typescript
+  - heading "Previous APIs" [level=3]:
+    - link "Previous APIs":
+      - /url: /docs/api#previous-apis
+  - heading "Tooling" [level=2]:
+    - link "Tooling":
+      - /url: /docs/tooling
+  - heading "Vite" [level=3]:
+    - link "Vite":
+      - /url: /docs/tooling#vite
+  - heading "SWC Plugin" [level=3]:
+    - link "SWC Plugin":
+      - /url: /docs/tooling#swc-plugin
+  - heading "Babel Plugin" [level=3]:
+    - link "Babel Plugin":
+      - /url: /docs/tooling#babel-plugin
+  - heading "Testing" [level=3]:
+    - link "Testing":
+      - /url: /docs/tooling#testing
+  - heading "Stylelint" [level=3]:
+    - link "Stylelint":
+      - /url: /docs/tooling#stylelint
+  - heading "TypeScript Plugin" [level=3]:
+    - link "TypeScript Plugin":
+      - /url: /docs/tooling#typescript-plugin
+  - heading "Syntax Highlighting" [level=3]:
+    - link "Syntax Highlighting":
+      - /url: /docs/tooling#syntax-highlighting
+  - heading "Styled Theming" [level=3]:
+    - link "Styled Theming":
+      - /url: /docs/tooling#styled-theming
+  - heading "FAQs" [level=2]:
+    - link "FAQs":
+      - /url: /docs/faqs
+  - heading "Migration" [level=4]
+  - heading "What do I need to do to migrate to v7?" [level=3]:
+    - link "What do I need to do to migrate to v7?":
+      - /url: /docs/v7#migrating-from-v6
+  - heading "What do I need to do to migrate to v6?" [level=3]:
+    - link "What do I need to do to migrate to v6?":
+      - /url: /docs/faqs#what-do-i-need-to-do-to-migrate-to-v6
+  - heading "What do I need to do to migrate to v5?" [level=3]:
+    - link "What do I need to do to migrate to v5?":
+      - /url: /docs/faqs#what-do-i-need-to-do-to-migrate-to-v5
+  - heading "Styling Patterns" [level=4]
+  - heading "How should I handle dynamic styles?" [level=3]:
+    - link "How should I handle dynamic styles?":
+      - /url: /docs/faqs#how-should-i-handle-dynamic-styles
+  - heading "When to use attrs?" [level=3]:
+    - link "When to use attrs?":
+      - /url: /docs/faqs#when-to-use-attrs
+  - heading "Why should I avoid declaring styled components in the render method?" [level=3]:
+    - link "Why should I avoid declaring styled components in the render method?":
+      - /url: /docs/faqs#why-should-i-avoid-declaring-styled-components-in-the-render-method
+  - heading "Can I nest rules?" [level=3]:
+    - link "Can I nest rules?":
+      - /url: /docs/faqs#can-i-nest-rules
+  - heading "How can I override styles with higher specificity?" [level=3]:
+    - link "How can I override styles with higher specificity?":
+      - /url: /docs/faqs#how-can-i-override-styles-with-higher-specificity
+  - heading "How can I override inline styles?" [level=3]:
+    - link "How can I override inline styles?":
+      - /url: /docs/faqs#how-can-i-override-inline-styles
+  - heading "Can I use css frameworks?" [level=3]:
+    - link "Can I use css frameworks?":
+      - /url: /docs/faqs#can-i-use-css-frameworks
+  - heading "Troubleshooting" [level=4]
+  - heading "Why am I getting HTML attribute warnings?" [level=3]:
+    - link "Why am I getting HTML attribute warnings?":
+      - /url: /docs/faqs#why-am-i-getting-html-attribute-warnings
+  - heading "Why do my DOM nodes have two classes?" [level=3]:
+    - link "Why do my DOM nodes have two classes?":
+      - /url: /docs/faqs#why-do-my-dom-nodes-have-two-classes
+  - heading "Why am I getting a warning about several instances of module on the page?" [level=3]:
+    - link "Why am I getting a warning about several instances of module on the page?":
+      - /url: /docs/faqs#why-am-i-getting-a-warning-about-several-instances-of-module-on-the-page
+  - heading "How do I fix flickering text after server side rendering?" [level=3]:
+    - link "How do I fix flickering text after server side rendering?":
+      - /url: /docs/faqs#how-do-i-fix-flickering-text-after-server-side-rendering
+  - heading "How can I fix issues when using npm link or yarn link?" [level=3]:
+    - link "How can I fix issues when using npm link or yarn link?":
+      - /url: /docs/faqs#how-can-i-fix-issues-when-using-npm-link-or-yarn-link
+  - heading "Missing Declarations for styled-components/native?" [level=3]:
+    - link "Missing Declarations for styled-components/native?":
+      - /url: /docs/faqs#missing-declarations-for-styled-componentsnative
+  - heading "General" [level=4]
+  - heading "Which browsers are supported?" [level=3]:
+    - link "Which browsers are supported?":
+      - /url: /docs/faqs#which-browsers-are-supported
+  - heading "I am a library author. Should I bundle styled-components with my library?" [level=3]:
+    - link "I am a library author. Should I bundle styled-components with my library?":
+      - /url: /docs/faqs#i-am-a-library-author.-should-i-bundle-styled-components-with-my-library
+- alert

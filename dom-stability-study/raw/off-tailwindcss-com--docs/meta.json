@@ -1,0 +1,65 @@
+{
+ "slug": "off-tailwindcss-com--docs",
+ "url": "https://tailwindcss.com/docs",
+ "measure_url": "",
+ "started": "2026-12-10T08:01:13.683Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://tailwindcss.com/docs/installation/using-vite",
+   "log": [
+    "goto 200 284ms",
+    "load: networkidle 4739ms",
+    "load: quiet 0ms"
+   ],
+   "n": 997,
+   "roots": 1,
+   "inter": 252,
+   "ms": 397
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://tailwindcss.com/docs/installation/using-vite",
+   "log": [
+    "goto 200 289ms",
+    "load: networkidle 4131ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 0ms",
+    "run3-forward: quiet 0ms",
+    "run3-back: networkidle 0ms",
+    "run3-back: quiet 0ms"
+   ],
+   "n": 997,
+   "roots": 1,
+   "inter": 252,
+   "ms": 343
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://tailwindcss.com/docs/editor-setup",
+    "text": "Editor setup"
+   },
+   "backMethod": "history.back",
+   "endUrl": "https://tailwindcss.com/docs/installation/using-vite",
+   "startUrl": "https://tailwindcss.com/docs/installation/using-vite",
+   "cap": {
+    "n": 997,
+    "roots": 1,
+    "inter": 252,
+    "ms": 453
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:01:35.565Z",
+ "result": "ok"
+}

@@ -1,0 +1,65 @@
+{
+ "slug": "p-redbullmusicacademy-com",
+ "url": "https://www.redbullmusicacademy.com/",
+ "measure_url": "",
+ "started": "2026-12-10T08:06:37.754Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://www.redbullmusicacademy.com/",
+   "log": [
+    "goto 200 874ms",
+    "load: networkidle 2369ms",
+    "load: quiet 0ms"
+   ],
+   "n": 157,
+   "roots": 1,
+   "inter": 27,
+   "ms": 114
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://www.redbullmusicacademy.com/",
+   "log": [
+    "goto 200 377ms",
+    "load: networkidle 1631ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 1ms",
+    "run3-forward: quiet 1803ms",
+    "run3-back: networkidle 1ms",
+    "run3-back: quiet 0ms"
+   ],
+   "n": 157,
+   "roots": 1,
+   "inter": 27,
+   "ms": 169
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://www.redbullmusicacademy.com/about",
+    "text": "About"
+   },
+   "backMethod": "click-nav-link",
+   "endUrl": "https://www.redbullmusicacademy.com/",
+   "startUrl": "https://www.redbullmusicacademy.com/",
+   "cap": {
+    "n": 157,
+    "roots": 1,
+    "inter": 27,
+    "ms": 84
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:06:56.361Z",
+ "result": "ok"
+}

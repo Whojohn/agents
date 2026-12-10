@@ -1,0 +1,71 @@
+{
+ "slug": "admin-react-admin",
+ "url": "https://marmelab.com/react-admin-demo/#/login",
+ "measure_url": "",
+ "started": "2026-12-10T07:58:42.780Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://marmelab.com/react-admin-demo/#/",
+   "log": [
+    "goto 200 419ms",
+    "load: networkidle 1294ms",
+    "load: quiet 0ms",
+    "login click ok",
+    "after-login: networkidle 1ms",
+    "after-login: quiet 0ms"
+   ],
+   "n": 1355,
+   "roots": 2,
+   "inter": 105,
+   "ms": 462
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://marmelab.com/react-admin-demo/#/",
+   "log": [
+    "goto 200 298ms",
+    "load: networkidle 1037ms",
+    "load: quiet 0ms",
+    "login click ok",
+    "after-login: networkidle 0ms",
+    "after-login: quiet 0ms",
+    "run3-forward: networkidle 0ms",
+    "run3-forward: quiet 0ms",
+    "run3-back: networkidle 0ms",
+    "run3-back: quiet 0ms"
+   ],
+   "n": 1640,
+   "roots": 2,
+   "inter": 123,
+   "ms": 453
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://marmelab.com/react-admin-demo/#/orders",
+    "text": "Orders"
+   },
+   "backMethod": "history.back",
+   "endUrl": "https://marmelab.com/react-admin-demo/#/",
+   "startUrl": "https://marmelab.com/react-admin-demo/#/",
+   "cap": {
+    "n": 1641,
+    "roots": 2,
+    "inter": 123,
+    "ms": 598
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T07:59:03.075Z",
+ "result": "ok"
+}

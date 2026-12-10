@@ -1,0 +1,195 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - link "Back to home" [ref=e5] [cursor=pointer]:
+        - /url: /
+    - complementary [ref=e41]:
+      - text: ☀️
+      - generic [ref=e42]:
+        - generic [ref=e44]:
+          - generic [ref=e45]: Overview
+          - generic [ref=e48]:
+            - link "Getting Started" [ref=e49] [cursor=pointer]:
+              - /url: /documentation/getting-started/
+            - link "Styling" [ref=e53] [cursor=pointer]:
+              - /url: /documentation/styling/
+            - link "Theming" [ref=e57] [cursor=pointer]:
+              - /url: /documentation/theming/
+            - link "Composition" [ref=e61] [cursor=pointer]:
+              - /url: /documentation/style-composition/
+            - link "Test Environments" [ref=e65] [cursor=pointer]:
+              - /url: /documentation/test-environments/
+        - generic [ref=e70]:
+          - generic [ref=e71]: API
+          - generic [ref=e74]:
+            - link "style" [ref=e75] [cursor=pointer]:
+              - /url: /documentation/api/style/
+            - link "styleVariants" [ref=e79] [cursor=pointer]:
+              - /url: /documentation/api/style-variants/
+            - link "createVar" [ref=e83] [cursor=pointer]:
+              - /url: /documentation/api/create-var/
+            - link "fallbackVar" [ref=e87] [cursor=pointer]:
+              - /url: /documentation/api/fallback-var/
+            - link "createTheme" [ref=e91] [cursor=pointer]:
+              - /url: /documentation/api/create-theme/
+            - link "createThemeContract" [ref=e95] [cursor=pointer]:
+              - /url: /documentation/api/create-theme-contract/
+            - link "assignVars" [ref=e99] [cursor=pointer]:
+              - /url: /documentation/api/assign-vars/
+            - link "fontFace" [ref=e103] [cursor=pointer]:
+              - /url: /documentation/api/font-face/
+            - link "keyframes" [ref=e107] [cursor=pointer]:
+              - /url: /documentation/api/keyframes/
+            - link "createContainer" [ref=e111] [cursor=pointer]:
+              - /url: /documentation/api/create-container/
+            - link "layer" [ref=e115] [cursor=pointer]:
+              - /url: /documentation/api/layer/
+            - link "createViewTransition" [ref=e119] [cursor=pointer]:
+              - /url: /documentation/api/create-view-transition/
+            - link "addFunctionSerializer" [ref=e123] [cursor=pointer]:
+              - /url: /documentation/api/add-function-serializer/
+        - generic [ref=e128]:
+          - generic [ref=e129]: Global API
+          - generic [ref=e132]:
+            - link "globalStyle" [ref=e133] [cursor=pointer]:
+              - /url: /documentation/global-api/global-style/
+            - link "createGlobalTheme" [ref=e137] [cursor=pointer]:
+              - /url: /documentation/global-api/create-global-theme/
+            - link "createGlobalThemeContract" [ref=e141] [cursor=pointer]:
+              - /url: /documentation/global-api/create-global-theme-contract/
+            - link "globalFontFace" [ref=e145] [cursor=pointer]:
+              - /url: /documentation/global-api/global-font-face/
+            - link "createGlobalVar" [ref=e149] [cursor=pointer]:
+              - /url: /documentation/global-api/create-global-var/
+            - link "globalKeyframes" [ref=e153] [cursor=pointer]:
+              - /url: /documentation/global-api/global-keyframes/
+            - link "globalLayer" [ref=e157] [cursor=pointer]:
+              - /url: /documentation/global-api/global-layer/
+        - generic [ref=e162]:
+          - generic [ref=e163]: Packages
+          - generic [ref=e166]:
+            - link "Sprinkles" [ref=e167] [cursor=pointer]:
+              - /url: /documentation/packages/sprinkles/
+            - link "Recipes" [ref=e171] [cursor=pointer]:
+              - /url: /documentation/packages/recipes/
+            - link "Dynamic" [ref=e175] [cursor=pointer]:
+              - /url: /documentation/packages/dynamic/
+            - link "CSS Utils" [ref=e179] [cursor=pointer]:
+              - /url: /documentation/packages/css-utils/
+        - generic [ref=e184]:
+          - generic [ref=e185]: Integrations
+          - generic [ref=e188]:
+            - link "Astro" [ref=e189] [cursor=pointer]:
+              - /url: /documentation/integrations/astro/
+            - link "esbuild" [ref=e193] [cursor=pointer]:
+              - /url: /documentation/integrations/esbuild/
+            - link "Gatsby" [ref=e197] [cursor=pointer]:
+              - /url: /documentation/integrations/gatsby/
+            - link "Next.js" [ref=e201] [cursor=pointer]:
+              - /url: /documentation/integrations/next/
+            - link "Parcel" [ref=e205] [cursor=pointer]:
+              - /url: /documentation/integrations/parcel/
+            - link "Remix" [ref=e209] [cursor=pointer]:
+              - /url: /documentation/integrations/remix/
+            - link "Rollup" [ref=e213] [cursor=pointer]:
+              - /url: /documentation/integrations/rollup/
+            - link "Vite" [ref=e217] [cursor=pointer]:
+              - /url: /documentation/integrations/vite/
+            - link "Webpack" [ref=e221] [cursor=pointer]:
+              - /url: /documentation/integrations/webpack/
+        - generic [ref=e226]:
+          - generic [ref=e227]: Community
+          - generic [ref=e230]:
+            - link "GitHub" [ref=e231] [cursor=pointer]:
+              - /url: https://github.com/vanilla-extract-css/vanilla-extract
+            - link "Discussions" [ref=e234] [cursor=pointer]:
+              - /url: https://github.com/vanilla-extract-css/vanilla-extract/discussions
+            - link "Discord" [ref=e237] [cursor=pointer]:
+              - /url: https://discord.gg/6nCfPwwz6w
+    - generic [ref=e241]:
+      - button "Search" [ref=e243] [cursor=pointer]:
+        - generic [ref=e248]: K
+      - button "☀️" [ref=e253] [cursor=pointer]
+  - main [ref=e255]:
+    - generic [ref=e258]:
+      - heading [level=1] [ref=e259]:
+        - link "Getting Started" [ref=e260] [cursor=pointer]:
+          - /url: "#getting-started"
+      - heading [level=2] [ref=e261]:
+        - link "Installation" [ref=e264] [cursor=pointer]:
+          - /url: "#installation"
+      - code [ref=e275]: npm install @vanilla-extract/css
+      - heading [level=2] [ref=e276]:
+        - link "Bundler Integration" [ref=e279] [cursor=pointer]:
+          - /url: "#bundler-integration"
+      - paragraph [ref=e280]:
+        - generic [ref=e281]: Vanilla-extract requires that you have set up a bundler and configured it to handle CSS. This allows your styles to be handled the same as any other dependencies in your code, importing and bundling only what is required.
+      - paragraph [ref=e282]:
+        - generic [ref=e283]: "Install your integration of preference:"
+      - list [ref=e284]:
+        - listitem [ref=e285]:
+          - link "vite" [ref=e286] [cursor=pointer]:
+            - /url: /documentation/integrations/vite/
+        - listitem [ref=e287]:
+          - link "esbuild" [ref=e288] [cursor=pointer]:
+            - /url: /documentation/integrations/esbuild/
+        - listitem [ref=e289]:
+          - link "webpack" [ref=e290] [cursor=pointer]:
+            - /url: /documentation/integrations/webpack/
+        - listitem [ref=e291]:
+          - link "next" [ref=e292] [cursor=pointer]:
+            - /url: /documentation/integrations/next/
+        - listitem [ref=e293]:
+          - link "parcel" [ref=e294] [cursor=pointer]:
+            - /url: /documentation/integrations/parcel/
+        - listitem [ref=e295]:
+          - link "rollup" [ref=e296] [cursor=pointer]:
+            - /url: /documentation/integrations/rollup/
+        - listitem [ref=e297]:
+          - link "gatsby" [ref=e298] [cursor=pointer]:
+            - /url: /documentation/integrations/gatsby/
+      - heading [level=2] [ref=e299]:
+        - link "Create a style" [ref=e302] [cursor=pointer]:
+          - /url: "#create-a-style"
+      - paragraph [ref=e303]:
+        - generic [ref=e304]:
+          - text: A stylesheet can be made by adding a
+          - code [ref=e305]: .css.ts
+          - text: file into your project.
+      - paragraph [ref=e306]:
+        - generic [ref=e307]: "For example:"
+      - generic [ref=e311]:
+        - generic [ref=e312]: styles.css.ts
+        - generic [ref=e320]:
+          - code [ref=e325]: "import { style } from '@vanilla-extract/css'; export const container = style({ padding: 10 });"
+          - generic [ref=e327]:
+            - generic [ref=e328]: CSS
+            - code [ref=e335]: ".styles_container__1e1toqw0 { padding: 10px; }"
+      - paragraph [ref=e336]:
+        - generic [ref=e337]: "Importantly, this does two things:"
+      - list [ref=e338]:
+        - listitem [ref=e339]: creates a locally scoped class
+        - listitem [ref=e340]: exports the generated class name.
+      - heading [level=2] [ref=e341]:
+        - link "Apply the style" [ref=e344] [cursor=pointer]:
+          - /url: "#apply-the-style"
+      - paragraph [ref=e345]:
+        - generic [ref=e346]: To apply the style to an element, we need to import it from our stylesheet.
+      - paragraph [ref=e347]:
+        - generic [ref=e348]:
+          - text: By importing the style we receive the scoped class name that was generated and we can apply it to the
+          - code [ref=e349]: class
+          - text: attribute on the element.
+      - generic [ref=e353]:
+        - radio "app.ts" [checked]
+        - generic [ref=e354] [cursor=pointer]: app.ts
+        - code [ref=e367]: "import { container } from './styles.css.ts'; document.write(` <section class=\"${container}\"> ... </section> `);"
+        - radio "styles.css.ts"
+        - generic [ref=e368] [cursor=pointer]: styles.css.ts
+      - paragraph [ref=e374]:
+        - generic [ref=e375]: As a side effect of this import, the CSS is also processed by the selected bundler integration and handled accordingly.
+      - link "Next Styling" [ref=e378] [cursor=pointer]:
+        - /url: /documentation/styling/
+        - generic [ref=e379]:
+          - generic [ref=e380]: Next
+          - text: Styling

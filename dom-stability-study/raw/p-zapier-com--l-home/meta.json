@@ -1,0 +1,52 @@
+{
+ "slug": "p-zapier-com--l-home",
+ "url": "https://zapier.com/l/home",
+ "measure_url": "",
+ "started": "2026-12-10T08:26:26.290Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://zapier.com/s/home",
+   "log": [
+    "goto 200 471ms",
+    "load: networkidle TIMEOUT after 30001ms",
+    "load: quiet TIMEOUT 1000ms (inflight 1)"
+   ],
+   "n": 562,
+   "roots": 2,
+   "inter": 46,
+   "ms": 226
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://zapier.com/s/home",
+   "log": [
+    "goto 200 487ms",
+    "load: networkidle TIMEOUT after 30001ms",
+    "load: quiet TIMEOUT 1000ms (inflight 1)"
+   ],
+   "n": 562,
+   "roots": 2,
+   "inter": 46,
+   "ms": 272
+  },
+  "run3": {
+   "status": "click-failed",
+   "choice": {
+    "kind": "a",
+    "href": "https://zapier.com/s/home#main",
+    "text": "Skip to content"
+   },
+   "error": "page.click: Timeout 10000ms exceeded."
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:27:46.935Z",
+ "result": "ok"
+}

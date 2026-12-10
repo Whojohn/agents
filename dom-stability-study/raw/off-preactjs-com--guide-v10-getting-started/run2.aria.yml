@@ -1,0 +1,418 @@
+- banner:
+  - link "We stand with Ukraine. Show your support 🇺🇦":
+    - /url: https://u24.gov.ua/
+  - navigation "Main navigation":
+    - link "Home":
+      - /url: /
+      - img "Preact Logo"
+      - text: Preact
+    - link "Tutorial":
+      - /url: /tutorial
+    - link "Guide":
+      - /url: /guide/v11/getting-started
+    - button "About ▼"
+    - link "Blog":
+      - /url: /blog
+    - link "REPL":
+      - /url: /repl
+  - button "Search"
+  - link "v11.3.0":
+    - /url: https://github.com/preactjs/preact/releases/tag/11.3.0
+  - link "Browse the code on GitHub":
+    - /url: https://github.com/preactjs/preact
+  - link "Follow us on Twitter":
+    - /url: https://twitter.com/preactjs
+  - link "Follow us on Bluesky":
+    - /url: https://bsky.app/profile/preactjs.com
+  - link "Chat with us on Slack":
+    - /url: http://chat.preactjs.com/
+  - button "Select your language": ▼
+  - link "Help Support Us":
+    - /url: https://opencollective.com/preact
+- main:
+  - complementary:
+    - text: "Version:"
+    - combobox "Version:":
+      - option "11.x (current)"
+      - option "10.x" [selected]
+      - option "8.x"
+    - navigation "Sidebar Navigation":
+      - heading "Introduction" [level=3]
+      - link "Getting Started":
+        - /url: /guide/v10/getting-started
+      - link "What's new?":
+        - /url: /guide/v10/whats-new
+      - link "Upgrading from 8.x":
+        - /url: /guide/v10/upgrade-guide
+      - link "Differences to React":
+        - /url: /guide/v10/differences-to-react
+      - heading "Essentials" [level=3]
+      - link "Components":
+        - /url: /guide/v10/components
+      - link "Hooks":
+        - /url: /guide/v10/hooks
+      - link "Signals":
+        - /url: /guide/v10/signals
+      - link "Forms":
+        - /url: /guide/v10/forms
+      - link "References":
+        - /url: /guide/v10/refs
+      - link "Context":
+        - /url: /guide/v10/context
+      - heading "Debug & Test" [level=3]
+      - link "Debugging Tools":
+        - /url: /guide/v10/debugging
+      - link "Preact Testing Library":
+        - /url: /guide/v10/preact-testing-library
+      - link "Unit Testing with Enzyme":
+        - /url: /guide/v10/unit-testing-with-enzyme
+      - heading "Advanced" [level=3]
+      - link "API Reference":
+        - /url: /guide/v10/api-reference
+      - link "Web Components":
+        - /url: /guide/v10/web-components
+      - link "Server-Side Rendering":
+        - /url: /guide/v10/server-side-rendering
+      - link "Option Hooks":
+        - /url: /guide/v10/options
+      - link "TypeScript":
+        - /url: /guide/v10/typescript
+      - link "No-Build Workflows":
+        - /url: /guide/v10/no-build-workflows
+      - heading "Libraries" [level=3]
+      - link "preact-iso":
+        - /url: /guide/v10/preact-iso
+      - link "preact-custom-element":
+        - /url: /guide/v10/preact-custom-element
+      - link "preact-root-fragment":
+        - /url: /guide/v10/preact-root-fragment
+  - text: You are viewing the documentation for an older version of Preact. Switch to the
+  - link "current version":
+    - /url: /guide/v11/getting-started
+  - text: .
+  - link "Edit this Page":
+    - /url: https://github.com/preactjs/preact-www/tree/master/content/en/guide/v10/getting-started.md
+  - heading "Getting Started" [level=1]
+  - paragraph:
+    - text: New to Preact? New to Virtual DOM? Check out the
+    - link "tutorial":
+      - /url: /tutorial
+    - text: .
+  - paragraph:
+    - text: This guide helps you get up and running to start developing Preact apps, using 3 popular options. If you're new to Preact, we recommend starting with
+    - link "Vite":
+      - /url: "#create-a-vite-powered-preact-app"
+    - text: .
+  - separator
+  - navigation "Table of Contents":
+    - list:
+      - listitem:
+        - link "No build tools route":
+          - /url: "#no-build-tools-route"
+        - list:
+          - listitem:
+            - link "Alternatives to JSX":
+              - /url: "#alternatives-to-jsx"
+      - listitem:
+        - link "Create a Vite-Powered Preact App":
+          - /url: "#create-a-vite-powered-preact-app"
+        - list:
+          - listitem:
+            - link "Getting ready for development":
+              - /url: "#getting-ready-for-development"
+          - listitem:
+            - link "Making a production build":
+              - /url: "#making-a-production-build"
+      - listitem:
+        - link "Integrating Into An Existing Pipeline":
+          - /url: "#integrating-into-an-existing-pipeline"
+        - list:
+          - listitem:
+            - link "Setting up JSX":
+              - /url: "#setting-up-jsx"
+          - listitem:
+            - link "Aliasing React to Preact":
+              - /url: "#aliasing-react-to-preact"
+            - list:
+              - listitem:
+                - link "Aliasing in Webpack":
+                  - /url: "#aliasing-in-webpack"
+              - listitem:
+                - link "Aliasing in Node":
+                  - /url: "#aliasing-in-node"
+              - listitem:
+                - link "Aliasing in Parcel":
+                  - /url: "#aliasing-in-parcel"
+              - listitem:
+                - link "Aliasing in Rollup":
+                  - /url: "#aliasing-in-rollup"
+              - listitem:
+                - link "Aliasing in Jest":
+                  - /url: "#aliasing-in-jest"
+              - listitem:
+                - link "Aliasing in TypeScript":
+                  - /url: "#aliasing-in-typescript"
+              - listitem:
+                - link "Aliasing with Import Maps":
+                  - /url: "#aliasing-with-import-maps"
+  - separator
+  - 'heading "Link to: No build tools route (#no-build-tools-route) No build tools route" [level=2]':
+    - 'link "Link to: No build tools route (#no-build-tools-route)"':
+      - /url: "#no-build-tools-route"
+      - 'img "Link to: No build tools route (#no-build-tools-route)"'
+    - text: No build tools route
+  - paragraph: "Preact is packaged to be used directly in the browser, and doesn't require any build or tools:"
+  - code: "<script type=\"module\"> import { h, render } from 'https://esm.sh/preact'; // Create your app const app = h('h1', null, 'Hello World!'); render(app, document.body); </script>"
+  - paragraph: The primary drawback of developing this way is the lack of JSX, which requires a build step. An ergonomic and performant alternative to JSX is documented in the next section.
+  - 'heading "Link to: Alternatives to JSX (#alternatives-to-jsx) Alternatives to JSX" [level=3]':
+    - 'link "Link to: Alternatives to JSX (#alternatives-to-jsx)"':
+      - /url: "#alternatives-to-jsx"
+      - 'img "Link to: Alternatives to JSX (#alternatives-to-jsx)"'
+    - text: Alternatives to JSX
+  - paragraph:
+    - text: Writing raw
+    - code: h
+    - text: or
+    - code: createElement
+    - text: calls can be tedious. JSX has the advantage of looking similar to HTML, which makes it easier to understand for many developers in our experience. JSX requires a build step though, so we highly recommend an alternative called
+    - link "HTM":
+      - /url: https://github.com/developit/htm
+    - text: .
+  - paragraph:
+    - link "HTM":
+      - /url: https://github.com/developit/htm
+    - text: is a JSX-like syntax that works in standard JavaScript. Instead of requiring a build step, it uses JavaScript's own
+    - link "Tagged Templates":
+      - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals#Tagged_templates
+    - text: syntax, which was added in 2015 and is supported in
+    - link "all modern browsers":
+      - /url: https://caniuse.com/#feat=template-literals
+    - text: . This is an increasingly popular way to write Preact apps, since there are fewer moving parts to understand than a traditional front-end build tooling setup.
+  - code: "<script type=\"module\"> import { h, render } from 'https://esm.sh/preact'; import htm from 'https://esm.sh/htm'; // Initialize htm with Preact const html = htm.bind(h); function App(props) { return html`<h1>Hello ${props.name}!</h1>`; } render(html`<${App} name=\"World\" />`, document.body); </script>"
+  - blockquote:
+    - paragraph:
+      - strong: "Tip:"
+      - text: "HTM also provides a convenient single-import Preact version:"
+    - paragraph:
+      - code: "import { html, render } from 'https://esm.sh/htm/preact/standalone'"
+  - paragraph:
+    - text: For a more scalable solution, see
+    - link "Import Maps -- Basic Usage":
+      - /url: /guide/v10/no-build-workflows#basic-usage
+    - text: ", and for more information on HTM, check out its"
+    - link "documentation":
+      - /url: https://github.com/developit/htm
+    - text: .
+  - 'heading "Link to: Create a Vite-Powered Preact App (#create-a-vite-powered-preact-app) Create a Vite-Powered Preact App" [level=2]':
+    - 'link "Link to: Create a Vite-Powered Preact App (#create-a-vite-powered-preact-app)"':
+      - /url: "#create-a-vite-powered-preact-app"
+      - 'img "Link to: Create a Vite-Powered Preact App (#create-a-vite-powered-preact-app)"'
+    - text: Create a Vite-Powered Preact App
+  - paragraph:
+    - link "Vite":
+      - /url: https://vitejs.dev
+    - text: has become an incredibly popular tool for building applications across many frameworks in the past couple of years, and Preact is no exception. It's built upon popular tooling like ES modules, Rollup, and ESBuild. Vite, through our initializer or their Preact template, requires no configuration or prior knowledge to get started and this simplicity makes it a very popular way to use Preact.
+  - paragraph:
+    - text: To get up and running with Vite quickly, you can use our initializer
+    - code: create-preact
+    - text: ". This is an interactive command-line interface (CLI) app that can be run in the terminal on your machine. Using it, you can create a new application by running the following:"
+  - code: npm init preact
+  - paragraph:
+    - text: This will walk you through creating a new Preact app and gives you some options such as TypeScript, routing (via
+    - code: preact-iso
+    - text: ), and ESLint support.
+  - blockquote:
+    - paragraph:
+      - strong: "Tip:"
+      - text: None of these decisions need to be final, you can always add or remove them from your project later if you change your mind.
+  - 'heading "Link to: Getting ready for development (#getting-ready-for-development) Getting ready for development" [level=3]':
+    - 'link "Link to: Getting ready for development (#getting-ready-for-development)"':
+      - /url: "#getting-ready-for-development"
+      - 'img "Link to: Getting ready for development (#getting-ready-for-development)"'
+    - text: Getting ready for development
+  - paragraph: "Now we're ready to start our application. To start a development server, run the following command inside your newly generated project folder:"
+  - code: "# Go into the generated project folder cd my-preact-app # Start a development server npm run dev"
+  - paragraph: Once the server has started, it will print a local development URL to open in your browser. Now you're ready to start coding your app!
+  - 'heading "Link to: Making a production build (#making-a-production-build) Making a production build" [level=3]':
+    - 'link "Link to: Making a production build (#making-a-production-build)"':
+      - /url: "#making-a-production-build"
+      - 'img "Link to: Making a production build (#making-a-production-build)"'
+    - text: Making a production build
+  - paragraph:
+    - text: There comes a time when you need to deploy your app somewhere. Vite ships with a handy
+    - code: build
+    - text: command which will generate a highly-optimized production build.
+  - code: npm run build
+  - paragraph:
+    - text: Upon completion, you'll have a new
+    - code: dist/
+    - text: folder which can be deployed directly to a server.
+  - blockquote:
+    - paragraph:
+      - text: For a full list of all available commands and their options, check out the
+      - link "Vite CLI Documentation":
+        - /url: https://vitejs.dev/guide/cli.html
+      - text: .
+  - 'heading "Link to: Integrating Into An Existing Pipeline (#integrating-into-an-existing-pipeline) Integrating Into An Existing Pipeline" [level=2]':
+    - 'link "Link to: Integrating Into An Existing Pipeline (#integrating-into-an-existing-pipeline)"':
+      - /url: "#integrating-into-an-existing-pipeline"
+      - 'img "Link to: Integrating Into An Existing Pipeline (#integrating-into-an-existing-pipeline)"'
+    - text: Integrating Into An Existing Pipeline
+  - paragraph:
+    - text: If you already have an existing tooling pipeline set up, it's very likely that this includes a bundler. The most popular choices are
+    - link "webpack":
+      - /url: https://webpack.js.org/
+    - text: ","
+    - link "rollup":
+      - /url: https://rollupjs.org
+    - text: or
+    - link "parcel":
+      - /url: https://parceljs.org/
+    - text: . Preact works out of the box with all of them, no major changes needed!
+  - 'heading "Link to: Setting up JSX (#setting-up-jsx) Setting up JSX" [level=3]':
+    - 'link "Link to: Setting up JSX (#setting-up-jsx)"':
+      - /url: "#setting-up-jsx"
+      - 'img "Link to: Setting up JSX (#setting-up-jsx)"'
+    - text: Setting up JSX
+  - paragraph:
+    - text: To transpile JSX, you need a Babel plugin that converts it to valid JavaScript code. The one we all use is
+    - link "@babel/plugin-transform-react-jsx":
+      - /url: https://babeljs.io/docs/en/babel-plugin-transform-react-jsx
+    - text: ". Once installed, you need to specify the function for JSX that should be used:"
+  - code: "{ \"plugins\": [ [ \"@babel/plugin-transform-react-jsx\", { \"pragma\": \"h\", \"pragmaFrag\": \"Fragment\" } ] ] }"
+  - blockquote:
+    - paragraph:
+      - link "Babel":
+        - /url: https://babeljs.io/
+      - text: has some of the best documentation out there. We highly recommend checking it out for questions surrounding Babel and how to set it up.
+  - 'heading "Link to: Aliasing React to Preact (#aliasing-react-to-preact) Aliasing React to Preact" [level=3]':
+    - 'link "Link to: Aliasing React to Preact (#aliasing-react-to-preact)"':
+      - /url: "#aliasing-react-to-preact"
+      - 'img "Link to: Aliasing React to Preact (#aliasing-react-to-preact)"'
+    - text: Aliasing React to Preact
+  - paragraph:
+    - text: At some point, you'll probably want to make use of the vast React ecosystem. Libraries and Components originally written for React work seamlessly with our compatibility layer. To make use of it, we need to point all
+    - code: react
+    - text: and
+    - code: react-dom
+    - text: imports to Preact. This step is called
+    - emphasis: aliasing.
+  - blockquote:
+    - paragraph:
+      - strong: "Note:"
+      - text: If you're using Vite (via
+      - code: "@preact/preset-vite"
+      - text: ), Preact CLI, or WMR, these aliases are automatically handled for you by default.
+  - 'heading "Link to: Aliasing in Webpack (#aliasing-in-webpack) Aliasing in Webpack" [level=4]':
+    - 'link "Link to: Aliasing in Webpack (#aliasing-in-webpack)"':
+      - /url: "#aliasing-in-webpack"
+      - 'img "Link to: Aliasing in Webpack (#aliasing-in-webpack)"'
+    - text: Aliasing in Webpack
+  - paragraph:
+    - text: To alias any package in Webpack, you need to add the
+    - code: resolve.alias
+    - text: section to your config. Depending on the configuration you're using, this section may already be present, but missing the aliases for Preact.
+  - code: "const config = { //...snip resolve: { alias: { react: 'preact/compat', 'react-dom/test-utils': 'preact/test-utils', 'react-dom': 'preact/compat', // Must be below test-utils 'react/jsx-runtime': 'preact/jsx-runtime' } } };"
+  - 'heading "Link to: Aliasing in Node (#aliasing-in-node) Aliasing in Node" [level=4]':
+    - 'link "Link to: Aliasing in Node (#aliasing-in-node)"':
+      - /url: "#aliasing-in-node"
+      - 'img "Link to: Aliasing in Node (#aliasing-in-node)"'
+    - text: Aliasing in Node
+  - paragraph:
+    - text: When running in Node, bundler aliases (Webpack, Rollup, etc.) will not work, as can be seen in NextJS. To fix this, we can use aliases directly in our
+    - code: package.json
+    - text: ":"
+  - code: "{ \"dependencies\": { \"react\": \"npm:@preact/compat\", \"react-dom\": \"npm:@preact/compat\" } }"
+  - 'heading "Link to: Aliasing in Parcel (#aliasing-in-parcel) Aliasing in Parcel" [level=4]':
+    - 'link "Link to: Aliasing in Parcel (#aliasing-in-parcel)"':
+      - /url: "#aliasing-in-parcel"
+      - 'img "Link to: Aliasing in Parcel (#aliasing-in-parcel)"'
+    - text: Aliasing in Parcel
+  - paragraph:
+    - text: Parcel uses the standard
+    - code: package.json
+    - text: file to read configuration options under an
+    - code: alias
+    - text: key.
+  - code: "{ \"alias\": { \"react\": \"preact/compat\", \"react-dom/test-utils\": \"preact/test-utils\", \"react-dom\": \"preact/compat\", \"react/jsx-runtime\": \"preact/jsx-runtime\" } }"
+  - 'heading "Link to: Aliasing in Rollup (#aliasing-in-rollup) Aliasing in Rollup" [level=4]':
+    - 'link "Link to: Aliasing in Rollup (#aliasing-in-rollup)"':
+      - /url: "#aliasing-in-rollup"
+      - 'img "Link to: Aliasing in Rollup (#aliasing-in-rollup)"'
+    - text: Aliasing in Rollup
+  - paragraph:
+    - text: To alias within Rollup, you'll need to install
+    - link "@rollup/plugin-alias":
+      - /url: https://github.com/rollup/plugins/tree/master/packages/alias
+    - text: . The plugin will need to be placed before your
+    - link "@rollup/plugin-node-resolve":
+      - /url: https://github.com/rollup/plugins/tree/master/packages/node-resolve
+  - code: "import alias from '@rollup/plugin-alias'; module.exports = { plugins: [ alias({ entries: [ { find: 'react', replacement: 'preact/compat' }, { find: 'react-dom/test-utils', replacement: 'preact/test-utils' }, { find: 'react-dom', replacement: 'preact/compat' }, { find: 'react/jsx-runtime', replacement: 'preact/jsx-runtime' } ] }) ] };"
+  - 'heading "Link to: Aliasing in Jest (#aliasing-in-jest) Aliasing in Jest" [level=4]':
+    - 'link "Link to: Aliasing in Jest (#aliasing-in-jest)"':
+      - /url: "#aliasing-in-jest"
+      - 'img "Link to: Aliasing in Jest (#aliasing-in-jest)"'
+    - text: Aliasing in Jest
+  - paragraph:
+    - link "Jest":
+      - /url: https://jestjs.io/
+    - text: "allows the rewriting of module paths similar to bundlers. These rewrites are configured using regular expressions in your Jest configuration:"
+  - code: "{ \"moduleNameMapper\": { \"^react$\": \"preact/compat\", \"^react-dom/test-utils$\": \"preact/test-utils\", \"^react-dom$\": \"preact/compat\", \"^react/jsx-runtime$\": \"preact/jsx-runtime\" } }"
+  - 'heading "Link to: Aliasing in TypeScript (#aliasing-in-typescript) Aliasing in TypeScript" [level=4]':
+    - 'link "Link to: Aliasing in TypeScript (#aliasing-in-typescript)"':
+      - /url: "#aliasing-in-typescript"
+      - 'img "Link to: Aliasing in TypeScript (#aliasing-in-typescript)"'
+    - text: Aliasing in TypeScript
+  - paragraph:
+    - text: TypeScript, even when used alongside a bundler, has its own process of resolving types. In order to ensure Preact's types are used in place of React's, you will want to add the following configuration to your
+    - code: tsconfig.json
+    - text: (or
+    - code: jsconfig.json
+    - text: "):"
+  - code: "{ \"compilerOptions\": { ... \"skipLibCheck\": true, \"baseUrl\": \"./\", \"paths\": { \"react\": [\"./node_modules/preact/compat/\"], \"react/jsx-runtime\": [\"./node_modules/preact/jsx-runtime\"], \"react-dom\": [\"./node_modules/preact/compat/\"], \"react-dom/*\": [\"./node_modules/preact/compat/*\"] } } }"
+  - paragraph:
+    - text: Additionally, you may want to enable
+    - code: skipLibCheck
+    - text: as we do in the example above. Some React libraries make use of types that may not be provided by
+    - code: preact/compat
+    - text: (though we do our best to fix these), and as such, these libraries could be the source of TypeScript compilation errors. By setting
+    - code: skipLibCheck
+    - text: ", you can tell TS that it doesn't need to do a full check of all"
+    - code: .d.ts
+    - text: files (usually these are limited to your libraries in
+    - code: node_modules
+    - text: ) which will fix these errors.
+  - 'heading "Link to: Aliasing with Import Maps (#aliasing-with-import-maps) Aliasing with Import Maps" [level=4]':
+    - 'link "Link to: Aliasing with Import Maps (#aliasing-with-import-maps)"':
+      - /url: "#aliasing-with-import-maps"
+      - 'img "Link to: Aliasing with Import Maps (#aliasing-with-import-maps)"'
+    - text: Aliasing with Import Maps
+  - code: "<script type=\"importmap\"> { \"imports\": { \"preact\": \"https://esm.sh/preact@10.23.1\", \"preact/\": \"https://esm.sh/preact@10.23.1/\", \"react\": \"https://esm.sh/preact@10.23.1/compat\", \"react/\": \"https://esm.sh/preact@10.23.1/compat/\", \"react-dom\": \"https://esm.sh/preact@10.23.1/compat\" } } </script>"
+  - paragraph:
+    - text: See also
+    - link "Import Maps -- Recipes and Common Patterns":
+      - /url: /guide/v10/no-build-workflows#recipes-and-common-patterns
+    - text: for more examples.
+  - paragraph:
+    - text: "Language:"
+    - 'combobox "Language: ?lang=en"':
+      - option "English" [selected]
+      - option "German"
+      - option "Spanish"
+      - option "French"
+      - option "Italian"
+      - option "Japanese"
+      - option "Korean"
+      - option "Brazilian Portuguese"
+      - option "Русский"
+      - option "Turkish"
+      - option "简体中文"
+    - code: "?lang=en"
+  - paragraph:
+    - text: Built by a bunch of
+    - link "lovely people":
+      - /url: https://github.com/preactjs/preact/graphs/contributors
+    - text: like
+    - link "@PepsRyuu":
+      - /url: https://github.com/PepsRyuu
+    - text: .

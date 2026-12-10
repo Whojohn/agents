@@ -1,0 +1,65 @@
+{
+ "slug": "p-avery-com",
+ "url": "https://www.avery.com/",
+ "measure_url": "",
+ "started": "2026-12-10T08:19:41.774Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://www.avery.com/",
+   "log": [
+    "goto 200 2213ms",
+    "load: networkidle 3205ms",
+    "load: quiet 0ms"
+   ],
+   "n": 773,
+   "roots": 3,
+   "inter": 99,
+   "ms": 310
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://www.avery.com/",
+   "log": [
+    "goto 200 1697ms",
+    "load: networkidle 3209ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 0ms",
+    "run3-forward: quiet TIMEOUT 15000ms (inflight 3)",
+    "run3-back: networkidle 1ms",
+    "run3-back: quiet TIMEOUT 15000ms (inflight 4)"
+   ],
+   "n": 725,
+   "roots": 3,
+   "inter": 98,
+   "ms": 291
+  },
+  "run3": {
+   "status": "captured",
+   "spa": false,
+   "choice": {
+    "kind": "a",
+    "href": "https://www.avery.com/blank/",
+    "text": "Blank Labels"
+   },
+   "backMethod": "click-nav-link",
+   "endUrl": "https://www.avery.com/blank/",
+   "startUrl": "https://www.avery.com/",
+   "cap": {
+    "n": 682,
+    "roots": 4,
+    "inter": 99,
+    "ms": 411
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:20:34.544Z",
+ "result": "ok"
+}

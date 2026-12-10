@@ -1,0 +1,869 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - link "Home" [ref=e8] [cursor=pointer]:
+          - /url: /
+        - button "Select version of library" [ref=e12]: v4.3
+      - generic [ref=e15]:
+        - button "Ctrl K" [ref=e16]
+        - link "Docs" [ref=e20] [cursor=pointer]:
+          - /url: /docs
+        - link "Play" [ref=e21] [cursor=pointer]:
+          - /url: https://play.tailwindcss.com/
+        - link "Blog" [ref=e22] [cursor=pointer]:
+          - /url: /blog
+        - link "Showcase" [ref=e23] [cursor=pointer]:
+          - /url: /showcase
+        - link "Partners" [ref=e24] [cursor=pointer]:
+          - /url: /partners
+        - link "Plus" [ref=e25] [cursor=pointer]:
+          - /url: /plus?ref=top
+        - link "GitHub repository" [ref=e35] [cursor=pointer]:
+          - /url: https://github.com/tailwindlabs/tailwindcss
+    - generic [ref=e38]:
+      - navigation [ref=e43]:
+        - generic [ref=e44]:
+          - heading "Getting started" [level=3] [ref=e45]
+          - list [ref=e46]:
+            - listitem [ref=e47]:
+              - link "Installation" [ref=e48] [cursor=pointer]:
+                - /url: /docs/installation
+            - listitem [ref=e49]:
+              - link "Editor setup" [ref=e50] [cursor=pointer]:
+                - /url: /docs/editor-setup
+            - listitem [ref=e51]:
+              - link "Compatibility" [ref=e52] [cursor=pointer]:
+                - /url: /docs/compatibility
+            - listitem [ref=e53]:
+              - link "Upgrade guide" [ref=e54] [cursor=pointer]:
+                - /url: /docs/upgrade-guide
+        - generic [ref=e55]:
+          - heading "Core concepts" [level=3] [ref=e56]
+          - list [ref=e57]:
+            - listitem [ref=e58]:
+              - link "Styling with utility classes" [ref=e59] [cursor=pointer]:
+                - /url: /docs/styling-with-utility-classes
+            - listitem [ref=e60]:
+              - link "Hover, focus, and other states" [ref=e61] [cursor=pointer]:
+                - /url: /docs/hover-focus-and-other-states
+            - listitem [ref=e62]:
+              - link "Responsive design" [ref=e63] [cursor=pointer]:
+                - /url: /docs/responsive-design
+            - listitem [ref=e64]:
+              - link "Dark mode" [ref=e65] [cursor=pointer]:
+                - /url: /docs/dark-mode
+            - listitem [ref=e66]:
+              - link "Theme variables" [ref=e67] [cursor=pointer]:
+                - /url: /docs/theme
+            - listitem [ref=e68]:
+              - link "Colors" [ref=e69] [cursor=pointer]:
+                - /url: /docs/colors
+            - listitem [ref=e70]:
+              - link "Adding custom styles" [ref=e71] [cursor=pointer]:
+                - /url: /docs/adding-custom-styles
+            - listitem [ref=e72]:
+              - link "Detecting classes in source files" [ref=e73] [cursor=pointer]:
+                - /url: /docs/detecting-classes-in-source-files
+            - listitem [ref=e74]:
+              - link "Functions and directives" [ref=e75] [cursor=pointer]:
+                - /url: /docs/functions-and-directives
+        - generic [ref=e76]:
+          - heading "Base styles" [level=3] [ref=e77]
+          - list [ref=e78]:
+            - listitem [ref=e79]:
+              - link "Preflight" [ref=e80] [cursor=pointer]:
+                - /url: /docs/preflight
+        - generic [ref=e81]:
+          - heading "Layout" [level=3] [ref=e82]
+          - list [ref=e83]:
+            - listitem [ref=e84]:
+              - link "aspect-ratio" [ref=e85] [cursor=pointer]:
+                - /url: /docs/aspect-ratio
+            - listitem [ref=e86]:
+              - link "columns" [ref=e87] [cursor=pointer]:
+                - /url: /docs/columns
+            - listitem [ref=e88]:
+              - link "break-after" [ref=e89] [cursor=pointer]:
+                - /url: /docs/break-after
+            - listitem [ref=e90]:
+              - link "break-before" [ref=e91] [cursor=pointer]:
+                - /url: /docs/break-before
+            - listitem [ref=e92]:
+              - link "break-inside" [ref=e93] [cursor=pointer]:
+                - /url: /docs/break-inside
+            - listitem [ref=e94]:
+              - link "box-decoration-break" [ref=e95] [cursor=pointer]:
+                - /url: /docs/box-decoration-break
+            - listitem [ref=e96]:
+              - link "box-sizing" [ref=e97] [cursor=pointer]:
+                - /url: /docs/box-sizing
+            - listitem [ref=e98]:
+              - link "display" [ref=e99] [cursor=pointer]:
+                - /url: /docs/display
+            - listitem [ref=e100]:
+              - link "float" [ref=e101] [cursor=pointer]:
+                - /url: /docs/float
+            - listitem [ref=e102]:
+              - link "clear" [ref=e103] [cursor=pointer]:
+                - /url: /docs/clear
+            - listitem [ref=e104]:
+              - link "isolation" [ref=e105] [cursor=pointer]:
+                - /url: /docs/isolation
+            - listitem [ref=e106]:
+              - link "object-fit" [ref=e107] [cursor=pointer]:
+                - /url: /docs/object-fit
+            - listitem [ref=e108]:
+              - link "object-position" [ref=e109] [cursor=pointer]:
+                - /url: /docs/object-position
+            - listitem [ref=e110]:
+              - link "overflow" [ref=e111] [cursor=pointer]:
+                - /url: /docs/overflow
+            - listitem [ref=e112]:
+              - link "overscroll-behavior" [ref=e113] [cursor=pointer]:
+                - /url: /docs/overscroll-behavior
+            - listitem [ref=e114]:
+              - link "position" [ref=e115] [cursor=pointer]:
+                - /url: /docs/position
+            - listitem [ref=e116]:
+              - link "top / right / bottom / left" [ref=e117] [cursor=pointer]:
+                - /url: /docs/top-right-bottom-left
+            - listitem [ref=e118]:
+              - link "visibility" [ref=e119] [cursor=pointer]:
+                - /url: /docs/visibility
+            - listitem [ref=e120]:
+              - link "z-index" [ref=e121] [cursor=pointer]:
+                - /url: /docs/z-index
+        - generic [ref=e122]:
+          - heading "Flexbox & Grid" [level=3] [ref=e123]
+          - list [ref=e124]:
+            - listitem [ref=e125]:
+              - link "flex-basis" [ref=e126] [cursor=pointer]:
+                - /url: /docs/flex-basis
+            - listitem [ref=e127]:
+              - link "flex-direction" [ref=e128] [cursor=pointer]:
+                - /url: /docs/flex-direction
+            - listitem [ref=e129]:
+              - link "flex-wrap" [ref=e130] [cursor=pointer]:
+                - /url: /docs/flex-wrap
+            - listitem [ref=e131]:
+              - link "flex" [ref=e132] [cursor=pointer]:
+                - /url: /docs/flex
+            - listitem [ref=e133]:
+              - link "flex-grow" [ref=e134] [cursor=pointer]:
+                - /url: /docs/flex-grow
+            - listitem [ref=e135]:
+              - link "flex-shrink" [ref=e136] [cursor=pointer]:
+                - /url: /docs/flex-shrink
+            - listitem [ref=e137]:
+              - link "order" [ref=e138] [cursor=pointer]:
+                - /url: /docs/order
+            - listitem [ref=e139]:
+              - link "grid-template-columns" [ref=e140] [cursor=pointer]:
+                - /url: /docs/grid-template-columns
+            - listitem [ref=e141]:
+              - link "grid-column" [ref=e142] [cursor=pointer]:
+                - /url: /docs/grid-column
+            - listitem [ref=e143]:
+              - link "grid-template-rows" [ref=e144] [cursor=pointer]:
+                - /url: /docs/grid-template-rows
+            - listitem [ref=e145]:
+              - link "grid-row" [ref=e146] [cursor=pointer]:
+                - /url: /docs/grid-row
+            - listitem [ref=e147]:
+              - link "grid-auto-flow" [ref=e148] [cursor=pointer]:
+                - /url: /docs/grid-auto-flow
+            - listitem [ref=e149]:
+              - link "grid-auto-columns" [ref=e150] [cursor=pointer]:
+                - /url: /docs/grid-auto-columns
+            - listitem [ref=e151]:
+              - link "grid-auto-rows" [ref=e152] [cursor=pointer]:
+                - /url: /docs/grid-auto-rows
+            - listitem [ref=e153]:
+              - link "gap" [ref=e154] [cursor=pointer]:
+                - /url: /docs/gap
+            - listitem [ref=e155]:
+              - link "justify-content" [ref=e156] [cursor=pointer]:
+                - /url: /docs/justify-content
+            - listitem [ref=e157]:
+              - link "justify-items" [ref=e158] [cursor=pointer]:
+                - /url: /docs/justify-items
+            - listitem [ref=e159]:
+              - link "justify-self" [ref=e160] [cursor=pointer]:
+                - /url: /docs/justify-self
+            - listitem [ref=e161]:
+              - link "align-content" [ref=e162] [cursor=pointer]:
+                - /url: /docs/align-content
+            - listitem [ref=e163]:
+              - link "align-items" [ref=e164] [cursor=pointer]:
+                - /url: /docs/align-items
+            - listitem [ref=e165]:
+              - link "align-self" [ref=e166] [cursor=pointer]:
+                - /url: /docs/align-self
+            - listitem [ref=e167]:
+              - link "place-content" [ref=e168] [cursor=pointer]:
+                - /url: /docs/place-content
+            - listitem [ref=e169]:
+              - link "place-items" [ref=e170] [cursor=pointer]:
+                - /url: /docs/place-items
+            - listitem [ref=e171]:
+              - link "place-self" [ref=e172] [cursor=pointer]:
+                - /url: /docs/place-self
+        - generic [ref=e173]:
+          - heading "Spacing" [level=3] [ref=e174]
+          - list [ref=e175]:
+            - listitem [ref=e176]:
+              - link "padding" [ref=e177] [cursor=pointer]:
+                - /url: /docs/padding
+            - listitem [ref=e178]:
+              - link "margin" [ref=e179] [cursor=pointer]:
+                - /url: /docs/margin
+        - generic [ref=e180]:
+          - heading "Sizing" [level=3] [ref=e181]
+          - list [ref=e182]:
+            - listitem [ref=e183]:
+              - link "width" [ref=e184] [cursor=pointer]:
+                - /url: /docs/width
+            - listitem [ref=e185]:
+              - link "min-width" [ref=e186] [cursor=pointer]:
+                - /url: /docs/min-width
+            - listitem [ref=e187]:
+              - link "max-width" [ref=e188] [cursor=pointer]:
+                - /url: /docs/max-width
+            - listitem [ref=e189]:
+              - link "height" [ref=e190] [cursor=pointer]:
+                - /url: /docs/height
+            - listitem [ref=e191]:
+              - link "min-height" [ref=e192] [cursor=pointer]:
+                - /url: /docs/min-height
+            - listitem [ref=e193]:
+              - link "max-height" [ref=e194] [cursor=pointer]:
+                - /url: /docs/max-height
+            - listitem [ref=e195]:
+              - link "inline-size" [ref=e196] [cursor=pointer]:
+                - /url: /docs/inline-size
+            - listitem [ref=e197]:
+              - link "min-inline-size" [ref=e198] [cursor=pointer]:
+                - /url: /docs/min-inline-size
+            - listitem [ref=e199]:
+              - link "max-inline-size" [ref=e200] [cursor=pointer]:
+                - /url: /docs/max-inline-size
+            - listitem [ref=e201]:
+              - link "block-size" [ref=e202] [cursor=pointer]:
+                - /url: /docs/block-size
+            - listitem [ref=e203]:
+              - link "min-block-size" [ref=e204] [cursor=pointer]:
+                - /url: /docs/min-block-size
+            - listitem [ref=e205]:
+              - link "max-block-size" [ref=e206] [cursor=pointer]:
+                - /url: /docs/max-block-size
+        - generic [ref=e207]:
+          - heading "Typography" [level=3] [ref=e208]
+          - list [ref=e209]:
+            - listitem [ref=e210]:
+              - link "font-family" [ref=e211] [cursor=pointer]:
+                - /url: /docs/font-family
+            - listitem [ref=e212]:
+              - link "font-size" [ref=e213] [cursor=pointer]:
+                - /url: /docs/font-size
+            - listitem [ref=e214]:
+              - link "font-smoothing" [ref=e215] [cursor=pointer]:
+                - /url: /docs/font-smoothing
+            - listitem [ref=e216]:
+              - link "font-style" [ref=e217] [cursor=pointer]:
+                - /url: /docs/font-style
+            - listitem [ref=e218]:
+              - link "font-weight" [ref=e219] [cursor=pointer]:
+                - /url: /docs/font-weight
+            - listitem [ref=e220]:
+              - link "font-stretch" [ref=e221] [cursor=pointer]:
+                - /url: /docs/font-stretch
+            - listitem [ref=e222]:
+              - link "font-variant-numeric" [ref=e223] [cursor=pointer]:
+                - /url: /docs/font-variant-numeric
+            - listitem [ref=e224]:
+              - link "font-feature-settings" [ref=e225] [cursor=pointer]:
+                - /url: /docs/font-feature-settings
+            - listitem [ref=e226]:
+              - link "letter-spacing" [ref=e227] [cursor=pointer]:
+                - /url: /docs/letter-spacing
+            - listitem [ref=e228]:
+              - link "line-clamp" [ref=e229] [cursor=pointer]:
+                - /url: /docs/line-clamp
+            - listitem [ref=e230]:
+              - link "line-height" [ref=e231] [cursor=pointer]:
+                - /url: /docs/line-height
+            - listitem [ref=e232]:
+              - link "list-style-image" [ref=e233] [cursor=pointer]:
+                - /url: /docs/list-style-image
+            - listitem [ref=e234]:
+              - link "list-style-position" [ref=e235] [cursor=pointer]:
+                - /url: /docs/list-style-position
+            - listitem [ref=e236]:
+              - link "list-style-type" [ref=e237] [cursor=pointer]:
+                - /url: /docs/list-style-type
+            - listitem [ref=e238]:
+              - link "text-align" [ref=e239] [cursor=pointer]:
+                - /url: /docs/text-align
+            - listitem [ref=e240]:
+              - link "color" [ref=e241] [cursor=pointer]:
+                - /url: /docs/color
+            - listitem [ref=e242]:
+              - link "text-decoration-line" [ref=e243] [cursor=pointer]:
+                - /url: /docs/text-decoration-line
+            - listitem [ref=e244]:
+              - link "text-decoration-color" [ref=e245] [cursor=pointer]:
+                - /url: /docs/text-decoration-color
+            - listitem [ref=e246]:
+              - link "text-decoration-style" [ref=e247] [cursor=pointer]:
+                - /url: /docs/text-decoration-style
+            - listitem [ref=e248]:
+              - link "text-decoration-thickness" [ref=e249] [cursor=pointer]:
+                - /url: /docs/text-decoration-thickness
+            - listitem [ref=e250]:
+              - link "text-underline-offset" [ref=e251] [cursor=pointer]:
+                - /url: /docs/text-underline-offset
+            - listitem [ref=e252]:
+              - link "text-transform" [ref=e253] [cursor=pointer]:
+                - /url: /docs/text-transform
+            - listitem [ref=e254]:
+              - link "text-overflow" [ref=e255] [cursor=pointer]:
+                - /url: /docs/text-overflow
+            - listitem [ref=e256]:
+              - link "text-wrap" [ref=e257] [cursor=pointer]:
+                - /url: /docs/text-wrap
+            - listitem [ref=e258]:
+              - link "text-indent" [ref=e259] [cursor=pointer]:
+                - /url: /docs/text-indent
+            - listitem [ref=e260]:
+              - link "tab-size" [ref=e261] [cursor=pointer]:
+                - /url: /docs/tab-size
+            - listitem [ref=e262]:
+              - link "vertical-align" [ref=e263] [cursor=pointer]:
+                - /url: /docs/vertical-align
+            - listitem [ref=e264]:
+              - link "white-space" [ref=e265] [cursor=pointer]:
+                - /url: /docs/white-space
+            - listitem [ref=e266]:
+              - link "word-break" [ref=e267] [cursor=pointer]:
+                - /url: /docs/word-break
+            - listitem [ref=e268]:
+              - link "overflow-wrap" [ref=e269] [cursor=pointer]:
+                - /url: /docs/overflow-wrap
+            - listitem [ref=e270]:
+              - link "hyphens" [ref=e271] [cursor=pointer]:
+                - /url: /docs/hyphens
+            - listitem [ref=e272]:
+              - link "content" [ref=e273] [cursor=pointer]:
+                - /url: /docs/content
+        - generic [ref=e274]:
+          - heading "Backgrounds" [level=3] [ref=e275]
+          - list [ref=e276]:
+            - listitem [ref=e277]:
+              - link "background-attachment" [ref=e278] [cursor=pointer]:
+                - /url: /docs/background-attachment
+            - listitem [ref=e279]:
+              - link "background-clip" [ref=e280] [cursor=pointer]:
+                - /url: /docs/background-clip
+            - listitem [ref=e281]:
+              - link "background-color" [ref=e282] [cursor=pointer]:
+                - /url: /docs/background-color
+            - listitem [ref=e283]:
+              - link "background-image" [ref=e284] [cursor=pointer]:
+                - /url: /docs/background-image
+            - listitem [ref=e285]:
+              - link "background-origin" [ref=e286] [cursor=pointer]:
+                - /url: /docs/background-origin
+            - listitem [ref=e287]:
+              - link "background-position" [ref=e288] [cursor=pointer]:
+                - /url: /docs/background-position
+            - listitem [ref=e289]:
+              - link "background-repeat" [ref=e290] [cursor=pointer]:
+                - /url: /docs/background-repeat
+            - listitem [ref=e291]:
+              - link "background-size" [ref=e292] [cursor=pointer]:
+                - /url: /docs/background-size
+        - generic [ref=e293]:
+          - heading "Borders" [level=3] [ref=e294]
+          - list [ref=e295]:
+            - listitem [ref=e296]:
+              - link "border-radius" [ref=e297] [cursor=pointer]:
+                - /url: /docs/border-radius
+            - listitem [ref=e298]:
+              - link "border-width" [ref=e299] [cursor=pointer]:
+                - /url: /docs/border-width
+            - listitem [ref=e300]:
+              - link "border-color" [ref=e301] [cursor=pointer]:
+                - /url: /docs/border-color
+            - listitem [ref=e302]:
+              - link "border-style" [ref=e303] [cursor=pointer]:
+                - /url: /docs/border-style
+            - listitem [ref=e304]:
+              - link "outline-width" [ref=e305] [cursor=pointer]:
+                - /url: /docs/outline-width
+            - listitem [ref=e306]:
+              - link "outline-color" [ref=e307] [cursor=pointer]:
+                - /url: /docs/outline-color
+            - listitem [ref=e308]:
+              - link "outline-style" [ref=e309] [cursor=pointer]:
+                - /url: /docs/outline-style
+            - listitem [ref=e310]:
+              - link "outline-offset" [ref=e311] [cursor=pointer]:
+                - /url: /docs/outline-offset
+        - generic [ref=e312]:
+          - heading "Effects" [level=3] [ref=e313]
+          - list [ref=e314]:
+            - listitem [ref=e315]:
+              - link "box-shadow" [ref=e316] [cursor=pointer]:
+                - /url: /docs/box-shadow
+            - listitem [ref=e317]:
+              - link "text-shadow" [ref=e318] [cursor=pointer]:
+                - /url: /docs/text-shadow
+            - listitem [ref=e319]:
+              - link "opacity" [ref=e320] [cursor=pointer]:
+                - /url: /docs/opacity
+            - listitem [ref=e321]:
+              - link "mix-blend-mode" [ref=e322] [cursor=pointer]:
+                - /url: /docs/mix-blend-mode
+            - listitem [ref=e323]:
+              - link "background-blend-mode" [ref=e324] [cursor=pointer]:
+                - /url: /docs/background-blend-mode
+            - listitem [ref=e325]:
+              - link "mask-clip" [ref=e326] [cursor=pointer]:
+                - /url: /docs/mask-clip
+            - listitem [ref=e327]:
+              - link "mask-composite" [ref=e328] [cursor=pointer]:
+                - /url: /docs/mask-composite
+            - listitem [ref=e329]:
+              - link "mask-image" [ref=e330] [cursor=pointer]:
+                - /url: /docs/mask-image
+            - listitem [ref=e331]:
+              - link "mask-mode" [ref=e332] [cursor=pointer]:
+                - /url: /docs/mask-mode
+            - listitem [ref=e333]:
+              - link "mask-origin" [ref=e334] [cursor=pointer]:
+                - /url: /docs/mask-origin
+            - listitem [ref=e335]:
+              - link "mask-position" [ref=e336] [cursor=pointer]:
+                - /url: /docs/mask-position
+            - listitem [ref=e337]:
+              - link "mask-repeat" [ref=e338] [cursor=pointer]:
+                - /url: /docs/mask-repeat
+            - listitem [ref=e339]:
+              - link "mask-size" [ref=e340] [cursor=pointer]:
+                - /url: /docs/mask-size
+            - listitem [ref=e341]:
+              - link "mask-type" [ref=e342] [cursor=pointer]:
+                - /url: /docs/mask-type
+        - generic [ref=e343]:
+          - heading "Filters" [level=3] [ref=e344]
+          - list [ref=e345]:
+            - listitem [ref=e346]:
+              - link "filter" [ref=e347] [cursor=pointer]:
+                - /url: /docs/filter
+              - list [ref=e348]:
+                - listitem [ref=e349]:
+                  - link "blur" [ref=e350] [cursor=pointer]:
+                    - /url: /docs/filter-blur
+                - listitem [ref=e351]:
+                  - link "brightness" [ref=e352] [cursor=pointer]:
+                    - /url: /docs/filter-brightness
+                - listitem [ref=e353]:
+                  - link "contrast" [ref=e354] [cursor=pointer]:
+                    - /url: /docs/filter-contrast
+                - listitem [ref=e355]:
+                  - link "drop-shadow" [ref=e356] [cursor=pointer]:
+                    - /url: /docs/filter-drop-shadow
+                - listitem [ref=e357]:
+                  - link "grayscale" [ref=e358] [cursor=pointer]:
+                    - /url: /docs/filter-grayscale
+                - listitem [ref=e359]:
+                  - link "hue-rotate" [ref=e360] [cursor=pointer]:
+                    - /url: /docs/filter-hue-rotate
+                - listitem [ref=e361]:
+                  - link "invert" [ref=e362] [cursor=pointer]:
+                    - /url: /docs/filter-invert
+                - listitem [ref=e363]:
+                  - link "saturate" [ref=e364] [cursor=pointer]:
+                    - /url: /docs/filter-saturate
+                - listitem [ref=e365]:
+                  - link "sepia" [ref=e366] [cursor=pointer]:
+                    - /url: /docs/filter-sepia
+            - listitem [ref=e367]:
+              - link "backdrop-filter" [ref=e368] [cursor=pointer]:
+                - /url: /docs/backdrop-filter
+              - list [ref=e369]:
+                - listitem [ref=e370]:
+                  - link "blur" [ref=e371] [cursor=pointer]:
+                    - /url: /docs/backdrop-filter-blur
+                - listitem [ref=e372]:
+                  - link "brightness" [ref=e373] [cursor=pointer]:
+                    - /url: /docs/backdrop-filter-brightness
+                - listitem [ref=e374]:
+                  - link "contrast" [ref=e375] [cursor=pointer]:
+                    - /url: /docs/backdrop-filter-contrast
+                - listitem [ref=e376]:
+                  - link "grayscale" [ref=e377] [cursor=pointer]:
+                    - /url: /docs/backdrop-filter-grayscale
+                - listitem [ref=e378]:
+                  - link "hue-rotate" [ref=e379] [cursor=pointer]:
+                    - /url: /docs/backdrop-filter-hue-rotate
+                - listitem [ref=e380]:
+                  - link "invert" [ref=e381] [cursor=pointer]:
+                    - /url: /docs/backdrop-filter-invert
+                - listitem [ref=e382]:
+                  - link "opacity" [ref=e383] [cursor=pointer]:
+                    - /url: /docs/backdrop-filter-opacity
+                - listitem [ref=e384]:
+                  - link "saturate" [ref=e385] [cursor=pointer]:
+                    - /url: /docs/backdrop-filter-saturate
+                - listitem [ref=e386]:
+                  - link "sepia" [ref=e387] [cursor=pointer]:
+                    - /url: /docs/backdrop-filter-sepia
+        - generic [ref=e388]:
+          - heading "Tables" [level=3] [ref=e389]
+          - list [ref=e390]:
+            - listitem [ref=e391]:
+              - link "border-collapse" [ref=e392] [cursor=pointer]:
+                - /url: /docs/border-collapse
+            - listitem [ref=e393]:
+              - link "border-spacing" [ref=e394] [cursor=pointer]:
+                - /url: /docs/border-spacing
+            - listitem [ref=e395]:
+              - link "table-layout" [ref=e396] [cursor=pointer]:
+                - /url: /docs/table-layout
+            - listitem [ref=e397]:
+              - link "caption-side" [ref=e398] [cursor=pointer]:
+                - /url: /docs/caption-side
+        - generic [ref=e399]:
+          - heading "Transitions & Animation" [level=3] [ref=e400]
+          - list [ref=e401]:
+            - listitem [ref=e402]:
+              - link "transition-property" [ref=e403] [cursor=pointer]:
+                - /url: /docs/transition-property
+            - listitem [ref=e404]:
+              - link "transition-behavior" [ref=e405] [cursor=pointer]:
+                - /url: /docs/transition-behavior
+            - listitem [ref=e406]:
+              - link "transition-duration" [ref=e407] [cursor=pointer]:
+                - /url: /docs/transition-duration
+            - listitem [ref=e408]:
+              - link "transition-timing-function" [ref=e409] [cursor=pointer]:
+                - /url: /docs/transition-timing-function
+            - listitem [ref=e410]:
+              - link "transition-delay" [ref=e411] [cursor=pointer]:
+                - /url: /docs/transition-delay
+            - listitem [ref=e412]:
+              - link "animation" [ref=e413] [cursor=pointer]:
+                - /url: /docs/animation
+        - generic [ref=e414]:
+          - heading "Transforms" [level=3] [ref=e415]
+          - list [ref=e416]:
+            - listitem [ref=e417]:
+              - link "backface-visibility" [ref=e418] [cursor=pointer]:
+                - /url: /docs/backface-visibility
+            - listitem [ref=e419]:
+              - link "perspective" [ref=e420] [cursor=pointer]:
+                - /url: /docs/perspective
+            - listitem [ref=e421]:
+              - link "perspective-origin" [ref=e422] [cursor=pointer]:
+                - /url: /docs/perspective-origin
+            - listitem [ref=e423]:
+              - link "rotate" [ref=e424] [cursor=pointer]:
+                - /url: /docs/rotate
+            - listitem [ref=e425]:
+              - link "scale" [ref=e426] [cursor=pointer]:
+                - /url: /docs/scale
+            - listitem [ref=e427]:
+              - link "skew" [ref=e428] [cursor=pointer]:
+                - /url: /docs/skew
+            - listitem [ref=e429]:
+              - link "transform" [ref=e430] [cursor=pointer]:
+                - /url: /docs/transform
+            - listitem [ref=e431]:
+              - link "transform-origin" [ref=e432] [cursor=pointer]:
+                - /url: /docs/transform-origin
+            - listitem [ref=e433]:
+              - link "transform-style" [ref=e434] [cursor=pointer]:
+                - /url: /docs/transform-style
+            - listitem [ref=e435]:
+              - link "translate" [ref=e436] [cursor=pointer]:
+                - /url: /docs/translate
+            - listitem [ref=e437]:
+              - link "zoom" [ref=e438] [cursor=pointer]:
+                - /url: /docs/zoom
+        - generic [ref=e439]:
+          - heading "Interactivity" [level=3] [ref=e440]
+          - list [ref=e441]:
+            - listitem [ref=e442]:
+              - link "accent-color" [ref=e443] [cursor=pointer]:
+                - /url: /docs/accent-color
+            - listitem [ref=e444]:
+              - link "appearance" [ref=e445] [cursor=pointer]:
+                - /url: /docs/appearance
+            - listitem [ref=e446]:
+              - link "caret-color" [ref=e447] [cursor=pointer]:
+                - /url: /docs/caret-color
+            - listitem [ref=e448]:
+              - link "color-scheme" [ref=e449] [cursor=pointer]:
+                - /url: /docs/color-scheme
+            - listitem [ref=e450]:
+              - link "cursor" [ref=e451] [cursor=pointer]:
+                - /url: /docs/cursor
+            - listitem [ref=e452]:
+              - link "field-sizing" [ref=e453] [cursor=pointer]:
+                - /url: /docs/field-sizing
+            - listitem [ref=e454]:
+              - link "pointer-events" [ref=e455] [cursor=pointer]:
+                - /url: /docs/pointer-events
+            - listitem [ref=e456]:
+              - link "resize" [ref=e457] [cursor=pointer]:
+                - /url: /docs/resize
+            - listitem [ref=e458]:
+              - link "scroll-behavior" [ref=e459] [cursor=pointer]:
+                - /url: /docs/scroll-behavior
+            - listitem [ref=e460]:
+              - link "scrollbar-color" [ref=e461] [cursor=pointer]:
+                - /url: /docs/scrollbar-color
+            - listitem [ref=e462]:
+              - link "scrollbar-width" [ref=e463] [cursor=pointer]:
+                - /url: /docs/scrollbar-width
+            - listitem [ref=e464]:
+              - link "scrollbar-gutter" [ref=e465] [cursor=pointer]:
+                - /url: /docs/scrollbar-gutter
+            - listitem [ref=e466]:
+              - link "scroll-margin" [ref=e467] [cursor=pointer]:
+                - /url: /docs/scroll-margin
+            - listitem [ref=e468]:
+              - link "scroll-padding" [ref=e469] [cursor=pointer]:
+                - /url: /docs/scroll-padding
+            - listitem [ref=e470]:
+              - link "scroll-snap-align" [ref=e471] [cursor=pointer]:
+                - /url: /docs/scroll-snap-align
+            - listitem [ref=e472]:
+              - link "scroll-snap-stop" [ref=e473] [cursor=pointer]:
+                - /url: /docs/scroll-snap-stop
+            - listitem [ref=e474]:
+              - link "scroll-snap-type" [ref=e475] [cursor=pointer]:
+                - /url: /docs/scroll-snap-type
+            - listitem [ref=e476]:
+              - link "touch-action" [ref=e477] [cursor=pointer]:
+                - /url: /docs/touch-action
+            - listitem [ref=e478]:
+              - link "user-select" [ref=e479] [cursor=pointer]:
+                - /url: /docs/user-select
+            - listitem [ref=e480]:
+              - link "will-change" [ref=e481] [cursor=pointer]:
+                - /url: /docs/will-change
+        - generic [ref=e482]:
+          - heading "SVG" [level=3] [ref=e483]
+          - list [ref=e484]:
+            - listitem [ref=e485]:
+              - link "fill" [ref=e486] [cursor=pointer]:
+                - /url: /docs/fill
+            - listitem [ref=e487]:
+              - link "stroke" [ref=e488] [cursor=pointer]:
+                - /url: /docs/stroke
+            - listitem [ref=e489]:
+              - link "stroke-width" [ref=e490] [cursor=pointer]:
+                - /url: /docs/stroke-width
+        - generic [ref=e491]:
+          - heading "Accessibility" [level=3] [ref=e492]
+          - list [ref=e493]:
+            - listitem [ref=e494]:
+              - link "forced-color-adjust" [ref=e495] [cursor=pointer]:
+                - /url: /docs/forced-color-adjust
+      - generic [ref=e499]:
+        - paragraph [ref=e500]: Installation
+        - heading "Get started with Tailwind CSS" [level=1] [ref=e501]
+        - paragraph [ref=e502]: Tailwind CSS works by scanning all of your HTML files, JavaScript components, and any other templates for class names, generating the corresponding styles and then writing them to a static CSS file.
+        - paragraph [ref=e503]: It's fast, flexible, and reliable — with zero-runtime.
+        - generic [ref=e505]:
+          - generic [ref=e506]:
+            - heading "Installation" [level=2] [ref=e507]
+            - list [ref=e510]:
+              - listitem [ref=e511]:
+                - heading [level=2] [ref=e512]:
+                  - link "Using Vite" [ref=e513] [cursor=pointer]:
+                    - /url: /docs/installation/using-vite
+              - listitem [ref=e514]:
+                - heading [level=2] [ref=e515]:
+                  - link "Using PostCSS" [ref=e516] [cursor=pointer]:
+                    - /url: /docs/installation/using-postcss
+              - listitem [ref=e517]:
+                - heading [level=2] [ref=e518]:
+                  - link "Tailwind CLI" [ref=e519] [cursor=pointer]:
+                    - /url: /docs/installation/tailwind-cli
+              - listitem [ref=e520]:
+                - heading [level=2] [ref=e521]:
+                  - link "Framework Guides" [ref=e522] [cursor=pointer]:
+                    - /url: /docs/installation/framework-guides
+              - listitem [ref=e523]:
+                - heading [level=2] [ref=e524]:
+                  - link "Play CDN" [ref=e525] [cursor=pointer]:
+                    - /url: /docs/installation/play-cdn
+          - generic [ref=e526]:
+            - heading "Installing Tailwind CSS as a Vite plugin" [level=3] [ref=e527]
+            - paragraph [ref=e528]: Installing Tailwind CSS as a Vite plugin is the most seamless way to integrate it with frameworks like Laravel, SvelteKit, React Router, Nuxt, and SolidJS.
+          - generic [ref=e529]:
+            - generic [ref=e530]: "01"
+            - generic [ref=e535]:
+              - heading "Create your project" [level=4] [ref=e536]
+              - paragraph [ref=e538]:
+                - text: Start by creating a new Vite project if you don’t have one set up already. The most common approach is to use
+                - link "Create Vite" [ref=e539] [cursor=pointer]:
+                  - /url: https://vite.dev/guide/#scaffolding-your-first-vite-project
+                - text: .
+            - generic [ref=e542]:
+              - generic [ref=e543]:
+                - generic [ref=e544]: Terminal
+                - button "Copy to clipboard" [ref=e545]
+              - code [ref=e553]:
+                - generic [ref=e554]: npm create vite@latest my-project
+                - generic [ref=e555]: cd my-project
+            - generic [ref=e556]: "02"
+            - generic [ref=e561]:
+              - heading "Install Tailwind CSS" [level=4] [ref=e562]
+              - paragraph [ref=e564]:
+                - text: Install
+                - code [ref=e565]: "`tailwindcss`"
+                - text: and
+                - code [ref=e566]: "`@tailwindcss/vite`"
+                - text: via npm.
+            - generic [ref=e569]:
+              - generic [ref=e570]:
+                - generic [ref=e571]: Terminal
+                - button "Copy to clipboard" [ref=e572]
+              - code [ref=e580]:
+                - generic [ref=e581]: npm install tailwindcss @tailwindcss/vite
+            - generic [ref=e582]: "03"
+            - generic [ref=e587]:
+              - heading "Configure the Vite plugin" [level=4] [ref=e588]
+              - paragraph [ref=e590]:
+                - text: Add the
+                - code [ref=e591]: "`@tailwindcss/vite`"
+                - text: plugin to your Vite configuration.
+            - generic [ref=e594]:
+              - generic [ref=e595]:
+                - generic [ref=e596]: vite.config.ts
+                - button "Copy to clipboard" [ref=e597]
+              - code [ref=e605]:
+                - generic [ref=e606]: "import { defineConfig } from 'vite'"
+                - generic [ref=e607]: import tailwindcss from '@tailwindcss/vite'
+                - generic [ref=e609]: "export default defineConfig({"
+                - generic [ref=e610]: "plugins: ["
+                - generic [ref=e611]: tailwindcss(),
+                - generic [ref=e612]: "],"
+                - generic [ref=e613]: "})"
+            - generic [ref=e614]: "04"
+            - generic [ref=e619]:
+              - heading "Import Tailwind CSS" [level=4] [ref=e620]
+              - paragraph [ref=e622]:
+                - text: Add an
+                - code [ref=e623]: "`@import`"
+                - text: to your CSS file that imports Tailwind CSS.
+            - generic [ref=e626]:
+              - generic [ref=e627]:
+                - generic [ref=e628]: CSS
+                - button "Copy to clipboard" [ref=e629]
+              - code [ref=e637]:
+                - generic [ref=e638]: "@import \"tailwindcss\";"
+            - generic [ref=e639]: "05"
+            - generic [ref=e644]:
+              - heading "Start your build process" [level=4] [ref=e645]
+              - paragraph [ref=e647]:
+                - text: Run your build process with
+                - code [ref=e648]: "`npm run dev`"
+                - text: or whatever command is configured in your
+                - code [ref=e649]: "`package.json`"
+                - text: file.
+            - generic [ref=e652]:
+              - generic [ref=e653]:
+                - generic [ref=e654]: Terminal
+                - button "Copy to clipboard" [ref=e655]
+              - code [ref=e663]:
+                - generic [ref=e664]: npm run dev
+            - generic [ref=e665]: "06"
+            - generic [ref=e670]:
+              - heading "Start using Tailwind in your HTML" [level=4] [ref=e671]
+              - paragraph [ref=e673]:
+                - text: Make sure your compiled CSS is included in the
+                - code [ref=e674]: "`<head>`"
+                - emphasis [ref=e675]: (your framework might handle this for you)
+                - text: ", then start using Tailwind’s utility classes to style your content."
+            - generic [ref=e678]:
+              - generic [ref=e679]:
+                - generic [ref=e680]: HTML
+                - button "Copy to clipboard" [ref=e681]
+              - code [ref=e689]:
+                - generic [ref=e690]: <!doctype html>
+                - generic [ref=e691]: <html>
+                - generic [ref=e692]: <head>
+                - generic [ref=e693]: <meta charset="UTF-8">
+                - generic [ref=e694]: <meta name="viewport" content="width=device-width, initial-scale=1.0">
+                - generic [ref=e695]: <link href="/src/style.css" rel="stylesheet">
+                - generic [ref=e696]: </head>
+                - generic [ref=e697]: <body>
+                - generic [ref=e698]: <h1 class="text-3xl font-bold underline">
+                - generic [ref=e699]: Hello world!
+                - generic [ref=e700]: </h1>
+                - generic [ref=e701]: </body>
+                - generic [ref=e702]: </html>
+          - generic [ref=e704]:
+            - generic [ref=e712]:
+              - strong [ref=e713]: Are you stuck?
+              - text: Setting up Tailwind with Vite can be a bit different across different build tools. Check our framework guides to see if we have more specific instructions for your particular setup.
+            - link "Explore our framework guides" [ref=e715] [cursor=pointer]:
+              - /url: /docs/installation/framework-guides
+      - contentinfo [ref=e719]:
+        - generic [ref=e720]:
+          - generic [ref=e721]:
+            - heading "Tailwind CSS" [level=3] [ref=e722]
+            - list [ref=e723]:
+              - listitem [ref=e724]:
+                - link "Documentation" [ref=e725] [cursor=pointer]:
+                  - /url: /docs
+              - listitem [ref=e726]:
+                - link "Playground" [ref=e727] [cursor=pointer]:
+                  - /url: https://play.tailwindcss.com/
+              - listitem [ref=e728]:
+                - link "Blog" [ref=e729] [cursor=pointer]:
+                  - /url: /blog
+              - listitem [ref=e730]:
+                - link "Showcase" [ref=e731] [cursor=pointer]:
+                  - /url: /showcase
+          - generic [ref=e732]:
+            - heading "Resources" [level=3] [ref=e733]
+            - list [ref=e734]:
+              - listitem [ref=e735]:
+                - link "Refactoring UI" [ref=e736] [cursor=pointer]:
+                  - /url: https://www.refactoringui.com
+              - listitem [ref=e737]:
+                - link "Headless UI" [ref=e738] [cursor=pointer]:
+                  - /url: https://headlessui.com
+              - listitem [ref=e739]:
+                - link "Heroicons" [ref=e740] [cursor=pointer]:
+                  - /url: https://heroicons.com
+              - listitem [ref=e741]:
+                - link "Hero Patterns" [ref=e742] [cursor=pointer]:
+                  - /url: https://heropatterns.com
+          - generic [ref=e743]:
+            - heading "Community" [level=3] [ref=e744]
+            - list [ref=e745]:
+              - listitem [ref=e746]:
+                - link "GitHub" [ref=e747] [cursor=pointer]:
+                  - /url: https://github.com/tailwindlabs/tailwindcss
+              - listitem [ref=e748]:
+                - link "X" [ref=e749] [cursor=pointer]:
+                  - /url: https://x.com/tailwindcss
+      - generic [ref=e753]:
+        - radiogroup [ref=e754]:
+          - radio "System theme" [checked] [ref=e755]
+          - radio "Light theme" [ref=e760]
+          - radio "Dark theme" [ref=e767]
+        - generic [ref=e772]:
+          - generic [ref=e773]: Copyright © 2026 Tailwind Labs Inc.
+          - generic [ref=e774]: ·
+          - link "Trademark Policy" [ref=e775] [cursor=pointer]:
+            - /url: /brand
+  - alert [ref=e776]

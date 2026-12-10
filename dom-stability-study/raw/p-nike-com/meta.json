@@ -1,0 +1,52 @@
+{
+ "slug": "p-nike-com",
+ "url": "https://www.nike.com/",
+ "measure_url": "",
+ "started": "2026-12-10T08:03:46.365Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://www.nike.com/",
+   "log": [
+    "goto 200 1754ms",
+    "load: networkidle 9131ms",
+    "load: quiet 0ms"
+   ],
+   "n": 3283,
+   "roots": 9,
+   "inter": 617,
+   "ms": 1052
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://www.nike.com/",
+   "log": [
+    "goto 200 1113ms",
+    "load: networkidle 7779ms",
+    "load: quiet 0ms"
+   ],
+   "n": 3283,
+   "roots": 9,
+   "inter": 617,
+   "ms": 952
+  },
+  "run3": {
+   "status": "click-failed",
+   "choice": {
+    "kind": "a",
+    "href": "https://www.nike.com/#skip-to-content",
+    "text": "Skip to main content"
+   },
+   "error": "page.click: Timeout 10000ms exceeded."
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:04:25.629Z",
+ "result": "ok"
+}

@@ -1,0 +1,65 @@
+{
+ "slug": "p-go-resend-com--tailwind",
+ "url": "https://go.resend.com/tailwind",
+ "measure_url": "",
+ "started": "2026-12-10T08:05:48.335Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://resend.com/",
+   "log": [
+    "goto 200 638ms",
+    "load: networkidle 5269ms",
+    "load: quiet 0ms"
+   ],
+   "n": 3354,
+   "roots": 2,
+   "inter": 119,
+   "ms": 4843
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://resend.com/",
+   "log": [
+    "goto 200 862ms",
+    "load: networkidle 6389ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 1ms",
+    "run3-forward: quiet 0ms",
+    "run3-back: networkidle 0ms",
+    "run3-back: quiet 1406ms"
+   ],
+   "n": 3214,
+   "roots": 2,
+   "inter": 119,
+   "ms": 5588
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://resend.com/home",
+    "text": "Resend"
+   },
+   "backMethod": "none-needed(url unchanged)",
+   "endUrl": "https://resend.com/home",
+   "startUrl": "https://resend.com/",
+   "cap": {
+    "n": 3211,
+    "roots": 2,
+    "inter": 119,
+    "ms": 5388
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:06:34.753Z",
+ "result": "ok"
+}

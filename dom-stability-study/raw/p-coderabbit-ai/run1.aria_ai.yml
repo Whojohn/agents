@@ -1,0 +1,1210 @@
+- generic [active] [ref=e1]:
+  - dialog "privacy banner" [ref=e3]:
+    - generic [ref=e5]:
+      - paragraph [ref=e9]: By clicking “Accept”, you agree to the storing of cookies on your device to enhance site navigation, analyze site usage, and assist in our marketing efforts.
+      - generic [ref=e10]:
+        - button "Deny" [ref=e11] [cursor=pointer]
+        - button "Manage Cookies" [ref=e12] [cursor=pointer]
+        - button "Accept" [ref=e13] [cursor=pointer]
+    - link "Learn more about Ketch for data privacy (opens in a new tab)" [ref=e15] [cursor=pointer]:
+      - /url: https://www.ketch.com/?utm_campaign=customer%20banner&utm_source=ketchcookiebanner&utm_medium=banner&org=coderabbit
+  - generic [ref=e24]:
+    - link "Skip to content" [ref=e25] [cursor=pointer]:
+      - /url: https://www.coderabbit.ai/#main-content
+    - region "Announcement" [ref=e26]:
+      - generic [ref=e27]:
+        - paragraph [ref=e29]:
+          - text: Introducing the v2 review harness and usage-based pricing.
+          - 'link "Read the blog: Introducing the v2 review harness and usage-based pricing." [ref=e30] [cursor=pointer]':
+            - /url: https://www.coderabbit.ai/blog/v2-review-harness-usage-based-pricing-model
+            - generic [ref=e31]: Read the blog
+            - generic [ref=e32]: ": Introducing the v2 review harness and usage-based pricing."
+        - button "Close announcement" [ref=e35] [cursor=pointer]
+    - banner:
+      - generic [ref=e40]:
+        - link "CodeRabbit home" [ref=e42] [cursor=pointer]:
+          - /url: https://www.coderabbit.ai/
+        - navigation "Primary navigation" [ref=e48]:
+          - button "Product" [ref=e50] [cursor=pointer]
+          - link "Customers" [ref=e53] [cursor=pointer]:
+            - /url: https://www.coderabbit.ai/customers
+          - link "Pricing" [ref=e54] [cursor=pointer]:
+            - /url: https://www.coderabbit.ai/pricing
+          - button "Resources" [ref=e56] [cursor=pointer]
+          - link "Contact Us" [ref=e60] [cursor=pointer]:
+            - /url: https://www.coderabbit.ai/contact-us
+        - generic [ref=e61]:
+          - link "Log In" [ref=e62] [cursor=pointer]:
+            - /url: https://app.coderabbit.ai/login?cr_acquisition_id=9477ba71-1251-4ef9-9330-ebf618c1330c&attribution_version=1
+          - link "Get a free trial" [ref=e63] [cursor=pointer]:
+            - /url: https://app.coderabbit.ai/login?free-trial=&cr_acquisition_id=9477ba71-1251-4ef9-9330-ebf618c1330c&attribution_version=1
+    - main [ref=e69]:
+      - generic [ref=e71]:
+        - generic [ref=e72]:
+          - generic [ref=e73]:
+            - paragraph [ref=e74]: Agentic change management
+            - heading "The fastest path from idea to done, without sacrificing quality, security, or control" [level=1] [ref=e75]:
+              - generic [ref=e76]: The fastest path from idea to done,
+              - generic [ref=e77]:
+                - text: without sacrificing
+                - generic [ref=e78]:
+                  - generic [aria-hidden] [ref=e79]:
+                    - generic [ref=e80]:
+                      - generic [ref=e81]: q q
+                      - generic [ref=e83]: u u
+                      - generic [ref=e85]: a a
+                      - generic [ref=e87]: l l
+                      - generic [ref=e89]: i i
+                      - generic [ref=e91]: t t
+                      - generic [ref=e93]: y y
+                    - generic [ref=e95]:
+                      - generic [ref=e96]: s s
+                      - generic [ref=e98]: e e
+                      - generic [ref=e100]: c c
+                      - generic [ref=e102]: u u
+                      - generic [ref=e104]: r r
+                      - generic [ref=e106]: i i
+                      - generic [ref=e108]: t t
+                      - generic [ref=e110]: y y
+                    - generic [ref=e112]:
+                      - generic [ref=e113]: c c
+                      - generic [ref=e115]: o o
+                      - generic [ref=e117]: n n
+                      - generic [ref=e119]: t t
+                      - generic [ref=e121]: r r
+                      - generic [ref=e123]: o o
+                      - generic [ref=e125]: l l
+                  - generic [ref=e127]: quality, security, or control
+          - generic [ref=e128]:
+            - paragraph [ref=e129]: Trust everything you ship with CodeRabbit
+            - link "Try it for free" [ref=e130] [cursor=pointer]:
+              - /url: https://app.coderabbit.ai/login?free-trial=&cr_acquisition_id=9477ba71-1251-4ef9-9330-ebf618c1330c&attribution_version=1
+        - generic [ref=e134]:
+          - group "Explore CodeRabbit workflows" [ref=e136]:
+            - button [ref=e137] [cursor=pointer]:
+              - generic [ref=e138]:
+                - text: "01"
+                - strong [ref=e139]: Review
+              - generic [ref=e143]:
+                - generic [ref=e153]:
+                  - generic [ref=e155]:
+                    - generic [ref=e156]: coderabbitai
+                    - generic [ref=e157]: bot
+                    - generic [ref=e158]: commented 2 minutes ago
+                  - generic [ref=e160]:
+                    - img [ref=e163]:
+                      - img [aria-hidden] [ref=e164]:
+                        - generic [ref=e169]: Review Change Stack
+                    - generic [ref=e171]:
+                      - strong [ref=e174]: Potential issue
+                      - generic [aria-hidden] [ref=e175]: "|"
+                      - strong [ref=e177]: Major
+                    - paragraph [ref=e178]:
+                      - strong [ref=e179]: Reject expired refresh tokens before issuing a session.
+                    - paragraph [ref=e180]: Check the token expiry before creating a new authenticated session.
+                    - generic [ref=e181]:
+                      - code [ref=e183]: "@@ -42,2 +42,3 @@ export async function createSession"
+                      - code [ref=e185]: − return issueSession(payload.userId);
+                      - code [ref=e187]: + if (payload.expiresAt <= Date.now()) return null;
+                      - code [ref=e189]: + return issueSession(payload.userId);
+                    - group [ref=e190]:
+                      - generic [ref=e191]: Committable suggestion
+                - generic [ref=e203]:
+                  - generic [ref=e204]: coderabbitai
+                  - generic [ref=e205]: bot
+                  - generic [ref=e206]: commented just now
+            - button [pressed] [ref=e226] [cursor=pointer]:
+              - generic [ref=e227]:
+                - text: "02"
+                - strong [ref=e228]: Prioritize
+                - text: across all PRs
+              - generic [ref=e232]:
+                - generic [aria-hidden]:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic: Now
+                          - generic: Within each person's daily capacity
+                        - generic: "14"
+                      - generic:
+                        - generic: P0
+                        - generic: Skip bot-authored comment review tasks
+                        - generic: Review this early because it can resolve assumptions that may affect nearby PRs and reduce rework.
+                        - generic:
+                          - generic: Low security risk
+                          - generic: Maintenance
+                          - generic: Deep review
+                        - generic:
+                          - generic: "lop #21102"
+                          - generic: · @ezrapike[bot]
+                      - generic:
+                        - generic: P1
+                        - generic: "feat(agents): extend per-run prompt_cache_key to cbe/customcheck/mcp-research"
+                        - generic: Review this early because it can resolve assumptions that may affect nearby PRs and reduce rework.
+                        - generic:
+                          - generic: Low security risk
+                          - generic: Feature
+                          - generic: Deep review
+                        - generic:
+                          - generic: "rex #21194"
+                          - generic: · @arlopike
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic: Next
+                          - generic: All remaining reviews
+                        - generic: "66"
+                      - generic:
+                        - generic: P1
+                        - generic: "fix(dashboard): scope PR details authors by org"
+                        - generic: Keep this visible for async review because it is useful work without an immediate interruption signal.
+                        - generic:
+                          - generic: Low security risk
+                          - generic: Bug fix
+                          - generic: Standard review
+                        - generic:
+                          - generic: "havana #21189"
+                          - generic: · @ezrapike[bot]
+                      - generic:
+                        - generic: P2
+                        - generic: "[codex] Lean path instruction metrics insert"
+                        - generic: Hold this behind refresh work because draft, conflict, or drift signals would make reviewer attention premature.
+                        - generic:
+                          - generic: Needs author action
+                          - generic: Low security risk
+                          - generic: Draft
+                        - generic:
+                          - generic: "silver #21153"
+                          - generic: · @miravale
+            - button [ref=e233] [cursor=pointer]:
+              - generic [ref=e234]:
+                - text: "03"
+                - strong [ref=e235]: Understand
+              - generic [ref=e239]:
+                - generic [ref=e240]:
+                  - generic [ref=e241]: Open
+                  - generic [ref=e245]:
+                    - generic [ref=e246]: Add teammate invitations with roles
+                    - generic [aria-hidden] [ref=e247]: "|"
+                    - generic [ref=e248]:
+                      - generic [ref=e249]: "acme/web-app #482"
+                      - generic [aria-hidden] [ref=e253]: ·
+                      - generic [ref=e254]: 9 files
+                      - generic [aria-hidden] [ref=e255]: ·
+                      - generic [ref=e256]: "Stack: Invitation data model, API emails, and members UI"
+                  - generic [ref=e257]: Submit review
+                - complementary [ref=e261]:
+                  - generic [ref=e263]:
+                    - generic [ref=e264]: Layers
+                    - generic [ref=e268]: Files
+                  - generic [ref=e276]:
+                    - generic [ref=e283]:
+                      - generic [ref=e284]: Overview
+                      - generic [ref=e285]: Open
+                    - generic [ref=e288]: Security blast radius
+                    - generic [ref=e299]: Architecture impact
+                    - generic [ref=e308]: CodeRabbit Verify
+                    - generic [ref=e314]:
+                      - generic [ref=e315]: "1"
+                      - generic [ref=e316]:
+                        - generic [ref=e317]: Add the invitation data model
+                        - generic [ref=e319]: 2 files touched
+                    - generic [ref=e321]:
+                      - generic [ref=e322]: "2"
+                      - generic [ref=e323]:
+                        - generic [ref=e324]: Add the invitation API and emails
+                        - generic [ref=e326]: 3 files touched
+                    - generic [ref=e328]:
+                      - generic [ref=e329]: "3"
+                      - generic [ref=e330]:
+                        - generic [ref=e331]: Build the invite & members UI
+                        - generic [ref=e333]: 4 files touched
+                - region [ref=e335]:
+                  - generic [ref=e336]:
+                    - heading [level=2] [ref=e337]: Add the invitation API and emails
+                    - text: "|"
+                    - paragraph [ref=e338]: Endpoints to create, list, and accept invitations; token generation; the invitation email; and the admin-only permission gate.
+                  - region [ref=e339]:
+                    - generic [ref=e340]:
+                      - article [ref=e341]:
+                        - generic [ref=e342]:
+                          - generic [ref=e343]:
+                            - generic [aria-hidden] [ref=e346]: TS
+                            - generic [ref=e349]: src/server/auth/permissions.ts
+                          - generic [ref=e355]:
+                            - generic [ref=e356]:
+                              - generic [ref=e357]: "-3"
+                              - generic [ref=e358]: "+11"
+                            - generic [ref=e362]: Mark viewed
+                        - generic [ref=e365]:
+                          - generic [ref=e366]: 20 unmodified lines
+                          - generic [ref=e369]:
+                            - generic [ref=e370]:
+                              - generic [ref=e371]:
+                                - generic [ref=e372]: "21"
+                                - code [ref=e373]: return member.role === "ADMIN"
+                              - generic [ref=e374]:
+                                - generic [ref=e375]: "21"
+                                - code [ref=e376]: return member.role === "ADMIN"
+                            - generic [ref=e377]:
+                              - generic [ref=e378]:
+                                - generic [ref=e379]: "22"
+                                - code [ref=e380]: "}"
+                              - generic [ref=e381]:
+                                - generic [ref=e382]: "22"
+                                - code [ref=e383]: "}"
+                            - generic [ref=e384]:
+                              - generic [ref=e385]:
+                                - generic [ref=e386]: "23"
+                                - code [ref=e387]
+                              - generic [ref=e388]:
+                                - generic [ref=e389]: "23"
+                                - code [ref=e390]
+                            - generic [ref=e391]:
+                              - generic [ref=e392]:
+                                - generic [ref=e393]: "24"
+                                - code [ref=e394]: "export function canRemoveMember(member: Member): boolean {"
+                              - generic [ref=e395]:
+                                - generic [ref=e396]: "24"
+                                - code [ref=e397]: "export function canRemoveMember(member: Member): boolean {"
+                            - generic [ref=e398]:
+                              - generic [ref=e399]:
+                                - generic [ref=e400]: "25"
+                                - code [ref=e401]: return member.role === "ADMIN"
+                              - generic [ref=e402]:
+                                - generic [ref=e403]: "25"
+                                - code [ref=e404]: return member.role === "ADMIN"
+                            - generic [ref=e405]:
+                              - generic [ref=e406]:
+                                - generic [ref=e407]: "26"
+                                - code [ref=e408]: "}"
+                              - generic [ref=e409]:
+                                - generic [ref=e410]: "26"
+                                - code [ref=e411]: "}"
+                            - generic [ref=e412]:
+                              - code [ref=e415]
+                              - generic [ref=e416]:
+                                - generic [ref=e417]: "27"
+                                - code [ref=e418]
+                            - generic [ref=e419]:
+                              - code [ref=e422]
+                              - generic [ref=e423]:
+                                - generic [ref=e424]: "28"
+                                - code [ref=e425]: /**
+                            - generic [ref=e426]:
+                              - code [ref=e429]
+                              - generic [ref=e430]:
+                                - generic [ref=e431]: "29"
+                                - code [ref=e432]: "* Whether the member may create or revoke teammate"
+                            - generic [ref=e433]:
+                              - code [ref=e436]
+                              - generic [ref=e437]:
+                                - generic [ref=e438]: "30"
+                                - code [ref=e439]: "* invitations."
+                            - generic [ref=e440]:
+                              - code [ref=e443]
+                              - generic [ref=e444]:
+                                - generic [ref=e445]: "31"
+                                - code [ref=e446]: "* Restricted to org admins."
+                            - generic [ref=e447]:
+                              - code [ref=e450]
+                              - generic [ref=e451]:
+                                - generic [ref=e452]: "32"
+                                - code [ref=e453]: "*/"
+                            - generic [ref=e454]:
+                              - code [ref=e457]
+                              - generic [ref=e458]:
+                                - generic [ref=e459]: "33"
+                                - code [ref=e460]: "export function canInviteMembers(member: Member): boolean {"
+                            - generic [ref=e461]:
+                              - code [ref=e464]
+                              - generic [ref=e465]:
+                                - generic [ref=e466]: "34"
+                                - code [ref=e467]: return member.role === "ADMIN"
+                            - generic [ref=e468]:
+                              - code [ref=e471]
+                              - generic [ref=e472]:
+                                - generic [ref=e473]: "35"
+                                - code [ref=e474]: "}"
+                      - article [ref=e475]:
+                        - generic [ref=e476]:
+                          - generic [ref=e477]:
+                            - generic [aria-hidden] [ref=e480]: TS
+                            - generic [ref=e483]: src/server/invitations/invitationService.ts
+                          - generic [ref=e489]:
+                            - generic [ref=e490]: "+54"
+                            - generic [ref=e495]: Mark viewed
+                      - article [ref=e498]:
+                        - generic [ref=e499]:
+                          - generic [ref=e500]:
+                            - generic [aria-hidden] [ref=e503]: TS
+                            - generic [ref=e506]: src/server/invitations/invitationRouter.ts
+                          - generic [ref=e512]:
+                            - generic [ref=e513]: "+40"
+                            - generic [ref=e518]: Mark viewed
+                - complementary [ref=e522]:
+                  - generic [ref=e528]:
+                    - generic [ref=e529]: Context
+                    - generic [ref=e532]: Continue
+                  - generic [ref=e535]:
+                    - generic [ref=e536]:
+                      - generic [ref=e537]: Summaries 6
+                      - generic [ref=e541]: Comments
+                    - generic [ref=e546]:
+                      - generic [ref=e547]: 6/6
+                      - generic [aria-hidden] [ref=e550]: ·
+                      - generic [ref=e551]: 6/6
+                    - generic [ref=e563]:
+                      - generic [ref=e564]: Complexity
+                      - group [ref=e565]
+                  - generic [ref=e585]:
+                    - article [ref=e586]:
+                      - generic [ref=e587]: createInvitation builds the invite token, sets...
+                    - article [ref=e599]:
+                      - generic [ref=e600]: acceptInvitation validates the token and expiry,...
+                    - article [ref=e612]:
+                      - generic [ref=e613]: GET /invitations returns the org's pending...
+                    - article [ref=e624]:
+                      - generic [ref=e625]: POST /invitations validates input, checks the...
+                    - article [ref=e637]:
+                      - generic [ref=e638]: Renders the invitation email with the...
+                    - article [ref=e649]:
+                      - generic [ref=e650]: Adds canInviteMembers , restricting invitation create/revoke...
+            - button [ref=e661] [cursor=pointer]:
+              - generic [ref=e662]:
+                - text: "04"
+                - strong [ref=e663]: Secure
+              - generic [ref=e665]:
+                - generic [ref=e666]:
+                  - generic [ref=e667]:
+                    - generic [ref=e668]: Real-time codebase health
+                    - strong [ref=e669]: Mostly healthy
+                  - generic [ref=e671]: Scanning every PR
+                  - generic [ref=e673]: Last scan now
+                  - generic [ref=e675]: 0 critical
+                - generic [ref=e684]:
+                  - generic [ref=e685]:
+                    - strong [ref=e687]: Dependency vulnerability
+                    - generic [ref=e688]: High
+                  - generic [ref=e689]: axios · GHSA-4w2v-q235-vp99
+                  - generic [ref=e690]:
+                    - generic [ref=e691]: "Detected on PR #482"
+                    - strong [ref=e692]: Fix ready
+            - button [ref=e693] [cursor=pointer]:
+              - generic [ref=e694]:
+                - text: "05"
+                - strong [ref=e695]: Verify
+              - generic [aria-hidden] [ref=e697]:
+                - generic [ref=e698]:
+                  - strong [ref=e701]: CodeRabbit Verify
+                  - generic [ref=e702]: 1 failed
+                - generic [ref=e703]:
+                  - generic [ref=e704]:
+                    - generic [ref=e705]: Generated checkout scenario
+                    - strong [ref=e706]: Checkout with SAVE20
+                  - generic [ref=e707]:
+                    - generic [ref=e708]:
+                      - generic [ref=e711]: Apply a 20% discount
+                      - generic [ref=e712]: $80
+                    - generic [ref=e713]:
+                      - generic [ref=e716]: Confirm the charge
+                      - generic [ref=e717]: Mismatch
+                  - generic [ref=e718]:
+                    - generic [ref=e719]:
+                      - generic [ref=e720]: Expected
+                      - strong [ref=e721]: $80
+                    - generic [ref=e722]:
+                      - generic [ref=e723]: Charged
+                      - strong [ref=e724]: $100
+                  - generic [ref=e726]:
+                    - generic [ref=e729]: Example evidence
+                    - generic [ref=e730]: 00:18
+          - group "Hero feature carousel controls" [ref=e732]:
+            - button "Pause automatic feature rotation" [ref=e733] [cursor=pointer]
+      - generic [ref=e737]:
+        - generic [ref=e740]:
+          - link "Read the Swiggy case study in a new tab" [ref=e755] [cursor=pointer]:
+            - /url: https://www.coderabbit.ai/case-studies/how-coderabbit-is-helping-swiggy-ship-faster
+          - link "Read the Visma case study in a new tab" [ref=e759] [cursor=pointer]:
+            - /url: https://www.coderabbit.ai/case-studies/how-visma-found-the-enhance-code-quality-and-streamline-reviews
+          - link "Read the Trivago case study in a new tab" [ref=e763] [cursor=pointer]:
+            - /url: https://www.coderabbit.ai/case-studies/trivago-raises-the-floor-for-code-review-with-coderabbit
+          - img "Campfire logo" [ref=e767]
+          - link "Read the Clerk case study in a new tab" [ref=e776] [cursor=pointer]:
+            - /url: https://www.coderabbit.ai/case-studies/inside-clerks-40-percent-faster-merge-workflow-with-coderabbit
+          - link "Read the Task Rabbit case study in a new tab" [ref=e782] [cursor=pointer]:
+            - /url: https://www.coderabbit.ai/case-studies/taskrabbit-cut-merge-time-by-25-before-adopting-coding-agents
+        - generic [ref=e786]:
+          - generic [ref=e787]:
+            - paragraph [ref=e789]:
+              - generic [ref=e790]: Trusted by
+              - strong [ref=e791]: 20K
+              - generic [ref=e792]: customers
+            - paragraph [ref=e794]:
+              - strong [ref=e795]: 8.5M
+              - generic [ref=e796]: Repositories
+            - generic [ref=e798]:
+              - paragraph [ref=e799]: Most installed AI App on
+              - generic [ref=e800]:
+                - generic [ref=e801]: GitHub
+                - generic [ref=e803]: GitLab
+          - region "NVIDIA customer quote" [ref=e805]:
+            - figure [ref=e806] [cursor=pointer]:
+              - generic [ref=e808]:
+                - generic [aria-hidden] [ref=e809]: “
+                - blockquote [ref=e810]:
+                  - paragraph [ref=e811]: We're using CodeRabbit all over NVIDIA
+                  - generic [ref=e812]:
+                    - strong [ref=e813]: Jensen Huang
+                    - text: ","
+                    - generic [ref=e814]: Founder & CEO
+                    - generic [ref=e815]: ","
+                    - generic "NVIDIA" [ref=e816]:
+                      - img "NVIDIA" [ref=e817]
+              - link "Watch the NVIDIA customer story in a new tab" [ref=e818]:
+                - /url: https://www.youtube.com/watch?v=Fo9jgL_x7hU
+      - region [ref=e820]:
+        - generic [ref=e821]:
+          - generic [ref=e824]:
+            - heading "Fast code. Faster chaos." [level=2] [ref=e825]
+            - paragraph [ref=e826]: Coding agents are flooding pipelines with massive PRs faster than teams can validate, prioritize, understand, secure, or test them.
+          - region [ref=e828]:
+            - generic [ref=e829]:
+              - paragraph [ref=e830]: 01 CodeRabbit Review
+              - heading "Validate your code with best-in-class reviews" [level=3] [ref=e831]
+              - paragraph [ref=e833]: We pioneered AI code reviews and have best-in-class context. Our automated reviews are the central validation layer for AI code.
+            - generic [ref=e834]:
+              - figure "AI code review — first-pass review with codebase context" [ref=e836]:
+                - generic [ref=e842]:
+                  - generic [ref=e843]:
+                    - generic [ref=e844]: acme/platform
+                    - generic [ref=e845]: "#482"
+                    - generic [ref=e846]: 1/3
+                  - generic [ref=e848]:
+                    - generic [ref=e851]:
+                      - article [ref=e852]:
+                        - generic [ref=e854]:
+                          - generic [ref=e855]:
+                            - generic [ref=e856]: coderabbitai
+                            - generic [ref=e857]: bot
+                            - generic [ref=e858]: reviewed 2m ago
+                          - generic [ref=e860]:
+                            - paragraph [ref=e861]: Invalidate the cache after the mutation.
+                            - paragraph [ref=e864]: The record updates, but the stale project key remains in Redis.
+                            - generic [ref=e865]:
+                              - paragraph [ref=e866]: "- await db.project.update(input)"
+                              - paragraph [ref=e867]: + await updateProjectAndInvalidate(input)
+                      - article [ref=e868]:
+                        - generic [ref=e872]:
+                          - generic [ref=e873]:
+                            - generic [ref=e874]: codex
+                            - generic [ref=e875]: coding agent
+                            - generic [ref=e876]: replied 1m ago
+                          - generic [ref=e877]:
+                            - text: Fixed in
+                            - code [ref=e878]: 9f2c4a1
+                            - text: — invalidation now runs after the transaction, with a regression test for the stale-cache path.
+                      - article [ref=e879]:
+                        - generic [ref=e881]:
+                          - generic [ref=e882]:
+                            - generic [ref=e883]: coderabbitai
+                            - generic [ref=e884]: bot
+                            - generic [ref=e885]: checked now
+                          - generic [ref=e886]: Verified. The cache is cleared after commit and the new test covers the failure mode.
+                    - generic [ref=e889]:
+                      - article [ref=e890]:
+                        - generic [ref=e892]:
+                          - generic [ref=e893]:
+                            - generic [ref=e894]: coderabbitai
+                            - generic [ref=e895]: bot
+                            - generic [ref=e896]: reviewed 3m ago
+                          - generic [ref=e897]:
+                            - paragraph [ref=e898]: Return the HTTP error from the service layer.
+                            - paragraph [ref=e899]: This keeps the handler smaller and centralizes error mapping.
+                      - article [ref=e900]:
+                        - generic [ref=e901]: SK
+                        - generic [ref=e902]:
+                          - generic [ref=e903]:
+                            - generic [ref=e904]: shaun-k
+                            - generic [ref=e905]: author
+                            - generic [ref=e906]: replied 2m ago
+                          - generic [ref=e907]: "@coderabbitai In this repository, handlers own the HTTP mapping. Services return domain errors."
+                      - article [ref=e908]:
+                        - generic [ref=e910]:
+                          - generic [ref=e911]:
+                            - generic [ref=e912]: coderabbitai
+                            - generic [ref=e913]: bot
+                            - generic [ref=e914]: replied now
+                          - generic [ref=e915]:
+                            - paragraph [ref=e916]: Understood — I'll follow that convention in future reviews.
+                            - group [ref=e918]:
+                              - generic [ref=e919] [cursor=pointer]:
+                                - generic [aria-hidden] [ref=e920]: ▶
+                                - text: New Learnings Added
+                              - generic [ref=e922]:
+                                - paragraph [ref=e923]: "User: shaun-k"
+                                - paragraph [ref=e924]: "PR: acme/platform#482"
+                                - paragraph [ref=e925]: "File: app/api/projects/route.ts:42–58"
+                                - paragraph [ref=e926]: "Learning: Handlers map domain errors to HTTP responses."
+                    - generic [ref=e929]:
+                      - article [ref=e930]:
+                        - generic [ref=e932]:
+                          - generic [ref=e933]:
+                            - generic [ref=e934]: coderabbitai
+                            - generic [ref=e935]: bot
+                            - generic [ref=e936]: updated just now
+                          - generic [ref=e937]:
+                            - group [ref=e938]:
+                              - generic [ref=e939] [cursor=pointer]:
+                                - generic [aria-hidden] [ref=e940]: ▶
+                                - text: Pre-merge checks | ✅ 3
+                              - group [ref=e942]:
+                                - generic [ref=e943] [cursor=pointer]:
+                                  - generic [aria-hidden] [ref=e944]: ▶
+                                  - text: ✅ Passed checks (3 passed)
+                                - table [ref=e947]:
+                                  - rowgroup [ref=e948]:
+                                    - row [ref=e949]:
+                                      - columnheader [ref=e950]: Check name
+                                      - columnheader [ref=e951]: Status
+                                      - columnheader [ref=e952]: Explanation
+                                  - rowgroup [ref=e953]:
+                                    - row [ref=e954]:
+                                      - cell [ref=e955]: Description Check
+                                      - cell [ref=e956]:
+                                        - generic [ref=e957]:
+                                          - generic [aria-hidden] [ref=e958]: ✅
+                                          - text: Passed
+                                      - cell [ref=e959]: The PR description follows the repository template.
+                                    - row [ref=e960]:
+                                      - cell [ref=e961]: Title Check
+                                      - cell [ref=e962]:
+                                        - generic [ref=e963]:
+                                          - generic [aria-hidden] [ref=e964]: ✅
+                                          - text: Passed
+                                      - cell [ref=e965]: The title clearly describes the payment-limit change.
+                                    - row [ref=e966]:
+                                      - cell [ref=e967]: Docstring Coverage
+                                      - cell [ref=e968]:
+                                        - generic [ref=e969]:
+                                          - generic [aria-hidden] [ref=e970]: ✅
+                                          - text: Passed
+                                      - cell [ref=e971]: No changed functions require docstrings.
+                            - group [ref=e973]:
+                              - generic [ref=e974] [cursor=pointer]:
+                                - generic [aria-hidden] [ref=e975]: ▶
+                                - text: 🚀 Post-Merge Actions
+                              - list [ref=e977]:
+                                - listitem [ref=e978]:
+                                  - generic [ref=e982]: Update changelog
+                                - listitem [ref=e983]:
+                                  - generic [ref=e987]: Notify release channel
+                                - listitem [ref=e988]:
+                                  - generic [ref=e990]: Sync docs
+                      - article [ref=e991]:
+                        - generic [ref=e993]:
+                          - generic [ref=e994]:
+                            - generic [ref=e995]: coderabbitai
+                            - generic [ref=e996]: bot
+                            - generic [ref=e997]: commented just now
+                          - group [ref=e999]:
+                            - generic [ref=e1000] [cursor=pointer]:
+                              - generic [aria-hidden] [ref=e1001]: ▶
+                              - text: 🚀 Post-Merge Actions
+                            - generic [ref=e1002]:
+                              - paragraph [ref=e1003]: "@shaun-k, one or more post-merge actions failed."
+                              - list [ref=e1004]:
+                                - listitem [ref=e1005]:
+                                  - generic [aria-hidden] [ref=e1006]: ✅
+                                  - generic [ref=e1007]: "Update changelog — opened follow-up PR #483"
+                                - listitem [ref=e1008]:
+                                  - generic [ref=e1011]: Notify release channel — Slack connection unavailable.
+                    - generic [ref=e1014]:
+                      - article [ref=e1015]:
+                        - generic [ref=e1017]:
+                          - generic [ref=e1018]:
+                            - generic [ref=e1019]: coderabbitai
+                            - generic [ref=e1020]: bot
+                            - generic [ref=e1021]: reviewed 2m ago
+                          - generic [ref=e1023]:
+                            - paragraph [ref=e1024]: Invalidate the cache after the mutation.
+                            - paragraph [ref=e1027]: The record updates, but the stale project key remains in Redis.
+                            - generic [ref=e1028]:
+                              - paragraph [ref=e1029]: "- await db.project.update(input)"
+                              - paragraph [ref=e1030]: + await updateProjectAndInvalidate(input)
+                      - article [ref=e1031]:
+                        - generic [ref=e1035]:
+                          - generic [ref=e1036]:
+                            - generic [ref=e1037]: codex
+                            - generic [ref=e1038]: coding agent
+                            - generic [ref=e1039]: replied 1m ago
+                          - generic [ref=e1040]:
+                            - text: Fixed in
+                            - code [ref=e1041]: 9f2c4a1
+                            - text: — invalidation now runs after the transaction, with a regression test for the stale-cache path.
+                      - article [ref=e1042]:
+                        - generic [ref=e1044]:
+                          - generic [ref=e1045]:
+                            - generic [ref=e1046]: coderabbitai
+                            - generic [ref=e1047]: bot
+                            - generic [ref=e1048]: checked now
+                          - generic [ref=e1049]: Verified. The cache is cleared after commit and the new test covers the failure mode.
+              - generic [ref=e1050]:
+                - list [ref=e1051]:
+                  - listitem [ref=e1052]:
+                    - generic [ref=e1053]:
+                      - heading "Dozens more points of context" [level=4] [ref=e1054]
+                      - paragraph [ref=e1055]: We bring in more context than any other tool for reviews that actually understand your codebase.
+                  - listitem [ref=e1056]:
+                    - button "Agent loops with reviews Loops with your coding agents to address all the review feedback." [pressed] [ref=e1057] [cursor=pointer]:
+                      - generic [ref=e1058]:
+                        - generic [ref=e1059]: Agent loops with reviews
+                        - generic [ref=e1060]: Loops with your coding agents to address all the review feedback.
+                  - listitem [ref=e1061]:
+                    - button "Continuous learning Auto learns from your usage and adapts to your team's preferences." [ref=e1062] [cursor=pointer]:
+                      - generic [ref=e1063]:
+                        - generic [ref=e1064]: Continuous learning
+                        - generic [ref=e1065]: Auto learns from your usage and adapts to your team's preferences.
+                  - listitem [ref=e1066]:
+                    - button "Pre-Merge Checks & Post-Merge Actions Enforce standards before merge. Complete follow-up work after." [ref=e1067] [cursor=pointer]:
+                      - generic [ref=e1068]:
+                        - generic [ref=e1069]: Pre-Merge Checks & Post-Merge Actions
+                        - generic [ref=e1070]: Enforce standards before merge. Complete follow-up work after.
+                  - listitem [ref=e1071]:
+                    - generic [ref=e1072]:
+                      - heading "Customizable" [level=4] [ref=e1073]
+                      - paragraph [ref=e1074]: Customize everything from your coding guidelines to your workflow and review style with Quiet, Chill, and Assertive profiles.
+                - 'link "See a sample review : Validate your code with best-in-class reviews" [ref=e1076] [cursor=pointer]':
+                  - /url: https://github.com/TanStack/tanstack.com/pull/1075#issuecomment-5124000913
+                  - generic [ref=e1077]: See a sample review
+                  - generic [ref=e1078]: ": Validate your code with best-in-class reviews"
+          - region [ref=e1081]:
+            - generic [ref=e1082]:
+              - paragraph [ref=e1083]: 02 CodeRabbit Triage
+              - heading "Prioritize PRs that matter, automate the rest" [level=3] [ref=e1084]
+              - paragraph [ref=e1086]: With more PRs than ever ballooning your queue, CodeRabbit Triage scores, ranks, and routes them to ship value faster.
+            - generic [ref=e1087]:
+              - figure "CodeRabbit Triage — value, risk, and reviewer routing" [ref=e1089]
+              - generic [ref=e1095]:
+                - list [ref=e1096]:
+                  - listitem [ref=e1097]:
+                    - generic [ref=e1098]:
+                      - heading "Prioritize value" [level=4] [ref=e1099]
+                      - paragraph [ref=e1100]: Ship changes with high business impact first.
+                  - listitem [ref=e1101]:
+                    - generic [ref=e1102]:
+                      - heading "Rank risk" [level=4] [ref=e1103]
+                      - paragraph [ref=e1104]: Fast-track safe, routine PRs and review high-risks ones carefully.
+                  - listitem [ref=e1105]:
+                    - generic [ref=e1106]:
+                      - heading "Choose the right reviewer" [level=4] [ref=e1107]
+                      - paragraph [ref=e1108]: Auto-assign the right reviewer with the PR for a faster review.
+                  - listitem [ref=e1109]:
+                    - generic [ref=e1110]:
+                      - heading "Understand your queue" [level=4] [ref=e1111]
+                      - paragraph [ref=e1112]: A Kanban board for PRs that helps you understand your queue at a glance.
+                - 'link "Learn more : Prioritize PRs that matter, automate the rest" [ref=e1114] [cursor=pointer]':
+                  - /url: https://www.coderabbit.ai/triage
+                  - generic [ref=e1115]: Learn more
+                  - generic [ref=e1116]: ": Prioritize PRs that matter, automate the rest"
+          - region [ref=e1119]:
+            - generic [ref=e1120]:
+              - paragraph [ref=e1121]: 03 CodeRabbit Explain
+              - heading "Understand every change, however big or complex" [level=3] [ref=e1122]
+              - paragraph [ref=e1124]: Git platforms make massive diffs confusing. Understand a thousand-line diff in minutes.
+            - generic [ref=e1125]:
+              - figure "Change Stack — a guided walkthrough of a large diff" [ref=e1127]
+              - list [ref=e1134]:
+                - listitem [ref=e1135]:
+                  - generic [ref=e1136]:
+                    - heading "PR interface for agentic code" [level=4] [ref=e1137]
+                    - paragraph [ref=e1138]: Created with teams deploying long-running agents in mind.
+                - listitem [ref=e1139]:
+                  - generic [ref=e1140]:
+                    - heading "Approve with context, not guesswork" [level=4] [ref=e1141]
+                    - paragraph [ref=e1142]: Understand what it means, not just what changed.
+                - listitem [ref=e1143]:
+                  - generic [ref=e1144]:
+                    - heading "Close the explainability gap" [level=4] [ref=e1145]
+                    - paragraph [ref=e1146]: "Visualize the impact across layers with:"
+                    - list [ref=e1147]:
+                      - listitem [ref=e1148]: Semantic diffs
+                      - listitem [ref=e1149]: Blast radius context
+                      - listitem [ref=e1150]: Architectural diagrams
+          - region [ref=e1151]:
+            - generic [ref=e1152]:
+              - paragraph [ref=e1153]: 04 CodeRabbit Secure
+              - heading "Continuously find and fix threats in your codebase" [level=3] [ref=e1154]
+              - paragraph [ref=e1156]: Ditch outdated pattern matching tools and get continuous monitoring from CodeRabbit Secure.
+            - generic [ref=e1157]:
+              - figure "CodeRabbit Security — continuous monitoring and verified fixes" [ref=e1159]:
+                - generic [ref=e1165]:
+                  - complementary [ref=e1166]:
+                    - generic [ref=e1196]: SM
+                  - generic [ref=e1197]:
+                    - generic [ref=e1198]:
+                      - generic [ref=e1199]:
+                        - generic [ref=e1200]: Security
+                        - generic [ref=e1201]: /
+                        - generic [ref=e1202]: Overview
+                      - generic [ref=e1203]: Scan repository
+                    - generic [ref=e1207]:
+                      - generic [ref=e1208]:
+                        - strong [ref=e1209]: Overview
+                        - generic [ref=e1210]: Example scan data
+                      - generic [ref=e1212]:
+                        - generic [ref=e1213]:
+                          - generic [ref=e1214]: Repository posture
+                          - generic [ref=e1216]: High / critical · Medium · Verified
+                        - generic [ref=e1217]:
+                          - generic [ref=e1218]: web-app
+                          - generic [ref=e1267]: api
+                          - generic [ref=e1316]: auth
+                          - generic [ref=e1365]: workers
+                      - generic [ref=e1414]:
+                        - generic [ref=e1415]:
+                          - generic [ref=e1416]:
+                            - strong [ref=e1417]: Security Trend
+                            - generic [ref=e1418]: Scan findings by severity over time
+                          - generic [ref=e1419]:
+                            - generic [ref=e1420]:
+                              - generic [ref=e1421]: + Repository
+                              - generic [ref=e1422]: + Finding type
+                              - generic [ref=e1423]: AI Deep Scan
+                              - generic [ref=e1424]: Dependency vulnerabilities
+                            - generic [ref=e1425]:
+                              - generic [ref=e1426]: 30d
+                              - generic [ref=e1427]: 90d
+                              - generic [ref=e1428]: 180d
+                        - generic [ref=e1429]:
+                          - generic [aria-hidden]:
+                            - generic: More
+                            - generic: Fewer
+                          - generic [aria-hidden]:
+                            - generic: Earlier
+                            - generic: Later
+                      - img [ref=e1431]:
+                        - generic [ref=e1433]: Severity Distribution
+                        - generic [ref=e1434]: Example scan data
+                        - generic [ref=e1440]: Example
+                        - generic [ref=e1441]: findings
+                        - generic [ref=e1442]: Critical
+                        - generic [ref=e1445]: High
+                        - generic [ref=e1448]: Medium
+                        - generic [ref=e1451]: Low
+              - generic [ref=e1454]:
+                - list [ref=e1455]:
+                  - listitem [ref=e1456]:
+                    - generic [ref=e1457]:
+                      - heading "AI threats need AI tools" [level=4] [ref=e1458]
+                      - paragraph [ref=e1459]: With LLMs, time to exploit is <1 day for disclosed vulnerabilities.
+                  - listitem [ref=e1460]:
+                    - generic [ref=e1461]:
+                      - heading "Beyond patterns" [level=4] [ref=e1462]
+                      - paragraph [ref=e1463]: Reasons across your codebase to find what rules can’t.
+                  - listitem [ref=e1464]:
+                    - generic [ref=e1465]:
+                      - heading "Continuous monitoring" [level=4] [ref=e1466]
+                      - paragraph [ref=e1467]: "Monitor with:"
+                      - list [ref=e1468]:
+                        - listitem [ref=e1469]: Scheduled deep scans
+                        - listitem [ref=e1470]: Scans on every PR
+                  - listitem [ref=e1471]:
+                    - generic [ref=e1472]:
+                      - heading "Verify & repair" [level=4] [ref=e1473]
+                      - paragraph [ref=e1474]: Verifies findings to reduce false positives and then fixes it in a PR.
+                - 'link "Learn more : Continuously find and fix threats in your codebase" [ref=e1476] [cursor=pointer]':
+                  - /url: https://www.coderabbit.ai/secure
+                  - generic [ref=e1477]: Learn more
+                  - generic [ref=e1478]: ": Continuously find and fix threats in your codebase"
+          - region [ref=e1481]:
+            - generic [ref=e1482]:
+              - paragraph [ref=e1483]: 05 Verify
+              - heading "Catch functional bugs with agentic QA." [level=3] [ref=e1484]
+              - paragraph [ref=e1486]: CodeRabbit Verify generates user journeys from your codebase and tests them against your application. Inspect test failures with recordings, screenshots and logs, then send the evidence to your coding agent for a fix.
+            - generic [ref=e1487]:
+              - figure "Catch functional bugs with agentic QA." [ref=e1489]:
+                - generic [ref=e1494]:
+                  - generic [ref=e1495]:
+                    - generic [ref=e1496]: CodeRabbit Verify
+                    - generic [ref=e1500]: Demo
+                  - paragraph [ref=e1502]: Apply checkout discounts
+                  - group "Illustrative checkout test run" [ref=e1505]:
+                    - generic [ref=e1506]:
+                      - generic [ref=e1507]:
+                        - paragraph [ref=e1508]: Generated scenarios
+                        - generic [ref=e1509]:
+                          - generic [ref=e1510]: 2 failed
+                          - generic [ref=e1511]: 1 passed
+                      - group "Generated scenarios" [ref=e1512]:
+                        - button "Apply discount at checkout 01 · Failed" [pressed] [ref=e1513] [cursor=pointer]:
+                          - generic [ref=e1516]:
+                            - generic [ref=e1517]: Apply discount at checkout
+                            - generic [ref=e1518]: 01 · Failed
+                        - button "Keep discount after refresh 02 · Failed" [ref=e1519] [cursor=pointer]:
+                          - generic [ref=e1522]:
+                            - generic [ref=e1523]: Keep discount after refresh
+                            - generic [ref=e1524]: 02 · Failed
+                        - button "Reject an invalid coupon 03 · Passed" [ref=e1525] [cursor=pointer]:
+                          - generic [ref=e1528]:
+                            - generic [ref=e1529]: Reject an invalid coupon
+                            - generic [ref=e1530]: 03 · Passed
+                      - paragraph [ref=e1531]: Generated from the PR diff and codebase context
+                    - generic [ref=e1532]:
+                      - tablist "Test evidence" [ref=e1533]:
+                        - tab "Recording" [selected] [ref=e1534] [cursor=pointer]
+                        - tab "Screenshot" [ref=e1537] [cursor=pointer]
+                        - tab "Logs" [ref=e1540] [cursor=pointer]
+                      - tabpanel "Recording" [ref=e1543]:
+                        - generic [ref=e1544]:
+                          - generic [ref=e1545]:
+                            - generic [ref=e1550]: /checkout/confirmation
+                            - generic [ref=e1551]: USD
+                          - generic [ref=e1552]:
+                            - paragraph [ref=e1553]: Order confirmed
+                            - generic [ref=e1554]:
+                              - generic [ref=e1558]:
+                                - text: Cotton hoodie
+                                - generic [ref=e1559]: Quantity 1
+                              - generic [ref=e1560]: $100.00
+                            - generic [ref=e1561]:
+                              - generic [ref=e1562]: SAVE20
+                              - generic [ref=e1565]: Coupon applied
+                            - generic [ref=e1566]:
+                              - generic [ref=e1567]:
+                                - term [ref=e1568]: Subtotal
+                                - definition [ref=e1569]: $100.00
+                              - generic [ref=e1570]:
+                                - term [ref=e1571]: Discount
+                                - definition [ref=e1572]: −$20.00
+                              - generic [ref=e1573]:
+                                - term [ref=e1574]: Total
+                                - definition [ref=e1575]: $80.00
+                        - status [ref=e1576]:
+                          - paragraph [ref=e1579]: "Expected $80.00. Example charge: $100.00."
+                        - generic [ref=e1580]:
+                          - generic [ref=e1581]:
+                            - button "Replay demo" [ref=e1582] [cursor=pointer]
+                            - generic [ref=e1585]: 00:24 / 00:24
+                          - group "Illustrative test run" [ref=e1586]:
+                            - button "00:05 Apply coupon" [ref=e1587] [cursor=pointer]:
+                              - generic [ref=e1588]: 00:05
+                              - generic [ref=e1589]: Apply coupon
+                            - button "00:16 Check out" [ref=e1590] [cursor=pointer]:
+                              - generic [ref=e1591]: 00:16
+                              - generic [ref=e1592]: Check out
+                            - button "00:24 Inspect charge" [pressed] [ref=e1593] [cursor=pointer]:
+                              - generic [ref=e1594]: 00:24
+                              - generic [ref=e1595]: Inspect charge
+                  - generic [ref=e1596]:
+                    - generic [ref=e1597]: Illustrative test run
+                    - generic [ref=e1598]: Chromium · 00:24
+              - generic [ref=e1599]:
+                - list [ref=e1600]:
+                  - listitem [ref=e1601]:
+                    - generic [ref=e1602]:
+                      - heading "Test PR changes" [level=4] [ref=e1603]
+                      - paragraph [ref=e1604]: Generate test scenarios from your PR diff and run them against your application.
+                  - listitem [ref=e1605]:
+                    - generic [ref=e1606]:
+                      - heading "Auto-generate user journeys for regression testing" [level=4] [ref=e1607]
+                      - paragraph [ref=e1608]: Generate user journeys from your codebase, including steps and expected outcomes. Run them against your application to catch regressions.
+                  - listitem [ref=e1609]:
+                    - generic [ref=e1610]:
+                      - heading "Inspect recorded evidence" [level=4] [ref=e1611]
+                      - paragraph [ref=e1612]: Compare expected behavior with the test results, then send bugs and blockers to your coding agent with the evidence included.
+                - 'link "Learn more about Verify : Catch functional bugs with agentic QA." [ref=e1614] [cursor=pointer]':
+                  - /url: https://www.coderabbit.ai/verify
+                  - generic [ref=e1615]: Learn more about Verify
+                  - generic [ref=e1616]: ": Catch functional bugs with agentic QA."
+          - region [ref=e1619]:
+            - generic [ref=e1621]:
+              - generic [ref=e1622]:
+                - paragraph [ref=e1623]: Shared intelligence
+                - heading "Best-in-class context." [level=3] [ref=e1624]
+                - paragraph [ref=e1626]: Across each step, we pull in dozens more points of context than other tools.
+              - generic [ref=e1627]:
+                - tablist "Context capabilities" [ref=e1630]:
+                  - tab "Codegraph" [selected] [ref=e1632] [cursor=pointer]:
+                    - paragraph [ref=e1635]: Builds a deterministic map of every possible node affected by the change.
+                  - tab "Adaptive systems" [ref=e1637] [cursor=pointer]
+                  - tab "Business context" [ref=e1640] [cursor=pointer]
+                  - tab "Review generation" [ref=e1643] [cursor=pointer]
+                  - tab "Ensemble of models & tools" [ref=e1646] [cursor=pointer]
+                - tabpanel "Codegraph" [ref=e1648]:
+                  - img "Context visualization for Codegraph" [ref=e1649]
+          - region [ref=e1650]:
+            - heading "More ways to tame the chaos." [level=3] [ref=e1651]
+            - region "CodeRabbit for Slack and CodeRabbit Plan" [ref=e1653]:
+              - generic [ref=e1654]:
+                - generic [ref=e1655]:
+                  - img "CodeRabbit and Slack" [ref=e1656]
+                  - heading "CodeRabbit for Slack" [level=4] [ref=e1657]
+                - paragraph [ref=e1658]: The same codebase intelligence that powers every review powers an agent that helps teams with things like planning, incident response, and triage.
+              - generic [ref=e1660]:
+                - article [ref=e1661]:
+                  - generic [ref=e1662]:
+                    - heading "Triage" [level=4] [ref=e1663]
+                    - paragraph [ref=e1664]: Your error monitoring, deployment alerts, and incident feeds all post to Slack. CodeRabbit Agent monitors and triages incidents, investigates, and suggests a fix.
+                  - 'img "Slack channel showing CodeRabbit in #checkout-alerts" [ref=e1667]':
+                    - generic [aria-hidden] [ref=e1668]:
+                      - generic [ref=e1670]:
+                        - generic [ref=e1671]:
+                          - generic [ref=e1672]: CodeRabbit
+                          - generic [ref=e1673]: App
+                          - generic [ref=e1674]: "Thread in # checkout-alerts"
+                        - generic [ref=e1675]:
+                          - paragraph [ref=e1676]: Incident update — checkout recovered
+                          - list [ref=e1677]:
+                            - listitem [ref=e1678]:
+                              - strong [ref=e1679]: "Impact:"
+                              - text: 401s were localized to checkout authentication.
+                            - listitem [ref=e1680]:
+                              - strong [ref=e1681]: "Cause:"
+                              - text: "Middleware regression introduced in PR #2847."
+                            - listitem [ref=e1682]:
+                              - strong [ref=e1683]: "Fix:"
+                              - text: Rollback prepared; @platform-oncall paged.
+                            - listitem [ref=e1684]:
+                              - strong [ref=e1685]: "Recovery:"
+                              - text: Authentication p95 returned to baseline at 10:11 AM.
+                            - listitem [ref=e1686]:
+                              - strong [ref=e1687]: "Confidence:"
+                              - text: High; no broad checkout outage detected.
+                            - listitem [ref=e1688]:
+                              - strong [ref=e1689]: "Next owner:"
+                              - text: "@payments-infra to verify the permanent patch."
+                      - generic [ref=e1691]:
+                        - generic [ref=e1692]:
+                          - generic [ref=e1693]: Mara Chen
+                          - generic [ref=e1694]: 10:16 AM
+                        - paragraph [ref=e1695]: "Rollback is live. Checkout auth is green in every region. I’ll keep the incident open until PR #2851 lands."
+                        - generic [ref=e1696]:
+                          - generic [ref=e1697]: 1 reply
+                          - generic [ref=e1698]: Last reply just now
+                      - generic [ref=e1700]:
+                        - generic [ref=e1701]:
+                          - generic [ref=e1702]: CodeRabbit
+                          - generic [ref=e1703]: App
+                          - generic [ref=e1704]: just now
+                        - paragraph [ref=e1705]:
+                          - text: Monitoring confirms the rollback restored checkout authentication. No new 401s in 12 minutes; incident status moved to
+                          - strong [ref=e1706]: Resolved
+                          - text: .
+                      - generic [ref=e1707]:
+                        - generic [ref=e1708]: "Automation: Triggered checkout alert investigator"
+                        - generic [ref=e1709]: Today at 10:14 AM
+                - article [ref=e1710]:
+                  - heading "Support" [level=4] [ref=e1711]
+                  - paragraph [ref=e1712]: CodeRabbit Agent triages support cases, gathers customer and codebase context, and drafts responses.
+                - article [ref=e1713]:
+                  - heading "Response" [level=4] [ref=e1714]
+                  - paragraph [ref=e1715]: CodeRabbit cross-references errors with merged PRs, codebase history, and past incidents to root out the underlying cause.
+                - article [ref=e1716]:
+                  - heading "Plan" [level=4] [ref=e1717]
+                  - paragraph [ref=e1718]: Reduce AI rework and improve ROI by helping teams define scope, assumptions, and success criteria before code is generated.
+        - region [ref=e1719]:
+          - generic [ref=e1720]:
+            - paragraph [ref=e1721]: Customer outcomes
+            - heading "Raise the quality bar. Lower the review burden." [level=2] [ref=e1723]
+            - generic [ref=e1725]:
+              - 'link "Case study: Writer" [ref=e1726] [cursor=pointer]':
+                - /url: https://www.coderabbit.ai/case-studies/buy-vs-build-why-writer-bought-their-ai-code-review-tool
+                - generic [ref=e1727]:
+                  - img "Writer"
+                - generic [ref=e1729]:
+                  - term [ref=e1730]: suggestion acceptance
+                  - definition [ref=e1731]: 70%
+                - paragraph [ref=e1732]: 30% time savings across 50 pull requests per day.
+                - generic [ref=e1734]:
+                  - text: Case study
+                  - generic [ref=e1737]: ": Writer"
+              - 'link "Case study: Abnormal" [ref=e1738] [cursor=pointer]':
+                - /url: https://www.coderabbit.ai/case-studies/how-abnormal-ai-scales-autonomous-development-with-coderabbit
+                - generic [ref=e1739]:
+                  - img "Abnormal"
+                - generic [ref=e1741]:
+                  - term [ref=e1742]: reviewer hours saved
+                  - definition [ref=e1743]: 100+
+                - paragraph [ref=e1744]: In 30 days, with 65%+ acceptance on critical findings.
+                - generic [ref=e1746]:
+                  - text: Case study
+                  - generic [ref=e1749]: ": Abnormal"
+              - 'link "Case study: Swiggy" [ref=e1750] [cursor=pointer]':
+                - /url: https://www.coderabbit.ai/case-studies/how-coderabbit-is-helping-swiggy-ship-faster
+                - generic [ref=e1751]:
+                  - img "Swiggy"
+                - generic [ref=e1753]:
+                  - term [ref=e1754]: faster pull request merges
+                  - definition [ref=e1755]: 70%
+                - paragraph [ref=e1756]: 30% fewer review cycles per pull request.
+                - generic [ref=e1758]:
+                  - text: Case study
+                  - generic [ref=e1761]: ": Swiggy"
+              - 'link "Case study: Clerk" [ref=e1762] [cursor=pointer]':
+                - /url: https://www.coderabbit.ai/case-studies/inside-clerks-40-percent-faster-merge-workflow-with-coderabbit
+                - generic [ref=e1763]:
+                  - img "Clerk"
+                - generic [ref=e1765]:
+                  - term [ref=e1766]: faster merge workflow
+                  - definition [ref=e1767]: 40%
+                - paragraph [ref=e1768]: 70% acceptance of potential bugs flagged in review.
+                - generic [ref=e1770]:
+                  - text: Case study
+                  - generic [ref=e1773]: ": Clerk"
+        - generic [ref=e1777]:
+          - paragraph [ref=e1779]:
+            - generic [ref=e1780]: Get started with CodeRabbit
+          - link "Get a free trial" [ref=e1782] [cursor=pointer]:
+            - /url: https://app.coderabbit.ai/login?free-trial=&cr_acquisition_id=9477ba71-1251-4ef9-9330-ebf618c1330c&attribution_version=1
+    - contentinfo [ref=e1786]:
+      - generic [ref=e1787]:
+        - generic [ref=e1788]:
+          - link "CodeRabbit home" [ref=e1789] [cursor=pointer]:
+            - /url: https://www.coderabbit.ai/
+          - generic [ref=e1793]:
+            - generic [ref=e1794]:
+              - 'combobox "Select language, current: English" [ref=e1795] [cursor=pointer]':
+                - generic [ref=e1798]: English
+              - textbox [aria-hidden] [ref=e1802]: en
+            - generic [ref=e1803]:
+              - link "CodeRabbit on discord" [ref=e1804] [cursor=pointer]:
+                - /url: https://discord.gg/coderabbit
+              - link "CodeRabbit on x" [ref=e1807] [cursor=pointer]:
+                - /url: https://x.com/coderabbitai
+              - link "CodeRabbit on linkedin" [ref=e1810] [cursor=pointer]:
+                - /url: https://www.linkedin.com/company/coderabbitai
+              - link "CodeRabbit on bluesky" [ref=e1813] [cursor=pointer]:
+                - /url: https://bsky.app/profile/coderabbitai.bsky.social
+              - link "CodeRabbit RSS feed" [ref=e1816] [cursor=pointer]:
+                - /url: https://www.coderabbit.ai/feed
+        - navigation "Footer" [ref=e1819]:
+          - generic [ref=e1820]:
+            - heading "Product" [level=2] [ref=e1821]
+            - list [ref=e1822]:
+              - listitem [ref=e1823]:
+                - link "CodeRabbit Review" [ref=e1824] [cursor=pointer]:
+                  - /url: https://www.coderabbit.ai/review
+              - listitem [ref=e1825]:
+                - link "CodeRabbit Triage" [ref=e1826] [cursor=pointer]:
+                  - /url: https://www.coderabbit.ai/triage
+              - listitem [ref=e1827]:
+                - link "CodeRabbit Explain" [ref=e1828] [cursor=pointer]:
+                  - /url: https://www.coderabbit.ai/explain
+              - listitem [ref=e1829]:
+                - link "CodeRabbit Secure" [ref=e1830] [cursor=pointer]:
+                  - /url: https://www.coderabbit.ai/secure
+              - listitem [ref=e1831]:
+                - link "CodeRabbit Verify" [ref=e1832] [cursor=pointer]:
+                  - /url: https://www.coderabbit.ai/verify
+              - listitem [ref=e1833]:
+                - link "CodeRabbit Agent" [ref=e1834] [cursor=pointer]:
+                  - /url: https://www.coderabbit.ai/agent
+          - generic [ref=e1835]:
+            - heading "Explore" [level=2] [ref=e1836]
+            - list [ref=e1837]:
+              - listitem [ref=e1838]:
+                - link "Pricing" [ref=e1839] [cursor=pointer]:
+                  - /url: https://www.coderabbit.ai/pricing
+              - listitem [ref=e1840]:
+                - link "Enterprise" [ref=e1841] [cursor=pointer]:
+                  - /url: https://www.coderabbit.ai/enterprise
+              - listitem [ref=e1842]:
+                - link "Customers" [ref=e1843] [cursor=pointer]:
+                  - /url: https://www.coderabbit.ai/customers
+              - listitem [ref=e1844]:
+                - link "Contact Sales" [ref=e1845] [cursor=pointer]:
+                  - /url: https://www.coderabbit.ai/contact-us/sales
+          - generic [ref=e1846]:
+            - heading "Resources" [level=2] [ref=e1847]
+            - list [ref=e1848]:
+              - listitem [ref=e1849]:
+                - link "Blog" [ref=e1850] [cursor=pointer]:
+                  - /url: https://www.coderabbit.ai/blog
+              - listitem [ref=e1851]:
+                - link "Docs" [ref=e1852] [cursor=pointer]:
+                  - /url: https://docs.coderabbit.ai/
+              - listitem [ref=e1853]:
+                - link "Changelog" [ref=e1854] [cursor=pointer]:
+                  - /url: https://docs.coderabbit.ai/changelog/
+              - listitem [ref=e1855]:
+                - link "Case Studies" [ref=e1856] [cursor=pointer]:
+                  - /url: https://www.coderabbit.ai/case-studies
+              - listitem [ref=e1857]:
+                - link "Events & Webinars" [ref=e1858] [cursor=pointer]:
+                  - /url: https://www.coderabbit.ai/events
+              - listitem [ref=e1859]:
+                - link "Reports & Guides" [ref=e1860] [cursor=pointer]:
+                  - /url: https://www.coderabbit.ai/whitepapers
+          - generic [ref=e1861]:
+            - heading "Company" [level=2] [ref=e1862]
+            - list [ref=e1863]:
+              - listitem [ref=e1864]:
+                - link "About Us" [ref=e1865] [cursor=pointer]:
+                  - /url: https://www.coderabbit.ai/about-us
+              - listitem [ref=e1866]:
+                - link "Careers" [ref=e1867] [cursor=pointer]:
+                  - /url: https://www.coderabbit.ai/careers
+              - listitem [ref=e1868]:
+                - link "Newsroom" [ref=e1869] [cursor=pointer]:
+                  - /url: https://www.coderabbit.ai/newsroom
+              - listitem [ref=e1870]:
+                - link "Brand Guidelines" [ref=e1871] [cursor=pointer]:
+                  - /url: https://www.coderabbit.ai/brand
+              - listitem [ref=e1872]:
+                - link "Press Kit" [ref=e1873] [cursor=pointer]:
+                  - /url: https://www.coderabbit.ai/press-kit
+              - listitem [ref=e1874]:
+                - link "Partnerships" [ref=e1875] [cursor=pointer]:
+                  - /url: https://www.coderabbit.ai/partnership
+              - listitem [ref=e1876]:
+                - link "Startup Program" [ref=e1877] [cursor=pointer]:
+                  - /url: https://www.coderabbit.ai/startup-program
+              - listitem [ref=e1878]:
+                - link "Open Source" [ref=e1879] [cursor=pointer]:
+                  - /url: https://www.coderabbit.ai/oss
+          - generic [ref=e1880]:
+            - heading "Trust & support" [level=2] [ref=e1881]
+            - list [ref=e1882]:
+              - listitem [ref=e1883]:
+                - link "Trust Center" [ref=e1884] [cursor=pointer]:
+                  - /url: https://trust.coderabbit.ai/
+              - listitem [ref=e1885]:
+                - link "Vulnerability Disclosure" [ref=e1886] [cursor=pointer]:
+                  - /url: https://www.coderabbit.ai/vulnerability-disclosure
+              - listitem [ref=e1887]:
+                - link "System Status" [ref=e1888] [cursor=pointer]:
+                  - /url: https://status.coderabbit.ai/
+              - listitem [ref=e1889]:
+                - link "Support" [ref=e1890] [cursor=pointer]:
+                  - /url: https://www.coderabbit.ai/contact-us/support
+              - listitem [ref=e1891]:
+                - link "FAQ" [ref=e1892] [cursor=pointer]:
+                  - /url: https://www.coderabbit.ai/faq
+        - generic [ref=e1895]:
+          - heading "Sign up for our newsletter" [level=2] [ref=e1896]
+          - generic [ref=e1899]:
+            - textbox "Sign up for our newsletter" [ref=e1900]:
+              - /placeholder: youremail@domain.com
+            - button "Subscribe" [ref=e1901] [cursor=pointer]
+          - paragraph [ref=e1902]:
+            - text: By signing up you agree to our
+            - link "Terms of Use" [ref=e1903] [cursor=pointer]:
+              - /url: https://www.coderabbit.ai/legal/terms-of-service
+            - text: and authorize CodeRabbit to provide occasional updates about products and solutions. You understand that you can opt out at any time and that your data will be handled in accordance with
+            - link "CodeRabbit Privacy Policy" [ref=e1904] [cursor=pointer]:
+              - /url: https://www.coderabbit.ai/privacy-policy
+        - generic [ref=e1905]:
+          - generic [ref=e1906]:
+            - link "Legal" [ref=e1907] [cursor=pointer]:
+              - /url: https://www.coderabbit.ai/legal
+            - link "Privacy Policy" [ref=e1908] [cursor=pointer]:
+              - /url: https://www.coderabbit.ai/privacy-policy
+            - link "DPA" [ref=e1909] [cursor=pointer]:
+              - /url: https://www.coderabbit.ai/legal/dpa
+            - link "Accessibility" [ref=e1910] [cursor=pointer]:
+              - /url: https://www.coderabbit.ai/accessibility
+          - paragraph [ref=e1911]: CodeRabbit Inc. © 2026
+  - alert [ref=e1912]
+  - iframe

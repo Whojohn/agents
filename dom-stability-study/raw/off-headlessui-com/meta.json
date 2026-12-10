@@ -1,0 +1,46 @@
+{
+ "slug": "off-headlessui-com",
+ "url": "https://headlessui.com/",
+ "measure_url": "",
+ "started": "2026-12-10T08:02:24.118Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://headlessui.com/",
+   "log": [
+    "goto 200 518ms",
+    "load: networkidle 939ms",
+    "load: quiet 0ms"
+   ],
+   "n": 305,
+   "roots": 1,
+   "inter": 20,
+   "ms": 237
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://headlessui.com/",
+   "log": [
+    "goto 200 263ms",
+    "load: networkidle 982ms",
+    "load: quiet 0ms"
+   ],
+   "n": 305,
+   "roots": 1,
+   "inter": 20,
+   "ms": 191
+  },
+  "run3": {
+   "status": "no-nav-link"
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:02:34.429Z",
+ "result": "ok"
+}

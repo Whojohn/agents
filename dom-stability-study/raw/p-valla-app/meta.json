@@ -1,0 +1,65 @@
+{
+ "slug": "p-valla-app",
+ "url": "https://www.valla.app/",
+ "measure_url": "",
+ "started": "2026-12-10T08:09:49.592Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://www.valla.app/",
+   "log": [
+    "goto 200 949ms",
+    "load: networkidle 2814ms",
+    "load: quiet 0ms"
+   ],
+   "n": 1726,
+   "roots": 1,
+   "inter": 88,
+   "ms": 475
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://www.valla.app/",
+   "log": [
+    "goto 200 501ms",
+    "load: networkidle 2226ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 0ms",
+    "run3-forward: quiet 0ms",
+    "run3-back: networkidle 0ms",
+    "run3-back: quiet 0ms"
+   ],
+   "n": 1726,
+   "roots": 1,
+   "inter": 88,
+   "ms": 480
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://www.valla.app/#newsletter",
+    "text": "Newsletter"
+   },
+   "backMethod": "history.back",
+   "endUrl": "https://www.valla.app/",
+   "startUrl": "https://www.valla.app/",
+   "cap": {
+    "n": 1726,
+    "roots": 1,
+    "inter": 88,
+    "ms": 459
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:10:08.855Z",
+ "result": "ok"
+}

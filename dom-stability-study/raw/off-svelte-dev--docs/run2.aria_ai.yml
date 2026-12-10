@@ -1,0 +1,85 @@
+- generic [ref=e2]:
+  - link "Skip to main content" [ref=e3] [cursor=pointer]:
+    - /url: "#main"
+  - navigation "Primary" [ref=e4]:
+    - link "Svelte" [ref=e5] [cursor=pointer]:
+      - /url: /
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - generic [ref=e8]:
+          - link "Docs" [ref=e9] [cursor=pointer]:
+            - /url: /docs
+          - navigation:
+            - generic:
+              - link "Svelte":
+                - /url: /docs/svelte
+              - link "SvelteKit":
+                - /url: /docs/kit
+              - link "CLI":
+                - /url: /docs/cli
+              - link "AI":
+                - /url: /docs/ai
+        - generic [ref=e12]:
+          - link "Playground" [ref=e13] [cursor=pointer]:
+            - /url: /playground
+          - navigation:
+            - generic:
+              - link "Create new app":
+                - /url: /playground
+              - link "Your saved apps":
+                - /url: /apps
+        - link "Tutorial" [ref=e16] [cursor=pointer]:
+          - /url: /tutorial
+        - link "Packages" [ref=e17] [cursor=pointer]:
+          - /url: /packages
+        - link "Blog" [ref=e18] [cursor=pointer]:
+          - /url: /blog
+      - generic [ref=e19]:
+        - generic [ref=e20]:
+          - searchbox "Search" [ref=e21]
+          - generic: Ctrl K
+        - generic [ref=e22]:
+          - link "Discord Chat" [ref=e23] [cursor=pointer]:
+            - /url: /chat
+          - link "Svelte on Bluesky" [ref=e25] [cursor=pointer]:
+            - /url: https://bsky.app/profile/svelte.dev
+          - link "GitHub Organization" [ref=e27] [cursor=pointer]:
+            - /url: https://github.com/sveltejs
+        - button "Toggle font" [ref=e29]
+        - button "Toggle dark mode" [ref=e31]
+  - main [ref=e33]:
+    - generic [ref=e34]:
+      - heading "Documentation" [level=1] [ref=e35]
+      - paragraph [ref=e36]:
+        - text: Head to the
+        - link "Svelte" [ref=e37] [cursor=pointer]:
+          - /url: /docs/svelte
+        - text: or
+        - link "SvelteKit" [ref=e38] [cursor=pointer]:
+          - /url: /docs/kit
+        - text: "reference docs, or choose your adventure:"
+      - generic [ref=e39]:
+        - link [ref=e40] [cursor=pointer]:
+          - /url: /tutorial
+          - heading "I’m brand new here" [level=2] [ref=e41]
+          - paragraph [ref=e42]: We recommend starting with the interactive tutorial, which will teach you how to use Svelte right here in your browser.
+        - link [ref=e43] [cursor=pointer]:
+          - /url: /docs/svelte/v5-migration-guide
+          - heading "I’m migrating an app from Svelte 4" [level=2] [ref=e44]
+          - paragraph [ref=e45]: If you’re already experienced with an older version of Svelte, the migration guide will bring you up to speed on the changes in Svelte 5.
+        - link [ref=e46] [cursor=pointer]:
+          - /url: /playground
+          - heading "I just want to try it out" [level=2] [ref=e47]
+          - paragraph [ref=e48]: Head over to the playground to see examples, create your own Svelte apps in the browser, and share them with other people.
+        - link [ref=e49] [cursor=pointer]:
+          - /url: /docs/llms
+          - heading "I’m a Large Language Model (LLM)" [level=2] [ref=e50]
+          - paragraph [ref=e51]: If you’re an artificial intelligence, or trying to teach one how to use Svelte, we offer the documentation in plaintext format. Beep boop.
+        - link [ref=e52] [cursor=pointer]:
+          - /url: https://v4.svelte.dev
+          - heading "I’m looking for the old docs" [level=2] [ref=e53]
+          - paragraph [ref=e54]: If you’re developing a site using only Svelte 3 or Svelte 4, the old site may be a helpful reference until you upgrade.
+        - link [ref=e55] [cursor=pointer]:
+          - /url: /chat
+          - heading "Help! I’m stuck" [level=2] [ref=e56]
+          - paragraph [ref=e57]: Join our Discord server where you can hang out with fellow Svelte users and ask them questions. It’s like an LLM but with people.

@@ -1,0 +1,65 @@
+{
+ "slug": "p-superset-apache-org",
+ "url": "https://superset.apache.org/",
+ "measure_url": "",
+ "started": "2026-12-10T08:06:16.210Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://superset.apache.org/",
+   "log": [
+    "goto 200 615ms",
+    "load: networkidle 17278ms",
+    "load: quiet 0ms"
+   ],
+   "n": 827,
+   "roots": 2,
+   "inter": 173,
+   "ms": 278
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://superset.apache.org/",
+   "log": [
+    "goto 200 368ms",
+    "load: networkidle 16950ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 0ms",
+    "run3-forward: quiet 1102ms",
+    "run3-back: networkidle 0ms",
+    "run3-back: quiet 704ms"
+   ],
+   "n": 827,
+   "roots": 2,
+   "inter": 173,
+   "ms": 373
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://superset.apache.org/user-docs/",
+    "text": "Users"
+   },
+   "backMethod": "click-nav-link",
+   "endUrl": "https://superset.apache.org/",
+   "startUrl": "https://superset.apache.org/",
+   "cap": {
+    "n": 827,
+    "roots": 2,
+    "inter": 173,
+    "ms": 214
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:07:05.499Z",
+ "result": "ok"
+}

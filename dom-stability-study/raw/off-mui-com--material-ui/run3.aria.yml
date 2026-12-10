@@ -1,0 +1,242 @@
+- link "Skip to content":
+  - /url: "#main-content"
+- paragraph:
+  - text: 🚀 Material UI and MUI X v9 are out! Check out the
+  - link "announcement blogpost →":
+    - /url: /blog/introducing-mui-v9/
+- banner:
+  - link "Go to the homepage":
+    - /url: /
+    - img
+  - navigation:
+    - list:
+      - listitem:
+        - button "Products"
+      - listitem:
+        - button "Docs"
+      - listitem:
+        - link "Pricing":
+          - /url: /pricing/
+      - listitem:
+        - link "About us":
+          - /url: /about/
+      - listitem:
+        - link "Blog":
+          - /url: /blog/
+  - button "Search…"
+  - link "GitHub repository":
+    - /url: https://github.com/mui/material-ui
+  - button "Turn off the light"
+- main:
+  - paragraph:
+    - link "MUI Core":
+      - /url: /core/
+    - text: / Material UI
+  - heading "Ready to use Material Design components" [level=1]
+  - paragraph: Material UI is an open-source React component library that implements Google's Material Design. It's comprehensive and can be used in production out of the box.
+  - link "Get started":
+    - /url: /material-ui/getting-started/
+  - link "View templates":
+    - /url: /material-ui/getting-started/templates/
+  - code: $ npm install @mui/material @emotion/react @emotion/styled
+  - button "Copy Material UI installation command"
+  - status
+  - img "Spotify logo"
+  - img "Amazon logo"
+  - img "Nasa logo"
+  - img "Netflix logo"
+  - img "Unity logo"
+  - img "Shutterstock logo"
+  - paragraph: The world's best product teams trust MUI to deliver an unrivaled experience for both developers and users.
+  - separator
+  - text: Component library
+  - heading "40+ building block components" [level=2]
+  - paragraph: A meticulous implementation of Material Design; every Material UI component meets the highest standards of form and function.
+  - button "Button":
+    - paragraph: Button
+  - button "Text Field":
+    - paragraph: Text Field
+  - button "Table":
+    - paragraph: Table
+  - button "Alert":
+    - paragraph: Alert
+  - button "Tooltip":
+    - paragraph: Tooltip
+  - link "Much more":
+    - /url: /material-ui/getting-started/supported-components/
+  - button "Add item"
+  - button "Add item"
+  - button "Add item"
+  - button "Material Design"
+  - button "Custom theme"
+  - code: "<Button variant=\"text\" startIcon={<ShoppingCartRounded />}> Add item </Button> <Button variant=\"contained\" startIcon={<ShoppingCartRounded />}> Add item </Button> <Button variant=\"outlined\" startIcon={<ShoppingCartRounded />}> Add item </Button>"
+  - separator
+  - text: Theming
+  - heading "Build your design system just as you want it to be" [level=2]
+  - paragraph: Start quickly with Material Design or use the advanced theming feature to easily tailor the components to your needs.
+  - button "Custom Theme Theming allows you to use your brand's design tokens, easily making the components reflect its look and feel.":
+    - paragraph: Custom Theme
+    - text: Theming allows you to use your brand's design tokens, easily making the components reflect its look and feel.
+  - button "Material Design Every component comes with Google's tried and tested design system ready for use.":
+    - img
+    - paragraph: Material Design
+    - text: Every component comes with Google's tried and tested design system ready for use.
+  - img "Contemplative Reptile album cover"
+  - paragraph: Contemplative Reptile
+  - text: Sounds of Nature
+  - button "Shuffle" [disabled]
+  - button "Fast rewind" [disabled]
+  - button "Play music"
+  - button "Fast forward" [disabled]
+  - button "Loop music" [disabled]
+  - code: "<Card variant=\"outlined\" sx={{ p: 2, width: { xs: '100%', sm: 'auto' }, display: 'flex', flexDirection: { xs: 'column', sm: 'row' }, alignItems: 'center', gap: 2, }} > <CardMedia component=\"img\" width=\"100\" height=\"100\" alt=\"Contemplative Reptile album cover\" src=\"/images/contemplative-reptile.jpg\" sx={{ width: { xs: '100%', sm: 100 }, }} /> <Stack direction=\"column\" sx={{ alignItems: 'center' }} spacing={1} useFlexGap> <div> <Typography sx={{ color: 'text.primary', fontWeight: 'semiBold' }}> Contemplative Reptile </Typography> <Typography variant=\"caption\" sx={{ color: 'text.secondary', fontWeight: 'medium', textAlign: 'center', width: '100%' }} > Sounds of Nature </Typography> </div> <Stack direction=\"row\" sx={{ alignItems: 'center' }} spacing={1} useFlexGap> <IconButton aria-label=\"Shuffle\" disabled size=\"small\"> <ShuffleRoundedIcon fontSize=\"small\" /> </IconButton> <IconButton aria-label=\"Fast rewind\" disabled size=\"small\"> <FastRewindRounded fontSize=\"small\" /> </IconButton> <IconButton aria-label={paused ? 'Play music' : 'Pause music'} onClick={() => setPaused((val) => !val)} sx={{ mx: 1 }} > {paused ? <PlayArrowRounded /> : <PauseRounded />} </IconButton> <IconButton aria-label=\"Fast forward\" disabled size=\"small\"> <FastForwardRounded fontSize=\"small\" /> </IconButton> <IconButton aria-label=\"Loop music\" disabled size=\"small\"> <LoopRoundedIcon fontSize=\"small\" /> </IconButton> </Stack> </Stack> </Card>"
+  - separator
+  - text: Styling
+  - heading "Rapidly add and tweak any styles using CSS utilities" [level=2]
+  - paragraph: CSS utilities allow you to move faster and make for a smooth developer experience when styling any component.
+  - button "Leverage the tokens from your theme Easily use the design tokens defined in your theme for any CSS property out there.":
+    - paragraph: Leverage the tokens from your theme
+    - text: Easily use the design tokens defined in your theme for any CSS property out there.
+  - button "No context switching The styling and component usage are both in the same place, right where you need them.":
+    - paragraph: No context switching
+    - text: The styling and component usage are both in the same place, right where you need them.
+  - button "Responsive styles right inside system prop An elegant API for writing CSS media queries that match your theme breakpoints.":
+    - paragraph: Responsive styles right inside system prop
+    - text: An elegant API for writing CSS media queries that match your theme breakpoints.
+  - img "123 Main St, Phoenix, AZ cover"
+  - text: 123 Main St, Phoenix, AZ, USA
+  - paragraph: $280k - $310k
+  - text: "Score: 85%"
+  - code: "<Card variant=\"outlined\" sx={{ p: 2, display: 'flex', flexWrap: 'wrap', zIndex: 1 }} > <CardMedia component=\"img\" width=\"100\" height=\"100\" alt=\"123 Main St, Phoenix, AZ cover\" src=\"/images/real-estate.png\" sx={{ borderRadius: '6px', width: { xs: '100%', sm: 100 }, }} /> <Box sx={{ alignSelf: 'center', ml: 2 }}> <Typography variant=\"body2\" sx={{ color: 'text.secondary', fontWeight: 'regular' }}> 123 Main St, Phoenix, AZ, USA </Typography> <Typography sx={{ fontWeight: 'bold' }} noWrap gutterBottom> $280k - $310k </Typography> <Chip size=\"small\" variant=\"outlined\" icon={<InfoRounded />} label=\"Confidence score: 85%\" sx={(theme) => ({ '.MuiChip-icon': { fontSize: 16, ml: '4px', color: 'success.500' }, bgcolor: 'success.50', borderColor: 'success.100', color: 'success.900', ...theme.applyDarkStyles({ bgcolor: 'primaryDark.700', color: 'success.200', borderColor: 'success.900', }), })} /> </Box> </Card>"
+  - separator
+  - text: Templates
+  - heading "The right template for your specific use case" [level=2]
+  - paragraph: A carefully curated collection of gorgeous, fully functional templates.
+  - button "Dashboard":
+    - paragraph: Dashboard
+  - button "Landing Pages":
+    - paragraph: Landing Pages
+  - button "E-commerce":
+    - paragraph: E-commerce
+  - link "Much more":
+    - /url: https://mui.com/store/?utm_source=marketing&utm_medium=referral&utm_campaign=material-templates-cta2#populars
+  - paragraph: Developed by Minimal
+  - paragraph: Minimal - Client & Admin Dashboard
+  - link "Buy now":
+    - /url: https://mui.com/store/items/minimal-dashboard/?utm_source=marketing&utm_medium=referral&utm_campaign=templates-cta2
+  - button "Previous template"
+  - button "Next template"
+  - separator
+  - text: Design resources
+  - heading "Enhance your design workflow" [level=2]
+  - paragraph: Reach out for the Figma Design Kit and the Sync plugin to bridge the gap between development and design when using Material UI.
+  - button "Design Kit Get many Material UI components with states, variations, colors, typography, and icons on your preferred design tool.":
+    - paragraph: Design Kit
+    - text: Get many Material UI components with states, variations, colors, typography, and icons on your preferred design tool.
+  - button "Sync plugin Quickly generate a Material UI theme file with token and component customizations done on Figma.":
+    - paragraph: Sync plugin
+    - text: Quickly generate a Material UI theme file with token and component customizations done on Figma.
+  - img "Material UI Button component variations in the Figma Design Kit."
+  - img "Material UI Alert component variations in the Figma Design Kit."
+  - img "Material UI Slider component variations in the Figma Design Kit."
+  - paragraph: "Available in:"
+  - img "Figma logo."
+  - img "Sketch logo."
+  - paragraph: We frequently update them to stay up-to-date with the latest release.
+  - link "Buy it now":
+    - /url: https://mui.com/store/?utm_source=marketing&utm_medium=referral&utm_campaign=design-cta2#design
+  - link "Figma Preview":
+    - /url: https://www.figma.com/community/file/912837788133317724/material-ui-for-figma-and-mui-x
+  - separator
+  - text: Community
+  - heading "Join our global community" [level=2]
+  - paragraph: Material UI wouldn't be possible without our global community of contributors. Join us today to get help when you need it, and lend a hand when you can.
+  - link "Get started":
+    - /url: /material-ui/getting-started/
+  - link "View templates":
+    - /url: /material-ui/getting-started/templates/
+  - code: $ npm install @mui/material @emotion/react @emotion/styled
+  - button "Copy Material UI installation command"
+  - status
+  - list:
+    - listitem:
+      - paragraph: Does it support Material Design 3?
+      - paragraph:
+        - text: Material UI currently adopts Material Design 2. You can follow
+        - link "this GitHub issue":
+          - /url: https://github.com/mui/material-ui/issues/29345
+        - text: for future design-related updates.
+  - separator
+- contentinfo:
+  - link "Go to the homepage":
+    - /url: /
+    - img
+  - paragraph: Keep up to date
+  - paragraph: Join our newsletter for regular updates. No spam ever.
+  - text: Your email
+  - textbox "Your email":
+    - /placeholder: example@email.com
+  - button "Subscribe"
+  - paragraph: Products
+  - link "Material UI":
+    - /url: /material-ui/
+  - link "Base UI":
+    - /url: https://base-ui.com
+  - link "MUI X":
+    - /url: /x/
+  - paragraph: Resources
+  - link "Material Icons":
+    - /url: /material-ui/material-icons/
+  - link "Templates":
+    - /url: /material-ui/getting-started/templates/
+  - link "Components":
+    - /url: /material-ui/getting-started/supported-components/
+  - link "Customization":
+    - /url: /material-ui/customization/how-to-customize/
+  - link "Design Kits":
+    - /url: /design-kits/
+  - paragraph: Explore
+  - link "Documentation":
+    - /url: /material-ui/getting-started/
+  - link "Store":
+    - /url: https://mui.com/store/
+  - link "Blog":
+    - /url: /blog/
+  - link "Showcase":
+    - /url: /material-ui/discover-more/showcase/
+  - link "Roadmap":
+    - /url: /material-ui/discover-more/roadmap/
+  - paragraph: Company
+  - link "About":
+    - /url: /about/
+  - link "Vision":
+    - /url: /material-ui/discover-more/vision/
+  - link "Careers":
+    - /url: /careers/
+  - text: Hiring
+  - link "Support":
+    - /url: /material-ui/getting-started/support/
+  - link "Privacy policy":
+    - /url: https://mui.com/legal/privacy/
+  - link "Contact us":
+    - /url: mailto:contact@mui.com
+  - separator
+  - text: Copyright © 2026 Material UI SAS, trading as MUI.
+  - link "github":
+    - /url: https://github.com/mui
+  - link "RSS Feed":
+    - /url: /feed/blog/rss.xml
+  - link "X/twitter":
+    - /url: https://x.com/MUI_hq
+  - link "linkedin":
+    - /url: https://www.linkedin.com/company/mui/
+  - link "YouTube":
+    - /url: https://www.youtube.com/@MUI_hq
+  - link "Stack Overflow":
+    - /url: https://stackoverflow.com/questions/tagged/material-ui
+- alert: "Material UI: React components that implement Material Design"
+- dialog "Cookie preferences":
+  - heading "Cookie preferences" [level=2]
+  - paragraph: We use cookies to understand site usage and improve our content. This includes third-party analytics.
+  - button "Allow analytics"
+  - button "Essential only"

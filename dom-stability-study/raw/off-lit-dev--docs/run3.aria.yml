@@ -1,0 +1,330 @@
+- heading "Cookies consent notice" [level=2]
+- text: Lit.dev uses cookies from Google to deliver and enhance the quality of its services and to analyze traffic.
+- link "Learn more":
+  - /url: https://policies.google.com/technologies/cookies
+- button "Ok, got it"
+- banner:
+  - navigation:
+    - link "Home":
+      - /url: /
+    - list:
+      - listitem:
+        - link "Documentation":
+          - /url: /docs/
+        - combobox "Lit version selector":
+          - option "v3" [selected]
+          - option "v2"
+          - option "v1"
+      - listitem:
+        - link "Learn":
+          - /url: /learn/
+      - listitem:
+        - link "Playground":
+          - /url: /playground/
+      - listitem:
+        - link "Blog":
+          - /url: /blog/
+      - listitem:
+        - button "Site search": Search
+      - listitem:
+        - list:
+          - listitem:
+            - combobox "Theme selector"
+          - listitem:
+            - link "GitHub":
+              - /url: https://github.com/lit/lit/
+              - img
+- main:
+  - navigation:
+    - list:
+      - listitem:
+        - group:
+          - text: Introduction
+          - list:
+            - listitem:
+              - link "What is Lit?":
+                - /url: /docs/
+            - listitem:
+              - link "Getting Started":
+                - /url: /docs/getting-started/
+      - listitem:
+        - group:
+          - text: Components
+          - list:
+            - listitem:
+              - link "Overview":
+                - /url: /docs/components/overview/
+            - listitem:
+              - link "Defining":
+                - /url: /docs/components/defining/
+            - listitem:
+              - link "Rendering":
+                - /url: /docs/components/rendering/
+            - listitem:
+              - link "Reactive properties":
+                - /url: /docs/components/properties/
+            - listitem:
+              - link "Styles":
+                - /url: /docs/components/styles/
+            - listitem:
+              - link "Lifecycle":
+                - /url: /docs/components/lifecycle/
+            - listitem:
+              - link "Shadow DOM":
+                - /url: /docs/components/shadow-dom/
+            - listitem:
+              - link "Events":
+                - /url: /docs/components/events/
+            - listitem:
+              - link "Decorators":
+                - /url: /docs/components/decorators/
+      - listitem:
+        - group:
+          - text: Templates
+          - list:
+            - listitem:
+              - link "Overview":
+                - /url: /docs/templates/overview/
+            - listitem:
+              - link "Expressions":
+                - /url: /docs/templates/expressions/
+            - listitem:
+              - link "Conditionals":
+                - /url: /docs/templates/conditionals/
+            - listitem:
+              - link "Lists":
+                - /url: /docs/templates/lists/
+            - listitem:
+              - link "Built-in directives":
+                - /url: /docs/templates/directives/
+            - listitem:
+              - link "Custom directives":
+                - /url: /docs/templates/custom-directives/
+      - listitem:
+        - group: Composition
+      - listitem:
+        - group: Managing Data
+      - listitem:
+        - group: Tools and workflows
+      - listitem:
+        - group:
+          - text: Server rendering
+          - img "labs"
+      - listitem:
+        - group: Frameworks
+      - listitem:
+        - group: Localization
+      - listitem:
+        - group: API
+      - listitem:
+        - group: Releases
+      - listitem:
+        - group: Related libraries
+      - listitem:
+        - group: Resources
+  - navigation:
+    - 'heading "Contents: What is Lit?" [level=2]':
+      - 'link "Contents: What is Lit?"':
+        - /url: "#content"
+    - list:
+      - listitem:
+        - link "What can I build with Lit?":
+          - /url: "#what-can-i-build-with-lit"
+      - listitem:
+        - link "What is it like to develop with Lit?":
+          - /url: "#what-is-it-like-to-develop-with-lit"
+      - listitem:
+        - link "Why should I choose Lit?":
+          - /url: "#why-should-i-choose-lit"
+      - listitem:
+        - link "Next steps":
+          - /url: "#next-steps"
+  - article:
+    - heading "What is Lit?" [level=1]
+    - paragraph
+    - paragraph: Lit is a simple library for building fast, lightweight web components.
+    - paragraph: At Lit's core is a boilerplate-killing component base class that provides reactive state, scoped styles, and a declarative template system that's tiny, fast and expressive.
+    - heading "What can I build with Lit?" [level=2]
+    - link "Permalink to “What can I build with Lit?”":
+      - /url: "#what-can-i-build-with-lit"
+    - paragraph: You can build just about any kind of web UI with Lit!
+    - paragraph:
+      - text: The first thing to know about Lit is that
+      - strong:
+        - text: every Lit component is a standard
+        - link "web component":
+          - /url: https://developer.mozilla.org/en-US/docs/Web/Web_Components
+      - text: ". Web components have the superpower of interoperability: natively supported by browsers, web components can be used in any HTML environment, with any framework or none at all."
+    - paragraph:
+      - text: This makes Lit an ideal choice for developing
+      - strong: shareable components or design systems
+      - text: . Lit components can be used across multiple apps and sites, even if those apps and sites are built on a variety of front-end stacks. Site developers using Lit components don’t need to write or even see any Lit code; they can just use the components the same way they do built-in HTML elements.
+    - paragraph:
+      - text: Lit is also perfect for
+      - strong: progressively enhancing basic HTML sites
+      - text: . Browsers will recognize Lit components in your markup and initialize them automatically–whether your site is handcrafted, managed via a CMS, built with a server-side framework, or generated by a tool like Jekyll or eleventy.
+    - paragraph:
+      - text: Of course, you can also build
+      - strong: highly interactive, feature-rich apps
+      - text: out of Lit components, just as you would with a framework like React or Vue. Lit’s capabilities and developer experience are comparable to these popular alternatives, but Lit minimizes lock-in, maximizes flexibility and promotes maintainability by embracing the browser’s native component model.
+    - paragraph: When you build an app with Lit, it’s easy to sprinkle in “vanilla” web components, or web components built with other libraries. You can even update to a major new version of Lit–or migrate to another library–one component at a time, without disrupting product development.
+    - heading "What is it like to develop with Lit?" [level=2]
+    - link "Permalink to “What is it like to develop with Lit?”":
+      - /url: "#what-is-it-like-to-develop-with-lit"
+    - paragraph: If you’ve done any modern, component-based web development, you should feel right at home with Lit. Even if you haven’t developed with components before, we think you’ll find Lit to be very approachable.
+    - paragraph: "Each Lit component is a self-contained unit of UI, assembled from smaller building blocks: standard HTML elements and other web components. In turn, each Lit component is itself a building block that can be used–within an HTML document, another web component, or a framework component–to build larger and more complex interfaces."
+    - paragraph: "Here’s a small but non-trivial component (a countdown timer) that illustrates what Lit code looks like and highlights several key features:"
+    - paragraph:
+      - tablist "File selector":
+        - tab "my-timer.ts" [selected]
+        - tab "index.html"
+        - tab "icons.ts"
+      - link "Open this example in the playground":
+        - /url: /playground/#sample=v3-docs/what-is-lit
+        - img
+      - switch "Toggle TypeScript" [checked]
+      - textbox
+      - iframe
+    - paragraph: "Some things to note:"
+    - list:
+      - listitem:
+        - text: Lit's main feature is the
+        - code: LitElement
+        - text: base class, a convenient and versatile extension of the native
+        - code: HTMLElement
+        - text: . You extend from it to define your own components.
+      - listitem:
+        - text: Lit’s
+        - link "expressive, declarative templates":
+          - /url: /docs/templates/overview/
+        - text: (utilizing JavaScript tagged template literals) make it easy to describe how a component should be rendered.
+      - listitem:
+        - link "Reactive properties":
+          - /url: /docs/components/properties/
+        - text: represent a component’s public API and/or internal state; your component automatically re-renders whenever a reactive property changes.
+      - listitem:
+        - link "Styles":
+          - /url: /docs/components/styles
+        - text: are scoped by default, keeping your CSS selectors simple and ensuring that your component’s styling won’t pollute (or be polluted by) the surrounding context.
+      - listitem: Lit works great in vanilla JavaScript, or you can use TypeScript for even better ergonomics by using decorators and type declarations.
+    - paragraph:
+      - text: Lit doesn’t require compilation or building during development, so it can be used virtually tool-free if you prefer. First-class
+      - link "IDE support":
+        - /url: /docs/tools/development/#ide-plugins
+      - text: (code-completion, linting, etc.) and
+      - link "tooling for production":
+        - /url: /docs/tools/production/
+      - text: (localization, template minification, etc.) are readily available.
+    - heading "Why should I choose Lit?" [level=2]
+    - link "Permalink to “Why should I choose Lit?”":
+      - /url: "#why-should-i-choose-lit"
+    - paragraph: As we’ve already noted, Lit is a great choice for building all sorts of web UI, pairing the interop-based advantages of web components with a modern, ergonomic developer experience.
+    - paragraph: "Lit is also:"
+    - list:
+      - listitem:
+        - strong: Simple.
+        - text: "Building on top of the Web Components standards, Lit adds just what you need to be happy and productive: reactivity, declarative templates and a handful of thoughtful features to reduce boilerplate and make your job easier."
+      - listitem:
+        - strong: Fast.
+        - text: Updates are fast, because Lit keeps track of your UI’s dynamic parts and updates only those when the underlying state changes–no need to rebuild a whole virtual tree and diff it with the current state of the DOM.
+      - listitem:
+        - strong: Lightweight.
+        - text: Weighing in at around 5 KB (minified and compressed), Lit helps keep bundle sizes small and loading times short.
+    - paragraph: The team behind Lit has been involved with Web Components from day one. We help Google maintain tens of thousands of components, offer a comprehensive set of web components polyfills, and engage deeply in standards and community work.
+    - paragraph: Every Lit feature is carefully designed with web platform evolution in mind; we aim to help you take full advantage of what the platform provides today while writing code that is ready to benefit from future enhancements.
+    - heading "Next steps" [level=2]
+    - link "Permalink to “Next steps”":
+      - /url: "#next-steps"
+    - list:
+      - listitem:
+        - link "Getting started":
+          - /url: /docs/getting-started/
+        - text: ": Get set up to start developing with Lit."
+      - listitem:
+        - link "Components":
+          - /url: /docs/components/overview/
+        - text: ": Learn about the Lit component model."
+      - listitem:
+        - link "Templates":
+          - /url: /docs/templates/overview/
+        - text: ": Write templates with lit-html syntax."
+      - listitem:
+        - link "Code organization":
+          - /url: /docs/composition/overview/
+        - text: ": Write reusable, maintainable code."
+    - paragraph:
+      - link "Edit this page":
+        - /url: https://github.com/lit/lit.dev/edit/main/packages/lit-dev-content/./site/docs/v3/index.md
+    - link "Next Getting Started":
+      - /url: /docs/getting-started/
+      - text: Next Getting Started
+      - img
+- contentinfo:
+  - link "Discord":
+    - /url: /discord/
+  - link "Bluesky":
+    - /url: https://bsky.app/profile/lit.dev
+  - link "X":
+    - /url: https://x.com/buildWithLit
+  - link "GitHub":
+    - /url: https://github.com/lit/lit/
+  - link "YouTube":
+    - /url: /youtube/
+  - link "Stack Overflow":
+    - /url: https://stackoverflow.com/questions/tagged/lit+or+lit-html+or+lit-element
+  - link "Community Calendar":
+    - /url: /community-calendar/
+  - link "OpenJS Foundation":
+    - /url: https://openjsf.org/
+  - paragraph:
+    - link "The OpenJS Foundation":
+      - /url: https://openjsf.org
+    - text: "|"
+    - link "Terms of Use":
+      - /url: https://terms-of-use.openjsf.org
+    - text: "|"
+    - link "Privacy Policy":
+      - /url: https://privacy-policy.openjsf.org
+    - text: "|"
+    - link "Bylaws":
+      - /url: https://bylaws.openjsf.org
+    - text: "|"
+    - link "Code of Conduct":
+      - /url: https://code-of-conduct.openjsf.org
+    - text: "|"
+    - link "Trademark Policy":
+      - /url: https://trademark-policy.openjsf.org
+    - text: "|"
+    - link "Trademark List":
+      - /url: https://trademark-list.openjsf.org
+    - text: "|"
+    - link "Cookie Policy":
+      - /url: https://www.linuxfoundation.org/cookies
+  - paragraph:
+    - text: Copyright
+    - link "OpenJS Foundation":
+      - /url: https://openjsf.org
+    - text: and the Lit Project. All rights reserved. The
+    - link "OpenJS Foundation":
+      - /url: https://openjsf.org
+    - text: has registered trademarks and uses trademarks. For a list of trademarks of the
+    - link "OpenJS Foundation":
+      - /url: https://openjsf.org
+    - text: ", please see our"
+    - link "Trademark Policy":
+      - /url: https://trademark-policy.openjsf.org
+    - text: and
+    - link "Trademark List":
+      - /url: https://trademark-list.openjsf.org
+    - text: . Trademarks and logos not indicated on the
+    - link "list of OpenJS Foundation trademarks":
+      - /url: https://trademark-list.openjsf.org
+    - text: are trademarks™ or registered® trademarks of their respective holders. Use of them does not imply any affiliation with or endorsement by them.
+  - paragraph:
+    - text: Code licensed under
+    - link "BSD-3-Clause":
+      - /url: https://spdx.org/licenses/BSD-3-Clause.html
+    - text: . Documentation licensed under
+    - link "CC-BY-3.0":
+      - /url: https://spdx.org/licenses/CC-BY-3.0
+    - text: .

@@ -1,0 +1,65 @@
+{
+ "slug": "p-projectionlab-com",
+ "url": "https://projectionlab.com/",
+ "measure_url": "",
+ "started": "2026-12-10T08:10:35.814Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://projectionlab.com/",
+   "log": [
+    "goto 200 614ms",
+    "load: networkidle 8826ms",
+    "load: quiet 0ms"
+   ],
+   "n": 1518,
+   "roots": 1,
+   "inter": 118,
+   "ms": 414
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://projectionlab.com/",
+   "log": [
+    "goto 200 567ms",
+    "load: networkidle 1896ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 9037ms",
+    "run3-forward: quiet TIMEOUT 15000ms (inflight 1)",
+    "run3-back: networkidle 1238ms",
+    "run3-back: quiet TIMEOUT 15000ms (inflight 2)"
+   ],
+   "n": 1518,
+   "roots": 1,
+   "inter": 118,
+   "ms": 532
+  },
+  "run3": {
+   "status": "captured",
+   "spa": false,
+   "choice": {
+    "kind": "a",
+    "href": "https://projectionlab.com/pricing",
+    "text": "Pricing"
+   },
+   "backMethod": "click-nav-link",
+   "endUrl": "https://projectionlab.com/",
+   "startUrl": "https://projectionlab.com/",
+   "cap": {
+    "n": 1518,
+    "roots": 1,
+    "inter": 118,
+    "ms": 461
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:11:41.060Z",
+ "result": "ok"
+}

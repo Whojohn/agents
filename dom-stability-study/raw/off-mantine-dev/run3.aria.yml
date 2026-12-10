@@ -1,0 +1,671 @@
+- text: Mantine 10.0 alpha is now available!
+- link "Read the release notes →":
+  - /url: https://alpha.mantine.dev/changelog/10-0-0/
+- button "Close banner":
+  - img
+- banner:
+  - link "Mantine home page":
+    - /url: /
+    - img
+  - link "Mantine UI":
+    - /url: https://ui.mantine.dev
+  - link "FAQ":
+    - /url: https://help.mantine.dev
+  - link "Colors generator":
+    - /url: /colors-generator/
+  - button "v9.9.0":
+    - text: v9.9.0
+    - img
+  - button "Search Ctrl + K":
+    - img
+    - paragraph: Search
+    - paragraph: Ctrl + K
+  - link "Discord":
+    - /url: https://discord.gg/wbH82zuWMN
+    - img
+  - link "Sponsor":
+    - /url: https://opencollective.com/mantinedev
+    - img
+  - link "Source code":
+    - /url: https://github.com/mantinedev/mantine
+    - img
+  - button "RTL direction":
+    - img
+  - button "Toggle color scheme":
+    - img
+- main:
+  - heading "A fully featured React components library" [level=1]
+  - paragraph: Build fully functional accessible web applications faster than ever – Mantine includes more than 120 customizable components and 70 hooks to cover you in any situation
+  - link "Get Started":
+    - /url: /getting-started/
+    - text: Get Started
+    - img
+  - link "GitHub":
+    - /url: https://github.com/mantinedev/mantine
+    - text: GitHub
+    - img
+  - paragraph: Sponsored by
+  - link "Mantine is sponsored by Metabase 💋":
+    - /url: https://www.metabase.com/?utm_campaign=opencollective
+    - img "Metabase"
+    - text: Metabase
+  - link "Mantine is sponsored by PropelAuth 💋":
+    - /url: https://www.propelauth.com
+    - img "PropelAuth"
+    - text: PropelAuth
+  - link "Mantine is sponsored by Medplum 💋":
+    - /url: https://www.medplum.com/
+    - img "Medplum"
+    - text: Medplum
+  - link "Mantine is sponsored by N-iX Ltd 💋":
+    - /url: https://www.n-ix.com/
+    - img "N-iX Ltd"
+    - text: N-iX Ltd
+  - link "Mantine is sponsored by Followerhit 💋":
+    - /url: https://followerhit.de/
+    - img "Followerhit"
+    - text: Followerhit
+  - link "You? Sponsor Mantine":
+    - /url: https://opencollective.com/mantinedev
+    - text: You? ❤️ Sponsor Mantine to get featured here and support the project.
+  - heading "Built for the AI-assisted workflow" [level=2]
+  - paragraph: LLM-optimized docs, agent skills for complex tasks, and an MCP server for direct API access — Mantine is designed to work with Cursor, Claude Code, Windsurf, and every AI coding tool you already use.
+  - link "Learn more about LLM integrations":
+    - /url: /guides/llms/
+    - text: Learn more about LLM integrations
+    - img
+  - img
+  - heading "LLM documentation" [level=3]
+  - paragraph: llms.txt and llms-full.txt files follow the LLMs.txt standard – use them with Cursor, Windsurf, ChatGPT, Claude, and other AI tools
+  - img
+  - heading "Skills for AI agents" [level=3]
+  - paragraph: Install Mantine skills for complex tasks like building forms, custom components, and combobox-based inputs
+  - img
+  - heading "MCP server" [level=3]
+  - paragraph: Use @mantine/mcp-server to give AI agents direct access to component docs, props, and search across the entire library
+  - img
+  - heading "Always up to date" [level=3]
+  - paragraph: LLM documentation is regenerated with every release – AI tools always have access to the latest API and examples
+  - button "Documentation"
+  - button "Skills"
+  - button "MCP server"
+  - button "Copy code":
+    - img
+  - code: "# Reference Mantine docs in Cursor @Docs https://mantine.dev/llms.txt # Or download full documentation curl -o mantine-docs.txt https://mantine.dev/llms-full.txt # Use with ChatGPT/Claude \"Using Mantine, how do I create a dark mode toggle? Reference: https://mantine.dev/llms.txt\""
+  - heading "120+ components" [level=2]
+  - paragraph: "Build your next app faster with high-quality, well-tested components. Mantine includes everything you need to create complex web applications with ease: custom select, date pickers, notifications, modals, and more."
+  - button "Inputs"
+  - button "Overlays"
+  - button "Navigation"
+  - text: Text input
+  - textbox "Text input"
+  - text: Number input
+  - textbox "Number input": $ 30,712
+  - text: Date range picker
+  - button "Date range picker": Your last vacation
+  - text: Color input
+  - textbox "Color input":
+    - /placeholder: What other library has color input?
+    - text: "#129ce0"
+  - button:
+    - img
+  - text: Tree select
+  - textbox "Tree select":
+    - /placeholder: Pick from the tree
+    - text: React
+  - img
+  - text: File input
+  - button "File input": Upload file
+  - text: Select
+  - combobox "Select": 🇫🇷 France
+  - img
+  - text: Multiselect React Vue
+  - combobox "Multiselect"
+  - img
+  - text: Pin input
+  - group:
+    - textbox "PinInput":
+      - /placeholder: ○
+    - textbox "PinInput":
+      - /placeholder: ○
+    - textbox "PinInput":
+      - /placeholder: ○
+    - textbox "PinInput":
+      - /placeholder: ○
+  - heading "Hooks library" [level=2]
+  - paragraph: 70+ hooks for handling tricky and common parts of your application
+  - link "Browse all hooks":
+    - /url: /hooks/package/
+    - text: Browse all hooks
+    - img
+  - heading "use-move" [level=3]:
+    - link "use-move":
+      - /url: /hooks/use-move/
+  - paragraph: use-move hook handles move behavior over given element, can be used to build custom sliders
+  - text: 30 70
+  - img
+  - button "Demo.tsx":
+    - img
+    - text: Demo.tsx
+  - button "Demo.module.css":
+    - img
+    - text: Demo.module.css
+  - button "Expand code":
+    - img
+  - button "Copy code":
+    - img
+  - code: "import { useState } from 'react'; import { DotsSixVerticalIcon } from '@phosphor-icons/react'; import { clamp, useMove } from '@mantine/hooks'; import classes from './Demo.module.css'; function Demo() { const [value, setValue] = useState(0.3); const { ref } = useMove(({ x }) => setValue(clamp(x, 0.1, 0.9))); const labelFloating = value < 0.2 || value > 0.8; return ( <div className={classes.root}> <div className={classes.track} ref={ref}> <div className={classes.filled} style={{ width: `calc(${value * 100}% - var(--thumb-width) / 2 - var(--thumb-offset) / 2)`, }} > <span className={classes.label} data-floating={labelFloating || undefined} data-filled> {(value * 100).toFixed(0)} </span> </div> <div className={classes.empty} style={{ width: `calc(${(1 - value) * 100}% - var(--thumb-width) / 2 - var(--thumb-offset) / 2)`, }} > <span className={classes.label} data-floating={labelFloating || undefined}> {((1 - value) * 100).toFixed(0)} </span> </div> <div className={classes.thumb} style={{ left: `calc(${value * 100}% - var(--thumb-width) / 2)` }} > <DotsSixVerticalIcon /> </div> </div> </div> ); }"
+  - button "Expand code"
+  - heading "use-resize-observer" [level=3]:
+    - link "use-resize-observer":
+      - /url: /hooks/use-resize-observer/
+  - paragraph: use-resize-observer hook tracks element size and position changes
+  - text: Resize me!
+  - table "Resize element by dragging its right bottom corner":
+    - caption: Resize element by dragging its right bottom corner
+    - rowgroup:
+      - row "Property Value":
+        - columnheader "Property"
+        - columnheader "Value"
+    - rowgroup:
+      - row "width 400":
+        - cell "width"
+        - cell "400"
+      - row "height 200":
+        - cell "height"
+        - cell "200"
+  - button "Demo.tsx":
+    - img
+    - text: Demo.tsx
+  - button "Demo.module.css":
+    - img
+    - text: Demo.module.css
+  - button "Expand code":
+    - img
+  - button "Copy code":
+    - img
+  - code: "import { Group, Table } from '@mantine/core'; import { useResizeObserver } from '@mantine/hooks'; function Demo() { const [ref, rect] = useResizeObserver(); return ( <div className={classes.root}> <Group justify=\"center\"> <div ref={ref} className={classes.demo}> Resize me! </div> </Group> <Table captionSide=\"top\" data={{ caption: 'Resize element by dragging its right bottom corner', head: ['Property', 'Value'], body: [ ['width', rect.width], ['height', rect.height], ], }} /> </div> ); }"
+  - button "Expand code"
+  - heading "use-hotkeys" [level=3]:
+    - link "use-hotkeys":
+      - /url: /hooks/use-hotkeys/
+  - paragraph: use-hotkeys hook allows binding keyboard shortcuts to actions
+  - text: Ctrl + K – Open search Ctrl + J – Toggle color scheme
+  - button "Demo.tsx":
+    - img
+    - text: Demo.tsx
+  - button "Shortcut.tsx":
+    - img
+    - text: Shortcut.tsx
+  - button "Expand code":
+    - img
+  - button "Copy code":
+    - img
+  - code: "import { useHotkeys } from '@mantine/hooks'; import { spotlight } from '@mantine/spotlight'; import { useMantineColorScheme } from '@mantine/core'; import { Shortcut } from './Shortcut'; function Demo() { const { toggleColorScheme } = useMantineColorScheme(); useHotkeys([ ['mod + K', () => spotlight.open()], ['mod + J', () => toggleColorScheme()], ['mod + shift + alt + X', () => secret()], ]); return ( <> <Shortcut symbol=\"K\" description=\"Open search\" /> <Shortcut symbol=\"J\" description=\"Toggle color scheme\" /> </> ); }"
+  - button "Expand code"
+  - heading "use-eye-dropper" [level=3]:
+    - link "use-eye-dropper":
+      - /url: /hooks/use-eye-dropper/
+  - paragraph: use-eye-dropper hook allows picking colors from anywhere on the screen
+  - button:
+    - img
+  - paragraph: Click the button to pick color
+  - button "Demo.tsx":
+    - img
+    - text: Demo.tsx
+  - button "Expand code":
+    - img
+  - button "Copy code":
+    - img
+  - code: "import { useState } from 'react'; import { ActionIcon, Group, ColorSwatch, Text } from '@mantine/core'; import { CrosshairIcon } from '@phosphor-icons/react'; import { useEyeDropper } from '@mantine/hooks'; function Demo() { const [color, setColor] = useState(''); const [error, setError] = useState<Error | null>(null); const { supported, open } = useEyeDropper(); const pickColor = async () => { try { const { sRGBHex } = (await open())!; setColor(sRGBHex); } catch (e) { setError(e as Error); } }; if (!supported) { return <Text ta=\"center\">EyeDropper API is not supported in your browser</Text>; } return ( <Group> <ActionIcon variant=\"default\" onClick={pickColor} size=\"xl\"> <CrosshairIcon size={28} /> </ActionIcon> {color ? ( <Group gap=\"xs\"> <ColorSwatch color={color} /> <Text>Picked color: {color}</Text> </Group> ) : ( <Text>Click the button to pick color</Text> )} {error && <Text c=\"red\">Error: {error?.message}</Text>} </Group> ); }"
+  - button "Expand code"
+  - heading "Flexible styling" [level=2]
+  - paragraph: Mantine components are built with native CSS – styles are performant and easy to override
+  - link "Learn more about styles":
+    - /url: /styles/styles-overview/
+    - text: Learn more about styles
+    - img
+  - img
+  - heading "Built with CSS" [level=3]
+  - paragraph: Mantine styles are exposed as .css files – styles are performant and do not have any runtime overhead
+  - img
+  - heading "Override anything" [level=3]
+  - paragraph: All Mantine components support Styles API which allows to override any part of component styles with inline styles of classes
+  - img
+  - heading "PostCSS preset" [level=3]
+  - paragraph: postcss-preset-mantine includes mixins and functions to apply dark/light, rtl and responsive styles
+  - img
+  - heading "Compatible with any styling solution" [level=3]
+  - paragraph: You can bring your own library to style Mantine components (Emotion, Vanilla Extract, Sass, etc.) – you are not limited to any specific tool
+  - button "12 Send files":
+    - text: 12 Send files
+    - img
+  - button "3 Send files" [disabled]:
+    - text: 3 Send files
+    - img
+  - button "Demo.module.css":
+    - img
+    - text: Demo.module.css
+  - button "Demo.tsx":
+    - img
+    - text: Demo.tsx
+  - button "Collapse code":
+    - img
+  - button "Copy code":
+    - img
+  - code: ".root { border-top-left-radius: var(--mantine-radius-xl); border-bottom-left-radius: var(--mantine-radius-xl); padding-left: 4px; /* The following styles will be applied only when button is disabled */ &[data-disabled] { /* You can use Mantine PostCSS mixins inside data attributes */ @mixin light { border: 1px solid var(--mantine-color-gray-2); } @mixin dark { border: 1px solid var(--mantine-color-dark-4); } /* You can target child elements that are inside .root[data-disabled] */ & .section[data-position='left'] { opacity: 0.6; } } } .section { /* Apply styles only to left section */ &[data-position='left'] { --section-size: calc(var(--button-height) - 8px); background-color: var(--mantine-color-body); color: var(--mantine-color-text); height: var(--section-size); width: var(--section-size); display: flex; align-items: center; justify-content: center; border-radius: var(--mantine-radius-xl); } &[data-position='right'] { @mixin rtl { transform: rotate(180deg); } } }"
+  - heading "Dark color scheme" [level=2]
+  - img
+  - paragraph: Add dark theme to your application with just a few lines of code – Mantine exports global styles both for light and dark theme, all components support dark theme out of the box.
+  - button "Copy code":
+    - img
+  - code: "import { MantineProvider } from '@mantine/core'; function Demo() { return ( <MantineProvider defaultColorScheme=\"dark\"> <App /> </MantineProvider> ); }"
+  - button "Toggle color scheme":
+    - img
+    - text: Toggle color scheme
+  - heading "Combobox component" [level=2]
+  - paragraph: Combobox is a composable component which can be used to create custom select, multiselect, autocomplete, tags input and other similar components. It provides a lot of flexibility and gives you full control over the UI and behavior while keeping your codebase clean and simple.
+  - link "Explore all 50+ Combobox examples":
+    - /url: /combobox/?e=BasicSelect
+    - text: Explore all 50+ Combobox examples
+    - img
+  - heading "Autocomplete with search highlight" [level=3]
+  - link "View example code":
+    - /url: /combobox/?e=AutocompleteHighlight
+    - text: View example code
+    - img
+  - text: Pick value or type anything
+  - textbox "Pick value or type anything"
+  - heading "Multiselect with selected items limit" [level=3]
+  - link "View example code":
+    - /url: /combobox/?e=MaxSelectedItems
+    - text: View example code
+    - img
+  - text: Pick one or more values
+  - textbox
+  - heading "Creatable Multiselect" [level=3]
+  - link "View example code":
+    - /url: /combobox/?e=MultiSelectCreatable
+    - text: View example code
+    - img
+  - textbox "Search values"
+  - heading "Select with search in dropdown" [level=3]
+  - link "View example code":
+    - /url: /combobox/?e=SelectDropdownSearch
+    - text: View example code
+    - img
+  - button "Pick value"
+  - img
+  - heading "Select with custom option component" [level=3]
+  - link "View example code":
+    - /url: /combobox/?e=SelectOptionComponent
+    - text: View example code
+    - img
+  - button "Pick value"
+  - img
+  - heading "Transfer list with inline options list" [level=3]
+  - link "View example code":
+    - /url: /combobox/?e=TransferList
+    - text: View example code
+    - img
+  - textbox "Search groceries"
+  - button "Transfer selected items right":
+    - img
+  - listbox:
+    - option "🍎 Apples"
+    - option "🍌 Bananas"
+    - option "🍓 Strawberries"
+  - textbox "Search groceries"
+  - button "Transfer selected items left":
+    - img
+  - listbox:
+    - option "🥦 Broccoli"
+    - option "🥕 Carrots"
+    - option "🥬 Lettuce"
+  - heading "Extensions" [level=2]
+  - paragraph: Extensions are additional packages that provide extra functionality to Mantine, such as rich text editor, notifications system, charts, modals manager and more. They are built to be easily integrated into your application and provide a seamless experience.
+  - link "Browse all extensions":
+    - /url: /x/extensions/
+    - text: Browse all extensions
+    - img
+  - heading "Rich text editor" [level=3]
+  - paragraph: TipTap based rich text editor
+  - button "Bold":
+    - img
+  - button "Italic":
+    - img
+  - button "Underline":
+    - img
+  - button "Strikethrough":
+    - img
+  - button "Clear formatting":
+    - img
+  - button "Highlight text":
+    - img
+  - button "Code":
+    - img
+  - button "Heading 1":
+    - img
+  - button "Heading 2" [pressed]:
+    - img
+  - button "Heading 3":
+    - img
+  - button "Heading 4":
+    - img
+  - button "Blockquote":
+    - img
+  - button "Horizontal line":
+    - img
+  - button "Bullet list":
+    - img
+  - button "Ordered list":
+    - img
+  - button "Subscript":
+    - img
+  - button "Superscript":
+    - img
+  - button "Link":
+    - img
+  - button "Remove link":
+    - img
+  - 'button "Align text: left"':
+    - img
+  - 'button "Align text: center" [pressed]':
+    - img
+  - 'button "Align text: justify"':
+    - img
+  - 'button "Align text: right"':
+    - img
+  - button "Undo" [disabled]:
+    - img
+  - button "Redo" [disabled]:
+    - img
+  - textbox:
+    - heading "Welcome to Mantine rich text editor" [level=2]
+    - paragraph:
+      - code: RichTextEditor
+      - text: component focuses on usability and is designed to be as simple as possible to bring a familiar editing experience to regular users.
+      - code: RichTextEditor
+      - text: is based on
+      - link "Tiptap.dev":
+        - /url: https://tiptap.dev/
+      - text: "and supports all of its features:"
+    - list:
+      - listitem:
+        - paragraph:
+          - text: "General text formatting:"
+          - strong: bold
+          - text: ","
+          - emphasis: italic
+          - text: ", underline, strike-through"
+      - listitem:
+        - paragraph: Headings (h1-h6)
+      - listitem:
+        - paragraph:
+          - text: Sub and super scripts (
+          - superscript: <sup />
+          - text: and
+          - subscript: <sub />
+          - text: tags)
+      - listitem:
+        - paragraph: Ordered and bullet lists
+      - listitem:
+        - paragraph: Text align
+      - listitem:
+        - paragraph:
+          - text: And all
+          - link "other extensions":
+            - /url: https://tiptap.dev/extensions
+  - heading "Notifications system" [level=3]
+  - paragraph: Show/update/hide notifications at any part of your application
+  - button "Show notification"
+  - heading "Spotlight" [level=3]
+  - paragraph: Ctrl + K command palette, can be used for search or common actions
+  - button "Open search spotlight":
+    - text: Open search spotlight
+    - img
+  - heading "Carousel" [level=3]
+  - paragraph: Embla based carousel component
+  - region:
+    - status: Slide 1 of 5
+    - button "Previous slide":
+      - img
+    - button "Next slide":
+      - img
+    - group "Carousel slide"
+    - group "Carousel slide"
+    - group "Carousel slide"
+    - group "Carousel slide"
+    - group "Carousel slide"
+    - tablist "Slides":
+      - tab "Go to slide 1" [selected]
+      - tab "Go to slide 2"
+      - tab "Go to slide 3"
+      - tab "Go to slide 4"
+      - tab "Go to slide 5"
+  - heading "Form library" [level=2]
+  - paragraph: "@mantine/form – performant form library designed for Mantine components. Works out of the box with all Mantine inputs."
+  - link "Explore all form features":
+    - /url: /form/package/
+    - text: Explore all form features
+    - img
+  - img
+  - heading "Seamless integration" [level=3]
+  - paragraph: useForm hook works out of the box with all Mantine inputs
+  - img
+  - heading "Excellent performance" [level=3]
+  - paragraph: useForm rerenders only for validation and status changes, usually only 2-3 times per form lifecycle
+  - img
+  - heading "Lightweight" [level=3]
+  - paragraph: 6.3kb minified + gzipped, no dependencies except React
+  - img
+  - heading "Fully featured" [level=3]
+  - paragraph: useForm supports lists and nested objects, multiple validation approaches (including schema based with zod) and an easy way to manage subscriptions to values updates
+  - text: Email
+  - textbox "Email":
+    - /placeholder: your@email.com
+  - checkbox "I agree to sell my privacy"
+  - text: I agree to sell my privacy
+  - button "Submit"
+  - button "Demo.tsx":
+    - img
+    - text: Demo.tsx
+  - button "Collapse code":
+    - img
+  - button "Copy code":
+    - img
+  - code: "import { Button, Checkbox, Group, TextInput } from '@mantine/core'; import { useForm } from '@mantine/form'; function Demo() { const form = useForm({ mode: 'uncontrolled', initialValues: { email: '', termsOfService: false, }, validate: { email: (value) => (/^\\S+@\\S+$/.test(value) ? null : 'Invalid email'), }, }); return ( <form onSubmit={form.onSubmit((values) => console.log(values))}> <TextInput withAsterisk label=\"Email\" placeholder=\"your@email.com\" key={form.key('email')} {...form.getInputProps('email')} /> <Checkbox mt=\"md\" label=\"I agree to sell my privacy\" key={form.key('termsOfService')} {...form.getInputProps('termsOfService', { type: 'checkbox' })} /> <Group justify=\"flex-end\" mt=\"md\"> <Button type=\"submit\">Submit</Button> </Group> </form> ); }"
+  - paragraph: Build even faster with Mantine UI
+  - heading "120+ responsive components built with Mantine" [level=1]
+  - paragraph: Build your next website even faster with premade responsive components designed and built by Mantine maintainers and community. All components are free forever for everyone.
+  - link "Explore components":
+    - /url: https://ui.mantine.dev/
+    - text: Explore components
+    - img
+  - heading "Trusted by thousands of developers" [level=2]
+  - paragraph: 30,000+ GitHub stars, 5M+ monthly downloads, 500+ contributors. Mantine is built in the open and shaped by the developers who use it every day.
+  - link "View all reviews from the community":
+    - /url: https://github.com/orgs/mantinedev/discussions/categories/kind-words
+    - text: View all reviews from the community
+    - img
+  - link "30,000+ Stars on GitHub":
+    - /url: https://github.com/mantinedev/mantine
+    - paragraph: 30,000+
+    - paragraph: Stars on GitHub
+  - link "5M+ Monthly downloads":
+    - /url: https://www.npmjs.com/package/@mantine/hooks
+    - paragraph: 5M+
+    - paragraph: Monthly downloads
+  - link "12,000+ Discord members":
+    - /url: https://discord.gg/wbH82zuWMN
+    - paragraph: 12,000+
+    - paragraph: Discord members
+  - article:
+    - img "smsuraj100"
+    - link "@smsuraj100":
+      - /url: https://github.com/smsuraj100
+    - link "Open on GitHub":
+      - /url: https://github.com/orgs/mantinedev/discussions/5783
+      - text: Open on GitHub
+      - img
+    - link "One of the best UI libraries I've come across.":
+      - /url: https://github.com/orgs/mantinedev/discussions/5783
+    - paragraph: I am a senior Frontend Developer and wanted to use something new instead of Material UI and came across this, it has been well thought of all the different scenarios you and come across, and the hooks are just pure love :)
+    - paragraph: Thank you so much for this.
+  - article:
+    - img "sideral"
+    - link "@sideral":
+      - /url: https://github.com/sideral
+    - link "Open on GitHub":
+      - /url: https://github.com/orgs/mantinedev/discussions/6150
+      - text: Open on GitHub
+      - img
+    - link "You nailed it!":
+      - /url: https://github.com/orgs/mantinedev/discussions/6150
+    - paragraph:
+      - text: Man, I've been doing Front-End for 20 years. This is, hands-down, the best component library I've ever used. What's more, the parts that I didn't like (Styling from JS Objects, slow with big forms) have been addressed in v7. Please keep it up, this library deserves more exposure, it just works and works well and beautifully. Many thanks to
+      - link "@rtivital":
+        - /url: https://github.com/rtivital
+      - text: and the contributors!
+  - article:
+    - img "leighton-carr"
+    - link "@leighton-carr":
+      - /url: https://github.com/leighton-carr
+    - link "Open on GitHub":
+      - /url: https://github.com/orgs/mantinedev/discussions/5504
+      - text: Open on GitHub
+      - img
+    - link "Absurdly good":
+      - /url: https://github.com/orgs/mantinedev/discussions/5504
+    - paragraph: Hope this kind of post is ok - just wanted to say thank you.
+    - paragraph: I've been writing software professionally for 25 years, with the last 15 in web (mostly internal projects in my company). This is easily the best component library I've ever used.
+    - paragraph: In every other instance I've run into the boundaries of what the library does and have to spend a lot of time and energy customizing or extending it. Not only does Mantine provide easy access to everything under the hood, but 99% the things you need are provided as default options. I've started to lose count of the "guess I'd better build my standard xyz... oh wait, they have that too" moments. Also the docs are perfect.
+    - paragraph: Bravo, thank you.
+  - article:
+    - img "Gitgud6969"
+    - link "@Gitgud6969":
+      - /url: https://github.com/Gitgud6969
+    - link "Open on GitHub":
+      - /url: https://github.com/orgs/mantinedev/discussions/3741
+      - text: Open on GitHub
+      - img
+    - link "Thank you mantine 💘":
+      - /url: https://github.com/orgs/mantinedev/discussions/3741
+    - paragraph: Dear Mantine Team, thank you for putting this library together. I have started to use and love Mantine in my free time, and bringing this great library to good use in our company now. All the developers are very pleased with the development experience, the time savings for any bigger project is insane. The amount of flexibility we have with our designers and developers will result in great products. All thanks to every contributor. Continue the good work!
+  - article:
+    - img "SeeSharpCode"
+    - link "@SeeSharpCode":
+      - /url: https://github.com/SeeSharpCode
+    - link "Open on GitHub":
+      - /url: https://github.com/orgs/mantinedev/discussions/5456
+      - text: Open on GitHub
+      - img
+    - link "A solution for every problem":
+      - /url: https://github.com/orgs/mantinedev/discussions/5456
+    - paragraph: Mantine has a solution for every problem I’ve needed to solve in my web app. Components and props are named clearly, design choices promote simplicity, and it looks beautiful out of the box. Thank you for jump starting my application in a big way!
+  - article:
+    - img "OmkoBass"
+    - link "@OmkoBass":
+      - /url: https://github.com/OmkoBass
+    - link "Open on GitHub":
+      - /url: https://github.com/orgs/mantinedev/discussions/259
+      - text: Open on GitHub
+      - img
+    - link "Thank you Mantine!":
+      - /url: https://github.com/orgs/mantinedev/discussions/259
+    - paragraph: Out of all react component libraries that I have ever seen this one is the most straight forward, easy to use, well documented and really beautiful. I plan on switching and using this full time. Just wanted to say huge thanks to the people that made this.
+  - heading "Join the community" [level=2]
+  - paragraph: Mantine is an open-source project with a growing community of developers and contributors. Join us on GitHub, Discord, Twitter and other platforms to stay updated and get help with your projects.
+  - link "Chat on Discord Join a community of 10,000+ developers to ask questions, share feedback and explore upcoming features":
+    - /url: https://discord.gg/wbH82zuWMN
+    - img
+    - img
+    - text: Chat on Discord Join a community of 10,000+ developers to ask questions, share feedback and explore upcoming features
+  - link "Start a discussion Request new features, ask questions and provide feedback with GitHub discussions":
+    - /url: https://github.com/mantinedev/mantine/discussions
+    - img
+    - img
+    - text: Start a discussion Request new features, ask questions and provide feedback with GitHub discussions
+  - link "Follow on X Get notified about new minor and major releases":
+    - /url: https://x.com/mantinedev
+    - img
+    - img
+    - text: Follow on X Get notified about new minor and major releases
+  - heading "Ready to get started?" [level=2]
+  - paragraph: "Mantine can be used with any modern React framework or build tool: get started with Next.js, Vite, React Router and other tools in minutes by following the installation guide or using one of the available templates."
+  - link "Get started without a framework":
+    - /url: /
+    - text: Get started without a framework
+    - img
+  - link "Recommended Vite Best choice for a single page application (SPA)":
+    - /url: /guides/vite/
+    - img
+    - text: Recommended
+    - img
+    - paragraph: Vite
+    - paragraph: Best choice for a single page application (SPA)
+  - link "Recommended Next.js Best choice for an application with SSR":
+    - /url: /guides/next/
+    - img
+    - text: Recommended
+    - img
+    - paragraph: Next.js
+    - paragraph: Best choice for an application with SSR
+  - link "React Router Get started with React Router":
+    - /url: /guides/react-router/
+    - img
+    - paragraph: React Router
+    - paragraph: Get started with React Router
+  - link "TanStack Start Get started with TanStack Start":
+    - /url: /guides/tanstack-start/
+    - img
+    - paragraph: TanStack Start
+    - paragraph: Get started with TanStack Start
+  - link "Mantine":
+    - /url: /
+    - text: Welcome to Mantine, React components library that you always wished for
+    - img
+  - paragraph: Build fully functional accessible web applications faster than ever
+  - paragraph: About
+  - link "OpenCollective":
+    - /url: https://opencollective.com/mantinedev
+  - link "Contribute":
+    - /url: /contribute/
+  - link "Changelog":
+    - /url: /changelog/previous-versions/
+  - link "GitHub Releases":
+    - /url: https://github.com/mantinedev/mantine/releases
+  - paragraph: Community
+  - link "Chat on Discord":
+    - /url: https://discord.gg/wbH82zuWMN
+  - link "Follow on X":
+    - /url: https://x.com/mantinedev
+  - link "Follow on Github":
+    - /url: https://github.com/rtivital
+  - link "GitHub discussions":
+    - /url: https://github.com/mantinedev/mantine/discussions
+  - paragraph: Project
+  - link "Mantine UI":
+    - /url: https://ui.mantine.dev/
+  - link "Help Center":
+    - /url: https://help.mantine.dev
+  - link "Github organization":
+    - /url: https://github.com/mantinedev
+  - link "npm organization":
+    - /url: https://www.npmjs.com/org/mantine
+  - paragraph:
+    - text: Built by
+    - link "Vitaly Rtishchev":
+      - /url: https://github.com/rtivital
+    - text: and
+    - link "these awesome people":
+      - /url: https://github.com/mantinedev/mantine/graphs/contributors
+  - link "Join Discord community":
+    - /url: https://discord.gg/wbH82zuWMN
+    - img
+    - text: Join Discord community
+  - link "Follow Mantine on X":
+    - /url: https://x.com/mantinedev
+    - img
+    - text: Follow Mantine on X
+- alert: Mantine

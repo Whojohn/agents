@@ -1,0 +1,65 @@
+{
+ "slug": "off-api-jquery-com",
+ "url": "https://api.jquery.com/",
+ "measure_url": "",
+ "started": "2026-12-10T08:00:09.525Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://api.jquery.com/",
+   "log": [
+    "goto 200 388ms",
+    "load: networkidle 560ms",
+    "load: quiet 0ms"
+   ],
+   "n": 4575,
+   "roots": 3,
+   "inter": 1469,
+   "ms": 1095
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://api.jquery.com/",
+   "log": [
+    "goto 200 346ms",
+    "load: networkidle 562ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 572ms",
+    "run3-forward: quiet 0ms",
+    "run3-back: networkidle 606ms",
+    "run3-back: quiet 0ms"
+   ],
+   "n": 4575,
+   "roots": 3,
+   "inter": 1469,
+   "ms": 1043
+  },
+  "run3": {
+   "status": "captured",
+   "spa": false,
+   "choice": {
+    "kind": "a",
+    "href": "https://api.jquery.com/category/ajax/",
+    "text": "Ajax"
+   },
+   "backMethod": "click-nav-link",
+   "endUrl": "https://api.jquery.com/",
+   "startUrl": "https://api.jquery.com/",
+   "cap": {
+    "n": 4575,
+    "roots": 3,
+    "inter": 1469,
+    "ms": 1004
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:00:27.489Z",
+ "result": "ok"
+}

@@ -1,0 +1,524 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - generic [ref=e5]:
+        - link "ShowMeBus" [ref=e6] [cursor=pointer]:
+          - /url: https://showmebus.com/en
+          - img "ShowMeBus" [ref=e7]
+        - navigation "Primary navigation" [ref=e8]:
+          - link "Book tickets" [ref=e9] [cursor=pointer]:
+            - /url: https://showmebus.com/en#book
+          - link "Routes" [ref=e10] [cursor=pointer]:
+            - /url: https://showmebus.com/en/routes
+          - link "Timetable" [ref=e11] [cursor=pointer]:
+            - /url: https://showmebus.com/en/timetable
+          - link "Stations" [ref=e12] [cursor=pointer]:
+            - /url: https://showmebus.com/en/stations
+          - link "Bus rent" [ref=e13] [cursor=pointer]:
+            - /url: https://showmebus.com/en/bus-rental
+          - link "Manage booking" [ref=e14] [cursor=pointer]:
+            - /url: https://showmebus.com/manage-booking
+          - link "FAQ" [ref=e15] [cursor=pointer]:
+            - /url: https://showmebus.com/en/faq
+        - generic [ref=e16]:
+          - button "Change language" [ref=e17]:
+            - generic [ref=e24]: en
+          - button "Sign in" [ref=e25]
+    - main [ref=e26]:
+      - generic [ref=e27]:
+        - img "Modern coach travelling along the Albanian Adriatic coast" [ref=e30]
+        - generic [ref=e32]:
+          - generic [ref=e33]:
+            - paragraph [ref=e34]: Book fast, travel far
+            - heading "Your next city is closer than it looks." [level=1] [ref=e36]
+            - paragraph [ref=e37]: Find the right departure, book at a clear price, and carry every journey in one place.
+          - generic [ref=e38]:
+            - generic [ref=e39]:
+              - paragraph [ref=e40]: Buy a bus ticket online
+              - paragraph [ref=e41]: Live schedules, current fares, secure checkout.
+            - generic [ref=e42]:
+              - generic [ref=e43]:
+                - group "Journey type" [ref=e44]:
+                  - button "One way" [pressed] [ref=e45]
+                  - button "Round trip" [ref=e46]
+                - paragraph [ref=e47]: Live bookable connections only
+              - generic [ref=e49]:
+                - generic [ref=e51]:
+                  - generic [ref=e52]: From
+                  - combobox "From" [ref=e53]
+                - button "Swap origin and destination" [disabled] [ref=e55]
+                - generic [ref=e59]:
+                  - generic [ref=e60]: To
+                  - combobox "To" [disabled] [ref=e61]
+                - generic [ref=e62]:
+                  - generic [ref=e63]: Departure
+                  - button "Choose your route first" [disabled] [ref=e64]
+                - generic [ref=e70]:
+                  - generic [ref=e71]: Passengers
+                  - button "1 passenger(s)" [ref=e72]:
+                    - generic [aria-hidden] [ref=e74]: ⌄
+                - button "Search trips" [disabled] [ref=e75]
+            - generic [ref=e76]:
+              - link "Protected payments Card details stay with the payment provider." [ref=e77] [cursor=pointer]:
+                - /url: https://showmebus.com/en/payment-security
+                - generic [ref=e81]:
+                  - strong [ref=e82]: Protected payments
+                  - generic [ref=e83]: Card details stay with the payment provider.
+              - link "Clear booking terms Review operator conditions before you pay." [ref=e84] [cursor=pointer]:
+                - /url: https://showmebus.com/en/refund-and-cancellation-policy
+                - generic [ref=e88]:
+                  - strong [ref=e89]: Clear booking terms
+                  - generic [ref=e90]: Review operator conditions before you pay.
+              - link "Local booking support Reach the ShowMeBus team in Tirana." [ref=e91] [cursor=pointer]:
+                - /url: https://showmebus.com/en/contact
+                - generic [ref=e95]:
+                  - strong [ref=e96]: Local booking support
+                  - generic [ref=e97]: Reach the ShowMeBus team in Tirana.
+      - generic [ref=e100]:
+        - generic [ref=e101]:
+          - generic [ref=e102]:
+            - paragraph [ref=e103]: Real routes and prices
+            - heading "The region, connected." [level=2] [ref=e104]
+            - paragraph [ref=e105]: See the next available services and continue directly to the journey details.
+          - link "View all routes" [ref=e106] [cursor=pointer]:
+            - /url: https://showmebus.com/en/routes
+        - generic [ref=e109]:
+          - link "01 Tirana Pogradec KEI SHPK · Tirana East Bus Terminal → Pogradec Bus Station 09:30 2h 30m Seats available 10 Dec 2026 from €10.00" [ref=e110] [cursor=pointer]:
+            - /url: /trips/69789/checkout?origin_station_id=174&destination_station_id=10&adult_count=1&child_count=0
+            - generic [ref=e111]: "01"
+            - generic [ref=e112]:
+              - generic [ref=e113]:
+                - paragraph [ref=e114]: Tirana
+                - paragraph [ref=e118]: Pogradec
+              - paragraph [ref=e119]: KEI SHPK · Tirana East Bus Terminal → Pogradec Bus Station
+              - generic [ref=e120]:
+                - generic [ref=e121]: 09:30
+                - generic [ref=e123]: 2h 30m
+                - generic [ref=e125]: Seats available
+            - generic [ref=e127]:
+              - paragraph [ref=e128]: 10 Dec 2026
+              - paragraph [ref=e129]: from €10.00
+          - link "02 Tirana Ohrid EuroBus · Tirana East Bus Terminal → Ohrid Bus Station 09:45 2h 50m Seats available 10 Dec 2026 from €15.00" [ref=e133] [cursor=pointer]:
+            - /url: /trips/846/checkout?origin_station_id=174&destination_station_id=227&adult_count=1&child_count=0
+            - generic [ref=e134]: "02"
+            - generic [ref=e135]:
+              - generic [ref=e136]:
+                - paragraph [ref=e137]: Tirana
+                - paragraph [ref=e141]: Ohrid
+              - paragraph [ref=e142]: EuroBus · Tirana East Bus Terminal → Ohrid Bus Station
+              - generic [ref=e143]:
+                - generic [ref=e144]: 09:45
+                - generic [ref=e146]: 2h 50m
+                - generic [ref=e148]: Seats available
+            - generic [ref=e150]:
+              - paragraph [ref=e151]: 10 Dec 2026
+              - paragraph [ref=e152]: from €15.00
+          - link "03 Podgorica Ulcinj Zejdin Tours · Podgorica Main Bus Station → Ulcinj Bus Station 09:50 1h 45m Seats available 10 Dec 2026 from €7.00" [ref=e156] [cursor=pointer]:
+            - /url: /trips/124021/checkout?origin_station_id=222&destination_station_id=224&adult_count=1&child_count=0
+            - generic [ref=e157]: "03"
+            - generic [ref=e158]:
+              - generic [ref=e159]:
+                - paragraph [ref=e160]: Podgorica
+                - paragraph [ref=e164]: Ulcinj
+              - paragraph [ref=e165]: Zejdin Tours · Podgorica Main Bus Station → Ulcinj Bus Station
+              - generic [ref=e166]:
+                - generic [ref=e167]: 09:50
+                - generic [ref=e169]: 1h 45m
+                - generic [ref=e171]: Seats available
+            - generic [ref=e173]:
+              - paragraph [ref=e174]: 10 Dec 2026
+              - paragraph [ref=e175]: from €7.00
+          - link "04 Pristina Skopje Amalfi Tours · Pristina Bus Station → Skopje Central Bus Station 10:00 1h 55m Seats available 10 Dec 2026 from €10.00" [ref=e179] [cursor=pointer]:
+            - /url: /trips/61084/checkout?origin_station_id=238&destination_station_id=228&adult_count=1&child_count=0
+            - generic [ref=e180]: "04"
+            - generic [ref=e181]:
+              - generic [ref=e182]:
+                - paragraph [ref=e183]: Pristina
+                - paragraph [ref=e187]: Skopje
+              - paragraph [ref=e188]: Amalfi Tours · Pristina Bus Station → Skopje Central Bus Station
+              - generic [ref=e189]:
+                - generic [ref=e190]: 10:00
+                - generic [ref=e192]: 1h 55m
+                - generic [ref=e194]: Seats available
+            - generic [ref=e196]:
+              - paragraph [ref=e197]: 10 Dec 2026
+              - paragraph [ref=e198]: from €10.00
+      - region [ref=e202]:
+        - generic [ref=e203]:
+          - generic [ref=e204]:
+            - generic [ref=e205]:
+              - paragraph [ref=e206]: Return for less
+              - heading "Two journeys. One better fare." [level=2] [ref=e207]
+              - paragraph [ref=e208]: Choose both directions with the same operator and unlock the round-trip price shown below.
+            - generic [ref=e209]:
+              - paragraph [ref=e210]: 01–03 / 03
+              - button "Round trip 01" [disabled] [ref=e211]
+              - button "Round trip 01" [disabled] [ref=e215]
+          - generic [ref=e218]:
+            - link "Tirana ↔ Pristina. Round-trip total €25.00 · save €15.00 with Kei Reisen" [ref=e219] [cursor=pointer]:
+              - /url: /en/search?trip_type=round_trip&origin_station_id=174&destination_station_id=238&departure_date=2026-12-10&return_date=2026-12-10&adult_count=1&child_count=0
+              - generic [ref=e220]:
+                - generic [ref=e221]:
+                  - generic [ref=e222]: "01"
+                  - generic [ref=e223]: Round trip
+                - heading "Tirana ↔ Pristina" [level=3] [ref=e224]
+                - paragraph [ref=e225]: Kei Reisen
+              - generic [ref=e226]:
+                - paragraph [ref=e227]: Round trip
+                - generic [ref=e228]:
+                  - paragraph [ref=e229]: €25.00
+                  - deletion [ref=e230]: €40.00
+                - paragraph [ref=e232]: Round-trip total €25.00 · save €15.00 with Kei Reisen
+            - link "Pristina ↔ Skopje. Round-trip total €16.00 · save €4.00 with Amalfi Tours" [ref=e236] [cursor=pointer]:
+              - /url: /en/search?trip_type=round_trip&origin_station_id=238&destination_station_id=228&departure_date=2026-12-10&return_date=2026-12-10&adult_count=1&child_count=0
+              - generic [ref=e237]:
+                - generic [ref=e238]:
+                  - generic [ref=e239]: "02"
+                  - generic [ref=e240]: Round trip
+                - heading "Pristina ↔ Skopje" [level=3] [ref=e241]
+                - paragraph [ref=e242]: Amalfi Tours
+              - generic [ref=e243]:
+                - paragraph [ref=e244]: Round trip
+                - generic [ref=e245]:
+                  - paragraph [ref=e246]: €16.00
+                  - deletion [ref=e247]: €20.00
+                - paragraph [ref=e249]: Round-trip total €16.00 · save €4.00 with Amalfi Tours
+            - link "Belgrade ↔ Pristina. Round-trip total €30.00 · save €10.00 with Adio Tours" [ref=e253] [cursor=pointer]:
+              - /url: /en/search?trip_type=round_trip&origin_station_id=231&destination_station_id=238&departure_date=2026-12-10&return_date=2026-12-10&adult_count=1&child_count=0
+              - generic [ref=e254]:
+                - generic [ref=e255]:
+                  - generic [ref=e256]: "03"
+                  - generic [ref=e257]: Round trip
+                - heading "Belgrade ↔ Pristina" [level=3] [ref=e258]
+                - paragraph [ref=e259]: Adio Tours
+              - generic [ref=e260]:
+                - paragraph [ref=e261]: Round trip
+                - generic [ref=e262]:
+                  - paragraph [ref=e263]: €30.00
+                  - deletion [ref=e264]: €40.00
+                - paragraph [ref=e266]: Round-trip total €30.00 · save €10.00 with Adio Tours
+      - generic [ref=e273]:
+        - generic [ref=e274]:
+          - generic [ref=e275]:
+            - paragraph [ref=e276]: From search to seat
+            - heading "One calm path from idea to departure." [level=2] [ref=e277]
+            - paragraph [ref=e278]: We bring live routes from independent operators into one place where travellers can search, compare and book with confidence.
+          - generic [ref=e292]:
+            - generic [ref=e293]: Search
+            - generic [ref=e294]: Travel
+        - generic [ref=e295]:
+          - article [ref=e296]:
+            - generic [ref=e297]: "01"
+            - heading "Search" [level=3] [ref=e298]
+            - paragraph [ref=e299]: Choose where you are leaving from, where you are going and when.
+          - article [ref=e300]:
+            - generic [ref=e301]: "02"
+            - heading "Compare" [level=3] [ref=e302]
+            - paragraph [ref=e303]: See current operators, departure times, journey duration and fares.
+          - article [ref=e304]:
+            - generic [ref=e305]: "03"
+            - heading "Book" [level=3] [ref=e306]
+            - paragraph [ref=e307]: Enter traveller details and complete a secure booking in one flow.
+          - article [ref=e308]:
+            - generic [ref=e309]: "04"
+            - heading "Travel" [level=3] [ref=e310]
+            - paragraph [ref=e311]: Keep the ticket and boarding information ready for departure.
+        - link "Search journeys" [ref=e312] [cursor=pointer]:
+          - /url: "#book"
+      - generic [ref=e316]:
+        - generic [ref=e317]:
+          - generic [ref=e318]:
+            - paragraph [ref=e319]: Where to next
+            - heading "Go somewhere worth remembering." [level=2] [ref=e320]
+            - paragraph [ref=e321]: Browse destinations currently connected by bookable departures.
+          - link "Explore destinations" [ref=e322] [cursor=pointer]:
+            - /url: https://showmebus.com/en/destinations
+        - generic [ref=e326]:
+          - link "XK 33 active route(s) Pristina from €10.00" [ref=e327] [cursor=pointer]:
+            - /url: /en/search?origin_station_id=228&destination_station_id=238&departure_date=2026-12-10&adult_count=1&child_count=0
+            - generic [ref=e329]:
+              - generic [ref=e330]: XK
+              - generic [ref=e335]:
+                - paragraph [ref=e336]: 33 active route(s)
+                - heading "Pristina" [level=2] [ref=e337]
+                - paragraph [ref=e338]: from €10.00
+          - link "XK 30 active route(s) Prizren from €15.00" [ref=e339] [cursor=pointer]:
+            - /url: /en/search?origin_station_id=425&destination_station_id=239&departure_date=2026-12-11&adult_count=1&child_count=0
+            - generic [ref=e341]:
+              - generic [ref=e342]: XK
+              - generic [ref=e347]:
+                - paragraph [ref=e348]: 30 active route(s)
+                - heading "Prizren" [level=2] [ref=e349]
+                - paragraph [ref=e350]: from €15.00
+          - link "ME 16 active route(s) Bar from €2.00" [ref=e351] [cursor=pointer]:
+            - /url: /en/search?origin_station_id=398&destination_station_id=96&departure_date=2026-12-10&adult_count=1&child_count=0
+            - generic [ref=e353]:
+              - generic [ref=e354]: ME
+              - generic [ref=e359]:
+                - paragraph [ref=e360]: 16 active route(s)
+                - heading "Bar" [level=2] [ref=e361]
+                - paragraph [ref=e362]: from €2.00
+          - link "MK 14 active route(s) Skopje from €10.00" [ref=e363] [cursor=pointer]:
+            - /url: /en/search?origin_station_id=238&destination_station_id=228&departure_date=2026-12-10&adult_count=1&child_count=0
+            - generic [ref=e365]:
+              - generic [ref=e366]: MK
+              - generic [ref=e371]:
+                - paragraph [ref=e372]: 14 active route(s)
+                - heading "Skopje" [level=2] [ref=e373]
+                - paragraph [ref=e374]: from €10.00
+          - link "ME 12 active route(s) Podgorica from €3.00" [ref=e375] [cursor=pointer]:
+            - /url: /en/search?origin_station_id=407&destination_station_id=222&departure_date=2026-12-10&adult_count=1&child_count=0
+            - generic [ref=e377]:
+              - generic [ref=e378]: ME
+              - generic [ref=e383]:
+                - paragraph [ref=e384]: 12 active route(s)
+                - heading "Podgorica" [level=2] [ref=e385]
+                - paragraph [ref=e386]: from €3.00
+      - generic [ref=e390]:
+        - generic [ref=e391]:
+          - paragraph [ref=e392]: ShowMeBus in your pocket
+          - heading "Your ticket. Your journey. One tap away." [level=2] [ref=e394]
+          - paragraph [ref=e395]: Search routes, book securely, and keep every journey ready on your phone.
+          - group "Download the ShowMeBus mobile app" [ref=e396]:
+            - 'link "Download the ShowMeBus mobile app: App Store" [ref=e397] [cursor=pointer]':
+              - /url: https://apps.apple.com/us/app/showmebus/id6761659694
+              - generic [ref=e400]:
+                - generic [ref=e401]: Download on the
+                - generic [ref=e402]: App Store
+            - 'link "Download the ShowMeBus mobile app: Google Play" [ref=e403] [cursor=pointer]':
+              - /url: https://play.google.com/store/apps/details?id=com.showmebus.app
+              - generic [ref=e409]:
+                - generic [ref=e410]: Get it on
+                - generic [ref=e411]: Google Play
+          - generic [ref=e412]:
+            - generic [ref=e413]: Tickets on your phone
+            - generic [ref=e415]: Journey details ready
+        - generic [ref=e417]:
+          - generic [ref=e424]:
+            - generic [ref=e427]:
+              - paragraph [ref=e428]: ShowMeBus
+              - paragraph [ref=e429]: Your journey is ready
+            - generic [ref=e433]:
+              - generic [ref=e435]:
+                - paragraph [ref=e436]: Mobile ticket
+                - paragraph [ref=e437]: Ticket ready
+              - generic [ref=e441]:
+                - generic [ref=e446]:
+                  - paragraph [ref=e447]: Departure
+                  - paragraph [ref=e448]: Tirana
+                - generic [ref=e449]:
+                  - paragraph [ref=e450]: Arrival
+                  - paragraph [ref=e451]: Prishtina
+              - generic [ref=e452]: Ready for boarding
+          - generic [ref=e478]: Tickets on your phone
+          - generic [ref=e480]:
+            - generic [ref=e481]: ✓
+            - text: Journey details ready
+      - generic [ref=e483]:
+        - generic [ref=e484]:
+          - generic [ref=e485]:
+            - paragraph [ref=e486]: The ShowMeBus journal
+            - heading "Stories for the road ahead." [level=2] [ref=e487]
+            - paragraph [ref=e488]: Practical border notes, destination ideas, and honest advice for travelling the Balkans by bus.
+          - link "Explore the travel journal" [ref=e489] [cursor=pointer]:
+            - /url: https://showmebus.com/en/blog
+        - generic [ref=e492]:
+          - article [ref=e493]:
+            - 'link "Read article: Shkoder to Theth by Bus: Tickets, Timetables and Travel Guide" [ref=e494] [cursor=pointer]':
+              - /url: https://showmebus.com/en/blog/shkoder-to-theth-by-bus-guide
+            - generic [ref=e504]:
+              - generic [ref=e505]:
+                - generic [ref=e506]: Travel Guides
+                - time [ref=e508]: Oct 11, 2026
+                - generic [ref=e510]: 2 min read
+              - 'heading "Shkoder to Theth by Bus: Tickets, Timetables and Travel Guide" [level=2] [ref=e511]'
+              - generic [ref=e512]:
+                - text: Read article
+                - generic [aria-hidden] [ref=e513]: →
+          - article [ref=e514]:
+            - 'link "Read article: What to Do in Albania: 13 Best Things to See & Do" [ref=e515] [cursor=pointer]':
+              - /url: https://showmebus.com/en/blog/what-to-do-in-albania
+            - generic [ref=e517]:
+              - generic [ref=e518]:
+                - generic [ref=e519]: Albania Travel Guide
+                - time [ref=e521]: Aug 27, 2026
+                - generic [ref=e523]: 1 min read
+              - 'heading "What to Do in Albania: 13 Best Things to See & Do" [level=2] [ref=e524]'
+              - generic [ref=e525]:
+                - text: Read article
+                - generic [aria-hidden] [ref=e526]: →
+          - article [ref=e527]:
+            - 'link "Read article: Prishtina to Belgrade Bus: Tickets, Timetable & Prices" [ref=e528] [cursor=pointer]':
+              - /url: https://showmebus.com/en/blog/prishtina-to-belgrade-by-bus
+            - generic [ref=e530]:
+              - generic [ref=e531]:
+                - generic [ref=e532]: Bus Travel Guides
+                - time [ref=e534]: Aug 24, 2026
+                - generic [ref=e536]: 5 min read
+              - 'heading "Prishtina to Belgrade Bus: Tickets, Timetable & Prices" [level=2] [ref=e537]'
+              - generic [ref=e538]:
+                - text: Read article
+                - generic [aria-hidden] [ref=e539]: →
+      - generic [ref=e542]:
+        - generic [ref=e543]:
+          - paragraph [ref=e544]: Manage booking
+          - heading "Your journey details, when you need them." [level=2] [ref=e545]
+          - paragraph [ref=e546]: Sign in to view upcoming journeys, or recover a guest booking through a secure email link.
+        - generic [ref=e547]:
+          - button "Sign in to my journeys" [ref=e548]
+          - link "Find a guest booking" [ref=e549] [cursor=pointer]:
+            - /url: https://showmebus.com/manage-booking
+    - contentinfo [ref=e550]:
+      - generic [ref=e552]:
+        - generic [ref=e553]:
+          - link "ShowMeBus" [ref=e554] [cursor=pointer]:
+            - /url: https://showmebus.com/en
+            - img "ShowMeBus" [ref=e555]
+          - paragraph [ref=e556]: Book fast, travel far
+          - paragraph [ref=e557]: Search and manage regional bus journeys through one clear marketplace.
+          - group "Download the ShowMeBus mobile app" [ref=e558]:
+            - 'link "Download the ShowMeBus mobile app: App Store" [ref=e559] [cursor=pointer]':
+              - /url: https://apps.apple.com/us/app/showmebus/id6761659694
+              - generic [ref=e562]:
+                - generic [ref=e563]: Download on the
+                - generic [ref=e564]: App Store
+            - 'link "Download the ShowMeBus mobile app: Google Play" [ref=e565] [cursor=pointer]':
+              - /url: https://play.google.com/store/apps/details?id=com.showmebus.app
+              - generic [ref=e571]:
+                - generic [ref=e572]: Get it on
+                - generic [ref=e573]: Google Play
+          - generic "Social media" [ref=e574]:
+            - link "Facebook" [ref=e575] [cursor=pointer]:
+              - /url: https://www.facebook.com/people/Showmebus/61560757553842/
+            - link "Instagram" [ref=e578] [cursor=pointer]:
+              - /url: https://instagram.com/showme.bus
+            - link "YouTube" [ref=e583] [cursor=pointer]:
+              - /url: https://www.youtube.com/@showmebus_ticket
+            - link "WhatsApp" [ref=e586] [cursor=pointer]:
+              - /url: https://wa.me/355698489227
+            - link "TikTok" [ref=e589] [cursor=pointer]:
+              - /url: https://www.tiktok.com/@showmebus
+        - navigation "Travel" [ref=e592]:
+          - heading "Travel" [level=2] [ref=e593]
+          - generic [ref=e594]:
+            - link "Book tickets" [ref=e595] [cursor=pointer]:
+              - /url: https://showmebus.com/en#book
+              - generic [aria-hidden] [ref=e597]: →
+            - link "Routes" [ref=e598] [cursor=pointer]:
+              - /url: https://showmebus.com/en/routes
+              - generic [aria-hidden] [ref=e600]: →
+            - link "Timetable" [ref=e601] [cursor=pointer]:
+              - /url: https://showmebus.com/en/timetable
+              - generic [aria-hidden] [ref=e603]: →
+            - link "Destinations" [ref=e604] [cursor=pointer]:
+              - /url: https://showmebus.com/en/destinations
+              - generic [aria-hidden] [ref=e606]: →
+            - link "Stations" [ref=e607] [cursor=pointer]:
+              - /url: https://showmebus.com/en/stations
+              - generic [aria-hidden] [ref=e609]: →
+            - link "Bus rent" [ref=e610] [cursor=pointer]:
+              - /url: https://showmebus.com/en/bus-rental
+              - generic [aria-hidden] [ref=e612]: →
+            - link "Blog" [ref=e613] [cursor=pointer]:
+              - /url: https://showmebus.com/en/blog
+              - generic [aria-hidden] [ref=e615]: →
+            - link "Manage booking" [ref=e616] [cursor=pointer]:
+              - /url: https://showmebus.com/manage-booking
+              - generic [aria-hidden] [ref=e618]: →
+        - navigation "Company" [ref=e619]:
+          - heading "Company" [level=2] [ref=e620]
+          - generic [ref=e621]:
+            - link "Our story" [ref=e622] [cursor=pointer]:
+              - /url: https://showmebus.com/en/our-story
+              - generic [aria-hidden] [ref=e624]: →
+            - link "FAQ" [ref=e625] [cursor=pointer]:
+              - /url: https://showmebus.com/en/faq
+              - generic [aria-hidden] [ref=e627]: →
+            - link "Partners" [ref=e628] [cursor=pointer]:
+              - /url: https://showmebus.com/en/our-partners
+              - generic [aria-hidden] [ref=e630]: →
+            - link "Partner with us" [ref=e631] [cursor=pointer]:
+              - /url: https://showmebus.com/en/partner-with-us
+              - generic [aria-hidden] [ref=e633]: →
+            - link "Careers" [ref=e634] [cursor=pointer]:
+              - /url: https://showmebus.com/en/hiring
+              - generic [aria-hidden] [ref=e636]: →
+            - link "Contact" [ref=e637] [cursor=pointer]:
+              - /url: https://showmebus.com/en/contact
+              - generic [aria-hidden] [ref=e639]: →
+            - link "Customer reviews" [ref=e640] [cursor=pointer]:
+              - /url: https://maps.app.goo.gl/Mp4QpJbVvPvcPC6k8
+              - generic [aria-hidden] [ref=e642]: →
+            - link "Become a reseller" [ref=e643] [cursor=pointer]:
+              - /url: https://showmebus.com/en/become-a-reseller
+              - generic [aria-hidden] [ref=e645]: →
+        - navigation "Legal" [ref=e646]:
+          - heading "Legal" [level=2] [ref=e647]
+          - generic [ref=e648]:
+            - link "Terms" [ref=e649] [cursor=pointer]:
+              - /url: https://showmebus.com/en/terms-and-conditions
+              - generic [aria-hidden] [ref=e651]: →
+            - link "Privacy" [ref=e652] [cursor=pointer]:
+              - /url: https://showmebus.com/en/privacy-policy
+              - generic [aria-hidden] [ref=e654]: →
+            - link "Cookie policy" [ref=e655] [cursor=pointer]:
+              - /url: https://showmebus.com/en/cookie-policy
+              - generic [aria-hidden] [ref=e657]: →
+            - link "Refund policy" [ref=e658] [cursor=pointer]:
+              - /url: https://showmebus.com/en/refund-and-cancellation-policy
+              - generic [aria-hidden] [ref=e660]: →
+            - link "Payment security" [ref=e661] [cursor=pointer]:
+              - /url: https://showmebus.com/en/payment-security
+              - generic [aria-hidden] [ref=e663]: →
+            - link "Legal notice" [ref=e664] [cursor=pointer]:
+              - /url: https://showmebus.com/en/legal-notice
+              - generic [aria-hidden] [ref=e666]: →
+            - link "Status page" [ref=e667] [cursor=pointer]:
+              - /url: https://status.showmebus.com/
+              - generic [aria-hidden] [ref=e669]: →
+        - generic [ref=e670]:
+          - heading "Account and support" [level=2] [ref=e671]
+          - generic [ref=e672]:
+            - generic [ref=e673]: Terminali TEGTirana, Albania
+            - link "info@showmebus.com" [ref=e674] [cursor=pointer]:
+              - /url: mailto:info@showmebus.com
+            - link "+355698489227" [ref=e675] [cursor=pointer]:
+              - /url: tel:+355698489227
+            - generic [ref=e676]: "VAT: M41811030D"
+          - list [ref=e677]:
+            - listitem [ref=e678]:
+              - img "Visa" [ref=e679]:
+                - generic [ref=e680]: VISA
+            - listitem [ref=e681]:
+              - img "Mastercard" [ref=e682]:
+                - generic [ref=e686]: mastercard
+            - listitem [ref=e687]:
+              - img "PayPal" [ref=e688]:
+                - generic [ref=e689]: Pay
+                - generic [ref=e690]: Pal
+            - listitem [ref=e691]:
+              - img "Maestro" [ref=e692]:
+                - generic [ref=e696]: maestro
+      - generic [ref=e698]:
+        - paragraph [ref=e699]: © 2026 ShowMeBus. All rights reserved.
+        - link "INFASO Marketing" [ref=e700] [cursor=pointer]:
+          - /url: https://infasomarketing.com/
+        - button "Cookie preferences" [ref=e701]
+  - dialog [ref=e702]:
+    - generic [ref=e703]:
+      - heading "Your privacy choices" [level=2] [ref=e704]
+      - paragraph [ref=e705]: Optional cookies help us understand journeys and improve relevant marketing. Necessary security stays active.
+      - generic [ref=e706]:
+        - generic [ref=e707]:
+          - text: Necessary
+          - checkbox "Necessary" [checked] [disabled] [ref=e708]
+        - generic [ref=e709]:
+          - text: Analytics
+          - checkbox "Analytics" [ref=e710]
+        - generic [ref=e711]:
+          - text: Marketing
+          - checkbox "Marketing" [ref=e712]
+      - generic [ref=e713]:
+        - button "Reject non-essential" [ref=e714]
+        - button "Save choices" [ref=e715]
+        - button "Accept all" [ref=e716]

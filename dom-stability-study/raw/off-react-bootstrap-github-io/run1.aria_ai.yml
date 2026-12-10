@@ -1,0 +1,444 @@
+- generic [ref=e2]:
+  - region "Skip to main content":
+    - link "Skip to main content" [ref=e3] [cursor=pointer]:
+      - /url: "#__docusaurus_skipToContent_fallback"
+  - navigation "Main" [ref=e4]:
+    - generic [ref=e5]:
+      - generic [ref=e6]:
+        - link "React Bootstrap Logo React Bootstrap" [ref=e7] [cursor=pointer]:
+          - /url: /
+          - img "React Bootstrap Logo" [ref=e9]
+          - generic [ref=e10]: React Bootstrap
+        - link "Getting Started" [ref=e11] [cursor=pointer]:
+          - /url: /docs/getting-started/introduction
+        - link "Components" [ref=e12] [cursor=pointer]:
+          - /url: /docs/components/accordion
+      - generic [ref=e13]:
+        - button "v3.0.0-beta.7 (Bootstrap 5)" [ref=e15] [cursor=pointer]
+        - link [ref=e16] [cursor=pointer]:
+          - /url: https://github.com/react-bootstrap/react-bootstrap
+          - text: GitHub
+          - img "(opens in new tab)" [ref=e17]
+        - button "Switch between dark and light mode (currently dark mode)" [ref=e20] [cursor=pointer]
+        - button "Search (Control+k)" [ref=e24] [cursor=pointer]:
+          - generic [ref=e25]: Search
+          - generic [ref=e30]:
+            - generic [ref=e31]: Ctrl
+            - generic [ref=e32]: K
+  - generic [ref=e35]:
+    - complementary [ref=e36]:
+      - navigation "Docs sidebar" [ref=e39]:
+        - list [ref=e40]:
+          - listitem [ref=e41]:
+            - button "Getting started" [expanded] [ref=e43] [cursor=pointer]
+            - list [ref=e45]:
+              - listitem [ref=e46]:
+                - link "Introduction" [ref=e47] [cursor=pointer]:
+                  - /url: /docs/getting-started/introduction
+              - listitem [ref=e49]:
+                - link "Why React-Bootstrap?" [ref=e50] [cursor=pointer]:
+                  - /url: /docs/getting-started/why-react-bootstrap
+              - listitem [ref=e52]:
+                - link "Theming" [ref=e53] [cursor=pointer]:
+                  - /url: /docs/getting-started/theming
+              - listitem [ref=e55]:
+                - link "Color modes" [ref=e56] [cursor=pointer]:
+                  - /url: /docs/getting-started/color-modes
+              - listitem [ref=e58]:
+                - link "Getting help" [ref=e59] [cursor=pointer]:
+                  - /url: /docs/getting-started/support
+              - listitem [ref=e61]:
+                - link "RTL" [ref=e62] [cursor=pointer]:
+                  - /url: /docs/getting-started/rtl
+          - listitem [ref=e64]:
+            - button "Layout" [ref=e66] [cursor=pointer]
+          - listitem [ref=e68]:
+            - button "Forms" [ref=e70] [cursor=pointer]
+          - listitem [ref=e72]:
+            - button "Components" [ref=e74] [cursor=pointer]
+          - listitem [ref=e76]:
+            - button "Utilities" [ref=e78] [cursor=pointer]
+          - listitem [ref=e80]:
+            - button "Migrating" [ref=e82] [cursor=pointer]
+          - listitem [ref=e84]:
+            - link "About" [ref=e85] [cursor=pointer]:
+              - /url: /docs/about
+    - main [ref=e87]:
+      - generic [ref=e89]:
+        - generic [ref=e91]:
+          - article [ref=e92]:
+            - navigation "Breadcrumbs" [ref=e93]:
+              - list [ref=e94]:
+                - listitem [ref=e95]:
+                  - link "Home page" [ref=e96] [cursor=pointer]:
+                    - /url: /
+                - listitem [ref=e99]:
+                  - generic [ref=e100]: Getting started
+                - listitem [ref=e101]:
+                  - generic [ref=e102]: Introduction
+            - generic [ref=e103]:
+              - heading "Introduction" [level=1] [ref=e105]
+              - paragraph [ref=e106]: Learn how to include React Bootstrap in your project.
+              - generic [ref=e109]:
+                - generic [ref=e110]:
+                  - link [ref=e111] [cursor=pointer]:
+                    - /url: https://srv.carbonads.net/ads/click/x/GTND4277CYAI65QECY74YKQUF6SDV23WCVBDEZ3JCAAIK2JLC6AITKQKC6YIL2QECA7IV2QYCYBIE2JYCTYD427KC6SIL2JYFTAIKK3EHJNCLSIZ
+                    - img "ads via Carbon" [ref=e112]
+                  - link "Start solving your business challenges with a Google Cloud $300 credit." [ref=e113] [cursor=pointer]:
+                    - /url: https://srv.carbonads.net/ads/click/x/GTND4277CYAI65QECY74YKQUF6SDV23WCVBDEZ3JCAAIK2JLC6AITKQKC6YIL2QECA7IV2QYCYBIE2JYCTYD427KC6SIL2JYFTAIKK3EHJNCLSIZ
+                - link "ads via Carbon" [ref=e114] [cursor=pointer]:
+                  - /url: http://carbonads.net/?utm_source=react-bootstrapgithubio&utm_medium=ad_via_link&utm_campaign=in_unit&utm_term=carbon
+              - heading [level=2] [ref=e115]:
+                - text: Installation
+                - link "Direct link to Installation" [ref=e116] [cursor=pointer]:
+                  - /url: "#installation"
+                  - text: "#"
+              - paragraph [ref=e117]: The best way to consume React-Bootstrap is via the npm package.
+              - paragraph [ref=e118]:
+                - text: If you plan on customizing the Bootstrap Sass files, or don't want to use a CDN for the stylesheet, it may be helpful to install
+                - link "vanilla Bootstrap" [ref=e119] [cursor=pointer]:
+                  - /url: https://getbootstrap.com/docs/5.3/getting-started/download/#npm
+                - text: as well.
+              - generic [ref=e121]:
+                - code [ref=e123]:
+                  - generic [ref=e124]: npm install react-bootstrap bootstrap
+                - button "Copy code to clipboard" [ref=e126] [cursor=pointer]
+              - heading [level=2] [ref=e132]:
+                - text: Importing Components
+                - link "Direct link to Importing Components" [ref=e133] [cursor=pointer]:
+                  - /url: "#importing-components"
+                  - text: "#"
+              - paragraph [ref=e134]:
+                - text: "You should import individual components like:"
+                - code [ref=e135]: react-bootstrap/Button
+                - text: rather than the entire library. Doing so pulls in only the specific components that you use, which can significantly reduce the amount of code you end up sending to the client.
+              - generic [ref=e137]:
+                - code [ref=e139]:
+                  - generic [ref=e140]: import Button from 'react-bootstrap/Button';
+                  - generic [ref=e142]: // or less ideally
+                  - generic [ref=e143]: "import { Button } from 'react-bootstrap';"
+                - button "Copy code to clipboard" [ref=e145] [cursor=pointer]
+              - heading [level=3] [ref=e151]:
+                - text: Browser globals
+                - link "Direct link to Browser globals" [ref=e152] [cursor=pointer]:
+                  - /url: "#browser-globals"
+                  - text: "#"
+              - paragraph [ref=e153]:
+                - text: We provide
+                - code [ref=e154]: react-bootstrap.js
+                - text: and
+                - code [ref=e155]: react-bootstrap.min.js
+                - text: bundles with all components exported on the
+                - code [ref=e156]: window.ReactBootstrap
+                - text: object. These bundles are available on
+                - link "jsDelivr" [ref=e157] [cursor=pointer]:
+                  - /url: https://www.jsdelivr.com/package/npm/react-bootstrap
+                - text: ", as well as in the npm package."
+              - generic [ref=e159]:
+                - code [ref=e161]:
+                  - generic [ref=e162]: <script src="https://cdn.jsdelivr.net/npm/react/umd/react.production.min.js" crossorigin></script>
+                  - generic [ref=e164]: <script
+                  - generic [ref=e165]: src="https://cdn.jsdelivr.net/npm/react-dom/umd/react-dom.production.min.js"
+                  - generic [ref=e166]: crossorigin></script>
+                  - generic [ref=e168]: <script
+                  - generic [ref=e169]: src="https://cdn.jsdelivr.net/npm/react-bootstrap@next/dist/react-bootstrap.min.js"
+                  - generic [ref=e170]: crossorigin></script>
+                  - generic [ref=e172]: <script>var Alert = ReactBootstrap.Alert;</script>
+                - generic [ref=e173]:
+                  - button "Toggle word wrap" [ref=e174] [cursor=pointer]
+                  - button "Copy code to clipboard" [ref=e177] [cursor=pointer]
+              - heading [level=2] [ref=e183]:
+                - text: Examples
+                - link "Direct link to Examples" [ref=e184] [cursor=pointer]:
+                  - /url: "#examples"
+                  - text: "#"
+              - paragraph [ref=e185]:
+                - text: React-Bootstrap has started a repo with a few basic CodeSandbox examples.
+                - link "Click here" [ref=e186] [cursor=pointer]:
+                  - /url: https://github.com/react-bootstrap/code-sandbox-examples/blob/master/README.md
+                - text: to check them out.
+              - heading [level=2] [ref=e187]:
+                - text: Stylesheets
+                - link "Direct link to Stylesheets" [ref=e188] [cursor=pointer]:
+                  - /url: "#stylesheets"
+                  - text: "#"
+              - paragraph [ref=e189]:
+                - text: Because React-Bootstrap doesn't depend on a very precise version of Bootstrap, we don't ship with any included CSS. However, some stylesheet
+                - strong [ref=e190]: is required
+                - text: to use these components.
+              - heading [level=3] [ref=e191]:
+                - text: CSS
+                - link "Direct link to CSS" [ref=e192] [cursor=pointer]:
+                  - /url: "#css"
+                  - text: "#"
+              - generic [ref=e194]:
+                - code [ref=e196]:
+                  - generic [ref=e197]: "{"
+                  - generic [ref=e198]: /* The following line can be included in your src/index.js or App.js file */
+                  - generic [ref=e199]: "}"
+                  - generic [ref=e200]: import 'bootstrap/dist/css/bootstrap.min.css';
+                - button "Copy code to clipboard" [ref=e202] [cursor=pointer]
+              - paragraph [ref=e208]:
+                - text: How and which Bootstrap styles you include is up to you, but the simplest way is to include the latest styles from the CDN. A little more information about the benefits of using a CDN can be found
+                - link "here" [ref=e209] [cursor=pointer]:
+                  - /url: https://www.w3schools.com/bootstrap/bootstrap_get_started.asp
+                - text: .
+              - generic [ref=e211]:
+                - code [ref=e213]:
+                  - generic [ref=e214]: <link
+                  - generic [ref=e215]: rel="stylesheet"
+                  - generic [ref=e216]: href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css"
+                  - generic [ref=e217]: integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB"
+                  - generic [ref=e218]: crossorigin="anonymous"
+                  - generic [ref=e219]: />
+                - button "Copy code to clipboard" [ref=e221] [cursor=pointer]
+              - heading [level=3] [ref=e227]:
+                - text: Sass
+                - link "Direct link to Sass" [ref=e228] [cursor=pointer]:
+                  - /url: "#sass"
+                  - text: "#"
+              - paragraph [ref=e229]:
+                - text: In case you are using
+                - strong [ref=e230]: Sass
+                - text: the simplest way is to include the Bootstrap’s source Sass files in your main Sass file and then require it on your
+                - code [ref=e231]: src/index.js
+                - text: or
+                - code [ref=e232]: App.js
+                - text: file. This applies to a typical
+                - code [ref=e233]: create-react-app
+                - text: application in other use cases you might have to setup the bundler of your choice to compile Sass/SCSS stylesheets to CSS.
+              - generic [ref=e235]:
+                - code [ref=e237]:
+                  - generic [ref=e238]: /* The following line can be included in a src/App.scss */
+                  - generic [ref=e239]: "@import '~bootstrap/scss/bootstrap';"
+                - button "Copy code to clipboard" [ref=e241] [cursor=pointer]
+              - generic [ref=e248]:
+                - code [ref=e250]:
+                  - generic [ref=e251]: /* The following line can be included in your src/index.js or App.js file */
+                  - generic [ref=e252]: import './App.scss';
+                - button "Copy code to clipboard" [ref=e254] [cursor=pointer]
+              - heading [level=4] [ref=e260]:
+                - text: Customize Bootstrap
+                - link "Direct link to Customize Bootstrap" [ref=e261] [cursor=pointer]:
+                  - /url: "#customize-bootstrap"
+                  - text: "#"
+              - paragraph [ref=e262]: "If you wish to customize the Bootstrap theme or any Bootstrap variables you can create a custom Sass file:"
+              - generic [ref=e264]:
+                - code [ref=e266]:
+                  - generic [ref=e267]: /* The following block can be included in a custom.scss */
+                  - generic [ref=e269]: /* make the customizations */
+                  - generic [ref=e270]: "$theme-colors: ("
+                  - generic [ref=e271]: "'info': tomato,"
+                  - generic [ref=e272]: "'danger': teal"
+                  - generic [ref=e273]: );
+                  - generic [ref=e275]: /* import bootstrap to set changes */
+                  - generic [ref=e276]: "@import '~bootstrap/scss/bootstrap';"
+                - button "Copy code to clipboard" [ref=e278] [cursor=pointer]
+              - paragraph [ref=e284]: ... And import it on the main Sass file.
+              - generic [ref=e286]:
+                - code [ref=e288]:
+                  - generic [ref=e289]: /* The following line can be included in a src/App.scss */
+                  - generic [ref=e290]: "@import 'custom';"
+                - button "Copy code to clipboard" [ref=e292] [cursor=pointer]
+              - heading [level=3] [ref=e298]:
+                - text: Advanced usage
+                - link "Direct link to Advanced usage" [ref=e299] [cursor=pointer]:
+                  - /url: "#advanced-usage"
+                  - text: "#"
+              - paragraph [ref=e300]:
+                - text: See
+                - link "the Bootstrap docs" [ref=e301] [cursor=pointer]:
+                  - /url: https://getbootstrap.com/docs/5.3/customize/overview
+                - text: for more advanced use cases and details about customizing stylesheets.
+              - heading [level=2] [ref=e302]:
+                - code [ref=e303]: as
+                - text: Prop API
+                - link "Direct link to as-prop-api" [ref=e304] [cursor=pointer]:
+                  - /url: "#as-prop-api"
+                  - text: "#"
+              - paragraph [ref=e305]: With certain React-Bootstrap components, you may want to modify the component or HTML tag that is rendered.
+              - paragraph [ref=e306]:
+                - text: If you want to keep all the styling of a particular React-Bootstrap component but switch the component that is finally rendered (whether it's a different React-Bootstrap component, a different custom component, or a different HTML tag) you can use the
+                - code [ref=e307]: as
+                - text: prop to do so.
+              - paragraph [ref=e308]:
+                - text: The example below passes an anchor to the
+                - code [ref=e309]: as
+                - text: prop in a
+                - code [ref=e310]: Button
+                - text: component. This ultimately causes a
+                - code [ref=e311]: a
+                - text: tag to be rendered but with the same styles as a
+                - code [ref=e312]: Button
+                - text: component.
+              - generic [ref=e313]:
+                - generic [ref=e314]: Result
+                - generic [ref=e318]:
+                  - button "Button as link" [ref=e319] [cursor=pointer]
+                  - button "Button as link" [ref=e320] [cursor=pointer]
+                - generic [ref=e321]: Live Editor
+                - generic [ref=e322]:
+                  - generic [ref=e323]:
+                    - textbox [ref=e324]: "<Stack direction=\"horizontal\" gap={2}> <Button as=\"a\" variant=\"primary\"> Button as link </Button> <Button as=\"a\" variant=\"success\"> Button as link </Button> </Stack>;"
+                    - generic [aria-hidden]:
+                      - generic: "<Stack direction=\"horizontal\" gap={2}>"
+                      - generic: <Button as="a" variant="primary">
+                      - generic: Button as link
+                      - generic: </Button>
+                      - generic: <Button as="a" variant="success">
+                      - generic: Button as link
+                      - generic: </Button>
+                      - generic: </Stack>;
+                  - button "Copy code to clipboard" [ref=e327] [cursor=pointer]
+              - paragraph [ref=e333]:
+                - text: Below is an illustration of passing a React Bootstrap component. It contains a
+                - code [ref=e334]: Badge
+                - text: component and a
+                - code [ref=e335]: Button
+                - text: component that have been supplied to the
+                - code [ref=e336]: as
+                - text: prop. This finally results in the rendering of a
+                - code [ref=e337]: Button
+                - text: component with the same styles as a
+                - code [ref=e338]: Badge
+                - text: component.
+              - generic [ref=e339]:
+                - generic [ref=e340]: Result
+                - heading [level=1] [ref=e345]:
+                  - text: Example heading
+                  - button "New" [ref=e346] [cursor=pointer]
+                - generic [ref=e347]: Live Editor
+                - generic [ref=e348]:
+                  - generic [ref=e349]:
+                    - textbox [ref=e350]: "import Badge from 'react-bootstrap/Badge'; import Button from 'react-bootstrap/Button'; function Example() { return ( <div> <h1> Example heading <Badge bg=\"secondary\" as={Button}> New </Badge> </h1> </div> ); } export default Example;"
+                    - generic [aria-hidden]:
+                      - generic: import Badge from 'react-bootstrap/Badge';
+                      - generic: import Button from 'react-bootstrap/Button';
+                      - generic: "function Example() {"
+                      - generic: return (
+                      - generic: <div>
+                      - generic: <h1>
+                      - generic: Example heading
+                      - generic: "<Badge bg=\"secondary\" as={Button}>"
+                      - generic: New
+                      - generic: </Badge>
+                      - generic: </h1>
+                      - generic: </div>
+                      - generic: );
+                      - generic: "}"
+                      - generic: export default Example;
+                  - button "Copy code to clipboard" [ref=e353] [cursor=pointer]
+              - heading [level=2] [ref=e359]:
+                - text: Themes
+                - link "Direct link to Themes" [ref=e360] [cursor=pointer]:
+                  - /url: "#themes"
+                  - text: "#"
+              - paragraph [ref=e361]: React-Bootstrap is compatible with existing Bootstrap themes. Just follow the installation instructions for your theme of choice.
+              - alert [ref=e362]:
+                - generic [ref=e363]: Watch out!
+                - paragraph [ref=e368]: Because React-Bootstrap completely reimplements Bootstrap's JavaScript, it's not automatically compatible with themes that extend the default JavaScript behaviors.
+              - alert [ref=e369]:
+                - generic [ref=e370]: Create React App
+                - paragraph [ref=e375]:
+                  - text: If you would like to add a custom theme on your app using Create React App, they have additional documentation for Create React App and Bootstrap
+                  - link "here" [ref=e376] [cursor=pointer]:
+                    - /url: https://create-react-app.dev/docs/adding-bootstrap/#using-a-custom-theme
+              - heading [level=2] [ref=e377]:
+                - text: Browser support
+                - link "Direct link to Browser support" [ref=e378] [cursor=pointer]:
+                  - /url: "#browser-support"
+                  - text: "#"
+              - paragraph [ref=e379]:
+                - text: We aim to support all browsers supported by both
+                - link "React" [ref=e380] [cursor=pointer]:
+                  - /url: http://facebook.github.io/react/docs/working-with-the-browser.html#browser-support-and-polyfills
+                - text: and
+                - link "Bootstrap" [ref=e381] [cursor=pointer]:
+                  - /url: https://getbootstrap.com/docs/5.3/getting-started/browsers-devices/#supported-browsers
+                - text: .
+          - navigation "Docs pages" [ref=e382]:
+            - link "Next Why React-Bootstrap? »" [ref=e383] [cursor=pointer]:
+              - /url: /docs/getting-started/why-react-bootstrap
+              - generic [ref=e384]: Next
+              - generic [ref=e385]: Why React-Bootstrap? »
+        - list [ref=e388]:
+          - listitem [ref=e389]:
+            - link "Installation" [ref=e390] [cursor=pointer]:
+              - /url: "#installation"
+          - listitem [ref=e391]:
+            - link "Importing Components" [ref=e392] [cursor=pointer]:
+              - /url: "#importing-components"
+            - list [ref=e393]:
+              - listitem [ref=e394]:
+                - link "Browser globals" [ref=e395] [cursor=pointer]:
+                  - /url: "#browser-globals"
+          - listitem [ref=e396]:
+            - link "Examples" [ref=e397] [cursor=pointer]:
+              - /url: "#examples"
+          - listitem [ref=e398]:
+            - link "Stylesheets" [ref=e399] [cursor=pointer]:
+              - /url: "#stylesheets"
+            - list [ref=e400]:
+              - listitem [ref=e401]:
+                - link "CSS" [ref=e402] [cursor=pointer]:
+                  - /url: "#css"
+              - listitem [ref=e403]:
+                - link "Sass" [ref=e404] [cursor=pointer]:
+                  - /url: "#sass"
+              - listitem [ref=e405]:
+                - link "Advanced usage" [ref=e406] [cursor=pointer]:
+                  - /url: "#advanced-usage"
+          - listitem [ref=e407]:
+            - link [ref=e408] [cursor=pointer]:
+              - /url: "#as-prop-api"
+              - code [ref=e409]: as
+              - text: Prop API
+          - listitem [ref=e410]:
+            - link "Themes" [ref=e411] [cursor=pointer]:
+              - /url: "#themes"
+          - listitem [ref=e412]:
+            - link "Browser support" [ref=e413] [cursor=pointer]:
+              - /url: "#browser-support"
+  - contentinfo [ref=e414]:
+    - generic [ref=e415]:
+      - generic [ref=e416]:
+        - generic [ref=e417]:
+          - generic [ref=e418]: Docs
+          - list [ref=e419]:
+            - listitem [ref=e420]:
+              - link "Getting Started" [ref=e421] [cursor=pointer]:
+                - /url: /docs/getting-started/introduction
+            - listitem [ref=e422]:
+              - link "Layout" [ref=e423] [cursor=pointer]:
+                - /url: /docs/layout/breakpoints
+            - listitem [ref=e424]:
+              - link "Forms" [ref=e425] [cursor=pointer]:
+                - /url: /docs/forms/overview
+            - listitem [ref=e426]:
+              - link "Components" [ref=e427] [cursor=pointer]:
+                - /url: /docs/components/accordion
+            - listitem [ref=e428]:
+              - link "Utilities" [ref=e429] [cursor=pointer]:
+                - /url: /docs/utilities/transitions
+        - generic [ref=e430]:
+          - generic [ref=e431]: Community
+          - list [ref=e432]:
+            - listitem [ref=e433]:
+              - link [ref=e434] [cursor=pointer]:
+                - /url: https://stackoverflow.com/questions/tagged/react-bootstrap
+                - text: Stack Overflow
+                - img "(opens in new tab)" [ref=e435]
+            - listitem [ref=e437]:
+              - link [ref=e438] [cursor=pointer]:
+                - /url: https://discord.gg/AKfs9vpvRW
+                - text: Discord
+                - img "(opens in new tab)" [ref=e439]
+        - generic [ref=e441]:
+          - generic [ref=e442]: More
+          - list [ref=e443]:
+            - listitem [ref=e444]:
+              - link [ref=e445] [cursor=pointer]:
+                - /url: https://github.com/react-bootstrap/react-bootstrap
+                - text: GitHub
+                - img "(opens in new tab)" [ref=e446]
+      - generic [ref=e448]: Copyright © 2026 React Bootstrap. Built with Docusaurus.

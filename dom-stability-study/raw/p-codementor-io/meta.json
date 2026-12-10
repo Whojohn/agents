@@ -1,0 +1,65 @@
+{
+ "slug": "p-codementor-io",
+ "url": "https://www.codementor.io/",
+ "measure_url": "",
+ "started": "2026-12-10T08:20:52.089Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://www.codementor.io/",
+   "log": [
+    "goto 200 1734ms",
+    "load: networkidle 2344ms",
+    "load: quiet 0ms"
+   ],
+   "n": 760,
+   "roots": 1,
+   "inter": 217,
+   "ms": 257
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://www.codementor.io/",
+   "log": [
+    "goto 200 1144ms",
+    "load: networkidle 2120ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 1077ms",
+    "run3-forward: quiet 0ms",
+    "run3-back: networkidle 918ms",
+    "run3-back: quiet 0ms"
+   ],
+   "n": 760,
+   "roots": 1,
+   "inter": 217,
+   "ms": 257
+  },
+  "run3": {
+   "status": "captured",
+   "spa": false,
+   "choice": {
+    "kind": "a",
+    "href": "https://www.codementor.io/tutors",
+    "text": "Mentorship"
+   },
+   "backMethod": "click-nav-link",
+   "endUrl": "https://www.codementor.io/",
+   "startUrl": "https://www.codementor.io/",
+   "cap": {
+    "n": 760,
+    "roots": 1,
+    "inter": 217,
+    "ms": 221
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:21:14.216Z",
+ "result": "ok"
+}

@@ -1,0 +1,418 @@
+- region "Skip to main content":
+  - link "Skip to main content":
+    - /url: "#__docusaurus_skipToContent_fallback"
+- banner:
+  - text: If you like Apache Superset, give it a ⭐️ on
+  - link "GitHub":
+    - /url: https://github.com/apache/superset
+  - text: "!"
+  - button "Close":
+    - img
+- navigation "Main":
+  - link "Superset Logo":
+    - /url: /
+    - img "Superset Logo"
+  - button "Users"
+  - button "Admins"
+  - button "Developers"
+  - button "Community"
+  - link "Get Started":
+    - /url: /user-docs/
+  - 'button "Choose documentation: Users, Admins, or Developers"':
+    - img "down"
+  - button "Switch between dark and light mode (currently system mode)"
+  - button "Search (Control+k)"
+- main:
+  - img "Superset mark"
+  - text: Apache Superset™ is an open-source modern data exploration and visualization platform.
+  - img "line"
+  - img "line"
+  - link "Get Started":
+    - /url: /user-docs/
+  - 'button "Choose documentation: Users, Admins, or Developers"':
+    - img "down"
+  - img "hero-screenshot"
+  - heading "Find your documentation" [level=2]
+  - img "line"
+  - text: Whether you're exploring data, managing a deployment, building an integration, or joining the community — here's where to get started.
+  - link "User Guide For analysts and business users. Learn to explore data, build charts, create dashboards, and connect to databases. Browse User Docs →":
+    - /url: /user-docs/
+    - heading "User Guide" [level=3]
+    - paragraph: For analysts and business users. Learn to explore data, build charts, create dashboards, and connect to databases.
+    - text: Browse User Docs →
+  - link "Administrator Guide For teams installing and operating Superset. Covers installation, configuration, security, and database drivers. Browse Admin Docs →":
+    - /url: /admin-docs/
+    - heading "Administrator Guide" [level=3]
+    - paragraph: For teams installing and operating Superset. Covers installation, configuration, security, and database drivers.
+    - text: Browse Admin Docs →
+  - link "Developer Guide For contributors and engineers building on Superset. Covers the REST API, extensions, and contributing workflows. Browse Developer Docs →":
+    - /url: /developer-docs/
+    - heading "Developer Guide" [level=3]
+    - paragraph: For contributors and engineers building on Superset. Covers the REST API, extensions, and contributing workflows.
+    - text: Browse Developer Docs →
+  - link "Community Join the Superset community. Find resources on Slack, GitHub, the mailing list, and upcoming meetups. Join the Community →":
+    - /url: /community
+    - heading "Community" [level=3]
+    - paragraph: Join the Superset community. Find resources on Slack, GitHub, the mailing list, and upcoming meetups.
+    - text: Join the Community →
+  - img "Blur"
+  - heading "Overview" [level=2]
+  - img "line"
+  - text: Superset is fast, lightweight, intuitive, and loaded with options that make it easy for users of all skill sets to explore and visualize their data, from simple line charts to highly detailed geospatial charts.
+  - list:
+    - listitem:
+      - img
+      - heading "Powerful yet easy to use" [level=4]
+      - paragraph: Superset makes it easy to explore your data, using either our simple no-code viz builder or state-of-the-art SQL IDE.
+    - listitem:
+      - img
+      - heading "Integrates with modern databases" [level=4]
+      - paragraph: Superset can connect to any SQL-based databases including modern cloud-native databases and engines at petabyte scale.
+    - listitem:
+      - img
+      - heading "Modern architecture" [level=4]
+      - paragraph: Superset is lightweight and highly scalable, leveraging the power of your existing data infrastructure without requiring yet another ingestion layer.
+    - listitem:
+      - img
+      - heading "Rich visualizations and dashboards" [level=4]
+      - paragraph: Superset ships with 40+ pre-installed visualization types. Our plug-in architecture makes it easy to build custom visualizations.
+  - img "Blur"
+  - heading "Self-serve analytics for anyone" [level=2]
+  - img "line"
+  - list:
+    - button "Dashboards"
+    - button "Chart Builder"
+    - button "SQL Lab"
+    - button "Datasets"
+  - paragraph: Explore data and find insights from interactive dashboards.
+  - list:
+    - listitem:
+      - button "1"
+    - listitem:
+      - button "2"
+    - listitem:
+      - button "3"
+    - listitem:
+      - button "4"
+  - heading "Key features" [level=3]
+  - img "check-icon"
+  - strong: 40+ pre-installed visualizations
+  - img "check-icon"
+  - text: Support for
+  - strong: drag-and-drop
+  - text: and
+  - strong: SQL queries
+  - img "check-icon"
+  - strong: Data caching
+  - text: for the faster load time of charts and dashboards
+  - img "check-icon"
+  - strong: Jinja templating and dashboard filters
+  - text: for creating interactive dashboards
+  - img "check-icon"
+  - strong: CSS templates
+  - text: to customize charts and dashboards to your brand’s look and feel
+  - img "check-icon"
+  - strong: Semantic layer
+  - text: for SQL data transformations
+  - img "check-icon"
+  - strong: Cross-filters, drill-to-detail, and drill-by
+  - text: features for deeper data analysis
+  - img "check-icon"
+  - strong: Virtual datasets
+  - text: for ad-hoc data exploration
+  - img "check-icon"
+  - text: Access to new functionalities through
+  - strong: feature flags
+  - img "Blur"
+  - heading "Supported Databases" [level=2]:
+    - link "Supported Databases":
+      - /url: /docs/databases
+  - img "line"
+  - link "Amazon Athena documentation":
+    - /url: /docs/databases/supported/amazon-athena
+    - img "Amazon Athena"
+  - link "Amazon DynamoDB documentation":
+    - /url: /docs/databases/supported/amazon-dynamodb
+    - img "Amazon DynamoDB"
+  - link "Amazon Redshift documentation":
+    - /url: /docs/databases/supported/amazon-redshift
+    - img "Amazon Redshift"
+  - link "Apache DataFusion documentation":
+    - /url: /docs/databases/supported/apache-datafusion
+    - img "Apache DataFusion"
+  - link "Apache Doris documentation":
+    - /url: /docs/databases/supported/apache-doris
+    - img "Apache Doris"
+  - link "Apache Drill documentation":
+    - /url: /docs/databases/supported/apache-drill
+    - img "Apache Drill"
+  - link "Apache Druid documentation":
+    - /url: /docs/databases/supported/apache-druid
+    - img "Apache Druid"
+  - link "Apache Hive documentation":
+    - /url: /docs/databases/supported/apache-hive
+    - img "Apache Hive"
+  - link "Apache Impala documentation":
+    - /url: /docs/databases/supported/apache-impala
+    - img "Apache Impala"
+  - link "Apache IoTDB documentation":
+    - /url: /docs/databases/supported/apache-iotdb
+    - img "Apache IoTDB"
+  - link "Apache Kylin documentation":
+    - /url: /docs/databases/supported/apache-kylin
+    - img "Apache Kylin"
+  - link "Apache Phoenix documentation":
+    - /url: /docs/databases/supported/apache-phoenix
+    - img "Apache Phoenix"
+  - link "Apache Pinot documentation":
+    - /url: /docs/databases/supported/apache-pinot
+    - img "Apache Pinot"
+  - link "Apache Solr documentation":
+    - /url: /docs/databases/supported/apache-solr
+    - img "Apache Solr"
+  - link "Apache Spark SQL documentation":
+    - /url: /docs/databases/supported/apache-spark-sql
+    - img "Apache Spark SQL"
+  - link "Aurora MySQL documentation":
+    - /url: /docs/databases/supported/aurora-mysql
+    - img "Aurora MySQL"
+  - link "Azure Data Explorer documentation":
+    - /url: /docs/databases/supported/azure-data-explorer
+    - img "Azure Data Explorer"
+  - link "Azure Synapse documentation":
+    - /url: /docs/databases/supported/azure-synapse
+    - img "Azure Synapse"
+  - link "ClickHouse documentation":
+    - /url: /docs/databases/supported/clickhouse
+    - img "ClickHouse"
+  - link "Cloudflare D1 documentation":
+    - /url: /docs/databases/supported/cloudflare-d1
+    - img "Cloudflare D1"
+  - link "CockroachDB documentation":
+    - /url: /docs/databases/supported/cockroachdb
+    - img "CockroachDB"
+  - link "Couchbase documentation":
+    - /url: /docs/databases/supported/couchbase
+    - img "Couchbase"
+  - link "CrateDB documentation":
+    - /url: /docs/databases/supported/cratedb
+    - img "CrateDB"
+  - link "Databend documentation":
+    - /url: /docs/databases/supported/databend
+    - img "Databend"
+  - link "Databricks documentation":
+    - /url: /docs/databases/supported/databricks
+    - img "Databricks"
+  - link "Denodo documentation":
+    - /url: /docs/databases/supported/denodo
+    - img "Denodo"
+  - link "Dremio documentation":
+    - /url: /docs/databases/supported/dremio
+    - img "Dremio"
+  - link "DuckDB documentation":
+    - /url: /docs/databases/supported/duckdb
+    - img "DuckDB"
+  - link "Elasticsearch documentation":
+    - /url: /docs/databases/supported/elasticsearch
+    - img "Elasticsearch"
+  - link "Exasol documentation":
+    - /url: /docs/databases/supported/exasol
+    - img "Exasol"
+  - link "Firebird documentation":
+    - /url: /docs/databases/supported/firebird
+    - img "Firebird"
+  - link "Firebolt documentation":
+    - /url: /docs/databases/supported/firebolt
+    - img "Firebolt"
+  - link "Google BigQuery documentation":
+    - /url: /docs/databases/supported/google-bigquery
+    - img "Google BigQuery"
+  - link "Google Datastore documentation":
+    - /url: /docs/databases/supported/google-datastore
+    - img "Google Datastore"
+  - link "Google Sheets documentation":
+    - /url: /docs/databases/supported/google-sheets
+    - img "Google Sheets"
+  - link "Greenplum documentation":
+    - /url: /docs/databases/supported/greenplum
+    - img "Greenplum"
+  - link "Hologres documentation":
+    - /url: /docs/databases/supported/hologres
+    - img "Hologres"
+  - link "IBM Db2 documentation":
+    - /url: /docs/databases/supported/ibm-db2
+    - img "IBM Db2"
+  - link "IBM Netezza Performance Server documentation":
+    - /url: /docs/databases/supported/ibm-netezza-performance-server
+    - img "IBM Netezza Performance Server"
+  - link "MariaDB documentation":
+    - /url: /docs/databases/supported/mariadb
+    - img "MariaDB"
+  - link "Microsoft SQL Server documentation":
+    - /url: /docs/databases/supported/microsoft-sql-server
+    - img "Microsoft SQL Server"
+  - link "MonetDB documentation":
+    - /url: /docs/databases/supported/monetdb
+    - img "MonetDB"
+  - link "MongoDB documentation":
+    - /url: /docs/databases/supported/mongodb
+    - img "MongoDB"
+  - link "MotherDuck documentation":
+    - /url: /docs/databases/supported/motherduck
+    - img "MotherDuck"
+  - link "MySQL documentation":
+    - /url: /docs/databases/supported/mysql
+    - img "MySQL"
+  - link "OceanBase documentation":
+    - /url: /docs/databases/supported/oceanbase
+    - img "OceanBase"
+  - link "OpenObserve documentation":
+    - /url: /docs/databases/supported/openobserve
+    - img "OpenObserve"
+  - link "Opteryx documentation":
+    - /url: /docs/databases/supported/opteryx
+    - img "Opteryx"
+  - link "Oracle documentation":
+    - /url: /docs/databases/supported/oracle
+    - img "Oracle"
+  - link "PostgreSQL documentation":
+    - /url: /docs/databases/supported/postgresql
+    - img "PostgreSQL"
+  - link "Presto documentation":
+    - /url: /docs/databases/supported/presto
+    - img "Presto"
+  - link "RisingWave documentation":
+    - /url: /docs/databases/supported/risingwave
+    - img "RisingWave"
+  - link "SAP HANA documentation":
+    - /url: /docs/databases/supported/sap-hana
+    - img "SAP HANA"
+  - link "SAP Sybase documentation":
+    - /url: /docs/databases/supported/sap-sybase
+    - img "SAP Sybase"
+  - link "Shillelagh documentation":
+    - /url: /docs/databases/supported/shillelagh
+    - img "Shillelagh"
+  - link "SingleStore documentation":
+    - /url: /docs/databases/supported/singlestore
+    - img "SingleStore"
+  - link "Snowflake documentation":
+    - /url: /docs/databases/supported/snowflake
+    - img "Snowflake"
+  - link "SQLite documentation":
+    - /url: /docs/databases/supported/sqlite
+    - img "SQLite"
+  - link "StarRocks documentation":
+    - /url: /docs/databases/supported/starrocks
+    - img "StarRocks"
+  - link "Superset meta database documentation":
+    - /url: /docs/databases/supported/superset-meta-database
+    - img "Superset meta database"
+  - link "TDengine documentation":
+    - /url: /docs/databases/supported/tdengine
+    - img "TDengine"
+  - link "Teradata documentation":
+    - /url: /docs/databases/supported/teradata
+    - img "Teradata"
+  - link "TimescaleDB documentation":
+    - /url: /docs/databases/supported/timescaledb
+    - img "TimescaleDB"
+  - link "Trino documentation":
+    - /url: /docs/databases/supported/trino
+    - img "Trino"
+  - link "Vertica documentation":
+    - /url: /docs/databases/supported/vertica
+    - img "Vertica"
+  - link "YDB documentation":
+    - /url: /docs/databases/supported/ydb
+    - img "YDB"
+  - link "YugabyteDB documentation":
+    - /url: /docs/databases/supported/yugabytedb
+    - img "YugabyteDB"
+  - text: ...and many other
+  - link "compatible databases":
+    - /url: /docs/databases#installing-database-drivers
+  - img "Blur"
+  - heading "Trusted by teams everywhere" [level=2]
+  - img "line"
+  - text: Join thousands of companies using Superset to explore and visualize their data
+  - link "Visit Région Bretagne (France)":
+    - /url: https://geobretagne.fr/
+    - img "Région Bretagne (France)"
+  - link "Visit VLMedia":
+    - /url: https://www.vlmedia.com.tr
+    - img "VLMedia"
+  - link "Visit CamptoCamp":
+    - /url: https://camptocamp.com/
+    - img "CamptoCamp"
+  - link "Visit UserGuiding":
+    - /url: https://userguiding.com/
+    - img "UserGuiding"
+  - link "Visit Métropole Européenne de Lille (France)":
+    - /url: https://data.lillemetropole.fr/accueil/
+    - img "Métropole Européenne de Lille (France)"
+  - link "Visit Centre Régional Auvergnat de l'Information Géographique (France)":
+    - /url: https://www.craig.fr/
+    - img "Centre Régional Auvergnat de l'Information Géographique (France)"
+  - link "See all companies":
+    - /url: /inTheWild
+  - text: ·
+  - link "Add yours to the list!":
+    - /url: https://github.com/apache/superset/edit/master/RESOURCES/INTHEWILD.yaml
+  - img "Blur"
+- contentinfo:
+  - link "Slack":
+    - /url: https://bit.ly/join-superset-slack
+    - img "Slack"
+  - link "X":
+    - /url: https://x.com/apachesuperset
+    - img "X"
+  - link "LinkedIn":
+    - /url: https://www.linkedin.com/company/apache-superset
+    - img "LinkedIn"
+  - link "Bluesky":
+    - /url: https://bsky.app/profile/apachesuperset.bsky.social
+    - img "Bluesky"
+  - link "Reddit":
+    - /url: https://reddit.com/r/apache-superset
+    - img "Reddit"
+  - text: CI powered by
+  - link "Netlify":
+    - /url: https://www.netlify.com/
+    - img "Netlify"
+  - paragraph:
+    - text: Copyright © 2026, The
+    - link "Apache Software Foundation":
+      - /url: https://www.apache.org/
+    - text: ", Licensed under the Apache"
+    - link "License":
+      - /url: https://apache.org/licenses/LICENSE-2.0
+    - text: .
+  - paragraph:
+    - text: Apache Superset, Apache, Superset, the Superset logo, and the Apache feather logo are either registered trademarks or trademarks of The Apache Software Foundation. All other products or name brands are trademarks of their respective holders, including The Apache Software Foundation.
+    - link "Apache Software Foundation":
+      - /url: https://www.apache.org/
+    - text: resources
+  - img "Divider"
+  - paragraph:
+    - link "Security":
+      - /url: /admin-docs/security/
+    - text: "|"
+    - link "Donate":
+      - /url: https://www.apache.org/foundation/sponsorship.html
+    - text: "|"
+    - link "Thanks":
+      - /url: https://www.apache.org/foundation/thanks.html
+    - text: "|"
+    - link "Events":
+      - /url: https://apache.org/events/current-event
+    - text: "|"
+    - link "License":
+      - /url: https://apache.org/licenses/
+    - text: "|"
+    - link "Privacy":
+      - /url: https://privacy.apache.org/policies/privacy-policy-public.html
+  - img
+- button "Project Logo Ask AI":
+  - img "Project Logo"
+  - paragraph: Ask AI

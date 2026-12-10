@@ -1,0 +1,4749 @@
+- text: jQuery 4.0 has been released! jQuery 3.x will now only receive critical updates. Find support for earlier versions at
+- link "herodevs.com":
+  - /url: https://www.herodevs.com/support/jquery-nes?utm_source=jQuery&utm_medium=link&utm_campaign=eol_support_jQuery
+- text: or
+- link "tuxcare.com":
+  - /url: https://tuxcare.com/lp/click-jquery-support/
+- text: .
+- banner:
+  - navigation:
+    - list:
+      - listitem:
+        - link "jQuery":
+          - /url: https://jquery.com/
+      - listitem:
+        - link "jQuery UI":
+          - /url: https://jqueryui.com/
+      - listitem:
+        - link "jQuery Mobile":
+          - /url: https://jquerymobile.com/
+      - listitem:
+        - link "Sizzle":
+          - /url: https://sizzlejs.com/
+      - listitem:
+        - link "QUnit":
+          - /url: https://qunitjs.com/
+    - list:
+      - listitem:
+        - link "Plugins":
+          - /url: https://plugins.jquery.com/
+      - listitem:
+        - link "Contribute":
+          - /url: https://contribute.jquery.org/
+      - listitem:
+        - link "Events":
+          - /url: https://events.jquery.org/
+      - listitem:
+        - link "Support":
+          - /url: https://jquery.com/support/
+      - listitem:
+        - link "OpenJS Foundation":
+          - /url: https://openjsf.org/
+- heading "jQuery API Documentation" [level=2]:
+  - link "jQuery API Documentation":
+    - /url: https://jquery.com/
+- navigation:
+  - menu "Navigation":
+    - listitem:
+      - link "Download":
+        - /url: https://jquery.com/download/
+    - listitem:
+      - link "API Documentation":
+        - /url: https://api.jquery.com/
+    - listitem:
+      - link "Blog":
+        - /url: https://blog.jquery.com/
+    - listitem:
+      - link "Plugins":
+        - /url: https://plugins.jquery.com/
+    - listitem:
+      - link "Browser Support":
+        - /url: https://jquery.com/browser-support/
+    - listitem:
+      - link "Version Support":
+        - /url: https://jquery.com/support/
+  - search:
+    - searchbox "Search jQuery API Documentation"
+    - button
+    - text: /
+- heading "jQuery API" [level=1]
+- paragraph:
+  - text: jQuery is a fast, small, and feature-rich JavaScript library. It makes things like HTML document traversal and manipulation, event handling, animation, and Ajax much simpler with an easy-to-use API that works across a multitude of browsers. If you're new to jQuery, we recommend that you check out the
+  - link "jQuery Learning Center":
+    - /url: https://learn.jquery.com/
+  - text: .
+- paragraph:
+  - text: If you're updating to a newer version of jQuery, be sure to read the release notes published on
+  - link "our blog":
+    - /url: https://blog.jquery.com/
+  - text: . If you're coming from a version prior 1.9, you should check out the
+  - link "1.9 Upgrade Guide":
+    - /url: https://jquery.com/upgrade-guide/1.9/
+  - text: as well.
+- paragraph: "Note that this is the API documentation for jQuery core. Other projects have API docs in other locations:"
+- list:
+  - listitem:
+    - link "jQuery UI API docs":
+      - /url: https://api.jqueryui.com/
+  - listitem:
+    - link "jQuery Mobile API docs":
+      - /url: https://api.jquerymobile.com
+  - listitem:
+    - link "QUnit API docs":
+      - /url: https://api.qunitjs.com
+- separator
+- article:
+  - link "Traversing":
+    - /url: https://api.jquery.com/category/traversing/
+  - text: ">"
+  - link "Miscellaneous Traversing":
+    - /url: https://api.jquery.com/category/traversing/miscellaneous-traversal/
+  - heading ".add()" [level=1]:
+    - link ".add()":
+      - /url: https://api.jquery.com/add/
+  - paragraph: Create a new jQuery object with elements added to the set of matched elements.
+- article:
+  - link "Traversing":
+    - /url: https://api.jquery.com/category/traversing/
+  - text: ">"
+  - link "Miscellaneous Traversing":
+    - /url: https://api.jquery.com/category/traversing/miscellaneous-traversal/
+  - heading ".addBack()" [level=1]:
+    - link ".addBack()":
+      - /url: https://api.jquery.com/addBack/
+  - paragraph: Add the previous set of elements on the stack to the current set, optionally filtered by a selector.
+- article:
+  - link "Attributes":
+    - /url: https://api.jquery.com/category/attributes/
+  - text: "|"
+  - link "Manipulation":
+    - /url: https://api.jquery.com/category/manipulation/
+  - text: ">"
+  - link "Class Attribute":
+    - /url: https://api.jquery.com/category/manipulation/class-attribute/
+  - text: "|"
+  - link "CSS":
+    - /url: https://api.jquery.com/category/css/
+  - heading ".addClass()" [level=1]:
+    - link ".addClass()":
+      - /url: https://api.jquery.com/addClass/
+  - paragraph: Adds the specified class(es) to each element in the set of matched elements.
+- article:
+  - link "Manipulation":
+    - /url: https://api.jquery.com/category/manipulation/
+  - text: ">"
+  - link "DOM Insertion, Outside":
+    - /url: https://api.jquery.com/category/manipulation/dom-insertion-outside/
+  - heading ".after()" [level=1]:
+    - link ".after()":
+      - /url: https://api.jquery.com/after/
+  - paragraph: Insert content, specified by the parameter, after each element in the set of matched elements.
+- article:
+  - link "Ajax":
+    - /url: https://api.jquery.com/category/ajax/
+  - text: ">"
+  - link "Global Ajax Event Handlers":
+    - /url: https://api.jquery.com/category/ajax/global-ajax-event-handlers/
+  - heading "ajaxComplete event" [level=1]:
+    - link "ajaxComplete event":
+      - /url: https://api.jquery.com/ajaxComplete/
+  - paragraph: Register a handler to be called when Ajax requests complete. This is an AjaxEvent.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.5":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.5/
+  - text: "|"
+  - link "Ajax":
+    - /url: https://api.jquery.com/category/ajax/
+  - text: ">"
+  - link "Global Ajax Event Handlers":
+    - /url: https://api.jquery.com/category/ajax/global-ajax-event-handlers/
+  - heading ".ajaxComplete()" [level=1]:
+    - link ".ajaxComplete()":
+      - /url: https://api.jquery.com/ajaxComplete-shorthand/
+  - paragraph: Register a handler to be called when Ajax requests complete. This is an AjaxEvent.
+- article:
+  - link "Ajax":
+    - /url: https://api.jquery.com/category/ajax/
+  - text: ">"
+  - link "Global Ajax Event Handlers":
+    - /url: https://api.jquery.com/category/ajax/global-ajax-event-handlers/
+  - heading "ajaxError event" [level=1]:
+    - link "ajaxError event":
+      - /url: https://api.jquery.com/ajaxError/
+  - paragraph: Register a handler to be called when Ajax requests complete with an error. This is an Ajax Event.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.5":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.5/
+  - text: "|"
+  - link "Ajax":
+    - /url: https://api.jquery.com/category/ajax/
+  - text: ">"
+  - link "Global Ajax Event Handlers":
+    - /url: https://api.jquery.com/category/ajax/global-ajax-event-handlers/
+  - heading ".ajaxError()" [level=1]:
+    - link ".ajaxError()":
+      - /url: https://api.jquery.com/ajaxError-shorthand/
+  - paragraph: Register a handler to be called when Ajax requests complete with an error. This is an Ajax Event.
+- article:
+  - link "Ajax":
+    - /url: https://api.jquery.com/category/ajax/
+  - text: ">"
+  - link "Global Ajax Event Handlers":
+    - /url: https://api.jquery.com/category/ajax/global-ajax-event-handlers/
+  - heading "ajaxSend event" [level=1]:
+    - link "ajaxSend event":
+      - /url: https://api.jquery.com/ajaxSend/
+  - paragraph: Attach a function to be executed before an Ajax request is sent. This is an Ajax Event.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.5":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.5/
+  - text: "|"
+  - link "Ajax":
+    - /url: https://api.jquery.com/category/ajax/
+  - text: ">"
+  - link "Global Ajax Event Handlers":
+    - /url: https://api.jquery.com/category/ajax/global-ajax-event-handlers/
+  - heading ".ajaxSend()" [level=1]:
+    - link ".ajaxSend()":
+      - /url: https://api.jquery.com/ajaxSend-shorthand/
+  - paragraph: Attach a function to be executed before an Ajax request is sent. This is an Ajax Event.
+- article:
+  - link "Ajax":
+    - /url: https://api.jquery.com/category/ajax/
+  - text: ">"
+  - link "Global Ajax Event Handlers":
+    - /url: https://api.jquery.com/category/ajax/global-ajax-event-handlers/
+  - heading "ajaxStart event" [level=1]:
+    - link "ajaxStart event":
+      - /url: https://api.jquery.com/ajaxStart/
+  - paragraph: Register a handler to be called when the first Ajax request begins. This is an Ajax Event.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.5":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.5/
+  - text: "|"
+  - link "Ajax":
+    - /url: https://api.jquery.com/category/ajax/
+  - text: ">"
+  - link "Global Ajax Event Handlers":
+    - /url: https://api.jquery.com/category/ajax/global-ajax-event-handlers/
+  - heading ".ajaxStart()" [level=1]:
+    - link ".ajaxStart()":
+      - /url: https://api.jquery.com/ajaxStart-shorthand/
+  - paragraph: Register a handler to be called when the first Ajax request begins. This is an Ajax Event.
+- article:
+  - link "Ajax":
+    - /url: https://api.jquery.com/category/ajax/
+  - text: ">"
+  - link "Global Ajax Event Handlers":
+    - /url: https://api.jquery.com/category/ajax/global-ajax-event-handlers/
+  - heading "ajaxStop event" [level=1]:
+    - link "ajaxStop event":
+      - /url: https://api.jquery.com/ajaxStop/
+  - paragraph: Register a handler to be called when all Ajax requests have completed. This is an Ajax Event.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.5":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.5/
+  - text: "|"
+  - link "Ajax":
+    - /url: https://api.jquery.com/category/ajax/
+  - text: ">"
+  - link "Global Ajax Event Handlers":
+    - /url: https://api.jquery.com/category/ajax/global-ajax-event-handlers/
+  - heading ".ajaxStop()" [level=1]:
+    - link ".ajaxStop()":
+      - /url: https://api.jquery.com/ajaxStop-shorthand/
+  - paragraph: Register a handler to be called when all Ajax requests have completed. This is an Ajax Event.
+- article:
+  - link "Ajax":
+    - /url: https://api.jquery.com/category/ajax/
+  - text: ">"
+  - link "Global Ajax Event Handlers":
+    - /url: https://api.jquery.com/category/ajax/global-ajax-event-handlers/
+  - heading "ajaxSuccess event" [level=1]:
+    - link "ajaxSuccess event":
+      - /url: https://api.jquery.com/ajaxSuccess/
+  - paragraph: Attach a function to be executed whenever an Ajax request completes successfully. This is an Ajax Event.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.5":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.5/
+  - text: "|"
+  - link "Ajax":
+    - /url: https://api.jquery.com/category/ajax/
+  - text: ">"
+  - link "Global Ajax Event Handlers":
+    - /url: https://api.jquery.com/category/ajax/global-ajax-event-handlers/
+  - heading ".ajaxSuccess()" [level=1]:
+    - link ".ajaxSuccess()":
+      - /url: https://api.jquery.com/ajaxSuccess-shorthand/
+  - paragraph: Attach a function to be executed whenever an Ajax request completes successfully. This is an Ajax Event.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Basic":
+    - /url: https://api.jquery.com/category/selectors/basic-css-selectors/
+  - heading "All Selector (“*”)" [level=1]:
+    - link "All Selector (“*”)":
+      - /url: https://api.jquery.com/all-selector/
+  - paragraph: Selects all elements.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 1.8":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-1.8/
+  - text: "|"
+  - link "Traversing":
+    - /url: https://api.jquery.com/category/traversing/
+  - text: ">"
+  - link "Miscellaneous Traversing":
+    - /url: https://api.jquery.com/category/traversing/miscellaneous-traversal/
+  - text: "|"
+  - link "Removed":
+    - /url: https://api.jquery.com/category/removed/
+  - heading ".andSelf()" [level=1]:
+    - link ".andSelf()":
+      - /url: https://api.jquery.com/andSelf/
+  - paragraph: Add the previous set of elements on the stack to the current set.
+- article:
+  - link "Effects":
+    - /url: https://api.jquery.com/category/effects/
+  - text: ">"
+  - link "Custom":
+    - /url: https://api.jquery.com/category/effects/custom-effects/
+  - heading ".animate()" [level=1]:
+    - link ".animate()":
+      - /url: https://api.jquery.com/animate/
+  - paragraph: Perform a custom animation of a set of CSS properties.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Basic Filter":
+    - /url: https://api.jquery.com/category/selectors/basic-filter-selectors/
+  - text: "|"
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "jQuery Extensions":
+    - /url: https://api.jquery.com/category/selectors/jquery-selector-extensions/
+  - heading ":animated Selector" [level=1]:
+    - link ":animated Selector":
+      - /url: https://api.jquery.com/animated-selector/
+  - paragraph: Select all elements that are in the progress of an animation at the time the selector is run.
+- article:
+  - link "Manipulation":
+    - /url: https://api.jquery.com/category/manipulation/
+  - text: ">"
+  - link "DOM Insertion, Inside":
+    - /url: https://api.jquery.com/category/manipulation/dom-insertion-inside/
+  - heading ".append()" [level=1]:
+    - link ".append()":
+      - /url: https://api.jquery.com/append/
+  - paragraph: Insert content, specified by the parameter, to the end of each element in the set of matched elements.
+- article:
+  - link "Manipulation":
+    - /url: https://api.jquery.com/category/manipulation/
+  - text: ">"
+  - link "DOM Insertion, Inside":
+    - /url: https://api.jquery.com/category/manipulation/dom-insertion-inside/
+  - heading ".appendTo()" [level=1]:
+    - link ".appendTo()":
+      - /url: https://api.jquery.com/appendTo/
+  - paragraph: Insert every element in the set of matched elements to the end of the target.
+- article:
+  - link "Attributes":
+    - /url: https://api.jquery.com/category/attributes/
+  - text: "|"
+  - link "Manipulation":
+    - /url: https://api.jquery.com/category/manipulation/
+  - text: ">"
+  - link "General Attributes":
+    - /url: https://api.jquery.com/category/manipulation/general-attributes/
+  - heading ".attr()" [level=1]:
+    - link ".attr()":
+      - /url: https://api.jquery.com/attr/
+  - paragraph: Get the value of an attribute for the first element in the set of matched elements or set one or more attributes for every matched element.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Attribute":
+    - /url: https://api.jquery.com/category/selectors/attribute-selectors/
+  - heading "Attribute Contains Prefix Selector [name|=”value”]" [level=1]:
+    - link "Attribute Contains Prefix Selector [name|=”value”]":
+      - /url: https://api.jquery.com/attribute-contains-prefix-selector/
+  - paragraph: Selects elements that have the specified attribute with a value either equal to a given string or starting with that string followed by a hyphen (-).
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Attribute":
+    - /url: https://api.jquery.com/category/selectors/attribute-selectors/
+  - heading "Attribute Contains Selector [name*=”value”]" [level=1]:
+    - link "Attribute Contains Selector [name*=”value”]":
+      - /url: https://api.jquery.com/attribute-contains-selector/
+  - paragraph: Selects elements that have the specified attribute with a value containing a given substring.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Attribute":
+    - /url: https://api.jquery.com/category/selectors/attribute-selectors/
+  - heading "Attribute Contains Word Selector [name~=”value”]" [level=1]:
+    - link "Attribute Contains Word Selector [name~=”value”]":
+      - /url: https://api.jquery.com/attribute-contains-word-selector/
+  - paragraph: Selects elements that have the specified attribute with a value containing a given word, delimited by spaces.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Attribute":
+    - /url: https://api.jquery.com/category/selectors/attribute-selectors/
+  - heading "Attribute Ends With Selector [name$=”value”]" [level=1]:
+    - link "Attribute Ends With Selector [name$=”value”]":
+      - /url: https://api.jquery.com/attribute-ends-with-selector/
+  - paragraph: Selects elements that have the specified attribute with a value ending exactly with a given string. The comparison is case sensitive.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Attribute":
+    - /url: https://api.jquery.com/category/selectors/attribute-selectors/
+  - heading "Attribute Equals Selector [name=”value”]" [level=1]:
+    - link "Attribute Equals Selector [name=”value”]":
+      - /url: https://api.jquery.com/attribute-equals-selector/
+  - paragraph: Selects elements that have the specified attribute with a value exactly equal to a certain value.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Attribute":
+    - /url: https://api.jquery.com/category/selectors/attribute-selectors/
+  - text: "|"
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "jQuery Extensions":
+    - /url: https://api.jquery.com/category/selectors/jquery-selector-extensions/
+  - heading "Attribute Not Equal Selector [name!=”value”]" [level=1]:
+    - link "Attribute Not Equal Selector [name!=”value”]":
+      - /url: https://api.jquery.com/attribute-not-equal-selector/
+  - paragraph: Select elements that either don’t have the specified attribute, or do have the specified attribute but not with a certain value.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Attribute":
+    - /url: https://api.jquery.com/category/selectors/attribute-selectors/
+  - heading "Attribute Starts With Selector [name^=”value”]" [level=1]:
+    - link "Attribute Starts With Selector [name^=”value”]":
+      - /url: https://api.jquery.com/attribute-starts-with-selector/
+  - paragraph: Selects elements that have the specified attribute with a value beginning exactly with a given string.
+- article:
+  - link "Manipulation":
+    - /url: https://api.jquery.com/category/manipulation/
+  - text: ">"
+  - link "DOM Insertion, Outside":
+    - /url: https://api.jquery.com/category/manipulation/dom-insertion-outside/
+  - heading ".before()" [level=1]:
+    - link ".before()":
+      - /url: https://api.jquery.com/before/
+  - paragraph: Insert content, specified by the parameter, before each element in the set of matched elements.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.0":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.0/
+  - text: "|"
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Event Handler Attachment":
+    - /url: https://api.jquery.com/category/events/event-handler-attachment/
+  - heading ".bind()" [level=1]:
+    - link ".bind()":
+      - /url: https://api.jquery.com/bind/
+  - paragraph: Attach a handler to an event for the elements.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Form Events":
+    - /url: https://api.jquery.com/category/events/form-events/
+  - text: "|"
+  - link "Forms":
+    - /url: https://api.jquery.com/category/forms/
+  - heading "blur event" [level=1]:
+    - link "blur event":
+      - /url: https://api.jquery.com/blur/
+  - paragraph: Bind an event handler to the “blur” event, or trigger that event on an element.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.3":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.3/
+  - text: "|"
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Form Events":
+    - /url: https://api.jquery.com/category/events/form-events/
+  - text: "|"
+  - link "Forms":
+    - /url: https://api.jquery.com/category/forms/
+  - heading ".blur()" [level=1]:
+    - link ".blur()":
+      - /url: https://api.jquery.com/blur-shorthand/
+  - paragraph: Bind an event handler to the “blur” event, or trigger that event on an element.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Form":
+    - /url: https://api.jquery.com/category/selectors/form-selectors/
+  - text: "|"
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "jQuery Extensions":
+    - /url: https://api.jquery.com/category/selectors/jquery-selector-extensions/
+  - heading ":button Selector" [level=1]:
+    - link ":button Selector":
+      - /url: https://api.jquery.com/button-selector/
+  - paragraph: Selects all button elements and elements of type button.
+- article:
+  - link "Callbacks Object":
+    - /url: https://api.jquery.com/category/callbacks-object/
+  - heading "callbacks.add()" [level=1]:
+    - link "callbacks.add()":
+      - /url: https://api.jquery.com/callbacks.add/
+  - paragraph: Add a callback or a collection of callbacks to a callback list.
+- article:
+  - link "Callbacks Object":
+    - /url: https://api.jquery.com/category/callbacks-object/
+  - heading "callbacks.disable()" [level=1]:
+    - link "callbacks.disable()":
+      - /url: https://api.jquery.com/callbacks.disable/
+  - paragraph: Disable a callback list from doing anything more.
+- article:
+  - link "Callbacks Object":
+    - /url: https://api.jquery.com/category/callbacks-object/
+  - heading "callbacks.disabled()" [level=1]:
+    - link "callbacks.disabled()":
+      - /url: https://api.jquery.com/callbacks.disabled/
+  - paragraph: Determine if the callbacks list has been disabled.
+- article:
+  - link "Callbacks Object":
+    - /url: https://api.jquery.com/category/callbacks-object/
+  - heading "callbacks.empty()" [level=1]:
+    - link "callbacks.empty()":
+      - /url: https://api.jquery.com/callbacks.empty/
+  - paragraph: Remove all of the callbacks from a list.
+- article:
+  - link "Callbacks Object":
+    - /url: https://api.jquery.com/category/callbacks-object/
+  - heading "callbacks.fire()" [level=1]:
+    - link "callbacks.fire()":
+      - /url: https://api.jquery.com/callbacks.fire/
+  - paragraph: Call all of the callbacks with the given arguments.
+- article:
+  - link "Callbacks Object":
+    - /url: https://api.jquery.com/category/callbacks-object/
+  - heading "callbacks.fired()" [level=1]:
+    - link "callbacks.fired()":
+      - /url: https://api.jquery.com/callbacks.fired/
+  - paragraph: Determine if the callbacks have already been called at least once.
+- article:
+  - link "Callbacks Object":
+    - /url: https://api.jquery.com/category/callbacks-object/
+  - heading "callbacks.fireWith()" [level=1]:
+    - link "callbacks.fireWith()":
+      - /url: https://api.jquery.com/callbacks.fireWith/
+  - paragraph: Call all callbacks in a list with the given context and arguments.
+- article:
+  - link "Callbacks Object":
+    - /url: https://api.jquery.com/category/callbacks-object/
+  - heading "callbacks.has()" [level=1]:
+    - link "callbacks.has()":
+      - /url: https://api.jquery.com/callbacks.has/
+  - paragraph: Determine whether or not the list has any callbacks attached. If a callback is provided as an argument, determine whether it is in a list.
+- article:
+  - link "Callbacks Object":
+    - /url: https://api.jquery.com/category/callbacks-object/
+  - heading "callbacks.lock()" [level=1]:
+    - link "callbacks.lock()":
+      - /url: https://api.jquery.com/callbacks.lock/
+  - paragraph: Lock a callback list in its current state.
+- article:
+  - link "Callbacks Object":
+    - /url: https://api.jquery.com/category/callbacks-object/
+  - heading "callbacks.locked()" [level=1]:
+    - link "callbacks.locked()":
+      - /url: https://api.jquery.com/callbacks.locked/
+  - paragraph: Determine if the callbacks list has been locked.
+- article:
+  - link "Callbacks Object":
+    - /url: https://api.jquery.com/category/callbacks-object/
+  - heading "callbacks.remove()" [level=1]:
+    - link "callbacks.remove()":
+      - /url: https://api.jquery.com/callbacks.remove/
+  - paragraph: Remove a callback or a collection of callbacks from a callback list.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Form Events":
+    - /url: https://api.jquery.com/category/events/form-events/
+  - text: "|"
+  - link "Forms":
+    - /url: https://api.jquery.com/category/forms/
+  - heading "change event" [level=1]:
+    - link "change event":
+      - /url: https://api.jquery.com/change/
+  - paragraph: Bind an event handler to the “change” event, or trigger that event on an element.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.3":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.3/
+  - text: "|"
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Form Events":
+    - /url: https://api.jquery.com/category/events/form-events/
+  - heading ".change()" [level=1]:
+    - link ".change()":
+      - /url: https://api.jquery.com/change-shorthand/
+  - paragraph: Bind an event handler to the “change” event, or trigger that event on an element.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Form":
+    - /url: https://api.jquery.com/category/selectors/form-selectors/
+  - text: "|"
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "jQuery Extensions":
+    - /url: https://api.jquery.com/category/selectors/jquery-selector-extensions/
+  - heading ":checkbox Selector" [level=1]:
+    - link ":checkbox Selector":
+      - /url: https://api.jquery.com/checkbox-selector/
+  - paragraph: Selects all elements of type checkbox.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Form":
+    - /url: https://api.jquery.com/category/selectors/form-selectors/
+  - heading ":checked Selector" [level=1]:
+    - link ":checked Selector":
+      - /url: https://api.jquery.com/checked-selector/
+  - paragraph: Matches all elements that are checked or selected.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Hierarchy":
+    - /url: https://api.jquery.com/category/selectors/hierarchy-selectors/
+  - heading "Child Selector (“parent > child”)" [level=1]:
+    - link "Child Selector (“parent > child”)":
+      - /url: https://api.jquery.com/child-selector/
+  - paragraph: Selects all direct child elements specified by “child” of elements specified by “parent”.
+- article:
+  - link "Traversing":
+    - /url: https://api.jquery.com/category/traversing/
+  - text: ">"
+  - link "Tree Traversal":
+    - /url: https://api.jquery.com/category/traversing/tree-traversal/
+  - heading ".children()" [level=1]:
+    - link ".children()":
+      - /url: https://api.jquery.com/children/
+  - paragraph: Get the children of each element in the set of matched elements, optionally filtered by a selector.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Basic":
+    - /url: https://api.jquery.com/category/selectors/basic-css-selectors/
+  - heading "Class Selector (“.class”)" [level=1]:
+    - link "Class Selector (“.class”)":
+      - /url: https://api.jquery.com/class-selector/
+  - paragraph: Selects all elements with the given class.
+- article:
+  - link "Effects":
+    - /url: https://api.jquery.com/category/effects/
+  - text: ">"
+  - link "Custom":
+    - /url: https://api.jquery.com/category/effects/custom-effects/
+  - text: "|"
+  - link "Data":
+    - /url: https://api.jquery.com/category/data/
+  - text: "|"
+  - link "Utilities":
+    - /url: https://api.jquery.com/category/utilities/
+  - heading ".clearQueue()" [level=1]:
+    - link ".clearQueue()":
+      - /url: https://api.jquery.com/clearQueue/
+  - paragraph: Remove from the queue all items that have not yet been run.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Mouse Events":
+    - /url: https://api.jquery.com/category/events/mouse-events/
+  - heading "click event" [level=1]:
+    - link "click event":
+      - /url: https://api.jquery.com/click/
+  - paragraph: Bind an event handler to the “click” event, or trigger that event on an element.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.3":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.3/
+  - text: "|"
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Mouse Events":
+    - /url: https://api.jquery.com/category/events/mouse-events/
+  - heading ".click()" [level=1]:
+    - link ".click()":
+      - /url: https://api.jquery.com/click-shorthand/
+  - paragraph: Bind an event handler to the “click” event, or trigger that event on an element.
+- article:
+  - link "Manipulation":
+    - /url: https://api.jquery.com/category/manipulation/
+  - text: ">"
+  - link "Copying":
+    - /url: https://api.jquery.com/category/manipulation/copying/
+  - heading ".clone()" [level=1]:
+    - link ".clone()":
+      - /url: https://api.jquery.com/clone/
+  - paragraph: Create a deep copy of the set of matched elements.
+- article:
+  - link "Traversing":
+    - /url: https://api.jquery.com/category/traversing/
+  - text: ">"
+  - link "Tree Traversal":
+    - /url: https://api.jquery.com/category/traversing/tree-traversal/
+  - heading ".closest()" [level=1]:
+    - link ".closest()":
+      - /url: https://api.jquery.com/closest/
+  - paragraph: For each element in the set, get the first element that matches the selector by testing the element itself and traversing up through its ancestors in the DOM tree.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Content Filter":
+    - /url: https://api.jquery.com/category/selectors/content-filter-selector/
+  - text: "|"
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "jQuery Extensions":
+    - /url: https://api.jquery.com/category/selectors/jquery-selector-extensions/
+  - heading ":contains() Selector" [level=1]:
+    - link ":contains() Selector":
+      - /url: https://api.jquery.com/contains-selector/
+  - paragraph: Select all elements that contain the specified text.
+- article:
+  - link "Traversing":
+    - /url: https://api.jquery.com/category/traversing/
+  - text: ">"
+  - link "Miscellaneous Traversing":
+    - /url: https://api.jquery.com/category/traversing/miscellaneous-traversal/
+  - heading ".contents()" [level=1]:
+    - link ".contents()":
+      - /url: https://api.jquery.com/contents/
+  - paragraph: Get the children of each element in the set of matched elements, including text and comment nodes.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 1.10 & 2.0":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-1.10-and-2.0/
+  - text: "|"
+  - link "Internals":
+    - /url: https://api.jquery.com/category/internals/
+  - text: "|"
+  - link "Properties":
+    - /url: https://api.jquery.com/category/properties/
+  - text: ">"
+  - link "Properties of jQuery Object Instances":
+    - /url: https://api.jquery.com/category/properties/jquery-object-instance-properties/
+  - text: "|"
+  - link "Removed":
+    - /url: https://api.jquery.com/category/removed/
+  - heading ".context" [level=1]:
+    - link ".context":
+      - /url: https://api.jquery.com/context/
+  - paragraph: The DOM node context originally passed to jQuery(); if none was passed then context will likely be the document.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Mouse Events":
+    - /url: https://api.jquery.com/category/events/mouse-events/
+  - heading "contextmenu event" [level=1]:
+    - link "contextmenu event":
+      - /url: https://api.jquery.com/contextmenu/
+  - paragraph: Bind an event handler to the “contextmenu” event, or trigger that event on an element.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.3":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.3/
+  - text: "|"
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Mouse Events":
+    - /url: https://api.jquery.com/category/events/mouse-events/
+  - heading ".contextmenu()" [level=1]:
+    - link ".contextmenu()":
+      - /url: https://api.jquery.com/contextmenu-shorthand/
+  - paragraph: Bind an event handler to the “contextmenu” event, or trigger that event on an element.
+- article:
+  - link "CSS":
+    - /url: https://api.jquery.com/category/css/
+  - text: "|"
+  - link "Manipulation":
+    - /url: https://api.jquery.com/category/manipulation/
+  - text: ">"
+  - link "Style Properties":
+    - /url: https://api.jquery.com/category/manipulation/style-properties/
+  - heading ".css()" [level=1]:
+    - link ".css()":
+      - /url: https://api.jquery.com/css/
+  - paragraph: Get the value of a computed style property for the first element in the set of matched elements or set one or more CSS properties for every matched element.
+- article:
+  - link "Data":
+    - /url: https://api.jquery.com/category/data/
+  - text: "|"
+  - link "Miscellaneous":
+    - /url: https://api.jquery.com/category/miscellaneous/
+  - text: ">"
+  - link "Data Storage":
+    - /url: https://api.jquery.com/category/miscellaneous/data-storage/
+  - heading ".data()" [level=1]:
+    - link ".data()":
+      - /url: https://api.jquery.com/data/
+  - paragraph: Store arbitrary data associated with the matched elements or return the value at the named data store for the first element in the set of matched elements.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Mouse Events":
+    - /url: https://api.jquery.com/category/events/mouse-events/
+  - heading "dblclick event" [level=1]:
+    - link "dblclick event":
+      - /url: https://api.jquery.com/dblclick/
+  - paragraph: Bind an event handler to the “dblclick” event, or trigger that event on an element.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.3":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.3/
+  - text: "|"
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Mouse Events":
+    - /url: https://api.jquery.com/category/events/mouse-events/
+  - heading ".dblclick()" [level=1]:
+    - link ".dblclick()":
+      - /url: https://api.jquery.com/dblclick-shorthand/
+  - paragraph: Bind an event handler to the “dblclick” event, or trigger that event on an element.
+- article:
+  - link "Deferred Object":
+    - /url: https://api.jquery.com/category/deferred-object/
+  - heading "deferred.always()" [level=1]:
+    - link "deferred.always()":
+      - /url: https://api.jquery.com/deferred.always/
+  - paragraph: Add handlers to be called when the Deferred object is either resolved or rejected.
+- article:
+  - link "Deferred Object":
+    - /url: https://api.jquery.com/category/deferred-object/
+  - heading "deferred.catch()" [level=1]:
+    - link "deferred.catch()":
+      - /url: https://api.jquery.com/deferred.catch/
+  - paragraph: Add handlers to be called when the Deferred object is rejected.
+- article:
+  - link "Deferred Object":
+    - /url: https://api.jquery.com/category/deferred-object/
+  - heading "deferred.done()" [level=1]:
+    - link "deferred.done()":
+      - /url: https://api.jquery.com/deferred.done/
+  - paragraph: Add handlers to be called when the Deferred object is resolved.
+- article:
+  - link "Deferred Object":
+    - /url: https://api.jquery.com/category/deferred-object/
+  - heading "deferred.fail()" [level=1]:
+    - link "deferred.fail()":
+      - /url: https://api.jquery.com/deferred.fail/
+  - paragraph: Add handlers to be called when the Deferred object is rejected.
+- article:
+  - link "Deferred Object":
+    - /url: https://api.jquery.com/category/deferred-object/
+  - text: "|"
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 1.7":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-1.7/
+  - text: "|"
+  - link "Removed":
+    - /url: https://api.jquery.com/category/removed/
+  - heading "deferred.isRejected()" [level=1]:
+    - link "deferred.isRejected()":
+      - /url: https://api.jquery.com/deferred.isRejected/
+  - paragraph: Determine whether a Deferred object has been rejected.
+- article:
+  - link "Deferred Object":
+    - /url: https://api.jquery.com/category/deferred-object/
+  - text: "|"
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 1.7":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-1.7/
+  - text: "|"
+  - link "Removed":
+    - /url: https://api.jquery.com/category/removed/
+  - heading "deferred.isResolved()" [level=1]:
+    - link "deferred.isResolved()":
+      - /url: https://api.jquery.com/deferred.isResolved/
+  - paragraph: Determine whether a Deferred object has been resolved.
+- article:
+  - link "Deferred Object":
+    - /url: https://api.jquery.com/category/deferred-object/
+  - heading "deferred.notify()" [level=1]:
+    - link "deferred.notify()":
+      - /url: https://api.jquery.com/deferred.notify/
+  - paragraph: Call the progressCallbacks on a Deferred object with the given args.
+- article:
+  - link "Deferred Object":
+    - /url: https://api.jquery.com/category/deferred-object/
+  - heading "deferred.notifyWith()" [level=1]:
+    - link "deferred.notifyWith()":
+      - /url: https://api.jquery.com/deferred.notifyWith/
+  - paragraph: Call the progressCallbacks on a Deferred object with the given context and args.
+- article:
+  - link "Deferred Object":
+    - /url: https://api.jquery.com/category/deferred-object/
+  - text: "|"
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 1.8":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-1.8/
+  - heading "deferred.pipe()" [level=1]:
+    - link "deferred.pipe()":
+      - /url: https://api.jquery.com/deferred.pipe/
+  - paragraph: Utility method to filter and/or chain Deferreds.
+- article:
+  - link "Deferred Object":
+    - /url: https://api.jquery.com/category/deferred-object/
+  - heading "deferred.progress()" [level=1]:
+    - link "deferred.progress()":
+      - /url: https://api.jquery.com/deferred.progress/
+  - paragraph: Add handlers to be called when the Deferred object generates progress notifications.
+- article:
+  - link "Deferred Object":
+    - /url: https://api.jquery.com/category/deferred-object/
+  - heading "deferred.promise()" [level=1]:
+    - link "deferred.promise()":
+      - /url: https://api.jquery.com/deferred.promise/
+  - paragraph: Return a Deferred’s Promise object.
+- article:
+  - link "Deferred Object":
+    - /url: https://api.jquery.com/category/deferred-object/
+  - heading "deferred.reject()" [level=1]:
+    - link "deferred.reject()":
+      - /url: https://api.jquery.com/deferred.reject/
+  - paragraph: Reject a Deferred object and call any failCallbacks with the given args.
+- article:
+  - link "Deferred Object":
+    - /url: https://api.jquery.com/category/deferred-object/
+  - heading "deferred.rejectWith()" [level=1]:
+    - link "deferred.rejectWith()":
+      - /url: https://api.jquery.com/deferred.rejectWith/
+  - paragraph: Reject a Deferred object and call any failCallbacks with the given context and args.
+- article:
+  - link "Deferred Object":
+    - /url: https://api.jquery.com/category/deferred-object/
+  - heading "deferred.resolve()" [level=1]:
+    - link "deferred.resolve()":
+      - /url: https://api.jquery.com/deferred.resolve/
+  - paragraph: Resolve a Deferred object and call any doneCallbacks with the given args.
+- article:
+  - link "Deferred Object":
+    - /url: https://api.jquery.com/category/deferred-object/
+  - heading "deferred.resolveWith()" [level=1]:
+    - link "deferred.resolveWith()":
+      - /url: https://api.jquery.com/deferred.resolveWith/
+  - paragraph: Resolve a Deferred object and call any doneCallbacks with the given context and args.
+- article:
+  - link "Deferred Object":
+    - /url: https://api.jquery.com/category/deferred-object/
+  - heading "deferred.state()" [level=1]:
+    - link "deferred.state()":
+      - /url: https://api.jquery.com/deferred.state/
+  - paragraph: Determine the current state of a Deferred object.
+- article:
+  - link "Deferred Object":
+    - /url: https://api.jquery.com/category/deferred-object/
+  - heading "deferred.then()" [level=1]:
+    - link "deferred.then()":
+      - /url: https://api.jquery.com/deferred.then/
+  - paragraph: Add handlers to be called when the Deferred object is resolved, rejected, or still in progress.
+- article:
+  - link "Effects":
+    - /url: https://api.jquery.com/category/effects/
+  - text: ">"
+  - link "Custom":
+    - /url: https://api.jquery.com/category/effects/custom-effects/
+  - heading ".delay()" [level=1]:
+    - link ".delay()":
+      - /url: https://api.jquery.com/delay/
+  - paragraph: Set a timer to delay execution of subsequent items in the queue.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.0":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.0/
+  - text: "|"
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Event Handler Attachment":
+    - /url: https://api.jquery.com/category/events/event-handler-attachment/
+  - heading ".delegate()" [level=1]:
+    - link ".delegate()":
+      - /url: https://api.jquery.com/delegate/
+  - paragraph: Attach a handler to one or more events for all elements that match the selector, now or in the future, based on a specific set of root elements.
+- article:
+  - link "Effects":
+    - /url: https://api.jquery.com/category/effects/
+  - text: ">"
+  - link "Custom":
+    - /url: https://api.jquery.com/category/effects/custom-effects/
+  - text: "|"
+  - link "Data":
+    - /url: https://api.jquery.com/category/data/
+  - text: "|"
+  - link "Utilities":
+    - /url: https://api.jquery.com/category/utilities/
+  - heading ".dequeue()" [level=1]:
+    - link ".dequeue()":
+      - /url: https://api.jquery.com/dequeue/
+  - paragraph: Execute the next function on the queue for the matched elements.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Hierarchy":
+    - /url: https://api.jquery.com/category/selectors/hierarchy-selectors/
+  - heading "Descendant Selector (“ancestor descendant”)" [level=1]:
+    - link "Descendant Selector (“ancestor descendant”)":
+      - /url: https://api.jquery.com/descendant-selector/
+  - paragraph: Selects all elements that are descendants of a given ancestor.
+- article:
+  - link "Manipulation":
+    - /url: https://api.jquery.com/category/manipulation/
+  - text: ">"
+  - link "DOM Removal":
+    - /url: https://api.jquery.com/category/manipulation/dom-removal/
+  - heading ".detach()" [level=1]:
+    - link ".detach()":
+      - /url: https://api.jquery.com/detach/
+  - paragraph: Remove the set of matched elements from the DOM.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 1.7":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-1.7/
+  - text: "|"
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Event Handler Attachment":
+    - /url: https://api.jquery.com/category/events/event-handler-attachment/
+  - text: "|"
+  - link "Removed":
+    - /url: https://api.jquery.com/category/removed/
+  - heading ".die()" [level=1]:
+    - link ".die()":
+      - /url: https://api.jquery.com/die/
+  - paragraph: Remove event handlers previously attached using .live() from the elements.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Form":
+    - /url: https://api.jquery.com/category/selectors/form-selectors/
+  - heading ":disabled Selector" [level=1]:
+    - link ":disabled Selector":
+      - /url: https://api.jquery.com/disabled-selector/
+  - paragraph: Selects all elements that are disabled.
+- article:
+  - link "Miscellaneous":
+    - /url: https://api.jquery.com/category/miscellaneous/
+  - text: ">"
+  - link "Collection Manipulation":
+    - /url: https://api.jquery.com/category/miscellaneous/collection-manipulation/
+  - text: "|"
+  - link "Traversing":
+    - /url: https://api.jquery.com/category/traversing/
+  - heading ".each()" [level=1]:
+    - link ".each()":
+      - /url: https://api.jquery.com/each/
+  - paragraph: Iterate over a jQuery object, executing a function for each matched element.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Basic":
+    - /url: https://api.jquery.com/category/selectors/basic-css-selectors/
+  - heading "Element Selector (“element”)" [level=1]:
+    - link "Element Selector (“element”)":
+      - /url: https://api.jquery.com/element-selector/
+  - paragraph: Selects all elements with the given tag name.
+- article:
+  - link "Manipulation":
+    - /url: https://api.jquery.com/category/manipulation/
+  - text: ">"
+  - link "DOM Removal":
+    - /url: https://api.jquery.com/category/manipulation/dom-removal/
+  - heading ".empty()" [level=1]:
+    - link ".empty()":
+      - /url: https://api.jquery.com/empty/
+  - paragraph: Remove all child nodes of the set of matched elements from the DOM.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Content Filter":
+    - /url: https://api.jquery.com/category/selectors/content-filter-selector/
+  - heading ":empty Selector" [level=1]:
+    - link ":empty Selector":
+      - /url: https://api.jquery.com/empty-selector/
+  - paragraph: Select all elements that have no children (including text nodes).
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Form":
+    - /url: https://api.jquery.com/category/selectors/form-selectors/
+  - heading ":enabled Selector" [level=1]:
+    - link ":enabled Selector":
+      - /url: https://api.jquery.com/enabled-selector/
+  - paragraph: Selects all elements that are enabled.
+- article:
+  - link "Traversing":
+    - /url: https://api.jquery.com/category/traversing/
+  - text: ">"
+  - link "Miscellaneous Traversing":
+    - /url: https://api.jquery.com/category/traversing/miscellaneous-traversal/
+  - heading ".end()" [level=1]:
+    - link ".end()":
+      - /url: https://api.jquery.com/end/
+  - paragraph: End the most recent filtering operation in the current chain and return the set of matched elements to its previous state.
+- article:
+  - link "Traversing":
+    - /url: https://api.jquery.com/category/traversing/
+  - text: ">"
+  - link "Filtering":
+    - /url: https://api.jquery.com/category/traversing/filtering/
+  - heading ".eq()" [level=1]:
+    - link ".eq()":
+      - /url: https://api.jquery.com/eq/
+  - paragraph: Reduce the set of matched elements to the one at the specified index.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Basic Filter":
+    - /url: https://api.jquery.com/category/selectors/basic-filter-selectors/
+  - text: "|"
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.4":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.4/
+  - text: "|"
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "jQuery Extensions":
+    - /url: https://api.jquery.com/category/selectors/jquery-selector-extensions/
+  - heading ":eq() Selector" [level=1]:
+    - link ":eq() Selector":
+      - /url: https://api.jquery.com/eq-selector/
+  - paragraph: Select the element at index n within the matched set.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Browser Events":
+    - /url: https://api.jquery.com/category/events/browser-events/
+  - heading "error event" [level=1]:
+    - link "error event":
+      - /url: https://api.jquery.com/error/
+  - paragraph: Bind an event handler to the “error” event, or trigger that event on an element.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Browser Events":
+    - /url: https://api.jquery.com/category/events/browser-events/
+  - text: "|"
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 1.8":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-1.8/
+  - text: "|"
+  - link "Removed":
+    - /url: https://api.jquery.com/category/removed/
+  - heading ".error()" [level=1]:
+    - link ".error()":
+      - /url: https://api.jquery.com/error-shorthand/
+  - paragraph: Bind an event handler to the “error” event, or trigger that event on an element.
+- article:
+  - link "Traversing":
+    - /url: https://api.jquery.com/category/traversing/
+  - text: ">"
+  - link "Filtering":
+    - /url: https://api.jquery.com/category/traversing/filtering/
+  - heading ".even()" [level=1]:
+    - link ".even()":
+      - /url: https://api.jquery.com/even/
+  - paragraph: Reduce the set of matched elements to the even ones in the set, numbered from zero.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Basic Filter":
+    - /url: https://api.jquery.com/category/selectors/basic-filter-selectors/
+  - text: "|"
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.4":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.4/
+  - text: "|"
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "jQuery Extensions":
+    - /url: https://api.jquery.com/category/selectors/jquery-selector-extensions/
+  - heading ":even Selector" [level=1]:
+    - link ":even Selector":
+      - /url: https://api.jquery.com/even-selector/
+  - paragraph: Selects even elements, zero-indexed. See also :odd.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Event Object":
+    - /url: https://api.jquery.com/category/events/event-object/
+  - heading "event.currentTarget" [level=1]:
+    - link "event.currentTarget":
+      - /url: https://api.jquery.com/event.currentTarget/
+  - paragraph: The current DOM element within the event bubbling phase.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Event Object":
+    - /url: https://api.jquery.com/category/events/event-object/
+  - heading "event.data" [level=1]:
+    - link "event.data":
+      - /url: https://api.jquery.com/event.data/
+  - paragraph: An optional object of data passed to an event method when the current executing handler is bound.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Event Object":
+    - /url: https://api.jquery.com/category/events/event-object/
+  - text: "|"
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - heading "event.delegateTarget" [level=1]:
+    - link "event.delegateTarget":
+      - /url: https://api.jquery.com/event.delegateTarget/
+  - paragraph: The element where the currently-called jQuery event handler was attached.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Event Object":
+    - /url: https://api.jquery.com/category/events/event-object/
+  - heading "event.isDefaultPrevented()" [level=1]:
+    - link "event.isDefaultPrevented()":
+      - /url: https://api.jquery.com/event.isDefaultPrevented/
+  - paragraph: Returns whether event.preventDefault() was ever called on this event object.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Event Object":
+    - /url: https://api.jquery.com/category/events/event-object/
+  - heading "event.isImmediatePropagationStopped()" [level=1]:
+    - link "event.isImmediatePropagationStopped()":
+      - /url: https://api.jquery.com/event.isImmediatePropagationStopped/
+  - paragraph: Returns whether event.stopImmediatePropagation() was ever called on this event object.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Event Object":
+    - /url: https://api.jquery.com/category/events/event-object/
+  - heading "event.isPropagationStopped()" [level=1]:
+    - link "event.isPropagationStopped()":
+      - /url: https://api.jquery.com/event.isPropagationStopped/
+  - paragraph: Returns whether event.stopPropagation() was ever called on this event object.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Event Object":
+    - /url: https://api.jquery.com/category/events/event-object/
+  - heading "event.metaKey" [level=1]:
+    - link "event.metaKey":
+      - /url: https://api.jquery.com/event.metaKey/
+  - paragraph: Indicates whether the META key was pressed when the event fired.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Event Object":
+    - /url: https://api.jquery.com/category/events/event-object/
+  - heading "event.namespace" [level=1]:
+    - link "event.namespace":
+      - /url: https://api.jquery.com/event.namespace/
+  - paragraph: The namespace specified when the event was triggered.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Event Object":
+    - /url: https://api.jquery.com/category/events/event-object/
+  - heading "event.pageX" [level=1]:
+    - link "event.pageX":
+      - /url: https://api.jquery.com/event.pageX/
+  - paragraph: The mouse position relative to the left edge of the document.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Event Object":
+    - /url: https://api.jquery.com/category/events/event-object/
+  - heading "event.pageY" [level=1]:
+    - link "event.pageY":
+      - /url: https://api.jquery.com/event.pageY/
+  - paragraph: The mouse position relative to the top edge of the document.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Event Object":
+    - /url: https://api.jquery.com/category/events/event-object/
+  - heading "event.preventDefault()" [level=1]:
+    - link "event.preventDefault()":
+      - /url: https://api.jquery.com/event.preventDefault/
+  - paragraph: If this method is called, the default action of the event will not be triggered.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Event Object":
+    - /url: https://api.jquery.com/category/events/event-object/
+  - heading "event.relatedTarget" [level=1]:
+    - link "event.relatedTarget":
+      - /url: https://api.jquery.com/event.relatedTarget/
+  - paragraph: The other DOM element involved in the event, if any.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Event Object":
+    - /url: https://api.jquery.com/category/events/event-object/
+  - heading "event.result" [level=1]:
+    - link "event.result":
+      - /url: https://api.jquery.com/event.result/
+  - paragraph: The last value returned by an event handler that was triggered by this event, unless the value was undefined.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Event Object":
+    - /url: https://api.jquery.com/category/events/event-object/
+  - heading "event.stopImmediatePropagation()" [level=1]:
+    - link "event.stopImmediatePropagation()":
+      - /url: https://api.jquery.com/event.stopImmediatePropagation/
+  - paragraph: Keeps the rest of the handlers from being executed and prevents the event from bubbling up the DOM tree.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Event Object":
+    - /url: https://api.jquery.com/category/events/event-object/
+  - heading "event.stopPropagation()" [level=1]:
+    - link "event.stopPropagation()":
+      - /url: https://api.jquery.com/event.stopPropagation/
+  - paragraph: Prevents the event from bubbling up the DOM tree, preventing any parent handlers from being notified of the event.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Event Object":
+    - /url: https://api.jquery.com/category/events/event-object/
+  - heading "event.target" [level=1]:
+    - link "event.target":
+      - /url: https://api.jquery.com/event.target/
+  - paragraph: The DOM element that initiated the event.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Event Object":
+    - /url: https://api.jquery.com/category/events/event-object/
+  - heading "event.timeStamp" [level=1]:
+    - link "event.timeStamp":
+      - /url: https://api.jquery.com/event.timeStamp/
+  - paragraph: The difference in milliseconds between the time the browser created the event and January 1, 1970.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Event Object":
+    - /url: https://api.jquery.com/category/events/event-object/
+  - heading "event.type" [level=1]:
+    - link "event.type":
+      - /url: https://api.jquery.com/event.type/
+  - paragraph: Describes the nature of the event.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Event Object":
+    - /url: https://api.jquery.com/category/events/event-object/
+  - heading "event.which" [level=1]:
+    - link "event.which":
+      - /url: https://api.jquery.com/event.which/
+  - paragraph: For key or mouse events, this property indicates the specific key or button that was pressed.
+- article:
+  - link "Effects":
+    - /url: https://api.jquery.com/category/effects/
+  - text: ">"
+  - link "Fading":
+    - /url: https://api.jquery.com/category/effects/fading/
+  - heading ".fadeIn()" [level=1]:
+    - link ".fadeIn()":
+      - /url: https://api.jquery.com/fadeIn/
+  - paragraph: Display the matched elements by fading them to opaque.
+- article:
+  - link "Effects":
+    - /url: https://api.jquery.com/category/effects/
+  - text: ">"
+  - link "Fading":
+    - /url: https://api.jquery.com/category/effects/fading/
+  - heading ".fadeOut()" [level=1]:
+    - link ".fadeOut()":
+      - /url: https://api.jquery.com/fadeOut/
+  - paragraph: Hide the matched elements by fading them to transparent.
+- article:
+  - link "Effects":
+    - /url: https://api.jquery.com/category/effects/
+  - text: ">"
+  - link "Fading":
+    - /url: https://api.jquery.com/category/effects/fading/
+  - heading ".fadeTo()" [level=1]:
+    - link ".fadeTo()":
+      - /url: https://api.jquery.com/fadeTo/
+  - paragraph: Adjust the opacity of the matched elements.
+- article:
+  - link "Effects":
+    - /url: https://api.jquery.com/category/effects/
+  - text: "|"
+  - link "Effects":
+    - /url: https://api.jquery.com/category/effects/
+  - text: ">"
+  - link "Fading":
+    - /url: https://api.jquery.com/category/effects/fading/
+  - heading ".fadeToggle()" [level=1]:
+    - link ".fadeToggle()":
+      - /url: https://api.jquery.com/fadeToggle/
+  - paragraph: Display or hide the matched elements by animating their opacity.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Form":
+    - /url: https://api.jquery.com/category/selectors/form-selectors/
+  - text: "|"
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "jQuery Extensions":
+    - /url: https://api.jquery.com/category/selectors/jquery-selector-extensions/
+  - heading ":file Selector" [level=1]:
+    - link ":file Selector":
+      - /url: https://api.jquery.com/file-selector/
+  - paragraph: Selects all elements of type file.
+- article:
+  - link "Traversing":
+    - /url: https://api.jquery.com/category/traversing/
+  - text: ">"
+  - link "Filtering":
+    - /url: https://api.jquery.com/category/traversing/filtering/
+  - heading ".filter()" [level=1]:
+    - link ".filter()":
+      - /url: https://api.jquery.com/filter/
+  - paragraph: Reduce the set of matched elements to those that match the selector or pass the function’s test.
+- article:
+  - link "Traversing":
+    - /url: https://api.jquery.com/category/traversing/
+  - text: ">"
+  - link "Tree Traversal":
+    - /url: https://api.jquery.com/category/traversing/tree-traversal/
+  - heading ".find()" [level=1]:
+    - link ".find()":
+      - /url: https://api.jquery.com/find/
+  - paragraph: Get the descendants of each element in the current set of matched elements, filtered by a selector, jQuery object, or element.
+- article:
+  - link "Effects":
+    - /url: https://api.jquery.com/category/effects/
+  - text: ">"
+  - link "Custom":
+    - /url: https://api.jquery.com/category/effects/custom-effects/
+  - heading ".finish()" [level=1]:
+    - link ".finish()":
+      - /url: https://api.jquery.com/finish/
+  - paragraph: Stop the currently-running animation, remove all queued animations, and complete all animations for the matched elements.
+- article:
+  - link "Traversing":
+    - /url: https://api.jquery.com/category/traversing/
+  - text: ">"
+  - link "Filtering":
+    - /url: https://api.jquery.com/category/traversing/filtering/
+  - heading ".first()" [level=1]:
+    - link ".first()":
+      - /url: https://api.jquery.com/first/
+  - paragraph: Reduce the set of matched elements to the first in the set.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Child Filter":
+    - /url: https://api.jquery.com/category/selectors/child-filter-selectors/
+  - heading ":first-child Selector" [level=1]:
+    - link ":first-child Selector":
+      - /url: https://api.jquery.com/first-child-selector/
+  - paragraph: Selects all elements that are the first child of their parent.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Child Filter":
+    - /url: https://api.jquery.com/category/selectors/child-filter-selectors/
+  - heading ":first-of-type Selector" [level=1]:
+    - link ":first-of-type Selector":
+      - /url: https://api.jquery.com/first-of-type-selector/
+  - paragraph: Selects all elements that are the first among siblings of the same element name.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Basic Filter":
+    - /url: https://api.jquery.com/category/selectors/basic-filter-selectors/
+  - text: "|"
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.4":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.4/
+  - text: "|"
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "jQuery Extensions":
+    - /url: https://api.jquery.com/category/selectors/jquery-selector-extensions/
+  - heading ":first Selector" [level=1]:
+    - link ":first Selector":
+      - /url: https://api.jquery.com/first-selector/
+  - paragraph: Selects the first matched DOM element.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Form Events":
+    - /url: https://api.jquery.com/category/events/form-events/
+  - text: "|"
+  - link "Forms":
+    - /url: https://api.jquery.com/category/forms/
+  - heading "focus event" [level=1]:
+    - link "focus event":
+      - /url: https://api.jquery.com/focus/
+  - paragraph: Bind an event handler to the “focus” event, or trigger that event on an element.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Basic Filter":
+    - /url: https://api.jquery.com/category/selectors/basic-filter-selectors/
+  - text: "|"
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Form":
+    - /url: https://api.jquery.com/category/selectors/form-selectors/
+  - heading ":focus Selector" [level=1]:
+    - link ":focus Selector":
+      - /url: https://api.jquery.com/focus-selector/
+  - paragraph: Selects element if it is currently focused.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.3":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.3/
+  - text: "|"
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Form Events":
+    - /url: https://api.jquery.com/category/events/form-events/
+  - text: "|"
+  - link "Forms":
+    - /url: https://api.jquery.com/category/forms/
+  - heading ".focus()" [level=1]:
+    - link ".focus()":
+      - /url: https://api.jquery.com/focus-shorthand/
+  - paragraph: Bind an event handler to the “focus” event, or trigger that event on an element.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Form Events":
+    - /url: https://api.jquery.com/category/events/form-events/
+  - text: "|"
+  - link "Forms":
+    - /url: https://api.jquery.com/category/forms/
+  - heading "focusin event" [level=1]:
+    - link "focusin event":
+      - /url: https://api.jquery.com/focusin/
+  - paragraph: Bind an event handler to the “focusin” event, or trigger that event on an element.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.3":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.3/
+  - text: "|"
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Form Events":
+    - /url: https://api.jquery.com/category/events/form-events/
+  - text: "|"
+  - link "Forms":
+    - /url: https://api.jquery.com/category/forms/
+  - heading ".focusin()" [level=1]:
+    - link ".focusin()":
+      - /url: https://api.jquery.com/focusin-shorthand/
+  - paragraph: Bind an event handler to the “focusin” event, or trigger that event on an element.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Form Events":
+    - /url: https://api.jquery.com/category/events/form-events/
+  - text: "|"
+  - link "Forms":
+    - /url: https://api.jquery.com/category/forms/
+  - heading "focusout event" [level=1]:
+    - link "focusout event":
+      - /url: https://api.jquery.com/focusout/
+  - paragraph: Bind an event handler to the “focusout” event, or trigger that event on an element.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.3":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.3/
+  - text: "|"
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Form Events":
+    - /url: https://api.jquery.com/category/events/form-events/
+  - text: "|"
+  - link "Forms":
+    - /url: https://api.jquery.com/category/forms/
+  - heading ".focusout()" [level=1]:
+    - link ".focusout()":
+      - /url: https://api.jquery.com/focusout-shorthand/
+  - paragraph: Bind an event handler to the “focusout” event, or trigger that event on an element.
+- article:
+  - link "Miscellaneous":
+    - /url: https://api.jquery.com/category/miscellaneous/
+  - text: ">"
+  - link "DOM Element Methods":
+    - /url: https://api.jquery.com/category/miscellaneous/dom-element-methods/
+  - heading ".get()" [level=1]:
+    - link ".get()":
+      - /url: https://api.jquery.com/get/
+  - paragraph: Retrieve the DOM elements matched by the jQuery object.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Basic Filter":
+    - /url: https://api.jquery.com/category/selectors/basic-filter-selectors/
+  - text: "|"
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.4":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.4/
+  - text: "|"
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "jQuery Extensions":
+    - /url: https://api.jquery.com/category/selectors/jquery-selector-extensions/
+  - heading ":gt() Selector" [level=1]:
+    - link ":gt() Selector":
+      - /url: https://api.jquery.com/gt-selector/
+  - paragraph: Select all elements at an index greater than index within the matched set.
+- article:
+  - link "Traversing":
+    - /url: https://api.jquery.com/category/traversing/
+  - text: ">"
+  - link "Filtering":
+    - /url: https://api.jquery.com/category/traversing/filtering/
+  - heading ".has()" [level=1]:
+    - link ".has()":
+      - /url: https://api.jquery.com/has/
+  - paragraph: Reduce the set of matched elements to those that have a descendant that matches the selector or DOM element.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Attribute":
+    - /url: https://api.jquery.com/category/selectors/attribute-selectors/
+  - heading "Has Attribute Selector [name]" [level=1]:
+    - link "Has Attribute Selector [name]":
+      - /url: https://api.jquery.com/has-attribute-selector/
+  - paragraph: Selects elements that have the specified attribute, with any value.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Content Filter":
+    - /url: https://api.jquery.com/category/selectors/content-filter-selector/
+  - text: "|"
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "jQuery Extensions":
+    - /url: https://api.jquery.com/category/selectors/jquery-selector-extensions/
+  - heading ":has() Selector" [level=1]:
+    - link ":has() Selector":
+      - /url: https://api.jquery.com/has-selector/
+  - paragraph: Selects elements which contain at least one element that matches the specified selector.
+- article:
+  - link "Attributes":
+    - /url: https://api.jquery.com/category/attributes/
+  - text: "|"
+  - link "Manipulation":
+    - /url: https://api.jquery.com/category/manipulation/
+  - text: ">"
+  - link "Class Attribute":
+    - /url: https://api.jquery.com/category/manipulation/class-attribute/
+  - text: "|"
+  - link "CSS":
+    - /url: https://api.jquery.com/category/css/
+  - heading ".hasClass()" [level=1]:
+    - link ".hasClass()":
+      - /url: https://api.jquery.com/hasClass/
+  - paragraph: Determine whether any of the matched elements are assigned the given class.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Basic Filter":
+    - /url: https://api.jquery.com/category/selectors/basic-filter-selectors/
+  - text: "|"
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "jQuery Extensions":
+    - /url: https://api.jquery.com/category/selectors/jquery-selector-extensions/
+  - heading ":header Selector" [level=1]:
+    - link ":header Selector":
+      - /url: https://api.jquery.com/header-selector/
+  - paragraph: Selects all elements that are headers, like h1, h2, h3 and so on.
+- article:
+  - link "CSS":
+    - /url: https://api.jquery.com/category/css/
+  - text: "|"
+  - link "Dimensions":
+    - /url: https://api.jquery.com/category/dimensions/
+  - text: "|"
+  - link "Manipulation":
+    - /url: https://api.jquery.com/category/manipulation/
+  - text: ">"
+  - link "Style Properties":
+    - /url: https://api.jquery.com/category/manipulation/style-properties/
+  - heading ".height()" [level=1]:
+    - link ".height()":
+      - /url: https://api.jquery.com/height/
+  - paragraph: Get the current computed height for the first element in the set of matched elements or set the height of every matched element.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "jQuery Extensions":
+    - /url: https://api.jquery.com/category/selectors/jquery-selector-extensions/
+  - text: "|"
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Visibility Filter":
+    - /url: https://api.jquery.com/category/selectors/visibility-filter-selectors/
+  - heading ":hidden Selector" [level=1]:
+    - link ":hidden Selector":
+      - /url: https://api.jquery.com/hidden-selector/
+  - paragraph: Selects all elements that are hidden.
+- article:
+  - link "Effects":
+    - /url: https://api.jquery.com/category/effects/
+  - text: ">"
+  - link "Basics":
+    - /url: https://api.jquery.com/category/effects/basics/
+  - heading ".hide()" [level=1]:
+    - link ".hide()":
+      - /url: https://api.jquery.com/hide/
+  - paragraph: Hide the matched elements.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.3":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.3/
+  - text: "|"
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Mouse Events":
+    - /url: https://api.jquery.com/category/events/mouse-events/
+  - heading ".hover()" [level=1]:
+    - link ".hover()":
+      - /url: https://api.jquery.com/hover/
+  - paragraph: Bind one or two handlers to the matched elements, to be executed when the mouse pointer enters and leaves the elements.
+- article:
+  - link "Attributes":
+    - /url: https://api.jquery.com/category/attributes/
+  - text: "|"
+  - link "Manipulation":
+    - /url: https://api.jquery.com/category/manipulation/
+  - text: ">"
+  - link "DOM Insertion, Inside":
+    - /url: https://api.jquery.com/category/manipulation/dom-insertion-inside/
+  - heading ".html()" [level=1]:
+    - link ".html()":
+      - /url: https://api.jquery.com/html/
+  - paragraph: Get the HTML contents of the first element in the set of matched elements or set the HTML contents of every matched element.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Basic":
+    - /url: https://api.jquery.com/category/selectors/basic-css-selectors/
+  - heading "ID Selector (“#id”)" [level=1]:
+    - link "ID Selector (“#id”)":
+      - /url: https://api.jquery.com/id-selector/
+  - paragraph: Selects a single element with the given id attribute.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Form":
+    - /url: https://api.jquery.com/category/selectors/form-selectors/
+  - text: "|"
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "jQuery Extensions":
+    - /url: https://api.jquery.com/category/selectors/jquery-selector-extensions/
+  - heading ":image Selector" [level=1]:
+    - link ":image Selector":
+      - /url: https://api.jquery.com/image-selector/
+  - paragraph: Selects all elements of type image.
+- article:
+  - link "Miscellaneous":
+    - /url: https://api.jquery.com/category/miscellaneous/
+  - text: ">"
+  - link "DOM Element Methods":
+    - /url: https://api.jquery.com/category/miscellaneous/dom-element-methods/
+  - heading ".index()" [level=1]:
+    - link ".index()":
+      - /url: https://api.jquery.com/index/
+  - paragraph: Search for a given element from among the matched elements.
+- article:
+  - link "CSS":
+    - /url: https://api.jquery.com/category/css/
+  - text: "|"
+  - link "Dimensions":
+    - /url: https://api.jquery.com/category/dimensions/
+  - text: "|"
+  - link "Manipulation":
+    - /url: https://api.jquery.com/category/manipulation/
+  - text: ">"
+  - link "Style Properties":
+    - /url: https://api.jquery.com/category/manipulation/style-properties/
+  - heading ".innerHeight()" [level=1]:
+    - link ".innerHeight()":
+      - /url: https://api.jquery.com/innerHeight/
+  - paragraph: Get the current computed inner height (including padding but not border) for the first element in the set of matched elements or set the inner height of every matched element.
+- article:
+  - link "CSS":
+    - /url: https://api.jquery.com/category/css/
+  - text: "|"
+  - link "Dimensions":
+    - /url: https://api.jquery.com/category/dimensions/
+  - text: "|"
+  - link "Manipulation":
+    - /url: https://api.jquery.com/category/manipulation/
+  - text: ">"
+  - link "Style Properties":
+    - /url: https://api.jquery.com/category/manipulation/style-properties/
+  - heading ".innerWidth()" [level=1]:
+    - link ".innerWidth()":
+      - /url: https://api.jquery.com/innerWidth/
+  - paragraph: Get the current computed inner width (including padding but not border) for the first element in the set of matched elements or set the inner width of every matched element.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Form":
+    - /url: https://api.jquery.com/category/selectors/form-selectors/
+  - text: "|"
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "jQuery Extensions":
+    - /url: https://api.jquery.com/category/selectors/jquery-selector-extensions/
+  - heading ":input Selector" [level=1]:
+    - link ":input Selector":
+      - /url: https://api.jquery.com/input-selector/
+  - paragraph: Selects all input, textarea, select and button elements.
+- article:
+  - link "Manipulation":
+    - /url: https://api.jquery.com/category/manipulation/
+  - text: ">"
+  - link "DOM Insertion, Outside":
+    - /url: https://api.jquery.com/category/manipulation/dom-insertion-outside/
+  - heading ".insertAfter()" [level=1]:
+    - link ".insertAfter()":
+      - /url: https://api.jquery.com/insertAfter/
+  - paragraph: Insert every element in the set of matched elements after the target.
+- article:
+  - link "Manipulation":
+    - /url: https://api.jquery.com/category/manipulation/
+  - text: ">"
+  - link "DOM Insertion, Outside":
+    - /url: https://api.jquery.com/category/manipulation/dom-insertion-outside/
+  - heading ".insertBefore()" [level=1]:
+    - link ".insertBefore()":
+      - /url: https://api.jquery.com/insertBefore/
+  - paragraph: Insert every element in the set of matched elements before the target.
+- article:
+  - link "Traversing":
+    - /url: https://api.jquery.com/category/traversing/
+  - text: ">"
+  - link "Filtering":
+    - /url: https://api.jquery.com/category/traversing/filtering/
+  - heading ".is()" [level=1]:
+    - link ".is()":
+      - /url: https://api.jquery.com/is/
+  - paragraph: Check the current matched set of elements against a selector, element, or jQuery object and return true if at least one of these elements matches the given arguments.
+- article:
+  - link "Core":
+    - /url: https://api.jquery.com/category/core/
+  - heading "jQuery()" [level=1]:
+    - link "jQuery()":
+      - /url: https://api.jquery.com/jQuery/
+  - paragraph: Return a collection of matched elements either found in the DOM based on passed argument(s) or created by passing an HTML string.
+- article:
+  - link "Internals":
+    - /url: https://api.jquery.com/category/internals/
+  - text: "|"
+  - link "Properties":
+    - /url: https://api.jquery.com/category/properties/
+  - text: ">"
+  - link "Properties of jQuery Object Instances":
+    - /url: https://api.jquery.com/category/properties/jquery-object-instance-properties/
+  - heading ".jquery" [level=1]:
+    - link ".jquery":
+      - /url: https://api.jquery.com/jquery-2/
+  - paragraph: A string containing the jQuery version number.
+- article:
+  - link "Ajax":
+    - /url: https://api.jquery.com/category/ajax/
+  - text: ">"
+  - link "Low-Level Interface":
+    - /url: https://api.jquery.com/category/ajax/low-level-interface/
+  - heading "jQuery.ajax()" [level=1]:
+    - link "jQuery.ajax()":
+      - /url: https://api.jquery.com/jQuery.ajax/
+  - paragraph: Perform an asynchronous HTTP (Ajax) request.
+- article:
+  - link "Ajax":
+    - /url: https://api.jquery.com/category/ajax/
+  - text: ">"
+  - link "Low-Level Interface":
+    - /url: https://api.jquery.com/category/ajax/low-level-interface/
+  - heading "jQuery.ajaxPrefilter()" [level=1]:
+    - link "jQuery.ajaxPrefilter()":
+      - /url: https://api.jquery.com/jQuery.ajaxPrefilter/
+  - paragraph: Handle custom Ajax options or modify existing options before each request is sent and before they are processed by $.ajax().
+- article:
+  - link "Ajax":
+    - /url: https://api.jquery.com/category/ajax/
+  - text: ">"
+  - link "Low-Level Interface":
+    - /url: https://api.jquery.com/category/ajax/low-level-interface/
+  - heading "jQuery.ajaxSetup()" [level=1]:
+    - link "jQuery.ajaxSetup()":
+      - /url: https://api.jquery.com/jQuery.ajaxSetup/
+  - paragraph: Set default values for future Ajax requests. Its use is not recommended.
+- article:
+  - link "Ajax":
+    - /url: https://api.jquery.com/category/ajax/
+  - text: ">"
+  - link "Low-Level Interface":
+    - /url: https://api.jquery.com/category/ajax/low-level-interface/
+  - heading "jQuery.ajaxTransport()" [level=1]:
+    - link "jQuery.ajaxTransport()":
+      - /url: https://api.jquery.com/jQuery.ajaxTransport/
+  - paragraph: Creates an object that handles the actual transmission of Ajax data.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 1.3":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-1.3/
+  - text: "|"
+  - link "Removed":
+    - /url: https://api.jquery.com/category/removed/
+  - text: "|"
+  - link "Utilities":
+    - /url: https://api.jquery.com/category/utilities/
+  - heading "jQuery.boxModel" [level=1]:
+    - link "jQuery.boxModel":
+      - /url: https://api.jquery.com/jQuery.boxModel/
+  - paragraph: States if the current page, in the user’s browser, is being rendered using the W3C CSS Box Model.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 1.3":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-1.3/
+  - text: "|"
+  - link "Properties":
+    - /url: https://api.jquery.com/category/properties/
+  - text: ">"
+  - link "Properties of the Global jQuery Object":
+    - /url: https://api.jquery.com/category/properties/global-jquery-object-properties/
+  - text: "|"
+  - link "Removed":
+    - /url: https://api.jquery.com/category/removed/
+  - text: "|"
+  - link "Utilities":
+    - /url: https://api.jquery.com/category/utilities/
+  - heading "jQuery.browser" [level=1]:
+    - link "jQuery.browser":
+      - /url: https://api.jquery.com/jQuery.browser/
+  - paragraph: Contains flags for the useragent, read from navigator.userAgent. This property was removed in jQuery 1.9 and is available only through the jQuery.migrate plugin. Please try to use feature detection instead.
+- article:
+  - link "Callbacks Object":
+    - /url: https://api.jquery.com/category/callbacks-object/
+  - heading "jQuery.Callbacks()" [level=1]:
+    - link "jQuery.Callbacks()":
+      - /url: https://api.jquery.com/jQuery.Callbacks/
+  - paragraph: A multi-purpose callbacks list object that provides a powerful way to manage callback lists.
+- article:
+  - link "Utilities":
+    - /url: https://api.jquery.com/category/utilities/
+  - heading "jQuery.contains()" [level=1]:
+    - link "jQuery.contains()":
+      - /url: https://api.jquery.com/jQuery.contains/
+  - paragraph: Check to see if a DOM element is a descendant of another DOM element.
+- article:
+  - link "CSS":
+    - /url: https://api.jquery.com/category/css/
+  - heading "jQuery.cssHooks" [level=1]:
+    - link "jQuery.cssHooks":
+      - /url: https://api.jquery.com/jQuery.cssHooks/
+  - paragraph: Hook directly into jQuery to override how particular CSS properties are retrieved or set, normalize CSS property naming, or create custom properties.
+- article:
+  - link "CSS":
+    - /url: https://api.jquery.com/category/css/
+  - text: "|"
+  - link "Manipulation":
+    - /url: https://api.jquery.com/category/manipulation/
+  - text: ">"
+  - link "Style Properties":
+    - /url: https://api.jquery.com/category/manipulation/style-properties/
+  - heading "jQuery.cssNumber" [level=1]:
+    - link "jQuery.cssNumber":
+      - /url: https://api.jquery.com/jQuery.cssNumber/
+  - paragraph: An object containing all CSS properties that may be used without a unit. Prior to jQuery 4.0, the .css() method uses this object to see if it may append px to unitless values.
+- article:
+  - link "Data":
+    - /url: https://api.jquery.com/category/data/
+  - text: "|"
+  - link "Utilities":
+    - /url: https://api.jquery.com/category/utilities/
+  - heading "jQuery.data()" [level=1]:
+    - link "jQuery.data()":
+      - /url: https://api.jquery.com/jQuery.data/
+  - paragraph: Store arbitrary data associated with the specified element and/or return the value that was set.
+- article:
+  - link "Deferred Object":
+    - /url: https://api.jquery.com/category/deferred-object/
+  - heading "jQuery.Deferred()" [level=1]:
+    - link "jQuery.Deferred()":
+      - /url: https://api.jquery.com/jQuery.Deferred/
+  - paragraph: A factory function that returns a chainable utility object with methods to register multiple callbacks into callback queues, invoke callback queues, and relay the success or failure state of any synchronous or asynchronous function.
+- article:
+  - link "Deferred Object":
+    - /url: https://api.jquery.com/category/deferred-object/
+  - heading "jQuery.Deferred.exceptionHook()" [level=1]:
+    - link "jQuery.Deferred.exceptionHook()":
+      - /url: https://api.jquery.com/jQuery.Deferred.exceptionHook/
+  - paragraph: Handle errors produced by Deferreds.
+- article:
+  - link "Deferred Object":
+    - /url: https://api.jquery.com/category/deferred-object/
+  - heading "jQuery.Deferred.getErrorHook()" [level=1]:
+    - link "jQuery.Deferred.getErrorHook()":
+      - /url: https://api.jquery.com/jQuery.Deferred.getErrorHook/
+  - paragraph: Return an Error instance with a defined stack.
+- article:
+  - link "Deferred Object":
+    - /url: https://api.jquery.com/category/deferred-object/
+  - text: "|"
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.7":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.7/
+  - text: "|"
+  - link "Removed":
+    - /url: https://api.jquery.com/category/removed/
+  - heading "jQuery.Deferred.getStackHook()" [level=1]:
+    - link "jQuery.Deferred.getStackHook()":
+      - /url: https://api.jquery.com/jQuery.Deferred.getStackHook/
+  - paragraph: Return an Error instance with a defined stack.
+- article:
+  - link "Data":
+    - /url: https://api.jquery.com/category/data/
+  - text: "|"
+  - link "Utilities":
+    - /url: https://api.jquery.com/category/utilities/
+  - heading "jQuery.dequeue()" [level=1]:
+    - link "jQuery.dequeue()":
+      - /url: https://api.jquery.com/jQuery.dequeue/
+  - paragraph: Execute the next function on the queue for the matched element.
+- article:
+  - link "Utilities":
+    - /url: https://api.jquery.com/category/utilities/
+  - heading "jQuery.each()" [level=1]:
+    - link "jQuery.each()":
+      - /url: https://api.jquery.com/jQuery.each/
+  - paragraph: A generic iterator function, which can be used to seamlessly iterate over both objects and arrays. Arrays and array-like objects with a length property (such as a function’s arguments object) are iterated by numeric index, from 0 to length-1. Other objects are iterated via their named properties.
+- article:
+  - link "Internals":
+    - /url: https://api.jquery.com/category/internals/
+  - heading "jQuery.error()" [level=1]:
+    - link "jQuery.error()":
+      - /url: https://api.jquery.com/jQuery.error/
+  - paragraph: Takes a string and throws an exception containing it.
+- article:
+  - link "CSS":
+    - /url: https://api.jquery.com/category/css/
+  - heading "jQuery.escapeSelector()" [level=1]:
+    - link "jQuery.escapeSelector()":
+      - /url: https://api.jquery.com/jQuery.escapeSelector/
+  - paragraph: Escapes any character that has a special meaning in a CSS selector.
+- article:
+  - link "Utilities":
+    - /url: https://api.jquery.com/category/utilities/
+  - heading "jQuery.extend()" [level=1]:
+    - link "jQuery.extend()":
+      - /url: https://api.jquery.com/jQuery.extend/
+  - paragraph: Merge the contents of two or more objects together into the first object.
+- article:
+  - heading "jQuery.find()" [level=1]:
+    - link "jQuery.find()":
+      - /url: https://api.jquery.com/jQuery.find/
+  - paragraph: The jQuery selector engine, formerly known as Sizzle, is exposed under jQuery.find. This page describes all the APIs under jQuery.find.
+- article:
+  - link "Utilities":
+    - /url: https://api.jquery.com/category/utilities/
+  - heading "jQuery.fn.extend()" [level=1]:
+    - link "jQuery.fn.extend()":
+      - /url: https://api.jquery.com/jQuery.fn.extend/
+  - paragraph: Merge the contents of an object onto the jQuery prototype to provide new jQuery instance methods.
+- article:
+  - link "Effects":
+    - /url: https://api.jquery.com/category/effects/
+  - text: ">"
+  - link "Custom":
+    - /url: https://api.jquery.com/category/effects/custom-effects/
+  - text: "|"
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.0":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.0/
+  - text: "|"
+  - link "Properties":
+    - /url: https://api.jquery.com/category/properties/
+  - text: ">"
+  - link "Properties of the Global jQuery Object":
+    - /url: https://api.jquery.com/category/properties/global-jquery-object-properties/
+  - text: "|"
+  - link "Removed":
+    - /url: https://api.jquery.com/category/removed/
+  - heading "jQuery.fx.interval" [level=1]:
+    - link "jQuery.fx.interval":
+      - /url: https://api.jquery.com/jQuery.fx.interval/
+  - paragraph: The rate (in milliseconds) at which animations fire.
+- article:
+  - link "Effects":
+    - /url: https://api.jquery.com/category/effects/
+  - text: ">"
+  - link "Custom":
+    - /url: https://api.jquery.com/category/effects/custom-effects/
+  - text: "|"
+  - link "Properties":
+    - /url: https://api.jquery.com/category/properties/
+  - text: ">"
+  - link "Properties of the Global jQuery Object":
+    - /url: https://api.jquery.com/category/properties/global-jquery-object-properties/
+  - heading "jQuery.fx.off" [level=1]:
+    - link "jQuery.fx.off":
+      - /url: https://api.jquery.com/jQuery.fx.off/
+  - paragraph: Globally disable all animations.
+- article:
+  - link "Ajax":
+    - /url: https://api.jquery.com/category/ajax/
+  - text: ">"
+  - link "Shorthand Methods":
+    - /url: https://api.jquery.com/category/ajax/shorthand-methods/
+  - heading "jQuery.get()" [level=1]:
+    - link "jQuery.get()":
+      - /url: https://api.jquery.com/jQuery.get/
+  - paragraph: Load data from the server using a HTTP GET request.
+- article:
+  - link "Ajax":
+    - /url: https://api.jquery.com/category/ajax/
+  - text: ">"
+  - link "Shorthand Methods":
+    - /url: https://api.jquery.com/category/ajax/shorthand-methods/
+  - heading "jQuery.getJSON()" [level=1]:
+    - link "jQuery.getJSON()":
+      - /url: https://api.jquery.com/jQuery.getJSON/
+  - paragraph: Load JSON-encoded data from the server using a GET HTTP request.
+- article:
+  - link "Ajax":
+    - /url: https://api.jquery.com/category/ajax/
+  - text: ">"
+  - link "Shorthand Methods":
+    - /url: https://api.jquery.com/category/ajax/shorthand-methods/
+  - heading "jQuery.getScript()" [level=1]:
+    - link "jQuery.getScript()":
+      - /url: https://api.jquery.com/jQuery.getScript/
+  - paragraph: Load a JavaScript file from the server using a GET HTTP request, then execute it.
+- article:
+  - link "Utilities":
+    - /url: https://api.jquery.com/category/utilities/
+  - heading "jQuery.globalEval()" [level=1]:
+    - link "jQuery.globalEval()":
+      - /url: https://api.jquery.com/jQuery.globalEval/
+  - paragraph: Execute some JavaScript code globally.
+- article:
+  - link "Utilities":
+    - /url: https://api.jquery.com/category/utilities/
+  - heading "jQuery.grep()" [level=1]:
+    - link "jQuery.grep()":
+      - /url: https://api.jquery.com/jQuery.grep/
+  - paragraph: Finds the elements of an array which satisfy a filter function. The original array is not affected.
+- article:
+  - link "Data":
+    - /url: https://api.jquery.com/category/data/
+  - heading "jQuery.hasData()" [level=1]:
+    - link "jQuery.hasData()":
+      - /url: https://api.jquery.com/jQuery.hasData/
+  - paragraph: Determine whether an element has any jQuery data associated with it.
+- article:
+  - link "Core":
+    - /url: https://api.jquery.com/category/core/
+  - text: "|"
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.2":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.2/
+  - text: "|"
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Document Loading":
+    - /url: https://api.jquery.com/category/events/document-loading/
+  - text: "|"
+  - link "Properties":
+    - /url: https://api.jquery.com/category/properties/
+  - text: ">"
+  - link "Properties of the Global jQuery Object":
+    - /url: https://api.jquery.com/category/properties/global-jquery-object-properties/
+  - heading "jQuery.holdReady()" [level=1]:
+    - link "jQuery.holdReady()":
+      - /url: https://api.jquery.com/jQuery.holdReady/
+  - paragraph: Holds or releases the execution of jQuery’s ready event.
+- article:
+  - link "Manipulation":
+    - /url: https://api.jquery.com/category/manipulation/
+  - heading "jQuery.htmlPrefilter()" [level=1]:
+    - link "jQuery.htmlPrefilter()":
+      - /url: https://api.jquery.com/jQuery.htmlPrefilter/
+  - paragraph: Modify and filter HTML strings passed through jQuery manipulation methods.
+- article:
+  - link "Utilities":
+    - /url: https://api.jquery.com/category/utilities/
+  - heading "jQuery.inArray()" [level=1]:
+    - link "jQuery.inArray()":
+      - /url: https://api.jquery.com/jQuery.inArray/
+  - paragraph: Search for a specified value within an array and return its index (or -1 if not found).
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.2":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.2/
+  - text: "|"
+  - link "Removed":
+    - /url: https://api.jquery.com/category/removed/
+  - text: "|"
+  - link "Utilities":
+    - /url: https://api.jquery.com/category/utilities/
+  - heading "jQuery.isArray()" [level=1]:
+    - link "jQuery.isArray()":
+      - /url: https://api.jquery.com/jQuery.isArray/
+  - paragraph: Determine whether the argument is an array.
+- article:
+  - link "Utilities":
+    - /url: https://api.jquery.com/category/utilities/
+  - heading "jQuery.isEmptyObject()" [level=1]:
+    - link "jQuery.isEmptyObject()":
+      - /url: https://api.jquery.com/jQuery.isEmptyObject/
+  - paragraph: Check to see if an object is empty (contains no enumerable properties).
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.3":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.3/
+  - text: "|"
+  - link "Removed":
+    - /url: https://api.jquery.com/category/removed/
+  - text: "|"
+  - link "Utilities":
+    - /url: https://api.jquery.com/category/utilities/
+  - heading "jQuery.isFunction()" [level=1]:
+    - link "jQuery.isFunction()":
+      - /url: https://api.jquery.com/jQuery.isFunction/
+  - paragraph: Determines if its argument is callable as a function.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.3":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.3/
+  - text: "|"
+  - link "Removed":
+    - /url: https://api.jquery.com/category/removed/
+  - text: "|"
+  - link "Utilities":
+    - /url: https://api.jquery.com/category/utilities/
+  - heading "jQuery.isNumeric()" [level=1]:
+    - link "jQuery.isNumeric()":
+      - /url: https://api.jquery.com/jQuery.isNumeric/
+  - paragraph: Determines whether its argument represents a JavaScript number.
+- article:
+  - link "Utilities":
+    - /url: https://api.jquery.com/category/utilities/
+  - heading "jQuery.isPlainObject()" [level=1]:
+    - link "jQuery.isPlainObject()":
+      - /url: https://api.jquery.com/jQuery.isPlainObject/
+  - paragraph: "Check to see if an object is a plain object (created using “{}” or “new Object”)."
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.3":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.3/
+  - text: "|"
+  - link "Removed":
+    - /url: https://api.jquery.com/category/removed/
+  - text: "|"
+  - link "Utilities":
+    - /url: https://api.jquery.com/category/utilities/
+  - heading "jQuery.isWindow()" [level=1]:
+    - link "jQuery.isWindow()":
+      - /url: https://api.jquery.com/jQuery.isWindow/
+  - paragraph: Determine whether the argument is a window.
+- article:
+  - link "Utilities":
+    - /url: https://api.jquery.com/category/utilities/
+  - heading "jQuery.isXMLDoc()" [level=1]:
+    - link "jQuery.isXMLDoc()":
+      - /url: https://api.jquery.com/jQuery.isXMLDoc/
+  - paragraph: Check to see if a DOM node is within an XML document (or is an XML document).
+- article:
+  - link "Utilities":
+    - /url: https://api.jquery.com/category/utilities/
+  - heading "jQuery.makeArray()" [level=1]:
+    - link "jQuery.makeArray()":
+      - /url: https://api.jquery.com/jQuery.makeArray/
+  - paragraph: Convert an array-like object into a true JavaScript array.
+- article:
+  - link "Utilities":
+    - /url: https://api.jquery.com/category/utilities/
+  - heading "jQuery.map()" [level=1]:
+    - link "jQuery.map()":
+      - /url: https://api.jquery.com/jQuery.map/
+  - paragraph: Translate all items in an array or object to new array of items.
+- article:
+  - link "Utilities":
+    - /url: https://api.jquery.com/category/utilities/
+  - heading "jQuery.merge()" [level=1]:
+    - link "jQuery.merge()":
+      - /url: https://api.jquery.com/jQuery.merge/
+  - paragraph: Merge the contents of two arrays together into the first array.
+- article:
+  - link "Core":
+    - /url: https://api.jquery.com/category/core/
+  - text: "|"
+  - link "Miscellaneous":
+    - /url: https://api.jquery.com/category/miscellaneous/
+  - text: ">"
+  - link "Setup Methods":
+    - /url: https://api.jquery.com/category/miscellaneous/setup-methods/
+  - heading "jQuery.noConflict()" [level=1]:
+    - link "jQuery.noConflict()":
+      - /url: https://api.jquery.com/jQuery.noConflict/
+  - paragraph: Relinquish jQuery’s control of the $ variable.
+- article:
+  - link "Utilities":
+    - /url: https://api.jquery.com/category/utilities/
+  - heading "jQuery.noop()" [level=1]:
+    - link "jQuery.noop()":
+      - /url: https://api.jquery.com/jQuery.noop/
+  - paragraph: An empty function.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.3":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.3/
+  - text: "|"
+  - link "Removed":
+    - /url: https://api.jquery.com/category/removed/
+  - text: "|"
+  - link "Utilities":
+    - /url: https://api.jquery.com/category/utilities/
+  - heading "jQuery.now()" [level=1]:
+    - link "jQuery.now()":
+      - /url: https://api.jquery.com/jQuery.now/
+  - paragraph: Return a number representing the current time.
+- article:
+  - link "Miscellaneous":
+    - /url: https://api.jquery.com/category/miscellaneous/
+  - text: ">"
+  - link "Collection Manipulation":
+    - /url: https://api.jquery.com/category/miscellaneous/collection-manipulation/
+  - text: "|"
+  - link "Forms":
+    - /url: https://api.jquery.com/category/forms/
+  - text: "|"
+  - link "Ajax":
+    - /url: https://api.jquery.com/category/ajax/
+  - text: ">"
+  - link "Helper Functions":
+    - /url: https://api.jquery.com/category/ajax/helper-functions/
+  - heading "jQuery.param()" [level=1]:
+    - link "jQuery.param()":
+      - /url: https://api.jquery.com/jQuery.param/
+  - paragraph: Create a serialized representation of an array, a plain object, or a jQuery object suitable for use in a URL query string or Ajax request. In case a jQuery object is passed, it should contain input elements with name/value properties.
+- article:
+  - link "Utilities":
+    - /url: https://api.jquery.com/category/utilities/
+  - heading "jQuery.parseHTML()" [level=1]:
+    - link "jQuery.parseHTML()":
+      - /url: https://api.jquery.com/jQuery.parseHTML/
+  - paragraph: Parses a string into an array of DOM nodes.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.0":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.0/
+  - text: "|"
+  - link "Removed":
+    - /url: https://api.jquery.com/category/removed/
+  - text: "|"
+  - link "Utilities":
+    - /url: https://api.jquery.com/category/utilities/
+  - heading "jQuery.parseJSON()" [level=1]:
+    - link "jQuery.parseJSON()":
+      - /url: https://api.jquery.com/jQuery.parseJSON/
+  - paragraph: Takes a well-formed JSON string and returns the resulting JavaScript value.
+- article:
+  - link "Utilities":
+    - /url: https://api.jquery.com/category/utilities/
+  - heading "jQuery.parseXML()" [level=1]:
+    - link "jQuery.parseXML()":
+      - /url: https://api.jquery.com/jQuery.parseXML/
+  - paragraph: Parses a string into an XML document.
+- article:
+  - link "Ajax":
+    - /url: https://api.jquery.com/category/ajax/
+  - text: ">"
+  - link "Shorthand Methods":
+    - /url: https://api.jquery.com/category/ajax/shorthand-methods/
+  - heading "jQuery.post()" [level=1]:
+    - link "jQuery.post()":
+      - /url: https://api.jquery.com/jQuery.post/
+  - paragraph: Send data to the server using a HTTP POST request.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.3":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.3/
+  - text: "|"
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Event Handler Attachment":
+    - /url: https://api.jquery.com/category/events/event-handler-attachment/
+  - text: "|"
+  - link "Utilities":
+    - /url: https://api.jquery.com/category/utilities/
+  - heading "jQuery.proxy()" [level=1]:
+    - link "jQuery.proxy()":
+      - /url: https://api.jquery.com/jQuery.proxy/
+  - paragraph: Takes a function and returns a new one that will always have a particular context.
+- article:
+  - link "Data":
+    - /url: https://api.jquery.com/category/data/
+  - text: "|"
+  - link "Utilities":
+    - /url: https://api.jquery.com/category/utilities/
+  - heading "jQuery.queue()" [level=1]:
+    - link "jQuery.queue()":
+      - /url: https://api.jquery.com/jQuery.queue/
+  - paragraph: Show or manipulate the queue of functions to be executed on the matched element.
+- article:
+  - link "Core":
+    - /url: https://api.jquery.com/category/core/
+  - text: "|"
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Document Loading":
+    - /url: https://api.jquery.com/category/events/document-loading/
+  - text: "|"
+  - link "Properties":
+    - /url: https://api.jquery.com/category/properties/
+  - text: ">"
+  - link "Properties of the Global jQuery Object":
+    - /url: https://api.jquery.com/category/properties/global-jquery-object-properties/
+  - heading "jQuery.ready" [level=1]:
+    - link "jQuery.ready":
+      - /url: https://api.jquery.com/jQuery.ready/
+  - paragraph: A Promise-like object (or “thenable”) that resolves when the document is ready.
+- article:
+  - link "Core":
+    - /url: https://api.jquery.com/category/core/
+  - heading "jQuery.readyException()" [level=1]:
+    - link "jQuery.readyException()":
+      - /url: https://api.jquery.com/jQuery.readyException/
+  - paragraph: Handles errors thrown synchronously in functions wrapped in jQuery().
+- article:
+  - link "Data":
+    - /url: https://api.jquery.com/category/data/
+  - text: "|"
+  - link "Utilities":
+    - /url: https://api.jquery.com/category/utilities/
+  - heading "jQuery.removeData()" [level=1]:
+    - link "jQuery.removeData()":
+      - /url: https://api.jquery.com/jQuery.removeData/
+  - paragraph: Remove a previously-stored piece of data.
+- article:
+  - link "Effects":
+    - /url: https://api.jquery.com/category/effects/
+  - text: ">"
+  - link "Custom":
+    - /url: https://api.jquery.com/category/effects/custom-effects/
+  - heading "jQuery.speed" [level=1]:
+    - link "jQuery.speed":
+      - /url: https://api.jquery.com/jQuery.speed/
+  - paragraph: Creates an object containing a set of properties ready to be used in the definition of custom animations.
+- article:
+  - link "Core":
+    - /url: https://api.jquery.com/category/core/
+  - text: "|"
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 1.7":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-1.7/
+  - text: "|"
+  - link "Removed":
+    - /url: https://api.jquery.com/category/removed/
+  - heading "jQuery.sub()" [level=1]:
+    - link "jQuery.sub()":
+      - /url: https://api.jquery.com/jQuery.sub/
+  - paragraph: Creates a new copy of jQuery whose properties and methods can be modified without affecting the original jQuery object.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 1.9":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-1.9/
+  - text: "|"
+  - link "Properties":
+    - /url: https://api.jquery.com/category/properties/
+  - text: ">"
+  - link "Properties of the Global jQuery Object":
+    - /url: https://api.jquery.com/category/properties/global-jquery-object-properties/
+  - text: "|"
+  - link "Utilities":
+    - /url: https://api.jquery.com/category/utilities/
+  - heading "jQuery.support" [level=1]:
+    - link "jQuery.support":
+      - /url: https://api.jquery.com/jQuery.support/
+  - paragraph: A collection of properties that represent the presence of different browser features or bugs; intended for jQuery’s internal use.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.5":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.5/
+  - text: "|"
+  - link "Removed":
+    - /url: https://api.jquery.com/category/removed/
+  - text: "|"
+  - link "Utilities":
+    - /url: https://api.jquery.com/category/utilities/
+  - heading "jQuery.trim()" [level=1]:
+    - link "jQuery.trim()":
+      - /url: https://api.jquery.com/jQuery.trim/
+  - paragraph: Remove the whitespace from the beginning and end of a string.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.3":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.3/
+  - text: "|"
+  - link "Removed":
+    - /url: https://api.jquery.com/category/removed/
+  - text: "|"
+  - link "Utilities":
+    - /url: https://api.jquery.com/category/utilities/
+  - heading "jQuery.type()" [level=1]:
+    - link "jQuery.type()":
+      - /url: https://api.jquery.com/jQuery.type/
+  - paragraph: Determine the internal JavaScript [[Class]] of an object.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.0":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.0/
+  - text: "|"
+  - link "Removed":
+    - /url: https://api.jquery.com/category/removed/
+  - text: "|"
+  - link "Utilities":
+    - /url: https://api.jquery.com/category/utilities/
+  - heading "jQuery.unique()" [level=1]:
+    - link "jQuery.unique()":
+      - /url: https://api.jquery.com/jQuery.unique/
+  - paragraph: Sorts an array of DOM elements, in place, with the duplicates removed. Note that this only works on arrays of DOM elements, not strings or numbers.
+- article:
+  - link "Utilities":
+    - /url: https://api.jquery.com/category/utilities/
+  - heading "jQuery.uniqueSort()" [level=1]:
+    - link "jQuery.uniqueSort()":
+      - /url: https://api.jquery.com/jQuery.uniqueSort/
+  - paragraph: Sorts an array or an array-like object of DOM elements, in place, with the duplicates removed. Note that this only works on arrays/array-likes of DOM elements, not strings or numbers.
+- article:
+  - link "Core":
+    - /url: https://api.jquery.com/category/core/
+  - text: "|"
+  - link "Deferred Object":
+    - /url: https://api.jquery.com/category/deferred-object/
+  - heading "jQuery.when()" [level=1]:
+    - link "jQuery.when()":
+      - /url: https://api.jquery.com/jQuery.when/
+  - paragraph: Provides a way to execute callback functions based on zero or more Thenable objects, usually Deferred objects that represent asynchronous events.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Keyboard Events":
+    - /url: https://api.jquery.com/category/events/keyboard-events/
+  - heading "keydown event" [level=1]:
+    - link "keydown event":
+      - /url: https://api.jquery.com/keydown/
+  - paragraph: Bind an event handler to the “keydown” event, or trigger that event on an element.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.3":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.3/
+  - text: "|"
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Keyboard Events":
+    - /url: https://api.jquery.com/category/events/keyboard-events/
+  - heading ".keydown()" [level=1]:
+    - link ".keydown()":
+      - /url: https://api.jquery.com/keydown-shorthand/
+  - paragraph: Bind an event handler to the “keydown” event, or trigger that event on an element.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Keyboard Events":
+    - /url: https://api.jquery.com/category/events/keyboard-events/
+  - heading "keypress event" [level=1]:
+    - link "keypress event":
+      - /url: https://api.jquery.com/keypress/
+  - paragraph: Bind an event handler to the “keypress” event, or trigger that event on an element.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.3":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.3/
+  - text: "|"
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Keyboard Events":
+    - /url: https://api.jquery.com/category/events/keyboard-events/
+  - heading ".keypress()" [level=1]:
+    - link ".keypress()":
+      - /url: https://api.jquery.com/keypress-shorthand/
+  - paragraph: Bind an event handler to the “keypress” event, or trigger that event on an element.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Keyboard Events":
+    - /url: https://api.jquery.com/category/events/keyboard-events/
+  - heading "keyup event" [level=1]:
+    - link "keyup event":
+      - /url: https://api.jquery.com/keyup/
+  - paragraph: Bind an event handler to the “keyup” event, or trigger that event on an element.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.3":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.3/
+  - text: "|"
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Keyboard Events":
+    - /url: https://api.jquery.com/category/events/keyboard-events/
+  - heading ".keyup()" [level=1]:
+    - link ".keyup()":
+      - /url: https://api.jquery.com/keyup-shorthand/
+  - paragraph: Bind an event handler to the “keyup” event, or trigger that event on an element.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Basic Filter":
+    - /url: https://api.jquery.com/category/selectors/basic-filter-selectors/
+  - heading ":lang() Selector" [level=1]:
+    - link ":lang() Selector":
+      - /url: https://api.jquery.com/lang-selector/
+  - paragraph: Selects all elements of the specified language.
+- article:
+  - link "Traversing":
+    - /url: https://api.jquery.com/category/traversing/
+  - text: ">"
+  - link "Filtering":
+    - /url: https://api.jquery.com/category/traversing/filtering/
+  - heading ".last()" [level=1]:
+    - link ".last()":
+      - /url: https://api.jquery.com/last/
+  - paragraph: Reduce the set of matched elements to the final one in the set.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Child Filter":
+    - /url: https://api.jquery.com/category/selectors/child-filter-selectors/
+  - heading ":last-child Selector" [level=1]:
+    - link ":last-child Selector":
+      - /url: https://api.jquery.com/last-child-selector/
+  - paragraph: Selects all elements that are the last child of their parent.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Child Filter":
+    - /url: https://api.jquery.com/category/selectors/child-filter-selectors/
+  - heading ":last-of-type Selector" [level=1]:
+    - link ":last-of-type Selector":
+      - /url: https://api.jquery.com/last-of-type-selector/
+  - paragraph: Selects all elements that are the last among siblings of the same element name.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Basic Filter":
+    - /url: https://api.jquery.com/category/selectors/basic-filter-selectors/
+  - text: "|"
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.4":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.4/
+  - text: "|"
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "jQuery Extensions":
+    - /url: https://api.jquery.com/category/selectors/jquery-selector-extensions/
+  - heading ":last Selector" [level=1]:
+    - link ":last Selector":
+      - /url: https://api.jquery.com/last-selector/
+  - paragraph: Selects the last matched element.
+- article:
+  - link "Properties":
+    - /url: https://api.jquery.com/category/properties/
+  - text: ">"
+  - link "Properties of jQuery Object Instances":
+    - /url: https://api.jquery.com/category/properties/jquery-object-instance-properties/
+  - heading ".length" [level=1]:
+    - link ".length":
+      - /url: https://api.jquery.com/length/
+  - paragraph: The number of elements in the jQuery object.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 1.7":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-1.7/
+  - text: "|"
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Event Handler Attachment":
+    - /url: https://api.jquery.com/category/events/event-handler-attachment/
+  - text: "|"
+  - link "Removed":
+    - /url: https://api.jquery.com/category/removed/
+  - heading ".live()" [level=1]:
+    - link ".live()":
+      - /url: https://api.jquery.com/live/
+  - paragraph: Attach an event handler for all elements which match the current selector, now and in the future.
+- article:
+  - link "Ajax":
+    - /url: https://api.jquery.com/category/ajax/
+  - text: ">"
+  - link "Shorthand Methods":
+    - /url: https://api.jquery.com/category/ajax/shorthand-methods/
+  - heading ".load()" [level=1]:
+    - link ".load()":
+      - /url: https://api.jquery.com/load/
+  - paragraph: Load data from the server and place the returned HTML into the matched elements.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Document Loading":
+    - /url: https://api.jquery.com/category/events/document-loading/
+  - heading "load event" [level=1]:
+    - link "load event":
+      - /url: https://api.jquery.com/load-event/
+  - paragraph: Bind an event handler to the “load” event, or trigger that event on an element.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 1.8":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-1.8/
+  - text: "|"
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Document Loading":
+    - /url: https://api.jquery.com/category/events/document-loading/
+  - text: "|"
+  - link "Removed":
+    - /url: https://api.jquery.com/category/removed/
+  - heading ".load()" [level=1]:
+    - link ".load()":
+      - /url: https://api.jquery.com/load-shorthand/
+  - paragraph: Bind an event handler to the “load” event, or trigger that event on an element.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Basic Filter":
+    - /url: https://api.jquery.com/category/selectors/basic-filter-selectors/
+  - text: "|"
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.4":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.4/
+  - text: "|"
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "jQuery Extensions":
+    - /url: https://api.jquery.com/category/selectors/jquery-selector-extensions/
+  - heading ":lt() Selector" [level=1]:
+    - link ":lt() Selector":
+      - /url: https://api.jquery.com/lt-selector/
+  - paragraph: Select all elements at an index less than index within the matched set.
+- article:
+  - link "Traversing":
+    - /url: https://api.jquery.com/category/traversing/
+  - text: ">"
+  - link "Filtering":
+    - /url: https://api.jquery.com/category/traversing/filtering/
+  - heading ".map()" [level=1]:
+    - link ".map()":
+      - /url: https://api.jquery.com/map/
+  - paragraph: Pass each element in the current matched set through a function, producing a new jQuery object containing the return values.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Mouse Events":
+    - /url: https://api.jquery.com/category/events/mouse-events/
+  - heading "mousedown event" [level=1]:
+    - link "mousedown event":
+      - /url: https://api.jquery.com/mousedown/
+  - paragraph: Bind an event handler to the “mousedown” event, or trigger that event on an element.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.3":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.3/
+  - text: "|"
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Mouse Events":
+    - /url: https://api.jquery.com/category/events/mouse-events/
+  - heading ".mousedown()" [level=1]:
+    - link ".mousedown()":
+      - /url: https://api.jquery.com/mousedown-shorthand/
+  - paragraph: Bind an event handler to the “mousedown” event, or trigger that event on an element.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Mouse Events":
+    - /url: https://api.jquery.com/category/events/mouse-events/
+  - heading "mouseenter event" [level=1]:
+    - link "mouseenter event":
+      - /url: https://api.jquery.com/mouseenter/
+  - paragraph: Bind an event handler to be fired when the mouse enters an element, or trigger that handler on an element.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.3":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.3/
+  - text: "|"
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Mouse Events":
+    - /url: https://api.jquery.com/category/events/mouse-events/
+  - heading ".mouseenter()" [level=1]:
+    - link ".mouseenter()":
+      - /url: https://api.jquery.com/mouseenter-shorthand/
+  - paragraph: Bind an event handler to the “mouseenter” event, or trigger that event on an element.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Mouse Events":
+    - /url: https://api.jquery.com/category/events/mouse-events/
+  - heading "mouseleave event" [level=1]:
+    - link "mouseleave event":
+      - /url: https://api.jquery.com/mouseleave/
+  - paragraph: Bind an event handler to be fired when the mouse leaves an element, or trigger that handler on an element.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.3":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.3/
+  - text: "|"
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Mouse Events":
+    - /url: https://api.jquery.com/category/events/mouse-events/
+  - heading ".mouseleave()" [level=1]:
+    - link ".mouseleave()":
+      - /url: https://api.jquery.com/mouseleave-shorthand/
+  - paragraph: Bind an event handler to the “mouseleave” event, or trigger that event on an element.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Mouse Events":
+    - /url: https://api.jquery.com/category/events/mouse-events/
+  - heading "mousemove event" [level=1]:
+    - link "mousemove event":
+      - /url: https://api.jquery.com/mousemove/
+  - paragraph: Bind an event handler to the “mousemove” event, or trigger that event on an element.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.3":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.3/
+  - text: "|"
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Mouse Events":
+    - /url: https://api.jquery.com/category/events/mouse-events/
+  - heading ".mousemove()" [level=1]:
+    - link ".mousemove()":
+      - /url: https://api.jquery.com/mousemove-shorthand/
+  - paragraph: Bind an event handler to the “mousemove” event, or trigger that event on an element.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Mouse Events":
+    - /url: https://api.jquery.com/category/events/mouse-events/
+  - heading "mouseout event" [level=1]:
+    - link "mouseout event":
+      - /url: https://api.jquery.com/mouseout/
+  - paragraph: Bind an event handler to the “mouseout” event, or trigger that event on an element.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.3":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.3/
+  - text: "|"
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Mouse Events":
+    - /url: https://api.jquery.com/category/events/mouse-events/
+  - heading ".mouseout()" [level=1]:
+    - link ".mouseout()":
+      - /url: https://api.jquery.com/mouseout-shorthand/
+  - paragraph: Bind an event handler to the “mouseout” event, or trigger that event on an element.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Mouse Events":
+    - /url: https://api.jquery.com/category/events/mouse-events/
+  - heading "mouseover event" [level=1]:
+    - link "mouseover event":
+      - /url: https://api.jquery.com/mouseover/
+  - paragraph: Bind an event handler to the “mouseover” event, or trigger that event on an element.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.3":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.3/
+  - text: "|"
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Mouse Events":
+    - /url: https://api.jquery.com/category/events/mouse-events/
+  - heading ".mouseover()" [level=1]:
+    - link ".mouseover()":
+      - /url: https://api.jquery.com/mouseover-shorthand/
+  - paragraph: Bind an event handler to the “mouseover” event, or trigger that event on an element.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Mouse Events":
+    - /url: https://api.jquery.com/category/events/mouse-events/
+  - heading "mouseup event" [level=1]:
+    - link "mouseup event":
+      - /url: https://api.jquery.com/mouseup/
+  - paragraph: Bind an event handler to the “mouseup” event, or trigger that event on an element.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.3":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.3/
+  - text: "|"
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Mouse Events":
+    - /url: https://api.jquery.com/category/events/mouse-events/
+  - heading ".mouseup()" [level=1]:
+    - link ".mouseup()":
+      - /url: https://api.jquery.com/mouseup-shorthand/
+  - paragraph: Bind an event handler to the “mouseup” event, or trigger that event on an element.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Attribute":
+    - /url: https://api.jquery.com/category/selectors/attribute-selectors/
+  - heading "Multiple Attribute Selector [name=”value”][name2=”value2″]" [level=1]:
+    - link "Multiple Attribute Selector [name=”value”][name2=”value2″]":
+      - /url: https://api.jquery.com/multiple-attribute-selector/
+  - paragraph: Matches elements that match all of the specified attribute filters.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Basic":
+    - /url: https://api.jquery.com/category/selectors/basic-css-selectors/
+  - heading "Multiple Selector (“selector1, selector2, selectorN”)" [level=1]:
+    - link "Multiple Selector (“selector1, selector2, selectorN”)":
+      - /url: https://api.jquery.com/multiple-selector/
+  - paragraph: Selects the combined results of all the specified selectors.
+- article:
+  - link "Traversing":
+    - /url: https://api.jquery.com/category/traversing/
+  - text: ">"
+  - link "Tree Traversal":
+    - /url: https://api.jquery.com/category/traversing/tree-traversal/
+  - heading ".next()" [level=1]:
+    - link ".next()":
+      - /url: https://api.jquery.com/next/
+  - paragraph: Get the immediately following sibling of each element in the set of matched elements. If a selector is provided, it retrieves the next sibling only if it matches that selector.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Hierarchy":
+    - /url: https://api.jquery.com/category/selectors/hierarchy-selectors/
+  - heading "Next Adjacent Selector (“prev + next”)" [level=1]:
+    - link "Next Adjacent Selector (“prev + next”)":
+      - /url: https://api.jquery.com/next-adjacent-selector/
+  - paragraph: Selects all next elements matching “next” that are immediately preceded by a sibling “prev”.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Hierarchy":
+    - /url: https://api.jquery.com/category/selectors/hierarchy-selectors/
+  - heading "Next Siblings Selector (“prev ~ siblings”)" [level=1]:
+    - link "Next Siblings Selector (“prev ~ siblings”)":
+      - /url: https://api.jquery.com/next-siblings-selector/
+  - paragraph: Selects all sibling elements that follow after the “prev” element, have the same parent, and match the filtering “siblings” selector.
+- article:
+  - link "Traversing":
+    - /url: https://api.jquery.com/category/traversing/
+  - text: ">"
+  - link "Tree Traversal":
+    - /url: https://api.jquery.com/category/traversing/tree-traversal/
+  - heading ".nextAll()" [level=1]:
+    - link ".nextAll()":
+      - /url: https://api.jquery.com/nextAll/
+  - paragraph: Get all following siblings of each element in the set of matched elements, optionally filtered by a selector.
+- article:
+  - link "Traversing":
+    - /url: https://api.jquery.com/category/traversing/
+  - text: ">"
+  - link "Tree Traversal":
+    - /url: https://api.jquery.com/category/traversing/tree-traversal/
+  - heading ".nextUntil()" [level=1]:
+    - link ".nextUntil()":
+      - /url: https://api.jquery.com/nextUntil/
+  - paragraph: Get all following siblings of each element up to but not including the element matched by the selector, DOM node, or jQuery object passed.
+- article:
+  - link "Traversing":
+    - /url: https://api.jquery.com/category/traversing/
+  - text: ">"
+  - link "Filtering":
+    - /url: https://api.jquery.com/category/traversing/filtering/
+  - text: "|"
+  - link "Traversing":
+    - /url: https://api.jquery.com/category/traversing/
+  - text: ">"
+  - link "Miscellaneous Traversing":
+    - /url: https://api.jquery.com/category/traversing/miscellaneous-traversal/
+  - heading ".not()" [level=1]:
+    - link ".not()":
+      - /url: https://api.jquery.com/not/
+  - paragraph: Remove elements from the set of matched elements.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Basic Filter":
+    - /url: https://api.jquery.com/category/selectors/basic-filter-selectors/
+  - heading ":not() Selector" [level=1]:
+    - link ":not() Selector":
+      - /url: https://api.jquery.com/not-selector/
+  - paragraph: Selects all elements that do not match the given selector.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Child Filter":
+    - /url: https://api.jquery.com/category/selectors/child-filter-selectors/
+  - heading ":nth-child() Selector" [level=1]:
+    - link ":nth-child() Selector":
+      - /url: https://api.jquery.com/nth-child-selector/
+  - paragraph: Selects all elements that are the nth-child of their parent.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Child Filter":
+    - /url: https://api.jquery.com/category/selectors/child-filter-selectors/
+  - heading ":nth-last-child() Selector" [level=1]:
+    - link ":nth-last-child() Selector":
+      - /url: https://api.jquery.com/nth-last-child-selector/
+  - paragraph: Selects all elements that are the nth-child of their parent, counting from the last element to the first.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Child Filter":
+    - /url: https://api.jquery.com/category/selectors/child-filter-selectors/
+  - heading ":nth-last-of-type() Selector" [level=1]:
+    - link ":nth-last-of-type() Selector":
+      - /url: https://api.jquery.com/nth-last-of-type-selector/
+  - paragraph: Selects all the elements that are the nth-child of their parent in relation to siblings with the same element name, counting from the last element to the first.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Child Filter":
+    - /url: https://api.jquery.com/category/selectors/child-filter-selectors/
+  - heading ":nth-of-type() Selector" [level=1]:
+    - link ":nth-of-type() Selector":
+      - /url: https://api.jquery.com/nth-of-type-selector/
+  - paragraph: Selects all elements that are the nth child of their parent in relation to siblings with the same element name.
+- article:
+  - link "Traversing":
+    - /url: https://api.jquery.com/category/traversing/
+  - text: ">"
+  - link "Filtering":
+    - /url: https://api.jquery.com/category/traversing/filtering/
+  - heading ".odd()" [level=1]:
+    - link ".odd()":
+      - /url: https://api.jquery.com/odd/
+  - paragraph: Reduce the set of matched elements to the odd ones in the set, numbered from zero.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Basic Filter":
+    - /url: https://api.jquery.com/category/selectors/basic-filter-selectors/
+  - text: "|"
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.4":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.4/
+  - text: "|"
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "jQuery Extensions":
+    - /url: https://api.jquery.com/category/selectors/jquery-selector-extensions/
+  - heading ":odd Selector" [level=1]:
+    - link ":odd Selector":
+      - /url: https://api.jquery.com/odd-selector/
+  - paragraph: Selects odd elements, zero-indexed. See also :even.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Event Handler Attachment":
+    - /url: https://api.jquery.com/category/events/event-handler-attachment/
+  - heading ".off()" [level=1]:
+    - link ".off()":
+      - /url: https://api.jquery.com/off/
+  - paragraph: Remove an event handler.
+- article:
+  - link "CSS":
+    - /url: https://api.jquery.com/category/css/
+  - text: "|"
+  - link "Offset":
+    - /url: https://api.jquery.com/category/offset/
+  - text: "|"
+  - link "Manipulation":
+    - /url: https://api.jquery.com/category/manipulation/
+  - text: ">"
+  - link "Style Properties":
+    - /url: https://api.jquery.com/category/manipulation/style-properties/
+  - heading ".offset()" [level=1]:
+    - link ".offset()":
+      - /url: https://api.jquery.com/offset/
+  - paragraph: Get the current coordinates of the first element, or set the coordinates of every element, in the set of matched elements, relative to the document.
+- article:
+  - link "Offset":
+    - /url: https://api.jquery.com/category/offset/
+  - text: "|"
+  - link "Traversing":
+    - /url: https://api.jquery.com/category/traversing/
+  - text: ">"
+  - link "Tree Traversal":
+    - /url: https://api.jquery.com/category/traversing/tree-traversal/
+  - heading ".offsetParent()" [level=1]:
+    - link ".offsetParent()":
+      - /url: https://api.jquery.com/offsetParent/
+  - paragraph: Get the closest ancestor element that is positioned.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Event Handler Attachment":
+    - /url: https://api.jquery.com/category/events/event-handler-attachment/
+  - heading ".on()" [level=1]:
+    - link ".on()":
+      - /url: https://api.jquery.com/on/
+  - paragraph: Attach an event handler function for one or more events to the selected elements.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Event Handler Attachment":
+    - /url: https://api.jquery.com/category/events/event-handler-attachment/
+  - heading ".one()" [level=1]:
+    - link ".one()":
+      - /url: https://api.jquery.com/one/
+  - paragraph: Attach a handler to an event for the elements. The handler is executed at most once per element per event type.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Child Filter":
+    - /url: https://api.jquery.com/category/selectors/child-filter-selectors/
+  - heading ":only-child Selector" [level=1]:
+    - link ":only-child Selector":
+      - /url: https://api.jquery.com/only-child-selector/
+  - paragraph: Selects all elements that are the only child of their parent.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Child Filter":
+    - /url: https://api.jquery.com/category/selectors/child-filter-selectors/
+  - heading ":only-of-type Selector" [level=1]:
+    - link ":only-of-type Selector":
+      - /url: https://api.jquery.com/only-of-type-selector/
+  - paragraph: Selects all elements that have no siblings with the same element name.
+- article:
+  - link "CSS":
+    - /url: https://api.jquery.com/category/css/
+  - text: "|"
+  - link "Dimensions":
+    - /url: https://api.jquery.com/category/dimensions/
+  - text: "|"
+  - link "Manipulation":
+    - /url: https://api.jquery.com/category/manipulation/
+  - text: ">"
+  - link "Style Properties":
+    - /url: https://api.jquery.com/category/manipulation/style-properties/
+  - heading ".outerHeight()" [level=1]:
+    - link ".outerHeight()":
+      - /url: https://api.jquery.com/outerHeight/
+  - paragraph: Get the current computed outer height (including padding, border, and optionally margin) for the first element in the set of matched elements or set the outer height of every matched element.
+- article:
+  - link "CSS":
+    - /url: https://api.jquery.com/category/css/
+  - text: "|"
+  - link "Dimensions":
+    - /url: https://api.jquery.com/category/dimensions/
+  - text: "|"
+  - link "Manipulation":
+    - /url: https://api.jquery.com/category/manipulation/
+  - text: ">"
+  - link "Style Properties":
+    - /url: https://api.jquery.com/category/manipulation/style-properties/
+  - heading ".outerWidth()" [level=1]:
+    - link ".outerWidth()":
+      - /url: https://api.jquery.com/outerWidth/
+  - paragraph: Get the current computed outer width (including padding, border, and optionally margin) for the first element in the set of matched elements or set the outer width of every matched element.
+- article:
+  - link "Traversing":
+    - /url: https://api.jquery.com/category/traversing/
+  - text: ">"
+  - link "Tree Traversal":
+    - /url: https://api.jquery.com/category/traversing/tree-traversal/
+  - heading ".parent()" [level=1]:
+    - link ".parent()":
+      - /url: https://api.jquery.com/parent/
+  - paragraph: Get the parent of each element in the current set of matched elements, optionally filtered by a selector.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Content Filter":
+    - /url: https://api.jquery.com/category/selectors/content-filter-selector/
+  - text: "|"
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "jQuery Extensions":
+    - /url: https://api.jquery.com/category/selectors/jquery-selector-extensions/
+  - heading ":parent Selector" [level=1]:
+    - link ":parent Selector":
+      - /url: https://api.jquery.com/parent-selector/
+  - paragraph: Select all elements that have at least one child node (either an element or text).
+- article:
+  - link "Traversing":
+    - /url: https://api.jquery.com/category/traversing/
+  - text: ">"
+  - link "Tree Traversal":
+    - /url: https://api.jquery.com/category/traversing/tree-traversal/
+  - heading ".parents()" [level=1]:
+    - link ".parents()":
+      - /url: https://api.jquery.com/parents/
+  - paragraph: Get the ancestors of each element in the current set of matched elements, optionally filtered by a selector.
+- article:
+  - link "Traversing":
+    - /url: https://api.jquery.com/category/traversing/
+  - text: ">"
+  - link "Tree Traversal":
+    - /url: https://api.jquery.com/category/traversing/tree-traversal/
+  - heading ".parentsUntil()" [level=1]:
+    - link ".parentsUntil()":
+      - /url: https://api.jquery.com/parentsUntil/
+  - paragraph: Get the ancestors of each element in the current set of matched elements, up to but not including the element matched by the selector, DOM node, or jQuery object.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Form":
+    - /url: https://api.jquery.com/category/selectors/form-selectors/
+  - text: "|"
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "jQuery Extensions":
+    - /url: https://api.jquery.com/category/selectors/jquery-selector-extensions/
+  - heading ":password Selector" [level=1]:
+    - link ":password Selector":
+      - /url: https://api.jquery.com/password-selector/
+  - paragraph: Selects all elements of type password.
+- article:
+  - link "CSS":
+    - /url: https://api.jquery.com/category/css/
+  - text: "|"
+  - link "Offset":
+    - /url: https://api.jquery.com/category/offset/
+  - text: "|"
+  - link "Manipulation":
+    - /url: https://api.jquery.com/category/manipulation/
+  - text: ">"
+  - link "Style Properties":
+    - /url: https://api.jquery.com/category/manipulation/style-properties/
+  - heading ".position()" [level=1]:
+    - link ".position()":
+      - /url: https://api.jquery.com/position/
+  - paragraph: Get the current coordinates of the first element in the set of matched elements, relative to the offset parent.
+- article:
+  - link "Manipulation":
+    - /url: https://api.jquery.com/category/manipulation/
+  - text: ">"
+  - link "DOM Insertion, Inside":
+    - /url: https://api.jquery.com/category/manipulation/dom-insertion-inside/
+  - heading ".prepend()" [level=1]:
+    - link ".prepend()":
+      - /url: https://api.jquery.com/prepend/
+  - paragraph: Insert content, specified by the parameter, to the beginning of each element in the set of matched elements.
+- article:
+  - link "Manipulation":
+    - /url: https://api.jquery.com/category/manipulation/
+  - text: ">"
+  - link "DOM Insertion, Inside":
+    - /url: https://api.jquery.com/category/manipulation/dom-insertion-inside/
+  - heading ".prependTo()" [level=1]:
+    - link ".prependTo()":
+      - /url: https://api.jquery.com/prependTo/
+  - paragraph: Insert every element in the set of matched elements to the beginning of the target.
+- article:
+  - link "Traversing":
+    - /url: https://api.jquery.com/category/traversing/
+  - text: ">"
+  - link "Tree Traversal":
+    - /url: https://api.jquery.com/category/traversing/tree-traversal/
+  - heading ".prev()" [level=1]:
+    - link ".prev()":
+      - /url: https://api.jquery.com/prev/
+  - paragraph: Get the immediately preceding sibling of each element in the set of matched elements. If a selector is provided, it retrieves the previous sibling only if it matches that selector.
+- article:
+  - link "Traversing":
+    - /url: https://api.jquery.com/category/traversing/
+  - text: ">"
+  - link "Tree Traversal":
+    - /url: https://api.jquery.com/category/traversing/tree-traversal/
+  - heading ".prevAll()" [level=1]:
+    - link ".prevAll()":
+      - /url: https://api.jquery.com/prevAll/
+  - paragraph: Get all preceding siblings of each element in the set of matched elements, optionally filtered by a selector, in the reverse document order.
+- article:
+  - link "Traversing":
+    - /url: https://api.jquery.com/category/traversing/
+  - text: ">"
+  - link "Tree Traversal":
+    - /url: https://api.jquery.com/category/traversing/tree-traversal/
+  - heading ".prevUntil()" [level=1]:
+    - link ".prevUntil()":
+      - /url: https://api.jquery.com/prevUntil/
+  - paragraph: Get all preceding siblings of each element up to but not including the element matched by the selector, DOM node, or jQuery object.
+- article:
+  - link "Deferred Object":
+    - /url: https://api.jquery.com/category/deferred-object/
+  - heading ".promise()" [level=1]:
+    - link ".promise()":
+      - /url: https://api.jquery.com/promise/
+  - paragraph: Return a Promise object to observe when all actions of a certain type bound to the collection, queued or not, have finished.
+- article:
+  - link "Attributes":
+    - /url: https://api.jquery.com/category/attributes/
+  - text: "|"
+  - link "Manipulation":
+    - /url: https://api.jquery.com/category/manipulation/
+  - text: ">"
+  - link "General Attributes":
+    - /url: https://api.jquery.com/category/manipulation/general-attributes/
+  - heading ".prop()" [level=1]:
+    - link ".prop()":
+      - /url: https://api.jquery.com/prop/
+  - paragraph: Get the value of a property for the first element in the set of matched elements or set one or more properties for every matched element.
+- article:
+  - link "Internals":
+    - /url: https://api.jquery.com/category/internals/
+  - heading ".pushStack()" [level=1]:
+    - link ".pushStack()":
+      - /url: https://api.jquery.com/pushStack/
+  - paragraph: Add a collection of DOM elements onto the jQuery stack.
+- article:
+  - link "Effects":
+    - /url: https://api.jquery.com/category/effects/
+  - text: ">"
+  - link "Custom":
+    - /url: https://api.jquery.com/category/effects/custom-effects/
+  - text: "|"
+  - link "Data":
+    - /url: https://api.jquery.com/category/data/
+  - text: "|"
+  - link "Utilities":
+    - /url: https://api.jquery.com/category/utilities/
+  - heading ".queue()" [level=1]:
+    - link ".queue()":
+      - /url: https://api.jquery.com/queue/
+  - paragraph: Show or manipulate the queue of functions to be executed on the matched elements.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Form":
+    - /url: https://api.jquery.com/category/selectors/form-selectors/
+  - text: "|"
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "jQuery Extensions":
+    - /url: https://api.jquery.com/category/selectors/jquery-selector-extensions/
+  - heading ":radio Selector" [level=1]:
+    - link ":radio Selector":
+      - /url: https://api.jquery.com/radio-selector/
+  - paragraph: Selects all elements of type radio.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Document Loading":
+    - /url: https://api.jquery.com/category/events/document-loading/
+  - heading ".ready()" [level=1]:
+    - link ".ready()":
+      - /url: https://api.jquery.com/ready/
+  - paragraph: Specify a function to execute when the DOM is fully loaded.
+- article:
+  - link "Manipulation":
+    - /url: https://api.jquery.com/category/manipulation/
+  - text: ">"
+  - link "DOM Removal":
+    - /url: https://api.jquery.com/category/manipulation/dom-removal/
+  - heading ".remove()" [level=1]:
+    - link ".remove()":
+      - /url: https://api.jquery.com/remove/
+  - paragraph: Remove the set of matched elements from the DOM.
+- article:
+  - link "Attributes":
+    - /url: https://api.jquery.com/category/attributes/
+  - text: "|"
+  - link "Manipulation":
+    - /url: https://api.jquery.com/category/manipulation/
+  - text: ">"
+  - link "General Attributes":
+    - /url: https://api.jquery.com/category/manipulation/general-attributes/
+  - heading ".removeAttr()" [level=1]:
+    - link ".removeAttr()":
+      - /url: https://api.jquery.com/removeAttr/
+  - paragraph: Remove an attribute from each element in the set of matched elements.
+- article:
+  - link "Attributes":
+    - /url: https://api.jquery.com/category/attributes/
+  - text: "|"
+  - link "Manipulation":
+    - /url: https://api.jquery.com/category/manipulation/
+  - text: ">"
+  - link "Class Attribute":
+    - /url: https://api.jquery.com/category/manipulation/class-attribute/
+  - text: "|"
+  - link "CSS":
+    - /url: https://api.jquery.com/category/css/
+  - heading ".removeClass()" [level=1]:
+    - link ".removeClass()":
+      - /url: https://api.jquery.com/removeClass/
+  - paragraph: Remove a single class, multiple classes, or all classes from each element in the set of matched elements.
+- article:
+  - link "Data":
+    - /url: https://api.jquery.com/category/data/
+  - text: "|"
+  - link "Miscellaneous":
+    - /url: https://api.jquery.com/category/miscellaneous/
+  - text: ">"
+  - link "Data Storage":
+    - /url: https://api.jquery.com/category/miscellaneous/data-storage/
+  - heading ".removeData()" [level=1]:
+    - link ".removeData()":
+      - /url: https://api.jquery.com/removeData/
+  - paragraph: Remove a previously-stored piece of data.
+- article:
+  - link "Attributes":
+    - /url: https://api.jquery.com/category/attributes/
+  - text: "|"
+  - link "Manipulation":
+    - /url: https://api.jquery.com/category/manipulation/
+  - text: ">"
+  - link "General Attributes":
+    - /url: https://api.jquery.com/category/manipulation/general-attributes/
+  - heading ".removeProp()" [level=1]:
+    - link ".removeProp()":
+      - /url: https://api.jquery.com/removeProp/
+  - paragraph: Remove a property for the set of matched elements.
+- article:
+  - link "Manipulation":
+    - /url: https://api.jquery.com/category/manipulation/
+  - text: ">"
+  - link "DOM Replacement":
+    - /url: https://api.jquery.com/category/manipulation/dom-replacement/
+  - heading ".replaceAll()" [level=1]:
+    - link ".replaceAll()":
+      - /url: https://api.jquery.com/replaceAll/
+  - paragraph: Replace each target element with the set of matched elements.
+- article:
+  - link "Manipulation":
+    - /url: https://api.jquery.com/category/manipulation/
+  - text: ">"
+  - link "DOM Replacement":
+    - /url: https://api.jquery.com/category/manipulation/dom-replacement/
+  - heading ".replaceWith()" [level=1]:
+    - link ".replaceWith()":
+      - /url: https://api.jquery.com/replaceWith/
+  - paragraph: Replace each element in the set of matched elements with the provided new content and return the set of elements that was removed.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Form":
+    - /url: https://api.jquery.com/category/selectors/form-selectors/
+  - text: "|"
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "jQuery Extensions":
+    - /url: https://api.jquery.com/category/selectors/jquery-selector-extensions/
+  - heading ":reset Selector" [level=1]:
+    - link ":reset Selector":
+      - /url: https://api.jquery.com/reset-selector/
+  - paragraph: Selects all elements of type reset.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Browser Events":
+    - /url: https://api.jquery.com/category/events/browser-events/
+  - heading "resize event" [level=1]:
+    - link "resize event":
+      - /url: https://api.jquery.com/resize/
+  - paragraph: Bind an event handler to the “resize” event, or trigger that event on an element.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Browser Events":
+    - /url: https://api.jquery.com/category/events/browser-events/
+  - text: "|"
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.3":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.3/
+  - heading ".resize()" [level=1]:
+    - link ".resize()":
+      - /url: https://api.jquery.com/resize-shorthand/
+  - paragraph: Bind an event handler to the “resize” event, or trigger that event on an element.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Basic Filter":
+    - /url: https://api.jquery.com/category/selectors/basic-filter-selectors/
+  - heading ":root Selector" [level=1]:
+    - link ":root Selector":
+      - /url: https://api.jquery.com/root-selector/
+  - paragraph: Selects the element that is the root of the document.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Browser Events":
+    - /url: https://api.jquery.com/category/events/browser-events/
+  - heading "scroll event" [level=1]:
+    - link "scroll event":
+      - /url: https://api.jquery.com/scroll/
+  - paragraph: Bind an event handler to the “scroll” event, or trigger that event on an element.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Browser Events":
+    - /url: https://api.jquery.com/category/events/browser-events/
+  - text: "|"
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.3":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.3/
+  - heading ".scroll()" [level=1]:
+    - link ".scroll()":
+      - /url: https://api.jquery.com/scroll-shorthand/
+  - paragraph: Bind an event handler to the “scroll” event, or trigger that event on an element.
+- article:
+  - link "CSS":
+    - /url: https://api.jquery.com/category/css/
+  - text: "|"
+  - link "Offset":
+    - /url: https://api.jquery.com/category/offset/
+  - text: "|"
+  - link "Manipulation":
+    - /url: https://api.jquery.com/category/manipulation/
+  - text: ">"
+  - link "Style Properties":
+    - /url: https://api.jquery.com/category/manipulation/style-properties/
+  - heading ".scrollLeft()" [level=1]:
+    - link ".scrollLeft()":
+      - /url: https://api.jquery.com/scrollLeft/
+  - paragraph: Get the current horizontal position of the scroll bar for the first element in the set of matched elements or set the horizontal position of the scroll bar for every matched element.
+- article:
+  - link "CSS":
+    - /url: https://api.jquery.com/category/css/
+  - text: "|"
+  - link "Offset":
+    - /url: https://api.jquery.com/category/offset/
+  - text: "|"
+  - link "Manipulation":
+    - /url: https://api.jquery.com/category/manipulation/
+  - text: ">"
+  - link "Style Properties":
+    - /url: https://api.jquery.com/category/manipulation/style-properties/
+  - heading ".scrollTop()" [level=1]:
+    - link ".scrollTop()":
+      - /url: https://api.jquery.com/scrollTop/
+  - paragraph: Get the current vertical position of the scroll bar for the first element in the set of matched elements or set the vertical position of the scroll bar for every matched element.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Form Events":
+    - /url: https://api.jquery.com/category/events/form-events/
+  - text: "|"
+  - link "Forms":
+    - /url: https://api.jquery.com/category/forms/
+  - heading "select event" [level=1]:
+    - link "select event":
+      - /url: https://api.jquery.com/select/
+  - paragraph: Bind an event handler to the “select” event, or trigger that event on an element.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.3":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.3/
+  - text: "|"
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Form Events":
+    - /url: https://api.jquery.com/category/events/form-events/
+  - heading ".select()" [level=1]:
+    - link ".select()":
+      - /url: https://api.jquery.com/select-shorthand/
+  - paragraph: Bind an event handler to the “select” event, or trigger that event on an element.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Form":
+    - /url: https://api.jquery.com/category/selectors/form-selectors/
+  - text: "|"
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "jQuery Extensions":
+    - /url: https://api.jquery.com/category/selectors/jquery-selector-extensions/
+  - heading ":selected Selector" [level=1]:
+    - link ":selected Selector":
+      - /url: https://api.jquery.com/selected-selector/
+  - paragraph: Selects all elements that are selected.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 1.7":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-1.7/
+  - text: "|"
+  - link "Internals":
+    - /url: https://api.jquery.com/category/internals/
+  - text: "|"
+  - link "Properties":
+    - /url: https://api.jquery.com/category/properties/
+  - text: ">"
+  - link "Properties of jQuery Object Instances":
+    - /url: https://api.jquery.com/category/properties/jquery-object-instance-properties/
+  - text: "|"
+  - link "Removed":
+    - /url: https://api.jquery.com/category/removed/
+  - heading ".selector" [level=1]:
+    - link ".selector":
+      - /url: https://api.jquery.com/selector/
+  - paragraph: A selector representing selector passed to jQuery(), if any, when creating the original set.
+- article:
+  - link "Forms":
+    - /url: https://api.jquery.com/category/forms/
+  - text: "|"
+  - link "Ajax":
+    - /url: https://api.jquery.com/category/ajax/
+  - text: ">"
+  - link "Helper Functions":
+    - /url: https://api.jquery.com/category/ajax/helper-functions/
+  - heading ".serialize()" [level=1]:
+    - link ".serialize()":
+      - /url: https://api.jquery.com/serialize/
+  - paragraph: Encode a set of form elements as a string for submission.
+- article:
+  - link "Forms":
+    - /url: https://api.jquery.com/category/forms/
+  - text: "|"
+  - link "Ajax":
+    - /url: https://api.jquery.com/category/ajax/
+  - text: ">"
+  - link "Helper Functions":
+    - /url: https://api.jquery.com/category/ajax/helper-functions/
+  - heading ".serializeArray()" [level=1]:
+    - link ".serializeArray()":
+      - /url: https://api.jquery.com/serializeArray/
+  - paragraph: Encode a set of form elements as an array of names and values.
+- article:
+  - link "Effects":
+    - /url: https://api.jquery.com/category/effects/
+  - text: ">"
+  - link "Basics":
+    - /url: https://api.jquery.com/category/effects/basics/
+  - heading ".show()" [level=1]:
+    - link ".show()":
+      - /url: https://api.jquery.com/show/
+  - paragraph: Display the matched elements.
+- article:
+  - link "Traversing":
+    - /url: https://api.jquery.com/category/traversing/
+  - text: ">"
+  - link "Tree Traversal":
+    - /url: https://api.jquery.com/category/traversing/tree-traversal/
+  - heading ".siblings()" [level=1]:
+    - link ".siblings()":
+      - /url: https://api.jquery.com/siblings/
+  - paragraph: Get the siblings of each element in the set of matched elements, optionally filtered by a selector.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 1.8":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-1.8/
+  - text: "|"
+  - link "Miscellaneous":
+    - /url: https://api.jquery.com/category/miscellaneous/
+  - text: ">"
+  - link "DOM Element Methods":
+    - /url: https://api.jquery.com/category/miscellaneous/dom-element-methods/
+  - text: "|"
+  - link "Removed":
+    - /url: https://api.jquery.com/category/removed/
+  - heading ".size()" [level=1]:
+    - link ".size()":
+      - /url: https://api.jquery.com/size/
+  - paragraph: Return the number of elements in the jQuery object.
+- article:
+  - link "Traversing":
+    - /url: https://api.jquery.com/category/traversing/
+  - text: ">"
+  - link "Filtering":
+    - /url: https://api.jquery.com/category/traversing/filtering/
+  - heading ".slice()" [level=1]:
+    - link ".slice()":
+      - /url: https://api.jquery.com/slice/
+  - paragraph: Reduce the set of matched elements to a subset specified by a range of indices.
+- article:
+  - link "Effects":
+    - /url: https://api.jquery.com/category/effects/
+  - text: ">"
+  - link "Sliding":
+    - /url: https://api.jquery.com/category/effects/sliding/
+  - heading ".slideDown()" [level=1]:
+    - link ".slideDown()":
+      - /url: https://api.jquery.com/slideDown/
+  - paragraph: Display the matched elements with a sliding motion.
+- article:
+  - link "Effects":
+    - /url: https://api.jquery.com/category/effects/
+  - text: ">"
+  - link "Sliding":
+    - /url: https://api.jquery.com/category/effects/sliding/
+  - heading ".slideToggle()" [level=1]:
+    - link ".slideToggle()":
+      - /url: https://api.jquery.com/slideToggle/
+  - paragraph: Display or hide the matched elements with a sliding motion.
+- article:
+  - link "Effects":
+    - /url: https://api.jquery.com/category/effects/
+  - text: ">"
+  - link "Sliding":
+    - /url: https://api.jquery.com/category/effects/sliding/
+  - heading ".slideUp()" [level=1]:
+    - link ".slideUp()":
+      - /url: https://api.jquery.com/slideUp/
+  - paragraph: Hide the matched elements with a sliding motion.
+- article:
+  - link "Effects":
+    - /url: https://api.jquery.com/category/effects/
+  - text: ">"
+  - link "Custom":
+    - /url: https://api.jquery.com/category/effects/custom-effects/
+  - heading ".stop()" [level=1]:
+    - link ".stop()":
+      - /url: https://api.jquery.com/stop/
+  - paragraph: Stop the currently-running animation on the matched elements.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Form Events":
+    - /url: https://api.jquery.com/category/events/form-events/
+  - text: "|"
+  - link "Forms":
+    - /url: https://api.jquery.com/category/forms/
+  - heading "submit event" [level=1]:
+    - link "submit event":
+      - /url: https://api.jquery.com/submit/
+  - paragraph: Bind an event handler to the “submit” event, or trigger that event on an element.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Form":
+    - /url: https://api.jquery.com/category/selectors/form-selectors/
+  - text: "|"
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "jQuery Extensions":
+    - /url: https://api.jquery.com/category/selectors/jquery-selector-extensions/
+  - heading ":submit Selector" [level=1]:
+    - link ":submit Selector":
+      - /url: https://api.jquery.com/submit-selector/
+  - paragraph: Selects all elements of type submit.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.3":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.3/
+  - text: "|"
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Form Events":
+    - /url: https://api.jquery.com/category/events/form-events/
+  - heading ".submit()" [level=1]:
+    - link ".submit()":
+      - /url: https://api.jquery.com/submit-shorthand/
+  - paragraph: Bind an event handler to the “submit” event, or trigger that event on an element.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Basic Filter":
+    - /url: https://api.jquery.com/category/selectors/basic-filter-selectors/
+  - heading ":target Selector" [level=1]:
+    - link ":target Selector":
+      - /url: https://api.jquery.com/target-selector/
+  - paragraph: Selects the target element indicated by the fragment identifier of the document’s URI.
+- article:
+  - link "Manipulation":
+    - /url: https://api.jquery.com/category/manipulation/
+  - text: ">"
+  - link "DOM Insertion, Inside":
+    - /url: https://api.jquery.com/category/manipulation/dom-insertion-inside/
+  - heading ".text()" [level=1]:
+    - link ".text()":
+      - /url: https://api.jquery.com/text/
+  - paragraph: Get the combined text contents of each element in the set of matched elements, including their descendants, or set the text contents of the matched elements.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Form":
+    - /url: https://api.jquery.com/category/selectors/form-selectors/
+  - text: "|"
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "jQuery Extensions":
+    - /url: https://api.jquery.com/category/selectors/jquery-selector-extensions/
+  - heading ":text Selector" [level=1]:
+    - link ":text Selector":
+      - /url: https://api.jquery.com/text-selector/
+  - paragraph: Selects all input elements of type text.
+- article:
+  - link "Miscellaneous":
+    - /url: https://api.jquery.com/category/miscellaneous/
+  - text: ">"
+  - link "DOM Element Methods":
+    - /url: https://api.jquery.com/category/miscellaneous/dom-element-methods/
+  - heading ".toArray()" [level=1]:
+    - link ".toArray()":
+      - /url: https://api.jquery.com/toArray/
+  - paragraph: Retrieve all the elements contained in the jQuery set, as an array.
+- article:
+  - link "Effects":
+    - /url: https://api.jquery.com/category/effects/
+  - text: ">"
+  - link "Basics":
+    - /url: https://api.jquery.com/category/effects/basics/
+  - heading ".toggle()" [level=1]:
+    - link ".toggle()":
+      - /url: https://api.jquery.com/toggle/
+  - paragraph: Display or hide the matched elements.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 1.8":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-1.8/
+  - text: "|"
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Mouse Events":
+    - /url: https://api.jquery.com/category/events/mouse-events/
+  - text: "|"
+  - link "Removed":
+    - /url: https://api.jquery.com/category/removed/
+  - heading ".toggle()" [level=1]:
+    - link ".toggle()":
+      - /url: https://api.jquery.com/toggle-event/
+  - paragraph: Bind two or more handlers to the matched elements, to be executed on alternate clicks.
+- article:
+  - link "Attributes":
+    - /url: https://api.jquery.com/category/attributes/
+  - text: "|"
+  - link "Manipulation":
+    - /url: https://api.jquery.com/category/manipulation/
+  - text: ">"
+  - link "Class Attribute":
+    - /url: https://api.jquery.com/category/manipulation/class-attribute/
+  - text: "|"
+  - link "CSS":
+    - /url: https://api.jquery.com/category/css/
+  - heading ".toggleClass()" [level=1]:
+    - link ".toggleClass()":
+      - /url: https://api.jquery.com/toggleClass/
+  - paragraph: Add or remove one or more classes from each element in the set of matched elements, depending on either the class’s presence or the value of the state argument.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Event Handler Attachment":
+    - /url: https://api.jquery.com/category/events/event-handler-attachment/
+  - heading ".trigger()" [level=1]:
+    - link ".trigger()":
+      - /url: https://api.jquery.com/trigger/
+  - paragraph: Execute all handlers and behaviors attached to the matched elements for the given event type.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Event Handler Attachment":
+    - /url: https://api.jquery.com/category/events/event-handler-attachment/
+  - heading ".triggerHandler()" [level=1]:
+    - link ".triggerHandler()":
+      - /url: https://api.jquery.com/triggerHandler/
+  - paragraph: Execute all handlers attached to an element for an event.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.0":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.0/
+  - text: "|"
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Event Handler Attachment":
+    - /url: https://api.jquery.com/category/events/event-handler-attachment/
+  - heading ".unbind()" [level=1]:
+    - link ".unbind()":
+      - /url: https://api.jquery.com/unbind/
+  - paragraph: Remove a previously-attached event handler from the elements.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 3.0":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-3.0/
+  - text: "|"
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Event Handler Attachment":
+    - /url: https://api.jquery.com/category/events/event-handler-attachment/
+  - heading ".undelegate()" [level=1]:
+    - link ".undelegate()":
+      - /url: https://api.jquery.com/undelegate/
+  - paragraph: Remove a handler from the event for all elements which match the current selector, based upon a specific set of root elements.
+- article:
+  - link "Utilities":
+    - /url: https://api.jquery.com/category/utilities/
+  - heading ".uniqueSort()" [level=1]:
+    - link ".uniqueSort()":
+      - /url: https://api.jquery.com/uniqueSort/
+  - paragraph: Sorts a jQuery object of DOM elements, in place, with the duplicates removed. Note that this only works on jQuery objects consisting of DOM elements, not strings or numbers.
+- article:
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Document Loading":
+    - /url: https://api.jquery.com/category/events/document-loading/
+  - heading "unload event" [level=1]:
+    - link "unload event":
+      - /url: https://api.jquery.com/unload/
+  - paragraph: Bind an event handler to the “unload” event, or trigger that event on an element.
+- article:
+  - link "Deprecated":
+    - /url: https://api.jquery.com/category/deprecated/
+  - text: ">"
+  - link "Deprecated 1.8":
+    - /url: https://api.jquery.com/category/deprecated/deprecated-1.8/
+  - text: "|"
+  - link "Events":
+    - /url: https://api.jquery.com/category/events/
+  - text: ">"
+  - link "Document Loading":
+    - /url: https://api.jquery.com/category/events/document-loading/
+  - text: "|"
+  - link "Removed":
+    - /url: https://api.jquery.com/category/removed/
+  - heading ".unload()" [level=1]:
+    - link ".unload()":
+      - /url: https://api.jquery.com/unload-shorthand/
+  - paragraph: Bind an event handler to the “unload” event, or trigger that event on an element.
+- article:
+  - link "Manipulation":
+    - /url: https://api.jquery.com/category/manipulation/
+  - text: ">"
+  - link "DOM Insertion, Around":
+    - /url: https://api.jquery.com/category/manipulation/dom-insertion-around/
+  - text: "|"
+  - link "Manipulation":
+    - /url: https://api.jquery.com/category/manipulation/
+  - text: ">"
+  - link "DOM Removal":
+    - /url: https://api.jquery.com/category/manipulation/dom-removal/
+  - heading ".unwrap()" [level=1]:
+    - link ".unwrap()":
+      - /url: https://api.jquery.com/unwrap/
+  - paragraph: Remove the parents of the set of matched elements from the DOM, leaving the matched elements in their place.
+- article:
+  - link "Attributes":
+    - /url: https://api.jquery.com/category/attributes/
+  - text: "|"
+  - link "Forms":
+    - /url: https://api.jquery.com/category/forms/
+  - text: "|"
+  - link "Manipulation":
+    - /url: https://api.jquery.com/category/manipulation/
+  - text: ">"
+  - link "General Attributes":
+    - /url: https://api.jquery.com/category/manipulation/general-attributes/
+  - heading ".val()" [level=1]:
+    - link ".val()":
+      - /url: https://api.jquery.com/val/
+  - paragraph: Get the current value of the first element in the set of matched elements or set the value of every matched element.
+- article:
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "jQuery Extensions":
+    - /url: https://api.jquery.com/category/selectors/jquery-selector-extensions/
+  - text: "|"
+  - link "Selectors":
+    - /url: https://api.jquery.com/category/selectors/
+  - text: ">"
+  - link "Visibility Filter":
+    - /url: https://api.jquery.com/category/selectors/visibility-filter-selectors/
+  - heading ":visible Selector" [level=1]:
+    - link ":visible Selector":
+      - /url: https://api.jquery.com/visible-selector/
+  - paragraph: Selects all elements that are visible.
+- article:
+  - link "CSS":
+    - /url: https://api.jquery.com/category/css/
+  - text: "|"
+  - link "Dimensions":
+    - /url: https://api.jquery.com/category/dimensions/
+  - text: "|"
+  - link "Manipulation":
+    - /url: https://api.jquery.com/category/manipulation/
+  - text: ">"
+  - link "Style Properties":
+    - /url: https://api.jquery.com/category/manipulation/style-properties/
+  - heading ".width()" [level=1]:
+    - link ".width()":
+      - /url: https://api.jquery.com/width/
+  - paragraph: Get the current computed width for the first element in the set of matched elements or set the width of every matched element.
+- article:
+  - link "Manipulation":
+    - /url: https://api.jquery.com/category/manipulation/
+  - text: ">"
+  - link "DOM Insertion, Around":
+    - /url: https://api.jquery.com/category/manipulation/dom-insertion-around/
+  - heading ".wrap()" [level=1]:
+    - link ".wrap()":
+      - /url: https://api.jquery.com/wrap/
+  - paragraph: Wrap an HTML structure around each element in the set of matched elements.
+- article:
+  - link "Manipulation":
+    - /url: https://api.jquery.com/category/manipulation/
+  - text: ">"
+  - link "DOM Insertion, Around":
+    - /url: https://api.jquery.com/category/manipulation/dom-insertion-around/
+  - heading ".wrapAll()" [level=1]:
+    - link ".wrapAll()":
+      - /url: https://api.jquery.com/wrapAll/
+  - paragraph: Wrap an HTML structure around all elements in the set of matched elements.
+- article:
+  - link "Manipulation":
+    - /url: https://api.jquery.com/category/manipulation/
+  - text: ">"
+  - link "DOM Insertion, Around":
+    - /url: https://api.jquery.com/category/manipulation/dom-insertion-around/
+  - heading ".wrapInner()" [level=1]:
+    - link ".wrapInner()":
+      - /url: https://api.jquery.com/wrapInner/
+  - paragraph: Wrap an HTML structure around the content of each element in the set of matched elements.
+- complementary:
+  - complementary:
+    - list:
+      - listitem:
+        - link "Ajax":
+          - /url: https://api.jquery.com/category/ajax/
+        - list:
+          - listitem:
+            - link "Global Ajax Event Handlers":
+              - /url: https://api.jquery.com/category/ajax/global-ajax-event-handlers/
+          - listitem:
+            - link "Helper Functions":
+              - /url: https://api.jquery.com/category/ajax/helper-functions/
+          - listitem:
+            - link "Low-Level Interface":
+              - /url: https://api.jquery.com/category/ajax/low-level-interface/
+          - listitem:
+            - link "Shorthand Methods":
+              - /url: https://api.jquery.com/category/ajax/shorthand-methods/
+      - listitem:
+        - link "Attributes":
+          - /url: https://api.jquery.com/category/attributes/
+      - listitem:
+        - link "Callbacks Object":
+          - /url: https://api.jquery.com/category/callbacks-object/
+      - listitem:
+        - link "Core":
+          - /url: https://api.jquery.com/category/core/
+      - listitem:
+        - link "CSS":
+          - /url: https://api.jquery.com/category/css/
+      - listitem:
+        - link "Data":
+          - /url: https://api.jquery.com/category/data/
+      - listitem:
+        - link "Deferred Object":
+          - /url: https://api.jquery.com/category/deferred-object/
+      - listitem:
+        - link "Deprecated":
+          - /url: https://api.jquery.com/category/deprecated/
+        - list:
+          - listitem:
+            - link "Deprecated 1.3":
+              - /url: https://api.jquery.com/category/deprecated/deprecated-1.3/
+          - listitem:
+            - link "Deprecated 1.7":
+              - /url: https://api.jquery.com/category/deprecated/deprecated-1.7/
+          - listitem:
+            - link "Deprecated 1.8":
+              - /url: https://api.jquery.com/category/deprecated/deprecated-1.8/
+          - listitem:
+            - link "Deprecated 1.9":
+              - /url: https://api.jquery.com/category/deprecated/deprecated-1.9/
+          - listitem:
+            - link "Deprecated 1.10 & 2.0":
+              - /url: https://api.jquery.com/category/deprecated/deprecated-1.10-and-2.0/
+          - listitem:
+            - link "Deprecated 3.0":
+              - /url: https://api.jquery.com/category/deprecated/deprecated-3.0/
+          - listitem:
+            - link "Deprecated 3.2":
+              - /url: https://api.jquery.com/category/deprecated/deprecated-3.2/
+          - listitem:
+            - link "Deprecated 3.3":
+              - /url: https://api.jquery.com/category/deprecated/deprecated-3.3/
+          - listitem:
+            - link "Deprecated 3.4":
+              - /url: https://api.jquery.com/category/deprecated/deprecated-3.4/
+          - listitem:
+            - link "Deprecated 3.5":
+              - /url: https://api.jquery.com/category/deprecated/deprecated-3.5/
+          - listitem:
+            - link "Deprecated 3.7":
+              - /url: https://api.jquery.com/category/deprecated/deprecated-3.7/
+      - listitem:
+        - link "Dimensions":
+          - /url: https://api.jquery.com/category/dimensions/
+      - listitem:
+        - link "Effects":
+          - /url: https://api.jquery.com/category/effects/
+        - list:
+          - listitem:
+            - link "Basics":
+              - /url: https://api.jquery.com/category/effects/basics/
+          - listitem:
+            - link "Custom":
+              - /url: https://api.jquery.com/category/effects/custom-effects/
+          - listitem:
+            - link "Fading":
+              - /url: https://api.jquery.com/category/effects/fading/
+          - listitem:
+            - link "Sliding":
+              - /url: https://api.jquery.com/category/effects/sliding/
+      - listitem:
+        - link "Events":
+          - /url: https://api.jquery.com/category/events/
+        - list:
+          - listitem:
+            - link "Browser Events":
+              - /url: https://api.jquery.com/category/events/browser-events/
+          - listitem:
+            - link "Document Loading":
+              - /url: https://api.jquery.com/category/events/document-loading/
+          - listitem:
+            - link "Event Handler Attachment":
+              - /url: https://api.jquery.com/category/events/event-handler-attachment/
+          - listitem:
+            - link "Event Object":
+              - /url: https://api.jquery.com/category/events/event-object/
+          - listitem:
+            - link "Form Events":
+              - /url: https://api.jquery.com/category/events/form-events/
+          - listitem:
+            - link "Keyboard Events":
+              - /url: https://api.jquery.com/category/events/keyboard-events/
+          - listitem:
+            - link "Mouse Events":
+              - /url: https://api.jquery.com/category/events/mouse-events/
+      - listitem:
+        - link "Forms":
+          - /url: https://api.jquery.com/category/forms/
+      - listitem:
+        - link "Internals":
+          - /url: https://api.jquery.com/category/internals/
+      - listitem:
+        - link "Manipulation":
+          - /url: https://api.jquery.com/category/manipulation/
+        - list:
+          - listitem:
+            - link "Class Attribute":
+              - /url: https://api.jquery.com/category/manipulation/class-attribute/
+          - listitem:
+            - link "Copying":
+              - /url: https://api.jquery.com/category/manipulation/copying/
+          - listitem:
+            - link "DOM Insertion, Around":
+              - /url: https://api.jquery.com/category/manipulation/dom-insertion-around/
+          - listitem:
+            - link "DOM Insertion, Inside":
+              - /url: https://api.jquery.com/category/manipulation/dom-insertion-inside/
+          - listitem:
+            - link "DOM Insertion, Outside":
+              - /url: https://api.jquery.com/category/manipulation/dom-insertion-outside/
+          - listitem:
+            - link "DOM Removal":
+              - /url: https://api.jquery.com/category/manipulation/dom-removal/
+          - listitem:
+            - link "DOM Replacement":
+              - /url: https://api.jquery.com/category/manipulation/dom-replacement/
+          - listitem:
+            - link "General Attributes":
+              - /url: https://api.jquery.com/category/manipulation/general-attributes/
+          - listitem:
+            - link "Style Properties":
+              - /url: https://api.jquery.com/category/manipulation/style-properties/
+      - listitem:
+        - link "Miscellaneous":
+          - /url: https://api.jquery.com/category/miscellaneous/
+        - list:
+          - listitem:
+            - link "Collection Manipulation":
+              - /url: https://api.jquery.com/category/miscellaneous/collection-manipulation/
+          - listitem:
+            - link "Data Storage":
+              - /url: https://api.jquery.com/category/miscellaneous/data-storage/
+          - listitem:
+            - link "DOM Element Methods":
+              - /url: https://api.jquery.com/category/miscellaneous/dom-element-methods/
+          - listitem:
+            - link "Setup Methods":
+              - /url: https://api.jquery.com/category/miscellaneous/setup-methods/
+      - listitem:
+        - link "Offset":
+          - /url: https://api.jquery.com/category/offset/
+      - listitem:
+        - link "Properties":
+          - /url: https://api.jquery.com/category/properties/
+        - list:
+          - listitem:
+            - link "Properties of jQuery Object Instances":
+              - /url: https://api.jquery.com/category/properties/jquery-object-instance-properties/
+          - listitem:
+            - link "Properties of the Global jQuery Object":
+              - /url: https://api.jquery.com/category/properties/global-jquery-object-properties/
+      - listitem:
+        - link "Removed":
+          - /url: https://api.jquery.com/category/removed/
+      - listitem:
+        - link "Selectors":
+          - /url: https://api.jquery.com/category/selectors/
+        - list:
+          - listitem:
+            - link "Attribute":
+              - /url: https://api.jquery.com/category/selectors/attribute-selectors/
+          - listitem:
+            - link "Basic":
+              - /url: https://api.jquery.com/category/selectors/basic-css-selectors/
+          - listitem:
+            - link "Basic Filter":
+              - /url: https://api.jquery.com/category/selectors/basic-filter-selectors/
+          - listitem:
+            - link "Child Filter":
+              - /url: https://api.jquery.com/category/selectors/child-filter-selectors/
+          - listitem:
+            - link "Content Filter":
+              - /url: https://api.jquery.com/category/selectors/content-filter-selector/
+          - listitem:
+            - link "Form":
+              - /url: https://api.jquery.com/category/selectors/form-selectors/
+          - listitem:
+            - link "Hierarchy":
+              - /url: https://api.jquery.com/category/selectors/hierarchy-selectors/
+          - listitem:
+            - link "jQuery Extensions":
+              - /url: https://api.jquery.com/category/selectors/jquery-selector-extensions/
+          - listitem:
+            - link "Visibility Filter":
+              - /url: https://api.jquery.com/category/selectors/visibility-filter-selectors/
+      - listitem:
+        - link "Traversing":
+          - /url: https://api.jquery.com/category/traversing/
+        - list:
+          - listitem:
+            - link "Filtering":
+              - /url: https://api.jquery.com/category/traversing/filtering/
+          - listitem:
+            - link "Miscellaneous Traversing":
+              - /url: https://api.jquery.com/category/traversing/miscellaneous-traversal/
+          - listitem:
+            - link "Tree Traversal":
+              - /url: https://api.jquery.com/category/traversing/tree-traversal/
+      - listitem:
+        - link "Utilities":
+          - /url: https://api.jquery.com/category/utilities/
+      - listitem:
+        - link "Version":
+          - /url: https://api.jquery.com/category/version/
+        - list:
+          - listitem:
+            - link "Version 1.0":
+              - /url: https://api.jquery.com/category/version/1.0/
+          - listitem:
+            - link "Version 1.0.4":
+              - /url: https://api.jquery.com/category/version/1.0.4/
+          - listitem:
+            - link "Version 1.1":
+              - /url: https://api.jquery.com/category/version/1.1/
+          - listitem:
+            - link "Version 1.1.2":
+              - /url: https://api.jquery.com/category/version/1.1.2/
+          - listitem:
+            - link "Version 1.1.3":
+              - /url: https://api.jquery.com/category/version/1.1.3/
+          - listitem:
+            - link "Version 1.1.4":
+              - /url: https://api.jquery.com/category/version/1.1.4/
+          - listitem:
+            - link "Version 1.2":
+              - /url: https://api.jquery.com/category/version/1.2/
+          - listitem:
+            - link "Version 1.2.3":
+              - /url: https://api.jquery.com/category/version/1.2.3/
+          - listitem:
+            - link "Version 1.2.6":
+              - /url: https://api.jquery.com/category/version/1.2.6/
+          - listitem:
+            - link "Version 1.3":
+              - /url: https://api.jquery.com/category/version/1.3/
+          - listitem:
+            - link "Version 1.4":
+              - /url: https://api.jquery.com/category/version/1.4/
+          - listitem:
+            - link "Version 1.4.1":
+              - /url: https://api.jquery.com/category/version/1.4.1/
+          - listitem:
+            - link "Version 1.4.2":
+              - /url: https://api.jquery.com/category/version/1.4.2/
+          - listitem:
+            - link "Version 1.4.3":
+              - /url: https://api.jquery.com/category/version/1.4.3/
+          - listitem:
+            - link "Version 1.4.4":
+              - /url: https://api.jquery.com/category/version/1.4.4/
+          - listitem:
+            - link "Version 1.5":
+              - /url: https://api.jquery.com/category/version/1.5/
+          - listitem:
+            - link "Version 1.5.1":
+              - /url: https://api.jquery.com/category/version/1.5.1/
+          - listitem:
+            - link "Version 1.6":
+              - /url: https://api.jquery.com/category/version/1.6/
+          - listitem:
+            - link "Version 1.7":
+              - /url: https://api.jquery.com/category/version/1.7/
+          - listitem:
+            - link "Version 1.8":
+              - /url: https://api.jquery.com/category/version/1.8/
+          - listitem:
+            - link "Version 1.9":
+              - /url: https://api.jquery.com/category/version/1.9/
+          - listitem:
+            - link "Version 1.11 & 2.1":
+              - /url: https://api.jquery.com/category/version/1.11-and-2.1/
+          - listitem:
+            - link "Version 1.12 & 2.2":
+              - /url: https://api.jquery.com/category/version/1.12-and-2.2/
+          - listitem:
+            - link "Version 3.0":
+              - /url: https://api.jquery.com/category/version/3.0/
+          - listitem:
+            - link "Version 3.1":
+              - /url: https://api.jquery.com/category/version/3.1/
+          - listitem:
+            - link "Version 3.2":
+              - /url: https://api.jquery.com/category/version/3.2/
+          - listitem:
+            - link "Version 3.3":
+              - /url: https://api.jquery.com/category/version/3.3/
+          - listitem:
+            - link "Version 3.4":
+              - /url: https://api.jquery.com/category/version/3.4/
+          - listitem:
+            - link "Version 3.5":
+              - /url: https://api.jquery.com/category/version/3.5/
+          - listitem:
+            - link "Version 3.6":
+              - /url: https://api.jquery.com/category/version/3.6/
+          - listitem:
+            - link "Version 3.7":
+              - /url: https://api.jquery.com/category/version/3.7/
+          - listitem:
+            - link "Version 3.8":
+              - /url: https://api.jquery.com/category/version/3.8/
+          - listitem:
+            - link "Version 4.0":
+              - /url: https://api.jquery.com/category/version/4.0/
+          - listitem:
+            - link "Version 4.1":
+              - /url: https://api.jquery.com/category/version/4.1/
+- contentinfo:
+  - heading "Books" [level=3]
+  - list:
+    - listitem:
+      - link "Learning jQuery 4th Edition by Karl Swedberg and Jonathan Chaffer Learning jQuery Fourth Edition Karl Swedberg and Jonathan Chaffer":
+        - /url: https://www.packtpub.com/en-us/product/learning-jquery-fourth-edition-9781782163152
+        - img "Learning jQuery 4th Edition by Karl Swedberg and Jonathan Chaffer"
+        - text: Learning jQuery Fourth Edition Karl Swedberg and Jonathan Chaffer
+    - listitem:
+      - link "jQuery in Action by Bear Bibeault, Yehuda Katz, and Aurelio De Rosa jQuery in Action Bear Bibeault, Yehuda Katz, and Aurelio De Rosa":
+        - /url: https://www.manning.com/books/jquery-in-action-third-edition
+        - img "jQuery in Action by Bear Bibeault, Yehuda Katz, and Aurelio De Rosa"
+        - text: jQuery in Action Bear Bibeault, Yehuda Katz, and Aurelio De Rosa
+    - listitem:
+      - link "jQuery Succinctly by Cody Lindley jQuery Succinctly Cody Lindley":
+        - /url: https://www.syncfusion.com/ebooks/jquery
+        - img "jQuery Succinctly by Cody Lindley"
+        - text: jQuery Succinctly Cody Lindley
+  - list:
+    - listitem:
+      - link " Learning Center":
+        - /url: https://learn.jquery.com/
+    - listitem:
+      - link " Chat":
+        - /url: https://jquery.com/support/
+    - listitem:
+      - link " Twitter":
+        - /url: https://twitter.com/jquery
+    - listitem:
+      - link " GitHub":
+        - /url: https://github.com/jquery
+  - paragraph:
+    - text: Copyright 2026
+    - link "OpenJS Foundation":
+      - /url: https://openjsf.org/
+    - text: and jQuery contributors. All rights reserved. See
+    - link "jQuery License":
+      - /url: https://jquery.com/license/
+    - text: for more information. The
+    - link "OpenJS Foundation":
+      - /url: https://openjsf.org/
+    - text: has registered trademarks and uses trademarks. For a list of trademarks of the
+    - link "OpenJS Foundation":
+      - /url: https://openjsf.org/
+    - text: ", please see our"
+    - link "Trademark Policy":
+      - /url: https://trademark-policy.openjsf.org/
+    - text: and
+    - link "Trademark List":
+      - /url: https://trademark-list.openjsf.org/
+    - text: . Trademarks and logos not indicated on the
+    - link "list of OpenJS Foundation trademarks":
+      - /url: https://trademark-list.openjsf.org/
+    - text: are trademarks™ or registered® trademarks of their respective holders. Use of them does not imply any affiliation with or endorsement by them. OpenJS Foundation
+    - link "Terms of Use":
+      - /url: https://terms-of-use.openjsf.org/
+    - text: ","
+    - link "Privacy":
+      - /url: https://privacy-policy.openjsf.org/
+    - text: ","
+    - link "Code of Conduct":
+      - /url: https://code-of-conduct.openjsf.org/
+    - text: ", and"
+    - link "Cookie":
+      - /url: https://www.linuxfoundation.org/cookies
+    - text: Policies also apply.
+  - paragraph:
+    - link "Web hosting by Digital Ocean":
+      - /url: https://www.digitalocean.com/?refcode=aa1a2e950a73&utm_campaign=Referral_Invite&utm_medium=Referral_Program&utm_source=badge
+    - text: "|"
+    - link "CDN by Fastly":
+      - /url: https://www.fastly.com/
+    - text: "|"
+    - link "Powered by WordPress":
+      - /url: https://wordpress.org/

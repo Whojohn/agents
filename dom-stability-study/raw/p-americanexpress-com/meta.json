@@ -1,0 +1,29 @@
+{
+ "slug": "p-americanexpress-com",
+ "url": "https://americanexpress.com/",
+ "measure_url": "",
+ "started": "2026-12-10T08:25:35.432Z",
+ "runs": {
+  "run1": {
+   "status": "blocked",
+   "http": 200,
+   "blocked": true,
+   "reasons": [
+    "near-empty page (textLen 0)"
+   ],
+   "title": "",
+   "textLen": 0,
+   "log": [
+    "goto 200 1666ms",
+    "load: networkidle TIMEOUT after 30000ms",
+    "load: quiet TIMEOUT 1000ms (inflight 2)"
+   ]
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "result": "skipped: near-empty page (textLen 0)"
+}

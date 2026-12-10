@@ -1,0 +1,980 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - banner [ref=e3]:
+      - note [ref=e4]:
+        - paragraph [ref=e5]: Xquik is not affiliated with or endorsed by X Corp.
+      - navigation "Main Navigation" [ref=e6]:
+        - link "Xquik" [ref=e7] [cursor=pointer]:
+          - /url: https://xquik.com/en
+        - button "Tools" [ref=e12] [cursor=pointer]
+        - generic [ref=e22]:
+          - generic [ref=e23]:
+            - link "Docs" [ref=e24] [cursor=pointer]:
+              - /url: https://docs.xquik.com/api-reference/overview
+            - link "MCP" [ref=e31] [cursor=pointer]:
+              - /url: https://docs.xquik.com/mcp/overview
+            - link "Skill" [ref=e36] [cursor=pointer]:
+              - /url: https://skills.sh/xquik-dev/x-twitter-scraper/x-twitter-scraper
+            - link "Pricing" [ref=e41] [cursor=pointer]:
+              - /url: /en#pricing
+          - generic [ref=e48]:
+            - button "Search" [ref=e49] [cursor=pointer]
+            - 'button "Language & currency: English, USD" [ref=e51] [cursor=pointer]':
+              - generic [ref=e54]: EN
+              - generic [aria-hidden] [ref=e55]: ·
+              - generic [ref=e56]: $
+            - link "Log In / Sign Up" [ref=e57] [cursor=pointer]:
+              - /url: https://dashboard.xquik.com/en/login
+    - main [ref=e59]:
+      - generic [ref=e60]:
+        - generic [ref=e61]:
+          - generic [ref=e62]:
+            - heading "World's fastest & cheapest X (Twitter) API alternative" [level=1] [ref=e65]
+            - paragraph [ref=e67]: Search & scrape posts, replies, profiles, followers & much more. Monitor new posts every second. Manage unlimited X accounts. Post tweets, reply, like, repost & send DMs.
+            - generic [ref=e68]:
+              - link "Start now" [ref=e69] [cursor=pointer]:
+                - /url: https://dashboard.xquik.com/en/signup
+              - button "Copy prompt" [ref=e70] [cursor=pointer]
+          - list [ref=e73]:
+            - listitem [ref=e74]:
+              - link "Apify. Reply scraper" [ref=e75] [cursor=pointer]:
+                - /url: https://apify.com/xquik
+                - generic [ref=e76]: Apify
+            - listitem [ref=e90]:
+              - link "RapidAPI. X data APIs" [ref=e91] [cursor=pointer]:
+                - /url: https://rapidapi.com/xquik-xquik-default/api/x-tweet-scraper-api
+                - generic [ref=e92]: RapidAPI
+            - listitem [ref=e106]:
+              - link "Convex. Components Directory listing. No numerical rating verified" [ref=e107] [cursor=pointer]:
+                - /url: https://www.convex.dev/components/convex-xquik
+                - generic [ref=e108]: Convex
+            - listitem [ref=e122]:
+              - link "OpenSSF. Open-source best practices, self-assessed" [ref=e123] [cursor=pointer]:
+                - /url: https://www.bestpractices.dev/projects/13731
+                - generic [ref=e124]: OpenSSF
+            - listitem [ref=e138]:
+              - link "Socket. npm package vulnerability score" [ref=e139] [cursor=pointer]:
+                - /url: https://socket.dev/npm/package/x-twitter-scraper/overview
+                - generic [ref=e140]: Socket
+            - listitem [ref=e154]:
+              - link "Ora. AI agent readiness" [ref=e155] [cursor=pointer]:
+                - /url: https://ora.ai/score/xquik.com
+                - generic [ref=e156]: Ora
+            - listitem [ref=e170]:
+              - link "Glama. MCP tool quality" [ref=e171] [cursor=pointer]:
+                - /url: https://glama.ai/mcp/servers/Xquik-dev/x-twitter-scraper
+                - generic [ref=e172]: Glama
+            - listitem [ref=e186]:
+              - link "APIs.io. API readiness" [ref=e187] [cursor=pointer]:
+                - /url: https://apis.io/providers/xquik-api/
+                - generic [ref=e188]: APIs.io
+            - listitem [ref=e202]:
+              - link "Agent Ready. AI agent readiness" [ref=e203] [cursor=pointer]:
+                - /url: https://isitagentready.com/?url=xquik.com
+                - generic [ref=e204]: Agent Ready
+            - listitem [ref=e218]:
+              - link "Mintlify. Documentation readiness for AI agents" [ref=e219] [cursor=pointer]:
+                - /url: https://www.mintlify.com/score/xquik
+                - generic [ref=e220]: Mintlify
+          - region [ref=e234]:
+            - list [ref=e235]:
+              - listitem [ref=e236]: "@BarackObama posted a new tweet"
+              - listitem [ref=e237]: A new tweet matched "Barack Obama"
+              - listitem [ref=e238]: "@realDonaldTrump updated their bio"
+              - listitem [ref=e239]: A new reply matched "Donald Trump" lang:en
+              - listitem [ref=e240]: "@Lagarde changed their pinned post"
+              - listitem [ref=e241]: A tweet with media matched "Christine Lagarde" OR "ECB"
+            - heading "Get real-time X (Twitter) activity in milliseconds for $0.0036/hour" [level=2] [ref=e242]
+            - generic [ref=e246]:
+              - generic [ref=e248]:
+                - generic [aria-hidden] [ref=e250]: B
+                - generic [ref=e251]:
+                  - strong [ref=e252]: "@BarackObama"
+                  - text: posted a new tweet
+              - generic [ref=e254]:
+                - generic [aria-hidden] [ref=e256]: B
+                - generic [ref=e257]:
+                  - text: A new tweet matched
+                  - strong [ref=e258]: "\"Barack Obama\""
+              - generic [ref=e260]:
+                - generic [aria-hidden] [ref=e262]: R
+                - generic [ref=e263]:
+                  - strong [ref=e264]: "@realDonaldTrump"
+                  - text: updated their bio
+              - generic [ref=e266]:
+                - generic [aria-hidden] [ref=e268]: R
+                - generic [ref=e269]:
+                  - text: A new reply matched
+                  - strong [ref=e270]: "\"Donald Trump\" lang:en"
+          - region [ref=e271]:
+            - list [ref=e272]:
+              - listitem [ref=e273]: Your @account3 posted about interest rates
+              - listitem [ref=e274]: Your @account7 replied to @OPECSecretariat's tweet
+              - listitem [ref=e275]: Your @account242 liked @EU_Commission's tweet
+              - listitem [ref=e276]: Your @account195 retweeted @Lagarde
+              - listitem [ref=e277]: Your @account28 replied to @bankofengland's tweet
+              - listitem [ref=e278]: Your @account86 posted photos
+            - heading "AI agents post, reply & more on thousands of X accounts, from $0.0012 per action" [level=2] [ref=e279]
+          - region [ref=e284]:
+            - heading "Research, write & post from your AI chat, from $0.00012 per tweet" [level=2] [ref=e285]
+            - generic [ref=e286]:
+              - paragraph [ref=e287]: "You: Use Xquik to find all Coca-Cola tweets from verified accounts with over 1,000 followers. Pick the ones with the most engagement. Then write 50 original tweets for our brand. Post one to each of our 50 X accounts."
+              - paragraph [ref=e288]: "Assistant: I'll use Xquik to collect the tweets and check their engagement. Then I'll write 50 original posts in your brand's voice. I'll publish one per account. Done. Your 50 posts are live. Used the highest-engagement Coca-Cola tweets from verified accounts with over 1,000 followers. Wrote 50 original posts in your brand's voice and published one per account."
+            - generic [ref=e289]:
+              - generic [ref=e291]:
+                - region [ref=e292]:
+                  - heading "AI chatbots" [level=3] [ref=e293]
+                  - list [ref=e295]:
+                    - listitem [ref=e296]:
+                      - link "Open in ChatGPT" [ref=e297] [cursor=pointer]:
+                        - /url: https://chatgpt.com/?q=Read+the+latest+official+ChatGPT+and+Xquik+MCP+docs.+Set+up+the+Xquik+MCP+server+or+connector+in+ChatGPT.+Test+the+connection.+If+you+cannot+finish+the+setup%2C+give+me+the+exact+steps.
+                        - generic [ref=e298]: ChatGPT
+                    - listitem [ref=e299]:
+                      - link "Open in Claude" [ref=e300] [cursor=pointer]:
+                        - /url: https://claude.ai/new?q=Read+the+latest+official+Claude+and+Xquik+MCP+docs.+Set+up+the+Xquik+MCP+server+or+connector+in+Claude.+Test+the+connection.+If+you+cannot+finish+the+setup%2C+give+me+the+exact+steps.
+                        - generic [ref=e301]: Claude
+                    - listitem [ref=e302]:
+                      - button "Open in Gemini" [ref=e303] [cursor=pointer]:
+                        - generic [ref=e304]: Gemini
+                    - listitem [ref=e305]:
+                      - button "Open in Copilot" [ref=e306] [cursor=pointer]:
+                        - generic [ref=e307]: Copilot
+                    - listitem [ref=e308]:
+                      - link "Open in DeepSeek" [ref=e309] [cursor=pointer]:
+                        - /url: https://chat.deepseek.com/?q=Read+the+latest+official+DeepSeek+and+Xquik+MCP+docs.+Set+up+the+Xquik+MCP+server+or+connector+in+DeepSeek.+Test+the+connection.+If+you+cannot+finish+the+setup%2C+give+me+the+exact+steps.
+                        - generic [ref=e310]: DeepSeek
+                    - listitem [ref=e311]:
+                      - button "Open in Kimi" [ref=e312] [cursor=pointer]:
+                        - generic [ref=e313]: Kimi
+                    - listitem [ref=e314]:
+                      - link "Open in Grok" [ref=e315] [cursor=pointer]:
+                        - /url: https://grok.com/?q=Read+the+latest+official+Grok+and+Xquik+MCP+docs.+Set+up+the+Xquik+MCP+server+or+connector+in+Grok.+Test+the+connection.+If+you+cannot+finish+the+setup%2C+give+me+the+exact+steps.
+                        - generic [ref=e316]: Grok
+                    - listitem [ref=e317]:
+                      - link "Open in Perplexity" [ref=e318] [cursor=pointer]:
+                        - /url: https://www.perplexity.ai/search?q=Read+the+latest+official+Perplexity+and+Xquik+MCP+docs.+Set+up+the+Xquik+MCP+server+or+connector+in+Perplexity.+Test+the+connection.+If+you+cannot+finish+the+setup%2C+give+me+the+exact+steps.
+                        - generic [ref=e319]: Perplexity
+                    - listitem [ref=e320]:
+                      - link "Open in Le Chat" [ref=e321] [cursor=pointer]:
+                        - /url: https://chat.mistral.ai/chat?q=Read+the+latest+official+Le+Chat+and+Xquik+MCP+docs.+Set+up+the+Xquik+MCP+server+or+connector+in+Le+Chat.+Test+the+connection.+If+you+cannot+finish+the+setup%2C+give+me+the+exact+steps.
+                        - generic [ref=e322]: Le Chat
+                    - listitem [ref=e323]:
+                      - link "Open in Qwen" [ref=e324] [cursor=pointer]:
+                        - /url: https://chat.qwen.ai/?text=Read+the+latest+official+Qwen+and+Xquik+MCP+docs.+Set+up+the+Xquik+MCP+server+or+connector+in+Qwen.+Test+the+connection.+If+you+cannot+finish+the+setup%2C+give+me+the+exact+steps.
+                        - generic [ref=e325]: Qwen
+                - region [ref=e326]:
+                  - heading "Coding agents" [level=3] [ref=e327]
+                  - list [ref=e329]:
+                    - listitem [ref=e330]:
+                      - button "Copy the Any coding agent setup prompt" [ref=e331] [cursor=pointer]:
+                        - generic [ref=e332]: Any coding agent
+                    - listitem [ref=e333]:
+                      - link "Open in Codex" [ref=e334] [cursor=pointer]:
+                        - /url: codex://threads/new?prompt=Read+the+latest+official+Codex+and+Xquik+MCP+docs.+Set+up+Xquik+in+Codex+and+test+the+connection.+If+you+cannot+finish+the+setup%2C+give+me+the+exact+steps.
+                        - generic [ref=e335]: Codex
+                    - listitem [ref=e336]:
+                      - link "Open in Claude Code" [ref=e337] [cursor=pointer]:
+                        - /url: claude-cli://open?q=Read+the+latest+official+Claude+Code+and+Xquik+MCP+docs.+Set+up+Xquik+in+Claude+Code+and+test+the+connection.+If+you+cannot+finish+the+setup%2C+give+me+the+exact+steps.
+                        - generic [ref=e338]: Claude Code
+                    - listitem [ref=e339]:
+                      - link "Open in Cursor" [ref=e340] [cursor=pointer]:
+                        - /url: https://cursor.com/link/prompt?text=Read+the+latest+official+Cursor+and+Xquik+MCP+docs.+Set+up+Xquik+in+Cursor+and+test+the+connection.+If+you+cannot+finish+the+setup%2C+give+me+the+exact+steps.
+                        - generic [ref=e341]: Cursor
+                    - listitem [ref=e342]:
+                      - button "Copy the Devin Desktop setup prompt" [ref=e343] [cursor=pointer]:
+                        - generic [ref=e344]: Devin Desktop
+                    - listitem [ref=e345]:
+                      - button "Copy the GitHub Copilot setup prompt" [ref=e346] [cursor=pointer]:
+                        - generic [ref=e347]: GitHub Copilot
+                    - listitem [ref=e348]:
+                      - button "Copy the Gemini CLI setup prompt" [ref=e349] [cursor=pointer]:
+                        - generic [ref=e350]: Gemini CLI
+                    - listitem [ref=e351]:
+                      - button "Copy the OpenCode setup prompt" [ref=e352] [cursor=pointer]:
+                        - generic [ref=e353]: OpenCode
+                    - listitem [ref=e354]:
+                      - button "Copy the Cline setup prompt" [ref=e355] [cursor=pointer]:
+                        - generic [ref=e356]: Cline
+                    - listitem [ref=e357]:
+                      - button "Copy the Pi setup prompt" [ref=e358] [cursor=pointer]:
+                        - generic [ref=e359]: Pi
+                    - listitem [ref=e360]:
+                      - button "Copy the Aider setup prompt" [ref=e361] [cursor=pointer]:
+                        - generic [ref=e362]: Aider
+                    - listitem [ref=e363]:
+                      - button "Copy the OpenClaw setup prompt" [ref=e364] [cursor=pointer]:
+                        - generic [ref=e366]: OpenClaw
+                    - listitem [ref=e367]:
+                      - button "Copy the Hermes setup prompt" [ref=e368] [cursor=pointer]:
+                        - generic [ref=e370]: Hermes
+              - generic [aria-hidden] [ref=e371]:
+                - generic [ref=e372]: ChatGPT
+                - paragraph [ref=e390]: Ask anything
+        - generic [ref=e397]:
+          - generic [ref=e398]:
+            - heading "Subscribe & save up to 20%" [level=2] [ref=e399]
+            - paragraph [ref=e402]: Unused monthly credits roll over. If you run out, add extra credits from $10 and keep going.
+          - generic [ref=e403]:
+            - generic [ref=e405]:
+              - generic [ref=e406]: More than enough
+              - generic [ref=e410]:
+                - heading "Starter" [level=2] [ref=e411]
+                - paragraph [ref=e412]:
+                  - generic [ref=e413]: $20
+                  - generic [ref=e414]: /mo
+              - generic [ref=e415]:
+                - paragraph [ref=e416]: 140,000 credits/month
+                - paragraph [ref=e417]: Unused credits carry over.
+                - paragraph [ref=e418]: With your credits, you can scrape 140,000 tweets or profiles, or post 4,666 tweets.
+              - link "Choose Starter" [ref=e420] [cursor=pointer]:
+                - /url: https://dashboard.xquik.com/en/signup?plan=starter
+            - generic [ref=e423]:
+              - generic [ref=e424]:
+                - heading "Pro" [level=2] [ref=e425]
+                - paragraph [ref=e426]:
+                  - generic [ref=e427]: $99
+                  - generic [ref=e428]: /mo
+              - generic [ref=e429]:
+                - paragraph [ref=e430]: 770,000 credits/month
+                - paragraph [ref=e431]: Unused credits carry over.
+                - paragraph [ref=e432]: With your credits, you can scrape 770,000 tweets or profiles, or post 25,666 tweets.
+              - link "Choose Pro" [ref=e434] [cursor=pointer]:
+                - /url: https://dashboard.xquik.com/en/signup?plan=pro
+            - generic [ref=e437]:
+              - generic [ref=e438]:
+                - heading "Business" [level=2] [ref=e439]
+                - paragraph [ref=e440]:
+                  - generic [ref=e441]: $199
+                  - generic [ref=e442]: /mo
+              - generic [ref=e443]:
+                - paragraph [ref=e444]: 1,670,000 credits/month
+                - paragraph [ref=e445]: Unused credits carry over.
+                - paragraph [ref=e446]: With your credits, you can scrape 1,670,000 tweets or profiles, or post 55,666 tweets.
+              - link "Choose Business" [ref=e448] [cursor=pointer]:
+                - /url: https://dashboard.xquik.com/en/signup?plan=business
+          - generic [ref=e450]:
+            - generic [ref=e451]:
+              - heading "Don't want a subscription?" [level=2] [ref=e452]
+              - paragraph [ref=e455]: Top up once with no subscription. Your credits never expire.
+            - list "Don't want a subscription?" [ref=e456]:
+              - listitem [ref=e457]:
+                - generic [ref=e458]: More than enough
+                - link "$10 +66,666 credits" [ref=e462] [cursor=pointer]:
+                  - /url: https://dashboard.xquik.com/en/signup?plan=topup-10
+                  - generic [ref=e463]:
+                    - generic [ref=e464]: $10
+                    - generic [ref=e465]: +66,666 credits
+              - listitem [ref=e467]:
+                - link "$25 +166,666 credits" [ref=e468] [cursor=pointer]:
+                  - /url: https://dashboard.xquik.com/en/signup?plan=topup-25
+                  - generic [ref=e469]:
+                    - generic [ref=e470]: $25
+                    - generic [ref=e471]: +166,666 credits
+              - listitem [ref=e473]:
+                - link "$50 +333,333 credits" [ref=e474] [cursor=pointer]:
+                  - /url: https://dashboard.xquik.com/en/signup?plan=topup-50
+                  - generic [ref=e475]:
+                    - generic [ref=e476]: $50
+                    - generic [ref=e477]: +333,333 credits
+              - listitem [ref=e479]:
+                - link "$100 +666,666 credits" [ref=e480] [cursor=pointer]:
+                  - /url: https://dashboard.xquik.com/en/signup?plan=topup-100
+                  - generic [ref=e481]:
+                    - generic [ref=e482]: $100
+                    - generic [ref=e483]: +666,666 credits
+        - generic [ref=e486]:
+          - region [ref=e487]:
+            - heading "Use Xquik with AI chatbots" [level=2] [ref=e489]
+            - generic [ref=e493]:
+              - link "Open in ChatGPT" [ref=e494] [cursor=pointer]:
+                - /url: https://chatgpt.com/?q=Read+the+latest+official+ChatGPT+and+Xquik+MCP+docs.+Set+up+the+Xquik+MCP+server+or+connector+in+ChatGPT.+Test+the+connection.+If+you+cannot+finish+the+setup%2C+give+me+the+exact+steps.
+                - generic [ref=e495]: ChatGPT
+              - link "Open in Claude" [ref=e496] [cursor=pointer]:
+                - /url: https://claude.ai/new?q=Read+the+latest+official+Claude+and+Xquik+MCP+docs.+Set+up+the+Xquik+MCP+server+or+connector+in+Claude.+Test+the+connection.+If+you+cannot+finish+the+setup%2C+give+me+the+exact+steps.
+                - generic [ref=e497]: Claude
+              - button "Open in Gemini" [ref=e498] [cursor=pointer]:
+                - generic [ref=e499]: Gemini
+              - button "Open in Copilot" [ref=e500] [cursor=pointer]:
+                - generic [ref=e501]: Copilot
+              - link "Open in DeepSeek" [ref=e502] [cursor=pointer]:
+                - /url: https://chat.deepseek.com/?q=Read+the+latest+official+DeepSeek+and+Xquik+MCP+docs.+Set+up+the+Xquik+MCP+server+or+connector+in+DeepSeek.+Test+the+connection.+If+you+cannot+finish+the+setup%2C+give+me+the+exact+steps.
+                - generic [ref=e503]: DeepSeek
+              - button "Open in Kimi" [ref=e504] [cursor=pointer]:
+                - generic [ref=e505]: Kimi
+              - link "Open in Grok" [ref=e506] [cursor=pointer]:
+                - /url: https://grok.com/?q=Read+the+latest+official+Grok+and+Xquik+MCP+docs.+Set+up+the+Xquik+MCP+server+or+connector+in+Grok.+Test+the+connection.+If+you+cannot+finish+the+setup%2C+give+me+the+exact+steps.
+                - generic [ref=e507]: Grok
+              - link "Open in Perplexity" [ref=e508] [cursor=pointer]:
+                - /url: https://www.perplexity.ai/search?q=Read+the+latest+official+Perplexity+and+Xquik+MCP+docs.+Set+up+the+Xquik+MCP+server+or+connector+in+Perplexity.+Test+the+connection.+If+you+cannot+finish+the+setup%2C+give+me+the+exact+steps.
+                - generic [ref=e509]: Perplexity
+              - link "Open in Le Chat" [ref=e510] [cursor=pointer]:
+                - /url: https://chat.mistral.ai/chat?q=Read+the+latest+official+Le+Chat+and+Xquik+MCP+docs.+Set+up+the+Xquik+MCP+server+or+connector+in+Le+Chat.+Test+the+connection.+If+you+cannot+finish+the+setup%2C+give+me+the+exact+steps.
+                - generic [ref=e511]: Le Chat
+              - link "Open in Qwen" [ref=e512] [cursor=pointer]:
+                - /url: https://chat.qwen.ai/?text=Read+the+latest+official+Qwen+and+Xquik+MCP+docs.+Set+up+the+Xquik+MCP+server+or+connector+in+Qwen.+Test+the+connection.+If+you+cannot+finish+the+setup%2C+give+me+the+exact+steps.
+                - generic [ref=e513]: Qwen
+          - region [ref=e514]:
+            - heading "Use Xquik with coding agents" [level=2] [ref=e516]
+            - generic [ref=e520]:
+              - button "Copy the Any coding agent setup prompt" [ref=e521] [cursor=pointer]:
+                - generic [ref=e522]: Any coding agent
+              - link "Open in Codex" [ref=e523] [cursor=pointer]:
+                - /url: codex://threads/new?prompt=Read+the+latest+official+Codex+and+Xquik+MCP+docs.+Set+up+Xquik+in+Codex+and+test+the+connection.+If+you+cannot+finish+the+setup%2C+give+me+the+exact+steps.
+                - generic [ref=e524]: Codex
+              - link "Open in Claude Code" [ref=e525] [cursor=pointer]:
+                - /url: claude-cli://open?q=Read+the+latest+official+Claude+Code+and+Xquik+MCP+docs.+Set+up+Xquik+in+Claude+Code+and+test+the+connection.+If+you+cannot+finish+the+setup%2C+give+me+the+exact+steps.
+                - generic [ref=e526]: Claude Code
+              - link "Open in Cursor" [ref=e527] [cursor=pointer]:
+                - /url: https://cursor.com/link/prompt?text=Read+the+latest+official+Cursor+and+Xquik+MCP+docs.+Set+up+Xquik+in+Cursor+and+test+the+connection.+If+you+cannot+finish+the+setup%2C+give+me+the+exact+steps.
+                - generic [ref=e528]: Cursor
+              - button "Copy the Devin Desktop setup prompt" [ref=e529] [cursor=pointer]:
+                - generic [ref=e530]: Devin Desktop
+              - button "Copy the GitHub Copilot setup prompt" [ref=e531] [cursor=pointer]:
+                - generic [ref=e532]: GitHub Copilot
+              - button "Copy the Gemini CLI setup prompt" [ref=e533] [cursor=pointer]:
+                - generic [ref=e534]: Gemini CLI
+              - button "Copy the OpenCode setup prompt" [ref=e535] [cursor=pointer]:
+                - generic [ref=e536]: OpenCode
+              - button "Copy the Cline setup prompt" [ref=e537] [cursor=pointer]:
+                - generic [ref=e538]: Cline
+              - button "Copy the Pi setup prompt" [ref=e539] [cursor=pointer]:
+                - generic [ref=e540]: Pi
+              - button "Copy the Aider setup prompt" [ref=e541] [cursor=pointer]:
+                - generic [ref=e542]: Aider
+              - button "Copy the OpenClaw setup prompt" [ref=e543] [cursor=pointer]:
+                - generic [ref=e545]: OpenClaw
+              - button "Copy the Hermes setup prompt" [ref=e546] [cursor=pointer]:
+                - generic [ref=e548]: Hermes
+        - generic [ref=e550]:
+          - region [ref=e551]:
+            - heading "Top tools" [level=2] [ref=e553]
+            - list [ref=e556]:
+              - listitem [ref=e557]:
+                - link "X (Twitter) Advanced Search" [ref=e558] [cursor=pointer]:
+                  - /url: https://xquik.com/en/twitter-advanced-search
+              - listitem [ref=e561]:
+                - link "X (Twitter) Media Viewer" [ref=e562] [cursor=pointer]:
+                  - /url: https://xquik.com/en/twitter-media-viewer
+              - listitem [ref=e565]:
+                - link "X (Twitter) Follower Tracker" [ref=e566] [cursor=pointer]:
+                  - /url: https://xquik.com/en/twitter-follower-tracker
+              - listitem [ref=e569]:
+                - link "X (Twitter) Video Downloader" [ref=e570] [cursor=pointer]:
+                  - /url: https://xquik.com/en/twitter-video-downloader
+              - listitem [ref=e573]:
+                - link "Trending Searches Today on Google Trends" [ref=e574] [cursor=pointer]:
+                  - /url: https://xquik.com/en/google-trends
+              - listitem [ref=e576]:
+                - link "Polymarket Analytics for Top Markets" [ref=e577] [cursor=pointer]:
+                  - /url: https://xquik.com/en/polymarket
+              - listitem [ref=e579]:
+                - link "X (Twitter) User Search" [ref=e580] [cursor=pointer]:
+                  - /url: https://xquik.com/en/twitter-user-search
+              - listitem [ref=e583]:
+                - link "X (Twitter) Following List" [ref=e584] [cursor=pointer]:
+                  - /url: https://xquik.com/en/twitter-following-list
+          - region [ref=e587]:
+            - heading "Search & posts" [level=2] [ref=e589]
+            - list [ref=e592]:
+              - listitem [ref=e593]:
+                - link "See Who Retweeted an X (Twitter) Post" [ref=e594] [cursor=pointer]:
+                  - /url: https://xquik.com/en/repost-extractor
+              - listitem [ref=e596]:
+                - link "X (Twitter) Likes Viewer" [ref=e597] [cursor=pointer]:
+                  - /url: https://xquik.com/en/twitter-likes-viewer
+              - listitem [ref=e600]:
+                - link "X (Twitter) Archive Viewer" [ref=e601] [cursor=pointer]:
+                  - /url: https://xquik.com/en/twitter-archive-viewer
+              - listitem [ref=e604]:
+                - link "X (Twitter) Viewer" [ref=e605] [cursor=pointer]:
+                  - /url: https://xquik.com/en/twitter-viewer
+              - listitem [ref=e608]:
+                - link "Export Posts from an X (Twitter) Community" [ref=e609] [cursor=pointer]:
+                  - /url: https://xquik.com/en/community-post-extractor
+              - listitem [ref=e611]:
+                - link "X (Twitter) Spaces Explorer" [ref=e612] [cursor=pointer]:
+                  - /url: https://xquik.com/en/x-spaces
+              - listitem [ref=e615]:
+                - link "X (Twitter) Mentions of Any Account" [ref=e616] [cursor=pointer]:
+                  - /url: https://xquik.com/en/mention-extractor
+              - listitem [ref=e619]:
+                - link "X (Twitter) Thread Reader" [ref=e620] [cursor=pointer]:
+                  - /url: https://xquik.com/en/twitter-thread-reader
+              - listitem [ref=e623]:
+                - link "X (Twitter) Most Liked Tweets" [ref=e624] [cursor=pointer]:
+                  - /url: https://xquik.com/en/most-liked-tweets
+              - listitem [ref=e627]:
+                - link "X (Twitter) List Timeline Export" [ref=e628] [cursor=pointer]:
+                  - /url: https://xquik.com/en/list-post-extractor
+              - listitem [ref=e631]:
+                - link "X (Twitter) Replies Viewer" [ref=e632] [cursor=pointer]:
+                  - /url: https://xquik.com/en/twitter-replies
+              - listitem [ref=e635]:
+                - link "See Who Liked Your Tweet on X (Twitter)" [ref=e636] [cursor=pointer]:
+                  - /url: https://xquik.com/en/see-who-liked-a-tweet
+              - listitem [ref=e638]:
+                - link "X (Twitter) Article Reader" [ref=e639] [cursor=pointer]:
+                  - /url: https://xquik.com/en/x-article-reader
+              - listitem [ref=e642]:
+                - link "View Quote Tweets on X (Twitter)" [ref=e643] [cursor=pointer]:
+                  - /url: https://xquik.com/en/quote-tweets
+              - listitem [ref=e645]:
+                - link "X (Twitter) Affiliates" [ref=e646] [cursor=pointer]:
+                  - /url: https://xquik.com/en/twitter-affiliates
+          - region [ref=e649]:
+            - heading "Profiles & audience" [level=2] [ref=e651]
+            - list [ref=e654]:
+              - listitem [ref=e655]:
+                - link "X (Twitter) Communities Explorer" [ref=e656] [cursor=pointer]:
+                  - /url: https://xquik.com/en/x-communities
+              - listitem [ref=e659]:
+                - link "X (Twitter) ID Finder" [ref=e660] [cursor=pointer]:
+                  - /url: https://xquik.com/en/twitter-id-finder
+              - listitem [ref=e663]:
+                - link "X (Twitter) Community Moderators" [ref=e664] [cursor=pointer]:
+                  - /url: https://xquik.com/en/community-moderator-explorer
+              - listitem [ref=e667]:
+                - link "X (Twitter) Community Search" [ref=e668] [cursor=pointer]:
+                  - /url: https://xquik.com/en/community-searcher
+              - listitem [ref=e671]:
+                - link "X (Twitter) Account Location Checker" [ref=e672] [cursor=pointer]:
+                  - /url: https://xquik.com/en/twitter-account-location
+              - listitem [ref=e675]:
+                - link "X (Twitter) List Members Export" [ref=e676] [cursor=pointer]:
+                  - /url: https://xquik.com/en/list-member-extractor
+              - listitem [ref=e679]:
+                - link "X (Twitter) Verified Followers" [ref=e680] [cursor=pointer]:
+                  - /url: https://xquik.com/en/verified-follower-explorer
+              - listitem [ref=e683]:
+                - link "X (Twitter) List Followers Export" [ref=e684] [cursor=pointer]:
+                  - /url: https://xquik.com/en/list-follower-explorer
+              - listitem [ref=e687]:
+                - link "X (Twitter) Username History" [ref=e688] [cursor=pointer]:
+                  - /url: https://xquik.com/en/twitter-username-history
+          - region [ref=e691]:
+            - heading "Media" [level=2] [ref=e693]
+            - list [ref=e696]:
+              - listitem [ref=e697]:
+                - link "X (Twitter) GIF Downloader" [ref=e698] [cursor=pointer]:
+                  - /url: https://xquik.com/en/twitter-gif-downloader
+              - listitem [ref=e701]:
+                - link "X (Twitter) Image Downloader" [ref=e702] [cursor=pointer]:
+                  - /url: https://xquik.com/en/twitter-image-downloader
+              - listitem [ref=e705]:
+                - link "X (Twitter) Profile Picture Downloader" [ref=e706] [cursor=pointer]:
+                  - /url: https://xquik.com/en/twitter-profile-picture-downloader
+          - region [ref=e709]:
+            - heading "Monitoring & analysis" [level=2] [ref=e711]
+            - list [ref=e714]:
+              - listitem [ref=e715]:
+                - link "Hacker News Top Stories" [ref=e716] [cursor=pointer]:
+                  - /url: https://xquik.com/en/hacker-news-trending
+              - listitem [ref=e718]:
+                - link "Most Viewed Wikipedia Pages" [ref=e719] [cursor=pointer]:
+                  - /url: https://xquik.com/en/wikipedia-trending
+              - listitem [ref=e721]:
+                - link "X (Twitter) Unfollowers Tracker" [ref=e722] [cursor=pointer]:
+                  - /url: https://xquik.com/en/twitter-unfollowers-tracker
+              - listitem [ref=e725]:
+                - link "X (Twitter) News Classifier" [ref=e726] [cursor=pointer]:
+                  - /url: https://xquik.com/en/news-tweet-classifier
+              - listitem [ref=e729]:
+                - link "GitHub Trending Repos & Developers" [ref=e730] [cursor=pointer]:
+                  - /url: https://xquik.com/en/github-trending
+              - listitem [ref=e732]:
+                - link "X (Twitter) Monitoring Tool" [ref=e733] [cursor=pointer]:
+                  - /url: https://xquik.com/en/twitter-monitoring-tool
+              - listitem [ref=e736]:
+                - link "X (Twitter) Account Analyzer" [ref=e737] [cursor=pointer]:
+                  - /url: https://xquik.com/en/twitter-account-analyzer
+              - listitem [ref=e740]:
+                - link "Crypto & Stock Sentiment on X (Twitter)" [ref=e741] [cursor=pointer]:
+                  - /url: https://xquik.com/en/stock-crypto-signals
+              - listitem [ref=e743]:
+                - link "X (Twitter) Sentiment Analysis" [ref=e744] [cursor=pointer]:
+                  - /url: https://xquik.com/en/twitter-sentiment-analysis
+              - listitem [ref=e747]:
+                - link "Tweet Classifier" [ref=e748] [cursor=pointer]:
+                  - /url: https://xquik.com/en/tweet-classifier
+              - listitem [ref=e750]:
+                - link "X (Twitter) Trends" [ref=e751] [cursor=pointer]:
+                  - /url: https://xquik.com/en/twitter-trends
+              - listitem [ref=e754]:
+                - link "Reddit Popular & Trending Posts" [ref=e755] [cursor=pointer]:
+                  - /url: https://xquik.com/en/reddit
+              - listitem [ref=e757]:
+                - link "TrustMRR Fastest-Growing Startups" [ref=e758] [cursor=pointer]:
+                  - /url: https://xquik.com/en/trustmrr
+              - listitem [ref=e760]:
+                - link "Best Time to Post on X (Twitter)" [ref=e761] [cursor=pointer]:
+                  - /url: https://xquik.com/en/best-time-to-post-on-twitter
+              - listitem [ref=e763]:
+                - link "X (Twitter) Hashtag Tracker" [ref=e764] [cursor=pointer]:
+                  - /url: https://xquik.com/en/twitter-hashtag-tracker
+          - region [ref=e767]:
+            - heading "Write actions" [level=2] [ref=e769]
+            - list [ref=e772]:
+              - listitem [ref=e773]:
+                - link "X (Twitter) DM Sender" [ref=e774] [cursor=pointer]:
+                  - /url: https://xquik.com/en/dm-sender
+              - listitem [ref=e777]:
+                - link "Tweet Deleter for X (Twitter)" [ref=e778] [cursor=pointer]:
+                  - /url: https://xquik.com/en/tweet-deleter
+              - listitem [ref=e780]:
+                - link "X (Twitter) Banner Changer" [ref=e781] [cursor=pointer]:
+                  - /url: https://xquik.com/en/twitter-banner
+              - listitem [ref=e784]:
+                - link "X (Twitter) Profile Picture Changer" [ref=e785] [cursor=pointer]:
+                  - /url: https://xquik.com/en/twitter-profile-picture
+              - listitem [ref=e788]:
+                - link "Leave an X (Twitter) Community" [ref=e789] [cursor=pointer]:
+                  - /url: https://xquik.com/en/community-leaver
+              - listitem [ref=e791]:
+                - link "Join an X (Twitter) Community" [ref=e792] [cursor=pointer]:
+                  - /url: https://xquik.com/en/community-joiner
+              - listitem [ref=e794]:
+                - link "Delete an X (Twitter) Community" [ref=e795] [cursor=pointer]:
+                  - /url: https://xquik.com/en/community-deleter
+              - listitem [ref=e797]:
+                - link "X (Twitter) Unfollow Tool" [ref=e798] [cursor=pointer]:
+                  - /url: https://xquik.com/en/twitter-unfollow-tool
+              - listitem [ref=e801]:
+                - link "X (Twitter) Bio & Profile Editor" [ref=e802] [cursor=pointer]:
+                  - /url: https://xquik.com/en/profile-editor
+              - listitem [ref=e805]:
+                - link "X (Twitter) Liker" [ref=e806] [cursor=pointer]:
+                  - /url: https://xquik.com/en/tweet-liker
+              - listitem [ref=e809]:
+                - link "Delete X (Twitter) Likes" [ref=e810] [cursor=pointer]:
+                  - /url: https://xquik.com/en/tweet-unliker
+              - listitem [ref=e812]:
+                - link "X (Twitter) Follow Tool" [ref=e813] [cursor=pointer]:
+                  - /url: https://xquik.com/en/user-follower
+              - listitem [ref=e816]:
+                - link "Upload Media to X (Twitter)" [ref=e817] [cursor=pointer]:
+                  - /url: https://xquik.com/en/media-uploader
+              - listitem [ref=e819]:
+                - link "Undo Retweets on X (Twitter)" [ref=e820] [cursor=pointer]:
+                  - /url: https://xquik.com/en/tweet-unretweeter
+              - listitem [ref=e822]:
+                - link "X (Twitter) Retweeter" [ref=e823] [cursor=pointer]:
+                  - /url: https://xquik.com/en/tweet-retweeter
+              - listitem [ref=e826]:
+                - link "Tweet Composer for X (Twitter)" [ref=e827] [cursor=pointer]:
+                  - /url: https://xquik.com/en/tweet-composer
+              - listitem [ref=e829]:
+                - link "Block X (Twitter) Accounts" [ref=e830] [cursor=pointer]:
+                  - /url: https://xquik.com/en/block-twitter-accounts
+              - listitem [ref=e832]:
+                - link "Delete X (Twitter) Messages" [ref=e833] [cursor=pointer]:
+                  - /url: https://xquik.com/en/delete-twitter-messages
+              - listitem [ref=e835]:
+                - link "Mute X (Twitter) Accounts" [ref=e836] [cursor=pointer]:
+                  - /url: https://xquik.com/en/mute-twitter-accounts
+              - listitem [ref=e838]:
+                - link "Remove X (Twitter) Bookmarks" [ref=e839] [cursor=pointer]:
+                  - /url: https://xquik.com/en/remove-twitter-bookmarks
+              - listitem [ref=e841]:
+                - link "Remove X (Twitter) Followers" [ref=e842] [cursor=pointer]:
+                  - /url: https://xquik.com/en/remove-twitter-followers
+              - listitem [ref=e844]:
+                - link "X (Twitter) Bookmarks Tool" [ref=e845] [cursor=pointer]:
+                  - /url: https://xquik.com/en/twitter-bookmarks
+              - listitem [ref=e848]:
+                - link "Unblock X (Twitter) Accounts" [ref=e849] [cursor=pointer]:
+                  - /url: https://xquik.com/en/unblock-twitter-accounts
+              - listitem [ref=e851]:
+                - link "Unmute X (Twitter) Accounts" [ref=e852] [cursor=pointer]:
+                  - /url: https://xquik.com/en/unmute-twitter-accounts
+          - region [ref=e854]:
+            - heading "Checkers" [level=2] [ref=e856]
+            - list [ref=e859]:
+              - listitem [ref=e860]:
+                - link "X (Twitter) Shadowban Checker" [ref=e861] [cursor=pointer]:
+                  - /url: https://xquik.com/en/twitter-shadowban-checker
+              - listitem [ref=e864]:
+                - link "X (Twitter) Roast" [ref=e865] [cursor=pointer]:
+                  - /url: https://xquik.com/en/twitter-roast
+              - listitem [ref=e868]:
+                - link "X (Twitter) Fake Follower Checker" [ref=e869] [cursor=pointer]:
+                  - /url: https://xquik.com/en/twitter-fake-follower-checker
+              - listitem [ref=e872]:
+                - link "X (Twitter) Character Counter" [ref=e873] [cursor=pointer]:
+                  - /url: https://xquik.com/en/twitter-character-counter
+              - listitem [ref=e876]:
+                - link "X (Twitter) Giveaway Picker" [ref=e877] [cursor=pointer]:
+                  - /url: https://xquik.com/en/twitter-giveaway-picker
+              - listitem [ref=e880]:
+                - link "X (Twitter) Follow Checker" [ref=e881] [cursor=pointer]:
+                  - /url: https://xquik.com/en/twitter-follow-checker
+              - listitem [ref=e884]:
+                - link "X (Twitter) Bot Checker" [ref=e885] [cursor=pointer]:
+                  - /url: https://xquik.com/en/twitter-bot-checker
+              - listitem [ref=e888]:
+                - link "X (Twitter) Account Worth Calculator" [ref=e889] [cursor=pointer]:
+                  - /url: https://xquik.com/en/twitter-account-worth
+              - listitem [ref=e892]:
+                - link "X (Twitter) Username Checker" [ref=e893] [cursor=pointer]:
+                  - /url: https://xquik.com/en/twitter-username-checker
+              - listitem [ref=e896]:
+                - link "X (Twitter) Account Age Checker" [ref=e897] [cursor=pointer]:
+                  - /url: https://xquik.com/en/twitter-account-age
+              - listitem [ref=e900]:
+                - link "Compare X (Twitter) Accounts" [ref=e901] [cursor=pointer]:
+                  - /url: https://xquik.com/en/compare-twitter-accounts
+              - listitem [ref=e903]:
+                - link "Tweet Analyzer with a Viral Score" [ref=e904] [cursor=pointer]:
+                  - /url: https://xquik.com/en/tweet-viral-score
+          - region [ref=e906]:
+            - heading "Monitoring & integrations" [level=2] [ref=e908]
+            - list [ref=e911]:
+              - listitem [ref=e912]:
+                - link "X (Twitter) Keyword Alerts" [ref=e913] [cursor=pointer]:
+                  - /url: https://dashboard.xquik.com/en/monitors/keywords
+              - listitem [ref=e916]:
+                - link "X (Twitter) Account Monitor" [ref=e917] [cursor=pointer]:
+                  - /url: https://dashboard.xquik.com/en/monitors/accounts
+              - listitem [ref=e920]:
+                - link "X (Twitter) Monitoring" [ref=e921] [cursor=pointer]:
+                  - /url: https://dashboard.xquik.com/en/monitors
+              - listitem [ref=e924]:
+                - link "X (Twitter) Webhook API" [ref=e925] [cursor=pointer]:
+                  - /url: https://dashboard.xquik.com/en/monitors/webhooks
+              - listitem [ref=e928]:
+                - link "X (Twitter) API Alternative" [ref=e929] [cursor=pointer]:
+                  - /url: https://docs.xquik.com/alternatives/x-api
+              - listitem [ref=e932]:
+                - link "X (Twitter) API Pricing" [ref=e933] [cursor=pointer]:
+                  - /url: https://xquik.com/en#pricing
+              - listitem [ref=e936]:
+                - link "X (Twitter) MCP Server" [ref=e937] [cursor=pointer]:
+                  - /url: https://docs.xquik.com/mcp/overview
+        - generic [ref=e941]:
+          - region [ref=e942]:
+            - heading "Top GitHub projects using Xquik" [level=2] [ref=e944]
+            - generic [ref=e947]:
+              - link [ref=e948] [cursor=pointer]:
+                - /url: https://github.com/affaan-m/ECC
+                - generic [ref=e949]: affaan-m/ECC
+                - generic [ref=e950]: 242.6K
+              - link [ref=e951] [cursor=pointer]:
+                - /url: https://github.com/ultraworkers/claw-code
+                - generic [ref=e952]: ultraworkers/claw-code
+                - generic [ref=e953]: 195.1K
+              - link [ref=e954] [cursor=pointer]:
+                - /url: https://github.com/msitarzewski/agency-agents
+                - generic [ref=e955]: msitarzewski/agency-agents
+                - generic [ref=e956]: 147.6K
+              - link [ref=e957] [cursor=pointer]:
+                - /url: https://github.com/nexu-io/open-design
+                - generic [ref=e958]: nexu-io/open-design
+                - generic [ref=e959]: 90.8K
+              - link [ref=e960] [cursor=pointer]:
+                - /url: https://github.com/mvanhorn/last30days-skill
+                - generic [ref=e961]: mvanhorn/last30days-skill
+                - generic [ref=e962]: 59.1K
+              - link [ref=e963] [cursor=pointer]:
+                - /url: https://github.com/VoltAgent/awesome-openclaw-skills
+                - generic [ref=e964]: VoltAgent/awesome-openclaw-skills
+                - generic [ref=e965]: 52.1K
+              - link [ref=e966] [cursor=pointer]:
+                - /url: https://github.com/sickn33/agentic-awesome-skills
+                - generic [ref=e967]: sickn33/agentic-awesome-skills
+                - generic [ref=e968]: 45.3K
+              - link [ref=e969] [cursor=pointer]:
+                - /url: https://github.com/wshobson/agents
+                - generic [ref=e970]: wshobson/agents
+                - generic [ref=e971]: 39.1K
+              - link [ref=e972] [cursor=pointer]:
+                - /url: https://github.com/github/awesome-copilot
+                - generic [ref=e973]: github/awesome-copilot
+                - generic [ref=e974]: 38.2K
+              - link [ref=e975] [cursor=pointer]:
+                - /url: https://github.com/hesamsheikh/awesome-openclaw-usecases
+                - generic [ref=e976]: hesamsheikh/awesome-openclaw-usecases
+                - generic [ref=e977]: 31.7K
+              - link [ref=e978] [cursor=pointer]:
+                - /url: https://github.com/VoltAgent/awesome-agent-skills
+                - generic [ref=e979]: VoltAgent/awesome-agent-skills
+                - generic [ref=e980]: 31.4K
+              - link [ref=e981] [cursor=pointer]:
+                - /url: https://github.com/davila7/claude-code-templates
+                - generic [ref=e982]: davila7/claude-code-templates
+                - generic [ref=e983]: 30.4K
+              - link [ref=e984] [cursor=pointer]:
+                - /url: https://github.com/assafelovic/gpt-researcher
+                - generic [ref=e985]: assafelovic/gpt-researcher
+                - generic [ref=e986]: 29.1K
+              - link [ref=e987] [cursor=pointer]:
+                - /url: https://github.com/The-Art-of-Hacking/h4cker
+                - generic [ref=e988]: The-Art-of-Hacking/h4cker
+                - generic [ref=e989]: 29.1K
+              - link [ref=e990] [cursor=pointer]:
+                - /url: https://github.com/jivoi/awesome-osint
+                - generic [ref=e991]: jivoi/awesome-osint
+                - generic [ref=e992]: 28.3K
+              - link [ref=e993] [cursor=pointer]:
+                - /url: https://github.com/enescingoz/awesome-n8n-templates
+                - generic [ref=e994]: enescingoz/awesome-n8n-templates
+                - generic [ref=e995]: 24.9K
+              - link [ref=e996] [cursor=pointer]:
+                - /url: https://github.com/VoltAgent/awesome-claude-code-subagents
+                - generic [ref=e997]: VoltAgent/awesome-claude-code-subagents
+                - generic [ref=e998]: 24.6K
+              - link [ref=e999] [cursor=pointer]:
+                - /url: https://github.com/activepieces/activepieces
+                - generic [ref=e1000]: activepieces/activepieces
+                - generic [ref=e1001]: 24K
+              - link [ref=e1002] [cursor=pointer]:
+                - /url: https://github.com/titanwings/distilly
+                - generic [ref=e1003]: titanwings/distilly
+                - generic [ref=e1004]: 23.9K
+              - link [ref=e1005] [cursor=pointer]:
+                - /url: https://github.com/camel-ai/camel
+                - generic [ref=e1006]: camel-ai/camel
+                - generic [ref=e1007]: 17.6K
+              - link [ref=e1008] [cursor=pointer]:
+                - /url: https://github.com/edoardottt/awesome-hacker-search-engines
+                - generic [ref=e1009]: edoardottt/awesome-hacker-search-engines
+                - generic [ref=e1010]: 11.1K
+              - link [ref=e1011] [cursor=pointer]:
+                - /url: https://github.com/BigBodyCobain/Shadowbroker
+                - generic [ref=e1012]: BigBodyCobain/Shadowbroker
+                - generic [ref=e1013]: 10.9K
+              - link [ref=e1014] [cursor=pointer]:
+                - /url: https://github.com/corsairdev/corsair
+                - generic [ref=e1015]: corsairdev/corsair
+                - generic [ref=e1016]: 10.4K
+              - link [ref=e1017] [cursor=pointer]:
+                - /url: https://github.com/BehiSecc/awesome-claude-skills
+                - generic [ref=e1018]: BehiSecc/awesome-claude-skills
+                - generic [ref=e1019]: 10K
+              - link [ref=e1020] [cursor=pointer]:
+                - /url: https://github.com/matheusfelipeog/beautiful-docs
+                - generic [ref=e1021]: matheusfelipeog/beautiful-docs
+                - generic [ref=e1022]: 9.5K
+              - link [ref=e1023] [cursor=pointer]:
+                - /url: https://github.com/MervinPraison/PraisonAI
+                - generic [ref=e1024]: MervinPraison/PraisonAI
+                - generic [ref=e1025]: 9K
+              - link [ref=e1026] [cursor=pointer]:
+                - /url: https://github.com/nexu-io/html-anything
+                - generic [ref=e1027]: nexu-io/html-anything
+                - generic [ref=e1028]: 8.4K
+              - link [ref=e1029] [cursor=pointer]:
+                - /url: https://github.com/yzfly/Awesome-MCP-ZH
+                - generic [ref=e1030]: yzfly/Awesome-MCP-ZH
+                - generic [ref=e1031]: 7.6K
+              - link [ref=e1032] [cursor=pointer]:
+                - /url: https://github.com/maximhq/bifrost
+                - generic [ref=e1033]: maximhq/bifrost
+                - generic [ref=e1034]: 7.5K
+              - link [ref=e1035] [cursor=pointer]:
+                - /url: https://github.com/ag2ai/ag2
+                - generic [ref=e1036]: ag2ai/ag2
+                - generic [ref=e1037]: 4.9K
+          - region [ref=e1038]:
+            - heading "Xquik, the most integrated X API alternative" [level=2] [ref=e1040]
+            - generic [ref=e1043]:
+              - link "Google ADK" [ref=e1044] [cursor=pointer]:
+                - /url: https://docs.xquik.com/guides/google-adk
+              - link "npm" [ref=e1046] [cursor=pointer]:
+                - /url: https://www.npmjs.com/package/@xquik/tweetclaw
+              - link "Framer Agents" [ref=e1048] [cursor=pointer]:
+                - /url: https://youtu.be/4UOSpoOoC3Y?t=367
+              - link "Go Packages" [ref=e1050] [cursor=pointer]:
+                - /url: https://pkg.go.dev/github.com/Xquik-dev/x-twitter-scraper-go
+              - link "PyPI" [ref=e1052] [cursor=pointer]:
+                - /url: https://pypi.org/project/x-twitter-scraper
+              - link "n8n" [ref=e1054] [cursor=pointer]:
+                - /url: https://github.com/Xquik-dev/n8n-nodes-xquik
+              - link "NuGet" [ref=e1056] [cursor=pointer]:
+                - /url: https://www.nuget.org/packages/XTwitterScraper
+              - link "Packagist" [ref=e1058] [cursor=pointer]:
+                - /url: https://packagist.org/packages/xquik/x-twitter-scraper
+              - link "LangChain" [ref=e1060] [cursor=pointer]:
+                - /url: https://docs.xquik.com/guides/langchain
+              - link "OpenClaw" [ref=e1062] [cursor=pointer]:
+                - /url: https://clawhub.ai/xquik/plugins/tweetclaw
+              - link "RubyGems" [ref=e1064] [cursor=pointer]:
+                - /url: https://rubygems.org/gems/x-twitter-scraper
+              - link "Terraform" [ref=e1066] [cursor=pointer]:
+                - /url: https://registry.terraform.io/providers/Xquik-dev/x-twitter-scraper
+              - link "Maven Central · Java" [ref=e1068] [cursor=pointer]:
+                - /url: https://github.com/Xquik-dev/x-twitter-scraper-java
+              - link "Maven Central · Kotlin" [ref=e1070] [cursor=pointer]:
+                - /url: https://github.com/Xquik-dev/x-twitter-scraper-kotlin
+              - link "Pipedream" [ref=e1072] [cursor=pointer]:
+                - /url: https://pipedream.com/apps/xquik
+              - link "RapidAPI" [ref=e1074] [cursor=pointer]:
+                - /url: https://rapidapi.com/xquik-xquik-default/api/x-tweet-scraper-api
+              - link "TanStack Intent" [ref=e1076] [cursor=pointer]:
+                - /url: https://tanstack.com/intent/registry/x-developer/x-twitter-scraper
+              - link "MuleSoft Anypoint" [ref=e1078] [cursor=pointer]:
+                - /url: https://anypoint.mulesoft.com/exchange/68e53915-e89b-4e82-b794-12d37982db4c/xquik-asset
+              - link "Apify" [ref=e1080] [cursor=pointer]:
+                - /url: https://apify.com/xquik
+              - link "CrewAI" [ref=e1082] [cursor=pointer]:
+                - /url: https://docs.xquik.com/guides/crewai
+              - link "DeepWiki" [ref=e1084] [cursor=pointer]:
+                - /url: https://deepwiki.com/Xquik-dev/x-twitter-scraper
+              - link "Kimi Resources" [ref=e1086] [cursor=pointer]:
+                - /url: https://www.kimi.ai/resources/claude-code-skills
+              - link "Context7" [ref=e1088] [cursor=pointer]:
+                - /url: https://context7.com/xquik-dev/x-twitter-scraper
+              - link "Haystack" [ref=e1090] [cursor=pointer]:
+                - /url: https://haystack.deepset.ai/integrations/xquik
+              - link "Prefect" [ref=e1092] [cursor=pointer]:
+                - /url: https://pypi.org/project/prefect-xquik/
+              - link "Glama" [ref=e1094] [cursor=pointer]:
+                - /url: https://glama.ai/mcp/connectors/com.xquik/mcp
+              - link "Activepieces" [ref=e1096] [cursor=pointer]:
+                - /url: https://www.activepieces.com/pieces/xquik
+              - link "Bifrost" [ref=e1098] [cursor=pointer]:
+                - /url: https://www.getmaxim.ai/bifrost
+              - link "Paperclip" [ref=e1100] [cursor=pointer]:
+                - /url: https://github.com/Xquik-dev/paperclip-plugin-xquik
+              - link "AG2" [ref=e1102] [cursor=pointer]:
+                - /url: https://docs.ag2.ai/docs/user-guide/extensions/tools/search/xquik/
+              - link "Kestra" [ref=e1104] [cursor=pointer]:
+                - /url: https://kestra.io/plugins/plugin-xquik
+              - link "Corsair" [ref=e1106] [cursor=pointer]:
+                - /url: https://corsair.dev/integrations/xquik
+              - link "Convex" [ref=e1108] [cursor=pointer]:
+                - /url: https://www.convex.dev/components/convex-xquik
+              - link "Hermes Agent" [ref=e1110] [cursor=pointer]:
+                - /url: https://github.com/Xquik-dev/hermes-tweet
+              - link "Willow" [ref=e1112] [cursor=pointer]:
+                - /url: https://withwillow.ai/marketplace/connectors/com-xquik-mcp
+              - link "Flows360" [ref=e1114] [cursor=pointer]:
+                - /url: https://www.flows360.co/docs/xquik/
+              - link "Bubble" [ref=e1116] [cursor=pointer]:
+                - /url: https://bubble.io/plugin/xquik-1793667682401x592152339713884200
+              - link "Strapi" [ref=e1118] [cursor=pointer]:
+                - /url: https://community.strapi.io/marketplace/xquik-x-twitter-data-api
+        - region [ref=e1121]:
+          - heading "X API & scraper FAQ" [level=2] [ref=e1123]
+          - generic [ref=e1126]:
+            - heading [level=3] [ref=e1128]:
+              - button "What is Xquik, and how is it an X API alternative?" [ref=e1129] [cursor=pointer]
+            - heading [level=3] [ref=e1131]:
+              - button "How do I scrape tweets with the Xquik API?" [ref=e1132] [cursor=pointer]
+            - heading [level=3] [ref=e1134]:
+              - button "How do I search tweets by keyword, hashtag, account or URL?" [ref=e1135] [cursor=pointer]
+            - heading [level=3] [ref=e1137]:
+              - button "Can I extract replies, followers, following & profiles?" [ref=e1138] [cursor=pointer]
+            - heading [level=3] [ref=e1140]:
+              - button "How does real-time account & keyword monitoring work?" [ref=e1141] [cursor=pointer]
+            - heading [level=3] [ref=e1143]:
+              - button "Can I use Xquik with REST, webhooks, MCP, SDKs & AI agents?" [ref=e1144] [cursor=pointer]
+            - heading [level=3] [ref=e1146]:
+              - button "Can I export X posts and profiles to CSV, JSON, XLSX or Markdown?" [ref=e1147] [cursor=pointer]
+            - heading [level=3] [ref=e1149]:
+              - button "What authentication & security setup do I need?" [ref=e1150] [cursor=pointer]
+            - heading [level=3] [ref=e1152]:
+              - button "How do credits, rate limits & pagination work?" [ref=e1153] [cursor=pointer]
+            - heading [level=3] [ref=e1155]:
+              - button "How do I post a tweet or reply through the API?" [ref=e1156] [cursor=pointer]
+            - heading [level=3] [ref=e1158]:
+              - button "Can I like, repost, follow, send DMs & edit profiles?" [ref=e1159] [cursor=pointer]
+            - heading [level=3] [ref=e1161]:
+              - button "Which X posts and profiles can Xquik access? Is it affiliated with X Corp.?" [ref=e1162] [cursor=pointer]
+            - heading [level=3] [ref=e1164]:
+              - button "Can I use Xquik without writing code?" [ref=e1165] [cursor=pointer]
+            - heading [level=3] [ref=e1167]:
+              - button "Are repeat media downloads free?" [ref=e1168] [cursor=pointer]
+            - heading [level=3] [ref=e1170]:
+              - button "Which X URLs, IDs & search queries can I submit?" [ref=e1171] [cursor=pointer]
+            - heading [level=3] [ref=e1173]:
+              - button "Which fields do tweet and profile responses include?" [ref=e1174] [cursor=pointer]
+            - heading [level=3] [ref=e1176]:
+              - button "Can I process multiple tweets or profiles at once?" [ref=e1177] [cursor=pointer]
+            - heading [level=3] [ref=e1179]:
+              - button "What is the difference between a search, extraction & monitor?" [ref=e1180] [cursor=pointer]
+            - heading [level=3] [ref=e1182]:
+              - button "How do I estimate and run an extraction?" [ref=e1183] [cursor=pointer]
+            - heading [level=3] [ref=e1185]:
+              - button "Which SDKs and developer tools does Xquik offer?" [ref=e1186] [cursor=pointer]
+            - heading [level=3] [ref=e1188]:
+              - button "Can I manage multiple X accounts?" [ref=e1189] [cursor=pointer]
+            - heading [level=3] [ref=e1191]:
+              - button "How do I migrate from the official X API?" [ref=e1192] [cursor=pointer]
+            - heading [level=3] [ref=e1194]:
+              - button "Do failed write actions spend credits?" [ref=e1195] [cursor=pointer]
+            - heading [level=3] [ref=e1197]:
+              - button "How do I test webhooks, and what happens after a failure?" [ref=e1198] [cursor=pointer]
+    - contentinfo "Site footer" [ref=e1199]:
+      - generic [ref=e1200]:
+        - generic [ref=e1201]:
+          - generic [ref=e1202]:
+            - link "Xquik" [ref=e1203] [cursor=pointer]:
+              - /url: /en
+            - paragraph [ref=e1207]: Scrape posts, profiles, followers, lists, communities, Spaces, trends & more. Monitor posts or manage unlimited X accounts.
+            - generic [ref=e1208]:
+              - link "support@xquik.com" [ref=e1209] [cursor=pointer]:
+                - /url: mailto:support@xquik.com
+              - button "Copy" [ref=e1210] [cursor=pointer]
+          - navigation "Product" [ref=e1212]:
+            - paragraph [ref=e1213]: Product
+            - list [ref=e1214]:
+              - listitem [ref=e1215]:
+                - link "Tools" [ref=e1216] [cursor=pointer]:
+                  - /url: /en#tools
+              - listitem [ref=e1217]:
+                - link "Features" [ref=e1218] [cursor=pointer]:
+                  - /url: /en/features
+              - listitem [ref=e1219]:
+                - link "Alternatives" [ref=e1220] [cursor=pointer]:
+                  - /url: https://docs.xquik.com/twitter-api-alternatives
+              - listitem [ref=e1221]:
+                - link "Glossary" [ref=e1222] [cursor=pointer]:
+                  - /url: https://docs.xquik.com/guides/glossary
+              - listitem [ref=e1223]:
+                - link "Guides" [ref=e1224] [cursor=pointer]:
+                  - /url: https://docs.xquik.com/guides/workflows
+              - listitem [ref=e1225]:
+                - link "Pricing" [ref=e1226] [cursor=pointer]:
+                  - /url: /en#pricing
+          - navigation "Developers" [ref=e1227]:
+            - paragraph [ref=e1228]: Developers
+            - list [ref=e1229]:
+              - listitem [ref=e1230]:
+                - link "Docs" [ref=e1231] [cursor=pointer]:
+                  - /url: https://docs.xquik.com/api-reference/overview
+              - listitem [ref=e1232]:
+                - link "API Keys" [ref=e1233] [cursor=pointer]:
+                  - /url: https://dashboard.xquik.com/en/api-keys
+          - navigation "Legal" [ref=e1234]:
+            - paragraph [ref=e1235]: Legal
+            - list [ref=e1236]:
+              - listitem [ref=e1237]:
+                - link "About" [ref=e1238] [cursor=pointer]:
+                  - /url: /en/about
+              - listitem [ref=e1239]:
+                - link "Contact" [ref=e1240] [cursor=pointer]:
+                  - /url: /en/contact
+              - listitem [ref=e1241]:
+                - link "Privacy" [ref=e1242] [cursor=pointer]:
+                  - /url: /en/privacy
+              - listitem [ref=e1243]:
+                - link "Terms" [ref=e1244] [cursor=pointer]:
+                  - /url: /en/terms
+              - listitem [ref=e1245]:
+                - link "Bug bounty" [ref=e1246] [cursor=pointer]:
+                  - /url: /en/vulnerability-disclosure
+              - listitem [ref=e1247]:
+                - link "Security acknowledgments" [ref=e1248] [cursor=pointer]:
+                  - /url: /en/security-acknowledgments
+              - listitem [ref=e1249]:
+                - link "Benchmarks" [ref=e1250] [cursor=pointer]:
+                  - /url: /en/benchmarks
+              - listitem [ref=e1251]:
+                - link "Third-party notices" [ref=e1252] [cursor=pointer]:
+                  - /url: https://xquik.com/third-party-notices.txt
+        - generic [ref=e1253]:
+          - generic [ref=e1254]:
+            - paragraph [ref=e1255]: © 2026 Xquik. All rights reserved.
+            - paragraph [ref=e1256]: Xquik is an independent third-party service. Not affiliated with X Corp. "Twitter" and "X" are trademarks of X Corp.
+          - link "Xquik on GitHub" [ref=e1257] [cursor=pointer]:
+            - /url: https://github.com/Xquik-dev
+  - alert [ref=e1260]

@@ -1,0 +1,862 @@
+- dialog "Cookie Consent Banner":
+  - text: "This website utilizes technologies such as cookies to enable essential site functionality, as well as for analytics, personalization, and targeted advertising. To learn more, view the following link:"
+  - link "Privacy Policy":
+    - /url: /legal/privacy
+  - button "Preferences"
+  - button "Close this consent banner"
+- complementary "Announcement":
+  - 'link "\"Content is context\": Sanity Context is GA →"':
+    - /url: /context?ref=banner
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - navigation "Main navigation":
+    - link "Home":
+      - /url: /
+      - img
+    - list:
+      - listitem:
+        - button "Platform"
+      - listitem:
+        - button "Solutions"
+      - listitem:
+        - button "Resources"
+      - listitem:
+        - link "Docs":
+          - /url: /docs?ref=navbar
+      - listitem:
+        - link "Enterprise":
+          - /url: /enterprise?ref=navbar
+      - listitem:
+        - link "Pricing":
+          - /url: /pricing?ref=navbar
+    - link "Log in":
+      - /url: /entry?ref=navbar
+    - link "Contact sales":
+      - /url: /contact/sales?ref=navbar
+    - link "Get started":
+      - /url: /get-started?ref=navbar
+    - button "Ask agent"
+- main:
+  - img "Close-up of an East Asian woman with freckles and reddish lips, looking directly at the viewer against a bright blue background."
+  - code: "import {defineField, defineType} from 'sanity' export default defineType({ name: 'hero', title: 'Hero', type: 'document', fields: [ defineField({ name: 'eyebrow', title: 'Eyebrow', type: 'string', }), defineField({ name: 'title', title: 'Title', type: 'string', validation: (Rule) => Rule.required(), }), defineField({ name: 'description', title: 'Description', type: 'text', rows: 3, }), defineField({ name: 'image', title: 'Image', type: 'image', options: { hotspot: true, }, fields: [ { name: 'alt', type: 'string', title: 'Alternative text', description: 'Important for SEO and accessibility.', }, ], }), ], preview: { select: { title: 'title', subtitle: 'description', media: 'image', }, }, })"
+  - paragraph: Studio / Homepage / Hero
+  - button "More"
+  - text: Eyebrow
+  - button "Field actions"
+  - button "Add a comment"
+  - textbox "Eyebrow": AI-Native CMS to do anything
+  - text: Headline
+  - button "Field actions"
+  - button "Add a comment"
+  - textbox "Headline": The agentic CMS
+  - text: Description
+  - button "Field actions"
+  - button "Add a comment"
+  - textbox "Description": All-code content workspace for your data stored in the Content Lake, configured and customized by you to fit the needs of any team.
+  - text: Main Image
+  - button "Field actions"
+  - button "Add a comment"
+  - button "Main Image Drag or paste image file here"
+  - paragraph: Drag or paste image file here
+  - paragraph: AI-Native CMS to do anything
+  - heading "The Agentic CMS" [level=1]
+  - paragraph: All-code content workspace for your data stored in the Content Lake, configured and customized by you to fit the needs of any team.
+  - link "Get Started":
+    - /url: /get-started
+  - link "Read the Docs":
+    - /url: /docs/studio
+  - paragraph: Sanity 101 Sanity 101
+  - link "The agentic CMS in 60 seconds The agentic CMS in 60 seconds":
+    - /url: "#the-agentic-cms-in-60-seconds"
+    - heading "The agentic CMS in 60 seconds The agentic CMS in 60 seconds" [level=2]
+  - figure "A 60-second walkthrough of Sanity CMS":
+    - button "Play video"
+    - paragraph: A 60-second walkthrough of Sanity CMS
+  - complementary:
+    - heading "Get started" [level=3]
+    - list:
+      - listitem: ↗︎ Getting started with Sanity
+      - listitem:
+        - text: →
+        - link "Day one content operations":
+          - /url: /learn/course/day-one-with-sanity-studio
+      - listitem:
+        - text: →
+        - link "What is content operations?":
+          - /url: /docs/getting-started/what-is-content-operations
+  - paragraph: devs, rejoice devs, rejoice
+  - link "Describe it. See it live. Describe it. See it live.":
+    - /url: "#describe-it-see-it-live"
+    - heading "Describe it. See it live. Describe it. See it live." [level=2]
+  - tablist:
+    - tab "page.ts" [selected]
+  - tabpanel "page.ts":
+    - code: "{ name: 'page', title: 'Page', type: 'document', fields: [ { name: 'title', title: 'Title', type: 'string', validation: (Rule) => Rule.required(), }, { name: 'slug', title: 'Slug', type: 'slug', options: { source: 'title', maxLength: 96, }, validation: (Rule) => Rule.required(), }, { name: 'description', title: 'Description', type: 'text', rows: 3, }, { name: 'image', title: 'Image', type: 'image', options: { hotspot: true, }, fields: [ { name: 'alt', title: 'Alt Text', type: 'string', }, ], }, ], }"
+    - button "Copy code"
+  - img
+  - text: Sanity Studio Structure Vision Presentation ME
+  - paragraph: Documents
+  - navigation:
+    - button "Homepage"
+    - button "About"
+    - button "Our Story"
+    - button "Facebook A/B Test"
+  - paragraph: Homepage
+  - paragraph
+  - text: Title
+  - button "Field actions"
+  - button "Add a comment"
+  - textbox "Title": Homepage
+  - text: Slug
+  - button "Field actions"
+  - button "Add a comment"
+  - textbox "Slug"
+  - button "Generate"
+  - text: Description
+  - button "Field actions"
+  - button "Add a comment"
+  - textbox "Description": Something something description
+  - text: Image
+  - button "Field actions"
+  - button "Add a comment"
+  - button "Image"
+  - button "Image options"
+  - text: No changes yet
+  - button "Publish" [disabled]
+  - paragraph:
+    - button "Tell your agent"
+    - text: what you need, or write it in TypeScript. Your content model updates in Studio instantly.
+  - paragraph
+  - paragraph: No migrations, no config files.
+  - complementary:
+    - heading "All-stars" [level=3]
+    - list:
+      - listitem:
+        - img "Amplitude"
+      - listitem:
+        - img "PUMA"
+      - listitem:
+        - img "Figma"
+      - listitem:
+        - img "Arc'teryx"
+      - listitem:
+        - img "Skims"
+      - listitem:
+        - img "Loom"
+      - listitem:
+        - img "Shopify"
+      - listitem:
+        - img "Sonos"
+  - paragraph: Make it yours Make it yours
+  - link "Every team works differently. Your CMS should too. Every team works differently. Your CMS should too.":
+    - /url: "#every-team-works-differently-your-cms-should-too"
+    - heading "Every team works differently. Your CMS should too. Every team works differently. Your CMS should too." [level=2]
+  - button "Previous"
+  - button "Next"
+  - list:
+    - listitem
+    - listitem:
+      - 'figure "Custom input components: a 3D product configurator built directly into the editing interface."':
+        - img "A 3D rendering of a white floor lamp with a control panel showing its rotation set to 45 degrees and head angle to 35 degrees."
+        - paragraph: "Custom input components: a 3D product configurator built directly into the editing interface."
+    - listitem:
+      - 'figure "App SDK: embed any React application inside Studio. Here, a trail mapping tool with live data."':
+        - img "A map with orange trails, overlaid with a Sanity SDK developer terminal and a trail details popup."
+        - paragraph: "App SDK: embed any React application inside Studio. Here, a trail mapping tool with live data."
+    - listitem:
+      - 'figure "Functions: auto-generate alt text when images are uploaded. No external infrastructure needed."':
+        - img "An image of a person walking on a transparent blue surface, overlaid with UI elements confirming \"Image uploaded\" and \"Alt text generated\"."
+        - paragraph: "Functions: auto-generate alt text when images are uploaded. No external infrastructure needed."
+    - listitem:
+      - figure "Multiple Studios configured for different teams, each with its own schema and workflows.":
+        - img "Stack of studios"
+        - paragraph: Multiple Studios configured for different teams, each with its own schema and workflows.
+    - listitem
+  - list:
+    - listitem:
+      - paragraph: Model your business
+      - paragraph: Content types that match your products or services. Version-controller TypeScript.
+    - listitem:
+      - paragraph: Design the editing experience
+      - paragraph: Every field exactly where your editors need it. Custom React components.
+    - listitem:
+      - paragraph: Organize how you work
+      - paragraph: Group content by team, campaign or market.
+    - listitem:
+      - paragraph: Automate and run your own apps
+      - paragraph: Use workflows for human + agent collaboration. Build your own applications running on your existing content (no more integrations).
+  - paragraph
+  - complementary:
+    - heading "Customize your Studio" [level=3]
+    - list:
+      - listitem:
+        - text: →
+        - link "Studio customization":
+          - /url: /docs/studio/studio-customization
+      - listitem:
+        - text: →
+        - link "Structure tool and Structure builder":
+          - /url: /docs/studio/structure-introduction
+      - listitem:
+        - text: →
+        - link "Developing plugins":
+          - /url: /docs/studio/developing-plugins
+      - listitem:
+        - text: →
+        - link "Studio excellence":
+          - /url: /learn/course/studio-excellence
+  - paragraph: Work together Work together
+  - link "Everyone in the same document. Agents too. Everyone in the same document. Agents too.":
+    - /url: "#everyone-in-the-same-document-agents-too"
+    - heading "Everyone in the same document. Agents too. Everyone in the same document. Agents too." [level=2]
+  - button "Previous"
+  - button "Next"
+  - list:
+    - listitem
+    - listitem:
+      - figure "Inline comments on any field. Review images, leave feedback, and resolve without leaving Studio.":
+        - img "Image cropping interface with a person's red and blue-lit face, and a comment asking for feedback."
+        - paragraph: Inline comments on any field. Review images, leave feedback, and resolve without leaving Studio.
+    - listitem:
+      - figure "Real-time multiplayer editing. See who's changing what, field by field, as it happens.":
+        - img "A digital document editor displaying features for customizing workflows and real-time collaboration, with a \"CHANGED BY Kim\" notification."
+        - paragraph: Real-time multiplayer editing. See who's changing what, field by field, as it happens.
+    - listitem:
+      - 'figure "Content Releases: bundle changes across documents. Preview together, publish on schedule."':
+        - 'img "A content management interface showing an \"Upcoming: Spring Release\" with actions like Add, Change, and Unpublish for various content types."'
+        - paragraph: "Content Releases: bundle changes across documents. Preview together, publish on schedule."
+    - listitem:
+      - figure "Tasks with deadlines and assignments. Track review work where the content lives.":
+        - img "Task creation form with 'Assigned to Rubio', a deadline of '01-03-2026', and an open calendar for May 2026 highlighting the 1st."
+        - paragraph: Tasks with deadlines and assignments. Track review work where the content lives.
+    - listitem
+  - list:
+    - listitem:
+      - paragraph: Multiplayer editing
+      - paragraph: Same document, multiple editors, character-level sync. No locking, no merge conflicts, no "someone else is editing this."
+    - listitem:
+      - paragraph: Comments and tasks
+      - paragraph: Assign reviews, give feedback, and resolve inline. The conversation happens where the content lives.
+    - listitem:
+      - paragraph: Version history
+      - paragraph: Every change tracked. Compare any two versions. Restore anything. Same safety net your code has.
+    - listitem:
+      - paragraph: Content Releases
+      - paragraph: Bundle changes across documents. Preview together. Publish on schedule or on demand.
+  - complementary:
+    - blockquote:
+      - paragraph: Sanity's live preview feature was huge for Mejuri's content team, making it much easier to visualize page changes and catch issues before publishing – and this is something we just couldn’t get with our old CMS.
+      - paragraph: Rigel St Pierre
+      - paragraph: Senior Director of Engineering
+  - paragraph: AI included AI included
+  - link "Agents know your content Agents know your content":
+    - /url: "#agents-know-your-content"
+    - heading "Agents know your content Agents know your content" [level=2]
+  - blockquote: Replace all instances of 'acme-corp.com' with 'acme.io'
+  - paragraph: Scanning 4,247 blog posts...
+  - paragraph: "Found 'acme-corp.com' in: ├─ 14 post bodies ├─ 6 author bios └─ 26 meta descriptions"
+  - img
+  - heading "Replaced all instances -> 'acme.io'" [level=3]
+  - text: view
+  - paragraph: Changes are in a bundle for your review.
+  - button:
+    - img
+  - button:
+    - img
+  - button:
+    - img
+  - button:
+    - img
+  - text: "Context: Marketing site"
+  - img
+  - button:
+    - img
+  - button "SEO audit"
+  - button "Press to post"
+  - button "Rebrand URLs"
+  - button "Go global"
+  - list:
+    - listitem:
+      - paragraph: Content Agent
+      - paragraph: Ask questions, draft copy, translate, audit, bulk edit. Schema-aware, so it works with your structure, not around it.
+    - listitem:
+      - paragraph: Works with your agents
+      - paragraph: Claude, Cursor, or LLM of choice read and write your schema and content via MCP.
+    - listitem:
+      - paragraph: AI in every field
+      - paragraph: Drafts, alt text, and summaries where you already work.
+    - listitem:
+      - paragraph: Governed by default
+      - paragraph: Agents follow your roles, and every edit goes through review. Your design.
+  - complementary:
+    - heading "Related use cases" [level=3]
+    - list:
+      - listitem:
+        - text: →
+        - link "Content Agent introduction":
+          - /url: /docs/content-agent/introduction
+      - listitem:
+        - text: →
+        - link "Agent API introduction":
+          - /url: /docs/agent-actions/introduction
+      - listitem:
+        - text: →
+        - link "AI translations guide":
+          - /url: /ai-translations
+      - listitem:
+        - text: →
+        - link "Content audit guide":
+          - /url: /content-audit-content-agent
+      - listitem:
+        - text: →
+        - link "AI shopping assistant guide":
+          - /url: /sanity-context-ecommerce
+  - paragraph: Developer Experience Developer Experience
+  - link "Built for devs who've seen too many CMS migrations Built for devs who've seen too many CMS migrations":
+    - /url: "#built-for-devs-whove-seen-too-many-cms-migrations"
+    - heading "Built for devs who've seen too many CMS migrations Built for devs who've seen too many CMS migrations" [level=2]
+  - button "Previous"
+  - button "Next"
+  - list:
+    - listitem
+    - listitem:
+      - 'figure "Schema as code: validation rules in TypeScript, reviewed in a pull request like any other code."':
+        - 'img "GitHub pull request showing code additions for ''required'' validation rules in the `authors.ts` file."'
+        - paragraph: "Schema as code: validation rules in TypeScript, reviewed in a pull request like any other code."
+    - listitem:
+      - 'figure "TypeGen: full type safety for your content. Autocomplete and type checking in your editor."':
+        - img "A code editor displaying TypeScript code, an autocomplete menu suggesting 'overview' for 'page.', and a type definition tooltip for 'PortableTextBlock'."
+        - paragraph: "TypeGen: full type safety for your content. Autocomplete and type checking in your editor."
+    - listitem:
+      - figure "AI-powered project scaffolding. Describe what you want to build, get a working starter.":
+        - img "A dark mode chat interface with the text \"Build a sports analytics storytelling platform powered by Sanity\" typed in the input field."
+        - paragraph: AI-powered project scaffolding. Describe what you want to build, get a working starter.
+    - listitem:
+      - 'figure "Agent Skills: install AI context packages for Claude, Cursor, and Copilot in one command."':
+        - 'img "A dark terminal shows the `npx skills add sanity-io/agent-toolkit` command, displaying a list of four skills available for installation, with two selected."'
+        - paragraph: "Agent Skills: install AI context packages for Claude, Cursor, and Copilot in one command."
+    - listitem
+  - list:
+    - listitem:
+      - paragraph: Git-native workflow
+      - paragraph: Schema in your repo. Content model changes go through PRs. Roll back like any code.
+    - listitem:
+      - paragraph: TypeScript throughout
+      - paragraph: Schema types, GROQ query types, component props. Catch errors before production, not after.
+    - listitem:
+      - paragraph: Portable Text
+      - paragraph: Rich content as structured data. Render anywhere. Customize the editor and the output independently.
+    - listitem:
+      - paragraph: One command to start
+      - paragraph:
+        - code: npm create sanity@latest
+        - text: to a working Studio. Not hours of config. Minutes.
+  - complementary:
+    - heading "Documentation" [level=3]
+    - list:
+      - listitem:
+        - text: →
+        - link "Getting started with Sanity Studio":
+          - /url: /docs/studio/installation
+      - listitem:
+        - text: →
+        - link "The Studio excellence course":
+          - /url: /learn/course/studio-excellence
+      - listitem:
+        - text: →
+        - link "Portable Text":
+          - /url: /docs/studio/portable-text-editor-configuration
+      - listitem:
+        - text: →
+        - link "TypeGen":
+          - /url: /docs/apis-and-sdks/sanity-typegen
+      - listitem:
+        - text: →
+        - link "Schema and content migrations":
+          - /url: /docs/content-lake/schema-and-content-migrations
+      - listitem:
+        - text: ↗︎
+        - link "HTTP API reference":
+          - /url: https://reference.sanity.io
+      - listitem:
+        - text: →
+        - link "GROQ query cheat sheet":
+          - /url: /docs/content-lake/query-cheat-sheet
+  - paragraph: What you get What you get
+  - link "All of this, out of the box All of this, out of the box":
+    - /url: "#all-of-this-out-of-the-box"
+    - heading "All of this, out of the box All of this, out of the box" [level=2]
+  - list:
+    - listitem:
+      - heading "Authoring and editing" [level=3]
+    - listitem:
+      - link "Visual Editing":
+        - /url: /docs/visual-editing
+      - paragraph: AE01
+      - heading "Visual Editing" [level=4]
+      - text: →
+      - paragraph: Click to edit on your live site. Works with Next.js, Nuxt, Svelte, Remix, and Astro.
+    - listitem:
+      - link "Media Library":
+        - /url: /media-library
+      - paragraph: AE02
+      - heading "Media Library" [level=4]
+      - text: →
+      - paragraph: Upload, organize, and transform images and files. Persistent URLs, signed URLs, video streaming, AI alt text.
+    - listitem:
+      - link "Canvas":
+        - /url: /canvas
+      - paragraph: AE03
+      - heading "Canvas" [level=4]
+      - text: →
+      - paragraph: AI writing tool with contextual notes. Ground suggestions in your research, style guides, and facts. Map to structured Studio fields.
+    - listitem:
+      - link "Portable Text Editor":
+        - /url: /docs/studio/portable-text-editor-configuration
+      - paragraph: AE04
+      - heading "Portable Text Editor" [level=4]
+      - text: →
+      - paragraph: Rich text as structured data. Customizable blocks, annotations, inline objects. Render to any format.
+    - listitem:
+      - link "Copy and paste":
+        - /url: /docs/user-guides/field-copy-and-paste
+      - paragraph: AE05
+      - heading "Copy and paste" [level=4]
+      - text: →
+      - paragraph: Duplicate content between documents. Complex structures, references, images. Keyboard shortcuts.
+    - listitem:
+      - link "Localization":
+        - /url: /docs/studio/localization
+      - paragraph: AE06
+      - heading "Localization" [level=4]
+      - text: →
+      - paragraph: Field-level or document-level. Your choice of pattern. Works with AI translation.
+    - listitem:
+      - link "Localized UI":
+        - /url: /docs/studio/localizing-studio-ui
+      - paragraph: AE07
+      - heading "Localized UI" [level=4]
+      - text: →
+      - paragraph: Editorial UI in your team's own languages. More than 50+ language supported. Fully customizable.
+  - list:
+    - listitem:
+      - heading "Schema and Customization" [level=3]
+    - listitem:
+      - link "Schema-as-code":
+        - /url: /guides/how-to-configure-schemas
+      - paragraph: SC01
+      - heading "Schema-as-code" [level=4]
+      - text: →
+      - paragraph: Content types in TypeScript. Version controlled. Type-safe. Deploys with your CI/CD.
+    - listitem:
+      - paragraph: SC02
+      - heading "Custom input components" [level=4]
+      - paragraph: Replace any field with your own React component. From simple tweaks to full integrations.
+    - listitem:
+      - link "Structure builder":
+        - /url: /docs/studio/structure-introduction
+      - paragraph: SC03
+      - heading "Structure builder" [level=4]
+      - text: →
+      - paragraph: Control sidebar navigation, document lists, filtered views. Organize by workflow or programmatically by content.
+    - listitem:
+      - link "Validation rules":
+        - /url: /docs/studio/validation
+      - paragraph: SC04
+      - heading "Validation rules" [level=4]
+      - text: →
+      - paragraph: Required fields, min/max, regex, custom logic. Enforce content quality at the schema level.
+    - listitem:
+      - link "Image hotspot and crop":
+        - /url: /docs/apis-and-sdks/presenting-images
+      - paragraph: SC05
+      - heading "Image hotspot and crop" [level=4]
+      - text: →
+      - paragraph: Set focal points and crop regions per image. Responsive output. Works with any frontend framework.
+    - listitem:
+      - link "Localization":
+        - /url: /docs/studio/localization
+      - paragraph: SC06
+      - heading "Localization" [level=4]
+      - text: →
+      - paragraph: Field-level or document-level. Your choice of pattern. Works with AI translation.
+    - listitem:
+      - link "Document actions":
+        - /url: /docs/studio/document-actions
+      - paragraph: SC07
+      - heading "Document actions" [level=4]
+      - text: →
+      - paragraph: Customize the publish button. Add custom workflows, approval steps, or integrations. Triggered on any document action.
+  - list:
+    - listitem:
+      - heading "Collaboration and Publishing" [level=3]
+    - listitem:
+      - link "Multiplayer editing":
+        - /url: /docs/content-lake/realtime-updates
+      - paragraph: CO01
+      - heading "Multiplayer editing" [level=4]
+      - text: →
+      - paragraph: Same document, multiple editors, character-level sync. No locking. No merge conflicts.
+    - listitem:
+      - link "Comments and tasks":
+        - /url: /docs/studio/comments
+      - paragraph: CO02
+      - heading "Comments and tasks" [level=4]
+      - text: →
+      - paragraph: Assign reviews, give feedback, resolve inline. Collaboration where the content lives.
+    - listitem:
+      - link "Version history":
+        - /url: /docs/user-guides/history-experience
+      - paragraph: CO03
+      - heading "Version history" [level=4]
+      - text: →
+      - paragraph: Every change tracked. Compare versions side by side. Restore anything.
+    - listitem:
+      - link "Scheduled Drafts":
+        - /url: /docs/studio/scheduled-drafts-user-guide
+      - paragraph: CO04
+      - heading "Scheduled Drafts" [level=4]
+      - text: →
+      - paragraph: Schedule individual documents for future publication. Pauses automatically when edited.
+    - listitem:
+      - link "Content Releases":
+        - /url: /content-releases
+      - paragraph: CO05
+      - heading "Content Releases" [level=4]
+      - text: →
+      - paragraph: Bundle changes across documents. Preview together. Publish on schedule or on demand.
+    - listitem:
+      - link "Roles and permissions":
+        - /url: /docs/user-guides/roles
+      - paragraph: CO06
+      - heading "Roles and permissions" [level=4]
+      - text: →
+      - paragraph: Control who can read, edit, or publish. Custom roles. Field-level access control.
+    - listitem:
+      - link "Review Changes":
+        - /url: /blog/review-changes
+      - paragraph: CO07
+      - heading "Review Changes" [level=4]
+      - text: →
+      - paragraph: See exactly what changed before publishing. Field-by-field diff view. Catch mistakes before they go live.
+  - list:
+    - listitem:
+      - heading "AI and Agentic Workflows" [level=3]
+    - listitem:
+      - link "Content Agent":
+        - /url: /content-agent
+      - paragraph: AI01
+      - heading "Content Agent" [level=4]
+      - text: →
+      - paragraph: Find, audit, translate, bulk edit content in conversation. Schema-aware. Human approval required.
+    - listitem:
+      - link "AI Assist":
+        - /url: /docs/studio/install-and-configure-sanity-ai-assist
+      - paragraph: AI02
+      - heading "AI Assist" [level=4]
+      - text: →
+      - paragraph: Inline AI at the field level. Generate, translate, improve content with custom instructions.
+    - listitem:
+      - link "Agent Actions":
+        - /url: /docs/agent-actions/introduction
+      - paragraph: AI03
+      - heading "Agent Actions" [level=4]
+      - text: →
+      - paragraph: Developer APIs for AI operations. Generate, Transform, Translate, Patch. Run from anywhere.
+    - listitem:
+      - link "Image generation":
+        - /url: /docs/agent-actions/agent-actions-image-generation
+      - paragraph: AI04
+      - heading "Image generation" [level=4]
+      - text: →
+      - paragraph: Generate and transform images with AI directly inside your documents.
+    - listitem:
+      - link "Canvas":
+        - /url: /docs/canvas/structuring-content
+      - paragraph: AI05
+      - heading "Canvas" [level=4]
+      - text: →
+      - paragraph: Draft in freeform, then map to structured fields. AI-assisted writing with contextual notes, grounded in your research and style guides.
+    - listitem:
+      - link "Agent Context":
+        - /url: /context
+      - paragraph: AI06
+      - heading "Agent Context" [level=4]
+      - text: →
+      - paragraph: Connect Claude, Cursor, and any MCP-compatible AI tool directly to your content. Schema-aware. Read and write from any AI environment.
+    - listitem:
+      - link "Agent Skills":
+        - /url: /blog/introducing-sanity-agent-skills
+      - paragraph: AI07
+      - heading "Agent Skills" [level=4]
+      - text: →
+      - paragraph: Teach any AI tool how to work with Sanity. Installable context packages for Claude, Cursor, Copilot, and more.
+  - heading [level=3]
+  - complementary
+  - heading "Your content, your workflows, your agents" [level=2]
+  - paragraph: Start building for free, or talk to us about your setup
+  - link "Request a demo":
+    - /url: /contact/sales
+  - link "Get started":
+    - /url: /get-started?ref=studio
+  - link "Automate the work nobody wants to do":
+    - /url: /content-agent
+    - article:
+      - paragraph: Content Agent
+      - paragraph: Automate the work nobody wants to do
+      - paragraph: The AI agent built to run content operations at scale. Run bulk edits, content audits, and more through conversation, in minutes.
+  - link "Build tools that fit how your team works":
+    - /url: /app-sdk
+    - article:
+      - paragraph: App SDK
+      - paragraph: Build tools that fit how your team works
+      - paragraph: Build custom editorial applications for your team with built-in authentication and one-command deploy. All using React hooks.
+  - link "One place for every asset":
+    - /url: /media-library
+    - article:
+      - paragraph: Media Library
+      - paragraph: One place for every asset
+      - paragraph: Structured, queryable, and versioned media that live alongside your content and serves your whole organization.
+  - link "Ship updates together, not one by one":
+    - /url: /content-releases
+    - article:
+      - paragraph: Content Releases
+      - paragraph: Ship updates together, not one by one
+      - paragraph: Bundle changes across your site, preview them together, and publish everything at once — on schedule or on demand.
+- contentinfo:
+  - heading "Footer" [level=2]
+  - link "Join our community on Discord →":
+    - /url: https://snty.link/community
+  - paragraph: Subscribe to our newsletter
+  - textbox "Email address":
+    - /placeholder: you@company.com
+  - button "Subscribe"
+  - status
+  - checkbox "I agree to receive email communications from Sanity. I can unsubscribe at any time."
+  - text: I agree to receive email communications from Sanity. I can unsubscribe at any time.
+  - paragraph:
+    - text: This site is protected by reCAPTCHA and the Google
+    - link "Privacy Policy":
+      - /url: https://policies.google.com/privacy
+    - text: and
+    - link "Terms of Service":
+      - /url: https://policies.google.com/terms
+    - text: apply.
+  - navigation "Footer":
+    - heading "Products" [level=3]
+    - list:
+      - listitem:
+        - link "Sanity Studio":
+          - /url: /studio
+      - listitem:
+        - link "Media Library":
+          - /url: /media-library
+      - listitem:
+        - link "Sanity Context":
+          - /url: /context
+      - listitem:
+        - link "Canvas":
+          - /url: /canvas-old
+      - listitem:
+        - link "Content Agent":
+          - /url: /content-agent
+      - listitem:
+        - link "MCP Server":
+          - /url: /mcp
+      - listitem:
+        - link "Content Releases":
+          - /url: /content-releases
+      - listitem:
+        - link "Insights":
+          - /url: /insights
+      - listitem:
+        - link "App SDK":
+          - /url: /app-sdk
+      - listitem:
+        - link "Content Lake":
+          - /url: /content-lake
+      - listitem:
+        - link "Live CDN":
+          - /url: /live-cdn
+      - listitem:
+        - link "Functions":
+          - /url: /functions
+      - listitem:
+        - link "Agent Actions":
+          - /url: /agent-actions
+      - listitem:
+        - link "AI Assist":
+          - /url: /ai-assist
+      - listitem:
+        - link "Use cases":
+          - /url: /cms-use-cases
+    - heading "Resources" [level=3]
+    - list:
+      - listitem:
+        - link "Docs":
+          - /url: /docs
+      - listitem:
+        - link "Sanity 101":
+          - /url: https://snty.link/101
+      - listitem:
+        - link "Sanity Learn":
+          - /url: /learn
+      - listitem:
+        - link "Tools and plugins":
+          - /url: /plugins
+      - listitem:
+        - link "Pioneers":
+          - /url: /pioneers
+      - listitem:
+        - link "Frameworks":
+          - /url: /exchange/frameworks
+      - listitem:
+        - link "Templates":
+          - /url: /templates
+      - listitem:
+        - link "Schemas and snippets":
+          - /url: /recipes
+      - listitem:
+        - link "Guides":
+          - /url: /guides
+      - listitem:
+        - link "Headless CMS explained":
+          - /url: /headless-cms
+      - listitem:
+        - link "Resource library":
+          - /url: /resources
+      - listitem:
+        - link "Explainers":
+          - /url: /explainers
+      - listitem:
+        - link "Enterprise CMS guides":
+          - /url: https://www.enterprisecms.org
+      - listitem:
+        - link "Headless CMS guides":
+          - /url: https://headlesscms.guide
+      - listitem:
+        - link "Enhancing your CMS with AI":
+          - /url: https://www.llmcms.org/
+      - listitem:
+        - link "Agent context guides":
+          - /url: https://www.agent-context.org
+      - listitem:
+        - link "Hackathon showcase":
+          - /url: /hackathon/oct-2026
+      - listitem:
+        - link "Compare Sanity":
+          - /url: /compare-sanity
+      - listitem:
+        - link "Glossary":
+          - /url: /glossary
+      - listitem:
+        - link "Pricing":
+          - /url: /pricing
+      - listitem:
+        - link "For agents":
+          - /url: /llms.txt
+    - heading "Company" [level=3]
+    - list:
+      - listitem:
+        - link "Contact":
+          - /url: /contact
+      - listitem:
+        - link "Blog":
+          - /url: /blog
+      - listitem:
+        - link "Engineering":
+          - /url: /engineering
+      - listitem:
+        - link "Shop":
+          - /url: https://sanity.market
+      - listitem:
+        - link "Events & webinars":
+          - /url: /events
+      - listitem:
+        - link "Careers":
+          - /url: /careers
+      - listitem:
+        - link "Changelog":
+          - /url: /changelog
+      - listitem:
+        - link "Customer stories":
+          - /url: /customers
+      - listitem:
+        - link "Agency partners":
+          - /url: /agency-partners
+      - listitem:
+        - link "Technology partners":
+          - /url: /technology-partners
+    - heading "Trust and compliance" [level=3]
+    - list:
+      - listitem:
+        - link "Privacy policy":
+          - /url: /legal/privacy
+      - listitem:
+        - link "Terms of service":
+          - /url: /legal/tos
+      - listitem:
+        - link "Data processing addendum":
+          - /url: /legal/dpa
+      - listitem:
+        - link "Accessibility statement":
+          - /url: /accessibility
+      - listitem:
+        - link "Transparency statement":
+          - /url: https://cdn.sanity.io/files/3do82whm/next/5aa5ff26e73b00e842d1c3735dd7d618c8892626.pdf
+      - listitem:
+        - link "Security and compliance":
+          - /url: /security
+      - listitem:
+        - link "Responsible disclosure":
+          - /url: /responsible-disclosure
+      - listitem:
+        - link "Report abuse":
+          - /url: /abuse
+      - listitem:
+        - link "Open Source Pledge":
+          - /url: https://opensourcepledge.com/members/sanity/
+      - listitem:
+        - button "Cookie preferences"
+  - img
+  - heading "Keep in touch" [level=3]
+  - list:
+    - listitem:
+      - link "GitHub":
+        - /url: https://github.com/sanity-io
+        - img
+    - listitem:
+      - link "YouTube":
+        - /url: https://www.youtube.com/@sanity_io
+        - img
+    - listitem:
+      - link "LinkedIn":
+        - /url: https://www.linkedin.com/company/sanity-io
+        - img
+    - listitem:
+      - link "Bluesky":
+        - /url: https://bsky.app/profile/sanity.io
+        - img
+    - listitem:
+      - link "X (formerly Twitter)":
+        - /url: https://x.com/sanity_io
+        - img
+    - listitem:
+      - link "RSS":
+        - /url: /feed/rss
+        - img
+    - listitem:
+      - link "Discord":
+        - /url: /community/join
+        - img
+  - paragraph: © Sanity 2026
+  - paragraph: OSL, NOR (CET)
+  - paragraph: SFO, USA (PST)
+  - link "Loading system status":
+    - /url: https://www.sanity-status.com
+  - radiogroup "Change Site Theme":
+    - text: Change Site Theme
+    - radio "Light mode"
+    - radio "System theme"
+    - radio "Dark mode"

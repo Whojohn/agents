@@ -1,0 +1,65 @@
+{
+ "slug": "off-lit-dev--docs",
+ "url": "https://lit.dev/docs/",
+ "measure_url": "",
+ "started": "2026-12-10T08:00:49.406Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://lit.dev/docs/",
+   "log": [
+    "goto 200 527ms",
+    "load: networkidle 3628ms",
+    "load: quiet 0ms"
+   ],
+   "n": 1191,
+   "roots": 3,
+   "inter": 201,
+   "ms": 398
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://lit.dev/docs/",
+   "log": [
+    "goto 200 477ms",
+    "load: networkidle 2428ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 880ms",
+    "run3-forward: quiet 0ms",
+    "run3-back: networkidle 1413ms",
+    "run3-back: quiet 0ms"
+   ],
+   "n": 1191,
+   "roots": 3,
+   "inter": 201,
+   "ms": 449
+  },
+  "run3": {
+   "status": "captured",
+   "spa": false,
+   "choice": {
+    "kind": "a",
+    "href": "https://lit.dev/",
+    "text": "Home"
+   },
+   "backMethod": "click-nav-link",
+   "endUrl": "https://lit.dev/docs/",
+   "startUrl": "https://lit.dev/docs/",
+   "cap": {
+    "n": 1191,
+    "roots": 3,
+    "inter": 201,
+    "ms": 291
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:01:11.448Z",
+ "result": "ok"
+}

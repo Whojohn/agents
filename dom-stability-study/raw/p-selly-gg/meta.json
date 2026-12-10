@@ -1,0 +1,65 @@
+{
+ "slug": "p-selly-gg",
+ "url": "https://selly.gg/",
+ "measure_url": "",
+ "started": "2026-12-10T08:04:09.235Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://selly.io/",
+   "log": [
+    "goto 200 748ms",
+    "load: networkidle 918ms",
+    "load: quiet 0ms"
+   ],
+   "n": 2632,
+   "roots": 1,
+   "inter": 73,
+   "ms": 440
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://selly.io/",
+   "log": [
+    "goto 200 622ms",
+    "load: networkidle 829ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 592ms",
+    "run3-forward: quiet 0ms",
+    "run3-back: networkidle 691ms",
+    "run3-back: quiet 0ms"
+   ],
+   "n": 2632,
+   "roots": 1,
+   "inter": 73,
+   "ms": 414
+  },
+  "run3": {
+   "status": "captured",
+   "spa": false,
+   "choice": {
+    "kind": "a",
+    "href": "https://selly.io/pricing",
+    "text": "Pricing"
+   },
+   "backMethod": "click-nav-link",
+   "endUrl": "https://selly.io/",
+   "startUrl": "https://selly.io/",
+   "cap": {
+    "n": 2632,
+    "roots": 1,
+    "inter": 73,
+    "ms": 395
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:04:27.218Z",
+ "result": "ok"
+}

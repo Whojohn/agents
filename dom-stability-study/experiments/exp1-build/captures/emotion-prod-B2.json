@@ -1,0 +1,692 @@
+{
+ "meta": {
+  "exp": "exp1-build",
+  "variant": "emotion-prod-B2",
+  "url": "http://127.0.0.1:5101/",
+  "finalUrl": "http://127.0.0.1:5101/",
+  "title": "exp1 emotion",
+  "capturedAt": "2026-12-10T07:40:02.001Z",
+  "playwright": "1.63.0",
+  "browser": "chromium 158.0.8127.88",
+  "scheme": "emotion",
+  "mode": "prod",
+  "state": "B2",
+  "buildMs": 275,
+  "assets": [
+   "index-0gIqBUol.js"
+  ],
+  "steps": [],
+  "consoleMessages": [],
+  "durationMs": 1581
+ },
+ "head": {
+  "styleCount": 1,
+  "styleInHead": 1,
+  "dataStyled": 0,
+  "dataEmotion": [
+   "css"
+  ],
+  "dataViteDevId": 0,
+  "dataCssHash": 0,
+  "dataTokenHash": 0,
+  "styleAttrNames": {
+   "data-emotion": 1,
+   "data-s": 1
+  },
+  "linkStylesheets": [],
+  "styles": [
+   {
+    "inHead": true,
+    "attrs": {
+     "data-emotion": "css",
+     "data-s": ""
+    },
+    "textLen": 0,
+    "sheetRules": 23
+   }
+  ]
+ },
+ "snapshots": {
+  "initial": {
+   "regions": {
+    "topnav": {
+     "selector": "[data-exp-region=\"topnav\"]",
+     "exclude": null,
+     "elementCount": 7,
+     "elements": [
+      {
+       "path": "header:1",
+       "depth": 0,
+       "tag": "header",
+       "text": "Acme Home Products Pricing About",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "css-pq3qhd"
+       ],
+       "attrs": {
+        "class": "css-pq3qhd"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "header:1>span:1",
+       "depth": 1,
+       "tag": "span",
+       "text": "Acme",
+       "ownText": "Acme",
+       "id": null,
+       "classList": [
+        "css-a55csc"
+       ],
+       "attrs": {
+        "class": "css-a55csc"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "header:1>nav:1",
+       "depth": 1,
+       "tag": "nav",
+       "text": "Home Products Pricing About",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "css-1vsgvb6"
+       ],
+       "attrs": {
+        "class": "css-1vsgvb6"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "header:1>nav:1>a:1",
+       "depth": 2,
+       "tag": "a",
+       "text": "Home",
+       "ownText": "Home",
+       "id": null,
+       "classList": [
+        "css-mejzm8"
+       ],
+       "attrs": {
+        "href": "#home",
+        "class": "css-mejzm8"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "header:1>nav:1>a:2",
+       "depth": 2,
+       "tag": "a",
+       "text": "Products",
+       "ownText": "Products",
+       "id": null,
+       "classList": [
+        "css-l25oxr"
+       ],
+       "attrs": {
+        "href": "#products",
+        "class": "css-l25oxr"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "header:1>nav:1>a:3",
+       "depth": 2,
+       "tag": "a",
+       "text": "Pricing",
+       "ownText": "Pricing",
+       "id": null,
+       "classList": [
+        "css-l25oxr"
+       ],
+       "attrs": {
+        "href": "#pricing",
+        "class": "css-l25oxr"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "header:1>nav:1>a:4",
+       "depth": 2,
+       "tag": "a",
+       "text": "About",
+       "ownText": "About",
+       "id": null,
+       "classList": [
+        "css-l25oxr"
+       ],
+       "attrs": {
+        "href": "#about",
+        "class": "css-l25oxr"
+       },
+       "styleLen": 0,
+       "visible": true
+      }
+     ],
+     "outerHTML": "<div data-exp-region=\"topnav\"><header class=\"css-pq3qhd\"><span class=\"css-a55csc\">Acme</span><nav class=\"css-1vsgvb6\"><a href=\"#home\" class=\"css-mejzm8\">Home</a><a href=\"#products\" class=\"css-l25oxr\">Products</a><a href=\"#pricing\" class=\"css-l25oxr\">Pricing</a><a href=\"#about\" class=\"css-l25oxr\">About</a></nav></header></div>",
+     "ariaSnapshot": "- banner:\n  - text: Acme\n  - navigation:\n    - link \"Home\":\n      - /url: \"#home\"\n    - link \"Products\":\n      - /url: \"#products\"\n    - link \"Pricing\":\n      - /url: \"#pricing\"\n    - link \"About\":\n      - /url: \"#about\""
+    },
+    "sidemenu": {
+     "selector": "[data-exp-region=\"sidemenu\"]",
+     "exclude": null,
+     "elementCount": 17,
+     "elements": [
+      {
+       "path": "nav:1",
+       "depth": 0,
+       "tag": "nav",
+       "text": "Dashboard Orders Customers Active Archived Reports Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "css-k904tr"
+       ],
+       "attrs": {
+        "aria-label": "Side menu",
+        "class": "css-k904tr"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1",
+       "depth": 1,
+       "tag": "ul",
+       "text": "Dashboard Orders Customers Active Archived Reports Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "css-z31yoj"
+       ],
+       "attrs": {
+        "class": "css-z31yoj"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:1",
+       "depth": 2,
+       "tag": "li",
+       "text": "Dashboard",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "css-14em68c"
+       ],
+       "attrs": {
+        "class": "css-14em68c"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:1>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Dashboard",
+       "ownText": "Dashboard",
+       "id": null,
+       "classList": [
+        "css-1ml62ml"
+       ],
+       "attrs": {
+        "href": "#dashboard",
+        "class": "css-1ml62ml"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:2",
+       "depth": 2,
+       "tag": "li",
+       "text": "Orders",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "css-14em68c"
+       ],
+       "attrs": {
+        "class": "css-14em68c"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:2>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Orders",
+       "ownText": "Orders",
+       "id": null,
+       "classList": [
+        "css-1tqghw1"
+       ],
+       "attrs": {
+        "href": "#orders",
+        "class": "css-1tqghw1"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3",
+       "depth": 2,
+       "tag": "li",
+       "text": "Customers Active Archived",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "css-14em68c"
+       ],
+       "attrs": {
+        "class": "css-14em68c"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3>span:1",
+       "depth": 3,
+       "tag": "span",
+       "text": "Customers",
+       "ownText": "Customers",
+       "id": null,
+       "classList": [
+        "css-1tqghw1"
+       ],
+       "attrs": {
+        "class": "css-1tqghw1"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3>ul:1",
+       "depth": 3,
+       "tag": "ul",
+       "text": "Active Archived",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "css-1olyq24"
+       ],
+       "attrs": {
+        "class": "css-1olyq24"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3>ul:1>li:1",
+       "depth": 4,
+       "tag": "li",
+       "text": "Active",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "css-14qvuog"
+       ],
+       "attrs": {
+        "class": "css-14qvuog"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3>ul:1>li:1>a:1",
+       "depth": 5,
+       "tag": "a",
+       "text": "Active",
+       "ownText": "Active",
+       "id": null,
+       "classList": [
+        "css-1tqghw1"
+       ],
+       "attrs": {
+        "href": "#active",
+        "class": "css-1tqghw1"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3>ul:1>li:2",
+       "depth": 4,
+       "tag": "li",
+       "text": "Archived",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "css-14qvuog"
+       ],
+       "attrs": {
+        "class": "css-14qvuog"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3>ul:1>li:2>a:1",
+       "depth": 5,
+       "tag": "a",
+       "text": "Archived",
+       "ownText": "Archived",
+       "id": null,
+       "classList": [
+        "css-1tqghw1"
+       ],
+       "attrs": {
+        "href": "#archived",
+        "class": "css-1tqghw1"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:4",
+       "depth": 2,
+       "tag": "li",
+       "text": "Reports",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "css-14em68c"
+       ],
+       "attrs": {
+        "class": "css-14em68c"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:4>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Reports",
+       "ownText": "Reports",
+       "id": null,
+       "classList": [
+        "css-1tqghw1"
+       ],
+       "attrs": {
+        "href": "#reports",
+        "class": "css-1tqghw1"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:5",
+       "depth": 2,
+       "tag": "li",
+       "text": "Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "css-14em68c"
+       ],
+       "attrs": {
+        "class": "css-14em68c"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:5>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Settings",
+       "ownText": "Settings",
+       "id": null,
+       "classList": [
+        "css-1tqghw1"
+       ],
+       "attrs": {
+        "href": "#settings",
+        "class": "css-1tqghw1"
+       },
+       "styleLen": 0,
+       "visible": true
+      }
+     ],
+     "outerHTML": "<div data-exp-region=\"sidemenu\"><nav aria-label=\"Side menu\" class=\"css-k904tr\"><ul class=\"css-z31yoj\"><li class=\"css-14em68c\"><a href=\"#dashboard\" class=\"css-1ml62ml\">Dashboard</a></li><li class=\"css-14em68c\"><a href=\"#orders\" class=\"css-1tqghw1\">Orders</a></li><li class=\"css-14em68c\"><span class=\"css-1tqghw1\">Customers</span><ul class=\"css-1olyq24\"><li class=\"css-14qvuog\"><a href=\"#active\" class=\"css-1tqghw1\">Active</a></li><li class=\"css-14qvuog\"><a href=\"#archived\" class=\"css-1tqghw1\">Archived</a></li></ul></li><li class=\"css-14em68c\"><a href=\"#reports\" class=\"css-1tqghw1\">Reports</a></li><li class=\"css-14em68c\"><a href=\"#settings\" class=\"css-1tqghw1\">Settings</a></li></ul></nav></div>",
+     "ariaSnapshot": "- navigation \"Side menu\":\n  - list:\n    - listitem:\n      - link \"Dashboard\":\n        - /url: \"#dashboard\"\n    - listitem:\n      - link \"Orders\":\n        - /url: \"#orders\"\n    - listitem:\n      - text: Customers\n      - list:\n        - listitem:\n          - link \"Active\":\n            - /url: \"#active\"\n        - listitem:\n          - link \"Archived\":\n            - /url: \"#archived\"\n    - listitem:\n      - link \"Reports\":\n        - /url: \"#reports\"\n    - listitem:\n      - link \"Settings\":\n        - /url: \"#settings\""
+    },
+    "content": {
+     "selector": "[data-exp-region=\"content\"]",
+     "exclude": null,
+     "elementCount": 6,
+     "elements": [
+      {
+       "path": "section:1",
+       "depth": 0,
+       "tag": "section",
+       "text": "Dashboard Save Cancel Delete",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "css-z3bl6u"
+       ],
+       "attrs": {
+        "class": "css-z3bl6u"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "section:1>h1:1",
+       "depth": 1,
+       "tag": "h1",
+       "text": "Dashboard",
+       "ownText": "Dashboard",
+       "id": null,
+       "classList": [
+        "css-ifhr5w"
+       ],
+       "attrs": {
+        "class": "css-ifhr5w"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "section:1>div:1",
+       "depth": 1,
+       "tag": "div",
+       "text": "Save Cancel Delete",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "css-gxnene"
+       ],
+       "attrs": {
+        "class": "css-gxnene"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "section:1>div:1>button:1",
+       "depth": 2,
+       "tag": "button",
+       "text": "Save",
+       "ownText": "Save",
+       "id": null,
+       "classList": [
+        "css-1b9iwu6"
+       ],
+       "attrs": {
+        "type": "button",
+        "class": "css-1b9iwu6"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "section:1>div:1>button:2",
+       "depth": 2,
+       "tag": "button",
+       "text": "Cancel",
+       "ownText": "Cancel",
+       "id": null,
+       "classList": [
+        "css-yhdze9"
+       ],
+       "attrs": {
+        "type": "button",
+        "class": "css-yhdze9"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "section:1>div:1>button:3",
+       "depth": 2,
+       "tag": "button",
+       "text": "Delete",
+       "ownText": "Delete",
+       "id": null,
+       "classList": [
+        "css-xztdby"
+       ],
+       "attrs": {
+        "type": "button",
+        "class": "css-xztdby"
+       },
+       "styleLen": 0,
+       "visible": true
+      }
+     ],
+     "outerHTML": "<div data-exp-region=\"content\"><section class=\"css-z3bl6u\"><h1 class=\"css-ifhr5w\">Dashboard</h1><div class=\"css-gxnene\"><button type=\"button\" class=\"css-1b9iwu6\">Save</button><button type=\"button\" class=\"css-yhdze9\">Cancel</button><button type=\"button\" class=\"css-xztdby\">Delete</button></div></section></div>",
+     "ariaSnapshot": "- heading \"Dashboard\" [level=1]\n- button \"Save\"\n- button \"Cancel\"\n- button \"Delete\""
+    },
+    "footer": {
+     "selector": "[data-exp-region=\"footer\"]",
+     "exclude": null,
+     "elementCount": 5,
+     "elements": [
+      {
+       "path": "footer:1",
+       "depth": 0,
+       "tag": "footer",
+       "text": "Status All systems operational. © Acme Inc.",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "css-6i3rmg"
+       ],
+       "attrs": {
+        "class": "css-6i3rmg"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "footer:1>div:1",
+       "depth": 1,
+       "tag": "div",
+       "text": "Status All systems operational.",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "css-1ymva2a"
+       ],
+       "attrs": {
+        "class": "css-1ymva2a"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "footer:1>div:1>h3:1",
+       "depth": 2,
+       "tag": "h3",
+       "text": "Status",
+       "ownText": "Status",
+       "id": null,
+       "classList": [
+        "css-49iv97"
+       ],
+       "attrs": {
+        "class": "css-49iv97"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "footer:1>div:1>p:1",
+       "depth": 2,
+       "tag": "p",
+       "text": "All systems operational.",
+       "ownText": "All systems operational.",
+       "id": null,
+       "classList": [
+        "css-c77fvw"
+       ],
+       "attrs": {
+        "class": "css-c77fvw"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "footer:1>small:1",
+       "depth": 1,
+       "tag": "small",
+       "text": "© Acme Inc.",
+       "ownText": "© Acme Inc.",
+       "id": null,
+       "classList": [
+        "css-dfyzhm"
+       ],
+       "attrs": {
+        "class": "css-dfyzhm"
+       },
+       "styleLen": 0,
+       "visible": true
+      }
+     ],
+     "outerHTML": "<div data-exp-region=\"footer\"><footer class=\"css-6i3rmg\"><div class=\"css-1ymva2a\"><h3 class=\"css-49iv97\">Status</h3><p class=\"css-c77fvw\">All systems operational.</p></div><small class=\"css-dfyzhm\">© Acme Inc.</small></footer></div>",
+     "ariaSnapshot": "- contentinfo:\n  - heading \"Status\" [level=3]\n  - paragraph: All systems operational.\n  - text: © Acme Inc."
+    }
+   },
+   "head": {
+    "styleCount": 1,
+    "styleInHead": 1,
+    "dataStyled": 0,
+    "dataEmotion": [
+     "css"
+    ],
+    "dataViteDevId": 0,
+    "dataCssHash": 0,
+    "dataTokenHash": 0,
+    "styleAttrNames": {
+     "data-emotion": 1,
+     "data-s": 1
+    },
+    "linkStylesheets": [],
+    "styles": [
+     {
+      "inHead": true,
+      "attrs": {
+       "data-emotion": "css",
+       "data-s": ""
+      },
+      "textLen": 0,
+      "sheetRules": 23
+     }
+    ]
+   }
+  }
+ }
+}

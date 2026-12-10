@@ -1,0 +1,65 @@
+{
+ "slug": "off-mui-com--material-ui",
+ "url": "https://mui.com/material-ui/",
+ "measure_url": "",
+ "started": "2026-12-10T08:02:16.159Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://mui.com/material-ui/",
+   "log": [
+    "goto 200 842ms",
+    "load: networkidle 1291ms",
+    "load: quiet 0ms"
+   ],
+   "n": 1680,
+   "roots": 1,
+   "inter": 134,
+   "ms": 451
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://mui.com/material-ui/",
+   "log": [
+    "goto 200 565ms",
+    "load: networkidle 1416ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 0ms",
+    "run3-forward: quiet 0ms",
+    "run3-back: networkidle 0ms",
+    "run3-back: quiet 0ms"
+   ],
+   "n": 1680,
+   "roots": 1,
+   "inter": 134,
+   "ms": 498
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://mui.com/",
+    "text": "Go to the homepage"
+   },
+   "backMethod": "history.back",
+   "endUrl": "https://mui.com/material-ui/",
+   "startUrl": "https://mui.com/material-ui/",
+   "cap": {
+    "n": 1680,
+    "roots": 1,
+    "inter": 134,
+    "ms": 435
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:02:32.975Z",
+ "result": "ok"
+}

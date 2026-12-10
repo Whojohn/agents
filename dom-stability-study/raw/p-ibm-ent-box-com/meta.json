@@ -1,0 +1,26 @@
+{
+ "slug": "p-ibm-ent-box-com",
+ "url": "https://ibm.ent.box.com/",
+ "measure_url": "",
+ "started": "2026-12-10T08:25:55.646Z",
+ "runs": {
+  "run1": {
+   "status": "blocked",
+   "http": 200,
+   "reasons": [
+    "login wall: https://ibm.account.box.com/login"
+   ],
+   "log": [
+    "goto 200 615ms",
+    "load: networkidle 1656ms",
+    "load: quiet 0ms"
+   ]
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "result": "skipped: login wall"
+}

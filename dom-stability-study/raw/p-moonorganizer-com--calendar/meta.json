@@ -1,0 +1,65 @@
+{
+ "slug": "p-moonorganizer-com--calendar",
+ "url": "https://moonorganizer.com/calendar/",
+ "measure_url": "",
+ "started": "2026-12-10T08:18:42.379Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://moonorganizer.com/calendar/#/me/registration",
+   "log": [
+    "goto 200 1699ms",
+    "load: networkidle 5227ms",
+    "load: quiet 199ms"
+   ],
+   "n": 485,
+   "roots": 1,
+   "inter": 31,
+   "ms": 207
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://moonorganizer.com/calendar/#/me/registration",
+   "log": [
+    "goto 200 1299ms",
+    "load: networkidle 5097ms",
+    "load: quiet 301ms",
+    "run3-forward: networkidle 0ms",
+    "run3-forward: quiet TIMEOUT 15000ms (inflight 2)",
+    "run3-back: networkidle 0ms",
+    "run3-back: quiet TIMEOUT 15000ms (inflight 1)"
+   ],
+   "n": 485,
+   "roots": 1,
+   "inter": 31,
+   "ms": 241
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://moonorganizer.com/calendar/#/me/biorhythms",
+    "text": "MY BIORHYTHMS"
+   },
+   "backMethod": "none-needed(url unchanged)",
+   "endUrl": "https://moonorganizer.com/calendar/#/me/registration",
+   "startUrl": "https://moonorganizer.com/calendar/#/me/registration",
+   "cap": {
+    "n": 485,
+    "roots": 1,
+    "inter": 31,
+    "ms": 179
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:19:38.126Z",
+ "result": "ok"
+}

@@ -1,0 +1,29 @@
+{
+ "slug": "p-bluehive-com",
+ "url": "https://www.bluehive.com/",
+ "measure_url": "",
+ "started": "2026-12-10T08:25:18.391Z",
+ "runs": {
+  "run1": {
+   "status": "blocked",
+   "http": 200,
+   "blocked": true,
+   "reasons": [
+    "captcha iframe: https://www.google.com/recaptcha/api2/aframe"
+   ],
+   "title": "BlueHive - Your Workflow for Every Test, Form, and Follow-Up is Handled",
+   "textLen": 21029,
+   "log": [
+    "goto 200 954ms",
+    "load: networkidle TIMEOUT after 30001ms",
+    "load: quiet TIMEOUT 1000ms (inflight 30)"
+   ]
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "result": "skipped: captcha iframe: https://www.google.com/recaptcha/api2/aframe"
+}

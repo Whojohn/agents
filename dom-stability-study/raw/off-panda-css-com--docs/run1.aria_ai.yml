@@ -1,0 +1,191 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - link "Skip to content" [ref=e3] [cursor=pointer]:
+      - /url: "#reach-skip-nav"
+    - banner [ref=e4]:
+      - link "Want to skip the docs? Check out pandamastery.com - the best way to learn Panda CSS" [ref=e5] [cursor=pointer]:
+        - /url: https://www.pandamastery.com/?ref=course-banner
+        - paragraph [ref=e17]:
+          - generic [ref=e18]: Want to skip the docs? Check out pandamastery.com
+          - text: "- the best way to learn Panda CSS"
+      - generic [ref=e19]:
+        - generic [ref=e20]:
+          - generic [ref=e21]:
+            - link "Panda CSS home" [ref=e22] [cursor=pointer]:
+              - /url: /
+            - button "Docs version" [ref=e31] [cursor=pointer]: v2
+          - generic [ref=e34]:
+            - link "Docs" [ref=e35] [cursor=pointer]:
+              - /url: /docs
+            - link "Blog" [ref=e36] [cursor=pointer]:
+              - /url: /blog
+            - link "Showcase" [ref=e37] [cursor=pointer]:
+              - /url: /showcase
+        - generic [ref=e39]:
+          - button "Search docs..." [ref=e40] [cursor=pointer]
+          - generic [ref=e41]: Ctrl K
+        - generic [ref=e42]:
+          - link "Playground (opens in a new tab)" [ref=e43] [cursor=pointer]:
+            - /url: https://play.panda-css.com/
+            - text: Playground
+            - generic [ref=e44]: (opens in a new tab)
+          - link "GitHub (opens in a new tab)" [ref=e45] [cursor=pointer]:
+            - /url: https://github.com/chakra-ui/panda
+            - img "GitHub" [ref=e46]
+            - generic [ref=e48]: (opens in a new tab)
+          - combobox "Change theme" [ref=e50]
+    - navigation "Docs sections" [ref=e55]:
+      - generic [ref=e56]:
+        - generic [ref=e57]:
+          - link "Get Started" [ref=e58] [cursor=pointer]:
+            - /url: /docs
+          - link "Styling" [ref=e64] [cursor=pointer]:
+            - /url: /docs/styling/overview
+          - link "Recipes" [ref=e69] [cursor=pointer]:
+            - /url: /docs/recipes/overview
+          - link "Theming" [ref=e74] [cursor=pointer]:
+            - /url: /docs/theming/theme
+          - link "Design Systems" [ref=e81] [cursor=pointer]:
+            - /url: /docs/design-systems/overview
+        - generic [ref=e85]:
+          - link "Reference" [ref=e86] [cursor=pointer]:
+            - /url: /docs/reference
+          - button "Community" [ref=e89] [cursor=pointer]
+          - link "Sponsor" [ref=e97] [cursor=pointer]:
+            - /url: https://opencollective.com/chakra-ui
+    - main [ref=e100]:
+      - generic [ref=e101]:
+        - complementary [ref=e102]:
+          - navigation "Get Started pages" [ref=e104]:
+            - generic [ref=e105]:
+              - generic [ref=e106]: Overview
+              - generic [ref=e113]:
+                - link "Welcome to Panda" [ref=e114] [cursor=pointer]:
+                  - /url: /docs
+                - link "Why Panda" [ref=e116] [cursor=pointer]:
+                  - /url: /docs/get-started/why-panda
+                - link "Thinking in Panda" [ref=e118] [cursor=pointer]:
+                  - /url: /docs/get-started/thinking-in-panda
+                - link "FAQs" [ref=e120] [cursor=pointer]:
+                  - /url: /docs/get-started/faq
+                - link "Upgrading to v2" [ref=e122] [cursor=pointer]:
+                  - /url: /docs/get-started/upgrading-to-v2
+            - generic [ref=e124]:
+              - generic [ref=e125]: Installation
+              - generic [ref=e130]:
+                - link "CLI" [ref=e131] [cursor=pointer]:
+                  - /url: /docs/get-started/cli
+                - link "PostCSS" [ref=e133] [cursor=pointer]:
+                  - /url: /docs/get-started/postcss
+                - link "Framework Guides" [ref=e135] [cursor=pointer]:
+                  - /url: /docs/get-started/framework-guides
+                - link "Storybook" [ref=e137] [cursor=pointer]:
+                  - /url: /docs/get-started/storybook
+                - link "Linting" [ref=e139] [cursor=pointer]:
+                  - /url: /docs/get-started/linting
+            - generic [ref=e141]:
+              - generic [ref=e142]: Using AI
+              - generic [ref=e147]:
+                - link "MCP Server" [ref=e148] [cursor=pointer]:
+                  - /url: /docs/get-started/mcp-server
+                - link "LLMs.txt" [ref=e150] [cursor=pointer]:
+                  - /url: /docs/get-started/llms-txt
+                - link "Agent Skills" [ref=e152] [cursor=pointer]:
+                  - /url: /docs/get-started/agent-skills
+            - generic [ref=e154]:
+              - generic [ref=e155]: Migration
+              - generic [ref=e163]:
+                - link "StyleX" [ref=e164] [cursor=pointer]:
+                  - /url: /docs/get-started/stylex
+                - link "Tailwind CSS" [ref=e166] [cursor=pointer]:
+                  - /url: /docs/get-started/tailwind
+                - link "Styled Components" [ref=e168] [cursor=pointer]:
+                  - /url: /docs/get-started/styled-components
+                - link "Emotion" [ref=e170] [cursor=pointer]:
+                  - /url: /docs/get-started/emotion
+                - link "vanilla-extract" [ref=e172] [cursor=pointer]:
+                  - /url: /docs/get-started/vanilla-extract
+                - link "Chakra UI" [ref=e174] [cursor=pointer]:
+                  - /url: /docs/get-started/chakra-ui
+            - generic [ref=e176]:
+              - generic [ref=e177]: Frameworks
+              - generic [ref=e182]:
+                - link "Next.js" [ref=e183] [cursor=pointer]:
+                  - /url: /docs/get-started/nextjs
+                - link "Vite" [ref=e185] [cursor=pointer]:
+                  - /url: /docs/get-started/vite
+                - link "Bun" [ref=e187] [cursor=pointer]:
+                  - /url: /docs/get-started/bun
+                - link "Vue" [ref=e189] [cursor=pointer]:
+                  - /url: /docs/get-started/vue
+                - link "Nuxt" [ref=e191] [cursor=pointer]:
+                  - /url: /docs/get-started/nuxt
+                - link "Astro" [ref=e193] [cursor=pointer]:
+                  - /url: /docs/get-started/astro
+                - link "Svelte" [ref=e195] [cursor=pointer]:
+                  - /url: /docs/get-started/svelte
+                - link "React Router" [ref=e197] [cursor=pointer]:
+                  - /url: /docs/get-started/react-router
+                - link "Remix" [ref=e199] [cursor=pointer]:
+                  - /url: /docs/get-started/remix
+                - link "SolidJS" [ref=e201] [cursor=pointer]:
+                  - /url: /docs/get-started/solidjs
+                - link "Qwik" [ref=e203] [cursor=pointer]:
+                  - /url: /docs/get-started/qwik
+                - link "Preact" [ref=e205] [cursor=pointer]:
+                  - /url: /docs/get-started/preact
+                - link "Angular" [ref=e207] [cursor=pointer]:
+                  - /url: /docs/get-started/angular
+                - link "Rsbuild" [ref=e209] [cursor=pointer]:
+                  - /url: /docs/get-started/rsbuild
+                - link "Gatsby" [ref=e211] [cursor=pointer]:
+                  - /url: /docs/get-started/gatsby
+                - link "Ember" [ref=e213] [cursor=pointer]:
+                  - /url: /docs/get-started/ember
+                - link "Redwood" [ref=e215] [cursor=pointer]:
+                  - /url: /docs/get-started/redwood
+        - article [ref=e217]:
+          - generic [ref=e218]: Docs
+          - generic [ref=e219]:
+            - heading "Welcome to Panda" [level=1] [ref=e220]
+            - generic [ref=e221]: Panda is a styling engine that generates atomic CSS from the styles you write, at build time, with no runtime cost.
+          - generic [ref=e222]:
+            - link "Styling Write styles with css(), style props, conditions, and the styled factory, extracted at build time Write a style" [ref=e223] [cursor=pointer]:
+              - /url: /docs/styling/overview
+              - generic [ref=e229]: Styling
+              - generic [ref=e230]: Write styles with css(), style props, conditions, and the styled factory, extracted at build time
+              - generic [ref=e231]: Write a style
+            - link "Recipes Define component styles with variants and compound variants, compiled to atomic CSS Write a recipe" [ref=e234] [cursor=pointer]:
+              - /url: /docs/recipes/overview
+              - generic [ref=e240]: Recipes
+              - generic [ref=e241]: Define component styles with variants and compound variants, compiled to atomic CSS
+              - generic [ref=e242]: Write a recipe
+            - link "Theming Set up design tokens, semantic tokens, and multiple themes that stay type-safe end to end Define tokens" [ref=e245] [cursor=pointer]:
+              - /url: /docs/theming/tokens
+              - generic [ref=e253]: Theming
+              - generic [ref=e254]: Set up design tokens, semantic tokens, and multiple themes that stay type-safe end to end
+              - generic [ref=e255]: Define tokens
+            - link "Design Systems Ship components, tokens, and recipes as one package every app builds on Build a system" [ref=e258] [cursor=pointer]:
+              - /url: /docs/design-systems/overview
+              - generic [ref=e263]: Design Systems
+              - generic [ref=e264]: Ship components, tokens, and recipes as one package every app builds on
+              - generic [ref=e265]: Build a system
+          - heading "Get started" [level=2] [ref=e269]
+          - generic [ref=e270]:
+            - text: Panda runs through the CLI, PostCSS, or your bundler, and generates a typed
+            - code [ref=e271]: styled-system
+            - text: directory you import from. New to Panda?
+          - generic [ref=e272]:
+            - link "Install Panda Pick your framework and install path - CLI, PostCSS, or bundler plugin" [ref=e273] [cursor=pointer]:
+              - /url: /docs/get-started/cli
+              - generic [ref=e278]: Install Panda
+              - generic [ref=e279]: Pick your framework and install path - CLI, PostCSS, or bundler plugin
+            - link "Thinking in Panda The mental model behind tokens, recipes, and build-time styles, in about ten minutes" [ref=e280] [cursor=pointer]:
+              - /url: /docs/get-started/thinking-in-panda
+              - generic [ref=e284]: Thinking in Panda
+              - generic [ref=e285]: The mental model behind tokens, recipes, and build-time styles, in about ten minutes
+    - contentinfo [ref=e286]:
+      - generic [ref=e287]: Copyright © 2026
+      - link "Proudly made by the Chakra team" [ref=e288] [cursor=pointer]:
+        - /url: /team
+  - alert [ref=e289]

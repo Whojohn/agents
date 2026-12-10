@@ -1,0 +1,65 @@
+{
+ "slug": "off-styled-components-com--docs",
+ "url": "https://styled-components.com/docs",
+ "measure_url": "",
+ "started": "2026-12-10T08:01:34.417Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://styled-components.com/docs",
+   "log": [
+    "goto 200 271ms",
+    "load: networkidle 2359ms",
+    "load: quiet 0ms"
+   ],
+   "n": 285,
+   "roots": 8,
+   "inter": 85,
+   "ms": 271
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://styled-components.com/docs",
+   "log": [
+    "goto 200 231ms",
+    "load: networkidle 1757ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 0ms",
+    "run3-forward: quiet 0ms",
+    "run3-back: networkidle 0ms",
+    "run3-back: quiet 0ms"
+   ],
+   "n": 285,
+   "roots": 8,
+   "inter": 85,
+   "ms": 195
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://styled-components.com/",
+    "text": "styled-components"
+   },
+   "backMethod": "click-nav-link",
+   "endUrl": "https://styled-components.com/docs",
+   "startUrl": "https://styled-components.com/docs",
+   "cap": {
+    "n": 285,
+    "roots": 8,
+    "inter": 85,
+    "ms": 181
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:01:50.889Z",
+ "result": "ok"
+}

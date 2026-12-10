@@ -1,0 +1,191 @@
+- banner:
+  - paragraph:
+    - strong: Free Palestine
+  - paragraph:
+    - link "Sass":
+      - /url: /
+      - img "Sass"
+  - navigation "Site navigation":
+    - list:
+      - listitem:
+        - link "Playground":
+          - /url: /playground
+      - listitem:
+        - link "Install":
+          - /url: /install
+      - listitem:
+        - link "Learn Sass":
+          - /url: /guide
+      - listitem:
+        - link "Blog":
+          - /url: /blog
+      - listitem:
+        - link "Documentation":
+          - /url: /documentation
+      - listitem:
+        - link "Get Involved":
+          - /url: /community
+      - listitem:
+        - button "Search":
+          - img
+          - text: Search
+          - img
+          - text: K
+- main:
+  - heading "Documentation" [level=1]
+  - navigation "Content navigation":
+    - heading "Contents" [level=2]
+    - list:
+      - listitem:
+        - link "Syntax ➤":
+          - /url: /documentation/syntax/
+      - listitem:
+        - link "Style Rules ➤":
+          - /url: /documentation/style-rules/
+      - listitem:
+        - link "Variables":
+          - /url: /documentation/variables/
+      - listitem:
+        - link "Interpolation":
+          - /url: /documentation/interpolation/
+      - listitem:
+        - link "At-Rules ➤":
+          - /url: /documentation/at-rules/
+      - listitem:
+        - link "Values ➤":
+          - /url: /documentation/values/
+      - listitem:
+        - link "Operators ➤":
+          - /url: /documentation/operators/
+      - listitem:
+        - link "Built-In Modules ➤":
+          - /url: /documentation/modules/
+      - listitem:
+        - link "Breaking Changes ➤":
+          - /url: /documentation/breaking-changes/
+      - listitem:
+        - link "Command Line ➤":
+          - /url: /documentation/cli/
+      - listitem:
+        - link "JavaScript API":
+          - /url: /documentation/js-api/
+  - paragraph:
+    - text: Sass is a stylesheet language that’s compiled to CSS. It allows you to use
+    - link "variables":
+      - /url: /documentation/variables
+    - text: ","
+    - link "nested rules":
+      - /url: /documentation/style-rules#nesting
+    - text: ","
+    - link "mixins":
+      - /url: /documentation/at-rules/mixin
+    - text: ","
+    - link "functions":
+      - /url: /documentation/modules
+    - text: ", and more, all with a fully CSS-compatible syntax. Sass helps keep large stylesheets well-organized and makes it easy to share design within and across projects."
+  - list:
+    - listitem:
+      - paragraph:
+        - text: If you’re looking for an introduction to Sass, check out
+        - link "the tutorial":
+          - /url: /guide
+        - text: .
+    - listitem:
+      - paragraph:
+        - text: If you want to look up a built-in Sass function, look no further than
+        - link "the built-in module reference":
+          - /url: /documentation/modules
+        - text: .
+    - listitem:
+      - paragraph:
+        - text: If you’re calling Sass from JavaScript, you may want the
+        - link "JS API documentation":
+          - /url: https://github.com/sass/node-sass#usage
+        - text: .
+    - listitem:
+      - paragraph:
+        - text: Or the
+        - link "Dart API documentation":
+          - /url: https://pub.dartlang.org/documentation/sass/latest/sass/sass-library.html
+        - text: if you’re calling it from Dart.
+    - listitem:
+      - paragraph: Otherwise, use the table of contents for the language reference!
+  - heading "Older Versions Older Versions permalink" [level=2]:
+    - text: Older Versions
+    - link "Older Versions permalink":
+      - /url: "#older-versions"
+  - paragraph:
+    - text: This documentation is written for the most recent version of the Sass language. If you’re using
+    - link "Dart Sass":
+      - /url: /dart-sass
+    - text: 1.109.0, you’ll have access to all the features described here. But if you’re using an older version of Dart Sass or a deprecated Sass implementation like
+    - link "LibSass":
+      - /url: /libsass
+    - text: or
+    - link "Ruby Sass":
+      - /url: /ruby-sass
+    - text: ", there may be some behavioral differences."
+  - paragraph: "Anywhere behavior differs between versions or implementations, the documentation includes a compatibility indicator like this:"
+  - text: "Compatibility (Feature Name):"
+  - term: Dart Sass
+  - definition: ✓
+  - term: LibSass
+  - definition: since 3.6.0
+  - term: Ruby Sass
+  - definition: ✗
+  - paragraph: "Implementations with a \"✓\" fully support the feature in question, and implementations with a \"✗\" don’t support it all. Implementations with a version number started supporting the feature in question at that version. Implementations can also be marked as \"partial\":"
+  - text: "Compatibility:"
+  - term: Dart Sass
+  - definition: ✓
+  - term: LibSass
+  - definition: partial
+  - term: Ruby Sass
+  - definition: ✗
+  - link "➤":
+    - /url: javascript:;
+  - paragraph: This indicates that the implementation only supports some aspects of the feature. These compatibility indicators (and many others) have a "➤" button, which can be clicked to show more details about exactly how the implementations differ and which versions support which aspects of the feature in question.
+  - list:
+    - listitem: "Current Releases:"
+    - listitem:
+      - link "Dart Sass":
+        - /url: /dart-sass
+      - link "1.109.0":
+        - /url: https://github.com/sass/dart-sass/releases/tag/1.109.0
+    - listitem:
+      - link "LibSass":
+        - /url: /libsass
+      - text: ⚰
+    - listitem:
+      - link "Ruby Sass":
+        - /url: /ruby-sass
+      - text: ⚰
+    - listitem:
+      - link "Implementation Guide":
+        - /url: /implementation
+- contentinfo:
+  - paragraph:
+    - text: Sass © 2006–2026 the Sass team, and numerous contributors. It is available for use and modification under the
+    - link "MIT License":
+      - /url: https://github.com/sass/dart-sass/blob/main/LICENSE
+    - text: .
+  - navigation:
+    - list:
+      - listitem:
+        - link "Sass on GitHub":
+          - /url: https://github.com/sass
+      - listitem:
+        - link "Website Source Code":
+          - /url: https://github.com/sass/sass-site
+      - listitem:
+        - link "Style Guide":
+          - /url: /styleguide
+      - listitem:
+        - link "Community Guidelines":
+          - /url: /community-guidelines
+  - link "@sass@front-end.social":
+    - /url: https://front-end.social/@sass
+    - img
+    - text: "@sass@front-end.social"
+  - link "Deploys by Netlify":
+    - /url: https://www.netlify.com
+    - img "Deploys by Netlify"

@@ -1,0 +1,65 @@
+{
+ "slug": "admin-ant-design-pro",
+ "url": "https://preview.pro.ant.design/dashboard/analysis",
+ "measure_url": "",
+ "started": "2026-12-10T07:58:36.552Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://preview.pro.ant.design/dashboard/analysis/",
+   "log": [
+    "goto 200 718ms",
+    "load: networkidle 1829ms",
+    "load: quiet 0ms"
+   ],
+   "n": 763,
+   "roots": 5,
+   "inter": 81,
+   "ms": 373
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://preview.pro.ant.design/dashboard/analysis/",
+   "log": [
+    "goto 200 478ms",
+    "load: networkidle 1777ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 1ms",
+    "run3-forward: quiet 1705ms",
+    "run3-back: networkidle 0ms",
+    "run3-back: quiet 0ms"
+   ],
+   "n": 763,
+   "roots": 5,
+   "inter": 81,
+   "ms": 523
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://preview.pro.ant.design/welcome",
+    "text": "Welcome"
+   },
+   "backMethod": "history.back",
+   "endUrl": "https://preview.pro.ant.design/dashboard/analysis/",
+   "startUrl": "https://preview.pro.ant.design/dashboard/analysis/",
+   "cap": {
+    "n": 763,
+    "roots": 5,
+    "inter": 81,
+    "ms": 393
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T07:58:55.656Z",
+ "result": "ok"
+}

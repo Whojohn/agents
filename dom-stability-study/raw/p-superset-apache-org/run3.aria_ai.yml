@@ -1,0 +1,641 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - region "Skip to main content":
+      - link "Skip to main content" [ref=e509] [cursor=pointer]:
+        - /url: "#__docusaurus_skipToContent_fallback"
+    - banner [ref=e510]:
+      - generic [ref=e511]:
+        - text: If you like Apache Superset, give it a ⭐️ on
+        - link "GitHub" [ref=e512] [cursor=pointer]:
+          - /url: https://github.com/apache/superset
+        - text: "!"
+      - button "Close" [ref=e513] [cursor=pointer]
+    - navigation "Main" [ref=e517]:
+      - generic [ref=e518]:
+        - generic [ref=e519]:
+          - link [ref=e520] [cursor=pointer]:
+            - /url: /
+            - img "Superset Logo" [ref=e522]
+          - button "Users" [ref=e524] [cursor=pointer]
+          - button "Admins" [ref=e526] [cursor=pointer]
+          - button "Developers" [ref=e528] [cursor=pointer]
+          - button "Community" [ref=e530] [cursor=pointer]
+        - generic [ref=e531]:
+          - generic [ref=e532]:
+            - link "Get Started" [ref=e533] [cursor=pointer]:
+              - /url: /user-docs/
+            - 'button "Choose documentation: Users, Admins, or Developers" [ref=e535] [cursor=pointer]':
+              - img "down" [ref=e536]
+          - button "Switch between dark and light mode (currently system mode)" [ref=e543] [cursor=pointer]
+          - button "Search (Control+k)" [ref=e547] [cursor=pointer]
+    - main [ref=e553]:
+      - generic [ref=e554]:
+        - generic [ref=e555]:
+          - img "Superset mark" [ref=e556]
+          - generic [ref=e557]: Apache Superset™ is an open-source modern data exploration and visualization platform.
+          - img "line" [ref=e558]
+          - img "line" [ref=e569]
+          - generic [ref=e570]:
+            - link "Get Started" [ref=e571] [cursor=pointer]:
+              - /url: /user-docs/
+            - 'button "Choose documentation: Users, Admins, or Developers" [ref=e573] [cursor=pointer]':
+              - img "down" [ref=e574]
+        - img "hero-screenshot" [ref=e578]
+      - generic [ref=e581]:
+        - generic [ref=e583]:
+          - heading "Find your documentation" [level=2] [ref=e584]
+          - img "line" [ref=e585]
+          - generic [ref=e586]: Whether you're exploring data, managing a deployment, building an integration, or joining the community — here's where to get started.
+        - generic [ref=e587]:
+          - link "User Guide For analysts and business users. Learn to explore data, build charts, create dashboards, and connect to databases. Browse User Docs →" [ref=e588] [cursor=pointer]:
+            - /url: /user-docs/
+            - heading "User Guide" [level=3] [ref=e589]
+            - paragraph [ref=e590]: For analysts and business users. Learn to explore data, build charts, create dashboards, and connect to databases.
+            - generic [ref=e591]: Browse User Docs →
+          - link "Administrator Guide For teams installing and operating Superset. Covers installation, configuration, security, and database drivers. Browse Admin Docs →" [ref=e592] [cursor=pointer]:
+            - /url: /admin-docs/
+            - heading "Administrator Guide" [level=3] [ref=e593]
+            - paragraph [ref=e594]: For teams installing and operating Superset. Covers installation, configuration, security, and database drivers.
+            - generic [ref=e595]: Browse Admin Docs →
+          - link "Developer Guide For contributors and engineers building on Superset. Covers the REST API, extensions, and contributing workflows. Browse Developer Docs →" [ref=e596] [cursor=pointer]:
+            - /url: /developer-docs/
+            - heading "Developer Guide" [level=3] [ref=e597]
+            - paragraph [ref=e598]: For contributors and engineers building on Superset. Covers the REST API, extensions, and contributing workflows.
+            - generic [ref=e599]: Browse Developer Docs →
+          - link "Community Join the Superset community. Find resources on Slack, GitHub, the mailing list, and upcoming meetups. Join the Community →" [ref=e600] [cursor=pointer]:
+            - /url: /community
+            - heading "Community" [level=3] [ref=e601]
+            - paragraph [ref=e602]: Join the Superset community. Find resources on Slack, GitHub, the mailing list, and upcoming meetups.
+            - generic [ref=e603]: Join the Community →
+        - img "Blur" [ref=e604]
+      - generic [ref=e605]:
+        - generic [ref=e606]:
+          - heading "Overview" [level=2] [ref=e607]
+          - img "line" [ref=e608]
+          - generic [ref=e609]: Superset is fast, lightweight, intuitive, and loaded with options that make it easy for users of all skill sets to explore and visualize their data, from simple line charts to highly detailed geospatial charts.
+        - list [ref=e610]:
+          - listitem [ref=e611]:
+            - generic [ref=e614]:
+              - heading "Powerful yet easy to use" [level=4] [ref=e615]
+              - paragraph [ref=e616]: Superset makes it easy to explore your data, using either our simple no-code viz builder or state-of-the-art SQL IDE.
+          - listitem [ref=e617]:
+            - generic [ref=e620]:
+              - heading "Integrates with modern databases" [level=4] [ref=e621]
+              - paragraph [ref=e622]: Superset can connect to any SQL-based databases including modern cloud-native databases and engines at petabyte scale.
+          - listitem [ref=e623]:
+            - generic [ref=e626]:
+              - heading "Modern architecture" [level=4] [ref=e627]
+              - paragraph [ref=e628]: Superset is lightweight and highly scalable, leveraging the power of your existing data infrastructure without requiring yet another ingestion layer.
+          - listitem [ref=e629]:
+            - generic [ref=e632]:
+              - heading "Rich visualizations and dashboards" [level=4] [ref=e633]
+              - paragraph [ref=e634]: Superset ships with 40+ pre-installed visualization types. Our plug-in architecture makes it easy to build custom visualizations.
+        - img "Blur" [ref=e635]
+      - generic [ref=e636]:
+        - generic [ref=e637]:
+          - generic [ref=e638]:
+            - heading "Self-serve analytics for anyone" [level=2] [ref=e639]
+            - img "line" [ref=e640]
+          - list [ref=e641]:
+            - button "Dashboards" [ref=e642] [cursor=pointer]
+            - button "Chart Builder" [ref=e643] [cursor=pointer]
+            - button "SQL Lab" [ref=e644] [cursor=pointer]
+            - button "Datasets" [ref=e645] [cursor=pointer]
+          - generic [ref=e647]:
+            - generic [ref=e649]:
+              - generic [aria-hidden]:
+                - generic:
+                  - generic:
+                    - paragraph: Create physical and virtual datasets to scale chart creation with unified metric definitions.
+              - paragraph [ref=e653]: Explore data and find insights from interactive dashboards.
+              - generic [aria-hidden]:
+                - generic:
+                  - generic:
+                    - paragraph: Drag and drop to create robust charts and tables.
+              - generic [aria-hidden]:
+                - generic:
+                  - generic:
+                    - paragraph: Write custom SQL queries, browse database metadata, use Jinja templating, and more.
+              - generic [aria-hidden]:
+                - generic:
+                  - generic:
+                    - paragraph: Create physical and virtual datasets to scale chart creation with unified metric definitions.
+              - generic [aria-hidden]:
+                - generic:
+                  - generic:
+                    - paragraph: Explore data and find insights from interactive dashboards.
+            - list [ref=e654]:
+              - listitem [ref=e655]:
+                - button "1" [ref=e656] [cursor=pointer]
+              - listitem [ref=e657]:
+                - button "2" [ref=e658] [cursor=pointer]
+              - listitem [ref=e659]:
+                - button "3" [ref=e660] [cursor=pointer]
+              - listitem [ref=e661]:
+                - button "4" [ref=e662] [cursor=pointer]
+        - generic [ref=e664]:
+          - heading "Key features" [level=3] [ref=e665]
+          - generic [ref=e666]:
+            - generic [ref=e667]:
+              - img "check-icon" [ref=e668]
+              - strong [ref=e670]: 40+ pre-installed visualizations
+            - generic [ref=e671]:
+              - img "check-icon" [ref=e672]
+              - generic [ref=e673]:
+                - text: Support for
+                - strong [ref=e674]: drag-and-drop
+                - text: and
+                - strong [ref=e675]: SQL queries
+            - generic [ref=e676]:
+              - img "check-icon" [ref=e677]
+              - generic [ref=e678]:
+                - strong [ref=e679]: Data caching
+                - text: for the faster load time of charts and dashboards
+            - generic [ref=e680]:
+              - img "check-icon" [ref=e681]
+              - generic [ref=e682]:
+                - strong [ref=e683]: Jinja templating and dashboard filters
+                - text: for creating interactive dashboards
+            - generic [ref=e684]:
+              - img "check-icon" [ref=e685]
+              - generic [ref=e686]:
+                - strong [ref=e687]: CSS templates
+                - text: to customize charts and dashboards to your brand’s look and feel
+            - generic [ref=e688]:
+              - img "check-icon" [ref=e689]
+              - generic [ref=e690]:
+                - strong [ref=e691]: Semantic layer
+                - text: for SQL data transformations
+            - generic [ref=e692]:
+              - img "check-icon" [ref=e693]
+              - generic [ref=e694]:
+                - strong [ref=e695]: Cross-filters, drill-to-detail, and drill-by
+                - text: features for deeper data analysis
+            - generic [ref=e696]:
+              - img "check-icon" [ref=e697]
+              - generic [ref=e698]:
+                - strong [ref=e699]: Virtual datasets
+                - text: for ad-hoc data exploration
+            - generic [ref=e700]:
+              - img "check-icon" [ref=e701]
+              - generic [ref=e702]:
+                - text: Access to new functionalities through
+                - strong [ref=e703]: feature flags
+        - img "Blur" [ref=e704]
+      - generic [ref=e705]:
+        - generic [ref=e706]:
+          - generic [ref=e707]:
+            - heading [level=2] [ref=e708]:
+              - link "Supported Databases" [ref=e709] [cursor=pointer]:
+                - /url: /docs/databases
+            - img "line" [ref=e710]
+          - generic [ref=e711]:
+            - link "Amazon Athena documentation" [ref=e713] [cursor=pointer]:
+              - /url: /docs/databases/supported/amazon-athena
+              - img "Amazon Athena" [ref=e714]
+            - link "Amazon DynamoDB documentation" [ref=e716] [cursor=pointer]:
+              - /url: /docs/databases/supported/amazon-dynamodb
+              - img "Amazon DynamoDB" [ref=e717]
+            - link "Amazon Redshift documentation" [ref=e719] [cursor=pointer]:
+              - /url: /docs/databases/supported/amazon-redshift
+              - img "Amazon Redshift" [ref=e720]
+            - link "Apache DataFusion documentation" [ref=e722] [cursor=pointer]:
+              - /url: /docs/databases/supported/apache-datafusion
+              - img "Apache DataFusion" [ref=e723]
+            - link "Apache Doris documentation" [ref=e725] [cursor=pointer]:
+              - /url: /docs/databases/supported/apache-doris
+              - img "Apache Doris" [ref=e726]
+            - link "Apache Drill documentation" [ref=e728] [cursor=pointer]:
+              - /url: /docs/databases/supported/apache-drill
+              - img "Apache Drill" [ref=e729]
+            - link "Apache Druid documentation" [ref=e731] [cursor=pointer]:
+              - /url: /docs/databases/supported/apache-druid
+              - img "Apache Druid" [ref=e732]
+            - link "Apache Hive documentation" [ref=e734] [cursor=pointer]:
+              - /url: /docs/databases/supported/apache-hive
+              - img "Apache Hive" [ref=e735]
+            - link "Apache Impala documentation" [ref=e737] [cursor=pointer]:
+              - /url: /docs/databases/supported/apache-impala
+              - img "Apache Impala" [ref=e738]
+            - link "Apache IoTDB documentation" [ref=e740] [cursor=pointer]:
+              - /url: /docs/databases/supported/apache-iotdb
+              - img "Apache IoTDB" [ref=e741]
+            - link "Apache Kylin documentation" [ref=e743] [cursor=pointer]:
+              - /url: /docs/databases/supported/apache-kylin
+              - img "Apache Kylin" [ref=e744]
+            - link "Apache Phoenix documentation" [ref=e746] [cursor=pointer]:
+              - /url: /docs/databases/supported/apache-phoenix
+              - img "Apache Phoenix" [ref=e747]
+            - link "Apache Pinot documentation" [ref=e749] [cursor=pointer]:
+              - /url: /docs/databases/supported/apache-pinot
+              - img "Apache Pinot" [ref=e750]
+            - link "Apache Solr documentation" [ref=e752] [cursor=pointer]:
+              - /url: /docs/databases/supported/apache-solr
+              - img "Apache Solr" [ref=e753]
+            - link "Apache Spark SQL documentation" [ref=e755] [cursor=pointer]:
+              - /url: /docs/databases/supported/apache-spark-sql
+              - img "Apache Spark SQL" [ref=e756]
+            - link "Aurora MySQL documentation" [ref=e758] [cursor=pointer]:
+              - /url: /docs/databases/supported/aurora-mysql
+              - img "Aurora MySQL" [ref=e759]
+            - link "Azure Data Explorer documentation" [ref=e761] [cursor=pointer]:
+              - /url: /docs/databases/supported/azure-data-explorer
+              - img "Azure Data Explorer" [ref=e762]
+            - link "Azure Synapse documentation" [ref=e764] [cursor=pointer]:
+              - /url: /docs/databases/supported/azure-synapse
+              - img "Azure Synapse" [ref=e765]
+            - link "ClickHouse documentation" [ref=e767] [cursor=pointer]:
+              - /url: /docs/databases/supported/clickhouse
+              - img "ClickHouse" [ref=e768]
+            - link "Cloudflare D1 documentation" [ref=e770] [cursor=pointer]:
+              - /url: /docs/databases/supported/cloudflare-d1
+              - img "Cloudflare D1" [ref=e771]
+            - link "CockroachDB documentation" [ref=e773] [cursor=pointer]:
+              - /url: /docs/databases/supported/cockroachdb
+              - img "CockroachDB" [ref=e774]
+            - link "Couchbase documentation" [ref=e776] [cursor=pointer]:
+              - /url: /docs/databases/supported/couchbase
+              - img "Couchbase" [ref=e777]
+            - link "CrateDB documentation" [ref=e779] [cursor=pointer]:
+              - /url: /docs/databases/supported/cratedb
+              - img "CrateDB" [ref=e780]
+            - link "Databend documentation" [ref=e782] [cursor=pointer]:
+              - /url: /docs/databases/supported/databend
+              - img "Databend" [ref=e783]
+            - link "Databricks documentation" [ref=e785] [cursor=pointer]:
+              - /url: /docs/databases/supported/databricks
+              - img "Databricks" [ref=e786]
+            - link "Denodo documentation" [ref=e788] [cursor=pointer]:
+              - /url: /docs/databases/supported/denodo
+              - img "Denodo" [ref=e789]
+            - link "Dremio documentation" [ref=e791] [cursor=pointer]:
+              - /url: /docs/databases/supported/dremio
+              - img "Dremio" [ref=e792]
+            - link "DuckDB documentation" [ref=e794] [cursor=pointer]:
+              - /url: /docs/databases/supported/duckdb
+              - img "DuckDB" [ref=e795]
+            - link "Elasticsearch documentation" [ref=e797] [cursor=pointer]:
+              - /url: /docs/databases/supported/elasticsearch
+              - img "Elasticsearch" [ref=e798]
+            - link "Exasol documentation" [ref=e800] [cursor=pointer]:
+              - /url: /docs/databases/supported/exasol
+              - img "Exasol" [ref=e801]
+            - link "Firebird documentation" [ref=e803] [cursor=pointer]:
+              - /url: /docs/databases/supported/firebird
+              - img "Firebird" [ref=e804]
+            - link "Firebolt documentation" [ref=e806] [cursor=pointer]:
+              - /url: /docs/databases/supported/firebolt
+              - img "Firebolt" [ref=e807]
+            - link "Google BigQuery documentation" [ref=e809] [cursor=pointer]:
+              - /url: /docs/databases/supported/google-bigquery
+              - img "Google BigQuery" [ref=e810]
+            - link "Google Datastore documentation" [ref=e812] [cursor=pointer]:
+              - /url: /docs/databases/supported/google-datastore
+              - img "Google Datastore" [ref=e813]
+            - link "Google Sheets documentation" [ref=e815] [cursor=pointer]:
+              - /url: /docs/databases/supported/google-sheets
+              - img "Google Sheets" [ref=e816]
+            - link "Greenplum documentation" [ref=e818] [cursor=pointer]:
+              - /url: /docs/databases/supported/greenplum
+              - img "Greenplum" [ref=e819]
+            - link "Hologres documentation" [ref=e821] [cursor=pointer]:
+              - /url: /docs/databases/supported/hologres
+              - img "Hologres" [ref=e822]
+            - link "IBM Db2 documentation" [ref=e824] [cursor=pointer]:
+              - /url: /docs/databases/supported/ibm-db2
+              - img "IBM Db2" [ref=e825]
+            - link "IBM Netezza Performance Server documentation" [ref=e827] [cursor=pointer]:
+              - /url: /docs/databases/supported/ibm-netezza-performance-server
+              - img "IBM Netezza Performance Server" [ref=e828]
+            - link "MariaDB documentation" [ref=e830] [cursor=pointer]:
+              - /url: /docs/databases/supported/mariadb
+              - img "MariaDB" [ref=e831]
+            - link "Microsoft SQL Server documentation" [ref=e833] [cursor=pointer]:
+              - /url: /docs/databases/supported/microsoft-sql-server
+              - img "Microsoft SQL Server" [ref=e834]
+            - link "MonetDB documentation" [ref=e836] [cursor=pointer]:
+              - /url: /docs/databases/supported/monetdb
+              - img "MonetDB" [ref=e837]
+            - link "MongoDB documentation" [ref=e839] [cursor=pointer]:
+              - /url: /docs/databases/supported/mongodb
+              - img "MongoDB" [ref=e840]
+            - link "MotherDuck documentation" [ref=e842] [cursor=pointer]:
+              - /url: /docs/databases/supported/motherduck
+              - img "MotherDuck" [ref=e843]
+            - link "MySQL documentation" [ref=e845] [cursor=pointer]:
+              - /url: /docs/databases/supported/mysql
+              - img "MySQL" [ref=e846]
+            - link "OceanBase documentation" [ref=e848] [cursor=pointer]:
+              - /url: /docs/databases/supported/oceanbase
+              - img "OceanBase" [ref=e849]
+            - link "OpenObserve documentation" [ref=e851] [cursor=pointer]:
+              - /url: /docs/databases/supported/openobserve
+              - img "OpenObserve" [ref=e852]
+            - link "Opteryx documentation" [ref=e854] [cursor=pointer]:
+              - /url: /docs/databases/supported/opteryx
+              - img "Opteryx" [ref=e855]
+            - link "Oracle documentation" [ref=e857] [cursor=pointer]:
+              - /url: /docs/databases/supported/oracle
+              - img "Oracle" [ref=e858]
+            - link "PostgreSQL documentation" [ref=e860] [cursor=pointer]:
+              - /url: /docs/databases/supported/postgresql
+              - img "PostgreSQL" [ref=e861]
+            - link "Presto documentation" [ref=e863] [cursor=pointer]:
+              - /url: /docs/databases/supported/presto
+              - img "Presto" [ref=e864]
+            - link "RisingWave documentation" [ref=e866] [cursor=pointer]:
+              - /url: /docs/databases/supported/risingwave
+              - img "RisingWave" [ref=e867]
+            - link "SAP HANA documentation" [ref=e869] [cursor=pointer]:
+              - /url: /docs/databases/supported/sap-hana
+              - img "SAP HANA" [ref=e870]
+            - link "SAP Sybase documentation" [ref=e872] [cursor=pointer]:
+              - /url: /docs/databases/supported/sap-sybase
+              - img "SAP Sybase" [ref=e873]
+            - link "Shillelagh documentation" [ref=e875] [cursor=pointer]:
+              - /url: /docs/databases/supported/shillelagh
+              - img "Shillelagh" [ref=e876]
+            - link "SingleStore documentation" [ref=e878] [cursor=pointer]:
+              - /url: /docs/databases/supported/singlestore
+              - img "SingleStore" [ref=e879]
+            - link "Snowflake documentation" [ref=e881] [cursor=pointer]:
+              - /url: /docs/databases/supported/snowflake
+              - img "Snowflake" [ref=e882]
+            - link "SQLite documentation" [ref=e884] [cursor=pointer]:
+              - /url: /docs/databases/supported/sqlite
+              - img "SQLite" [ref=e885]
+            - link "StarRocks documentation" [ref=e887] [cursor=pointer]:
+              - /url: /docs/databases/supported/starrocks
+              - img "StarRocks" [ref=e888]
+            - link "Superset meta database documentation" [ref=e890] [cursor=pointer]:
+              - /url: /docs/databases/supported/superset-meta-database
+              - img "Superset meta database" [ref=e891]
+            - link "TDengine documentation" [ref=e893] [cursor=pointer]:
+              - /url: /docs/databases/supported/tdengine
+              - img "TDengine" [ref=e894]
+            - link "Teradata documentation" [ref=e896] [cursor=pointer]:
+              - /url: /docs/databases/supported/teradata
+              - img "Teradata" [ref=e897]
+            - link "TimescaleDB documentation" [ref=e899] [cursor=pointer]:
+              - /url: /docs/databases/supported/timescaledb
+              - img "TimescaleDB" [ref=e900]
+            - link "Trino documentation" [ref=e902] [cursor=pointer]:
+              - /url: /docs/databases/supported/trino
+              - img "Trino" [ref=e903]
+            - link "Vertica documentation" [ref=e905] [cursor=pointer]:
+              - /url: /docs/databases/supported/vertica
+              - img "Vertica" [ref=e906]
+            - link "YDB documentation" [ref=e908] [cursor=pointer]:
+              - /url: /docs/databases/supported/ydb
+              - img "YDB" [ref=e909]
+            - link "YugabyteDB documentation" [ref=e911] [cursor=pointer]:
+              - /url: /docs/databases/supported/yugabytedb
+              - img "YugabyteDB" [ref=e912]
+          - generic [ref=e913]:
+            - text: ...and many other
+            - link "compatible databases" [ref=e914] [cursor=pointer]:
+              - /url: /docs/databases#installing-database-drivers
+        - img "Blur" [ref=e915]
+      - generic [ref=e916]:
+        - generic [ref=e917]:
+          - generic [ref=e918]:
+            - heading "Trusted by teams everywhere" [level=2] [ref=e919]
+            - img "line" [ref=e920]
+            - generic [ref=e921]: Join thousands of companies using Superset to explore and visualize their data
+          - generic [ref=e926]:
+            - generic [aria-hidden]:
+              - generic:
+                - generic:
+                  - link:
+                    - /url: https://xnetmobile.com/
+            - generic [aria-hidden]:
+              - generic:
+                - generic:
+                  - link:
+                    - /url: https://data.lillemetropole.fr/accueil/
+            - generic [aria-hidden]:
+              - generic:
+                - generic:
+                  - link:
+                    - /url: https://www.plumhq.com/
+            - generic [aria-hidden]:
+              - generic:
+                - generic:
+                  - link:
+                    - /url: https://www.hollyland.com
+            - generic [aria-hidden]:
+              - generic:
+                - generic:
+                  - link:
+                    - /url: https://www.vlmedia.com.tr
+            - generic [aria-hidden]:
+              - generic:
+                - generic:
+                  - link:
+                    - /url: https://www.pi-geosolutions.fr/
+            - generic [aria-hidden]:
+              - generic:
+                - generic:
+                  - link:
+                    - /url: https://www.instagram.com/25deagosto.basketfemenino/
+            - link "Visit PlaidCloud" [ref=e930] [cursor=pointer]:
+              - /url: https://plaidcloud.com
+              - img "PlaidCloud" [ref=e933]
+            - link "Visit HPE" [ref=e937] [cursor=pointer]:
+              - /url: https://www.hpe.com/in/en/home.html
+              - img "HPE" [ref=e940]
+            - link "Visit Hifadih Business & Technology" [ref=e944] [cursor=pointer]:
+              - /url: https://hifadih.net/en
+              - img "Hifadih Business & Technology" [ref=e947]
+            - link "Visit Preset, Inc." [ref=e951] [cursor=pointer]:
+              - /url: https://preset.io
+              - img "Preset, Inc." [ref=e954]
+            - link "Visit geOrchestra" [ref=e958] [cursor=pointer]:
+              - /url: https://www.georchestra.org
+              - img "geOrchestra" [ref=e961]
+            - link "Visit DouroECI" [ref=e965] [cursor=pointer]:
+              - /url: https://www.douroeci.com/
+              - img "DouroECI" [ref=e968]
+            - generic [aria-hidden]:
+              - generic:
+                - generic:
+                  - link:
+                    - /url: https://geobretagne.fr/
+            - generic [aria-hidden]:
+              - generic:
+                - generic:
+                  - link:
+                    - /url: https://www.veremes.com/
+            - generic [aria-hidden]:
+              - generic:
+                - generic:
+                  - link:
+                    - /url: https://userguiding.com/
+            - generic [aria-hidden]:
+              - generic:
+                - generic:
+                  - link:
+                    - /url: https://camptocamp.com/
+            - generic [aria-hidden]:
+              - generic:
+                - generic:
+                  - link:
+                    - /url: https://jdev.fr/
+            - generic [aria-hidden]:
+              - generic:
+                - generic:
+                  - link:
+                    - /url: https://metropole.rennes.fr/
+            - generic [aria-hidden]:
+              - generic:
+                - generic:
+                  - link:
+                    - /url: https://www.geo2france.fr/
+            - generic [aria-hidden]:
+              - generic:
+                - generic:
+                  - link:
+                    - /url: https://www.pattern.com
+            - generic [aria-hidden]:
+              - generic:
+                - generic:
+                  - link:
+                    - /url: https://savantly.net/
+            - generic [aria-hidden]:
+              - generic:
+                - generic:
+                  - link:
+                    - /url: https://cirrusassessment.com/
+            - generic [aria-hidden]:
+              - generic:
+                - generic:
+                  - link:
+                    - /url: https://www.craig.fr/
+            - generic [aria-hidden]:
+              - generic:
+                - generic:
+                  - link:
+                    - /url: https://xnetmobile.com/
+            - generic [aria-hidden]:
+              - generic:
+                - generic:
+                  - link:
+                    - /url: https://data.lillemetropole.fr/accueil/
+            - generic [aria-hidden]:
+              - generic:
+                - generic:
+                  - link:
+                    - /url: https://www.plumhq.com/
+            - generic [aria-hidden]:
+              - generic:
+                - generic:
+                  - link:
+                    - /url: https://www.hollyland.com
+            - generic [aria-hidden]:
+              - generic:
+                - generic:
+                  - link:
+                    - /url: https://www.vlmedia.com.tr
+            - generic [aria-hidden]:
+              - generic:
+                - generic:
+                  - link:
+                    - /url: https://www.pi-geosolutions.fr/
+            - generic [aria-hidden]:
+              - generic:
+                - generic:
+                  - link:
+                    - /url: https://www.instagram.com/25deagosto.basketfemenino/
+            - generic [aria-hidden]:
+              - generic:
+                - generic:
+                  - link:
+                    - /url: https://plaidcloud.com
+            - generic [aria-hidden]:
+              - generic:
+                - generic:
+                  - link:
+                    - /url: https://www.hpe.com/in/en/home.html
+            - generic [aria-hidden]:
+              - generic:
+                - generic:
+                  - link:
+                    - /url: https://hifadih.net/en
+            - generic [aria-hidden]:
+              - generic:
+                - generic:
+                  - link:
+                    - /url: https://preset.io
+            - generic [aria-hidden]:
+              - generic:
+                - generic:
+                  - link:
+                    - /url: https://www.georchestra.org
+          - generic [ref=e969]:
+            - link "See all companies" [ref=e970] [cursor=pointer]:
+              - /url: /inTheWild
+            - generic [ref=e971]: ·
+            - link "Add yours to the list!" [ref=e972] [cursor=pointer]:
+              - /url: https://github.com/apache/superset/edit/master/RESOURCES/INTHEWILD.yaml
+        - img "Blur" [ref=e973]
+    - contentinfo [ref=e974]:
+      - generic [ref=e977]:
+        - generic [ref=e978]:
+          - link "Slack" [ref=e979] [cursor=pointer]:
+            - /url: https://bit.ly/join-superset-slack
+            - img "Slack" [ref=e980]
+          - link "X" [ref=e981] [cursor=pointer]:
+            - /url: https://x.com/apachesuperset
+            - img "X" [ref=e982]
+          - link "LinkedIn" [ref=e983] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/apache-superset
+            - img "LinkedIn" [ref=e984]
+          - link "Bluesky" [ref=e985] [cursor=pointer]:
+            - /url: https://bsky.app/profile/apachesuperset.bsky.social
+            - img "Bluesky" [ref=e986]
+          - link "Reddit" [ref=e987] [cursor=pointer]:
+            - /url: https://reddit.com/r/apache-superset
+            - img "Reddit" [ref=e988]
+        - generic [ref=e989]:
+          - generic [ref=e990]: CI powered by
+          - link [ref=e991] [cursor=pointer]:
+            - /url: https://www.netlify.com/
+            - img "Netlify" [ref=e992]
+        - paragraph [ref=e993]:
+          - text: Copyright © 2026, The
+          - link "Apache Software Foundation" [ref=e994] [cursor=pointer]:
+            - /url: https://www.apache.org/
+          - text: ", Licensed under the Apache"
+          - link "License" [ref=e995] [cursor=pointer]:
+            - /url: https://apache.org/licenses/LICENSE-2.0
+          - text: .
+        - paragraph [ref=e996]:
+          - generic [ref=e997]:
+            - text: Apache Superset, Apache, Superset, the Superset logo, and the Apache feather logo are either registered trademarks or trademarks of The Apache Software Foundation. All other products or name brands are trademarks of their respective holders, including The Apache Software Foundation.
+            - link "Apache Software Foundation" [ref=e998] [cursor=pointer]:
+              - /url: https://www.apache.org/
+            - text: resources
+        - img "Divider" [ref=e999]
+        - paragraph [ref=e1000]:
+          - generic [ref=e1001]:
+            - link "Security" [ref=e1002] [cursor=pointer]:
+              - /url: /admin-docs/security/
+            - text: "|"
+            - link "Donate" [ref=e1003] [cursor=pointer]:
+              - /url: https://www.apache.org/foundation/sponsorship.html
+            - text: "|"
+            - link "Thanks" [ref=e1004] [cursor=pointer]:
+              - /url: https://www.apache.org/foundation/thanks.html
+            - text: "|"
+            - link "Events" [ref=e1005] [cursor=pointer]:
+              - /url: https://apache.org/events/current-event
+            - text: "|"
+            - link "License" [ref=e1006] [cursor=pointer]:
+              - /url: https://apache.org/licenses/
+            - text: "|"
+            - link "Privacy" [ref=e1007] [cursor=pointer]:
+              - /url: https://privacy.apache.org/policies/privacy-policy-public.html
+  - button [ref=e503] [cursor=pointer]:
+    - generic [ref=e506]:
+      - img "Project Logo" [ref=e507]
+      - paragraph [ref=e508]: Ask AI

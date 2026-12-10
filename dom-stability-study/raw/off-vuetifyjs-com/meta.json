@@ -1,0 +1,65 @@
+{
+ "slug": "off-vuetifyjs-com",
+ "url": "https://vuetifyjs.com/en/getting-started/installation/",
+ "measure_url": "",
+ "started": "2026-12-10T08:03:23.663Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://vuetifyjs.com/en/getting-started/installation/#installation",
+   "log": [
+    "goto 200 1288ms",
+    "load: networkidle 580ms",
+    "load: quiet 0ms"
+   ],
+   "n": 2025,
+   "roots": 5,
+   "inter": 147,
+   "ms": 552
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://vuetifyjs.com/en/getting-started/installation/#installation",
+   "log": [
+    "goto 200 1003ms",
+    "load: networkidle 2120ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 0ms",
+    "run3-forward: quiet 1202ms",
+    "run3-back: networkidle 0ms",
+    "run3-back: quiet 0ms"
+   ],
+   "n": 2025,
+   "roots": 5,
+   "inter": 147,
+   "ms": 598
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://vuetifyjs.com/",
+    "text": ""
+   },
+   "backMethod": "history.back",
+   "endUrl": "https://vuetifyjs.com/en/getting-started/installation/",
+   "startUrl": "https://vuetifyjs.com/en/getting-started/installation/#installation",
+   "cap": {
+    "n": 2014,
+    "roots": 5,
+    "inter": 146,
+    "ms": 446
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:03:43.070Z",
+ "result": "ok"
+}

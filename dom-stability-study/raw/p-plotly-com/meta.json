@@ -1,0 +1,65 @@
+{
+ "slug": "p-plotly-com",
+ "url": "https://plotly.com/",
+ "measure_url": "",
+ "started": "2026-12-10T08:21:51.356Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://plotly.com/",
+   "log": [
+    "goto 200 1397ms",
+    "load: networkidle 3577ms",
+    "load: quiet 0ms"
+   ],
+   "n": 1685,
+   "roots": 2,
+   "inter": 194,
+   "ms": 833
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://plotly.com/",
+   "log": [
+    "goto 200 1161ms",
+    "load: networkidle 3454ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 6ms",
+    "run3-forward: quiet 1903ms",
+    "run3-back: networkidle 0ms",
+    "run3-back: quiet 1506ms"
+   ],
+   "n": 1685,
+   "roots": 2,
+   "inter": 194,
+   "ms": 632
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://plotly.com/examples/",
+    "text": "Examples"
+   },
+   "backMethod": "click-nav-link",
+   "endUrl": "https://plotly.com/",
+   "startUrl": "https://plotly.com/",
+   "cap": {
+    "n": 1683,
+    "roots": 2,
+    "inter": 194,
+    "ms": 504
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:22:18.168Z",
+ "result": "ok"
+}

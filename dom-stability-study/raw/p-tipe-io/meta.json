@@ -1,0 +1,65 @@
+{
+ "slug": "p-tipe-io",
+ "url": "https://tipe.io",
+ "measure_url": "",
+ "started": "2026-12-10T08:04:22.351Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://tipe.io/",
+   "log": [
+    "goto 200 524ms",
+    "load: networkidle 2099ms",
+    "load: quiet 0ms"
+   ],
+   "n": 180,
+   "roots": 1,
+   "inter": 9,
+   "ms": 232
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://tipe.io/",
+   "log": [
+    "goto 200 245ms",
+    "load: networkidle 1422ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 1ms",
+    "run3-forward: quiet 901ms",
+    "run3-back: networkidle 0ms",
+    "run3-back: quiet 1202ms"
+   ],
+   "n": 180,
+   "roots": 1,
+   "inter": 9,
+   "ms": 137
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://tipe.io/blog/tipe-raises-seed",
+    "text": "Tipe raises $2.1m seed round to create the future of content"
+   },
+   "backMethod": "click-nav-link",
+   "endUrl": "https://tipe.io/",
+   "startUrl": "https://tipe.io/",
+   "cap": {
+    "n": 181,
+    "roots": 1,
+    "inter": 9,
+    "ms": 103
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:04:40.402Z",
+ "result": "ok"
+}

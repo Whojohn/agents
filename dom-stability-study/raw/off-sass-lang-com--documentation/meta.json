@@ -1,0 +1,65 @@
+{
+ "slug": "off-sass-lang-com--documentation",
+ "url": "https://sass-lang.com/documentation",
+ "measure_url": "",
+ "started": "2026-12-10T08:01:14.449Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://sass-lang.com/documentation/",
+   "log": [
+    "goto 200 1289ms",
+    "load: networkidle 605ms",
+    "load: quiet 0ms"
+   ],
+   "n": 431,
+   "roots": 3,
+   "inter": 129,
+   "ms": 219
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://sass-lang.com/documentation/",
+   "log": [
+    "goto 200 759ms",
+    "load: networkidle 808ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 892ms",
+    "run3-forward: quiet 0ms",
+    "run3-back: networkidle 483ms",
+    "run3-back: quiet 0ms"
+   ],
+   "n": 431,
+   "roots": 3,
+   "inter": 129,
+   "ms": 224
+  },
+  "run3": {
+   "status": "captured",
+   "spa": false,
+   "choice": {
+    "kind": "a",
+    "href": "https://sass-lang.com/",
+    "text": ""
+   },
+   "backMethod": "history.back",
+   "endUrl": "https://sass-lang.com/documentation/",
+   "startUrl": "https://sass-lang.com/documentation/",
+   "cap": {
+    "n": 431,
+    "roots": 3,
+    "inter": 129,
+    "ms": 162
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:01:31.416Z",
+ "result": "ok"
+}

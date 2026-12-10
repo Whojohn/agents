@@ -1,0 +1,111 @@
+slug,url,measure_url,login_action,login_selector,login_fill,group,category,tech,expected_tech,source,sampling,notes
+admin-vue-element-admin,https://panjiachen.github.io/vue-element-admin/#/login,,click_prefilled,button.el-button--primary,,admin,admin,PanJiaChen/vue-element-admin,Vue 2.6 | Element UI 2.13,GitHub stars 90063 (GitHub search API 2026-12-10),admin: top usable by stars (rank 1 in search union),Deep link /#/dashboard redirects to login. Login prefilled; click -> /#/dashboard verified (vue-element-admin_afterlogin.png). Carbon ad banner overlays page.
+admin-adminlte,https://adminlte.io/themes/v3/index.html,,,,,admin,admin,ColorlibHQ/AdminLTE,jQuery (v3 demo; repo master is v4 vanilla JS) | Bootstrap 4 (v3 demo) / Bootstrap 5.3 (repo master),GitHub stars 45720 (GitHub search API 2026-12-10),admin: top usable by stars (rank 5 in search union),Demo is AdminLTE v3 not current master v4; DOM may differ from repo master.
+admin-tabler,https://preview.tabler.io/,,,,,admin,admin,tabler/tabler,Vanilla JS / Vite | Tabler (Bootstrap 5),GitHub stars 42225 (GitHub search API 2026-12-10),admin: top usable by stars (rank 6 in search union),Promo banner on top ('Let it snow' 30% off).
+admin-ant-design-pro,https://preview.pro.ant.design/dashboard/analysis,,,,,admin,admin,ant-design/ant-design-pro,React 19 + UmiJS max | Ant Design 6 + ProComponents,GitHub stars 39019 (GitHub search API 2026-12-10),admin: top usable by stars (rank 10 in search union),Landing page at pro.ant.design; preview.pro.ant.design renders mock-logged-in UI directly.
+admin-react-admin,https://marmelab.com/react-admin-demo/#/login,,fill_public_and_click,button.MuiButton-contained,"[[""input[name=username]"", ""demo""], [""input[name=password]"", ""demo""]]",admin,admin,marmelab/react-admin,React 18 | Material UI,GitHub stars 27019 (GitHub search API 2026-12-10),admin: top usable by stars (rank 17 in search union),"Login fields NOT prefilled; had to type demo/demo. After login URL https://marmelab.com/react-admin-demo/#/ . Framework with a full admin demo, kept."
+admin-ngx-admin,https://demo.akveo.com/ngx-admin/,,click_prefilled,img.theme-preview >> nth=2,,admin,admin,akveo/ngx-admin,Angular 15 | Nebular + Bootstrap 4,GitHub stars 25658 (GitHub search API 2026-12-10),admin: top usable by stars (rank 18 in search union),Not a login: theme chooser at /ngx-admin/themes; clicking a theme preview -> /pages/dashboard?theme=default. Direct deep link returns 404 and redirects to chooser. akveo.github.io/ngx-admin is only th
+admin-gentelella,https://preview.colorlib.com/theme/gentelella/production/index.html,,,,,admin,admin,ColorlibHQ/gentelella,Vanilla JS + Vite (v4) | Tailwind/Bootstrap-free custom SCSS (v4),GitHub stars 21594 (GitHub search API 2026-12-10),admin: top usable by stars (rank 23 in search union),gentelella.colorlib.com is a landing page; live demo link found on it.
+admin-vue-admin-template,https://panjiachen.github.io/vue-admin-template/#/login,,click_prefilled,button.el-button--primary,,admin,admin,PanJiaChen/vue-admin-template,Vue 2.6 | Element UI 2.13,GitHub stars 20329 (GitHub search API 2026-12-10),admin: top usable by stars (rank 26 in search union),Click login -> /#/dashboard verified. Ad banner overlay.
+admin-vue-manage-system,https://lin-xin.github.io/example/vue-manage-system/#/dashboard,,,,,admin,admin,lin-xin/vue-manage-system,Vue 3.4 | Element Plus 2,GitHub stars 19564 (GitHub search API 2026-12-10),admin: top usable by stars (rank 28 in search union),Homepage lands directly on dashboard.
+admin-shadcn-admin,https://shadcn-admin.netlify.app/,,,,,admin,admin,satnaing/shadcn-admin,React 19 + Vite | shadcn/ui (Radix) + Tailwind 4,GitHub stars 17237 (GitHub search API 2026-12-10),admin: top usable by stars (rank 31 in search union),Lands directly on dashboard.
+off-react-dev,https://react.dev/,,,,,official,A,react,react,official/docs site (from showcase harvest),fixed: docs_site if present else official_site,
+off-nextjs-org--docs,https://nextjs.org/docs,,,,,official,A,next,next,official/docs site (from showcase harvest),fixed: docs_site if present else official_site,
+off-preactjs-com--guide-v10-getting-started,https://preactjs.com/guide/v10/getting-started,,,,,official,A,preact,preact,official/docs site (from showcase harvest),fixed: docs_site if present else official_site,
+off-vuejs-org--guide-introduction-html,https://vuejs.org/guide/introduction.html,,,,,official,A,vue,vue,official/docs site (from showcase harvest),fixed: docs_site if present else official_site,
+off-api-jquery-com,https://api.jquery.com/,,,,,official,A,jquery,jquery,official/docs site (from showcase harvest),fixed: docs_site if present else official_site,
+off-docs-solidjs-com,https://docs.solidjs.com/,,,,,official,A,solid-js,solid-js,official/docs site (from showcase harvest),fixed: docs_site if present else official_site,
+off-docs-astro-build,https://docs.astro.build/,,,,,official,A,astro,astro,official/docs site (from showcase harvest),fixed: docs_site if present else official_site,
+off-svelte-dev--docs,https://svelte.dev/docs,,,,,official,A,svelte,svelte,official/docs site (from showcase harvest),fixed: docs_site if present else official_site,
+off-lit-dev--docs,https://lit.dev/docs/,,,,,official,A,lit,lit,official/docs site (from showcase harvest),fixed: docs_site if present else official_site,
+off-angular-dev--overview,https://angular.dev/overview,,,,,official,A,@angular/core,@angular/core,official/docs site (from showcase harvest),fixed: docs_site if present else official_site,
+off-tailwindcss-com--docs,https://tailwindcss.com/docs,,,,,official,B,tailwindcss,tailwindcss,official/docs site (from showcase harvest),fixed: docs_site if present else official_site,
+off-github-com--vercel-styled-jsx,https://github.com/vercel/styled-jsx#readme,,,,,official,B,styled-jsx,styled-jsx,official/docs site (from showcase harvest),fixed: docs_site if present else official_site,官网/文档只在 GitHub 上；本会话代理禁止访问 github.com，无法测量
+off-sass-lang-com--documentation,https://sass-lang.com/documentation,,,,,official,B,sass,sass,official/docs site (from showcase harvest),fixed: docs_site if present else official_site,
+off-emotion-sh--docs-introduction,https://emotion.sh/docs/introduction,,,,,official,B,@emotion/react,@emotion/react,official/docs site (from showcase harvest),fixed: docs_site if present else official_site,
+off-styled-components-com--docs,https://styled-components.com/docs,,,,,official,B,styled-components,styled-components,official/docs site (from showcase harvest),fixed: docs_site if present else official_site,
+off-lesscss-org,https://lesscss.org/,,,,,official,B,less,less,official/docs site (from showcase harvest),fixed: docs_site if present else official_site,
+off-getbootstrap-com--docs,https://getbootstrap.com/docs,,,,,official,B,bootstrap,bootstrap,official/docs site (from showcase harvest),fixed: docs_site if present else official_site,
+off-vanilla-extract-style--documentation-getting-started,https://vanilla-extract.style/documentation/getting-started,,,,,official,B,@vanilla-extract/css,@vanilla-extract/css,official/docs site (from showcase harvest),fixed: docs_site if present else official_site,
+off-stylexjs-com--docs-learn,https://stylexjs.com/docs/learn,,,,,official,B,@stylexjs/stylex,@stylexjs/stylex,official/docs site (from showcase harvest),fixed: docs_site if present else official_site,
+off-panda-css-com--docs,https://panda-css.com/docs,,,,,official,B,@pandacss/dev,@pandacss/dev,official/docs site (from showcase harvest),fixed: docs_site if present else official_site,
+off-radix-ui-com,https://www.radix-ui.com/primitives/docs/overview/introduction,,,,,official,C,@radix-ui/react-dialog,@radix-ui/react-dialog,official/docs site (from showcase harvest),fixed: docs_site if present else official_site,
+off-mui-com--material-ui,https://mui.com/material-ui/,,,,,official,C,@mui/material,@mui/material,official/docs site (from showcase harvest),fixed: docs_site if present else official_site,
+off-headlessui-com,https://headlessui.com/,,,,,official,C,@headlessui/react,@headlessui/react,official/docs site (from showcase harvest),fixed: docs_site if present else official_site,
+off-react-spectrum-adobe-com--react-aria-components-html,https://react-spectrum.adobe.com/react-aria/components.html,,,,,official,C,react-aria-components,react-aria-components,official/docs site (from showcase harvest),fixed: docs_site if present else official_site,
+off-ant-design--docs-react-introduce,https://ant.design/docs/react/introduce,,,,,official,C,antd,antd,official/docs site (from showcase harvest),fixed: docs_site if present else official_site,
+off-mantine-dev,https://mantine.dev/,,,,,official,C,@mantine/core,@mantine/core,official/docs site (from showcase harvest),fixed: docs_site if present else official_site,
+off-material-angular-dev,https://material.angular.dev/,,,,,official,C,@angular/material,@angular/material,official/docs site (from showcase harvest),fixed: docs_site if present else official_site,
+off-chakra-ui-com--docs-get-started-installation,https://chakra-ui.com/docs/get-started/installation,,,,,official,C,@chakra-ui/react,@chakra-ui/react,official/docs site (from showcase harvest),fixed: docs_site if present else official_site,
+off-react-bootstrap-github-io,https://react-bootstrap.github.io/docs/getting-started/introduction,,,,,official,C,react-bootstrap,react-bootstrap,official/docs site (from showcase harvest),fixed: docs_site if present else official_site,
+off-vuetifyjs-com,https://vuetifyjs.com/en/getting-started/installation/,,,,,official,C,vuetify,vuetify,official/docs site (from showcase harvest),fixed: docs_site if present else official_site,
+p-starter-hive-vercel-app,https://starter-hive.vercel.app/,,,,,production,A,react,react,https://madewithreactjs.com/websites,seed=20261210 pos 1/39,Starter Hive - Platform that helps Beginners contribute to open-source Projects
+p-toddle-com-au,https://toddle.com.au/,,,,,production,A,react,react,https://madewithreactjs.com/websites,seed=20261210 pos 2/39,Toddle - Find & Compare Childcare Centres in Australia
+p-claude-ai,https://claude.ai/,,,,,production,A,next,next,https://nextjs.org/showcase,seed=20261210 pos 1/22,Claude
+p-nike-com,https://www.nike.com/,,,,,production,A,next,next,https://nextjs.org/showcase,seed=20261210 pos 2/22,Nike
+p-housing-com,https://housing.com/,,,,,production,A,preact,preact,https://preactjs.com/about/we-are-using,seed=20261210 pos 1/58,Housing.com
+p-selly-gg,https://selly.gg/,,,,,production,A,preact,preact,https://preactjs.com/about/we-are-using,seed=20261210 pos 2/58,Selly
+p-tipe-io,https://tipe.io,,,,,production,A,vue,vue,https://github.com/vuejs/awesome-vue#appswebsites,seed=20261210 pos 1/112,Tipe
+p-wizzair-com,https://wizzair.com/,,,,,production,A,vue,vue,https://madewithvuejs.com/websites,seed=20261210 pos 2/112,Wizz Air - Airline Website
+p-staples-com,https://staples.com/,,,,,production,A,jquery,jquery,https://trends.builtwith.com/websitelist/jQuery,seed=20261210 pos 1/49,staples.com
+p-sealedair-com,https://sealedair.com/,,,,,production,A,jquery,jquery,https://trends.builtwith.com/websitelist/jQuery,seed=20261210 pos 3/49,sealedair.com
+p-ambient-rvx-web-app,https://ambient-rvx.web.app/,,,,,production,A,solid-js,solid-js,https://github.com/one-aalam/awesome-solid-js#appswebsites,seed=20261210 pos 2/2,ambient-rvx.web.app
+p-backlight-dev,https://backlight.dev/,,,,,production,A,astro,astro,https://github.com/one-aalam/awesome-astro#built-with-astro,seed=20261210 pos 1/70,Backlight
+p-hackathon-1-0-projects-vercel-app,https://hackathon-1-0-projects.vercel.app/,,,,,production,A,astro,astro,https://github.com/one-aalam/awesome-astro#built-with-astro,seed=20261210 pos 2/70,Astro Hackathon Showcase
+p-deces-matchid-io,https://deces.matchid.io,,,,,production,A,svelte,svelte,https://madewithsvelte.com/website,seed=20261210 pos 1/58,matchID - French Death Records Search
+p-thebridge-dev,https://thebridge.dev,,,,,production,A,svelte,svelte,https://madewithsvelte.com/website,seed=20261210 pos 2/58,The Bridge - SaaS Backend Infrastructure
+p-auro-alaskaair-com,https://auro.alaskaair.com/,,,,,production,A,lit,lit,https://lit.dev/,seed=20261210 pos 2/7,Auro Design System
+p-shoelace-style,https://shoelace.style/,,,,,production,A,lit,lit,https://lit.dev/,seed=20261210 pos 3/7,Components
+p-ttp-cbp-dhs-gov,https://ttp.cbp.dhs.gov/,,,,,production,A,@angular/core,@angular/core,https://madewithangular.com/,seed=20261210 pos 1/46,US Department of Homeland Security Trusted Traveler Program
+p-delta-com,https://www.delta.com/,,,,,production,A,@angular/core,@angular/core,https://madewithangular.com/,seed=20261210 pos 2/46,Delta Air Lines
+p-coderabbit-ai,https://www.coderabbit.ai/,,,,,production,B,tailwindcss,tailwindcss,https://tailwindcss.com/showcase,seed=20261210 pos 1/49,CodeRabbit
+p-go-resend-com--tailwind,https://go.resend.com/tailwind,,,,,production,B,tailwindcss,tailwindcss,https://tailwindcss.com/showcase,seed=20261210 pos 2/49,Resend
+p-jobs-netflix-com,https://jobs.netflix.com/,,,,,production,B,styled-jsx,styled-jsx,https://nextjs.org/showcase,seed=20261210 pos 1/7,Netflix Jobs
+p-solana-com,https://solana.com/,,,,,production,B,styled-jsx,styled-jsx,https://nextjs.org/showcase,seed=20261210 pos 4/7,Solana
+p-nytimes-com,https://www.nytimes.com,,,,,production,B,@emotion/react,@emotion/react,https://github.com/emotion-js/emotion#in-the-wild,seed=20261210 pos 1/19,nytimes.com
+p-superset-apache-org,https://superset.apache.org/,,,,,production,B,@emotion/react,@emotion/react,https://github.com/emotion-js/emotion#in-the-wild,seed=20261210 pos 3/19,Apache Superset
+p-warnerbros-com,https://www.warnerbros.com/,,,,,production,B,styled-components,styled-components,https://styled-components.com/showcase,seed=20261210 pos 1/28,Warner Bros.
+p-redbullmusicacademy-com,https://www.redbullmusicacademy.com/,,,,,production,B,styled-components,styled-components,https://styled-components.com/showcase,seed=20261210 pos 2/28,Red Bull Music
+p-scottieandrussell-co-uk,http://scottieandrussell.co.uk/,,,,,production,B,bootstrap,bootstrap,https://expo.getbootstrap.com/,seed=20261210 pos 1/58,Scottie & Russell
+p-jdcdesignstudio-com,http://www.jdcdesignstudio.com/,,,,,production,B,bootstrap,bootstrap,https://expo.getbootstrap.com/,seed=20261210 pos 2/58,JDC Design Studio
+p-zillow-com,https://www.zillow.com/,,,,,production,B,@pandacss/dev,@pandacss/dev,https://panda-css.com/showcase,seed=20261210 pos 1/18,Zillow
+p-coolcontrast-vercel-app,https://coolcontrast.vercel.app/,,,,,production,B,@pandacss/dev,@pandacss/dev,https://panda-css.com/showcase,seed=20261210 pos 2/18,Cool Contrast
+p-auditzap-io,https://auditzap.io,,,,,production,C,@radix-ui/react-dialog,@radix-ui/react-dialog,https://github.com/birobirobiro/awesome-shadcn-ui,seed=20261210 pos 1/29,auditzap
+p-xquik-com,https://xquik.com,,,,,production,C,@radix-ui/react-dialog,@radix-ui/react-dialog,https://github.com/birobirobiro/awesome-shadcn-ui,seed=20261210 pos 2/29,xquik
+p-fanspo-com,https://fanspo.com/,,,,,production,C,@mui/material,@mui/material,https://mui.com/material-ui/discover-more/showcase/,seed=20261210 pos 1/15,FANSPO
+p-govx-com,https://www.govx.com/,,,,,production,C,@mui/material,@mui/material,https://mui.com/material-ui/discover-more/showcase/,seed=20261210 pos 2/15,GovX
+p-hackerone-com,https://hackerone.com/,,,,,production,C,@headlessui/react,@headlessui/react,https://www.wappalyzer.com/technologies/ui-frameworks/headless-ui/,seed=20261210 pos 1/22,hackerone.com
+p-showmebus-com,https://showmebus.com/,,,,,production,C,@headlessui/react,@headlessui/react,https://www.wappalyzer.com/technologies/ui-frameworks/headless-ui/,seed=20261210 pos 2/22,showmebus.com
+p-listado-mercadolibre-com-co,https://listado.mercadolibre.com.co/,,,,,production,C,react-aria-components,react-aria-components,https://www.wappalyzer.com/technologies/javascript-libraries/react-aria/,seed=20261210 pos 1/22,listado.mercadolibre.com.co
+p-telemost-360-yandex-ru,https://telemost.360.yandex.ru/,,,,,production,C,react-aria-components,react-aria-components,https://www.wappalyzer.com/technologies/javascript-libraries/react-aria/,seed=20261210 pos 3/22,telemost.360.yandex.ru
+p-en-oceanbase-com--docs,https://en.oceanbase.com/docs/,,,,,production,C,antd,antd,https://ant.design/docs/spec/cases,seed=20261210 pos 1/3,OceanBase Cloud Platform
+p-tech-antfin-com,https://tech.antfin.com,,,,,production,C,antd,antd,https://ant.design/docs/spec/cases,seed=20261210 pos 2/3,Ant Financial Technology
+p-mantine-tweaker-pages-dev,https://mantine-tweaker.pages.dev/,,,,,production,C,@mantine/core,@mantine/core,https://github.com/xiaohanyu/awesome-mantine,seed=20261210 pos 1/30,Mantine Tweaker
+p-valla-app,https://www.valla.app/,,,,,production,C,@mantine/core,@mantine/core,https://github.com/xiaohanyu/awesome-mantine,seed=20261210 pos 2/30,Valla
+p-fonts-google-com,https://fonts.google.com/,,,,,production,C,@angular/material,@angular/material,https://www.madewithangular.com/,seed=20261210 pos 1/51,Google Fonts
+p-goarmyedge-com,https://www.goarmyedge.com/,,,,,production,C,@angular/material,@angular/material,https://www.madewithangular.com/,seed=20261210 pos 2/51,GoArmy Edge
+p-brandbird-app,https://brandbird.app,,,,,production,C,@chakra-ui/react,@chakra-ui/react,https://chakra-ui.com/showcase,seed=20261210 pos 1/26,BrandBird
+p-gamma-app,https://gamma.app/,,,,,production,C,@chakra-ui/react,@chakra-ui/react,https://chakra-ui.com/showcase,seed=20261210 pos 2/26,Gamma
+p-projectionlab-com,https://projectionlab.com/,,,,,production,C,vuetify,vuetify,https://madewithvuejs.com/vuetify,seed=20261210 pos 1/30,ProjectionLab
+p-putonghuaweb-com,https://www.putonghuaweb.com/,,,,,production,C,vuetify,vuetify,https://madewithvuejs.com/vuetify,seed=20261210 pos 2/30,Putonghuaweb
+p-vizz-fm,https://vizz.fm,,,,,production,A,next,next,https://github.com/unicodeveloper/awesome-nextjs#apps,seed=20261210 pos 3/22 (replacement for p-claude-ai),Vizz.fm
+p-bluehive-com,https://www.bluehive.com/,,,,,production,A,preact,preact,https://preactjs.com/about/we-are-using,seed=20261210 pos 5/58 (replacement for p-housing-com),BlueHive
+p-moonorganizer-com--calendar,https://moonorganizer.com/calendar/,,,,,production,A,vue,vue,https://github.com/vuejs/awesome-vue#appswebsites,seed=20261210 pos 3/112 (replacement for p-wizzair-com),Moon Organizer
+p-adp-com,https://adp.com/,,,,,production,A,jquery,jquery,https://trends.builtwith.com/websitelist/jQuery,"seed=20261210 pos 4/49 (replacement for p-staples-com,p-sealedair-com)",adp.com
+p-americanexpress-com,https://americanexpress.com/,,,,,production,A,jquery,jquery,https://trends.builtwith.com/websitelist/jQuery,"seed=20261210 pos 5/49 (replacement for p-staples-com,p-sealedair-com)",americanexpress.com
+p-porsche-com,https://www.porsche.com/,,,,,production,A,astro,astro,https://astro.build/showcase/,seed=20261210 pos 3/70 (replacement for p-hackathon-1-0-projects-vercel-app),Porsche
+p-avery-com,https://www.avery.com/,,,,,production,A,@angular/core,@angular/core,https://madewithangular.com/,seed=20261210 pos 3/46 (replacement for p-delta-com),Avery
+p-openai-com,https://openai.com/,,,,,production,B,styled-jsx,styled-jsx,https://nextjs.org/showcase,seed=20261210 pos 5/7 (replacement for p-solana-com),OpenAI
+p-vault-crucible-gg,http://vault.crucible.gg/,,,,,production,B,@emotion/react,@emotion/react,https://github.com/emotion-js/emotion#in-the-wild,seed=20261210 pos 4/19 (replacement for p-nytimes-com),vault.crucible.gg
+p-taskade-com,https://www.taskade.com/,,,,,production,B,bootstrap,bootstrap,https://expo.getbootstrap.com/,seed=20261210 pos 3/58 (replacement for p-jdcdesignstudio-com),Taskade
+p-sanity-io--studio,https://www.sanity.io/studio,,,,,production,B,@pandacss/dev,@pandacss/dev,https://panda-css.com/showcase,seed=20261210 pos 3/18 (replacement for p-zillow-com),Sanity Studio
+p-codementor-io,https://www.codementor.io/,,,,,production,C,@mui/material,@mui/material,https://mui.com/material-ui/discover-more/showcase/,"seed=20261210 pos 3/15 (replacement for p-fanspo-com,p-govx-com)",Codementor
+p-bethesda-net,https://bethesda.net/,,,,,production,C,@mui/material,@mui/material,https://mui.com/material-ui/discover-more/showcase/,"seed=20261210 pos 4/15 (replacement for p-fanspo-com,p-govx-com)",Bethesda.net
+p-agoda-com,https://agoda.com/,,,,,production,C,react-aria-components,react-aria-components,https://www.wappalyzer.com/technologies/javascript-libraries/react-aria/,"seed=20261210 pos 4/22 (replacement for p-listado-mercadolibre-com-co,p-telemost-360-yandex-ru)",agoda.com
+p-ibm-ent-box-com,https://ibm.ent.box.com/,,,,,production,C,react-aria-components,react-aria-components,https://www.wappalyzer.com/technologies/javascript-libraries/react-aria/,"seed=20261210 pos 5/22 (replacement for p-listado-mercadolibre-com-co,p-telemost-360-yandex-ru)",ibm.ent.box.com
+p-data-aliyun-com--product-sc,https://data.aliyun.com/product/sc,,,,,production,C,antd,antd,https://ant.design/docs/spec/cases,seed=20261210 pos 3/3 (replacement for p-en-oceanbase-com--docs),Alibaba Cloud StreamCompute
+p-plotly-com,https://plotly.com/,,,,,production,C,@chakra-ui/react,@chakra-ui/react,https://chakra-ui.com/showcase,seed=20261210 pos 3/26 (replacement for p-gamma-app),Plotly
+p-leesa-com,https://leesa.com/,,,,,production,A,preact,preact,https://preactjs.com/about/we-are-using,"seed=20261210 pos 6/58 (replacement for p-housing-com,p-bluehive-com)",Leesa Sleep
+p-scotiabank-com,https://scotiabank.com/,,,,,production,A,jquery,jquery,https://trends.builtwith.com/websitelist/jQuery,"seed=20261210 pos 6/49 (replacement for p-staples-com,p-sealedair-com,p-americanexpress-com)",scotiabank.com
+p-zapier-com--l-home,https://zapier.com/l/home,,,,,production,B,styled-jsx,styled-jsx,https://nextjs.org/showcase,"seed=20261210 pos 6/7 (replacement for p-solana-com,p-openai-com)",Zapier
+p-elevenlabs-io,https://elevenlabs.io/,,,,,production,C,react-aria-components,react-aria-components,https://www.wappalyzer.com/technologies/javascript-libraries/react-aria/,"seed=20261210 pos 6/22 (replacement for p-listado-mercadolibre-com-co,p-telemost-360-yandex-ru,p-ibm-ent-box-com)",elevenlabs.io

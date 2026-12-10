@@ -1,0 +1,71 @@
+{
+ "slug": "admin-ngx-admin",
+ "url": "https://demo.akveo.com/ngx-admin/",
+ "measure_url": "",
+ "started": "2026-12-10T07:58:43.088Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://demo.akveo.com/ngx-admin/pages/dashboard?theme=default",
+   "log": [
+    "goto 200 920ms",
+    "load: networkidle 1491ms",
+    "load: quiet 0ms",
+    "login click ok",
+    "after-login: networkidle 637ms",
+    "after-login: quiet 0ms"
+   ],
+   "n": 1373,
+   "roots": 3,
+   "inter": 89,
+   "ms": 442
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://demo.akveo.com/ngx-admin/pages/dashboard?theme=default",
+   "log": [
+    "goto 200 758ms",
+    "load: networkidle 1486ms",
+    "load: quiet 0ms",
+    "login click ok",
+    "after-login: networkidle 712ms",
+    "after-login: quiet 0ms",
+    "run3-forward: networkidle 0ms",
+    "run3-forward: quiet 601ms",
+    "run3-back: networkidle 0ms",
+    "run3-back: quiet 0ms"
+   ],
+   "n": 1373,
+   "roots": 3,
+   "inter": 89,
+   "ms": 462
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://demo.akveo.com/ngx-admin/pages/dashboard",
+    "text": "E-commerce"
+   },
+   "backMethod": "history.back",
+   "endUrl": "https://demo.akveo.com/ngx-admin/pages/dashboard?theme=default",
+   "startUrl": "https://demo.akveo.com/ngx-admin/pages/dashboard?theme=default",
+   "cap": {
+    "n": 1373,
+    "roots": 3,
+    "inter": 89,
+    "ms": 387
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T07:59:07.919Z",
+ "result": "ok"
+}

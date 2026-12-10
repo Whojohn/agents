@@ -1,0 +1,65 @@
+{
+ "slug": "admin-gentelella",
+ "url": "https://preview.colorlib.com/theme/gentelella/production/index.html",
+ "measure_url": "",
+ "started": "2026-12-10T07:58:58.657Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://preview.colorlib.com/theme/gentelella/production/index.html",
+   "log": [
+    "goto 200 757ms",
+    "load: networkidle TIMEOUT after 30002ms",
+    "load: quiet TIMEOUT 1000ms (inflight 1)"
+   ],
+   "n": 771,
+   "roots": 2,
+   "inter": 80,
+   "ms": 241
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://preview.colorlib.com/theme/gentelella/production/index.html",
+   "log": [
+    "goto 200 559ms",
+    "load: networkidle TIMEOUT after 30001ms",
+    "load: quiet TIMEOUT 1000ms (inflight 1)",
+    "run3-forward: networkidle 846ms",
+    "run3-forward: quiet TIMEOUT 15000ms (inflight 1)",
+    "run3-back: networkidle 917ms",
+    "run3-back: quiet TIMEOUT 15000ms (inflight 1)"
+   ],
+   "n": 771,
+   "roots": 2,
+   "inter": 80,
+   "ms": 261
+  },
+  "run3": {
+   "status": "captured",
+   "spa": false,
+   "choice": {
+    "kind": "a",
+    "href": "https://preview.colorlib.com/theme/gentelella/production/index2.html",
+    "text": "Analytics"
+   },
+   "backMethod": "click-nav-link",
+   "endUrl": "https://preview.colorlib.com/theme/gentelella/production/index.html",
+   "startUrl": "https://preview.colorlib.com/theme/gentelella/production/index.html",
+   "cap": {
+    "n": 771,
+    "roots": 2,
+    "inter": 80,
+    "ms": 267
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:00:46.405Z",
+ "result": "ok"
+}

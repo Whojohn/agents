@@ -1,0 +1,1227 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - generic [ref=e6]:
+        - link "Resend" [ref=e9] [cursor=pointer]:
+          - /url: /home
+          - img "Resend" [ref=e10]
+        - list [ref=e12]:
+          - listitem [ref=e13]:
+            - button "Features" [ref=e14]
+          - listitem [ref=e17]:
+            - button "Company" [ref=e18]
+          - listitem [ref=e21]:
+            - button "Enterprise" [ref=e22]
+          - listitem [ref=e25]:
+            - button "Help" [ref=e26]
+          - listitem [ref=e29]:
+            - button "Docs" [ref=e30]
+          - listitem [ref=e33]:
+            - button "AI" [ref=e34]
+          - listitem [ref=e37]:
+            - link "Pricing" [ref=e38] [cursor=pointer]:
+              - /url: /pricing
+        - generic [ref=e39]:
+          - link "Log in" [ref=e40] [cursor=pointer]:
+            - /url: /login
+          - link "Get started" [ref=e41] [cursor=pointer]:
+            - /url: /signup
+    - generic [ref=e42]:
+      - generic:
+        - img "Floor background"
+      - generic [ref=e44]:
+        - generic [ref=e45]:
+          - heading "Email for developers" [level=1] [ref=e46]: Email fordevelopers
+          - paragraph [ref=e47]: The best way to reach humans instead of spam folders. Deliver transactional and marketing emails at scale.
+          - generic [ref=e48]:
+            - link "Get started" [ref=e49] [cursor=pointer]:
+              - /url: /signup
+            - button "Setup prompt" [ref=e50] [cursor=pointer]
+        - generic:
+          - img "Light ray background"
+    - generic [ref=e58]:
+      - paragraph [ref=e59]:
+        - generic [ref=e60]: Companies of all sizes trust Resend to deliver their most important emails.
+      - generic [ref=e61]:
+        - img "Warner Bros." [ref=e63]
+        - img "Max" [ref=e80]
+        - img "Raycast" [ref=e84]
+        - img "Mistral AI" [ref=e90]
+        - img "Replit" [ref=e110]
+        - img "Anghami" [ref=e113]
+      - generic [ref=e116]:
+        - img "Gumroad" [ref=e118]
+        - img "Decathlon" [ref=e121]
+        - img "Supabase" [ref=e126]
+        - img "Leap" [ref=e140]
+        - img "Payload" [ref=e146]
+        - img "Paper" [ref=e153]
+      - link [ref=e155] [cursor=pointer]:
+        - /url: /enterprise
+    - generic [ref=e159]:
+      - heading "Integrate this morning" [level=2] [ref=e161]
+      - paragraph [ref=e162]: A simple, elegant interface so you can start sending emails in minutes. It fits right into your code with SDKs for your favorite programming languages.
+      - generic [ref=e163]:
+        - tablist [ref=e165]:
+          - tab "Node.js" [selected] [ref=e166]
+          - tab "Serverless" [ref=e173]
+          - tab "Ruby" [ref=e179]
+          - tab "Python" [ref=e185]
+          - tab "PHP" [ref=e191]
+          - tab "CLI" [ref=e197]
+          - tab "Go" [ref=e203]
+          - tab "Rust" [ref=e209]
+          - tab "Java" [ref=e215]
+          - tab "Elixir" [ref=e221]
+          - tab ".NET" [ref=e227]
+          - tab "REST" [ref=e233]
+          - tab "SMTP" [ref=e239]
+        - tabpanel "Node.js" [ref=e245]:
+          - generic [ref=e247]:
+            - generic [ref=e251]:
+              - tablist [ref=e253]:
+                - tab "Node.js" [selected] [ref=e254]
+                - tab "Next.js" [ref=e263]
+                - tab "Remix" [ref=e270]
+                - tab "Nuxt" [ref=e276]
+                - tab "Express" [ref=e282]
+                - tab "Hono" [ref=e288]
+                - tab "Redwood" [ref=e294]
+                - tab "Bun" [ref=e300]
+                - tab "Astro" [ref=e308]
+              - button "Copy to clipboard" [ref=e317] [cursor=pointer]
+            - tabpanel "Node.js" [ref=e323]:
+              - generic "Node.js" [ref=e325]:
+                - generic [ref=e326]:
+                  - generic [ref=e327]:
+                    - generic [ref=e328]: "1"
+                    - text: "import { Resend } from 'resend';"
+                  - generic [ref=e329]: "2"
+                  - generic [ref=e331]:
+                    - generic [ref=e332]: "3"
+                    - text: const resend = new Resend('re_xxxxxxxxx');
+                  - generic [ref=e333]: "4"
+                  - generic [ref=e335]:
+                    - generic [ref=e336]: "5"
+                    - text: "(async function() {"
+                  - generic [ref=e337]:
+                    - generic [ref=e338]: "6"
+                    - text: "const { data, error } = await resend.emails.send({"
+                  - generic [ref=e339]:
+                    - generic [ref=e340]: "7"
+                    - text: "from: 'onboarding@resend.dev',"
+                  - generic [ref=e341]:
+                    - generic [ref=e342]: "8"
+                    - text: "to: 'delivered@resend.dev',"
+                  - generic [ref=e343]:
+                    - generic [ref=e344]: "9"
+                    - text: "subject: 'Hello World',"
+                  - generic [ref=e345]:
+                    - generic [ref=e346]: "10"
+                    - text: "html: '<strong>it works!</strong>'"
+                  - generic [ref=e347]:
+                    - generic [ref=e348]: "11"
+                    - text: "});"
+                  - generic [ref=e349]: "12"
+                  - generic [ref=e351]:
+                    - generic [ref=e352]: "13"
+                    - text: "if (error) {"
+                  - generic [ref=e353]:
+                    - generic [ref=e354]: "14"
+                    - text: return console.log(error);
+                  - generic [ref=e355]:
+                    - generic [ref=e356]: "15"
+                    - text: "}"
+                  - generic [ref=e357]: "16"
+                  - generic [ref=e359]:
+                    - generic [ref=e360]: "17"
+                    - text: console.log(data);
+                  - generic [ref=e361]:
+                    - generic [ref=e362]: "18"
+                    - text: "})();"
+              - generic [ref=e363]:
+                - link "View on GitHub" [ref=e364] [cursor=pointer]:
+                  - /url: https://github.com/resend/resend-node-example
+                - link "Download ZIP" [ref=e368] [cursor=pointer]:
+                  - /url: https://github.com/resend/resend-node-example/archive/refs/heads/main.zip
+    - generic [ref=e372]:
+      - heading "First-class developer experience" [level=2] [ref=e373]
+      - paragraph [ref=e374]:
+        - text: We are a team of engineers who love building tools for other engineers. Our goal is to create the email platform we've always wished we had — one that
+        - emphasis [ref=e375]: just works
+        - text: .
+      - generic [ref=e376]:
+        - generic [ref=e377]:
+          - generic [ref=e379]:
+            - generic [ref=e381]:
+              - combobox "Select test mode" [ref=e382]:
+                - generic [ref=e384]:
+                  - generic [ref=e385]: delivered
+                  - generic [ref=e386]: delivered@resend.dev
+              - textbox [aria-hidden] [ref=e389]: delivered
+              - button "Send test email" [ref=e390]: Send
+            - generic [ref=e394]:
+              - generic [ref=e395]:
+                - generic [ref=e396]: "HTTP 200:"
+                - generic [ref=e397]: "{ \"id\": \"26abdd24-36a9-475d-83bf-4d27a31c7def\" }"
+              - generic [ref=e398]:
+                - generic [ref=e399]: "HTTP 200:"
+                - generic [ref=e400]: "{ \"id\": \"cc3817db-d398-4892-8bc0-8bc589a2cfb3\" }"
+              - generic [ref=e401]:
+                - generic [ref=e402]: "HTTP 200:"
+                - generic [ref=e403]: "{ \"id\": \"4ea2f827-c3a2-471e-b0a1-8bb0bcb5c67c\" }"
+              - generic [ref=e404]:
+                - generic [ref=e405]: "HTTP 200:"
+                - generic [ref=e406]: "{ \"id\": \"8e1d73b4-ebe1-485d-bce8-0d7044f1d879\" }"
+              - generic [ref=e407]:
+                - generic [ref=e408]: "HTTP 200:"
+                - generic [ref=e409]: "{ \"id\": \"a08045a6-122a-4e16-ace1-aa81df4278ac\" }"
+              - generic [ref=e410]:
+                - generic [ref=e411]: "HTTP 200:"
+                - generic [ref=e412]: "{ \"id\": \"c3be1838-b80e-457a-9fc5-3abf49c3b33e\" }"
+              - generic [ref=e413]:
+                - generic [ref=e414]: "HTTP 200:"
+                - generic [ref=e415]: "{ \"id\": \"13359f77-466e-436d-9cb2-ff0b0c9a8af4\" }"
+          - generic [ref=e416]:
+            - heading "Test mode" [level=2] [ref=e419]
+            - paragraph [ref=e420]: Simulate events and experiment with our API without the risk of accidentally sending real emails to real people.
+            - link "Learn more about test mode" [ref=e421] [cursor=pointer]:
+              - /url: https://resend.com/docs/dashboard/emails/send-test-emails
+              - text: Learn more
+        - generic [ref=e422]:
+          - generic [ref=e425]:
+            - generic [ref=e431]:
+              - generic [ref=e432]:
+                - generic [ref=e433]: delivered
+                - generic [ref=e434]:
+                  - generic [ref=e437]: Dec 10
+                  - generic [ref=e438]: 08:05:50
+              - generic [ref=e439]:
+                - generic [ref=e440]:
+                  - text: to
+                  - generic [ref=e441]: ava@figma.com
+                  - text: with subject
+                  - generic [ref=e442]: Magic Link
+                - generic [ref=e443]:
+                  - text: "on"
+                  - generic [ref=e444]: agent
+                  - generic [ref=e445]:
+                    - img "Thunderbird" [ref=e446]
+                    - text: Thunderbird
+                  - generic [ref=e471]: running on
+                  - generic [ref=e472]:
+                    - img "Apple" [ref=e473]
+                    - text: macOS
+            - generic [ref=e480]:
+              - generic [ref=e481]:
+                - generic [ref=e482]: clicked
+                - generic [ref=e483]:
+                  - generic [ref=e486]: Dec 10
+                  - generic [ref=e487]: 08:05:50
+              - generic [ref=e488]:
+                - generic [ref=e489]:
+                  - text: from
+                  - generic [ref=e490]: noah@xerox.com
+                  - text: "on"
+                  - generic [ref=e491]: Welcome
+                - generic [ref=e492]:
+                  - text: "on"
+                  - generic [ref=e493]: agent
+                  - generic [ref=e494]:
+                    - img "Outlook" [ref=e495]
+                    - text: Outlook
+                  - generic [ref=e500]: running on
+                  - generic [ref=e501]:
+                    - img "Apple" [ref=e502]
+                    - text: macOS
+            - generic [ref=e509]:
+              - generic [ref=e510]:
+                - generic [ref=e511]: opened
+                - generic [ref=e512]:
+                  - generic [ref=e515]: Dec 10
+                  - generic [ref=e516]: 08:05:50
+              - generic [ref=e517]:
+                - generic [ref=e518]:
+                  - text: from
+                  - generic [ref=e519]: charlotte@gmail.com
+                  - text: with subject
+                  - generic [ref=e520]: Get Started
+                - generic [ref=e521]:
+                  - text: "on"
+                  - generic [ref=e522]: agent
+                  - generic [ref=e523]:
+                    - img "Gmail" [ref=e524]
+                    - text: Gmail
+                  - generic [ref=e532]: running on
+                  - generic [ref=e533]:
+                    - img "Apple" [ref=e534]
+                    - text: macOS
+            - generic [ref=e541]:
+              - generic [ref=e542]:
+                - generic [ref=e543]: complained
+                - generic [ref=e544]:
+                  - generic [ref=e547]: Dec 10
+                  - generic [ref=e548]: 08:05:50
+              - generic [ref=e549]:
+                - generic [ref=e550]:
+                  - text: to
+                  - generic [ref=e551]: melia@yahoo.com
+                  - text: with feedback
+                  - generic [ref=e552]: Spam
+                - generic [ref=e553]:
+                  - text: "on"
+                  - generic [ref=e554]: agent
+                  - generic [ref=e555]:
+                    - img "Yahoo Mail" [ref=e556]
+                    - text: Yahoo Mail
+                  - generic [ref=e558]: running on
+                  - generic [ref=e559]:
+                    - img "Windows" [ref=e560]
+                    - text: Windows
+            - generic [ref=e567]:
+              - generic [ref=e568]:
+                - generic [ref=e569]: bounced
+                - generic [ref=e570]:
+                  - generic [ref=e573]: Dec 10
+                  - generic [ref=e574]: 08:05:50
+              - generic [ref=e575]:
+                - generic [ref=e576]:
+                  - text: to
+                  - generic [ref=e577]: noah@xerox.com
+                  - text: with type
+                  - generic [ref=e578]: Spam
+                - generic [ref=e579]:
+                  - text: "on"
+                  - generic [ref=e580]: agent
+                  - generic [ref=e581]:
+                    - img "Thunderbird" [ref=e582]
+                    - text: Thunderbird
+                  - generic [ref=e607]: running on
+                  - generic [ref=e608]:
+                    - img "Windows" [ref=e609]
+                    - text: Windows
+          - generic [ref=e612]:
+            - heading "Modular webhooks" [level=2] [ref=e615]
+            - paragraph [ref=e616]: Receive real-time notifications directly to your server. Every time an email is delivered, opened, bounces, or a link is clicked.
+            - link "Learn more about webhooks" [ref=e617] [cursor=pointer]:
+              - /url: https://resend.com/docs/webhooks/introduction
+              - text: Learn more
+    - generic [ref=e618]:
+      - generic [ref=e619]:
+        - heading "Full email control through MCP" [level=2] [ref=e620]
+        - paragraph [ref=e621]: Connect any MCP client to Resend and let your agents manage your account.
+        - generic [ref=e622]:
+          - link [ref=e623] [cursor=pointer]:
+            - /url: /mcp
+          - generic [ref=e627]:
+            - generic [ref=e628]: https://mcp.resend.com/mcp
+            - button "Copy MCP server URL" [ref=e629] [cursor=pointer]
+      - generic [ref=e634]:
+        - article [ref=e636]:
+          - generic [ref=e642]:
+            - paragraph [ref=e657]: Claude Code
+            - generic [aria-hidden] [ref=e660]: $
+        - article [ref=e670]:
+          - generic [ref=e675]:
+            - generic [ref=e676]:
+              - paragraph [ref=e677]: Emails
+              - generic [aria-hidden] [ref=e678]:
+                - generic [ref=e679]: Sending
+                - generic [ref=e680]: Receiving
+            - generic [ref=e681]:
+              - generic [ref=e682]:
+                - generic [ref=e683]: To
+                - generic [ref=e684]: Status
+                - generic [ref=e685]: Subject
+                - generic [ref=e686]: Sent
+              - generic [ref=e687]:
+                - generic [ref=e688]: anna@acme.com
+                - generic [ref=e733]: Delivered
+                - generic [ref=e735]: Welcome to Acme
+                - generic [ref=e736]: just now
+              - generic [ref=e737]:
+                - generic [ref=e738]: liam@figma.com
+                - generic [ref=e783]: Opened
+                - generic [ref=e785]: Your receipt
+                - generic [ref=e786]: 4 minutes ago
+              - generic [ref=e787]:
+                - generic [ref=e788]: emma@gmail.com
+                - generic [ref=e833]: Delivered
+                - generic [ref=e835]: Reset password
+                - generic [ref=e836]: 12 minutes ago
+              - generic [ref=e837]:
+                - generic [ref=e838]: noah@xerox.com
+                - generic [ref=e883]: Clicked
+                - generic [ref=e885]: Invoice ready
+                - generic [ref=e886]: 1 hour ago
+              - generic [ref=e887]:
+                - generic [ref=e888]: ava@yahoo.com
+                - generic [ref=e933]: Bounced
+                - generic [ref=e935]: Welcome to Acme
+                - generic [ref=e936]: 2 hours ago
+      - generic [ref=e937]:
+        - paragraph [ref=e938]: Works with any agent you use
+        - generic [ref=e939]:
+          - link "Claude Code" [ref=e940] [cursor=pointer]:
+            - /url: /claude-code
+          - link "Cursor" [ref=e944] [cursor=pointer]:
+            - /url: /cursor
+          - link "Codex" [ref=e948] [cursor=pointer]:
+            - /url: /codex
+          - link "Grok" [ref=e952] [cursor=pointer]:
+            - /url: /grokbot
+          - link "Gemini" [ref=e956] [cursor=pointer]:
+            - /url: /gemini
+    - generic [ref=e960]:
+      - heading "Write using a delightful editor" [level=2] [ref=e962]
+      - paragraph [ref=e963]: A modern editor that makes it easy for anyone to write, format, and send emails. Visually build your email and change the design by adding custom styles.
+      - generic [ref=e964]:
+        - generic [ref=e965]:
+          - generic [ref=e966]:
+            - generic [ref=e967]: Styles
+            - generic [ref=e970]: Weekly Acme Newsletter
+            - generic [ref=e971]:
+              - generic [ref=e972]: a day ago
+              - generic [ref=e975]: Test
+              - generic [ref=e976]: Send
+          - generic [ref=e978]:
+            - generic [ref=e979]:
+              - generic [ref=e980]: From
+              - generic [ref=e981]: your.name@acme.com
+            - generic [ref=e982]:
+              - generic [ref=e983]: To
+              - generic [ref=e984]:
+                - text: Newsletter
+                - generic [ref=e987]: Subscribers
+            - generic [ref=e988]:
+              - generic [ref=e989]: Subject
+              - generic [ref=e990]: Weekly Newsletter
+        - generic [ref=e991]:
+          - img "Full-screen image" [ref=e992]
+          - textbox [ref=e995]:
+            - paragraph [ref=e997]: Press '/' for commands
+    - generic [ref=e998]:
+      - heading "Go beyond editing" [level=2] [ref=e999]
+      - paragraph [ref=e1000]: Group and control your contacts in a simple and intuitive way. Straightforward analytics and reporting tools that will help you send better emails.
+      - generic [ref=e1001]:
+        - generic [ref=e1002]:
+          - img "Audiences Screenshot" [ref=e1005]
+          - generic [ref=e1006]:
+            - heading "Contact management" [level=2] [ref=e1009]
+            - paragraph [ref=e1010]: Import your list in minutes, regardless the size of your audience. Get full visibility of each contact and their personal attributes.
+            - link "Learn more about Contact management" [ref=e1011] [cursor=pointer]:
+              - /url: /features/audiences
+              - text: Learn more
+        - generic [ref=e1012]:
+          - img "Illustration" [ref=e1015]
+          - generic [ref=e1016]:
+            - heading "Broadcast analytics" [level=2] [ref=e1019]
+            - paragraph [ref=e1020]: Unlock powerful insights and understand exactly how your audience is interacting with your broadcast emails.
+            - link "Learn more about Broadcast analytics" [ref=e1021] [cursor=pointer]:
+              - /url: /features/broadcasts
+              - text: Learn more
+    - generic [ref=e1022]:
+      - heading "Develop emails using React" [level=2] [ref=e1024]
+      - paragraph [ref=e1025]: Create beautiful templates without having to deal with <table> layouts and HTML. Powered by react-email, our open source component library.
+      - generic [ref=e1026]:
+        - link [ref=e1027] [cursor=pointer]:
+          - /url: /signup
+        - link [ref=e1031] [cursor=pointer]:
+          - /url: https://react.email/docs
+      - generic [ref=e1035]:
+        - generic [ref=e1042]:
+          - switch "Email view mode" [ref=e1043]
+          - checkbox [aria-hidden] [ref=e1051]
+          - switch "Email appearance mode" [ref=e1052]
+          - checkbox [aria-hidden] [ref=e1060]
+        - generic [ref=e1061]:
+          - complementary [ref=e1062]:
+            - tablist [ref=e1064]:
+              - tab "user-welcome.tsx" [selected] [ref=e1065]
+              - tab "reset-password.tsx" [ref=e1069]
+              - tab "user-invite.tsx" [ref=e1073]
+              - tab "weekly-digest.tsx" [ref=e1077]
+          - tabpanel "user-welcome.tsx" [ref=e1081]:
+            - generic [ref=e1084]:
+              - generic [ref=e1085]:
+                - generic [ref=e1086]: "1"
+                - text: "import {"
+              - generic [ref=e1087]:
+                - generic [ref=e1088]: "2"
+                - text: Body,
+              - generic [ref=e1089]:
+                - generic [ref=e1090]: "3"
+                - text: Button,
+              - generic [ref=e1091]:
+                - generic [ref=e1092]: "4"
+                - text: Column,
+              - generic [ref=e1093]:
+                - generic [ref=e1094]: "5"
+                - text: Container,
+              - generic [ref=e1095]:
+                - generic [ref=e1096]: "6"
+                - text: Head,
+              - generic [ref=e1097]:
+                - generic [ref=e1098]: "7"
+                - text: Heading,
+              - generic [ref=e1099]:
+                - generic [ref=e1100]: "8"
+                - text: Hr,
+              - generic [ref=e1101]:
+                - generic [ref=e1102]: "9"
+                - text: Html,
+              - generic [ref=e1103]:
+                - generic [ref=e1104]: "10"
+                - text: Img,
+              - generic [ref=e1105]:
+                - generic [ref=e1106]: "11"
+                - text: Link,
+              - generic [ref=e1107]:
+                - generic [ref=e1108]: "12"
+                - text: Preview,
+              - generic [ref=e1109]:
+                - generic [ref=e1110]: "13"
+                - text: Row,
+              - generic [ref=e1111]:
+                - generic [ref=e1112]: "14"
+                - text: Section,
+              - generic [ref=e1113]:
+                - generic [ref=e1114]: "15"
+                - text: Text,
+              - generic [ref=e1115]:
+                - generic [ref=e1116]: "16"
+                - text: Tailwind,
+              - generic [ref=e1117]:
+                - generic [ref=e1118]: "17"
+                - text: "} from 'react-email';"
+              - generic [ref=e1119]:
+                - generic [ref=e1120]: "18"
+                - text: import * as React from 'react';
+              - generic [ref=e1121]: "19"
+              - generic [ref=e1123]:
+                - generic [ref=e1124]: "20"
+                - text: "const WelcomeEmail = ({"
+              - generic [ref=e1125]:
+                - generic [ref=e1126]: "21"
+                - text: username = 'Steve',
+              - generic [ref=e1127]:
+                - generic [ref=e1128]: "22"
+                - text: company = 'ACME',
+              - generic [ref=e1129]:
+                - generic [ref=e1130]: "23"
+                - text: "}: WelcomeEmailProps) => {"
+              - generic [ref=e1131]:
+                - generic [ref=e1132]: "24"
+                - text: "const previewText = `Welcome to ${company}, ${username}!`;"
+              - generic [ref=e1133]: "25"
+              - generic [ref=e1135]:
+                - generic [ref=e1136]: "26"
+                - text: return (
+              - generic [ref=e1137]:
+                - generic [ref=e1138]: "27"
+                - text: <Html>
+              - generic [ref=e1139]:
+                - generic [ref=e1140]: "28"
+                - text: <Head />
+              - generic [ref=e1141]:
+                - generic [ref=e1142]: "29"
+                - text: "<Preview>{previewText}</Preview>"
+              - generic [ref=e1143]:
+                - generic [ref=e1144]: "30"
+                - text: <Tailwind>
+              - generic [ref=e1145]:
+                - generic [ref=e1146]: "31"
+                - text: <Body className="bg-white my-auto mx-auto font-sans">
+              - generic [ref=e1147]:
+                - generic [ref=e1148]: "32"
+                - text: <Container className="my-10 mx-auto p-5 w-[465px]">
+              - generic [ref=e1149]:
+                - generic [ref=e1150]: "33"
+                - text: <Section className="mt-8">
+              - generic [ref=e1151]:
+                - generic [ref=e1152]: "34"
+                - text: <Img
+              - generic [ref=e1153]:
+                - generic [ref=e1154]: "35"
+                - text: "src={`${baseUrl}/static/example-logo.png`}"
+              - generic [ref=e1155]:
+                - generic [ref=e1156]: "36"
+                - text: width="80"
+              - generic [ref=e1157]:
+                - generic [ref=e1158]: "37"
+                - text: height="80"
+              - generic [ref=e1159]:
+                - generic [ref=e1160]: "38"
+                - text: alt="Logo Example"
+              - generic [ref=e1161]:
+                - generic [ref=e1162]: "39"
+                - text: className="my-0 mx-auto"
+              - generic [ref=e1163]:
+                - generic [ref=e1164]: "40"
+                - text: />
+              - generic [ref=e1165]:
+                - generic [ref=e1166]: "41"
+                - text: </Section>
+              - generic [ref=e1167]:
+                - generic [ref=e1168]: "42"
+                - text: <Heading className="text-2xl font-normal text-center p-0 my-8 mx-0">
+              - generic [ref=e1169]:
+                - generic [ref=e1170]: "43"
+                - text: "Welcome to <strong>{company}</strong>,{' '}"
+              - generic [ref=e1171]:
+                - generic [ref=e1172]: "44"
+                - text: "{username}!"
+              - generic [ref=e1173]:
+                - generic [ref=e1174]: "45"
+                - text: </Heading>
+              - generic [ref=e1175]:
+                - generic [ref=e1176]: "46"
+                - text: <Text className="text-sm">
+              - generic [ref=e1177]:
+                - generic [ref=e1178]: "47"
+                - text: "Hello {username},"
+              - generic [ref=e1179]:
+                - generic [ref=e1180]: "48"
+                - text: </Text>
+              - generic [ref=e1181]:
+                - generic [ref=e1182]: "49"
+                - text: <Text className="text-sm">
+              - generic [ref=e1183]:
+                - generic [ref=e1184]: "50"
+                - text: "We're excited to have you onboard at{' '}"
+              - generic [ref=e1185]:
+                - generic [ref=e1186]: "51"
+                - text: "<strong>{company}</strong>. We hope you enjoy"
+              - generic [ref=e1187]:
+                - generic [ref=e1188]: "52"
+                - text: your journey with us. If you have any
+              - generic [ref=e1189]:
+                - generic [ref=e1190]: "53"
+                - text: questions or need assistance, feel free to
+              - generic [ref=e1191]:
+                - generic [ref=e1192]: "54"
+                - text: reach out.
+              - generic [ref=e1193]:
+                - generic [ref=e1194]: "55"
+                - text: </Text>
+              - generic [ref=e1195]:
+                - generic [ref=e1196]: "56"
+                - text: <Section className="text-center mt-[32px] mb-[32px]">
+              - generic [ref=e1197]:
+                - generic [ref=e1198]: "57"
+                - text: <Button
+              - generic [ref=e1199]:
+                - generic [ref=e1200]: "58"
+                - text: "pX={20}"
+              - generic [ref=e1201]:
+                - generic [ref=e1202]: "59"
+                - text: "pY={12}"
+              - generic [ref=e1203]:
+                - generic [ref=e1204]: "60"
+                - text: className="bg-[#00A3FF] rounded-sm text-white text-xs font-semibold no-underline text-center"
+              - generic [ref=e1205]:
+                - generic [ref=e1206]: "61"
+                - text: "href={`${baseUrl}/get-started`}"
+              - generic [ref=e1207]:
+                - generic [ref=e1208]: "62"
+                - text: ">"
+              - generic [ref=e1209]:
+                - generic [ref=e1210]: "63"
+                - text: Get Started
+              - generic [ref=e1211]:
+                - generic [ref=e1212]: "64"
+                - text: </Button>
+              - generic [ref=e1213]:
+                - generic [ref=e1214]: "65"
+                - text: </Section>
+              - generic [ref=e1215]:
+                - generic [ref=e1216]: "66"
+                - text: <Text className="text-sm">
+              - generic [ref=e1217]:
+                - generic [ref=e1218]: "67"
+                - text: Cheers,
+              - generic [ref=e1219]:
+                - generic [ref=e1220]: "68"
+                - text: <br />
+              - generic [ref=e1221]:
+                - generic [ref=e1222]: "69"
+                - text: "The {company} Team"
+              - generic [ref=e1223]:
+                - generic [ref=e1224]: "70"
+                - text: </Text>
+              - generic [ref=e1225]:
+                - generic [ref=e1226]: "71"
+                - text: </Container>
+              - generic [ref=e1227]:
+                - generic [ref=e1228]: "72"
+                - text: </Body>
+              - generic [ref=e1229]:
+                - generic [ref=e1230]: "73"
+                - text: </Tailwind>
+              - generic [ref=e1231]:
+                - generic [ref=e1232]: "74"
+                - text: </Html>
+              - generic [ref=e1233]:
+                - generic [ref=e1234]: "75"
+                - text: );
+              - generic [ref=e1235]:
+                - generic [ref=e1236]: "76"
+                - text: "};"
+              - generic [ref=e1237]: "77"
+              - generic [ref=e1239]:
+                - generic [ref=e1240]: "78"
+                - text: "interface WelcomeEmailProps {"
+              - generic [ref=e1241]:
+                - generic [ref=e1242]: "79"
+                - text: "username?: string;"
+              - generic [ref=e1243]:
+                - generic [ref=e1244]: "80"
+                - text: "company?: string;"
+              - generic [ref=e1245]:
+                - generic [ref=e1246]: "81"
+                - text: "}"
+              - generic [ref=e1247]: "82"
+              - generic [ref=e1249]:
+                - generic [ref=e1250]: "83"
+                - text: const baseUrl = process.env.URL
+              - generic [ref=e1251]:
+                - generic [ref=e1252]: "84"
+                - text: "? `https://${process.env.URL}`"
+              - generic [ref=e1253]:
+                - generic [ref=e1254]: "85"
+                - text: ": '';"
+              - generic [ref=e1255]: "86"
+              - generic [ref=e1257]:
+                - generic [ref=e1258]: "87"
+                - text: export default WelcomeEmail;
+            - generic [ref=e1259]:
+              - generic:
+                - img "Logo Example"
+                - heading "Welcome to ACME, user!" [level=2]:
+                  - text: Welcome to
+                  - strong: ACME
+                  - text: ", user!"
+                - paragraph: Hello Steve,
+                - paragraph:
+                  - text: We're excited to have you onboard at
+                  - strong: ACME
+                  - text: . We hope you enjoy your journey with us. If you have any questions or need assistance, feel free to reach out.
+                - link "Get Started":
+                  - /url: /get-started
+                - paragraph: Cheers,The ACME Team
+    - generic [ref=e1260]:
+      - heading "Reach humans, not spam folders" [level=2] [ref=e1261]
+      - generic [ref=e1262]:
+        - generic [ref=e1263]:
+          - heading "Proactive blocklist tracking" [level=3] [ref=e1267]
+          - paragraph [ref=e1268]:
+            - text: Be the first to know if your domain is added to a
+            - button "DNSBLs" [ref=e1269]
+            - text: such as those offered by
+            - button "Spamhaus" [ref=e1270]
+            - text: with removal requests generated by Resend.
+        - generic [ref=e1271]:
+          - heading "Faster time to inbox" [level=3] [ref=e1275]
+          - paragraph [ref=e1276]: Send emails from the region closest to your users. Reduce delivery latency with North American, South American, European, and Asian regions.
+        - generic [ref=e1277]:
+          - heading "Build confidence with BIMI" [level=3] [ref=e1281]
+          - paragraph [ref=e1282]:
+            - text: Showcase your logo and company branding with
+            - generic [ref=e1283]:
+              - button "BIMI" [ref=e1284]
+              - text: .
+            - text: Receive guidance to obtain a
+            - button "VMC" [ref=e1285]
+            - text: "- the email equivalent of a checkmark on social media."
+        - generic [ref=e1286]:
+          - heading "Managed dedicated IPs" [level=3] [ref=e1290]
+          - paragraph [ref=e1291]: Get a fully managed dedicated IP that automatically warms up and autoscales based on your sending volume, no waiting period.
+        - generic [ref=e1292]:
+          - heading "Dynamic suppression list" [level=3] [ref=e1296]
+          - paragraph [ref=e1297]:
+            - text: Prevent repeated sending to recipients who no longer want your email and comply with standards like the
+            - button "CAN-SPAM Act" [ref=e1298]
+            - text: and others.
+        - generic [ref=e1299]:
+          - heading "IP and domain monitoring" [level=3] [ref=e1303]
+          - paragraph [ref=e1304]: Monitor your DNS configuration for any errors or regressions. Be notified of any changes that could hinder your deliverability.
+        - generic [ref=e1305]:
+          - heading "Verify DNS records" [level=3] [ref=e1309]
+          - paragraph [ref=e1310]:
+            - text: Protect your reputation by verifying your identity as a legitimate sender. Secure your email communication using
+            - button "DKIM" [ref=e1311]
+            - text: and
+            - button "SPF" [ref=e1312]
+            - text: .
+        - generic [ref=e1313]:
+          - heading "Battle-tested infrastructure" [level=3] [ref=e1317]
+          - paragraph [ref=e1318]: Rely on a platform of reputable IP's used by trustworthy senders with distributed workloads across different IP pools.
+        - generic [ref=e1319]:
+          - heading "Prevent spoofing with DMARC" [level=3] [ref=e1323]
+          - paragraph [ref=e1324]:
+            - text: Avoid impersonation by creating
+            - button "DMARC" [ref=e1325]
+            - text: policies and instructing inbox providers on how to treat unauthenticated email.
+    - generic [ref=e1326]:
+      - img "Vercel" [ref=e1328]
+      - blockquote [ref=e1329]: Resend is transforming email for developers. Simple interface, easy integrations, handy templates. What else could we ask for.
+      - generic [ref=e1330]:
+        - img "Guillermo Rauch" [ref=e1332]
+        - generic [ref=e1333]:
+          - paragraph [ref=e1334]: Guillermo Rauch
+          - paragraph [ref=e1335]: CEO at Vercel
+      - link "Send with Next.js":
+        - /url: https://resend.com/docs/send-with-nextjs
+    - generic [ref=e1336]:
+      - heading "Everything in your control" [level=2] [ref=e1338]
+      - paragraph [ref=e1339]: All the features you need to manage your email sending, troubleshoot with detailed logs, and protect your domain reputation – without the friction.
+      - generic [ref=e1340]:
+        - tablist [ref=e1341]:
+          - tab [selected] [ref=e1342] [cursor=pointer]:
+            - heading "Intuitive analytics" [level=3] [ref=e1350]
+          - tab [ref=e1351] [cursor=pointer]:
+            - heading "Full visibility" [level=3] [ref=e1359]
+          - tab [ref=e1360] [cursor=pointer]:
+            - heading "Domain authentication" [level=3] [ref=e1368]
+        - tabpanel "Intuitive analytics" [ref=e1369]:
+          - img "Resend Dashboard - Overview" [ref=e1371]
+    - generic [ref=e1372]:
+      - heading "Beyond expectations" [level=2] [ref=e1373]
+      - paragraph [ref=e1374]: Resend is driving remarkable developer experiences that enable success stories, empower businesses, and fuel growth across industries and individuals.
+      - generic [ref=e1377]:
+        - list [ref=e1378]:
+          - listitem [ref=e1379]:
+            - blockquote [ref=e1380]:
+              - generic [ref=e1381]: "\"Our team loves Resend. It makes email sending so easy and reliable. After we switched to Dedicated IPs, our deliverability improved tremendously and we don't hear complaints about emails landing on spam anymore.\""
+              - generic [ref=e1382]:
+                - generic [ref=e1383]:
+                  - img "Infisical" [ref=e1386]
+                  - img "Vlad Matsiiako" [ref=e1389]
+                - generic [ref=e1390]:
+                  - generic [ref=e1391]: Vlad Matsiiako
+                  - generic [ref=e1392]: Co-founder of Infisical
+          - listitem [ref=e1393]:
+            - blockquote [ref=e1394]:
+              - generic [ref=e1395]: "\"As a developer I love the approach that the Resend team is taking. Its so refreshing. They are also extremely user-centric and helpful in terms of getting you up and running, sending beautiful emails that deliver.\""
+              - generic [ref=e1396]:
+                - generic [ref=e1397]:
+                  - img "Mintlify" [ref=e1400]
+                  - img "Hahnbee Lee" [ref=e1403]
+                - generic [ref=e1404]:
+                  - generic [ref=e1405]: Hahnbee Lee
+                  - generic [ref=e1406]: Co-Founder at Mintlify
+          - listitem [ref=e1407]:
+            - blockquote [ref=e1408]:
+              - generic [ref=e1409]: "\"We value tools that feel stable, well thought out, and aligned with the standards we expect across our stack. Resend meets those expectations. It lets our team stay focused on building the larger platform rather than getting pulled into the overhead that typically comes with legacy email infrastructure.\""
+              - generic [ref=e1410]:
+                - generic [ref=e1411]:
+                  - img "MrBeast" [ref=e1414]
+                  - img "Bradley Greenwood" [ref=e1417]
+                - generic [ref=e1418]:
+                  - generic [ref=e1419]: Bradley Greenwood
+                  - generic [ref=e1420]: VP of Engineering at MrBeast
+          - listitem [ref=e1421]:
+            - blockquote [ref=e1422]:
+              - generic [ref=e1423]: "\"Our partnership with Resend has been a great experience. They've made sure we can focus on what we do best—building our product and growing our business.\""
+              - generic [ref=e1424]:
+                - generic [ref=e1425]:
+                  - img "Gumroad" [ref=e1428]
+                  - img "Sahil Lavingia" [ref=e1431]
+                - generic [ref=e1432]:
+                  - generic [ref=e1433]: Sahil Lavingia
+                  - generic [ref=e1434]: CEO of Gumroad
+          - listitem [ref=e1435]:
+            - blockquote [ref=e1436]:
+              - generic [ref=e1437]: "\"Switching over to Resend from SendGrid marked a significant improvement in our email management. We started with a small test - waitlist emails for our iOS and Windows apps. Within 30 minutes, we were done.\""
+              - generic [ref=e1438]:
+                - generic [ref=e1439]:
+                  - img "Raycast" [ref=e1442]
+                  - img "Thomas Mann" [ref=e1445]
+                - generic [ref=e1446]:
+                  - generic [ref=e1447]: Thomas Mann
+                  - generic [ref=e1448]: Founder & CEO of Raycast
+          - listitem [ref=e1449]:
+            - blockquote [ref=e1450]:
+              - generic [ref=e1451]: "\"The simplicity and reliability of Resend allowed our engineers to focus on building features rather than troubleshooting email infrastructure.\""
+              - generic [ref=e1452]:
+                - generic [ref=e1453]:
+                  - img "Replit" [ref=e1456]
+                  - img "Amadeo Pellicce" [ref=e1459]
+                - generic [ref=e1460]:
+                  - generic [ref=e1461]: Amadeo Pellicce
+                  - generic [ref=e1462]: Connectors, Agents and Automations Lead at Replit
+          - listitem [ref=e1463]:
+            - blockquote [ref=e1464]:
+              - generic [ref=e1465]: "\"We're a small team with a lot on our plates. Email infrastructure is something we don't want to think about, and with Resend we don't have to.\""
+              - generic [ref=e1466]:
+                - generic [ref=e1467]:
+                  - img "Tailwind" [ref=e1470]
+                  - img "Peter Suhm" [ref=e1473]
+                - generic [ref=e1474]:
+                  - generic [ref=e1475]: Peter Suhm
+                  - generic [ref=e1476]: Ops at Tailwind
+          - listitem [ref=e1477]:
+            - blockquote [ref=e1478]:
+              - generic [ref=e1479]: "\"The best part about taking Resend into production was that there was no friction at all.\""
+              - generic [ref=e1480]:
+                - generic [ref=e1481]:
+                  - img "Braintrust" [ref=e1484]
+                  - img "Tara Nagar" [ref=e1487]
+                - generic [ref=e1488]:
+                  - generic [ref=e1489]: Tara Nagar
+                  - generic [ref=e1490]: Software Engineer at Braintrust
+          - listitem [ref=e1491]:
+            - blockquote [ref=e1492]:
+              - generic [ref=e1493]: "\"The flexibility of Resend is what we value most. It allows us to quickly adapt and refine our email communications as our products evolve.\""
+              - generic [ref=e1494]:
+                - generic [ref=e1495]:
+                  - img "Turso" [ref=e1498]
+                  - img "Glauber Costa" [ref=e1501]
+                - generic [ref=e1502]:
+                  - generic [ref=e1503]: Glauber Costa
+                  - generic [ref=e1504]: Founder and CEO at Turso
+          - listitem [ref=e1505]:
+            - blockquote [ref=e1506]:
+              - generic [ref=e1507]: "\"Resend is email with simpler APIs, better webhooks, and best-in-class debugging.\""
+              - generic [ref=e1508]:
+                - generic [ref=e1509]:
+                  - img "Inngest" [ref=e1512]
+                  - img "Dan Farrelly" [ref=e1515]
+                - generic [ref=e1516]:
+                  - generic [ref=e1517]: Dan Farrelly
+                  - generic [ref=e1518]: CTO and Co-Founder of Inngest
+        - list [ref=e1519]:
+          - listitem [ref=e1520]:
+            - blockquote [ref=e1521]:
+              - generic [ref=e1522]: "\"Our team loves Resend. It makes email sending so easy and reliable. After we switched to Dedicated IPs, our deliverability improved tremendously and we don't hear complaints about emails landing on spam anymore.\""
+              - generic [ref=e1523]:
+                - generic [ref=e1524]:
+                  - img "Infisical" [ref=e1527]
+                  - img "Vlad Matsiiako" [ref=e1530]
+                - generic [ref=e1531]:
+                  - generic [ref=e1532]: Vlad Matsiiako
+                  - generic [ref=e1533]: Co-founder of Infisical
+          - listitem [ref=e1534]:
+            - blockquote [ref=e1535]:
+              - generic [ref=e1536]: "\"As a developer I love the approach that the Resend team is taking. Its so refreshing. They are also extremely user-centric and helpful in terms of getting you up and running, sending beautiful emails that deliver.\""
+              - generic [ref=e1537]:
+                - generic [ref=e1538]:
+                  - img "Mintlify" [ref=e1541]
+                  - img "Hahnbee Lee" [ref=e1544]
+                - generic [ref=e1545]:
+                  - generic [ref=e1546]: Hahnbee Lee
+                  - generic [ref=e1547]: Co-Founder at Mintlify
+          - listitem [ref=e1548]:
+            - blockquote [ref=e1549]:
+              - generic [ref=e1550]: "\"We value tools that feel stable, well thought out, and aligned with the standards we expect across our stack. Resend meets those expectations. It lets our team stay focused on building the larger platform rather than getting pulled into the overhead that typically comes with legacy email infrastructure.\""
+              - generic [ref=e1551]:
+                - generic [ref=e1552]:
+                  - img "MrBeast" [ref=e1555]
+                  - img "Bradley Greenwood" [ref=e1558]
+                - generic [ref=e1559]:
+                  - generic [ref=e1560]: Bradley Greenwood
+                  - generic [ref=e1561]: VP of Engineering at MrBeast
+          - listitem [ref=e1562]:
+            - blockquote [ref=e1563]:
+              - generic [ref=e1564]: "\"Our partnership with Resend has been a great experience. They've made sure we can focus on what we do best—building our product and growing our business.\""
+              - generic [ref=e1565]:
+                - generic [ref=e1566]:
+                  - img "Gumroad" [ref=e1569]
+                  - img "Sahil Lavingia" [ref=e1572]
+                - generic [ref=e1573]:
+                  - generic [ref=e1574]: Sahil Lavingia
+                  - generic [ref=e1575]: CEO of Gumroad
+          - listitem [ref=e1576]:
+            - blockquote [ref=e1577]:
+              - generic [ref=e1578]: "\"Switching over to Resend from SendGrid marked a significant improvement in our email management. We started with a small test - waitlist emails for our iOS and Windows apps. Within 30 minutes, we were done.\""
+              - generic [ref=e1579]:
+                - generic [ref=e1580]:
+                  - img "Raycast" [ref=e1583]
+                  - img "Thomas Mann" [ref=e1586]
+                - generic [ref=e1587]:
+                  - generic [ref=e1588]: Thomas Mann
+                  - generic [ref=e1589]: Founder & CEO of Raycast
+          - listitem [ref=e1590]:
+            - blockquote [ref=e1591]:
+              - generic [ref=e1592]: "\"The simplicity and reliability of Resend allowed our engineers to focus on building features rather than troubleshooting email infrastructure.\""
+              - generic [ref=e1593]:
+                - generic [ref=e1594]:
+                  - img "Replit" [ref=e1597]
+                  - img "Amadeo Pellicce" [ref=e1600]
+                - generic [ref=e1601]:
+                  - generic [ref=e1602]: Amadeo Pellicce
+                  - generic [ref=e1603]: Connectors, Agents and Automations Lead at Replit
+          - listitem [ref=e1604]:
+            - blockquote [ref=e1605]:
+              - generic [ref=e1606]: "\"We're a small team with a lot on our plates. Email infrastructure is something we don't want to think about, and with Resend we don't have to.\""
+              - generic [ref=e1607]:
+                - generic [ref=e1608]:
+                  - img "Tailwind" [ref=e1611]
+                  - img "Peter Suhm" [ref=e1614]
+                - generic [ref=e1615]:
+                  - generic [ref=e1616]: Peter Suhm
+                  - generic [ref=e1617]: Ops at Tailwind
+          - listitem [ref=e1618]:
+            - blockquote [ref=e1619]:
+              - generic [ref=e1620]: "\"The best part about taking Resend into production was that there was no friction at all.\""
+              - generic [ref=e1621]:
+                - generic [ref=e1622]:
+                  - img "Braintrust" [ref=e1625]
+                  - img "Tara Nagar" [ref=e1628]
+                - generic [ref=e1629]:
+                  - generic [ref=e1630]: Tara Nagar
+                  - generic [ref=e1631]: Software Engineer at Braintrust
+          - listitem [ref=e1632]:
+            - blockquote [ref=e1633]:
+              - generic [ref=e1634]: "\"The flexibility of Resend is what we value most. It allows us to quickly adapt and refine our email communications as our products evolve.\""
+              - generic [ref=e1635]:
+                - generic [ref=e1636]:
+                  - img "Turso" [ref=e1639]
+                  - img "Glauber Costa" [ref=e1642]
+                - generic [ref=e1643]:
+                  - generic [ref=e1644]: Glauber Costa
+                  - generic [ref=e1645]: Founder and CEO at Turso
+          - listitem [ref=e1646]:
+            - blockquote [ref=e1647]:
+              - generic [ref=e1648]: "\"Resend is email with simpler APIs, better webhooks, and best-in-class debugging.\""
+              - generic [ref=e1649]:
+                - generic [ref=e1650]:
+                  - img "Inngest" [ref=e1653]
+                  - img "Dan Farrelly" [ref=e1656]
+                - generic [ref=e1657]:
+                  - generic [ref=e1658]: Dan Farrelly
+                  - generic [ref=e1659]: CTO and Co-Founder of Inngest
+        - list [ref=e1660]:
+          - listitem [ref=e1661]:
+            - blockquote [ref=e1662]:
+              - generic [ref=e1663]: "\"Our team loves Resend. It makes email sending so easy and reliable. After we switched to Dedicated IPs, our deliverability improved tremendously and we don't hear complaints about emails landing on spam anymore.\""
+              - generic [ref=e1664]:
+                - generic [ref=e1665]:
+                  - img "Infisical" [ref=e1668]
+                  - img "Vlad Matsiiako" [ref=e1671]
+                - generic [ref=e1672]:
+                  - generic [ref=e1673]: Vlad Matsiiako
+                  - generic [ref=e1674]: Co-founder of Infisical
+          - listitem [ref=e1675]:
+            - blockquote [ref=e1676]:
+              - generic [ref=e1677]: "\"As a developer I love the approach that the Resend team is taking. Its so refreshing. They are also extremely user-centric and helpful in terms of getting you up and running, sending beautiful emails that deliver.\""
+              - generic [ref=e1678]:
+                - generic [ref=e1679]:
+                  - img "Mintlify" [ref=e1682]
+                  - img "Hahnbee Lee" [ref=e1685]
+                - generic [ref=e1686]:
+                  - generic [ref=e1687]: Hahnbee Lee
+                  - generic [ref=e1688]: Co-Founder at Mintlify
+          - listitem [ref=e1689]:
+            - blockquote [ref=e1690]:
+              - generic [ref=e1691]: "\"We value tools that feel stable, well thought out, and aligned with the standards we expect across our stack. Resend meets those expectations. It lets our team stay focused on building the larger platform rather than getting pulled into the overhead that typically comes with legacy email infrastructure.\""
+              - generic [ref=e1692]:
+                - generic [ref=e1693]:
+                  - img "MrBeast" [ref=e1696]
+                  - img "Bradley Greenwood" [ref=e1699]
+                - generic [ref=e1700]:
+                  - generic [ref=e1701]: Bradley Greenwood
+                  - generic [ref=e1702]: VP of Engineering at MrBeast
+          - listitem [ref=e1703]:
+            - blockquote [ref=e1704]:
+              - generic [ref=e1705]: "\"Our partnership with Resend has been a great experience. They've made sure we can focus on what we do best—building our product and growing our business.\""
+              - generic [ref=e1706]:
+                - generic [ref=e1707]:
+                  - img "Gumroad" [ref=e1710]
+                  - img "Sahil Lavingia" [ref=e1713]
+                - generic [ref=e1714]:
+                  - generic [ref=e1715]: Sahil Lavingia
+                  - generic [ref=e1716]: CEO of Gumroad
+          - listitem [ref=e1717]:
+            - blockquote [ref=e1718]:
+              - generic [ref=e1719]: "\"Switching over to Resend from SendGrid marked a significant improvement in our email management. We started with a small test - waitlist emails for our iOS and Windows apps. Within 30 minutes, we were done.\""
+              - generic [ref=e1720]:
+                - generic [ref=e1721]:
+                  - img "Raycast" [ref=e1724]
+                  - img "Thomas Mann" [ref=e1727]
+                - generic [ref=e1728]:
+                  - generic [ref=e1729]: Thomas Mann
+                  - generic [ref=e1730]: Founder & CEO of Raycast
+          - listitem [ref=e1731]:
+            - blockquote [ref=e1732]:
+              - generic [ref=e1733]: "\"The simplicity and reliability of Resend allowed our engineers to focus on building features rather than troubleshooting email infrastructure.\""
+              - generic [ref=e1734]:
+                - generic [ref=e1735]:
+                  - img "Replit" [ref=e1738]
+                  - img "Amadeo Pellicce" [ref=e1741]
+                - generic [ref=e1742]:
+                  - generic [ref=e1743]: Amadeo Pellicce
+                  - generic [ref=e1744]: Connectors, Agents and Automations Lead at Replit
+          - listitem [ref=e1745]:
+            - blockquote [ref=e1746]:
+              - generic [ref=e1747]: "\"We're a small team with a lot on our plates. Email infrastructure is something we don't want to think about, and with Resend we don't have to.\""
+              - generic [ref=e1748]:
+                - generic [ref=e1749]:
+                  - img "Tailwind" [ref=e1752]
+                  - img "Peter Suhm" [ref=e1755]
+                - generic [ref=e1756]:
+                  - generic [ref=e1757]: Peter Suhm
+                  - generic [ref=e1758]: Ops at Tailwind
+          - listitem [ref=e1759]:
+            - blockquote [ref=e1760]:
+              - generic [ref=e1761]: "\"The best part about taking Resend into production was that there was no friction at all.\""
+              - generic [ref=e1762]:
+                - generic [ref=e1763]:
+                  - img "Braintrust" [ref=e1766]
+                  - img "Tara Nagar" [ref=e1769]
+                - generic [ref=e1770]:
+                  - generic [ref=e1771]: Tara Nagar
+                  - generic [ref=e1772]: Software Engineer at Braintrust
+          - listitem [ref=e1773]:
+            - blockquote [ref=e1774]:
+              - generic [ref=e1775]: "\"The flexibility of Resend is what we value most. It allows us to quickly adapt and refine our email communications as our products evolve.\""
+              - generic [ref=e1776]:
+                - generic [ref=e1777]:
+                  - img "Turso" [ref=e1780]
+                  - img "Glauber Costa" [ref=e1783]
+                - generic [ref=e1784]:
+                  - generic [ref=e1785]: Glauber Costa
+                  - generic [ref=e1786]: Founder and CEO at Turso
+          - listitem [ref=e1787]:
+            - blockquote [ref=e1788]:
+              - generic [ref=e1789]: "\"Resend is email with simpler APIs, better webhooks, and best-in-class debugging.\""
+              - generic [ref=e1790]:
+                - generic [ref=e1791]:
+                  - img "Inngest" [ref=e1794]
+                  - img "Dan Farrelly" [ref=e1797]
+                - generic [ref=e1798]:
+                  - generic [ref=e1799]: Dan Farrelly
+                  - generic [ref=e1800]: CTO and Co-Founder of Inngest
+    - generic [ref=e1801]:
+      - heading "Email reimagined. Available today." [level=2] [ref=e1802]: Email reimagined.Available today.
+      - link [ref=e1804] [cursor=pointer]:
+        - /url: /signup
+    - contentinfo [ref=e1810]:
+      - generic [ref=e1811]:
+        - paragraph [ref=e1812]: "2261 Market Street #5039San Francisco, CA 94114"
+        - generic [ref=e1813]:
+          - link [ref=e1814] [cursor=pointer]:
+            - /url: https://x.com/resend
+            - img "X" [ref=e1815]
+          - link [ref=e1816] [cursor=pointer]:
+            - /url: https://github.com/resend
+            - img "GitHub" [ref=e1817]
+          - link [ref=e1818] [cursor=pointer]:
+            - /url: https://linkedin.com/company/resend
+            - img "LinkedIn" [ref=e1819]
+          - link [ref=e1820] [cursor=pointer]:
+            - /url: https://www.youtube.com/channel/UC0FkhoSz2kYqHVBk4L0QYIg
+            - img "Youtube" [ref=e1821]
+        - link "All systems operational" [ref=e1822] [cursor=pointer]:
+          - /url: /status
+      - generic [ref=e1828]:
+        - generic [ref=e1829]:
+          - paragraph [ref=e1830]: Features
+          - list [ref=e1831]:
+            - listitem [ref=e1832]:
+              - link "Automations" [ref=e1833] [cursor=pointer]:
+                - /url: /features/automations
+            - listitem [ref=e1834]:
+              - link "Audiences" [ref=e1835] [cursor=pointer]:
+                - /url: /features/audiences
+            - listitem [ref=e1836]:
+              - link "Broadcasts" [ref=e1837] [cursor=pointer]:
+                - /url: /features/broadcasts
+            - listitem [ref=e1838]:
+              - link "Inbound" [ref=e1839] [cursor=pointer]:
+                - /url: /features/inbound
+            - listitem [ref=e1840]:
+              - link "Inboxes" [ref=e1841] [cursor=pointer]:
+                - /url: /products/inboxes
+            - listitem [ref=e1842]:
+              - link "Templates" [ref=e1843] [cursor=pointer]:
+                - /url: /features/templates
+            - listitem [ref=e1844]:
+              - link "Webhooks" [ref=e1845] [cursor=pointer]:
+                - /url: /features/webhooks
+            - listitem [ref=e1846]:
+              - link "Dedicated IPs" [ref=e1847] [cursor=pointer]:
+                - /url: /features/dedicated-ips
+        - generic [ref=e1848]:
+          - paragraph [ref=e1849]: Resources
+          - list [ref=e1850]:
+            - listitem [ref=e1851]:
+              - link "Changelog" [ref=e1852] [cursor=pointer]:
+                - /url: /changelog
+            - listitem [ref=e1853]:
+              - link "Pricing" [ref=e1854] [cursor=pointer]:
+                - /url: /pricing
+            - listitem [ref=e1855]:
+              - link "Enterprise" [ref=e1856] [cursor=pointer]:
+                - /url: /enterprise
+            - listitem [ref=e1857]:
+              - link "Security" [ref=e1858] [cursor=pointer]:
+                - /url: /security
+            - listitem [ref=e1859]:
+              - link "SOC 2" [ref=e1860] [cursor=pointer]:
+                - /url: /security/soc-2
+            - listitem [ref=e1861]:
+              - link "GDPR" [ref=e1862] [cursor=pointer]:
+                - /url: /security/gdpr
+            - listitem [ref=e1863]:
+              - link "Brand" [ref=e1864] [cursor=pointer]:
+                - /url: /brand
+        - generic [ref=e1865]:
+          - paragraph [ref=e1866]: Company
+          - list [ref=e1867]:
+            - listitem [ref=e1868]:
+              - link "About" [ref=e1869] [cursor=pointer]:
+                - /url: /about
+            - listitem [ref=e1870]:
+              - link "Blog" [ref=e1871] [cursor=pointer]:
+                - /url: /blog
+            - listitem [ref=e1872]:
+              - link "Careers" [ref=e1873] [cursor=pointer]:
+                - /url: /careers
+            - listitem [ref=e1874]:
+              - link "Clubs" [ref=e1875] [cursor=pointer]:
+                - /url: /clubs
+            - listitem [ref=e1876]:
+              - link "Customers" [ref=e1877] [cursor=pointer]:
+                - /url: /customers
+            - listitem [ref=e1878]:
+              - link "Humans" [ref=e1879] [cursor=pointer]:
+                - /url: /humans
+            - listitem [ref=e1880]:
+              - link "Philosophy" [ref=e1881] [cursor=pointer]:
+                - /url: /philosophy
+        - generic [ref=e1882]:
+          - paragraph [ref=e1883]: Help
+          - list [ref=e1884]:
+            - listitem [ref=e1885]:
+              - link "Support" [ref=e1886] [cursor=pointer]:
+                - /url: /support
+            - listitem [ref=e1887]:
+              - link "Status" [ref=e1888] [cursor=pointer]:
+                - /url: /status
+            - listitem [ref=e1889]:
+              - link "Migrate" [ref=e1890] [cursor=pointer]:
+                - /url: /migrate
+            - listitem [ref=e1891]:
+              - link "Knowledge base" [ref=e1892] [cursor=pointer]:
+                - /url: https://resend.com/docs/knowledge-base/introduction
+            - listitem [ref=e1893]:
+              - link "Legal policies" [ref=e1894] [cursor=pointer]:
+                - /url: /legal
+        - generic [ref=e1895]:
+          - paragraph [ref=e1896]: Community
+          - list [ref=e1897]:
+            - listitem [ref=e1898]:
+              - link "Events" [ref=e1899] [cursor=pointer]:
+                - /url: /events
+            - listitem [ref=e1900]:
+              - link "Insiders" [ref=e1901] [cursor=pointer]:
+                - /url: /insiders
+            - listitem [ref=e1902]:
+              - link "Open source" [ref=e1903] [cursor=pointer]:
+                - /url: /open-source
+            - listitem [ref=e1904]:
+              - link "Wallpapers" [ref=e1905] [cursor=pointer]:
+                - /url: /wallpapers
+  - region "Notifications alt+T"
+  - alert [ref=e1906]

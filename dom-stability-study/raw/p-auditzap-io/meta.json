@@ -1,0 +1,65 @@
+{
+ "slug": "p-auditzap-io",
+ "url": "https://auditzap.io",
+ "measure_url": "",
+ "started": "2026-12-10T08:07:33.357Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://auditzap.io/",
+   "log": [
+    "goto 200 846ms",
+    "load: networkidle TIMEOUT after 30001ms",
+    "load: quiet TIMEOUT 1000ms (inflight 1)"
+   ],
+   "n": 889,
+   "roots": 1,
+   "inter": 103,
+   "ms": 338
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://auditzap.io/",
+   "log": [
+    "goto 200 716ms",
+    "load: networkidle TIMEOUT after 30003ms",
+    "load: quiet TIMEOUT 1000ms (inflight 1)",
+    "run3-forward: networkidle TIMEOUT after 30000ms",
+    "run3-forward: quiet TIMEOUT 1000ms (inflight 1)",
+    "run3-back: networkidle TIMEOUT after 30002ms",
+    "run3-back: quiet TIMEOUT 1000ms (inflight 1)"
+   ],
+   "n": 889,
+   "roots": 1,
+   "inter": 103,
+   "ms": 461
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://auditzap.io/tools",
+    "text": "Free tools"
+   },
+   "backMethod": "click-nav-link",
+   "endUrl": "https://auditzap.io/",
+   "startUrl": "https://auditzap.io/",
+   "cap": {
+    "n": 889,
+    "roots": 1,
+    "inter": 103,
+    "ms": 310
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:09:51.486Z",
+ "result": "ok"
+}

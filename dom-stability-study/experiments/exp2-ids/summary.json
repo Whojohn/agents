@@ -1,0 +1,1376 @@
+{
+ "react19-useid": {
+  "versions": {
+   "react": "19.3.1",
+   "react-dom": "19.3.1"
+  },
+  "distinctIds": 24,
+  "distinctRefs": 14,
+  "shapes": {
+   "_r_#_-tab-#": 6,
+   "_r_#_-panel-#": 6,
+   "_r_#_": 2,
+   "_r_#_-item-#": 6,
+   "_r_#_-#": 4
+  },
+  "idExamples": [
+   "_r_2_-tab-0",
+   "_r_2_-tab-1",
+   "_r_2_-tab-2",
+   "_r_2_-panel-0",
+   "_r_2_-panel-1",
+   "_r_2_-panel-2",
+   "_r_0_",
+   "_r_3_-item-0",
+   "_r_3_-item-1",
+   "_r_3_-item-2",
+   "_r_4_-item-0",
+   "_r_4_-item-1",
+   "_r_4_-item-2",
+   "_r_1_",
+   "_r_5_-0",
+   "_r_5_-1",
+   "_r_6_-0",
+   "_r_6_-1",
+   "_r_7_-tab-0",
+   "_r_7_-tab-1"
+  ],
+  "conditions": {
+   "reload (run1 vs run2), initial": {
+    "idPresent": 6,
+    "idChanged": 0,
+    "idrefPresent": 7,
+    "idrefChanged": 0,
+    "aligned": 22,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "reload (run1 vs run3), initial": {
+    "idPresent": 6,
+    "idChanged": 0,
+    "idrefPresent": 7,
+    "idrefChanged": 0,
+    "aligned": 22,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "insert extra component before, initial": {
+    "idPresent": 6,
+    "idChanged": 6,
+    "idrefPresent": 7,
+    "idrefChanged": 7,
+    "aligned": 22,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": [
+     "_r_2_-tab-0 → _r_3_-tab-0",
+     "_r_2_-tab-1 → _r_3_-tab-1",
+     "_r_2_-tab-2 → _r_3_-tab-2",
+     "_r_2_-panel-0 → _r_3_-panel-0"
+    ]
+   },
+   "dropdown open: reload (run1 vs run2)": {
+    "idPresent": 10,
+    "idChanged": 0,
+    "idrefPresent": 8,
+    "idrefChanged": 0,
+    "aligned": 26,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "dropdown: 1st open vs 2nd open (same page)": {
+    "idPresent": 10,
+    "idChanged": 3,
+    "idrefPresent": 8,
+    "idrefChanged": 0,
+    "aligned": 26,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": [
+     "_r_3_-item-0 → _r_4_-item-0",
+     "_r_3_-item-1 → _r_4_-item-1",
+     "_r_3_-item-2 → _r_4_-item-2"
+    ]
+   },
+   "dropdown open: insert extra vs run1": {
+    "idPresent": 10,
+    "idChanged": 10,
+    "idrefPresent": 8,
+    "idrefChanged": 8,
+    "aligned": 26,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": [
+     "_r_2_-tab-0 → _r_3_-tab-0",
+     "_r_2_-tab-1 → _r_3_-tab-1",
+     "_r_2_-tab-2 → _r_3_-tab-2",
+     "_r_2_-panel-0 → _r_3_-panel-0"
+    ]
+   },
+   "submenu: 1st open vs 2nd open (same page)": {
+    "idPresent": 9,
+    "idChanged": 2,
+    "idrefPresent": 7,
+    "idrefChanged": 0,
+    "aligned": 27,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": [
+     "_r_5_-0 → _r_6_-0",
+     "_r_5_-1 → _r_6_-1"
+    ]
+   },
+   "submenu open: reload (run1 vs run2)": {
+    "idPresent": 9,
+    "idChanged": 0,
+    "idrefPresent": 7,
+    "idrefChanged": 0,
+    "aligned": 27,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "after tab switch: reload (run1 vs run2)": {
+    "idPresent": 6,
+    "idChanged": 0,
+    "idrefPresent": 7,
+    "idrefChanged": 0,
+    "aligned": 22,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "closed → after open/close cycles (initial vs subClosed)": {
+    "idPresent": 6,
+    "idChanged": 0,
+    "idrefPresent": 7,
+    "idrefChanged": 0,
+    "aligned": 22,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "Tabs unmounted+remounted in same page (initial vs tabsRemounted)": {
+    "idPresent": 6,
+    "idChanged": 6,
+    "idrefPresent": 7,
+    "idrefChanged": 6,
+    "aligned": 22,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": [
+     "_r_2_-tab-0 → _r_7_-tab-0",
+     "_r_2_-tab-1 → _r_7_-tab-1",
+     "_r_2_-tab-2 → _r_7_-tab-2",
+     "_r_2_-panel-0 → _r_7_-panel-0"
+    ]
+   }
+  }
+ },
+ "react18-useid": {
+  "versions": {
+   "react": "18.3.1",
+   "react-dom": "18.3.1"
+  },
+  "distinctIds": 24,
+  "distinctRefs": 14,
+  "shapes": {
+   ":r#:-tab-#": 6,
+   ":r#:-panel-#": 6,
+   ":r#:": 2,
+   ":r#:-item-#": 6,
+   ":r#:-#": 4
+  },
+  "idExamples": [
+   ":r2:-tab-0",
+   ":r2:-tab-1",
+   ":r2:-tab-2",
+   ":r2:-panel-0",
+   ":r2:-panel-1",
+   ":r2:-panel-2",
+   ":r0:",
+   ":r3:-item-0",
+   ":r3:-item-1",
+   ":r3:-item-2",
+   ":r4:-item-0",
+   ":r4:-item-1",
+   ":r4:-item-2",
+   ":r1:",
+   ":r5:-0",
+   ":r5:-1",
+   ":r6:-0",
+   ":r6:-1",
+   ":r7:-tab-0",
+   ":r7:-tab-1"
+  ],
+  "conditions": {
+   "reload (run1 vs run2), initial": {
+    "idPresent": 6,
+    "idChanged": 0,
+    "idrefPresent": 7,
+    "idrefChanged": 0,
+    "aligned": 22,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "reload (run1 vs run3), initial": {
+    "idPresent": 6,
+    "idChanged": 0,
+    "idrefPresent": 7,
+    "idrefChanged": 0,
+    "aligned": 22,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "insert extra component before, initial": {
+    "idPresent": 6,
+    "idChanged": 6,
+    "idrefPresent": 7,
+    "idrefChanged": 7,
+    "aligned": 22,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": [
+     ":r2:-tab-0 → :r3:-tab-0",
+     ":r2:-tab-1 → :r3:-tab-1",
+     ":r2:-tab-2 → :r3:-tab-2",
+     ":r2:-panel-0 → :r3:-panel-0"
+    ]
+   },
+   "dropdown open: reload (run1 vs run2)": {
+    "idPresent": 10,
+    "idChanged": 0,
+    "idrefPresent": 8,
+    "idrefChanged": 0,
+    "aligned": 26,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "dropdown: 1st open vs 2nd open (same page)": {
+    "idPresent": 10,
+    "idChanged": 3,
+    "idrefPresent": 8,
+    "idrefChanged": 0,
+    "aligned": 26,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": [
+     ":r3:-item-0 → :r4:-item-0",
+     ":r3:-item-1 → :r4:-item-1",
+     ":r3:-item-2 → :r4:-item-2"
+    ]
+   },
+   "dropdown open: insert extra vs run1": {
+    "idPresent": 10,
+    "idChanged": 10,
+    "idrefPresent": 8,
+    "idrefChanged": 8,
+    "aligned": 26,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": [
+     ":r2:-tab-0 → :r3:-tab-0",
+     ":r2:-tab-1 → :r3:-tab-1",
+     ":r2:-tab-2 → :r3:-tab-2",
+     ":r2:-panel-0 → :r3:-panel-0"
+    ]
+   },
+   "submenu: 1st open vs 2nd open (same page)": {
+    "idPresent": 9,
+    "idChanged": 2,
+    "idrefPresent": 7,
+    "idrefChanged": 0,
+    "aligned": 27,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": [
+     ":r5:-0 → :r6:-0",
+     ":r5:-1 → :r6:-1"
+    ]
+   },
+   "submenu open: reload (run1 vs run2)": {
+    "idPresent": 9,
+    "idChanged": 0,
+    "idrefPresent": 7,
+    "idrefChanged": 0,
+    "aligned": 27,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "after tab switch: reload (run1 vs run2)": {
+    "idPresent": 6,
+    "idChanged": 0,
+    "idrefPresent": 7,
+    "idrefChanged": 0,
+    "aligned": 22,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "closed → after open/close cycles (initial vs subClosed)": {
+    "idPresent": 6,
+    "idChanged": 0,
+    "idrefPresent": 7,
+    "idrefChanged": 0,
+    "aligned": 22,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "Tabs unmounted+remounted in same page (initial vs tabsRemounted)": {
+    "idPresent": 6,
+    "idChanged": 6,
+    "idrefPresent": 7,
+    "idrefChanged": 6,
+    "aligned": 22,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": [
+     ":r2:-tab-0 → :r7:-tab-0",
+     ":r2:-tab-1 → :r7:-tab-1",
+     ":r2:-tab-2 → :r7:-tab-2",
+     ":r2:-panel-0 → :r7:-panel-0"
+    ]
+   }
+  }
+ },
+ "mui": {
+  "versions": {
+   "react": "19.3.1",
+   "react-dom": "19.3.1",
+   "@mui/material": "9.6.0",
+   "@emotion/react": "11.14.0",
+   "@emotion/styled": "11.14.1"
+  },
+  "distinctIds": 0,
+  "distinctRefs": 0,
+  "shapes": {},
+  "idExamples": [],
+  "conditions": {
+   "reload (run1 vs run2), initial": {
+    "idPresent": 0,
+    "idChanged": 0,
+    "idrefPresent": 0,
+    "idrefChanged": 0,
+    "aligned": 27,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "reload (run1 vs run3), initial": {
+    "idPresent": 0,
+    "idChanged": 0,
+    "idrefPresent": 0,
+    "idrefChanged": 0,
+    "aligned": 27,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "insert extra component before, initial": {
+    "idPresent": 0,
+    "idChanged": 0,
+    "idrefPresent": 0,
+    "idrefChanged": 0,
+    "aligned": 27,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "dropdown open: reload (run1 vs run2)": {
+    "idPresent": 0,
+    "idChanged": 0,
+    "idrefPresent": 0,
+    "idrefChanged": 0,
+    "aligned": 37,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "dropdown: 1st open vs 2nd open (same page)": {
+    "idPresent": 0,
+    "idChanged": 0,
+    "idrefPresent": 0,
+    "idrefChanged": 0,
+    "aligned": 37,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "dropdown open: insert extra vs run1": {
+    "idPresent": 0,
+    "idChanged": 0,
+    "idrefPresent": 0,
+    "idrefChanged": 0,
+    "aligned": 37,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "submenu: 1st open vs 2nd open (same page)": {
+    "idPresent": 0,
+    "idChanged": 0,
+    "idrefPresent": 0,
+    "idrefChanged": 0,
+    "aligned": 39,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "submenu open: reload (run1 vs run2)": {
+    "idPresent": 0,
+    "idChanged": 0,
+    "idrefPresent": 0,
+    "idrefChanged": 0,
+    "aligned": 39,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "after tab switch: reload (run1 vs run2)": {
+    "idPresent": 0,
+    "idChanged": 0,
+    "idrefPresent": 0,
+    "idrefChanged": 0,
+    "aligned": 30,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "closed → after open/close cycles (initial vs subClosed)": {
+    "idPresent": 0,
+    "idChanged": 0,
+    "idrefPresent": 0,
+    "idrefChanged": 0,
+    "aligned": 27,
+    "unalignedA": 0,
+    "unalignedB": 2,
+    "examples": []
+   },
+   "Tabs unmounted+remounted in same page (initial vs tabsRemounted)": {
+    "idPresent": 0,
+    "idChanged": 0,
+    "idrefPresent": 0,
+    "idrefChanged": 0,
+    "aligned": 27,
+    "unalignedA": 0,
+    "unalignedB": 2,
+    "examples": []
+   }
+  }
+ },
+ "radix": {
+  "versions": {
+   "react": "19.3.1",
+   "react-dom": "19.3.1",
+   "@radix-ui/react-dropdown-menu": "2.2.4",
+   "@radix-ui/react-tabs": "1.2.4",
+   "@radix-ui/react-navigation-menu": "1.4.4"
+  },
+  "distinctIds": 22,
+  "distinctRefs": 21,
+  "shapes": {
+   "radix-_r_#_-trigger-radix-_r_#_": 1,
+   "radix-_r_#_": 2,
+   "radix-_r_#_-trigger-Overview": 2,
+   "radix-_r_#_-trigger-Details": 2,
+   "radix-_r_#_-trigger-History": 2,
+   "radix-_r_#_-content-Overview": 2,
+   "radix-_r_#_-content-Details": 2,
+   "radix-_r_#_-content-History": 2,
+   "radix-_r_d_": 1,
+   "radix-_r_i_": 1,
+   "radix-_r_n_": 1,
+   "radix-_r_m_": 1,
+   "radix-_r_u_": 1,
+   "radix-_r_t_": 1,
+   "radix-_r_#_-content-radix-_r_#_": 1
+  },
+  "idExamples": [
+   "radix-_r_0_-trigger-radix-_r_1_",
+   "radix-_r_4_",
+   "radix-_r_6_-trigger-Overview",
+   "radix-_r_6_-trigger-Details",
+   "radix-_r_6_-trigger-History",
+   "radix-_r_6_-content-Overview",
+   "radix-_r_6_-content-Details",
+   "radix-_r_6_-content-History",
+   "radix-_r_5_",
+   "radix-_r_d_",
+   "radix-_r_i_",
+   "radix-_r_n_",
+   "radix-_r_m_",
+   "radix-_r_u_",
+   "radix-_r_t_",
+   "radix-_r_0_-content-radix-_r_1_",
+   "radix-_r_12_-trigger-Overview",
+   "radix-_r_12_-trigger-Details",
+   "radix-_r_12_-trigger-History",
+   "radix-_r_12_-content-Overview"
+  ],
+  "conditions": {
+   "reload (run1 vs run2), initial": {
+    "idPresent": 8,
+    "idChanged": 0,
+    "idrefPresent": 6,
+    "idrefChanged": 0,
+    "aligned": 18,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "reload (run1 vs run3), initial": {
+    "idPresent": 8,
+    "idChanged": 0,
+    "idrefPresent": 6,
+    "idrefChanged": 0,
+    "aligned": 18,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "insert extra component before, initial": {
+    "idPresent": 8,
+    "idChanged": 8,
+    "idrefPresent": 6,
+    "idrefChanged": 6,
+    "aligned": 18,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": [
+     "radix-_r_0_-trigger-radix-_r_1_ → radix-_r_3_-trigger-radix-_r_4_",
+     "radix-_r_4_ → radix-_r_7_",
+     "radix-_r_6_-trigger-Overview → radix-_r_9_-trigger-Overview",
+     "radix-_r_6_-trigger-Details → radix-_r_9_-trigger-Details"
+    ]
+   },
+   "dropdown open: reload (run1 vs run2)": {
+    "idPresent": 10,
+    "idChanged": 0,
+    "idrefPresent": 8,
+    "idrefChanged": 0,
+    "aligned": 25,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "dropdown: 1st open vs 2nd open (same page)": {
+    "idPresent": 10,
+    "idChanged": 1,
+    "idrefPresent": 8,
+    "idrefChanged": 0,
+    "aligned": 25,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": [
+     "radix-_r_d_ → radix-_r_i_"
+    ]
+   },
+   "dropdown open: insert extra vs run1": {
+    "idPresent": 10,
+    "idChanged": 10,
+    "idrefPresent": 8,
+    "idrefChanged": 8,
+    "aligned": 25,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": [
+     "radix-_r_0_-trigger-radix-_r_1_ → radix-_r_3_-trigger-radix-_r_4_",
+     "radix-_r_4_ → radix-_r_7_",
+     "radix-_r_6_-trigger-Overview → radix-_r_9_-trigger-Overview",
+     "radix-_r_6_-trigger-Details → radix-_r_9_-trigger-Details"
+    ]
+   },
+   "submenu: 1st open vs 2nd open (same page)": {
+    "idPresent": 11,
+    "idChanged": 2,
+    "idrefPresent": 10,
+    "idrefChanged": 2,
+    "aligned": 29,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": [
+     "radix-_r_n_ → radix-_r_u_",
+     "radix-_r_m_ → radix-_r_t_",
+     "aria-controls=radix-_r_m_ → aria-controls=radix-_r_t_",
+     "aria-labelledby=radix-_r_n_ → aria-labelledby=radix-_r_u_"
+    ]
+   },
+   "submenu open: reload (run1 vs run2)": {
+    "idPresent": 11,
+    "idChanged": 0,
+    "idrefPresent": 10,
+    "idrefChanged": 0,
+    "aligned": 29,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "NavigationMenu: 1st vs 2nd open (Radix only)": {
+    "idPresent": 9,
+    "idChanged": 0,
+    "idrefPresent": 9,
+    "idrefChanged": 0,
+    "aligned": 27,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "after tab switch: reload (run1 vs run2)": {
+    "idPresent": 8,
+    "idChanged": 0,
+    "idrefPresent": 6,
+    "idrefChanged": 0,
+    "aligned": 18,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "closed → after open/close cycles (initial vs subClosed)": {
+    "idPresent": 8,
+    "idChanged": 0,
+    "idrefPresent": 6,
+    "idrefChanged": 0,
+    "aligned": 18,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "Tabs unmounted+remounted in same page (initial vs tabsRemounted)": {
+    "idPresent": 8,
+    "idChanged": 6,
+    "idrefPresent": 6,
+    "idrefChanged": 6,
+    "aligned": 18,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": [
+     "radix-_r_6_-trigger-Overview → radix-_r_12_-trigger-Overview",
+     "radix-_r_6_-trigger-Details → radix-_r_12_-trigger-Details",
+     "radix-_r_6_-trigger-History → radix-_r_12_-trigger-History",
+     "radix-_r_6_-content-Overview → radix-_r_12_-content-Overview"
+    ]
+   }
+  }
+ },
+ "radix-react18": {
+  "versions": {
+   "react": "18.3.1",
+   "react-dom": "18.3.1",
+   "@radix-ui/react-dropdown-menu": "2.2.4",
+   "@radix-ui/react-tabs": "1.2.4",
+   "@radix-ui/react-navigation-menu": "1.4.4"
+  },
+  "distinctIds": 22,
+  "distinctRefs": 21,
+  "shapes": {
+   "radix-:r#:-trigger-radix-:r#:": 1,
+   "radix-:r#:": 2,
+   "radix-:r#:-trigger-Overview": 2,
+   "radix-:r#:-trigger-Details": 2,
+   "radix-:r#:-trigger-History": 2,
+   "radix-:r#:-content-Overview": 2,
+   "radix-:r#:-content-Details": 2,
+   "radix-:r#:-content-History": 2,
+   "radix-:rd:": 1,
+   "radix-:ri:": 1,
+   "radix-:rn:": 1,
+   "radix-:rm:": 1,
+   "radix-:ru:": 1,
+   "radix-:rt:": 1,
+   "radix-:r#:-content-radix-:r#:": 1
+  },
+  "idExamples": [
+   "radix-:r0:-trigger-radix-:r1:",
+   "radix-:r4:",
+   "radix-:r6:-trigger-Overview",
+   "radix-:r6:-trigger-Details",
+   "radix-:r6:-trigger-History",
+   "radix-:r6:-content-Overview",
+   "radix-:r6:-content-Details",
+   "radix-:r6:-content-History",
+   "radix-:r5:",
+   "radix-:rd:",
+   "radix-:ri:",
+   "radix-:rn:",
+   "radix-:rm:",
+   "radix-:ru:",
+   "radix-:rt:",
+   "radix-:r0:-content-radix-:r1:",
+   "radix-:r12:-trigger-Overview",
+   "radix-:r12:-trigger-Details",
+   "radix-:r12:-trigger-History",
+   "radix-:r12:-content-Overview"
+  ],
+  "conditions": {
+   "reload (run1 vs run2), initial": {
+    "idPresent": 8,
+    "idChanged": 0,
+    "idrefPresent": 6,
+    "idrefChanged": 0,
+    "aligned": 18,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "reload (run1 vs run3), initial": {
+    "idPresent": 8,
+    "idChanged": 0,
+    "idrefPresent": 6,
+    "idrefChanged": 0,
+    "aligned": 18,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "insert extra component before, initial": {
+    "idPresent": 8,
+    "idChanged": 8,
+    "idrefPresent": 6,
+    "idrefChanged": 6,
+    "aligned": 18,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": [
+     "radix-:r0:-trigger-radix-:r1: → radix-:r3:-trigger-radix-:r4:",
+     "radix-:r4: → radix-:r7:",
+     "radix-:r6:-trigger-Overview → radix-:r9:-trigger-Overview",
+     "radix-:r6:-trigger-Details → radix-:r9:-trigger-Details"
+    ]
+   },
+   "dropdown open: reload (run1 vs run2)": {
+    "idPresent": 10,
+    "idChanged": 0,
+    "idrefPresent": 8,
+    "idrefChanged": 0,
+    "aligned": 25,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "dropdown: 1st open vs 2nd open (same page)": {
+    "idPresent": 10,
+    "idChanged": 1,
+    "idrefPresent": 8,
+    "idrefChanged": 0,
+    "aligned": 25,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": [
+     "radix-:rd: → radix-:ri:"
+    ]
+   },
+   "dropdown open: insert extra vs run1": {
+    "idPresent": 10,
+    "idChanged": 10,
+    "idrefPresent": 8,
+    "idrefChanged": 8,
+    "aligned": 25,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": [
+     "radix-:r0:-trigger-radix-:r1: → radix-:r3:-trigger-radix-:r4:",
+     "radix-:r4: → radix-:r7:",
+     "radix-:r6:-trigger-Overview → radix-:r9:-trigger-Overview",
+     "radix-:r6:-trigger-Details → radix-:r9:-trigger-Details"
+    ]
+   },
+   "submenu: 1st open vs 2nd open (same page)": {
+    "idPresent": 11,
+    "idChanged": 2,
+    "idrefPresent": 10,
+    "idrefChanged": 2,
+    "aligned": 29,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": [
+     "radix-:rn: → radix-:ru:",
+     "radix-:rm: → radix-:rt:",
+     "aria-controls=radix-:rm: → aria-controls=radix-:rt:",
+     "aria-labelledby=radix-:rn: → aria-labelledby=radix-:ru:"
+    ]
+   },
+   "submenu open: reload (run1 vs run2)": {
+    "idPresent": 11,
+    "idChanged": 0,
+    "idrefPresent": 10,
+    "idrefChanged": 0,
+    "aligned": 29,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "NavigationMenu: 1st vs 2nd open (Radix only)": {
+    "idPresent": 9,
+    "idChanged": 0,
+    "idrefPresent": 9,
+    "idrefChanged": 0,
+    "aligned": 27,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "after tab switch: reload (run1 vs run2)": {
+    "idPresent": 8,
+    "idChanged": 0,
+    "idrefPresent": 6,
+    "idrefChanged": 0,
+    "aligned": 18,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "closed → after open/close cycles (initial vs subClosed)": {
+    "idPresent": 8,
+    "idChanged": 0,
+    "idrefPresent": 6,
+    "idrefChanged": 0,
+    "aligned": 18,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "Tabs unmounted+remounted in same page (initial vs tabsRemounted)": {
+    "idPresent": 8,
+    "idChanged": 6,
+    "idrefPresent": 6,
+    "idrefChanged": 6,
+    "aligned": 18,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": [
+     "radix-:r6:-trigger-Overview → radix-:r12:-trigger-Overview",
+     "radix-:r6:-trigger-Details → radix-:r12:-trigger-Details",
+     "radix-:r6:-trigger-History → radix-:r12:-trigger-History",
+     "radix-:r6:-content-Overview → radix-:r12:-content-Overview"
+    ]
+   }
+  }
+ },
+ "element-plus": {
+  "versions": {
+   "vue": "3.5.47",
+   "element-plus": "2.14.9"
+  },
+  "distinctIds": 9,
+  "distinctRefs": 8,
+  "shapes": {
+   "el-id-#-#": 2,
+   "tab-overview": 1,
+   "tab-details": 1,
+   "tab-history": 1,
+   "pane-overview": 1,
+   "pane-details": 1,
+   "pane-history": 1,
+   "el-popper-container-#": 1
+  },
+  "idExamples": [
+   "el-id-9584-0",
+   "tab-overview",
+   "tab-details",
+   "tab-history",
+   "pane-overview",
+   "pane-details",
+   "pane-history",
+   "el-popper-container-9584",
+   "el-id-9584-1"
+  ],
+  "conditions": {
+   "reload (run1 vs run2), initial": {
+    "idPresent": 9,
+    "idChanged": 3,
+    "idrefPresent": 8,
+    "idrefChanged": 2,
+    "aligned": 43,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": [
+     "el-id-9584-0 → el-id-227-0",
+     "aria-controls=el-id-9584-1 → aria-controls=el-id-227-1",
+     "el-popper-container-9584 → el-popper-container-227",
+     "el-id-9584-1 → el-id-227-1"
+    ]
+   },
+   "reload (run1 vs run2), initial [random prefix masked]": {
+    "idPresent": 9,
+    "idChanged": 0,
+    "idrefPresent": 8,
+    "idrefChanged": 0,
+    "aligned": 43,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "reload (run1 vs run3), initial": {
+    "idPresent": 9,
+    "idChanged": 3,
+    "idrefPresent": 8,
+    "idrefChanged": 2,
+    "aligned": 43,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": [
+     "el-id-9584-0 → el-id-447-0",
+     "aria-controls=el-id-9584-1 → aria-controls=el-id-447-1",
+     "el-popper-container-9584 → el-popper-container-447",
+     "el-id-9584-1 → el-id-447-1"
+    ]
+   },
+   "reload (run1 vs run3), initial [random prefix masked]": {
+    "idPresent": 9,
+    "idChanged": 0,
+    "idrefPresent": 8,
+    "idrefChanged": 0,
+    "aligned": 43,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "insert extra component before, initial": {
+    "idPresent": 9,
+    "idChanged": 3,
+    "idrefPresent": 8,
+    "idrefChanged": 2,
+    "aligned": 43,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": [
+     "el-id-9584-0 → el-id-9003-0",
+     "aria-controls=el-id-9584-1 → aria-controls=el-id-9003-1",
+     "el-popper-container-9584 → el-popper-container-9003",
+     "el-id-9584-1 → el-id-9003-1"
+    ]
+   },
+   "insert extra component before, initial [random prefix masked]": {
+    "idPresent": 9,
+    "idChanged": 0,
+    "idrefPresent": 8,
+    "idrefChanged": 0,
+    "aligned": 43,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "dropdown open: reload (run1 vs run2)": {
+    "idPresent": 9,
+    "idChanged": 3,
+    "idrefPresent": 8,
+    "idrefChanged": 2,
+    "aligned": 43,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": [
+     "el-id-9584-0 → el-id-227-0",
+     "aria-controls=el-id-9584-1 → aria-controls=el-id-227-1",
+     "el-popper-container-9584 → el-popper-container-227",
+     "el-id-9584-1 → el-id-227-1"
+    ]
+   },
+   "dropdown open: reload (run1 vs run2) [random prefix masked]": {
+    "idPresent": 9,
+    "idChanged": 0,
+    "idrefPresent": 8,
+    "idrefChanged": 0,
+    "aligned": 43,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "dropdown: 1st open vs 2nd open (same page)": {
+    "idPresent": 9,
+    "idChanged": 0,
+    "idrefPresent": 8,
+    "idrefChanged": 0,
+    "aligned": 43,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "dropdown open: insert extra vs run1": {
+    "idPresent": 9,
+    "idChanged": 3,
+    "idrefPresent": 8,
+    "idrefChanged": 2,
+    "aligned": 43,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": [
+     "el-id-9584-0 → el-id-9003-0",
+     "aria-controls=el-id-9584-1 → aria-controls=el-id-9003-1",
+     "el-popper-container-9584 → el-popper-container-9003",
+     "el-id-9584-1 → el-id-9003-1"
+    ]
+   },
+   "dropdown open: insert extra vs run1 [random prefix masked]": {
+    "idPresent": 9,
+    "idChanged": 0,
+    "idrefPresent": 8,
+    "idrefChanged": 0,
+    "aligned": 43,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "submenu: 1st open vs 2nd open (same page)": {
+    "idPresent": 9,
+    "idChanged": 0,
+    "idrefPresent": 8,
+    "idrefChanged": 0,
+    "aligned": 43,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "submenu open: reload (run1 vs run2)": {
+    "idPresent": 9,
+    "idChanged": 3,
+    "idrefPresent": 8,
+    "idrefChanged": 2,
+    "aligned": 43,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": [
+     "el-id-9584-0 → el-id-227-0",
+     "aria-controls=el-id-9584-1 → aria-controls=el-id-227-1",
+     "el-popper-container-9584 → el-popper-container-227",
+     "el-id-9584-1 → el-id-227-1"
+    ]
+   },
+   "submenu open: reload (run1 vs run2) [random prefix masked]": {
+    "idPresent": 9,
+    "idChanged": 0,
+    "idrefPresent": 8,
+    "idrefChanged": 0,
+    "aligned": 43,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "after tab switch: reload (run1 vs run2)": {
+    "idPresent": 9,
+    "idChanged": 3,
+    "idrefPresent": 8,
+    "idrefChanged": 2,
+    "aligned": 43,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": [
+     "el-id-9584-0 → el-id-227-0",
+     "aria-controls=el-id-9584-1 → aria-controls=el-id-227-1",
+     "el-popper-container-9584 → el-popper-container-227",
+     "el-id-9584-1 → el-id-227-1"
+    ]
+   },
+   "after tab switch: reload (run1 vs run2) [random prefix masked]": {
+    "idPresent": 9,
+    "idChanged": 0,
+    "idrefPresent": 8,
+    "idrefChanged": 0,
+    "aligned": 43,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "closed → after open/close cycles (initial vs subClosed)": {
+    "idPresent": 9,
+    "idChanged": 0,
+    "idrefPresent": 8,
+    "idrefChanged": 0,
+    "aligned": 43,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "Tabs unmounted+remounted in same page (initial vs tabsRemounted)": {
+    "idPresent": 9,
+    "idChanged": 0,
+    "idrefPresent": 8,
+    "idrefChanged": 0,
+    "aligned": 43,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   }
+  }
+ },
+ "antd": {
+  "versions": {
+   "react": "19.3.1",
+   "react-dom": "19.3.1",
+   "antd": "6.7.3"
+  },
+  "distinctIds": 12,
+  "distinctRefs": 12,
+  "shapes": {
+   "rc-tabs-#-tab-overview": 2,
+   "rc-tabs-#-tab-details": 2,
+   "rc-tabs-#-tab-history": 2,
+   "rc-tabs-#-more": 2,
+   "rc-tabs-#-panel-overview": 2,
+   "rc-menu-uuid-_r_#_-customers-popup": 1,
+   "rc-tabs-#-panel-details": 1
+  },
+  "idExamples": [
+   "rc-tabs-0-tab-overview",
+   "rc-tabs-0-tab-details",
+   "rc-tabs-0-tab-history",
+   "rc-tabs-0-more",
+   "rc-tabs-0-panel-overview",
+   "rc-menu-uuid-_r_1_-customers-popup",
+   "rc-tabs-0-panel-details",
+   "rc-tabs-1-tab-overview",
+   "rc-tabs-1-tab-details",
+   "rc-tabs-1-tab-history",
+   "rc-tabs-1-more",
+   "rc-tabs-1-panel-overview"
+  ],
+  "conditions": {
+   "reload (run1 vs run2), initial": {
+    "idPresent": 5,
+    "idChanged": 0,
+    "idrefPresent": 6,
+    "idrefChanged": 0,
+    "aligned": 35,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "reload (run1 vs run3), initial": {
+    "idPresent": 5,
+    "idChanged": 0,
+    "idrefPresent": 6,
+    "idrefChanged": 0,
+    "aligned": 35,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "insert extra component before, initial": {
+    "idPresent": 5,
+    "idChanged": 5,
+    "idrefPresent": 6,
+    "idrefChanged": 6,
+    "aligned": 35,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": [
+     "rc-tabs-0-tab-overview → rc-tabs-1-tab-overview",
+     "rc-tabs-0-tab-details → rc-tabs-1-tab-details",
+     "rc-tabs-0-tab-history → rc-tabs-1-tab-history",
+     "rc-tabs-0-more → rc-tabs-1-more"
+    ]
+   },
+   "dropdown open: reload (run1 vs run2)": {
+    "idPresent": 5,
+    "idChanged": 0,
+    "idrefPresent": 6,
+    "idrefChanged": 0,
+    "aligned": 47,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "dropdown: 1st open vs 2nd open (same page)": {
+    "idPresent": 5,
+    "idChanged": 0,
+    "idrefPresent": 6,
+    "idrefChanged": 0,
+    "aligned": 47,
+    "unalignedA": 0,
+    "unalignedB": 2,
+    "examples": []
+   },
+   "dropdown open: insert extra vs run1": {
+    "idPresent": 5,
+    "idChanged": 5,
+    "idrefPresent": 6,
+    "idrefChanged": 6,
+    "aligned": 45,
+    "unalignedA": 2,
+    "unalignedB": 0,
+    "examples": [
+     "rc-tabs-0-tab-overview → rc-tabs-1-tab-overview",
+     "rc-tabs-0-tab-details → rc-tabs-1-tab-details",
+     "rc-tabs-0-tab-history → rc-tabs-1-tab-history",
+     "rc-tabs-0-more → rc-tabs-1-more"
+    ]
+   },
+   "submenu: 1st open vs 2nd open (same page)": {
+    "idPresent": 6,
+    "idChanged": 0,
+    "idrefPresent": 6,
+    "idrefChanged": 0,
+    "aligned": 50,
+    "unalignedA": 2,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "submenu open: reload (run1 vs run2)": {
+    "idPresent": 6,
+    "idChanged": 0,
+    "idrefPresent": 6,
+    "idrefChanged": 0,
+    "aligned": 52,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "after tab switch: reload (run1 vs run2)": {
+    "idPresent": 7,
+    "idChanged": 0,
+    "idrefPresent": 7,
+    "idrefChanged": 0,
+    "aligned": 51,
+    "unalignedA": 0,
+    "unalignedB": 0,
+    "examples": []
+   },
+   "closed → after open/close cycles (initial vs subClosed)": {
+    "idPresent": 5,
+    "idChanged": 0,
+    "idrefPresent": 6,
+    "idrefChanged": 0,
+    "aligned": 35,
+    "unalignedA": 0,
+    "unalignedB": 15,
+    "examples": []
+   },
+   "Tabs unmounted+remounted in same page (initial vs tabsRemounted)": {
+    "idPresent": 5,
+    "idChanged": 5,
+    "idrefPresent": 6,
+    "idrefChanged": 5,
+    "aligned": 35,
+    "unalignedA": 0,
+    "unalignedB": 15,
+    "examples": [
+     "rc-tabs-0-tab-overview → rc-tabs-1-tab-overview",
+     "rc-tabs-0-tab-details → rc-tabs-1-tab-details",
+     "rc-tabs-0-tab-history → rc-tabs-1-tab-history",
+     "rc-tabs-0-more → rc-tabs-1-more"
+    ]
+   }
+  }
+ },
+ "react190-useid": {
+  "versions": {
+   "react": "19.0.9",
+   "react-dom": "19.0.9"
+  },
+  "distinctIds": 24,
+  "distinctRefs": 14,
+  "shapes": {
+   ":r#:-tab-#": 6,
+   ":r#:-panel-#": 6,
+   ":r#:": 2,
+   ":r#:-item-#": 6,
+   ":r#:-#": 4
+  },
+  "idExamples": [
+   ":r2:-tab-0",
+   ":r2:-tab-1",
+   ":r2:-tab-2",
+   ":r2:-panel-0",
+   ":r2:-panel-1",
+   ":r2:-panel-2",
+   ":r0:",
+   ":r3:-item-0",
+   ":r3:-item-1",
+   ":r3:-item-2",
+   ":r4:-item-0",
+   ":r4:-item-1",
+   ":r4:-item-2",
+   ":r1:",
+   ":r5:-0",
+   ":r5:-1",
+   ":r6:-0",
+   ":r6:-1",
+   ":r7:-tab-0",
+   ":r7:-tab-1"
+  ],
+  "conditions": {}
+ },
+ "react191-useid": {
+  "versions": {
+   "react": "19.1.10",
+   "react-dom": "19.1.10"
+  },
+  "distinctIds": 24,
+  "distinctRefs": 14,
+  "shapes": {
+   "«r#»-tab-#": 6,
+   "«r#»-panel-#": 6,
+   "«r#»": 2,
+   "«r#»-item-#": 6,
+   "«r#»-#": 4
+  },
+  "idExamples": [
+   "«r2»-tab-0",
+   "«r2»-tab-1",
+   "«r2»-tab-2",
+   "«r2»-panel-0",
+   "«r2»-panel-1",
+   "«r2»-panel-2",
+   "«r0»",
+   "«r3»-item-0",
+   "«r3»-item-1",
+   "«r3»-item-2",
+   "«r4»-item-0",
+   "«r4»-item-1",
+   "«r4»-item-2",
+   "«r1»",
+   "«r5»-0",
+   "«r5»-1",
+   "«r6»-0",
+   "«r6»-1",
+   "«r7»-tab-0",
+   "«r7»-tab-1"
+  ],
+  "conditions": {}
+ },
+ "react192-useid": {
+  "versions": {
+   "react": "19.2.9",
+   "react-dom": "19.2.9"
+  },
+  "distinctIds": 24,
+  "distinctRefs": 14,
+  "shapes": {
+   "_r_#_-tab-#": 6,
+   "_r_#_-panel-#": 6,
+   "_r_#_": 2,
+   "_r_#_-item-#": 6,
+   "_r_#_-#": 4
+  },
+  "idExamples": [
+   "_r_2_-tab-0",
+   "_r_2_-tab-1",
+   "_r_2_-tab-2",
+   "_r_2_-panel-0",
+   "_r_2_-panel-1",
+   "_r_2_-panel-2",
+   "_r_0_",
+   "_r_3_-item-0",
+   "_r_3_-item-1",
+   "_r_3_-item-2",
+   "_r_4_-item-0",
+   "_r_4_-item-1",
+   "_r_4_-item-2",
+   "_r_1_",
+   "_r_5_-0",
+   "_r_5_-1",
+   "_r_6_-0",
+   "_r_6_-1",
+   "_r_7_-tab-0",
+   "_r_7_-tab-1"
+  ],
+  "conditions": {}
+ }
+}

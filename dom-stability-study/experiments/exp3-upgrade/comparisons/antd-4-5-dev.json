@@ -1,0 +1,751 @@
+{
+ "a": {
+  "file": "/home/user/agents/dom-stability-study/experiments/exp3-upgrade/captures/antd4-dev.json",
+  "snapshot": "settled",
+  "variant": "antd4-dev"
+ },
+ "b": {
+  "file": "/home/user/agents/dom-stability-study/experiments/exp3-upgrade/captures/antd5-dev.json",
+  "snapshot": "settled",
+  "variant": "antd5-dev"
+ },
+ "regions": {
+  "topnav": {
+   "countA": 16,
+   "countB": 16,
+   "aligned": 16,
+   "alignedBy": {
+    "path": 16,
+    "tagText": 0,
+    "pathTag": 0
+   },
+   "unalignedA": 0,
+   "unalignedB": 0,
+   "unalignedExamplesA": [],
+   "unalignedExamplesB": [],
+   "elementsWithAnyAttrChange": 6,
+   "kinds": {
+    "classTokens": {
+     "changed": 1,
+     "presentA": 13,
+     "presentB": 13,
+     "examples": [
+      {
+       "path": "ul:1",
+       "tag": "ul",
+       "text": "Home Products Pricing About",
+       "before": "ant-menu ant-menu-dark ant-menu-horizontal ant-menu-overflow ant-menu-root",
+       "after": "ant-menu ant-menu-dark ant-menu-horizontal ant-menu-overflow ant-menu-root css-dev-only-do-not-override-mncuj7"
+      }
+     ]
+    },
+    "id": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "dataV": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "dataOther": {
+     "changed": 5,
+     "presentA": 7,
+     "presentB": 7,
+     "examples": [
+      {
+       "path": "ul:1>li:1",
+       "tag": "li",
+       "text": "Home",
+       "before": "data-menu-id=rc-menu-uuid-75712-1-home",
+       "after": "data-menu-id=rc-menu-uuid-84077-1-home"
+      },
+      {
+       "path": "ul:1>li:2",
+       "tag": "li",
+       "text": "Products",
+       "before": "data-menu-id=rc-menu-uuid-75712-1-products",
+       "after": "data-menu-id=rc-menu-uuid-84077-1-products"
+      },
+      {
+       "path": "ul:1>li:3",
+       "tag": "li",
+       "text": "Pricing",
+       "before": "data-menu-id=rc-menu-uuid-75712-1-pricing",
+       "after": "data-menu-id=rc-menu-uuid-84077-1-pricing"
+      },
+      {
+       "path": "ul:1>li:4",
+       "tag": "li",
+       "text": "About",
+       "before": "data-menu-id=rc-menu-uuid-75712-1-about",
+       "after": "data-menu-id=rc-menu-uuid-84077-1-about"
+      },
+      {
+       "path": "ul:1>li:5>div:1",
+       "tag": "div",
+       "text": "",
+       "before": "data-menu-id=rc-menu-uuid-75712-1-rc-menu-more",
+       "after": "data-menu-id=rc-menu-uuid-84077-1-rc-menu-more"
+      }
+     ]
+    },
+    "aria": {
+     "changed": 5,
+     "presentA": 5,
+     "presentB": 9,
+     "examples": [
+      {
+       "path": "ul:1>li:1",
+       "tag": "li",
+       "text": "Home",
+       "before": "",
+       "after": "aria-describedby=:r0:"
+      },
+      {
+       "path": "ul:1>li:2",
+       "tag": "li",
+       "text": "Products",
+       "before": "",
+       "after": "aria-describedby=:r2:"
+      },
+      {
+       "path": "ul:1>li:3",
+       "tag": "li",
+       "text": "Pricing",
+       "before": "",
+       "after": "aria-describedby=:r4:"
+      },
+      {
+       "path": "ul:1>li:4",
+       "tag": "li",
+       "text": "About",
+       "before": "",
+       "after": "aria-describedby=:r6:"
+      },
+      {
+       "path": "ul:1>li:5>div:1",
+       "tag": "div",
+       "text": "",
+       "before": "aria-controls=rc-menu-uuid-75712-1-rc-menu-more-popup | aria-disabled=true | aria-expanded=false | aria-haspopup=true",
+       "after": "aria-controls=rc-menu-uuid-84077-1-rc-menu-more-popup | aria-disabled=true | aria-expanded=false | aria-haspopup=true"
+      }
+     ]
+    },
+    "idref": {
+     "changed": 5,
+     "presentA": 1,
+     "presentB": 5,
+     "examples": [
+      {
+       "path": "ul:1>li:1",
+       "tag": "li",
+       "text": "Home",
+       "before": "",
+       "after": "aria-describedby=:r0:"
+      },
+      {
+       "path": "ul:1>li:2",
+       "tag": "li",
+       "text": "Products",
+       "before": "",
+       "after": "aria-describedby=:r2:"
+      },
+      {
+       "path": "ul:1>li:3",
+       "tag": "li",
+       "text": "Pricing",
+       "before": "",
+       "after": "aria-describedby=:r4:"
+      },
+      {
+       "path": "ul:1>li:4",
+       "tag": "li",
+       "text": "About",
+       "before": "",
+       "after": "aria-describedby=:r6:"
+      },
+      {
+       "path": "ul:1>li:5>div:1",
+       "tag": "div",
+       "text": "",
+       "before": "aria-controls=rc-menu-uuid-75712-1-rc-menu-more-popup",
+       "after": "aria-controls=rc-menu-uuid-84077-1-rc-menu-more-popup"
+      }
+     ]
+    },
+    "role": {
+     "changed": 0,
+     "presentA": 8,
+     "presentB": 8,
+     "examples": []
+    },
+    "text": {
+     "changed": 0,
+     "presentA": 9,
+     "presentB": 9,
+     "examples": []
+    },
+    "otherAttrs": {
+     "changed": 0,
+     "presentA": 7,
+     "presentB": 7,
+     "examples": []
+    },
+    "styleLen": {
+     "changed": 0,
+     "presentA": 6,
+     "presentB": 6,
+     "examples": []
+    }
+   },
+   "tokenStats": {
+    "tokensA": 31,
+    "tokensB": 32,
+    "removed": 0,
+    "added": 1,
+    "kept": 31,
+    "reassigned": 0,
+    "distinctA": 18,
+    "distinctB": 19,
+    "distinctCommon": 18,
+    "onlyA": [],
+    "onlyB": [
+     "css-dev-only-do-not-override-mncuj7"
+    ]
+   },
+   "structure": {
+    "lenA": 16,
+    "lenB": 16,
+    "lcs": 16,
+    "lcsRatio": 1,
+    "identical": true,
+    "maxDepthA": 5,
+    "maxDepthB": 5,
+    "tagsA": {
+     "ul": 1,
+     "li": 5,
+     "span": 5,
+     "div": 2,
+     "svg": 1,
+     "path": 1,
+     "i": 1
+    },
+    "tagsB": {
+     "ul": 1,
+     "li": 5,
+     "span": 5,
+     "div": 2,
+     "svg": 1,
+     "path": 1,
+     "i": 1
+    },
+    "rolesA": {
+     "menu": 1,
+     "menuitem": 5,
+     "none": 1,
+     "img": 1
+    },
+    "rolesB": {
+     "menu": 1,
+     "menuitem": 5,
+     "none": 1,
+     "img": 1
+    },
+    "idsA": 0,
+    "idsB": 0
+   }
+  },
+  "sidemenu": {
+   "countA": 19,
+   "countB": 19,
+   "aligned": 19,
+   "alignedBy": {
+    "path": 19,
+    "tagText": 0,
+    "pathTag": 0
+   },
+   "unalignedA": 0,
+   "unalignedB": 0,
+   "unalignedExamplesA": [],
+   "unalignedExamplesB": [],
+   "elementsWithAnyAttrChange": 9,
+   "kinds": {
+    "classTokens": {
+     "changed": 1,
+     "presentA": 18,
+     "presentB": 18,
+     "examples": [
+      {
+       "path": "ul:1",
+       "tag": "ul",
+       "text": "Dashboard Orders Customers Act",
+       "before": "ant-menu ant-menu-inline ant-menu-light ant-menu-root",
+       "after": "ant-menu ant-menu-inline ant-menu-light ant-menu-root css-dev-only-do-not-override-mncuj7"
+      }
+     ]
+    },
+    "id": {
+     "changed": 1,
+     "presentA": 1,
+     "presentB": 1,
+     "examples": [
+      {
+       "path": "ul:1>li:3>ul:1",
+       "tag": "ul",
+       "text": "Active Archived",
+       "before": "rc-menu-uuid-75712-2-customers-popup",
+       "after": "rc-menu-uuid-84077-2-customers-popup"
+      }
+     ]
+    },
+    "dataV": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "dataOther": {
+     "changed": 7,
+     "presentA": 9,
+     "presentB": 9,
+     "examples": [
+      {
+       "path": "ul:1>li:1",
+       "tag": "li",
+       "text": "Dashboard",
+       "before": "data-menu-id=rc-menu-uuid-75712-2-dashboard",
+       "after": "data-menu-id=rc-menu-uuid-84077-2-dashboard"
+      },
+      {
+       "path": "ul:1>li:2",
+       "tag": "li",
+       "text": "Orders",
+       "before": "data-menu-id=rc-menu-uuid-75712-2-orders",
+       "after": "data-menu-id=rc-menu-uuid-84077-2-orders"
+      },
+      {
+       "path": "ul:1>li:3>div:1",
+       "tag": "div",
+       "text": "Customers",
+       "before": "data-menu-id=rc-menu-uuid-75712-2-customers",
+       "after": "data-menu-id=rc-menu-uuid-84077-2-customers"
+      },
+      {
+       "path": "ul:1>li:3>ul:1>li:1",
+       "tag": "li",
+       "text": "Active",
+       "before": "data-menu-id=rc-menu-uuid-75712-2-active",
+       "after": "data-menu-id=rc-menu-uuid-84077-2-active"
+      },
+      {
+       "path": "ul:1>li:3>ul:1>li:2",
+       "tag": "li",
+       "text": "Archived",
+       "before": "data-menu-id=rc-menu-uuid-75712-2-archived",
+       "after": "data-menu-id=rc-menu-uuid-84077-2-archived"
+      },
+      {
+       "path": "ul:1>li:4",
+       "tag": "li",
+       "text": "Reports",
+       "before": "data-menu-id=rc-menu-uuid-75712-2-reports",
+       "after": "data-menu-id=rc-menu-uuid-84077-2-reports"
+      },
+      {
+       "path": "ul:1>li:5",
+       "tag": "li",
+       "text": "Settings",
+       "before": "data-menu-id=rc-menu-uuid-75712-2-settings",
+       "after": "data-menu-id=rc-menu-uuid-84077-2-settings"
+      }
+     ]
+    },
+    "aria": {
+     "changed": 7,
+     "presentA": 2,
+     "presentB": 8,
+     "examples": [
+      {
+       "path": "ul:1>li:1",
+       "tag": "li",
+       "text": "Dashboard",
+       "before": "",
+       "after": "aria-describedby=:r9:"
+      },
+      {
+       "path": "ul:1>li:2",
+       "tag": "li",
+       "text": "Orders",
+       "before": "",
+       "after": "aria-describedby=:rb:"
+      },
+      {
+       "path": "ul:1>li:3>div:1",
+       "tag": "div",
+       "text": "Customers",
+       "before": "aria-controls=rc-menu-uuid-75712-2-customers-popup | aria-expanded=true | aria-haspopup=true",
+       "after": "aria-controls=rc-menu-uuid-84077-2-customers-popup | aria-expanded=true | aria-haspopup=true"
+      },
+      {
+       "path": "ul:1>li:3>ul:1>li:1",
+       "tag": "li",
+       "text": "Active",
+       "before": "",
+       "after": "aria-describedby=:re:"
+      },
+      {
+       "path": "ul:1>li:3>ul:1>li:2",
+       "tag": "li",
+       "text": "Archived",
+       "before": "",
+       "after": "aria-describedby=:rg:"
+      },
+      {
+       "path": "ul:1>li:4",
+       "tag": "li",
+       "text": "Reports",
+       "before": "",
+       "after": "aria-describedby=:ri:"
+      },
+      {
+       "path": "ul:1>li:5",
+       "tag": "li",
+       "text": "Settings",
+       "before": "",
+       "after": "aria-describedby=:rk:"
+      }
+     ]
+    },
+    "idref": {
+     "changed": 7,
+     "presentA": 1,
+     "presentB": 7,
+     "examples": [
+      {
+       "path": "ul:1>li:1",
+       "tag": "li",
+       "text": "Dashboard",
+       "before": "",
+       "after": "aria-describedby=:r9:"
+      },
+      {
+       "path": "ul:1>li:2",
+       "tag": "li",
+       "text": "Orders",
+       "before": "",
+       "after": "aria-describedby=:rb:"
+      },
+      {
+       "path": "ul:1>li:3>div:1",
+       "tag": "div",
+       "text": "Customers",
+       "before": "aria-controls=rc-menu-uuid-75712-2-customers-popup",
+       "after": "aria-controls=rc-menu-uuid-84077-2-customers-popup"
+      },
+      {
+       "path": "ul:1>li:3>ul:1>li:1",
+       "tag": "li",
+       "text": "Active",
+       "before": "",
+       "after": "aria-describedby=:re:"
+      },
+      {
+       "path": "ul:1>li:3>ul:1>li:2",
+       "tag": "li",
+       "text": "Archived",
+       "before": "",
+       "after": "aria-describedby=:rg:"
+      },
+      {
+       "path": "ul:1>li:4",
+       "tag": "li",
+       "text": "Reports",
+       "before": "",
+       "after": "aria-describedby=:ri:"
+      },
+      {
+       "path": "ul:1>li:5",
+       "tag": "li",
+       "text": "Settings",
+       "before": "",
+       "after": "aria-describedby=:rk:"
+      }
+     ]
+    },
+    "role": {
+     "changed": 0,
+     "presentA": 10,
+     "presentB": 10,
+     "examples": []
+    },
+    "text": {
+     "changed": 0,
+     "presentA": 17,
+     "presentB": 17,
+     "examples": []
+    },
+    "otherAttrs": {
+     "changed": 0,
+     "presentA": 8,
+     "presentB": 8,
+     "examples": []
+    },
+    "styleLen": {
+     "changed": 0,
+     "presentA": 8,
+     "presentB": 8,
+     "examples": []
+    }
+   },
+   "tokenStats": {
+    "tokensA": 32,
+    "tokensB": 33,
+    "removed": 0,
+    "added": 1,
+    "kept": 32,
+    "reassigned": 0,
+    "distinctA": 14,
+    "distinctB": 15,
+    "distinctCommon": 14,
+    "onlyA": [],
+    "onlyB": [
+     "css-dev-only-do-not-override-mncuj7"
+    ]
+   },
+   "structure": {
+    "lenA": 19,
+    "lenB": 19,
+    "lcs": 19,
+    "lcsRatio": 1,
+    "identical": true,
+    "maxDepthA": 4,
+    "maxDepthB": 4,
+    "tagsA": {
+     "ul": 2,
+     "li": 7,
+     "span": 7,
+     "div": 2,
+     "i": 1
+    },
+    "tagsB": {
+     "ul": 2,
+     "li": 7,
+     "span": 7,
+     "div": 2,
+     "i": 1
+    },
+    "rolesA": {
+     "menu": 2,
+     "menuitem": 7,
+     "none": 1
+    },
+    "rolesB": {
+     "menu": 2,
+     "menuitem": 7,
+     "none": 1
+    },
+    "idsA": 1,
+    "idsB": 1
+   }
+  },
+  "content": {
+   "countA": 6,
+   "countB": 6,
+   "aligned": 6,
+   "alignedBy": {
+    "path": 6,
+    "tagText": 0,
+    "pathTag": 0
+   },
+   "unalignedA": 0,
+   "unalignedB": 0,
+   "unalignedExamplesA": [],
+   "unalignedExamplesB": [],
+   "elementsWithAnyAttrChange": 3,
+   "kinds": {
+    "classTokens": {
+     "changed": 3,
+     "presentA": 3,
+     "presentB": 3,
+     "examples": [
+      {
+       "path": "button:1",
+       "tag": "button",
+       "text": "Save",
+       "before": "ant-btn ant-btn-primary",
+       "after": "ant-btn ant-btn-color-primary ant-btn-primary ant-btn-variant-solid css-dev-only-do-not-override-mncuj7"
+      },
+      {
+       "path": "button:2",
+       "tag": "button",
+       "text": "Cancel",
+       "before": "ant-btn ant-btn-default",
+       "after": "ant-btn ant-btn-color-default ant-btn-default ant-btn-variant-outlined css-dev-only-do-not-override-mncuj7"
+      },
+      {
+       "path": "button:3",
+       "tag": "button",
+       "text": "Delete",
+       "before": "ant-btn ant-btn-dangerous ant-btn-default",
+       "after": "ant-btn ant-btn-color-dangerous ant-btn-dangerous ant-btn-default ant-btn-variant-outlined css-dev-only-do-not-override-mncuj7"
+      }
+     ]
+    },
+    "id": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "dataV": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "dataOther": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "aria": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "idref": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "role": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "text": {
+     "changed": 0,
+     "presentA": 6,
+     "presentB": 6,
+     "examples": []
+    },
+    "otherAttrs": {
+     "changed": 0,
+     "presentA": 3,
+     "presentB": 3,
+     "examples": []
+    },
+    "styleLen": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    }
+   },
+   "tokenStats": {
+    "tokensA": 7,
+    "tokensB": 16,
+    "removed": 0,
+    "added": 9,
+    "kept": 7,
+    "reassigned": 0,
+    "distinctA": 4,
+    "distinctB": 10,
+    "distinctCommon": 4,
+    "onlyA": [],
+    "onlyB": [
+     "css-dev-only-do-not-override-mncuj7",
+     "ant-btn-color-primary",
+     "ant-btn-variant-solid",
+     "ant-btn-color-default",
+     "ant-btn-variant-outlined",
+     "ant-btn-color-dangerous"
+    ]
+   },
+   "structure": {
+    "lenA": 6,
+    "lenB": 6,
+    "lcs": 6,
+    "lcsRatio": 1,
+    "identical": true,
+    "maxDepthA": 1,
+    "maxDepthB": 1,
+    "tagsA": {
+     "button": 3,
+     "span": 3
+    },
+    "tagsB": {
+     "button": 3,
+     "span": 3
+    },
+    "rolesA": {},
+    "rolesB": {},
+    "idsA": 0,
+    "idsB": 0
+   }
+  }
+ },
+ "total": {
+  "countA": 41,
+  "countB": 41,
+  "aligned": 41,
+  "elementsWithAnyAttrChange": 18,
+  "kinds": {
+   "classTokens": {
+    "changed": 5,
+    "presentA": 34
+   },
+   "id": {
+    "changed": 1,
+    "presentA": 1
+   },
+   "dataV": {
+    "changed": 0,
+    "presentA": 0
+   },
+   "dataOther": {
+    "changed": 12,
+    "presentA": 16
+   },
+   "aria": {
+    "changed": 12,
+    "presentA": 7
+   },
+   "idref": {
+    "changed": 12,
+    "presentA": 2
+   },
+   "role": {
+    "changed": 0,
+    "presentA": 18
+   },
+   "text": {
+    "changed": 0,
+    "presentA": 32
+   },
+   "otherAttrs": {
+    "changed": 0,
+    "presentA": 18
+   },
+   "styleLen": {
+    "changed": 0,
+    "presentA": 14
+   }
+  },
+  "tokenStats": {
+   "tokensA": 70,
+   "removed": 0,
+   "added": 11,
+   "kept": 70,
+   "reassigned": 0
+  }
+ }
+}

@@ -1,0 +1,83 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e5]:
+      - generic [ref=e7] [cursor=pointer]
+      - list [ref=e9]:
+        - listitem [ref=e10]:
+          - generic [ref=e11] [cursor=pointer]:
+            - generic [ref=e12]: Lunar Calendar 2026
+            - generic [aria-hidden] [ref=e13]: keyboard_arrow_down
+          - button [ref=e14] [cursor=pointer]
+          - list [ref=e17]:
+            - button "General lunar calendar" [ref=e18] [cursor=pointer]
+            - button "Couples lunar calendar" [ref=e19] [cursor=pointer]
+            - button "Beauty lunar calendar" [ref=e20] [cursor=pointer]
+            - button "Business lunar calendar" [ref=e21] [cursor=pointer]
+            - button "Fishing lunar calendar" [ref=e22] [cursor=pointer]
+            - button "Gardening lunar calendar" [ref=e23] [cursor=pointer]
+            - button "Health lunar calendar" [ref=e24] [cursor=pointer]
+            - button "Housekeeping lunar calendar" [ref=e25] [cursor=pointer]
+            - button "Lucky days lunar calendar" [ref=e26] [cursor=pointer]
+            - button "Shopping lunar calendar" [ref=e27] [cursor=pointer]
+        - listitem [ref=e28]:
+          - link "My biorhythms" [ref=e29] [cursor=pointer]:
+            - /url: "#/me/biorhythms"
+        - listitem [ref=e31]:
+          - link [ref=e32] [cursor=pointer]:
+            - /url: "#/me/todo-list"
+            - generic [ref=e33]:
+              - text: My To-Do List
+              - generic [aria-hidden] [ref=e34]: 
+        - listitem [ref=e35]:
+          - link [ref=e36] [cursor=pointer]:
+            - /url: "#/me/calc"
+            - generic [ref=e37]:
+              - text: Lunar days calculator
+              - generic [aria-hidden] [ref=e38]: 
+    - generic [ref=e39]:
+      - button "Today" [ref=e41] [cursor=pointer]
+      - generic [aria-hidden] [ref=e44] [cursor=pointer]: help
+      - link [ref=e45] [cursor=pointer]:
+        - /url: https://moonorganizer.com/en/contacts/
+        - generic [aria-hidden] [ref=e46]: mail
+      - generic [ref=e47]:
+        - button "ru" [ref=e48] [cursor=pointer]
+        - button "en" [ref=e49] [cursor=pointer]
+      - generic [ref=e50] [cursor=pointer]
+    - generic [ref=e52]:
+      - heading "Registration" [level=1] [ref=e53]
+      - generic [ref=e54]:
+        - generic [ref=e55]:
+          - generic [ref=e56]:
+            - heading "Name" [level=3] [ref=e57]
+            - textbox [ref=e60]
+          - generic [ref=e61]:
+            - heading "Surname" [level=3] [ref=e62]
+            - textbox [ref=e65]
+        - generic [ref=e66]:
+          - generic [ref=e67]:
+            - heading "Date and time of birth" [level=3] [ref=e68]
+            - generic [ref=e70]:
+              - generic [ref=e71]:
+                - generic [ref=e73]:
+                  - generic [ref=e74] [cursor=pointer]: 
+                  - textbox "Year" [ref=e75] [cursor=pointer]: "2026"
+                - generic [ref=e77]:
+                  - generic [ref=e78] [cursor=pointer]: 
+                  - textbox "Month" [ref=e79] [cursor=pointer]: "12"
+                - generic [ref=e81]:
+                  - generic [ref=e82] [cursor=pointer]: 
+                  - textbox "Day" [ref=e83] [cursor=pointer]: "10"
+              - generic [ref=e85]:
+                - generic [ref=e86]: 
+                - textbox "Time" [ref=e87]: 08:18
+          - generic [ref=e90]:
+            - heading "Interesting categories:" [level=3] [ref=e91]
+            - generic [ref=e93]:
+              - generic [ref=e94] [cursor=pointer]: 
+              - textbox [ref=e95] [cursor=pointer]
+        - generic [ref=e96]:
+          - heading "Email" [level=3] [ref=e97]
+          - textbox [ref=e99]
+        - button "Checkout" [ref=e101] [cursor=pointer]
+  - generic [ref=e102]: Loading ...

@@ -1,0 +1,723 @@
+{
+ "meta": {
+  "exp": "exp1-build",
+  "variant": "styled-components-prod-B3b",
+  "url": "http://127.0.0.1:5101/",
+  "finalUrl": "http://127.0.0.1:5101/",
+  "title": "exp1 styled-components",
+  "capturedAt": "2026-12-10T07:39:18.176Z",
+  "playwright": "1.63.0",
+  "browser": "chromium 158.0.8127.88",
+  "scheme": "styled-components",
+  "mode": "prod",
+  "state": "B3b",
+  "buildMs": 248,
+  "assets": [
+   "index-PWIgEwfN.js"
+  ],
+  "steps": [],
+  "consoleMessages": [],
+  "durationMs": 1575
+ },
+ "head": {
+  "styleCount": 1,
+  "styleInHead": 1,
+  "dataStyled": 1,
+  "dataEmotion": [],
+  "dataViteDevId": 0,
+  "dataCssHash": 0,
+  "dataTokenHash": 0,
+  "styleAttrNames": {
+   "data-styled": 1,
+   "data-styled-version": 1
+  },
+  "linkStylesheets": [],
+  "styles": [
+   {
+    "inHead": true,
+    "attrs": {
+     "data-styled": "active",
+     "data-styled-version": "6.7.0"
+    },
+    "textLen": 0,
+    "sheetRules": 23
+   }
+  ]
+ },
+ "snapshots": {
+  "initial": {
+   "regions": {
+    "topnav": {
+     "selector": "[data-exp-region=\"topnav\"]",
+     "exclude": null,
+     "elementCount": 7,
+     "elements": [
+      {
+       "path": "header:1",
+       "depth": 0,
+       "tag": "header",
+       "text": "Acme Home Products Pricing About",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "sc-bdnzsD",
+        "fqQkNb"
+       ],
+       "attrs": {
+        "class": "sc-bdnzsD fqQkNb"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "header:1>span:1",
+       "depth": 1,
+       "tag": "span",
+       "text": "Acme",
+       "ownText": "Acme",
+       "id": null,
+       "classList": [
+        "sc-gtstiM",
+        "ljRkhv"
+       ],
+       "attrs": {
+        "class": "sc-gtstiM ljRkhv"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "header:1>nav:1",
+       "depth": 1,
+       "tag": "nav",
+       "text": "Home Products Pricing About",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "sc-dlnkXd",
+        "jwlHNW"
+       ],
+       "attrs": {
+        "class": "sc-dlnkXd jwlHNW"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "header:1>nav:1>a:1",
+       "depth": 2,
+       "tag": "a",
+       "text": "Home",
+       "ownText": "Home",
+       "id": null,
+       "classList": [
+        "sc-hKFvXS",
+        "kupAmi"
+       ],
+       "attrs": {
+        "href": "#home",
+        "class": "sc-hKFvXS kupAmi"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "header:1>nav:1>a:2",
+       "depth": 2,
+       "tag": "a",
+       "text": "Products",
+       "ownText": "Products",
+       "id": null,
+       "classList": [
+        "sc-hKFvXS",
+        "imuCEh"
+       ],
+       "attrs": {
+        "href": "#products",
+        "class": "sc-hKFvXS imuCEh"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "header:1>nav:1>a:3",
+       "depth": 2,
+       "tag": "a",
+       "text": "Pricing",
+       "ownText": "Pricing",
+       "id": null,
+       "classList": [
+        "sc-hKFvXS",
+        "imuCEh"
+       ],
+       "attrs": {
+        "href": "#pricing",
+        "class": "sc-hKFvXS imuCEh"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "header:1>nav:1>a:4",
+       "depth": 2,
+       "tag": "a",
+       "text": "About",
+       "ownText": "About",
+       "id": null,
+       "classList": [
+        "sc-hKFvXS",
+        "imuCEh"
+       ],
+       "attrs": {
+        "href": "#about",
+        "class": "sc-hKFvXS imuCEh"
+       },
+       "styleLen": 0,
+       "visible": true
+      }
+     ],
+     "outerHTML": "<div data-exp-region=\"topnav\"><header class=\"sc-bdnzsD fqQkNb\"><span class=\"sc-gtstiM ljRkhv\">Acme</span><nav class=\"sc-dlnkXd jwlHNW\"><a href=\"#home\" class=\"sc-hKFvXS kupAmi\">Home</a><a href=\"#products\" class=\"sc-hKFvXS imuCEh\">Products</a><a href=\"#pricing\" class=\"sc-hKFvXS imuCEh\">Pricing</a><a href=\"#about\" class=\"sc-hKFvXS imuCEh\">About</a></nav></header></div>",
+     "ariaSnapshot": "- banner:\n  - text: Acme\n  - navigation:\n    - link \"Home\":\n      - /url: \"#home\"\n    - link \"Products\":\n      - /url: \"#products\"\n    - link \"Pricing\":\n      - /url: \"#pricing\"\n    - link \"About\":\n      - /url: \"#about\""
+    },
+    "sidemenu": {
+     "selector": "[data-exp-region=\"sidemenu\"]",
+     "exclude": null,
+     "elementCount": 17,
+     "elements": [
+      {
+       "path": "nav:1",
+       "depth": 0,
+       "tag": "nav",
+       "text": "Dashboard Orders Customers Active Archived Reports Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "sc-eCAnMj",
+        "dEhSOQ"
+       ],
+       "attrs": {
+        "aria-label": "Side menu",
+        "class": "sc-eCAnMj dEhSOQ"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1",
+       "depth": 1,
+       "tag": "ul",
+       "text": "Dashboard Orders Customers Active Archived Reports Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "sc-jSFhCs",
+        "lfPlxM"
+       ],
+       "attrs": {
+        "class": "sc-jSFhCs lfPlxM"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:1",
+       "depth": 2,
+       "tag": "li",
+       "text": "Dashboard",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "sc-gKzZqJ",
+        "iTKNBs"
+       ],
+       "attrs": {
+        "class": "sc-gKzZqJ iTKNBs"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:1>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Dashboard",
+       "ownText": "Dashboard",
+       "id": null,
+       "classList": [
+        "sc-iCoImS",
+        "dJEoDQ"
+       ],
+       "attrs": {
+        "href": "#dashboard",
+        "class": "sc-iCoImS dJEoDQ"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:2",
+       "depth": 2,
+       "tag": "li",
+       "text": "Orders",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "sc-gKzZqJ",
+        "iTKNBs"
+       ],
+       "attrs": {
+        "class": "sc-gKzZqJ iTKNBs"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:2>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Orders",
+       "ownText": "Orders",
+       "id": null,
+       "classList": [
+        "sc-iCoImS",
+        "iaimAN"
+       ],
+       "attrs": {
+        "href": "#orders",
+        "class": "sc-iCoImS iaimAN"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3",
+       "depth": 2,
+       "tag": "li",
+       "text": "Customers Active Archived",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "sc-gKzZqJ",
+        "iTKNBs"
+       ],
+       "attrs": {
+        "class": "sc-gKzZqJ iTKNBs"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3>span:1",
+       "depth": 3,
+       "tag": "span",
+       "text": "Customers",
+       "ownText": "Customers",
+       "id": null,
+       "classList": [
+        "sc-iCoImS",
+        "iaimAN"
+       ],
+       "attrs": {
+        "class": "sc-iCoImS iaimAN"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3>ul:1",
+       "depth": 3,
+       "tag": "ul",
+       "text": "Active Archived",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "sc-fujAbj",
+        "bRVKAe"
+       ],
+       "attrs": {
+        "class": "sc-fujAbj bRVKAe"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3>ul:1>li:1",
+       "depth": 4,
+       "tag": "li",
+       "text": "Active",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "sc-pNXED",
+        "cORtRn"
+       ],
+       "attrs": {
+        "class": "sc-pNXED cORtRn"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3>ul:1>li:1>a:1",
+       "depth": 5,
+       "tag": "a",
+       "text": "Active",
+       "ownText": "Active",
+       "id": null,
+       "classList": [
+        "sc-iCoImS",
+        "iaimAN"
+       ],
+       "attrs": {
+        "href": "#active",
+        "class": "sc-iCoImS iaimAN"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3>ul:1>li:2",
+       "depth": 4,
+       "tag": "li",
+       "text": "Archived",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "sc-pNXED",
+        "cORtRn"
+       ],
+       "attrs": {
+        "class": "sc-pNXED cORtRn"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3>ul:1>li:2>a:1",
+       "depth": 5,
+       "tag": "a",
+       "text": "Archived",
+       "ownText": "Archived",
+       "id": null,
+       "classList": [
+        "sc-iCoImS",
+        "iaimAN"
+       ],
+       "attrs": {
+        "href": "#archived",
+        "class": "sc-iCoImS iaimAN"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:4",
+       "depth": 2,
+       "tag": "li",
+       "text": "Reports",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "sc-gKzZqJ",
+        "iTKNBs"
+       ],
+       "attrs": {
+        "class": "sc-gKzZqJ iTKNBs"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:4>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Reports",
+       "ownText": "Reports",
+       "id": null,
+       "classList": [
+        "sc-iCoImS",
+        "iaimAN"
+       ],
+       "attrs": {
+        "href": "#reports",
+        "class": "sc-iCoImS iaimAN"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:5",
+       "depth": 2,
+       "tag": "li",
+       "text": "Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "sc-gKzZqJ",
+        "iTKNBs"
+       ],
+       "attrs": {
+        "class": "sc-gKzZqJ iTKNBs"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:5>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Settings",
+       "ownText": "Settings",
+       "id": null,
+       "classList": [
+        "sc-iCoImS",
+        "iaimAN"
+       ],
+       "attrs": {
+        "href": "#settings",
+        "class": "sc-iCoImS iaimAN"
+       },
+       "styleLen": 0,
+       "visible": true
+      }
+     ],
+     "outerHTML": "<div data-exp-region=\"sidemenu\"><nav aria-label=\"Side menu\" class=\"sc-eCAnMj dEhSOQ\"><ul class=\"sc-jSFhCs lfPlxM\"><li class=\"sc-gKzZqJ iTKNBs\"><a href=\"#dashboard\" class=\"sc-iCoImS dJEoDQ\">Dashboard</a></li><li class=\"sc-gKzZqJ iTKNBs\"><a href=\"#orders\" class=\"sc-iCoImS iaimAN\">Orders</a></li><li class=\"sc-gKzZqJ iTKNBs\"><span class=\"sc-iCoImS iaimAN\">Customers</span><ul class=\"sc-fujAbj bRVKAe\"><li class=\"sc-pNXED cORtRn\"><a href=\"#active\" class=\"sc-iCoImS iaimAN\">Active</a></li><li class=\"sc-pNXED cORtRn\"><a href=\"#archived\" class=\"sc-iCoImS iaimAN\">Archived</a></li></ul></li><li class=\"sc-gKzZqJ iTKNBs\"><a href=\"#reports\" class=\"sc-iCoImS iaimAN\">Reports</a></li><li class=\"sc-gKzZqJ iTKNBs\"><a href=\"#settings\" class=\"sc-iCoImS iaimAN\">Settings</a></li></ul></nav></div>",
+     "ariaSnapshot": "- navigation \"Side menu\":\n  - list:\n    - listitem:\n      - link \"Dashboard\":\n        - /url: \"#dashboard\"\n    - listitem:\n      - link \"Orders\":\n        - /url: \"#orders\"\n    - listitem:\n      - text: Customers\n      - list:\n        - listitem:\n          - link \"Active\":\n            - /url: \"#active\"\n        - listitem:\n          - link \"Archived\":\n            - /url: \"#archived\"\n    - listitem:\n      - link \"Reports\":\n        - /url: \"#reports\"\n    - listitem:\n      - link \"Settings\":\n        - /url: \"#settings\""
+    },
+    "content": {
+     "selector": "[data-exp-region=\"content\"]",
+     "exclude": null,
+     "elementCount": 6,
+     "elements": [
+      {
+       "path": "section:1",
+       "depth": 0,
+       "tag": "section",
+       "text": "Dashboard Save Cancel Delete",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "sc-jrsLxi",
+        "kodSnD"
+       ],
+       "attrs": {
+        "class": "sc-jrsLxi kodSnD"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "section:1>h1:1",
+       "depth": 1,
+       "tag": "h1",
+       "text": "Dashboard",
+       "ownText": "Dashboard",
+       "id": null,
+       "classList": [
+        "sc-kEqZsV",
+        "dHgdTz"
+       ],
+       "attrs": {
+        "class": "sc-kEqZsV dHgdTz"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "section:1>div:1",
+       "depth": 1,
+       "tag": "div",
+       "text": "Save Cancel Delete",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "sc-iqA-dME",
+        "dYjyZE"
+       ],
+       "attrs": {
+        "class": "sc-iqA-dME dYjyZE"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "section:1>div:1>button:1",
+       "depth": 2,
+       "tag": "button",
+       "text": "Save",
+       "ownText": "Save",
+       "id": null,
+       "classList": [
+        "sc-crzmZL",
+        "cJvCfH"
+       ],
+       "attrs": {
+        "type": "button",
+        "class": "sc-crzmZL cJvCfH"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "section:1>div:1>button:2",
+       "depth": 2,
+       "tag": "button",
+       "text": "Cancel",
+       "ownText": "Cancel",
+       "id": null,
+       "classList": [
+        "sc-crzmZL",
+        "cEwVc"
+       ],
+       "attrs": {
+        "type": "button",
+        "class": "sc-crzmZL cEwVc"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "section:1>div:1>button:3",
+       "depth": 2,
+       "tag": "button",
+       "text": "Delete",
+       "ownText": "Delete",
+       "id": null,
+       "classList": [
+        "sc-crzmZL",
+        "fQAmZP"
+       ],
+       "attrs": {
+        "type": "button",
+        "class": "sc-crzmZL fQAmZP"
+       },
+       "styleLen": 0,
+       "visible": true
+      }
+     ],
+     "outerHTML": "<div data-exp-region=\"content\"><section class=\"sc-jrsLxi kodSnD\"><h1 class=\"sc-kEqZsV dHgdTz\">Dashboard</h1><div class=\"sc-iqA-dME dYjyZE\"><button type=\"button\" class=\"sc-crzmZL cJvCfH\">Save</button><button type=\"button\" class=\"sc-crzmZL cEwVc\">Cancel</button><button type=\"button\" class=\"sc-crzmZL fQAmZP\">Delete</button></div></section></div>",
+     "ariaSnapshot": "- heading \"Dashboard\" [level=1]\n- button \"Save\"\n- button \"Cancel\"\n- button \"Delete\""
+    },
+    "footer": {
+     "selector": "[data-exp-region=\"footer\"]",
+     "exclude": null,
+     "elementCount": 5,
+     "elements": [
+      {
+       "path": "footer:1",
+       "depth": 0,
+       "tag": "footer",
+       "text": "Status All systems operational. © Acme Inc.",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "sc-dIrtu",
+        "hJhKVO"
+       ],
+       "attrs": {
+        "class": "sc-dIrtu hJhKVO"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "footer:1>div:1",
+       "depth": 1,
+       "tag": "div",
+       "text": "Status All systems operational.",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "sc-bqGFph",
+        "hETJtP"
+       ],
+       "attrs": {
+        "class": "sc-bqGFph hETJtP"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "footer:1>div:1>h3:1",
+       "depth": 2,
+       "tag": "h3",
+       "text": "Status",
+       "ownText": "Status",
+       "id": null,
+       "classList": [
+        "sc-kslthM",
+        "bPqccY"
+       ],
+       "attrs": {
+        "class": "sc-kslthM bPqccY"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "footer:1>div:1>p:1",
+       "depth": 2,
+       "tag": "p",
+       "text": "All systems operational.",
+       "ownText": "All systems operational.",
+       "id": null,
+       "classList": [
+        "sc-hBMWkf",
+        "gbVrih"
+       ],
+       "attrs": {
+        "class": "sc-hBMWkf gbVrih"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "footer:1>small:1",
+       "depth": 1,
+       "tag": "small",
+       "text": "© Acme Inc.",
+       "ownText": "© Acme Inc.",
+       "id": null,
+       "classList": [
+        "sc-fnWa-DO",
+        "OKBwe"
+       ],
+       "attrs": {
+        "class": "sc-fnWa-DO OKBwe"
+       },
+       "styleLen": 0,
+       "visible": true
+      }
+     ],
+     "outerHTML": "<div data-exp-region=\"footer\"><footer class=\"sc-dIrtu hJhKVO\"><div class=\"sc-bqGFph hETJtP\"><h3 class=\"sc-kslthM bPqccY\">Status</h3><p class=\"sc-hBMWkf gbVrih\">All systems operational.</p></div><small class=\"sc-fnWa-DO OKBwe\">© Acme Inc.</small></footer></div>",
+     "ariaSnapshot": "- contentinfo:\n  - heading \"Status\" [level=3]\n  - paragraph: All systems operational.\n  - text: © Acme Inc."
+    }
+   },
+   "head": {
+    "styleCount": 1,
+    "styleInHead": 1,
+    "dataStyled": 1,
+    "dataEmotion": [],
+    "dataViteDevId": 0,
+    "dataCssHash": 0,
+    "dataTokenHash": 0,
+    "styleAttrNames": {
+     "data-styled": 1,
+     "data-styled-version": 1
+    },
+    "linkStylesheets": [],
+    "styles": [
+     {
+      "inHead": true,
+      "attrs": {
+       "data-styled": "active",
+       "data-styled-version": "6.7.0"
+      },
+      "textLen": 0,
+      "sheetRules": 23
+     }
+    ]
+   }
+  }
+ }
+}

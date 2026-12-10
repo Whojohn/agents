@@ -1,0 +1,65 @@
+{
+ "slug": "off-preactjs-com--guide-v10-getting-started",
+ "url": "https://preactjs.com/guide/v10/getting-started",
+ "measure_url": "",
+ "started": "2026-12-10T07:59:50.932Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://preactjs.com/guide/v10/getting-started/",
+   "log": [
+    "goto 200 718ms",
+    "load: networkidle 810ms",
+    "load: quiet 0ms"
+   ],
+   "n": 758,
+   "roots": 3,
+   "inter": 106,
+   "ms": 246
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://preactjs.com/guide/v10/getting-started/",
+   "log": [
+    "goto 200 358ms",
+    "load: networkidle 537ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 0ms",
+    "run3-forward: quiet 1303ms",
+    "run3-back: networkidle 0ms",
+    "run3-back: quiet 0ms"
+   ],
+   "n": 758,
+   "roots": 3,
+   "inter": 106,
+   "ms": 230
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://preactjs.com/",
+    "text": "PREACT"
+   },
+   "backMethod": "history.back",
+   "endUrl": "https://preactjs.com/guide/v10/getting-started/",
+   "startUrl": "https://preactjs.com/guide/v10/getting-started/",
+   "cap": {
+    "n": 758,
+    "roots": 3,
+    "inter": 106,
+    "ms": 203
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:00:06.524Z",
+ "result": "ok"
+}

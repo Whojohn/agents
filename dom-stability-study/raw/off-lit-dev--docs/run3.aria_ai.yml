@@ -1,0 +1,436 @@
+- generic [active] [ref=f6e1]:
+  - generic [ref=f6e3]:
+    - heading "Cookies consent notice" [level=2] [ref=f6e4]
+    - generic [ref=f6e5]: Lit.dev uses cookies from Google to deliver and enhance the quality of its services and to analyze traffic.
+    - generic [ref=f6e6]:
+      - link "Learn more" [ref=f6e8] [cursor=pointer]:
+        - /url: https://policies.google.com/technologies/cookies
+      - button "Ok, got it" [ref=f6e11] [cursor=pointer]
+  - banner [ref=f6e13]:
+    - navigation [ref=f6e14]:
+      - link "Home" [ref=f6e15] [cursor=pointer]:
+        - /url: /
+        - img "Lit Home" [ref=f6e16]
+      - list [ref=f6e18]:
+        - listitem [ref=f6e19]:
+          - link "Documentation" [ref=f6e20] [cursor=pointer]:
+            - /url: /docs/
+          - combobox "Lit version selector" [ref=f6e22] [cursor=pointer]:
+            - option "v3" [selected]
+            - option "v2"
+            - option "v1"
+        - listitem [ref=f6e23]:
+          - link "Learn" [ref=f6e24] [cursor=pointer]:
+            - /url: /learn/
+        - listitem [ref=f6e25]:
+          - link "Playground" [ref=f6e26] [cursor=pointer]:
+            - /url: /playground/
+        - listitem [ref=f6e27]:
+          - link "Blog" [ref=f6e28] [cursor=pointer]:
+            - /url: /blog/
+        - listitem [ref=f6e29]:
+          - button "Site search" [ref=f6e31] [cursor=pointer]:
+            - generic [ref=f6e34]: Search
+        - listitem [ref=f6e35]:
+          - list [ref=f6e36]:
+            - listitem [ref=f6e37]:
+              - combobox "Theme selector" [ref=f6e40] [cursor=pointer]:
+                - generic:
+                  - generic "System"
+            - listitem [ref=f6e42]:
+              - link "GitHub" [ref=f6e43] [cursor=pointer]:
+                - /url: https://github.com/lit/lit/
+  - main [ref=f6e46]:
+    - navigation [ref=f6e48]:
+      - list [ref=f6e49]:
+        - listitem [ref=f6e50]:
+          - group [ref=f6e51]:
+            - generic "Introduction" [ref=f6e52] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f6e53]: ›
+              - text: Introduction
+            - list [ref=f6e54]:
+              - listitem [ref=f6e55]:
+                - link "What is Lit?" [ref=f6e56] [cursor=pointer]:
+                  - /url: /docs/
+              - listitem [ref=f6e57]:
+                - link "Getting Started" [ref=f6e58] [cursor=pointer]:
+                  - /url: /docs/getting-started/
+        - listitem [ref=f6e59]:
+          - group [ref=f6e60]:
+            - generic "Components" [ref=f6e61] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f6e62]: ›
+              - text: Components
+            - list [ref=f6e63]:
+              - listitem [ref=f6e64]:
+                - link "Overview" [ref=f6e65] [cursor=pointer]:
+                  - /url: /docs/components/overview/
+              - listitem [ref=f6e66]:
+                - link "Defining" [ref=f6e67] [cursor=pointer]:
+                  - /url: /docs/components/defining/
+              - listitem [ref=f6e68]:
+                - link "Rendering" [ref=f6e69] [cursor=pointer]:
+                  - /url: /docs/components/rendering/
+              - listitem [ref=f6e70]:
+                - link "Reactive properties" [ref=f6e71] [cursor=pointer]:
+                  - /url: /docs/components/properties/
+              - listitem [ref=f6e72]:
+                - link "Styles" [ref=f6e73] [cursor=pointer]:
+                  - /url: /docs/components/styles/
+              - listitem [ref=f6e74]:
+                - link "Lifecycle" [ref=f6e75] [cursor=pointer]:
+                  - /url: /docs/components/lifecycle/
+              - listitem [ref=f6e76]:
+                - link "Shadow DOM" [ref=f6e77] [cursor=pointer]:
+                  - /url: /docs/components/shadow-dom/
+              - listitem [ref=f6e78]:
+                - link "Events" [ref=f6e79] [cursor=pointer]:
+                  - /url: /docs/components/events/
+              - listitem [ref=f6e80]:
+                - link "Decorators" [ref=f6e81] [cursor=pointer]:
+                  - /url: /docs/components/decorators/
+        - listitem [ref=f6e82]:
+          - group [ref=f6e83]:
+            - generic "Templates" [ref=f6e84] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f6e85]: ›
+              - text: Templates
+            - list [ref=f6e86]:
+              - listitem [ref=f6e87]:
+                - link "Overview" [ref=f6e88] [cursor=pointer]:
+                  - /url: /docs/templates/overview/
+              - listitem [ref=f6e89]:
+                - link "Expressions" [ref=f6e90] [cursor=pointer]:
+                  - /url: /docs/templates/expressions/
+              - listitem [ref=f6e91]:
+                - link "Conditionals" [ref=f6e92] [cursor=pointer]:
+                  - /url: /docs/templates/conditionals/
+              - listitem [ref=f6e93]:
+                - link "Lists" [ref=f6e94] [cursor=pointer]:
+                  - /url: /docs/templates/lists/
+              - listitem [ref=f6e95]:
+                - link "Built-in directives" [ref=f6e96] [cursor=pointer]:
+                  - /url: /docs/templates/directives/
+              - listitem [ref=f6e97]:
+                - link "Custom directives" [ref=f6e98] [cursor=pointer]:
+                  - /url: /docs/templates/custom-directives/
+        - listitem [ref=f6e99]:
+          - group [ref=f6e100]:
+            - generic "Composition" [ref=f6e101] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f6e102]: ›
+              - text: Composition
+        - listitem [ref=f6e103]:
+          - group [ref=f6e104]:
+            - generic "Managing Data" [ref=f6e105] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f6e106]: ›
+              - text: Managing Data
+        - listitem [ref=f6e107]:
+          - group [ref=f6e108]:
+            - generic "Tools and workflows" [ref=f6e109] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f6e110]: ›
+              - text: Tools and workflows
+        - listitem [ref=f6e111]:
+          - group [ref=f6e112]:
+            - generic [ref=f6e113] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f6e114]: ›
+              - text: Server rendering
+              - img "labs" [ref=f6e115]
+        - listitem [ref=f6e116]:
+          - group [ref=f6e117]:
+            - generic "Frameworks" [ref=f6e118] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f6e119]: ›
+              - text: Frameworks
+        - listitem [ref=f6e120]:
+          - group [ref=f6e121]:
+            - generic "Localization" [ref=f6e122] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f6e123]: ›
+              - text: Localization
+        - listitem [ref=f6e124]:
+          - group [ref=f6e125]:
+            - generic "API" [ref=f6e126] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f6e127]: ›
+              - text: API
+        - listitem [ref=f6e128]:
+          - group [ref=f6e129]:
+            - generic "Releases" [ref=f6e130] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f6e131]: ›
+              - text: Releases
+        - listitem [ref=f6e132]:
+          - group [ref=f6e133]:
+            - generic "Related libraries" [ref=f6e134] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f6e135]: ›
+              - text: Related libraries
+        - listitem [ref=f6e136]:
+          - group [ref=f6e137]:
+            - generic "Resources" [ref=f6e138] [cursor=pointer]:
+              - generic [aria-hidden] [ref=f6e139]: ›
+              - text: Resources
+    - navigation [ref=f6e141]:
+      - heading [level=2] [ref=f6e142]:
+        - 'link "Contents: What is Lit?" [ref=f6e143] [cursor=pointer]':
+          - /url: "#content"
+      - list [ref=f6e146]:
+        - listitem [ref=f6e147]:
+          - link "What can I build with Lit?" [ref=f6e148] [cursor=pointer]:
+            - /url: "#what-can-i-build-with-lit"
+        - listitem [ref=f6e149]:
+          - link "What is it like to develop with Lit?" [ref=f6e150] [cursor=pointer]:
+            - /url: "#what-is-it-like-to-develop-with-lit"
+        - listitem [ref=f6e151]:
+          - link "Why should I choose Lit?" [ref=f6e152] [cursor=pointer]:
+            - /url: "#why-should-i-choose-lit"
+        - listitem [ref=f6e153]:
+          - link "Next steps" [ref=f6e154] [cursor=pointer]:
+            - /url: "#next-steps"
+    - article [ref=f6e156]:
+      - heading "What is Lit?" [level=1] [ref=f6e157]
+      - paragraph [ref=f6e158]
+      - paragraph [ref=f6e161]: Lit is a simple library for building fast, lightweight web components.
+      - paragraph [ref=f6e162]: At Lit's core is a boilerplate-killing component base class that provides reactive state, scoped styles, and a declarative template system that's tiny, fast and expressive.
+      - generic [ref=f6e163]:
+        - heading "What can I build with Lit?" [level=2] [ref=f6e164]
+        - link "Permalink to “What can I build with Lit?”" [ref=f6e165] [cursor=pointer]:
+          - /url: "#what-can-i-build-with-lit"
+          - text: "#"
+      - paragraph [ref=f6e167]: You can build just about any kind of web UI with Lit!
+      - paragraph [ref=f6e168]:
+        - text: The first thing to know about Lit is that
+        - strong [ref=f6e169]:
+          - text: every Lit component is a standard
+          - link "web component" [ref=f6e170] [cursor=pointer]:
+            - /url: https://developer.mozilla.org/en-US/docs/Web/Web_Components
+        - text: ". Web components have the superpower of interoperability: natively supported by browsers, web components can be used in any HTML environment, with any framework or none at all."
+      - paragraph [ref=f6e171]:
+        - text: This makes Lit an ideal choice for developing
+        - strong [ref=f6e172]: shareable components or design systems
+        - text: . Lit components can be used across multiple apps and sites, even if those apps and sites are built on a variety of front-end stacks. Site developers using Lit components don’t need to write or even see any Lit code; they can just use the components the same way they do built-in HTML elements.
+      - paragraph [ref=f6e173]:
+        - text: Lit is also perfect for
+        - strong [ref=f6e174]: progressively enhancing basic HTML sites
+        - text: . Browsers will recognize Lit components in your markup and initialize them automatically–whether your site is handcrafted, managed via a CMS, built with a server-side framework, or generated by a tool like Jekyll or eleventy.
+      - paragraph [ref=f6e175]:
+        - text: Of course, you can also build
+        - strong [ref=f6e176]: highly interactive, feature-rich apps
+        - text: out of Lit components, just as you would with a framework like React or Vue. Lit’s capabilities and developer experience are comparable to these popular alternatives, but Lit minimizes lock-in, maximizes flexibility and promotes maintainability by embracing the browser’s native component model.
+      - paragraph [ref=f6e177]: When you build an app with Lit, it’s easy to sprinkle in “vanilla” web components, or web components built with other libraries. You can even update to a major new version of Lit–or migrate to another library–one component at a time, without disrupting product development.
+      - generic [ref=f6e178]:
+        - heading "What is it like to develop with Lit?" [level=2] [ref=f6e179]
+        - link "Permalink to “What is it like to develop with Lit?”" [ref=f6e180] [cursor=pointer]:
+          - /url: "#what-is-it-like-to-develop-with-lit"
+          - text: "#"
+      - paragraph [ref=f6e182]: If you’ve done any modern, component-based web development, you should feel right at home with Lit. Even if you haven’t developed with components before, we think you’ll find Lit to be very approachable.
+      - paragraph [ref=f6e183]: "Each Lit component is a self-contained unit of UI, assembled from smaller building blocks: standard HTML elements and other web components. In turn, each Lit component is itself a building block that can be used–within an HTML document, another web component, or a framework component–to build larger and more complex interfaces."
+      - paragraph [ref=f6e184]: "Here’s a small but non-trivial component (a countdown timer) that illustrates what Lit code looks like and highlights several key features:"
+      - paragraph [ref=f6e185]:
+        - generic [ref=f6e186]:
+          - generic [ref=f6e187]:
+            - tablist "File selector" [ref=f6e190]:
+              - generic:
+                - tab "my-timer.ts" [selected] [ref=f6e192] [cursor=pointer]
+                - tab "index.html" [ref=f6e194] [cursor=pointer]
+                - tab "icons.ts" [ref=f6e196] [cursor=pointer]
+            - generic [ref=f6e197]:
+              - link "Open this example in the playground" [ref=f6e198] [cursor=pointer]:
+                - /url: /playground/#sample=v3-docs/what-is-lit
+              - switch "Toggle TypeScript" [checked] [ref=f6e202] [cursor=pointer]:
+                - generic [aria-hidden] [ref=f6e203]: JS
+                - generic [aria-hidden] [ref=f6e204]: TS
+          - textbox [ref=f6e211]:
+            - generic [ref=f6e212]: "import {LitElement, html, css} from 'lit';"
+            - generic [ref=f6e213]: "import {customElement, property, state} from 'lit/decorators.js';"
+            - generic [ref=f6e214]: …
+            - generic [ref=f6e216]: "@customElement(\"my-timer\")"
+            - generic [ref=f6e217]: "export class MyTimer extends LitElement {"
+            - generic [ref=f6e218]:
+              - text: "static styles = css`"
+              - generic [ref=f6e219]: …
+              - text: "`;"
+            - generic [ref=f6e221]: "@property() duration = 60;"
+            - generic [ref=f6e222]: "@state() private end: number | null = null;"
+            - generic [ref=f6e223]: "@state() private remaining = 0;"
+            - generic [ref=f6e225]: "render() {"
+            - generic [ref=f6e226]: "const {remaining, running} = this;"
+            - generic [ref=f6e227]: const min = Math.floor(remaining / 60000);
+            - generic [ref=f6e228]: const sec = pad(min, Math.floor(remaining / 1000 % 60));
+            - generic [ref=f6e229]: const hun = pad(true, Math.floor(remaining % 1000 / 10));
+            - generic [ref=f6e230]: "return html`"
+            - generic [ref=f6e231]: "${min ? `${min}:${sec}` : `${sec}.${hun}`}"
+            - generic [ref=f6e232]: <footer>
+            - generic [ref=f6e233]: "${remaining === 0 ? '' : running ?"
+          - generic [ref=f6e236]:
+            - progressbar [ref=f6e238]
+            - iframe [ref=f6e245]:
+              - generic [ref=f10e1]:
+                - generic [ref=f10e2]:
+                  - text: "7.00"
+                  - contentinfo [ref=f10e3]:
+                    - img "Play" [ref=f10e5]
+                    - img "Replay" [ref=f10e9]
+                - generic [ref=f10e16]:
+                  - text: 1:00
+                  - contentinfo [ref=f10e17]:
+                    - img "Play" [ref=f10e19]
+                    - img "Replay" [ref=f10e23]
+                - generic [ref=f10e30]:
+                  - text: 5:00
+                  - contentinfo [ref=f10e31]:
+                    - img "Play" [ref=f10e33]
+                    - img "Replay" [ref=f10e37]
+      - paragraph [ref=f6e246]: "Some things to note:"
+      - list [ref=f6e247]:
+        - listitem [ref=f6e248]:
+          - text: Lit's main feature is the
+          - code [ref=f6e249]: LitElement
+          - text: base class, a convenient and versatile extension of the native
+          - code [ref=f6e250]: HTMLElement
+          - text: . You extend from it to define your own components.
+        - listitem [ref=f6e251]:
+          - text: Lit’s
+          - link "expressive, declarative templates" [ref=f6e252] [cursor=pointer]:
+            - /url: /docs/templates/overview/
+          - text: (utilizing JavaScript tagged template literals) make it easy to describe how a component should be rendered.
+        - listitem [ref=f6e253]:
+          - link "Reactive properties" [ref=f6e254] [cursor=pointer]:
+            - /url: /docs/components/properties/
+          - text: represent a component’s public API and/or internal state; your component automatically re-renders whenever a reactive property changes.
+        - listitem [ref=f6e255]:
+          - link "Styles" [ref=f6e256] [cursor=pointer]:
+            - /url: /docs/components/styles
+          - text: are scoped by default, keeping your CSS selectors simple and ensuring that your component’s styling won’t pollute (or be polluted by) the surrounding context.
+        - listitem [ref=f6e257]: Lit works great in vanilla JavaScript, or you can use TypeScript for even better ergonomics by using decorators and type declarations.
+      - paragraph [ref=f6e258]:
+        - text: Lit doesn’t require compilation or building during development, so it can be used virtually tool-free if you prefer. First-class
+        - link "IDE support" [ref=f6e259] [cursor=pointer]:
+          - /url: /docs/tools/development/#ide-plugins
+        - text: (code-completion, linting, etc.) and
+        - link "tooling for production" [ref=f6e260] [cursor=pointer]:
+          - /url: /docs/tools/production/
+        - text: (localization, template minification, etc.) are readily available.
+      - generic [ref=f6e261]:
+        - heading "Why should I choose Lit?" [level=2] [ref=f6e262]
+        - link "Permalink to “Why should I choose Lit?”" [ref=f6e263] [cursor=pointer]:
+          - /url: "#why-should-i-choose-lit"
+          - text: "#"
+      - paragraph [ref=f6e265]: As we’ve already noted, Lit is a great choice for building all sorts of web UI, pairing the interop-based advantages of web components with a modern, ergonomic developer experience.
+      - paragraph [ref=f6e266]: "Lit is also:"
+      - list [ref=f6e267]:
+        - listitem [ref=f6e268]:
+          - strong [ref=f6e269]: Simple.
+          - text: "Building on top of the Web Components standards, Lit adds just what you need to be happy and productive: reactivity, declarative templates and a handful of thoughtful features to reduce boilerplate and make your job easier."
+        - listitem [ref=f6e270]:
+          - strong [ref=f6e271]: Fast.
+          - text: Updates are fast, because Lit keeps track of your UI’s dynamic parts and updates only those when the underlying state changes–no need to rebuild a whole virtual tree and diff it with the current state of the DOM.
+        - listitem [ref=f6e272]:
+          - strong [ref=f6e273]: Lightweight.
+          - text: Weighing in at around 5 KB (minified and compressed), Lit helps keep bundle sizes small and loading times short.
+      - paragraph [ref=f6e274]: The team behind Lit has been involved with Web Components from day one. We help Google maintain tens of thousands of components, offer a comprehensive set of web components polyfills, and engage deeply in standards and community work.
+      - paragraph [ref=f6e275]: Every Lit feature is carefully designed with web platform evolution in mind; we aim to help you take full advantage of what the platform provides today while writing code that is ready to benefit from future enhancements.
+      - generic [ref=f6e276]:
+        - heading "Next steps" [level=2] [ref=f6e277]
+        - link "Permalink to “Next steps”" [ref=f6e278] [cursor=pointer]:
+          - /url: "#next-steps"
+          - text: "#"
+      - list [ref=f6e280]:
+        - listitem [ref=f6e281]:
+          - link "Getting started" [ref=f6e282] [cursor=pointer]:
+            - /url: /docs/getting-started/
+          - text: ": Get set up to start developing with Lit."
+        - listitem [ref=f6e283]:
+          - link "Components" [ref=f6e284] [cursor=pointer]:
+            - /url: /docs/components/overview/
+          - text: ": Learn about the Lit component model."
+        - listitem [ref=f6e285]:
+          - link "Templates" [ref=f6e286] [cursor=pointer]:
+            - /url: /docs/templates/overview/
+          - text: ": Write templates with lit-html syntax."
+        - listitem [ref=f6e287]:
+          - link "Code organization" [ref=f6e288] [cursor=pointer]:
+            - /url: /docs/composition/overview/
+          - text: ": Write reusable, maintainable code."
+      - paragraph [ref=f6e289]:
+        - link "Edit this page" [ref=f6e290] [cursor=pointer]:
+          - /url: https://github.com/lit/lit.dev/edit/main/packages/lit-dev-content/./site/docs/v3/index.md
+      - link "Next Getting Started" [ref=f6e294] [cursor=pointer]:
+        - /url: /docs/getting-started/
+        - generic [ref=f6e295]: Next
+        - generic [ref=f6e296]: Getting Started
+  - contentinfo [ref=f6e299]:
+    - generic [ref=f6e300]:
+      - img "Lit" [ref=f6e302]
+      - generic [ref=f6e303]:
+        - link "Discord" [ref=f6e304] [cursor=pointer]:
+          - /url: /discord/
+          - img "Discord" [ref=f6e305]
+        - link "Bluesky" [ref=f6e306] [cursor=pointer]:
+          - /url: https://bsky.app/profile/lit.dev
+          - img "Bluesky" [ref=f6e307]
+        - link "X" [ref=f6e308] [cursor=pointer]:
+          - /url: https://x.com/buildWithLit
+          - img "X" [ref=f6e309]
+        - link "GitHub" [ref=f6e310] [cursor=pointer]:
+          - /url: https://github.com/lit/lit/
+          - img "GitHub" [ref=f6e311]
+        - link "YouTube" [ref=f6e312] [cursor=pointer]:
+          - /url: /youtube/
+          - img "YouTube" [ref=f6e313]
+        - link "Stack Overflow" [ref=f6e314] [cursor=pointer]:
+          - /url: https://stackoverflow.com/questions/tagged/lit+or+lit-html+or+lit-element
+          - img "Stack Overflow" [ref=f6e315]
+        - link "Community Calendar" [ref=f6e316] [cursor=pointer]:
+          - /url: /community-calendar/
+          - img "Community Calendar" [ref=f6e317]
+    - generic [ref=f6e318]:
+      - generic [ref=f6e319]:
+        - link "OpenJS Foundation" [ref=f6e320] [cursor=pointer]:
+          - /url: https://openjsf.org/
+          - img "OpenJS logo" [ref=f6e321]
+        - paragraph [ref=f6e322]:
+          - link "The OpenJS Foundation" [ref=f6e323] [cursor=pointer]:
+            - /url: https://openjsf.org
+          - text: "|"
+          - link "Terms of Use" [ref=f6e324] [cursor=pointer]:
+            - /url: https://terms-of-use.openjsf.org
+          - text: "|"
+          - link "Privacy Policy" [ref=f6e325] [cursor=pointer]:
+            - /url: https://privacy-policy.openjsf.org
+          - text: "|"
+          - link "Bylaws" [ref=f6e326] [cursor=pointer]:
+            - /url: https://bylaws.openjsf.org
+          - text: "|"
+          - link "Code of Conduct" [ref=f6e327] [cursor=pointer]:
+            - /url: https://code-of-conduct.openjsf.org
+          - text: "|"
+          - link "Trademark Policy" [ref=f6e328] [cursor=pointer]:
+            - /url: https://trademark-policy.openjsf.org
+          - text: "|"
+          - link "Trademark List" [ref=f6e329] [cursor=pointer]:
+            - /url: https://trademark-list.openjsf.org
+          - text: "|"
+          - link "Cookie Policy" [ref=f6e330] [cursor=pointer]:
+            - /url: https://www.linuxfoundation.org/cookies
+      - paragraph [ref=f6e331]:
+        - text: Copyright
+        - link "OpenJS Foundation" [ref=f6e332] [cursor=pointer]:
+          - /url: https://openjsf.org
+        - text: and the Lit Project. All rights reserved. The
+        - link "OpenJS Foundation" [ref=f6e333] [cursor=pointer]:
+          - /url: https://openjsf.org
+        - text: has registered trademarks and uses trademarks. For a list of trademarks of the
+        - link "OpenJS Foundation" [ref=f6e334] [cursor=pointer]:
+          - /url: https://openjsf.org
+        - text: ", please see our"
+        - link "Trademark Policy" [ref=f6e335] [cursor=pointer]:
+          - /url: https://trademark-policy.openjsf.org
+        - text: and
+        - link "Trademark List" [ref=f6e336] [cursor=pointer]:
+          - /url: https://trademark-list.openjsf.org
+        - text: . Trademarks and logos not indicated on the
+        - link "list of OpenJS Foundation trademarks" [ref=f6e337] [cursor=pointer]:
+          - /url: https://trademark-list.openjsf.org
+        - text: are trademarks™ or registered® trademarks of their respective holders. Use of them does not imply any affiliation with or endorsement by them.
+      - paragraph [ref=f6e338]:
+        - text: Code licensed under
+        - link "BSD-3-Clause" [ref=f6e339] [cursor=pointer]:
+          - /url: https://spdx.org/licenses/BSD-3-Clause.html
+        - text: . Documentation licensed under
+        - link "CC-BY-3.0" [ref=f6e340] [cursor=pointer]:
+          - /url: https://spdx.org/licenses/CC-BY-3.0
+        - text: .

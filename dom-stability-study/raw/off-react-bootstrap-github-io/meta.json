@@ -1,0 +1,65 @@
+{
+ "slug": "off-react-bootstrap-github-io",
+ "url": "https://react-bootstrap.github.io/docs/getting-started/introduction",
+ "measure_url": "",
+ "started": "2026-12-10T08:03:12.735Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://react-bootstrap.github.io/docs/getting-started/introduction/",
+   "log": [
+    "goto 200 587ms",
+    "load: networkidle 1361ms",
+    "load: quiet 0ms"
+   ],
+   "n": 907,
+   "roots": 16,
+   "inter": 97,
+   "ms": 380
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://react-bootstrap.github.io/docs/getting-started/introduction/",
+   "log": [
+    "goto 200 291ms",
+    "load: networkidle 1274ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 0ms",
+    "run3-forward: quiet 913ms",
+    "run3-back: networkidle 1ms",
+    "run3-back: quiet 0ms"
+   ],
+   "n": 907,
+   "roots": 16,
+   "inter": 97,
+   "ms": 322
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://react-bootstrap.github.io/",
+    "text": "React Bootstrap"
+   },
+   "backMethod": "history.back",
+   "endUrl": "https://react-bootstrap.github.io/docs/getting-started/introduction/",
+   "startUrl": "https://react-bootstrap.github.io/docs/getting-started/introduction/",
+   "cap": {
+    "n": 907,
+    "roots": 16,
+    "inter": 97,
+    "ms": 308
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:03:29.464Z",
+ "result": "ok"
+}

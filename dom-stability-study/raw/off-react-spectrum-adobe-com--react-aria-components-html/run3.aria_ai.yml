@@ -1,0 +1,753 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e1454]:
+    - navigation [ref=e1455]:
+      - link [ref=e1456] [cursor=pointer]:
+        - /url: .
+        - heading "React Aria" [level=2] [ref=e1460]
+      - button "Open search and menu" [ref=e1463]:
+        - generic [ref=e1466]: Search React Aria
+        - generic: ⌘K
+      - generic [ref=e1467]:
+        - link "Docs" [ref=e1468] [cursor=pointer]:
+          - /url: getting-started
+        - link "Releases" [ref=e1469] [cursor=pointer]:
+          - /url: releases/
+        - link "Blog" [ref=e1470] [cursor=pointer]:
+          - /url: blog/
+        - link "GitHub" [ref=e1471] [cursor=pointer]:
+          - /url: https://github.com/adobe/react-spectrum
+        - link "npm" [ref=e1474] [cursor=pointer]:
+          - /url: https://npmjs.com/react-aria-components
+    - generic [ref=e1477]:
+      - heading "Craft world-class accessible components with custom styles." [level=1] [ref=e1478]
+      - paragraph [ref=e1479]: Over 50 components with built-in behavior, adaptive interactions, top-tier accessibility, and internationalization out of the box, ready for your styles.
+      - generic [ref=e1480]:
+        - link "Get started" [ref=e1481] [cursor=pointer]:
+          - /url: getting-started
+        - button "Explore Components" [ref=e1484]
+      - generic [ref=e1486]:
+        - generic [ref=e1487]:
+          - generic [ref=e1488]: https://your-app.com
+          - generic [ref=e1495]:
+            - generic [ref=e1496]:
+              - group [ref=e1498]:
+                - searchbox "Search plants" [ref=e1502]
+              - button "Filters" [ref=e1503]
+              - button "Columns" [ref=e1506]
+              - button "Add plant" [ref=e1508]
+            - grid "My plants" [ref=e1511]:
+              - rowgroup [ref=e1512]:
+                - row [ref=e1513]:
+                  - columnheader [ref=e1514]:
+                    - checkbox "Select All" [ref=e1518]
+                  - columnheader "Favorite" [ref=e1520]
+                  - columnheader [ref=e1524]:
+                    - generic [ref=e1525]:
+                      - generic [ref=e1526]: Name
+                      - slider "Resizer Name" [ref=e1531]: "202"
+                  - columnheader [ref=e1532]:
+                    - generic [ref=e1533]:
+                      - generic [ref=e1534]: Sunlight
+                      - slider "Resizer Sunlight" [ref=e1537]: "120"
+                  - columnheader [ref=e1538]:
+                    - generic [ref=e1539]:
+                      - generic [ref=e1540]: Watering
+                      - slider "Resizer Watering" [ref=e1543]: "120"
+                  - columnheader "Actions" [ref=e1544]
+              - rowgroup [ref=e1548]:
+                - row [ref=e1549]:
+                  - gridcell [ref=e1550]:
+                    - checkbox "Select Agapanthus Agapanthus praecox" [ref=e1554]
+                  - gridcell [ref=e1556]:
+                    - button "Favorite" [ref=e1557]
+                  - rowheader "Agapanthus Agapanthus praecox" [ref=e1560]:
+                    - generic [ref=e1561]:
+                      - generic [ref=e1562]: Agapanthus
+                      - generic [ref=e1563]: Agapanthus praecox
+                  - gridcell "full sun" [ref=e1564]
+                  - gridcell "Minimum" [ref=e1573]
+                  - gridcell [ref=e1580]:
+                    - button "Actions" [ref=e1581]
+                - row [ref=e1586]:
+                  - gridcell [ref=e1587]:
+                    - checkbox "Select Aloe Aloe vera" [ref=e1591]
+                  - gridcell [ref=e1593]:
+                    - button "Favorite" [ref=e1594]
+                  - rowheader "Aloe Aloe vera" [ref=e1597]:
+                    - generic [ref=e1598]:
+                      - generic [ref=e1599]: Aloe
+                      - generic [ref=e1600]: Aloe vera
+                  - gridcell "full sun" [ref=e1601]
+                  - gridcell "Minimum" [ref=e1610]
+                  - gridcell [ref=e1617]:
+                    - button "Actions" [ref=e1618]
+                - row [ref=e1623]:
+                  - gridcell [ref=e1624]:
+                    - checkbox "Select Blue Jacaranda Jacaranda mimosifolia" [ref=e1628]
+                  - gridcell [ref=e1630]:
+                    - button "Favorite" [ref=e1631]
+                  - rowheader "Blue Jacaranda Jacaranda mimosifolia" [ref=e1634]:
+                    - generic [ref=e1635]:
+                      - generic [ref=e1636]: Blue Jacaranda
+                      - generic [ref=e1637]: Jacaranda mimosifolia
+                  - gridcell "full sun" [ref=e1638]
+                  - gridcell "Minimum" [ref=e1647]
+                  - gridcell [ref=e1654]:
+                    - button "Actions" [ref=e1655]
+                - row [ref=e1660]:
+                  - gridcell [ref=e1661]:
+                    - checkbox "Select Chinese Money Plant Pilea peperomioides" [ref=e1665]
+                  - gridcell [ref=e1667]:
+                    - button "Favorite" [ref=e1668]
+                  - rowheader "Chinese Money Plant Pilea peperomioides" [ref=e1671]:
+                    - generic [ref=e1672]:
+                      - generic [ref=e1673]: Chinese Money Plant
+                      - generic [ref=e1674]: Pilea peperomioides
+                  - gridcell "part sun" [ref=e1675]
+                  - gridcell "Average" [ref=e1680]
+                  - gridcell [ref=e1685]:
+                    - button "Actions" [ref=e1686]
+                - row [ref=e1691]:
+                  - gridcell [ref=e1692]:
+                    - checkbox "Select Christmas Bush Ceratopetalum gummiferum" [ref=e1696]
+                  - gridcell [ref=e1698]:
+                    - button "Favorite" [ref=e1699]
+                  - rowheader "Christmas Bush Ceratopetalum gummiferum" [ref=e1702]:
+                    - generic [ref=e1703]:
+                      - generic [ref=e1704]: Christmas Bush
+                      - generic [ref=e1705]: Ceratopetalum gummiferum
+                  - gridcell "full sun" [ref=e1706]
+                  - gridcell "Average" [ref=e1715]
+                  - gridcell [ref=e1720]:
+                    - button "Actions" [ref=e1721]
+                - row [ref=e1726]:
+                  - gridcell [ref=e1727]:
+                    - checkbox "Select Delta Maidenhair Fern Adiantum raddianum" [ref=e1731]
+                  - gridcell [ref=e1733]:
+                    - button "Favorite" [ref=e1734]
+                  - rowheader "Delta Maidenhair Fern Adiantum raddianum" [ref=e1737]:
+                    - generic [ref=e1738]:
+                      - generic [ref=e1739]: Delta Maidenhair Fern
+                      - generic [ref=e1740]: Adiantum raddianum
+                  - gridcell "part shade" [ref=e1741]
+                  - gridcell "Average" [ref=e1749]
+                  - gridcell [ref=e1754]:
+                    - button "Actions" [ref=e1755]
+                - row [ref=e1760]:
+                  - gridcell [ref=e1761]:
+                    - checkbox "Select Fiddle Leaf Fig Ficus lyrata" [ref=e1765]
+                  - gridcell [ref=e1767]:
+                    - button "Favorite" [ref=e1768]
+                  - rowheader "Fiddle Leaf Fig Ficus lyrata" [ref=e1771]:
+                    - generic [ref=e1772]:
+                      - generic [ref=e1773]: Fiddle Leaf Fig
+                      - generic [ref=e1774]: Ficus lyrata
+                  - gridcell "full sun" [ref=e1775]
+                  - gridcell "Average" [ref=e1784]
+                  - gridcell [ref=e1789]:
+                    - button "Actions" [ref=e1790]
+                - row [ref=e1795]:
+                  - gridcell [ref=e1796]:
+                    - checkbox "Select Gardenia Gardenia jasminoides" [ref=e1800]
+                  - gridcell [ref=e1802]:
+                    - button "Favorite" [ref=e1803]
+                  - rowheader "Gardenia Gardenia jasminoides" [ref=e1806]:
+                    - generic [ref=e1807]:
+                      - generic [ref=e1808]: Gardenia
+                      - generic [ref=e1809]: Gardenia jasminoides
+                  - gridcell "part sun" [ref=e1810]
+                  - gridcell "Average" [ref=e1815]
+                  - gridcell [ref=e1820]:
+                    - button "Actions" [ref=e1821]
+                - row [ref=e1826]:
+                  - gridcell [ref=e1827]:
+                    - checkbox "Select Ivy Hedera" [ref=e1831]
+                  - gridcell [ref=e1833]:
+                    - button "Favorite" [ref=e1834]
+                  - rowheader "Ivy Hedera" [ref=e1837]:
+                    - generic [ref=e1838]:
+                      - generic [ref=e1839]: Ivy
+                      - generic [ref=e1840]: Hedera
+                  - gridcell "part sun" [ref=e1841]
+                  - gridcell "Frequent" [ref=e1846]
+                  - gridcell [ref=e1852]:
+                    - button "Actions" [ref=e1853]
+                - row [ref=e1858]:
+                  - gridcell [ref=e1859]:
+                    - checkbox "Select Morning Glory Ipomoea" [ref=e1863]
+                  - gridcell [ref=e1865]:
+                    - button "Favorite" [ref=e1866]
+                  - rowheader "Morning Glory Ipomoea" [ref=e1869]:
+                    - generic [ref=e1870]:
+                      - generic [ref=e1871]: Morning Glory
+                      - generic [ref=e1872]: Ipomoea
+                  - gridcell "full sun" [ref=e1873]
+                  - gridcell "Frequent" [ref=e1882]
+                  - gridcell [ref=e1888]:
+                    - button "Actions" [ref=e1889]
+                - row [ref=e1894]:
+                  - gridcell [ref=e1895]:
+                    - checkbox "Select Nasturtium Tropaeolum" [ref=e1899]
+                  - gridcell [ref=e1901]:
+                    - button "Favorite" [ref=e1902]
+                  - rowheader "Nasturtium Tropaeolum" [ref=e1905]:
+                    - generic [ref=e1906]:
+                      - generic [ref=e1907]: Nasturtium
+                      - generic [ref=e1908]: Tropaeolum
+                  - gridcell "full sun" [ref=e1909]
+                  - gridcell "Average" [ref=e1918]
+                  - gridcell [ref=e1923]:
+                    - button "Actions" [ref=e1924]
+                - row [ref=e1929]:
+                  - gridcell [ref=e1930]:
+                    - checkbox "Select Oleander Nerium oleander" [ref=e1934]
+                  - gridcell [ref=e1936]:
+                    - button "Favorite" [ref=e1937]
+                  - rowheader "Oleander Nerium oleander" [ref=e1940]:
+                    - generic [ref=e1941]:
+                      - generic [ref=e1942]: Oleander
+                      - generic [ref=e1943]: Nerium oleander
+                  - gridcell "full sun" [ref=e1944]
+                  - gridcell "Minimum" [ref=e1953]
+                  - gridcell [ref=e1960]:
+                    - button "Actions" [ref=e1961]
+                - row [ref=e1966]:
+                  - gridcell [ref=e1967]:
+                    - checkbox "Select Poplar Populus" [ref=e1971]
+                  - gridcell [ref=e1973]:
+                    - button "Favorite" [ref=e1974]
+                  - rowheader "Poplar Populus" [ref=e1977]:
+                    - generic [ref=e1978]:
+                      - generic [ref=e1979]: Poplar
+                      - generic [ref=e1980]: Populus
+                  - gridcell "full sun" [ref=e1981]
+                  - gridcell "Average" [ref=e1990]
+                  - gridcell [ref=e1995]:
+                    - button "Actions" [ref=e1996]
+                - row [ref=e2001]:
+                  - gridcell [ref=e2002]:
+                    - checkbox "Select Spider Plant Chlorophytum comosum" [ref=e2006]
+                  - gridcell [ref=e2008]:
+                    - button "Favorite" [ref=e2009]
+                  - rowheader "Spider Plant Chlorophytum comosum" [ref=e2012]:
+                    - generic [ref=e2013]:
+                      - generic [ref=e2014]: Spider Plant
+                      - generic [ref=e2015]: Chlorophytum comosum
+                  - gridcell "part sun" [ref=e2016]
+                  - gridcell "Average" [ref=e2021]
+                  - gridcell [ref=e2026]:
+                    - button "Actions" [ref=e2027]
+                - row [ref=e2032]:
+                  - gridcell [ref=e2033]:
+                    - checkbox "Select Split-leaf Philodendron Monstera deliciosa" [ref=e2037]
+                  - gridcell [ref=e2039]:
+                    - button "Favorite" [ref=e2040]
+                  - rowheader "Split-leaf Philodendron Monstera deliciosa" [ref=e2043]:
+                    - generic [ref=e2044]:
+                      - generic [ref=e2045]: Split-leaf Philodendron
+                      - generic [ref=e2046]: Monstera deliciosa
+                  - gridcell "part shade" [ref=e2047]
+                  - gridcell "Frequent" [ref=e2055]
+                  - gridcell [ref=e2061]:
+                    - button "Actions" [ref=e2062]
+                - row [ref=e2067]:
+                  - gridcell [ref=e2068]:
+                    - checkbox "Select Star Jasmine Trachelospermum jasminoides" [ref=e2072]
+                  - gridcell [ref=e2074]:
+                    - button "Favorite" [ref=e2075]
+                  - rowheader "Star Jasmine Trachelospermum jasminoides" [ref=e2078]:
+                    - generic [ref=e2079]:
+                      - generic [ref=e2080]: Star Jasmine
+                      - generic [ref=e2081]: Trachelospermum jasminoides
+                  - gridcell "full sun" [ref=e2082]
+                  - gridcell "Frequent" [ref=e2091]
+                  - gridcell [ref=e2097]:
+                    - button "Actions" [ref=e2098]
+                - row [ref=e2103]:
+                  - gridcell [ref=e2104]:
+                    - checkbox "Select Striped Dracaena Asparagaceae" [ref=e2108]
+                  - gridcell [ref=e2110]:
+                    - button "Favorite" [ref=e2111]
+                  - rowheader "Striped Dracaena Asparagaceae" [ref=e2114]:
+                    - generic [ref=e2115]:
+                      - generic [ref=e2116]: Striped Dracaena
+                      - generic [ref=e2117]: Asparagaceae
+                  - gridcell "part sun" [ref=e2118]
+                  - gridcell "Average" [ref=e2123]
+                  - gridcell [ref=e2128]:
+                    - button "Actions" [ref=e2129]
+                - row [ref=e2134]:
+                  - gridcell [ref=e2135]:
+                    - checkbox "Select Tree Fern Cyatheaceae" [ref=e2139]
+                  - gridcell [ref=e2141]:
+                    - button "Favorite" [ref=e2142]
+                  - rowheader "Tree Fern Cyatheaceae" [ref=e2145]:
+                    - generic [ref=e2146]:
+                      - generic [ref=e2147]: Tree Fern
+                      - generic [ref=e2148]: Cyatheaceae
+                  - gridcell "part sun" [ref=e2149]
+                  - gridcell "Frequent" [ref=e2154]
+                  - gridcell [ref=e2160]:
+                    - button "Actions" [ref=e2161]
+                - row [ref=e2166]:
+                  - gridcell [ref=e2167]:
+                    - checkbox "Select Tuberous Sword Fern Nephrolepis cordifolia" [ref=e2171]
+                  - gridcell [ref=e2173]:
+                    - button "Favorite" [ref=e2174]
+                  - rowheader "Tuberous Sword Fern Nephrolepis cordifolia" [ref=e2177]:
+                    - generic [ref=e2178]:
+                      - generic [ref=e2179]: Tuberous Sword Fern
+                      - generic [ref=e2180]: Nephrolepis cordifolia
+                  - gridcell "part shade" [ref=e2181]
+                  - gridcell "Frequent" [ref=e2189]
+                  - gridcell [ref=e2195]:
+                    - button "Actions" [ref=e2196]
+                - row [ref=e2201]:
+                  - gridcell [ref=e2202]:
+                    - checkbox "Select Zanzibar Gem Zamioculcas" [ref=e2206]
+                  - gridcell [ref=e2208]:
+                    - button "Favorite" [ref=e2209]
+                  - rowheader "Zanzibar Gem Zamioculcas" [ref=e2212]:
+                    - generic [ref=e2213]:
+                      - generic [ref=e2214]: Zanzibar Gem
+                      - generic [ref=e2215]: Zamioculcas
+                  - gridcell "part sun" [ref=e2216]
+                  - gridcell "Average" [ref=e2221]
+                  - gridcell [ref=e2226]:
+                    - button "Actions" [ref=e2227]
+        - img:
+          - link "Popover" [ref=e2232] [cursor=pointer]:
+            - /url: Popover
+          - link "Tooltip" [ref=e2234] [cursor=pointer]:
+            - /url: Tooltip
+          - generic:
+            - link "SearchField" [ref=e2236] [cursor=pointer]:
+              - /url: SearchField
+            - link "Table" [ref=e2238] [cursor=pointer]:
+              - /url: Table
+            - link "Modal" [ref=e2240] [cursor=pointer]:
+              - /url: Modal
+          - generic:
+            - link "Checkbox" [ref=e2242] [cursor=pointer]:
+              - /url: Checkbox
+            - link "ToggleButton" [ref=e2244] [cursor=pointer]:
+              - /url: ToggleButton
+            - link "Menu" [ref=e2246] [cursor=pointer]:
+              - /url: Menu
+        - link "View example source" [ref=e2249] [cursor=pointer]:
+          - /url: examples/crud
+  - main [ref=e2252]:
+    - generic [ref=e2253]:
+      - heading "Bring your own styles." [level=2] [ref=e2254]
+      - paragraph [ref=e2255]: React Aria is style-free out of the box, allowing you to build custom designs to fit your application or design system using any styling and animation solution. Each component is broken down into individual parts with built-in states, render props, and slots that make styling a breeze.
+      - link "Learn more" [ref=e2256] [cursor=pointer]:
+        - /url: styling
+      - generic [ref=e2259]:
+        - tablist [ref=e2261]:
+          - tab "Vanilla CSS" [selected] [ref=e2262]
+          - tab "Tailwind" [ref=e2263]
+          - tab "Styled Components" [ref=e2264]
+          - tab "Panda" [ref=e2265]
+        - generic [ref=e2267]:
+          - tabpanel "Vanilla CSS" [ref=e2268]:
+            - generic [ref=e2269]:
+              - generic [ref=e2270]:
+                - generic [ref=e2272]:
+                  - generic [ref=e2273]: DatePicker.tsx
+                  - generic [ref=e2274]: DatePicker.css
+                - generic [ref=e2279]:
+                  - code [ref=e2282]: "<DatePicker> <Label>Date Planted</Label> <Group> <DateInput> {segment => <DateSegment segment={segment} />} </DateInput> <Button><CalendarIcon /></Button> </Group> <Popover> <Dialog> <Calendar> <Button slot=\"previous\"><LeftIcon /></Button> <Heading /> <Button slot=\"next\"><RightIcon /></Button> <CalendarGrid> {date => <CalendarCell date={date} />} </CalendarGrid> </Calendar> </Dialog> </Popover> </DatePicker>"
+                  - code [ref=e2285]:
+                    - text: "/* Consistent default classes for each component */ .react-aria-DatePicker { /* ... */ .react-aria-Group { border:"
+                    - generic [ref=e2286]: 2px
+                    - text: "solid var(--gray-300); } } .react-aria-CalendarCell { color: var(--gray-900); /* Style interactive states with data attributes */ &[data-pressed] { background: var(--gray-100); } &[data-selected] { color: var(--gray-50); background: var(--blue-600); } }"
+              - generic [ref=e2287]:
+                - generic [ref=e2288]: https://your-app.com
+                - generic [ref=e2294]:
+                  - generic [ref=e2295]:
+                    - generic [ref=e2296]: Date Planted
+                    - group [ref=e2297]:
+                      - spinbutton "month, Date Planted" [ref=e2298]: mm
+                      - text: /
+                      - spinbutton "day, Date Planted" [ref=e2299]: dd
+                      - text: /
+                      - spinbutton "year, Date Planted" [ref=e2300]: yyyy
+                      - button "Calendar Date Planted" [ref=e2301]
+                  - textbox [ref=e2305]
+          - generic [ref=e2307]:
+            - generic [ref=e2308]:
+              - generic [ref=e2309]: ComboBox.tsx
+              - code [ref=e2317]: "<ComboBox className=\"group flex ...\"> <Label>Assignee</Label> {/* Tailwind plugin for all UI states. */} <Group className=\"... focus-visible:outline-blue-600\"> <Input className=\"flex-1 ...\" /> <Button className=\"... pressed:bg-gray-100\"> <ChevronsUpDownIcon /> </Button> </Group> {/* Built-in entry and exit animation states. */} <Popover className=\"w-(--trigger-width) ... entering:animate-in entering:fade-in exiting:animate-out exiting:fade-out\"> <ListBox items={people}> {item => ( <ListBoxItem textValue={item.name} className=\"group text-gray-900 ... focus:bg-blue-600 focus:text-white\"> {/* Use render props to customize children based on state. */} {({ isSelected }) => <> <img alt=\"\" src={item.avatar} /> <span className=\"... font-normal group-selected:font-semibold\">{item.name}</span> {isSelected && <CheckIcon /> } </>} </ListBoxItem> )} </ListBox> </Popover> </ComboBox>"
+            - generic [ref=e2318]:
+              - generic [ref=e2319]: https://your-app.com
+              - generic [ref=e2326]:
+                - generic [ref=e2327]: Assignee
+                - group [ref=e2328]:
+                  - combobox "Assignee" [ref=e2329]: Gilberto Miguel
+                  - button "Show suggestions Assignee" [ref=e2330]
+          - generic [ref=e2334]:
+            - generic [ref=e2335]:
+              - generic [ref=e2336]: Slider.tsx
+              - code [ref=e2344]: "const StyledSlider = styled(Slider)` display: grid; /* ... */ `; const StyledSliderTrack = styled(SliderTrack)` background: var(--gray-300); `; const StyledSliderThumb = styled(SliderThumb)` width: 24px; height: 24px; border-radius: 50%; background: var(--gray-50); border: 2px solid var(--gray-600); &[data-dragging] { background: var(--gray-600); } `; <StyledSlider defaultValue={30}> <Label>Opacity</Label> <SliderOutput /> <StyledSliderTrack> <StyledSliderThumb /> </StyledSliderTrack> </StyledSlider>"
+            - generic [ref=e2345]:
+              - generic [ref=e2346]: https://your-app.com
+              - group [ref=e2353]:
+                - status [ref=e2355]: "30"
+                - slider "Opacity" [ref=e2361]: "30"
+          - generic [ref=e2363]:
+            - generic [ref=e2364]:
+              - generic [ref=e2365]: Button.tsx
+              - code [ref=e2373]: "import {Button} from 'react-aria-components/Button'; import {styled} from '../styled-system/jsx'; const StyledButton = styled(Button, { base: { /* ... */ }, variants: { variant: { primary: { background: 'blue.600', '&[data-pressed]': { background: 'blue.700', } }, secondary: { background: 'gray.300', '&[data-pressed]': { background: 'gray.400', } } } } }); <StyledButton variant=\"primary\"> Initiate launch sequence… </StyledButton>"
+            - generic [ref=e2374]:
+              - generic [ref=e2375]: https://your-app.com
+              - button "Initiate launch sequence…" [ref=e2382]
+    - generic [ref=e2383]:
+      - heading "Advanced features for ambitious apps." [level=2] [ref=e2384]
+      - paragraph [ref=e2385]: Make your web app feel native with rich interactions that adapt to the device, platform, and user. React Aria supports advanced features like accessible drag and drop, keyboard multi-selection, built-in form validation, table column resizing, and a ton more.
+      - link "Learn more" [ref=e2386] [cursor=pointer]:
+        - /url: dnd
+      - generic [ref=e2389]:
+        - generic [ref=e2390]:
+          - generic [ref=e2391]:
+            - heading "Open" [level=3] [ref=e2392]
+            - generic [ref=e2393]: 7 tasks
+          - grid "Open" [ref=e2394]:
+            - row [ref=e2395]:
+              - 'gridcell "UI Button Alignment Issue #101 Buttons in the Settings menu are misaligned on smaller screens. Gilberto Miguel Drag UI Button Alignment Issue" [ref=e2396]':
+                - generic [ref=e2397]: UI Button Alignment Issue
+                - generic [ref=e2398]: "#101"
+                - generic [ref=e2399]: Buttons in the Settings menu are misaligned on smaller screens.
+                - generic [ref=e2400]: Gilberto Miguel
+                - button "Drag UI Button Alignment Issue": ≡
+            - row [ref=e2402]:
+              - 'gridcell "Login Page Redesign #102 Requesting a redesign of the login page to improve user experience. Maia Pettegree Drag Login Page Redesign" [ref=e2403]':
+                - generic [ref=e2404]: Login Page Redesign
+                - generic [ref=e2405]: "#102"
+                - generic [ref=e2406]: Requesting a redesign of the login page to improve user experience.
+                - generic [ref=e2407]: Maia Pettegree
+                - button "Drag Login Page Redesign": ≡
+            - row [ref=e2409]:
+              - 'gridcell "Feature: Dark Mode #104 Implement a dark mode option for improved accessibility and user preference. Sarah Lee Drag Feature: Dark Mode" [ref=e2410]':
+                - generic [ref=e2411]: "Feature: Dark Mode"
+                - generic [ref=e2412]: "#104"
+                - generic [ref=e2413]: Implement a dark mode option for improved accessibility and user preference.
+                - generic [ref=e2414]: Sarah Lee
+                - 'button "Drag Feature: Dark Mode"': ≡
+            - row [ref=e2416]:
+              - 'gridcell "Missing User Profile Pictures #105 Some user profile pictures are not displaying properly in the user dashboard. David Chen Drag Missing User Profile Pictures" [ref=e2417]':
+                - generic [ref=e2418]: Missing User Profile Pictures
+                - generic [ref=e2419]: "#105"
+                - generic [ref=e2420]: Some user profile pictures are not displaying properly in the user dashboard.
+                - generic [ref=e2421]: David Chen
+                - button "Drag Missing User Profile Pictures": ≡
+            - row [ref=e2423]:
+              - 'gridcell "Broken Link on Homepage #107 The \"Learn More\" link on the homepage is leading to a 404 error. Alex Turner Drag Broken Link on Homepage" [ref=e2424]':
+                - generic [ref=e2425]: Broken Link on Homepage
+                - generic [ref=e2426]: "#107"
+                - generic [ref=e2427]: The "Learn More" link on the homepage is leading to a 404 error.
+                - generic [ref=e2428]: Alex Turner
+                - button "Drag Broken Link on Homepage": ≡
+            - row [ref=e2430]:
+              - 'gridcell "Feature: Export to PDF #108 Implement a feature to allow users to export their data to PDF format. Maia Pettegree Drag Feature: Export to PDF" [ref=e2431]':
+                - generic [ref=e2432]: "Feature: Export to PDF"
+                - generic [ref=e2433]: "#108"
+                - generic [ref=e2434]: Implement a feature to allow users to export their data to PDF format.
+                - generic [ref=e2435]: Maia Pettegree
+                - 'button "Drag Feature: Export to PDF"': ≡
+            - row [ref=e2437]:
+              - 'gridcell "Mobile Responsiveness Issue #109 The application is not rendering properly on certain mobile devices. Kevin Williams Drag Mobile Responsiveness Issue" [ref=e2438]':
+                - generic [ref=e2439]: Mobile Responsiveness Issue
+                - generic [ref=e2440]: "#109"
+                - generic [ref=e2441]: The application is not rendering properly on certain mobile devices.
+                - generic [ref=e2442]: Kevin Williams
+                - button "Drag Mobile Responsiveness Issue": ≡
+        - generic [ref=e2444]:
+          - generic [ref=e2445]:
+            - heading "In Progress" [level=3] [ref=e2446]
+            - generic [ref=e2447]: 2 tasks
+          - grid "In Progress" [ref=e2448]:
+            - row [ref=e2449]:
+              - 'gridcell "Database Connection Error #103 Users are experiencing intermittent connection errors when accessing the database. Mike Johnson Drag Database Connection Error" [ref=e2450]':
+                - generic [ref=e2451]: Database Connection Error
+                - generic [ref=e2452]: "#103"
+                - generic [ref=e2453]: Users are experiencing intermittent connection errors when accessing the database.
+                - generic [ref=e2454]: Mike Johnson
+                - button "Drag Database Connection Error": ≡
+            - row [ref=e2456]:
+              - 'gridcell "Feature: Two-Factor Authentication #110 Requesting the addition of two-factor authentication for improved security. Maia Pettegree Drag Feature: Two-Factor Authentication" [ref=e2457]':
+                - generic [ref=e2458]: "Feature: Two-Factor Authentication"
+                - generic [ref=e2459]: "#110"
+                - generic [ref=e2460]: Requesting the addition of two-factor authentication for improved security.
+                - generic [ref=e2461]: Maia Pettegree
+                - 'button "Drag Feature: Two-Factor Authentication"': ≡
+        - generic [ref=e2463]:
+          - generic [ref=e2464]:
+            - heading "Closed" [level=3] [ref=e2465]
+            - generic [ref=e2466]: 1 task
+          - grid "Closed" [ref=e2467]:
+            - row [ref=e2468]:
+              - 'gridcell "Performance Optimization #106 Requesting performance optimization for the application to reduce load times. Sarah Lee Drag Performance Optimization" [ref=e2469]':
+                - generic [ref=e2470]: Performance Optimization
+                - generic [ref=e2471]: "#106"
+                - generic [ref=e2472]: Requesting performance optimization for the application to reduce load times.
+                - generic [ref=e2473]: Sarah Lee
+                - button "Drag Performance Optimization": ≡
+      - link "View example source" [ref=e2475] [cursor=pointer]:
+        - /url: examples/kanban
+    - generic [ref=e2478]:
+      - heading "High quality interactions on all devices." [level=2] [ref=e2479]
+      - paragraph [ref=e2480]: React Aria ensures a great experience for users, no matter their device. All components are optimized for mouse, touch, keyboard, and screen reader interactions, with a meticulous attention to detail that makes your app feel responsive and natural on every platform.
+      - link "Learn more" [ref=e2481] [cursor=pointer]:
+        - /url: quality#interactions
+      - generic [ref=e2484]:
+        - generic [ref=e2485]:
+          - heading "Touch optimized." [level=3] [ref=e2486]
+          - paragraph [ref=e2487]: Micro-interactions like dragging off to cancel a press, long pressing to select, preventing text selection on interactive elements, scroll locking, and multi-touch handling make your app feel native.
+          - switch "Example switch" [checked] [ref=e2491]
+        - generic [ref=e2494]:
+          - heading "Mouse enhanced." [level=3] [ref=e2495]
+          - paragraph [ref=e2496]: Hover interactions only apply when using a mouse – no sticky touch hover states. Mouse features like double click, scroll wheel, tooltips, and cursor feedback enhance your app on desktop.
+          - generic [ref=e2498]:
+            - button "Edit" [ref=e2505]
+            - button "Share" [ref=e2509]
+            - button "Settings" [ref=e2513]
+        - generic [ref=e2525]:
+          - heading "Keyboard friendly." [level=3] [ref=e2526]
+          - paragraph [ref=e2527]: Keyboard interactions are first-class, including arrow key navigation, typeahead, multiple selection modifiers, landmark navigation, and much more.
+          - listbox "Ice cream flavor" [ref=e2614]:
+            - option "Chocolate" [ref=e2615]
+            - option "Mint" [ref=e2616]
+            - option "Strawberry" [ref=e2617]
+            - option "Vanilla" [ref=e2618]
+        - generic [ref=e2619]:
+          - heading "Focus managed." [level=3] [ref=e2620]
+          - paragraph [ref=e2621]: Focus is automatically contained within overlays, restored on close, and moved when list items are deleted. Focus rings appear only when using the keyboard to help users navigate.
+          - button "Account" [ref=e2623]
+    - generic [ref=e2628]:
+      - heading "Accessibility that's truly first-class." [level=2] [ref=e2629]
+      - paragraph [ref=e2630]: React Aria is designed with accessibility as a top priority, and battle tested in production applications. All components are built to work across a wide variety of devices and assistive technologies to ensure the best experience possible for all users.
+      - link "Learn more" [ref=e2631] [cursor=pointer]:
+        - /url: quality#accessibility
+      - generic [ref=e2634]:
+        - generic [ref=e2637]:
+          - generic [ref=e2638]: 8:02 AM
+          - generic [ref=e2648]:
+            - generic [ref=e2649]: Permissions
+            - button "Read Only Permissions" [ref=e2650]:
+              - generic [ref=e2651]: Read Only
+            - combobox [ref=e2657]
+        - generic [ref=e2658]:
+          - heading "ARIA Semantics." [level=3] [ref=e2659]
+          - paragraph [ref=e2660]:
+            - text: Components implement semantics and keyboard behavior according to the W3C
+            - link "ARIA Authoring Practices Guide" [ref=e2661] [cursor=pointer]:
+              - /url: https://www.w3.org/WAI/ARIA/apg/
+            - text: . React Aria builds on this foundation with real-world testing and device support.
+        - generic [ref=e2662]:
+          - heading "Mobile ready." [level=3] [ref=e2663]
+          - paragraph [ref=e2664]: All behaviors work without a keyboard, ensuring touch screen reader users have full access. Additional features such as hidden dismiss buttons in dialogs enable a great experience for mobile users.
+        - generic [ref=e2665]:
+          - heading "Tested. Like, really." [level=3] [ref=e2666]
+          - paragraph [ref=e2667]: All components are extensively tested using many popular screen readers and devices. React Aria normalizes differing behavior between browsers and assistive technologies to ensure all users have equal access.
+    - generic [ref=e2668]:
+      - heading "Ready for an international audience." [level=2] [ref=e2669]
+      - paragraph [ref=e2670]: React Aria is engineered for internationalization out of the box, including translations in over 30 languages, localized date and number formatting and parsing, support for 13 calendar systems, 5 numbering systems, right-to-left layout, and more.
+      - link "Learn more" [ref=e2671] [cursor=pointer]:
+        - /url: quality#internationalization
+      - generic [ref=e2674]:
+        - generic [ref=e2675]:
+          - generic [ref=e2676]:
+            - generic [ref=e2677]: Locale
+            - button "English (United States) Locale" [ref=e2678]:
+              - generic [ref=e2679]: English (United States)
+            - combobox [ref=e2684]
+          - generic [ref=e2685]:
+            - generic [ref=e2686]: Calendar
+            - button "Gregorian Calendar" [ref=e2687]:
+              - generic [ref=e2688]: Gregorian
+            - combobox [ref=e2693]
+          - generic [ref=e2694]:
+            - generic [ref=e2695]: Numbering System
+            - button "Latin Numbering System" [ref=e2696]:
+              - generic [ref=e2697]: Latin
+            - combobox [ref=e2702]
+          - generic [ref=e2703]:
+            - generic [ref=e2704]: Number Format
+            - button "Decimal Number Format" [ref=e2705]:
+              - generic [ref=e2706]: Decimal
+            - combobox [ref=e2711]
+        - generic [ref=e2712]:
+          - application "December 2026" [ref=e2713]:
+            - heading "December 2026" [level=2] [ref=e2715]
+            - generic [ref=e2716]:
+              - generic [ref=e2717]:
+                - button "Previous" [ref=e2718]
+                - heading [level=2] [aria-hidden] [ref=e2721]: December 2026
+                - button "Next" [ref=e2722]
+              - grid "December 2026" [ref=e2725]:
+                - rowgroup [aria-hidden] [ref=e2726]:
+                  - row [ref=e2727]:
+                    - columnheader [ref=e2728]: S
+                    - columnheader [ref=e2729]: M
+                    - columnheader [ref=e2730]: T
+                    - columnheader [ref=e2731]: W
+                    - columnheader [ref=e2732]: T
+                    - columnheader [ref=e2733]: F
+                    - columnheader [ref=e2734]: S
+                - rowgroup [ref=e2735]:
+                  - row [ref=e2736]:
+                    - gridcell [disabled] [ref=e2737]:
+                      - button "Sunday, November 29, 2026" [disabled] [ref=e2738]: "29"
+                    - gridcell [disabled] [ref=e2739]:
+                      - button "Monday, November 30, 2026" [disabled] [ref=e2740]: "30"
+                    - gridcell [ref=e2741]:
+                      - button "Tuesday, December 1, 2026" [ref=e2742]: "1"
+                    - gridcell [ref=e2743]:
+                      - button "Wednesday, December 2, 2026" [ref=e2744]: "2"
+                    - gridcell [ref=e2745]:
+                      - button "Thursday, December 3, 2026" [ref=e2746]: "3"
+                    - gridcell [ref=e2747]:
+                      - button "Friday, December 4, 2026" [ref=e2748]: "4"
+                    - gridcell [ref=e2749]:
+                      - button "Saturday, December 5, 2026" [ref=e2750]: "5"
+                  - row [ref=e2751]:
+                    - gridcell [ref=e2752]:
+                      - button "Sunday, December 6, 2026" [ref=e2753]: "6"
+                    - gridcell [ref=e2754]:
+                      - button "Monday, December 7, 2026" [ref=e2755]: "7"
+                    - gridcell [ref=e2756]:
+                      - button "Tuesday, December 8, 2026" [ref=e2757]: "8"
+                    - gridcell [ref=e2758]:
+                      - button "Wednesday, December 9, 2026" [ref=e2759]: "9"
+                    - gridcell [selected] [ref=e2760]:
+                      - button "Today, Thursday, December 10, 2026 selected" [ref=e2761]: "10"
+                    - gridcell [ref=e2762]:
+                      - button "Friday, December 11, 2026" [ref=e2763]: "11"
+                    - gridcell [ref=e2764]:
+                      - button "Saturday, December 12, 2026" [ref=e2765]: "12"
+                  - row [ref=e2766]:
+                    - gridcell [ref=e2767]:
+                      - button "Sunday, December 13, 2026" [ref=e2768]: "13"
+                    - gridcell [ref=e2769]:
+                      - button "Monday, December 14, 2026" [ref=e2770]: "14"
+                    - gridcell [ref=e2771]:
+                      - button "Tuesday, December 15, 2026" [ref=e2772]: "15"
+                    - gridcell [ref=e2773]:
+                      - button "Wednesday, December 16, 2026" [ref=e2774]: "16"
+                    - gridcell [ref=e2775]:
+                      - button "Thursday, December 17, 2026" [ref=e2776]: "17"
+                    - gridcell [ref=e2777]:
+                      - button "Friday, December 18, 2026" [ref=e2778]: "18"
+                    - gridcell [ref=e2779]:
+                      - button "Saturday, December 19, 2026" [ref=e2780]: "19"
+                  - row [ref=e2781]:
+                    - gridcell [ref=e2782]:
+                      - button "Sunday, December 20, 2026" [ref=e2783]: "20"
+                    - gridcell [ref=e2784]:
+                      - button "Monday, December 21, 2026" [ref=e2785]: "21"
+                    - gridcell [ref=e2786]:
+                      - button "Tuesday, December 22, 2026" [ref=e2787]: "22"
+                    - gridcell [ref=e2788]:
+                      - button "Wednesday, December 23, 2026" [ref=e2789]: "23"
+                    - gridcell [ref=e2790]:
+                      - button "Thursday, December 24, 2026" [ref=e2791]: "24"
+                    - gridcell [ref=e2792]:
+                      - button "Friday, December 25, 2026" [ref=e2793]: "25"
+                    - gridcell [ref=e2794]:
+                      - button "Saturday, December 26, 2026" [ref=e2795]: "26"
+                  - row [ref=e2796]:
+                    - gridcell [ref=e2797]:
+                      - button "Sunday, December 27, 2026" [ref=e2798]: "27"
+                    - gridcell [ref=e2799]:
+                      - button "Monday, December 28, 2026" [ref=e2800]: "28"
+                    - gridcell [ref=e2801]:
+                      - button "Tuesday, December 29, 2026" [ref=e2802]: "29"
+                    - gridcell [ref=e2803]:
+                      - button "Wednesday, December 30, 2026" [ref=e2804]: "30"
+                    - gridcell [ref=e2805]:
+                      - button "Thursday, December 31, 2026" [ref=e2806]: "31"
+                    - gridcell [disabled] [ref=e2807]:
+                      - button "Friday, January 1, 2027" [disabled] [ref=e2808]: "1"
+                    - gridcell [disabled] [ref=e2809]:
+                      - button "Saturday, January 2, 2027" [disabled] [ref=e2810]: "2"
+            - button "Next" [ref=e2812]
+          - generic [ref=e2813]:
+            - generic [ref=e2814]:
+              - generic [ref=e2815]: Number
+              - group [ref=e2816]:
+                - textbox "Number" [ref=e2817]: 1,234
+                - generic [ref=e2818]:
+                  - button "Increase Number" [ref=e2819]
+                  - button "Decrease Number" [ref=e2823]
+            - generic [ref=e2826]:
+              - generic [ref=e2827]: Date and Time
+              - group [ref=e2828]:
+                - spinbutton "month, Date and Time" [ref=e2829]: "12"
+                - text: /
+                - spinbutton "day, Date and Time" [ref=e2830]: "10"
+                - text: /
+                - spinbutton "year, Date and Time" [ref=e2831]: "2026"
+                - text: ","
+                - spinbutton "hour, Date and Time" [ref=e2832]: "8"
+                - text: ":"
+                - spinbutton "minute, Date and Time" [ref=e2833]: "02"
+                - spinbutton "AM/PM, Date and Time" [ref=e2834]: AM
+                - textbox "time zone, Date and Time" [ref=e2835]
+            - textbox [ref=e2837]: 2026-12-10T08:02:51.859
+    - generic [ref=e2838]:
+      - heading "Customizable to the max." [level=2] [ref=e2839]
+      - paragraph [ref=e2840]: React Aria offers a flexible and scalable API that lets you dive as deep into the details as you like. Start with high-level components with a built-in DOM structure and simple styling API, compose custom patterns with contexts, and for the ultimate control, drop down to the low-level Hook-based API. Mix and match as needed.
+      - link "Learn more" [ref=e2841] [cursor=pointer]:
+        - /url: customization
+      - generic [ref=e2844]:
+        - generic [ref=e2845]:
+          - heading "Reuse styles." [level=3] [ref=e2846]
+          - paragraph [ref=e2847]: React Aria's API is designed around composition, enabling you to share common components between patterns, or even use them standalone. No need to duplicate styling code.
+          - generic [ref=e2848]:
+            - code [ref=e2852]: <Select > <Label>Permissions</Label> <Button > <SelectValue /> <span >▼</span > </Button > <Popover> <ListBox> <ListBoxItem>Read Only</ListBoxItem> <ListBoxItem>Edit</ListBoxItem> <ListBoxItem>Admin</ListBoxItem> </ListBox> </Popover> </Select >
+            - code [ref=e2856]: <ComboBox > <Label>Permissions</Label> <Group > <Input /> <Button >▼</Button > </Group > <Popover> <ListBox> <ListBoxItem>Read Only</ListBoxItem> <ListBoxItem>Edit</ListBoxItem> <ListBoxItem>Admin</ListBoxItem> </ListBox> </Popover> </ComboBox >
+        - generic [ref=e2857]:
+          - heading "Build custom patterns." [level=3] [ref=e2858]
+          - paragraph [ref=e2859]: Use the exported contexts for each component to build your own custom patterns with compositional APIs just like React Aria's built-in components.
+          - code [ref=e2862]: "// A Stepper component with customizable buttons. function Stepper({children}) { let [value, setValue] = useState(0); return ( <ButtonContext.Provider value={{ slots: { decrement: {onPress: () => setValue(value - 1)}, increment: {onPress: () => setValue(value + 1)} } }}> <TextContext.Provider value={{children: value}}> {children} </TextContext.Provider> </ButtonContext.Provider> ); } <Stepper> <Button slot=\"decrement\">-</Button> <Text /> <Button slot=\"increment\">+</Button> </Stepper>"
+        - generic [ref=e2863]:
+          - heading "Customize component parts." [level=3] [ref=e2864]
+          - paragraph [ref=e2865]: React Aria's contexts let you extend components with new features, or even replace individual parts with totally custom implementations.
+          - code [ref=e2868]: "// Add a clear button to a DatePicker. function DatePickerClearButton() { let state = useContext(DatePickerStateContext); return ( <Button slot={null} aria-label=\"Clear\" onPress={() => state.setValue(null)}> ✕ </Button> ); } <DatePicker> <Label>Date</Label> <Group> <DateInput> {segment => <DateSegment segment={segment} />} </DateInput> <DatePickerClearButton /> <Button>▼</Button> </Group> <Popover> <Dialog> <Calendar> <header> <Button slot=\"previous\">◀</Button> <Heading /> <Button slot=\"next\">▶</Button> </header> <CalendarGrid> {date => <CalendarCell date={date} />} </CalendarGrid> </Calendar> </Dialog> </Popover> </DatePicker>"
+        - generic [ref=e2869]:
+          - heading "Get complete control with hooks." [level=3] [ref=e2870]
+          - paragraph [ref=e2871]: Drop down to the low-level Hook-based API to intercept events, override behavior, customize DOM elements, and much more. Mix and match components and hooks as needed.
+          - code [ref=e2874]: "import {useCalendarGrid} from 'react-aria/useCalendar'; // Custom calendar that displays one week at a time. function WeekCalendarGrid(props) { let state = useContext(CalendarStateContext); let {gridProps} = useCalendarGrid(props, state); return ( <table {...gridProps}> <tbody> <tr> {state.getDatesInWeek(0).map((date, i) => <CalendarCell key={i} date={date} /> )} </tr> </tbody> </table> ); } <Calendar visibleDuration={{weeks: 1}}> <Button slot=\"previous\">◀</Button> <WeekCalendarGrid /> <Button slot=\"next\">▶</Button> </Calendar>"
+    - generic [ref=e2875]:
+      - heading "Ready to get started?" [level=2] [ref=e2876]
+      - generic [ref=e2877]:
+        - link [ref=e2878] [cursor=pointer]:
+          - /url: getting-started
+          - heading "Install and Setup" [level=3] [ref=e2879]
+          - paragraph [ref=e2882]: Learn how to install and setup React Aria in your project, and build and style a component.
+        - button [ref=e2884] [cursor=pointer]:
+          - heading "View Components" [level=3] [ref=e2885]
+          - paragraph [ref=e2888]: See an overview of all of the components and hooks offered by React Aria.
+        - link [ref=e2889] [cursor=pointer]:
+          - /url: examples/
+          - heading "Explore Examples" [level=3] [ref=e2890]
+          - paragraph [ref=e2893]: Check out some fully styled examples showing what is possible with React Aria.
+  - contentinfo [ref=e2894]:
+    - separator [ref=e2895]
+    - list [ref=e2896]:
+      - listitem [ref=e2897]: Copyright © 2026 Adobe. All rights reserved./
+      - listitem [ref=e2898]:
+        - link "Privacy" [ref=e2899] [cursor=pointer]:
+          - /url: //www.adobe.com/privacy.html
+        - text: //
+      - listitem [ref=e2900]:
+        - link "Terms of Use" [ref=e2901] [cursor=pointer]:
+          - /url: //www.adobe.com/legal/terms.html
+        - text: //
+      - listitem [ref=e2902]:
+        - link "Cookies" [ref=e2903] [cursor=pointer]:
+          - /url: //www.adobe.com/privacy/cookies.html
+        - text: //
+      - listitem [ref=e2904]:
+        - link "Do not sell my personal information" [ref=e2905] [cursor=pointer]:
+          - /url: //www.adobe.com/privacy/ca-rights.html

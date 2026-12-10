@@ -1,0 +1,1825 @@
+{
+ "meta": {
+  "exp": "exp3-upgrade",
+  "variant": "mui9-prod-run2",
+  "url": "http://127.0.0.1:5104/",
+  "finalUrl": "http://127.0.0.1:5104/",
+  "title": "exp3 mui9",
+  "capturedAt": "2026-12-10T07:57:06.212Z",
+  "playwright": "1.63.0",
+  "browser": "chromium 158.0.8127.88",
+  "project": "mui9",
+  "mode": "prod",
+  "versions": {
+   "react": "19.3.1",
+   "react-dom": "19.3.1",
+   "@mui/material": "9.6.0",
+   "@emotion/react": "11.14.0",
+   "@emotion/styled": "11.14.1",
+   "vite": "8.4.2",
+   "@vitejs/plugin-react": "6.3.1"
+  },
+  "buildMs": 341,
+  "steps": [
+   {
+    "do": "mouseAway"
+   },
+   {
+    "do": "snapshot",
+    "label": "settled",
+    "settle": 800
+   }
+  ],
+  "consoleMessages": [],
+  "durationMs": 2448
+ },
+ "head": {
+  "styleCount": 1,
+  "styleInHead": 1,
+  "dataStyled": 0,
+  "dataEmotion": [
+   "css"
+  ],
+  "dataViteDevId": 0,
+  "dataCssHash": 0,
+  "dataTokenHash": 0,
+  "styleAttrNames": {
+   "data-emotion": 1,
+   "data-s": 1
+  },
+  "linkStylesheets": [],
+  "styles": [
+   {
+    "inHead": true,
+    "attrs": {
+     "data-emotion": "css",
+     "data-s": ""
+    },
+    "textLen": 0,
+    "sheetRules": 125
+   }
+  ]
+ },
+ "snapshots": {
+  "initial": {
+   "regions": {
+    "topnav": {
+     "selector": "[data-exp-region=\"topnav\"]",
+     "exclude": null,
+     "elementCount": 11,
+     "elements": [
+      {
+       "path": "header:1",
+       "depth": 0,
+       "tag": "header",
+       "text": "Acme Home Products Pricing About",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiPaper-root",
+        "MuiPaper-elevation",
+        "MuiPaper-elevation4",
+        "MuiAppBar-root",
+        "MuiAppBar-colorPrimary",
+        "MuiAppBar-positionStatic",
+        "css-1fmwl5v"
+       ],
+       "attrs": {
+        "class": "MuiPaper-root MuiPaper-elevation MuiPaper-elevation4 MuiAppBar-root MuiAppBar-colorPrimary MuiAppBar-positionStatic css-1fmwl5v"
+       },
+       "styleLen": 116,
+       "visible": true
+      },
+      {
+       "path": "header:1>div:1",
+       "depth": 1,
+       "tag": "div",
+       "text": "Acme Home Products Pricing About",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiToolbar-root",
+        "MuiToolbar-gutters",
+        "MuiToolbar-regular",
+        "css-awgou1"
+       ],
+       "attrs": {
+        "class": "MuiToolbar-root MuiToolbar-gutters MuiToolbar-regular css-awgou1"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "header:1>div:1>span:1",
+       "depth": 2,
+       "tag": "span",
+       "text": "Acme",
+       "ownText": "Acme",
+       "id": null,
+       "classList": [
+        "MuiTypography-root",
+        "MuiTypography-h6",
+        "css-1iquiup"
+       ],
+       "attrs": {
+        "class": "MuiTypography-root MuiTypography-h6 css-1iquiup"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "header:1>div:1>div:1",
+       "depth": 2,
+       "tag": "div",
+       "text": "Home Products Pricing About",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiTabs-root",
+        "css-1tfef"
+       ],
+       "attrs": {
+        "class": "MuiTabs-root css-1tfef"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "header:1>div:1>div:1>div:1",
+       "depth": 3,
+       "tag": "div",
+       "text": "Home Products Pricing About",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiTabs-scroller",
+        "MuiTabs-fixed",
+        "css-w94xpu"
+       ],
+       "attrs": {
+        "class": "MuiTabs-scroller MuiTabs-fixed css-w94xpu"
+       },
+       "styleLen": 37,
+       "visible": true
+      },
+      {
+       "path": "header:1>div:1>div:1>div:1>div:1",
+       "depth": 4,
+       "tag": "div",
+       "text": "Home Products Pricing About",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiTabs-list",
+        "css-162tvoi"
+       ],
+       "attrs": {
+        "aria-label": "Top navigation",
+        "role": "tablist",
+        "class": "MuiTabs-list css-162tvoi"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "header:1>div:1>div:1>div:1>div:1>button:1",
+       "depth": 5,
+       "tag": "button",
+       "text": "Home",
+       "ownText": "Home",
+       "id": null,
+       "classList": [
+        "MuiButtonBase-root",
+        "MuiTab-root",
+        "MuiTab-textColorInherit",
+        "Mui-selected",
+        "css-1lb9ru1"
+       ],
+       "attrs": {
+        "class": "MuiButtonBase-root MuiTab-root MuiTab-textColorInherit Mui-selected css-1lb9ru1",
+        "tabindex": "0",
+        "type": "button",
+        "role": "tab",
+        "aria-selected": "true"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "header:1>div:1>div:1>div:1>div:1>button:2",
+       "depth": 5,
+       "tag": "button",
+       "text": "Products",
+       "ownText": "Products",
+       "id": null,
+       "classList": [
+        "MuiButtonBase-root",
+        "MuiTab-root",
+        "MuiTab-textColorInherit",
+        "css-1lb9ru1"
+       ],
+       "attrs": {
+        "class": "MuiButtonBase-root MuiTab-root MuiTab-textColorInherit css-1lb9ru1",
+        "tabindex": "-1",
+        "type": "button",
+        "role": "tab",
+        "aria-selected": "false"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "header:1>div:1>div:1>div:1>div:1>button:3",
+       "depth": 5,
+       "tag": "button",
+       "text": "Pricing",
+       "ownText": "Pricing",
+       "id": null,
+       "classList": [
+        "MuiButtonBase-root",
+        "MuiTab-root",
+        "MuiTab-textColorInherit",
+        "css-1lb9ru1"
+       ],
+       "attrs": {
+        "class": "MuiButtonBase-root MuiTab-root MuiTab-textColorInherit css-1lb9ru1",
+        "tabindex": "-1",
+        "type": "button",
+        "role": "tab",
+        "aria-selected": "false"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "header:1>div:1>div:1>div:1>div:1>button:4",
+       "depth": 5,
+       "tag": "button",
+       "text": "About",
+       "ownText": "About",
+       "id": null,
+       "classList": [
+        "MuiButtonBase-root",
+        "MuiTab-root",
+        "MuiTab-textColorInherit",
+        "css-1lb9ru1"
+       ],
+       "attrs": {
+        "class": "MuiButtonBase-root MuiTab-root MuiTab-textColorInherit css-1lb9ru1",
+        "tabindex": "-1",
+        "type": "button",
+        "role": "tab",
+        "aria-selected": "false"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "header:1>div:1>div:1>div:1>span:1",
+       "depth": 4,
+       "tag": "span",
+       "text": "",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiTabs-indicator",
+        "css-pnbvwb"
+       ],
+       "attrs": {
+        "class": "MuiTabs-indicator css-pnbvwb"
+       },
+       "styleLen": 23,
+       "visible": true
+      }
+     ],
+     "outerHTML": "<div data-exp-region=\"topnav\"><header class=\"MuiPaper-root MuiPaper-elevation MuiPaper-elevation4 MuiAppBar-root MuiAppBar-colorPrimary MuiAppBar-positionStatic css-1fmwl5v\" style=\"--Paper-shadow: 0px 2px 4px -1px rgba(0,0,0,0.2),0px 4px 5px 0px rgba(0,0,0,0.14),0px 1px 10px 0px rgba(0,0,0,0.12);\"><div class=\"MuiToolbar-root MuiToolbar-gutters MuiToolbar-regular css-awgou1\"><span class=\"MuiTypography-root MuiTypography-h6 css-1iquiup\">Acme</span><div class=\"MuiTabs-root css-1tfef\"><div class=\"MuiTabs-scroller MuiTabs-fixed css-w94xpu\" style=\"overflow: hidden; margin-bottom: 0px;\"><div aria-label=\"Top navigation\" role=\"tablist\" class=\"MuiTabs-list css-162tvoi\"><button class=\"MuiButtonBase-root MuiTab-root MuiTab-textColorInherit Mui-selected css-1lb9ru1\" tabindex=\"0\" type=\"button\" role=\"tab\" aria-selected=\"true\">Home</button><button class=\"MuiButtonBase-root MuiTab-root MuiTab-textColorInherit css-1lb9ru1\" tabindex=\"-1\" type=\"button\" role=\"tab\" aria-selected=\"false\">Products</button><button class=\"MuiButtonBase-root MuiTab-root MuiTab-textColorInherit css-1lb9ru1\" tabindex=\"-1\" type=\"button\" role=\"tab\" aria-selected=\"false\">Pricing</button><button class=\"MuiButtonBase-root MuiTab-root MuiTab-textColorInherit css-1lb9ru1\" tabindex=\"-1\" type=\"button\" role=\"tab\" aria-selected=\"false\">About</button></div><span class=\"MuiTabs-indicator css-pnbvwb\" style=\"left: 0px; width: 90px;\"></span></div></div></div></header></div>",
+     "ariaSnapshot": "- banner:\n  - text: Acme\n  - tablist \"Top navigation\":\n    - tab \"Home\" [selected]\n    - tab \"Products\"\n    - tab \"Pricing\"\n    - tab \"About\""
+    },
+    "sidemenu": {
+     "selector": "[data-exp-region=\"sidemenu\"]",
+     "exclude": null,
+     "elementCount": 28,
+     "elements": [
+      {
+       "path": "div:1",
+       "depth": 0,
+       "tag": "div",
+       "text": "Dashboard Orders Customers Active Archived Reports Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiDrawer-root",
+        "MuiDrawer-anchorLeft",
+        "MuiDrawer-docked",
+        "css-43rrfv"
+       ],
+       "attrs": {
+        "class": "MuiDrawer-root MuiDrawer-anchorLeft MuiDrawer-docked css-43rrfv"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1",
+       "depth": 1,
+       "tag": "div",
+       "text": "Dashboard Orders Customers Active Archived Reports Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiPaper-root",
+        "MuiPaper-elevation",
+        "MuiPaper-elevation0",
+        "MuiDrawer-paper",
+        "css-mdxzat"
+       ],
+       "attrs": {
+        "class": "MuiPaper-root MuiPaper-elevation MuiPaper-elevation0 MuiDrawer-paper css-mdxzat"
+       },
+       "styleLen": 21,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1",
+       "depth": 2,
+       "tag": "nav",
+       "text": "Dashboard Orders Customers Active Archived Reports Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiList-root",
+        "MuiList-padding",
+        "css-1wduhak"
+       ],
+       "attrs": {
+        "class": "MuiList-root MuiList-padding css-1wduhak",
+        "aria-label": "Side menu"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:1",
+       "depth": 3,
+       "tag": "div",
+       "text": "Dashboard",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiButtonBase-root",
+        "MuiListItemButton-root",
+        "MuiListItemButton-gutters",
+        "Mui-selected",
+        "css-1bk9jam"
+       ],
+       "attrs": {
+        "class": "MuiButtonBase-root MuiListItemButton-root MuiListItemButton-gutters Mui-selected css-1bk9jam",
+        "tabindex": "0",
+        "role": "button"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:1>div:1",
+       "depth": 4,
+       "tag": "div",
+       "text": "Dashboard",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiListItemText-root",
+        "css-14rdsw0"
+       ],
+       "attrs": {
+        "class": "MuiListItemText-root css-14rdsw0"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:1>div:1>span:1",
+       "depth": 5,
+       "tag": "span",
+       "text": "Dashboard",
+       "ownText": "Dashboard",
+       "id": null,
+       "classList": [
+        "MuiTypography-root",
+        "MuiTypography-body1",
+        "MuiListItemText-primary",
+        "css-fyswvn"
+       ],
+       "attrs": {
+        "class": "MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-fyswvn"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:2",
+       "depth": 3,
+       "tag": "div",
+       "text": "Orders",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiButtonBase-root",
+        "MuiListItemButton-root",
+        "MuiListItemButton-gutters",
+        "css-1bk9jam"
+       ],
+       "attrs": {
+        "class": "MuiButtonBase-root MuiListItemButton-root MuiListItemButton-gutters css-1bk9jam",
+        "tabindex": "0",
+        "role": "button"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:2>div:1",
+       "depth": 4,
+       "tag": "div",
+       "text": "Orders",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiListItemText-root",
+        "css-14rdsw0"
+       ],
+       "attrs": {
+        "class": "MuiListItemText-root css-14rdsw0"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:2>div:1>span:1",
+       "depth": 5,
+       "tag": "span",
+       "text": "Orders",
+       "ownText": "Orders",
+       "id": null,
+       "classList": [
+        "MuiTypography-root",
+        "MuiTypography-body1",
+        "MuiListItemText-primary",
+        "css-fyswvn"
+       ],
+       "attrs": {
+        "class": "MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-fyswvn"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:3",
+       "depth": 3,
+       "tag": "div",
+       "text": "Customers",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiButtonBase-root",
+        "MuiListItemButton-root",
+        "MuiListItemButton-gutters",
+        "css-1bk9jam"
+       ],
+       "attrs": {
+        "class": "MuiButtonBase-root MuiListItemButton-root MuiListItemButton-gutters css-1bk9jam",
+        "tabindex": "0",
+        "role": "button"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:3>div:1",
+       "depth": 4,
+       "tag": "div",
+       "text": "Customers",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiListItemText-root",
+        "css-14rdsw0"
+       ],
+       "attrs": {
+        "class": "MuiListItemText-root css-14rdsw0"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:3>div:1>span:1",
+       "depth": 5,
+       "tag": "span",
+       "text": "Customers",
+       "ownText": "Customers",
+       "id": null,
+       "classList": [
+        "MuiTypography-root",
+        "MuiTypography-body1",
+        "MuiListItemText-primary",
+        "css-fyswvn"
+       ],
+       "attrs": {
+        "class": "MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-fyswvn"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:4",
+       "depth": 3,
+       "tag": "div",
+       "text": "Active Archived",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiCollapse-root",
+        "MuiCollapse-vertical",
+        "MuiCollapse-entered",
+        "css-1cbf1l2"
+       ],
+       "attrs": {
+        "class": "MuiCollapse-root MuiCollapse-vertical MuiCollapse-entered css-1cbf1l2"
+       },
+       "styleLen": 16,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:4>div:1",
+       "depth": 4,
+       "tag": "div",
+       "text": "Active Archived",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiCollapse-wrapper",
+        "MuiCollapse-vertical",
+        "css-15830to"
+       ],
+       "attrs": {
+        "class": "MuiCollapse-wrapper MuiCollapse-vertical css-15830to"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:4>div:1>div:1",
+       "depth": 5,
+       "tag": "div",
+       "text": "Active Archived",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiCollapse-wrapperInner",
+        "MuiCollapse-vertical",
+        "css-9vd5ud"
+       ],
+       "attrs": {
+        "class": "MuiCollapse-wrapperInner MuiCollapse-vertical css-9vd5ud"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:4>div:1>div:1>div:1",
+       "depth": 6,
+       "tag": "div",
+       "text": "Active Archived",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiList-root",
+        "css-11fhglq"
+       ],
+       "attrs": {
+        "class": "MuiList-root css-11fhglq"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:4>div:1>div:1>div:1>div:1",
+       "depth": 7,
+       "tag": "div",
+       "text": "Active",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiButtonBase-root",
+        "MuiListItemButton-root",
+        "MuiListItemButton-gutters",
+        "css-1wjwequ"
+       ],
+       "attrs": {
+        "class": "MuiButtonBase-root MuiListItemButton-root MuiListItemButton-gutters css-1wjwequ",
+        "tabindex": "0",
+        "role": "button"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:4>div:1>div:1>div:1>div:1>div:1",
+       "depth": 8,
+       "tag": "div",
+       "text": "Active",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiListItemText-root",
+        "css-14rdsw0"
+       ],
+       "attrs": {
+        "class": "MuiListItemText-root css-14rdsw0"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:4>div:1>div:1>div:1>div:1>div:1>span:1",
+       "depth": 9,
+       "tag": "span",
+       "text": "Active",
+       "ownText": "Active",
+       "id": null,
+       "classList": [
+        "MuiTypography-root",
+        "MuiTypography-body1",
+        "MuiListItemText-primary",
+        "css-fyswvn"
+       ],
+       "attrs": {
+        "class": "MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-fyswvn"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:4>div:1>div:1>div:1>div:2",
+       "depth": 7,
+       "tag": "div",
+       "text": "Archived",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiButtonBase-root",
+        "MuiListItemButton-root",
+        "MuiListItemButton-gutters",
+        "css-1wjwequ"
+       ],
+       "attrs": {
+        "class": "MuiButtonBase-root MuiListItemButton-root MuiListItemButton-gutters css-1wjwequ",
+        "tabindex": "0",
+        "role": "button"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:4>div:1>div:1>div:1>div:2>div:1",
+       "depth": 8,
+       "tag": "div",
+       "text": "Archived",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiListItemText-root",
+        "css-14rdsw0"
+       ],
+       "attrs": {
+        "class": "MuiListItemText-root css-14rdsw0"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:4>div:1>div:1>div:1>div:2>div:1>span:1",
+       "depth": 9,
+       "tag": "span",
+       "text": "Archived",
+       "ownText": "Archived",
+       "id": null,
+       "classList": [
+        "MuiTypography-root",
+        "MuiTypography-body1",
+        "MuiListItemText-primary",
+        "css-fyswvn"
+       ],
+       "attrs": {
+        "class": "MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-fyswvn"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:5",
+       "depth": 3,
+       "tag": "div",
+       "text": "Reports",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiButtonBase-root",
+        "MuiListItemButton-root",
+        "MuiListItemButton-gutters",
+        "css-1bk9jam"
+       ],
+       "attrs": {
+        "class": "MuiButtonBase-root MuiListItemButton-root MuiListItemButton-gutters css-1bk9jam",
+        "tabindex": "0",
+        "role": "button"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:5>div:1",
+       "depth": 4,
+       "tag": "div",
+       "text": "Reports",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiListItemText-root",
+        "css-14rdsw0"
+       ],
+       "attrs": {
+        "class": "MuiListItemText-root css-14rdsw0"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:5>div:1>span:1",
+       "depth": 5,
+       "tag": "span",
+       "text": "Reports",
+       "ownText": "Reports",
+       "id": null,
+       "classList": [
+        "MuiTypography-root",
+        "MuiTypography-body1",
+        "MuiListItemText-primary",
+        "css-fyswvn"
+       ],
+       "attrs": {
+        "class": "MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-fyswvn"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:6",
+       "depth": 3,
+       "tag": "div",
+       "text": "Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiButtonBase-root",
+        "MuiListItemButton-root",
+        "MuiListItemButton-gutters",
+        "css-1bk9jam"
+       ],
+       "attrs": {
+        "class": "MuiButtonBase-root MuiListItemButton-root MuiListItemButton-gutters css-1bk9jam",
+        "tabindex": "0",
+        "role": "button"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:6>div:1",
+       "depth": 4,
+       "tag": "div",
+       "text": "Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiListItemText-root",
+        "css-14rdsw0"
+       ],
+       "attrs": {
+        "class": "MuiListItemText-root css-14rdsw0"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:6>div:1>span:1",
+       "depth": 5,
+       "tag": "span",
+       "text": "Settings",
+       "ownText": "Settings",
+       "id": null,
+       "classList": [
+        "MuiTypography-root",
+        "MuiTypography-body1",
+        "MuiListItemText-primary",
+        "css-fyswvn"
+       ],
+       "attrs": {
+        "class": "MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-fyswvn"
+       },
+       "styleLen": 0,
+       "visible": true
+      }
+     ],
+     "outerHTML": "<div data-exp-region=\"sidemenu\"><div class=\"MuiDrawer-root MuiDrawer-anchorLeft MuiDrawer-docked css-43rrfv\"><div class=\"MuiPaper-root MuiPaper-elevation MuiPaper-elevation0 MuiDrawer-paper css-mdxzat\" style=\"--Paper-shadow: none;\"><nav class=\"MuiList-root MuiList-padding css-1wduhak\" aria-label=\"Side menu\"><div class=\"MuiButtonBase-root MuiListItemButton-root MuiListItemButton-gutters Mui-selected css-1bk9jam\" tabindex=\"0\" role=\"button\"><div class=\"MuiListItemText-root css-14rdsw0\"><span class=\"MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-fyswvn\">Dashboard</span></div></div><div class=\"MuiButtonBase-root MuiListItemButton-root MuiListItemButton-gutters css-1bk9jam\" tabindex=\"0\" role=\"button\"><div class=\"MuiListItemText-root css-14rdsw0\"><span class=\"MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-fyswvn\">Orders</span></div></div><div class=\"MuiButtonBase-root MuiListItemButton-root MuiListItemButton-gutters css-1bk9jam\" tabindex=\"0\" role=\"button\"><div class=\"MuiListItemText-root css-14rdsw0\"><span class=\"MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-fyswvn\">Customers</span></div></div><div class=\"MuiCollapse-root MuiCollapse-vertical MuiCollapse-entered css-1cbf1l2\" style=\"min-height: 0px;\"><div class=\"MuiCollapse-wrapper MuiCollapse-vertical css-15830to\"><div class=\"MuiCollapse-wrapperInner MuiCollapse-vertical css-9vd5ud\"><div class=\"MuiList-root css-11fhglq\"><div class=\"MuiButtonBase-root MuiListItemButton-root MuiListItemButton-gutters css-1wjwequ\" tabindex=\"0\" role=\"button\"><div class=\"MuiListItemText-root css-14rdsw0\"><span class=\"MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-fyswvn\">Active</span></div></div><div class=\"MuiButtonBase-root MuiListItemButton-root MuiListItemButton-gutters css-1wjwequ\" tabindex=\"0\" role=\"button\"><div class=\"MuiListItemText-root css-14rdsw0\"><span class=\"MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-fyswvn\">Archived</span></div></div></div></div></div></div><div class=\"MuiButtonBase-root MuiListItemButton-root MuiListItemButton-gutters css-1bk9jam\" tabindex=\"0\" role=\"button\"><div class=\"MuiListItemText-root css-14rdsw0\"><span class=\"MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-fyswvn\">Reports</span></div></div><div class=\"MuiButtonBase-root MuiListItemButton-root MuiListItemButton-gutters css-1bk9jam\" tabindex=\"0\" role=\"button\"><div class=\"MuiListItemText-root css-14rdsw0\"><span class=\"MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-fyswvn\">Settings</span></div></div></nav></div></div></div>",
+     "ariaSnapshot": "- navigation \"Side menu\":\n  - button \"Dashboard\"\n  - button \"Orders\"\n  - button \"Customers\"\n  - button \"Active\"\n  - button \"Archived\"\n  - button \"Reports\"\n  - button \"Settings\""
+    },
+    "content": {
+     "selector": "[data-exp-region=\"content\"]",
+     "exclude": null,
+     "elementCount": 3,
+     "elements": [
+      {
+       "path": "button:1",
+       "depth": 0,
+       "tag": "button",
+       "text": "Save",
+       "ownText": "Save",
+       "id": null,
+       "classList": [
+        "MuiButtonBase-root",
+        "MuiButton-root",
+        "MuiButton-contained",
+        "MuiButton-sizeMedium",
+        "MuiButton-colorPrimary",
+        "css-1sbna68"
+       ],
+       "attrs": {
+        "class": "MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-sizeMedium MuiButton-colorPrimary css-1sbna68",
+        "tabindex": "0",
+        "type": "button"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "button:2",
+       "depth": 0,
+       "tag": "button",
+       "text": "Cancel",
+       "ownText": "Cancel",
+       "id": null,
+       "classList": [
+        "MuiButtonBase-root",
+        "MuiButton-root",
+        "MuiButton-outlined",
+        "MuiButton-sizeMedium",
+        "MuiButton-colorPrimary",
+        "css-1j8db1z"
+       ],
+       "attrs": {
+        "class": "MuiButtonBase-root MuiButton-root MuiButton-outlined MuiButton-sizeMedium MuiButton-colorPrimary css-1j8db1z",
+        "tabindex": "0",
+        "type": "button"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "button:3",
+       "depth": 0,
+       "tag": "button",
+       "text": "Delete",
+       "ownText": "Delete",
+       "id": null,
+       "classList": [
+        "MuiButtonBase-root",
+        "MuiButton-root",
+        "MuiButton-contained",
+        "MuiButton-sizeMedium",
+        "MuiButton-colorError",
+        "css-13v56fg"
+       ],
+       "attrs": {
+        "class": "MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-sizeMedium MuiButton-colorError css-13v56fg",
+        "tabindex": "0",
+        "type": "button"
+       },
+       "styleLen": 0,
+       "visible": true
+      }
+     ],
+     "outerHTML": "<div data-exp-region=\"content\" style=\"padding: 24px;\"><button class=\"MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-sizeMedium MuiButton-colorPrimary css-1sbna68\" tabindex=\"0\" type=\"button\">Save</button><button class=\"MuiButtonBase-root MuiButton-root MuiButton-outlined MuiButton-sizeMedium MuiButton-colorPrimary css-1j8db1z\" tabindex=\"0\" type=\"button\">Cancel</button><button class=\"MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-sizeMedium MuiButton-colorError css-13v56fg\" tabindex=\"0\" type=\"button\">Delete</button></div>",
+     "ariaSnapshot": "- button \"Save\"\n- button \"Cancel\"\n- button \"Delete\""
+    }
+   },
+   "head": {
+    "styleCount": 1,
+    "styleInHead": 1,
+    "dataStyled": 0,
+    "dataEmotion": [
+     "css"
+    ],
+    "dataViteDevId": 0,
+    "dataCssHash": 0,
+    "dataTokenHash": 0,
+    "styleAttrNames": {
+     "data-emotion": 1,
+     "data-s": 1
+    },
+    "linkStylesheets": [],
+    "styles": [
+     {
+      "inHead": true,
+      "attrs": {
+       "data-emotion": "css",
+       "data-s": ""
+      },
+      "textLen": 0,
+      "sheetRules": 125
+     }
+    ]
+   }
+  },
+  "settled": {
+   "regions": {
+    "topnav": {
+     "selector": "[data-exp-region=\"topnav\"]",
+     "exclude": null,
+     "elementCount": 11,
+     "elements": [
+      {
+       "path": "header:1",
+       "depth": 0,
+       "tag": "header",
+       "text": "Acme Home Products Pricing About",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiPaper-root",
+        "MuiPaper-elevation",
+        "MuiPaper-elevation4",
+        "MuiAppBar-root",
+        "MuiAppBar-colorPrimary",
+        "MuiAppBar-positionStatic",
+        "css-1fmwl5v"
+       ],
+       "attrs": {
+        "class": "MuiPaper-root MuiPaper-elevation MuiPaper-elevation4 MuiAppBar-root MuiAppBar-colorPrimary MuiAppBar-positionStatic css-1fmwl5v"
+       },
+       "styleLen": 116,
+       "visible": true
+      },
+      {
+       "path": "header:1>div:1",
+       "depth": 1,
+       "tag": "div",
+       "text": "Acme Home Products Pricing About",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiToolbar-root",
+        "MuiToolbar-gutters",
+        "MuiToolbar-regular",
+        "css-awgou1"
+       ],
+       "attrs": {
+        "class": "MuiToolbar-root MuiToolbar-gutters MuiToolbar-regular css-awgou1"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "header:1>div:1>span:1",
+       "depth": 2,
+       "tag": "span",
+       "text": "Acme",
+       "ownText": "Acme",
+       "id": null,
+       "classList": [
+        "MuiTypography-root",
+        "MuiTypography-h6",
+        "css-1iquiup"
+       ],
+       "attrs": {
+        "class": "MuiTypography-root MuiTypography-h6 css-1iquiup"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "header:1>div:1>div:1",
+       "depth": 2,
+       "tag": "div",
+       "text": "Home Products Pricing About",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiTabs-root",
+        "css-1tfef"
+       ],
+       "attrs": {
+        "class": "MuiTabs-root css-1tfef"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "header:1>div:1>div:1>div:1",
+       "depth": 3,
+       "tag": "div",
+       "text": "Home Products Pricing About",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiTabs-scroller",
+        "MuiTabs-fixed",
+        "css-w94xpu"
+       ],
+       "attrs": {
+        "class": "MuiTabs-scroller MuiTabs-fixed css-w94xpu"
+       },
+       "styleLen": 37,
+       "visible": true
+      },
+      {
+       "path": "header:1>div:1>div:1>div:1>div:1",
+       "depth": 4,
+       "tag": "div",
+       "text": "Home Products Pricing About",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiTabs-list",
+        "css-162tvoi"
+       ],
+       "attrs": {
+        "aria-label": "Top navigation",
+        "role": "tablist",
+        "class": "MuiTabs-list css-162tvoi"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "header:1>div:1>div:1>div:1>div:1>button:1",
+       "depth": 5,
+       "tag": "button",
+       "text": "Home",
+       "ownText": "Home",
+       "id": null,
+       "classList": [
+        "MuiButtonBase-root",
+        "MuiTab-root",
+        "MuiTab-textColorInherit",
+        "Mui-selected",
+        "css-1lb9ru1"
+       ],
+       "attrs": {
+        "class": "MuiButtonBase-root MuiTab-root MuiTab-textColorInherit Mui-selected css-1lb9ru1",
+        "tabindex": "0",
+        "type": "button",
+        "role": "tab",
+        "aria-selected": "true"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "header:1>div:1>div:1>div:1>div:1>button:2",
+       "depth": 5,
+       "tag": "button",
+       "text": "Products",
+       "ownText": "Products",
+       "id": null,
+       "classList": [
+        "MuiButtonBase-root",
+        "MuiTab-root",
+        "MuiTab-textColorInherit",
+        "css-1lb9ru1"
+       ],
+       "attrs": {
+        "class": "MuiButtonBase-root MuiTab-root MuiTab-textColorInherit css-1lb9ru1",
+        "tabindex": "-1",
+        "type": "button",
+        "role": "tab",
+        "aria-selected": "false"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "header:1>div:1>div:1>div:1>div:1>button:3",
+       "depth": 5,
+       "tag": "button",
+       "text": "Pricing",
+       "ownText": "Pricing",
+       "id": null,
+       "classList": [
+        "MuiButtonBase-root",
+        "MuiTab-root",
+        "MuiTab-textColorInherit",
+        "css-1lb9ru1"
+       ],
+       "attrs": {
+        "class": "MuiButtonBase-root MuiTab-root MuiTab-textColorInherit css-1lb9ru1",
+        "tabindex": "-1",
+        "type": "button",
+        "role": "tab",
+        "aria-selected": "false"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "header:1>div:1>div:1>div:1>div:1>button:4",
+       "depth": 5,
+       "tag": "button",
+       "text": "About",
+       "ownText": "About",
+       "id": null,
+       "classList": [
+        "MuiButtonBase-root",
+        "MuiTab-root",
+        "MuiTab-textColorInherit",
+        "css-1lb9ru1"
+       ],
+       "attrs": {
+        "class": "MuiButtonBase-root MuiTab-root MuiTab-textColorInherit css-1lb9ru1",
+        "tabindex": "-1",
+        "type": "button",
+        "role": "tab",
+        "aria-selected": "false"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "header:1>div:1>div:1>div:1>span:1",
+       "depth": 4,
+       "tag": "span",
+       "text": "",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiTabs-indicator",
+        "css-pnbvwb"
+       ],
+       "attrs": {
+        "class": "MuiTabs-indicator css-pnbvwb"
+       },
+       "styleLen": 23,
+       "visible": true
+      }
+     ],
+     "outerHTML": "<div data-exp-region=\"topnav\"><header class=\"MuiPaper-root MuiPaper-elevation MuiPaper-elevation4 MuiAppBar-root MuiAppBar-colorPrimary MuiAppBar-positionStatic css-1fmwl5v\" style=\"--Paper-shadow: 0px 2px 4px -1px rgba(0,0,0,0.2),0px 4px 5px 0px rgba(0,0,0,0.14),0px 1px 10px 0px rgba(0,0,0,0.12);\"><div class=\"MuiToolbar-root MuiToolbar-gutters MuiToolbar-regular css-awgou1\"><span class=\"MuiTypography-root MuiTypography-h6 css-1iquiup\">Acme</span><div class=\"MuiTabs-root css-1tfef\"><div class=\"MuiTabs-scroller MuiTabs-fixed css-w94xpu\" style=\"overflow: hidden; margin-bottom: 0px;\"><div aria-label=\"Top navigation\" role=\"tablist\" class=\"MuiTabs-list css-162tvoi\"><button class=\"MuiButtonBase-root MuiTab-root MuiTab-textColorInherit Mui-selected css-1lb9ru1\" tabindex=\"0\" type=\"button\" role=\"tab\" aria-selected=\"true\">Home</button><button class=\"MuiButtonBase-root MuiTab-root MuiTab-textColorInherit css-1lb9ru1\" tabindex=\"-1\" type=\"button\" role=\"tab\" aria-selected=\"false\">Products</button><button class=\"MuiButtonBase-root MuiTab-root MuiTab-textColorInherit css-1lb9ru1\" tabindex=\"-1\" type=\"button\" role=\"tab\" aria-selected=\"false\">Pricing</button><button class=\"MuiButtonBase-root MuiTab-root MuiTab-textColorInherit css-1lb9ru1\" tabindex=\"-1\" type=\"button\" role=\"tab\" aria-selected=\"false\">About</button></div><span class=\"MuiTabs-indicator css-pnbvwb\" style=\"left: 0px; width: 90px;\"></span></div></div></div></header></div>",
+     "ariaSnapshot": "- banner:\n  - text: Acme\n  - tablist \"Top navigation\":\n    - tab \"Home\" [selected]\n    - tab \"Products\"\n    - tab \"Pricing\"\n    - tab \"About\""
+    },
+    "sidemenu": {
+     "selector": "[data-exp-region=\"sidemenu\"]",
+     "exclude": null,
+     "elementCount": 28,
+     "elements": [
+      {
+       "path": "div:1",
+       "depth": 0,
+       "tag": "div",
+       "text": "Dashboard Orders Customers Active Archived Reports Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiDrawer-root",
+        "MuiDrawer-anchorLeft",
+        "MuiDrawer-docked",
+        "css-43rrfv"
+       ],
+       "attrs": {
+        "class": "MuiDrawer-root MuiDrawer-anchorLeft MuiDrawer-docked css-43rrfv"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1",
+       "depth": 1,
+       "tag": "div",
+       "text": "Dashboard Orders Customers Active Archived Reports Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiPaper-root",
+        "MuiPaper-elevation",
+        "MuiPaper-elevation0",
+        "MuiDrawer-paper",
+        "css-mdxzat"
+       ],
+       "attrs": {
+        "class": "MuiPaper-root MuiPaper-elevation MuiPaper-elevation0 MuiDrawer-paper css-mdxzat"
+       },
+       "styleLen": 21,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1",
+       "depth": 2,
+       "tag": "nav",
+       "text": "Dashboard Orders Customers Active Archived Reports Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiList-root",
+        "MuiList-padding",
+        "css-1wduhak"
+       ],
+       "attrs": {
+        "class": "MuiList-root MuiList-padding css-1wduhak",
+        "aria-label": "Side menu"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:1",
+       "depth": 3,
+       "tag": "div",
+       "text": "Dashboard",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiButtonBase-root",
+        "MuiListItemButton-root",
+        "MuiListItemButton-gutters",
+        "Mui-selected",
+        "css-1bk9jam"
+       ],
+       "attrs": {
+        "class": "MuiButtonBase-root MuiListItemButton-root MuiListItemButton-gutters Mui-selected css-1bk9jam",
+        "tabindex": "0",
+        "role": "button"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:1>div:1",
+       "depth": 4,
+       "tag": "div",
+       "text": "Dashboard",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiListItemText-root",
+        "css-14rdsw0"
+       ],
+       "attrs": {
+        "class": "MuiListItemText-root css-14rdsw0"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:1>div:1>span:1",
+       "depth": 5,
+       "tag": "span",
+       "text": "Dashboard",
+       "ownText": "Dashboard",
+       "id": null,
+       "classList": [
+        "MuiTypography-root",
+        "MuiTypography-body1",
+        "MuiListItemText-primary",
+        "css-fyswvn"
+       ],
+       "attrs": {
+        "class": "MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-fyswvn"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:2",
+       "depth": 3,
+       "tag": "div",
+       "text": "Orders",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiButtonBase-root",
+        "MuiListItemButton-root",
+        "MuiListItemButton-gutters",
+        "css-1bk9jam"
+       ],
+       "attrs": {
+        "class": "MuiButtonBase-root MuiListItemButton-root MuiListItemButton-gutters css-1bk9jam",
+        "tabindex": "0",
+        "role": "button"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:2>div:1",
+       "depth": 4,
+       "tag": "div",
+       "text": "Orders",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiListItemText-root",
+        "css-14rdsw0"
+       ],
+       "attrs": {
+        "class": "MuiListItemText-root css-14rdsw0"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:2>div:1>span:1",
+       "depth": 5,
+       "tag": "span",
+       "text": "Orders",
+       "ownText": "Orders",
+       "id": null,
+       "classList": [
+        "MuiTypography-root",
+        "MuiTypography-body1",
+        "MuiListItemText-primary",
+        "css-fyswvn"
+       ],
+       "attrs": {
+        "class": "MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-fyswvn"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:3",
+       "depth": 3,
+       "tag": "div",
+       "text": "Customers",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiButtonBase-root",
+        "MuiListItemButton-root",
+        "MuiListItemButton-gutters",
+        "css-1bk9jam"
+       ],
+       "attrs": {
+        "class": "MuiButtonBase-root MuiListItemButton-root MuiListItemButton-gutters css-1bk9jam",
+        "tabindex": "0",
+        "role": "button"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:3>div:1",
+       "depth": 4,
+       "tag": "div",
+       "text": "Customers",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiListItemText-root",
+        "css-14rdsw0"
+       ],
+       "attrs": {
+        "class": "MuiListItemText-root css-14rdsw0"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:3>div:1>span:1",
+       "depth": 5,
+       "tag": "span",
+       "text": "Customers",
+       "ownText": "Customers",
+       "id": null,
+       "classList": [
+        "MuiTypography-root",
+        "MuiTypography-body1",
+        "MuiListItemText-primary",
+        "css-fyswvn"
+       ],
+       "attrs": {
+        "class": "MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-fyswvn"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:4",
+       "depth": 3,
+       "tag": "div",
+       "text": "Active Archived",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiCollapse-root",
+        "MuiCollapse-vertical",
+        "MuiCollapse-entered",
+        "css-1cbf1l2"
+       ],
+       "attrs": {
+        "class": "MuiCollapse-root MuiCollapse-vertical MuiCollapse-entered css-1cbf1l2"
+       },
+       "styleLen": 16,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:4>div:1",
+       "depth": 4,
+       "tag": "div",
+       "text": "Active Archived",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiCollapse-wrapper",
+        "MuiCollapse-vertical",
+        "css-15830to"
+       ],
+       "attrs": {
+        "class": "MuiCollapse-wrapper MuiCollapse-vertical css-15830to"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:4>div:1>div:1",
+       "depth": 5,
+       "tag": "div",
+       "text": "Active Archived",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiCollapse-wrapperInner",
+        "MuiCollapse-vertical",
+        "css-9vd5ud"
+       ],
+       "attrs": {
+        "class": "MuiCollapse-wrapperInner MuiCollapse-vertical css-9vd5ud"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:4>div:1>div:1>div:1",
+       "depth": 6,
+       "tag": "div",
+       "text": "Active Archived",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiList-root",
+        "css-11fhglq"
+       ],
+       "attrs": {
+        "class": "MuiList-root css-11fhglq"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:4>div:1>div:1>div:1>div:1",
+       "depth": 7,
+       "tag": "div",
+       "text": "Active",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiButtonBase-root",
+        "MuiListItemButton-root",
+        "MuiListItemButton-gutters",
+        "css-1wjwequ"
+       ],
+       "attrs": {
+        "class": "MuiButtonBase-root MuiListItemButton-root MuiListItemButton-gutters css-1wjwequ",
+        "tabindex": "0",
+        "role": "button"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:4>div:1>div:1>div:1>div:1>div:1",
+       "depth": 8,
+       "tag": "div",
+       "text": "Active",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiListItemText-root",
+        "css-14rdsw0"
+       ],
+       "attrs": {
+        "class": "MuiListItemText-root css-14rdsw0"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:4>div:1>div:1>div:1>div:1>div:1>span:1",
+       "depth": 9,
+       "tag": "span",
+       "text": "Active",
+       "ownText": "Active",
+       "id": null,
+       "classList": [
+        "MuiTypography-root",
+        "MuiTypography-body1",
+        "MuiListItemText-primary",
+        "css-fyswvn"
+       ],
+       "attrs": {
+        "class": "MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-fyswvn"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:4>div:1>div:1>div:1>div:2",
+       "depth": 7,
+       "tag": "div",
+       "text": "Archived",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiButtonBase-root",
+        "MuiListItemButton-root",
+        "MuiListItemButton-gutters",
+        "css-1wjwequ"
+       ],
+       "attrs": {
+        "class": "MuiButtonBase-root MuiListItemButton-root MuiListItemButton-gutters css-1wjwequ",
+        "tabindex": "0",
+        "role": "button"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:4>div:1>div:1>div:1>div:2>div:1",
+       "depth": 8,
+       "tag": "div",
+       "text": "Archived",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiListItemText-root",
+        "css-14rdsw0"
+       ],
+       "attrs": {
+        "class": "MuiListItemText-root css-14rdsw0"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:4>div:1>div:1>div:1>div:2>div:1>span:1",
+       "depth": 9,
+       "tag": "span",
+       "text": "Archived",
+       "ownText": "Archived",
+       "id": null,
+       "classList": [
+        "MuiTypography-root",
+        "MuiTypography-body1",
+        "MuiListItemText-primary",
+        "css-fyswvn"
+       ],
+       "attrs": {
+        "class": "MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-fyswvn"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:5",
+       "depth": 3,
+       "tag": "div",
+       "text": "Reports",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiButtonBase-root",
+        "MuiListItemButton-root",
+        "MuiListItemButton-gutters",
+        "css-1bk9jam"
+       ],
+       "attrs": {
+        "class": "MuiButtonBase-root MuiListItemButton-root MuiListItemButton-gutters css-1bk9jam",
+        "tabindex": "0",
+        "role": "button"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:5>div:1",
+       "depth": 4,
+       "tag": "div",
+       "text": "Reports",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiListItemText-root",
+        "css-14rdsw0"
+       ],
+       "attrs": {
+        "class": "MuiListItemText-root css-14rdsw0"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:5>div:1>span:1",
+       "depth": 5,
+       "tag": "span",
+       "text": "Reports",
+       "ownText": "Reports",
+       "id": null,
+       "classList": [
+        "MuiTypography-root",
+        "MuiTypography-body1",
+        "MuiListItemText-primary",
+        "css-fyswvn"
+       ],
+       "attrs": {
+        "class": "MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-fyswvn"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:6",
+       "depth": 3,
+       "tag": "div",
+       "text": "Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiButtonBase-root",
+        "MuiListItemButton-root",
+        "MuiListItemButton-gutters",
+        "css-1bk9jam"
+       ],
+       "attrs": {
+        "class": "MuiButtonBase-root MuiListItemButton-root MuiListItemButton-gutters css-1bk9jam",
+        "tabindex": "0",
+        "role": "button"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:6>div:1",
+       "depth": 4,
+       "tag": "div",
+       "text": "Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [
+        "MuiListItemText-root",
+        "css-14rdsw0"
+       ],
+       "attrs": {
+        "class": "MuiListItemText-root css-14rdsw0"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:6>div:1>span:1",
+       "depth": 5,
+       "tag": "span",
+       "text": "Settings",
+       "ownText": "Settings",
+       "id": null,
+       "classList": [
+        "MuiTypography-root",
+        "MuiTypography-body1",
+        "MuiListItemText-primary",
+        "css-fyswvn"
+       ],
+       "attrs": {
+        "class": "MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-fyswvn"
+       },
+       "styleLen": 0,
+       "visible": true
+      }
+     ],
+     "outerHTML": "<div data-exp-region=\"sidemenu\"><div class=\"MuiDrawer-root MuiDrawer-anchorLeft MuiDrawer-docked css-43rrfv\"><div class=\"MuiPaper-root MuiPaper-elevation MuiPaper-elevation0 MuiDrawer-paper css-mdxzat\" style=\"--Paper-shadow: none;\"><nav class=\"MuiList-root MuiList-padding css-1wduhak\" aria-label=\"Side menu\"><div class=\"MuiButtonBase-root MuiListItemButton-root MuiListItemButton-gutters Mui-selected css-1bk9jam\" tabindex=\"0\" role=\"button\"><div class=\"MuiListItemText-root css-14rdsw0\"><span class=\"MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-fyswvn\">Dashboard</span></div></div><div class=\"MuiButtonBase-root MuiListItemButton-root MuiListItemButton-gutters css-1bk9jam\" tabindex=\"0\" role=\"button\"><div class=\"MuiListItemText-root css-14rdsw0\"><span class=\"MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-fyswvn\">Orders</span></div></div><div class=\"MuiButtonBase-root MuiListItemButton-root MuiListItemButton-gutters css-1bk9jam\" tabindex=\"0\" role=\"button\"><div class=\"MuiListItemText-root css-14rdsw0\"><span class=\"MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-fyswvn\">Customers</span></div></div><div class=\"MuiCollapse-root MuiCollapse-vertical MuiCollapse-entered css-1cbf1l2\" style=\"min-height: 0px;\"><div class=\"MuiCollapse-wrapper MuiCollapse-vertical css-15830to\"><div class=\"MuiCollapse-wrapperInner MuiCollapse-vertical css-9vd5ud\"><div class=\"MuiList-root css-11fhglq\"><div class=\"MuiButtonBase-root MuiListItemButton-root MuiListItemButton-gutters css-1wjwequ\" tabindex=\"0\" role=\"button\"><div class=\"MuiListItemText-root css-14rdsw0\"><span class=\"MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-fyswvn\">Active</span></div></div><div class=\"MuiButtonBase-root MuiListItemButton-root MuiListItemButton-gutters css-1wjwequ\" tabindex=\"0\" role=\"button\"><div class=\"MuiListItemText-root css-14rdsw0\"><span class=\"MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-fyswvn\">Archived</span></div></div></div></div></div></div><div class=\"MuiButtonBase-root MuiListItemButton-root MuiListItemButton-gutters css-1bk9jam\" tabindex=\"0\" role=\"button\"><div class=\"MuiListItemText-root css-14rdsw0\"><span class=\"MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-fyswvn\">Reports</span></div></div><div class=\"MuiButtonBase-root MuiListItemButton-root MuiListItemButton-gutters css-1bk9jam\" tabindex=\"0\" role=\"button\"><div class=\"MuiListItemText-root css-14rdsw0\"><span class=\"MuiTypography-root MuiTypography-body1 MuiListItemText-primary css-fyswvn\">Settings</span></div></div></nav></div></div></div>",
+     "ariaSnapshot": "- navigation \"Side menu\":\n  - button \"Dashboard\"\n  - button \"Orders\"\n  - button \"Customers\"\n  - button \"Active\"\n  - button \"Archived\"\n  - button \"Reports\"\n  - button \"Settings\""
+    },
+    "content": {
+     "selector": "[data-exp-region=\"content\"]",
+     "exclude": null,
+     "elementCount": 3,
+     "elements": [
+      {
+       "path": "button:1",
+       "depth": 0,
+       "tag": "button",
+       "text": "Save",
+       "ownText": "Save",
+       "id": null,
+       "classList": [
+        "MuiButtonBase-root",
+        "MuiButton-root",
+        "MuiButton-contained",
+        "MuiButton-sizeMedium",
+        "MuiButton-colorPrimary",
+        "css-1sbna68"
+       ],
+       "attrs": {
+        "class": "MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-sizeMedium MuiButton-colorPrimary css-1sbna68",
+        "tabindex": "0",
+        "type": "button"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "button:2",
+       "depth": 0,
+       "tag": "button",
+       "text": "Cancel",
+       "ownText": "Cancel",
+       "id": null,
+       "classList": [
+        "MuiButtonBase-root",
+        "MuiButton-root",
+        "MuiButton-outlined",
+        "MuiButton-sizeMedium",
+        "MuiButton-colorPrimary",
+        "css-1j8db1z"
+       ],
+       "attrs": {
+        "class": "MuiButtonBase-root MuiButton-root MuiButton-outlined MuiButton-sizeMedium MuiButton-colorPrimary css-1j8db1z",
+        "tabindex": "0",
+        "type": "button"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "button:3",
+       "depth": 0,
+       "tag": "button",
+       "text": "Delete",
+       "ownText": "Delete",
+       "id": null,
+       "classList": [
+        "MuiButtonBase-root",
+        "MuiButton-root",
+        "MuiButton-contained",
+        "MuiButton-sizeMedium",
+        "MuiButton-colorError",
+        "css-13v56fg"
+       ],
+       "attrs": {
+        "class": "MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-sizeMedium MuiButton-colorError css-13v56fg",
+        "tabindex": "0",
+        "type": "button"
+       },
+       "styleLen": 0,
+       "visible": true
+      }
+     ],
+     "outerHTML": "<div data-exp-region=\"content\" style=\"padding: 24px;\"><button class=\"MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-sizeMedium MuiButton-colorPrimary css-1sbna68\" tabindex=\"0\" type=\"button\">Save</button><button class=\"MuiButtonBase-root MuiButton-root MuiButton-outlined MuiButton-sizeMedium MuiButton-colorPrimary css-1j8db1z\" tabindex=\"0\" type=\"button\">Cancel</button><button class=\"MuiButtonBase-root MuiButton-root MuiButton-contained MuiButton-sizeMedium MuiButton-colorError css-13v56fg\" tabindex=\"0\" type=\"button\">Delete</button></div>",
+     "ariaSnapshot": "- button \"Save\"\n- button \"Cancel\"\n- button \"Delete\""
+    }
+   },
+   "head": {
+    "styleCount": 1,
+    "styleInHead": 1,
+    "dataStyled": 0,
+    "dataEmotion": [
+     "css"
+    ],
+    "dataViteDevId": 0,
+    "dataCssHash": 0,
+    "dataTokenHash": 0,
+    "styleAttrNames": {
+     "data-emotion": 1,
+     "data-s": 1
+    },
+    "linkStylesheets": [],
+    "styles": [
+     {
+      "inHead": true,
+      "attrs": {
+       "data-emotion": "css",
+       "data-s": ""
+      },
+      "textLen": 0,
+      "sheetRules": 125
+     }
+    ]
+   }
+  }
+ }
+}

@@ -1,0 +1,1171 @@
+- generic [active] [ref=f18e1]:
+  - complementary "Announcement" [ref=f18e2]:
+    - 'link "\"Content is context\": Sanity Context is GA →" [ref=f18e3] [cursor=pointer]':
+      - /url: /context?ref=banner
+  - generic [ref=f18e5]:
+    - link "Skip to content" [ref=f18e7] [cursor=pointer]:
+      - /url: "#main"
+    - banner [ref=f18e8]:
+      - navigation "Main navigation" [ref=f18e9]:
+        - link "Home" [ref=f18e11] [cursor=pointer]:
+          - /url: /
+        - list [ref=f18e15]:
+          - listitem [ref=f18e16]:
+            - button "Platform" [ref=f18e18] [cursor=pointer]
+          - listitem [ref=f18e19]:
+            - button "Solutions" [ref=f18e21] [cursor=pointer]
+          - listitem [ref=f18e22]:
+            - button "Resources" [ref=f18e24] [cursor=pointer]
+          - listitem [ref=f18e25]:
+            - link "Docs" [ref=f18e26] [cursor=pointer]:
+              - /url: /docs?ref=navbar
+          - listitem [ref=f18e27]:
+            - link "Enterprise" [ref=f18e28] [cursor=pointer]:
+              - /url: /enterprise?ref=navbar
+          - listitem [ref=f18e29]:
+            - link "Pricing" [ref=f18e30] [cursor=pointer]:
+              - /url: /pricing?ref=navbar
+        - generic [ref=f18e32]:
+          - generic [ref=f18e33]:
+            - link "Log in" [ref=f18e34] [cursor=pointer]:
+              - /url: /entry?ref=navbar
+            - link "Contact sales" [ref=f18e35] [cursor=pointer]:
+              - /url: /contact/sales?ref=navbar
+          - link "Get started" [ref=f18e36] [cursor=pointer]:
+            - /url: /get-started?ref=navbar
+          - button "Ask agent" [ref=f18e37] [cursor=pointer]
+    - main [ref=f18e38]:
+      - generic [ref=f18e39]:
+        - generic [ref=f18e43]:
+          - generic [ref=f18e47]:
+            - img "Close-up of an East Asian woman with freckles and reddish lips, looking directly at the viewer against a bright blue background." [ref=f18e52]
+            - code [ref=f18e59]:
+              - generic [ref=f18e60]: "import {defineField, defineType} from 'sanity'"
+              - generic [ref=f18e61]: "export default defineType({"
+              - generic [ref=f18e62]: "name: 'hero',"
+              - generic [ref=f18e63]: "title: 'Hero',"
+              - generic [ref=f18e64]: "type: 'document',"
+              - generic [ref=f18e65]: "fields: ["
+              - generic [ref=f18e66]: "defineField({"
+              - generic [ref=f18e67]: "name: 'eyebrow',"
+              - generic [ref=f18e68]: "title: 'Eyebrow',"
+              - generic [ref=f18e69]: "type: 'string',"
+              - generic [ref=f18e70]: "}),"
+              - generic [ref=f18e71]: "defineField({"
+              - generic [ref=f18e72]: "name: 'title',"
+              - generic [ref=f18e73]: "title: 'Title',"
+              - generic [ref=f18e74]: "type: 'string',"
+              - generic [ref=f18e75]: "validation: (Rule) => Rule.required(),"
+              - generic [ref=f18e76]: "}),"
+              - generic [ref=f18e77]: "defineField({"
+              - generic [ref=f18e78]: "name: 'description',"
+              - generic [ref=f18e79]: "title: 'Description',"
+              - generic [ref=f18e80]: "type: 'text',"
+              - generic [ref=f18e81]: "rows: 3,"
+              - generic [ref=f18e82]: "}),"
+              - generic [ref=f18e83]: "defineField({"
+              - generic [ref=f18e84]: "name: 'image',"
+              - generic [ref=f18e85]: "title: 'Image',"
+              - generic [ref=f18e86]: "type: 'image',"
+              - generic [ref=f18e87]: "options: {"
+              - generic [ref=f18e88]: "hotspot: true,"
+              - generic [ref=f18e89]: "},"
+              - generic [ref=f18e90]: "fields: ["
+              - generic [ref=f18e91]: "{"
+              - generic [ref=f18e92]: "name: 'alt',"
+              - generic [ref=f18e93]: "type: 'string',"
+              - generic [ref=f18e94]: "title: 'Alternative text',"
+              - generic [ref=f18e95]: "description: 'Important for SEO and accessibility.',"
+              - generic [ref=f18e96]: "},"
+              - generic [ref=f18e97]: "],"
+              - generic [ref=f18e98]: "}),"
+              - generic [ref=f18e99]: "],"
+              - generic [ref=f18e100]: "preview: {"
+              - generic [ref=f18e101]: "select: {"
+              - generic [ref=f18e102]: "title: 'title',"
+              - generic [ref=f18e103]: "subtitle: 'description',"
+              - generic [ref=f18e104]: "media: 'image',"
+              - generic [ref=f18e105]: "},"
+              - generic [ref=f18e106]: "},"
+              - generic [ref=f18e107]: "})"
+            - generic [ref=f18e111]:
+              - generic [ref=f18e112]:
+                - paragraph [ref=f18e113]:
+                  - generic [ref=f18e114]: Studio
+                  - generic [ref=f18e115]: /
+                  - generic [ref=f18e116]: Homepage
+                  - generic [ref=f18e117]: /
+                  - generic [ref=f18e118]: Hero
+                - button "More" [ref=f18e120] [cursor=pointer]
+              - generic [ref=f18e124]:
+                - generic [ref=f18e125]:
+                  - generic [ref=f18e126]:
+                    - generic [ref=f18e127]: Eyebrow
+                    - generic "Kevin Green is viewing" [ref=f18e129]: KG
+                    - button "Field actions" [ref=f18e131] [cursor=pointer]
+                    - button "Add a comment" [ref=f18e135] [cursor=pointer]
+                  - textbox "Eyebrow" [ref=f18e139]: AI-Native CMS to do anything
+                - generic [ref=f18e140]:
+                  - generic [ref=f18e141]:
+                    - generic [ref=f18e142]: Headline
+                    - button "Field actions" [ref=f18e144] [cursor=pointer]
+                    - button "Add a comment" [ref=f18e148] [cursor=pointer]
+                  - textbox "Headline" [ref=f18e152]: The agentic CMS
+                - generic [ref=f18e153]:
+                  - generic [ref=f18e154]:
+                    - generic [ref=f18e155]: Description
+                    - button "Field actions" [ref=f18e157] [cursor=pointer]
+                    - button "Add a comment" [ref=f18e161] [cursor=pointer]
+                  - textbox "Description" [ref=f18e164]: All-code content workspace for your data stored in the Content Lake, configured and customized by you to fit the needs of any team.
+                - generic [ref=f18e165]:
+                  - generic [ref=f18e166]:
+                    - generic [ref=f18e167]: Main Image
+                    - button "Field actions" [ref=f18e169] [cursor=pointer]
+                    - button "Add a comment" [ref=f18e173] [cursor=pointer]
+                  - generic [ref=f18e176]:
+                    - button "Main Image Drag or paste image file here" [ref=f18e177]
+                    - paragraph [ref=f18e182] [cursor=pointer]: Drag or paste image file here
+          - generic [ref=f18e185]:
+            - generic [ref=f18e187]:
+              - paragraph [ref=f18e188]: AI-Native CMS to do anything
+              - heading "The Agentic CMS" [level=1] [ref=f18e189]
+            - generic [ref=f18e193]:
+              - paragraph [ref=f18e194]: All-code content workspace for your data stored in the Content Lake, configured and customized by you to fit the needs of any team.
+              - generic [ref=f18e195]:
+                - link "Get Started" [ref=f18e196] [cursor=pointer]:
+                  - /url: /get-started
+                - link "Read the Docs" [ref=f18e197] [cursor=pointer]:
+                  - /url: /docs/studio
+        - generic [ref=f18e199]:
+          - generic [ref=f18e202]:
+            - paragraph [ref=f18e203]:
+              - generic [ref=f18e204]: Sanity 101
+              - text: Sanity 101
+            - link [ref=f18e205] [cursor=pointer]:
+              - /url: "#the-agentic-cms-in-60-seconds"
+              - heading "The agentic CMS in 60 seconds The agentic CMS in 60 seconds" [level=2] [ref=f18e206]:
+                - generic [ref=f18e207]: The agentic CMS in 60 seconds
+                - text: The agentic CMS in 60 seconds
+          - figure [ref=f18e208]:
+            - button "Play video" [ref=f18e215] [cursor=pointer]
+            - paragraph [ref=f18e220]: A 60-second walkthrough of Sanity CMS
+          - complementary [ref=f18e222]:
+            - generic [ref=f18e226]:
+              - heading "Get started" [level=3] [ref=f18e227]
+              - list [ref=f18e228]:
+                - listitem [ref=f18e229]:
+                  - generic [ref=f18e230]: ↗︎
+                  - generic [ref=f18e231]: Getting started with Sanity
+                - listitem [ref=f18e232]:
+                  - generic [ref=f18e233]: →
+                  - link "Day one content operations" [ref=f18e234] [cursor=pointer]:
+                    - /url: /learn/course/day-one-with-sanity-studio
+                - listitem [ref=f18e235]:
+                  - generic [ref=f18e236]: →
+                  - link "What is content operations?" [ref=f18e237] [cursor=pointer]:
+                    - /url: /docs/getting-started/what-is-content-operations
+        - generic [ref=f18e239]:
+          - generic [ref=f18e242]:
+            - paragraph [ref=f18e243]:
+              - generic [ref=f18e244]: devs, rejoice
+              - text: devs, rejoice
+            - link [ref=f18e245] [cursor=pointer]:
+              - /url: "#describe-it-see-it-live"
+              - heading "Describe it. See it live. Describe it. See it live." [level=2] [ref=f18e246]:
+                - generic [ref=f18e247]: Describe it. See it live.
+                - text: Describe it. See it live.
+          - generic [ref=f18e249]:
+            - generic [ref=f18e252]:
+              - tablist [ref=f18e253]:
+                - tab "page.ts" [selected] [ref=f18e254] [cursor=pointer]
+              - tabpanel "page.ts" [ref=f18e255]:
+                - code [ref=f18e258]:
+                  - generic [ref=f18e259]: "{"
+                  - generic [ref=f18e260]: "name: 'page',"
+                  - generic [ref=f18e261]: "title: 'Page',"
+                  - generic [ref=f18e262]: "type: 'document',"
+                  - generic [ref=f18e263]: "fields: ["
+                  - generic [ref=f18e264]: "{"
+                  - generic [ref=f18e265]: "name: 'title',"
+                  - generic [ref=f18e266]: "title: 'Title',"
+                  - generic [ref=f18e267]: "type: 'string',"
+                  - generic [ref=f18e268]: "validation: (Rule) => Rule.required(),"
+                  - generic [ref=f18e269]: "},"
+                  - generic [ref=f18e270]: "{"
+                  - generic [ref=f18e271]: "name: 'slug',"
+                  - generic [ref=f18e272]: "title: 'Slug',"
+                  - generic [ref=f18e273]: "type: 'slug',"
+                  - generic [ref=f18e274]: "options: {"
+                  - generic [ref=f18e275]: "source: 'title',"
+                  - generic [ref=f18e276]: "maxLength: 96,"
+                  - generic [ref=f18e277]: "},"
+                  - generic [ref=f18e278]: "validation: (Rule) => Rule.required(),"
+                  - generic [ref=f18e279]: "},"
+                  - generic [ref=f18e280]: "{"
+                  - generic [ref=f18e281]: "name: 'description',"
+                  - generic [ref=f18e282]: "title: 'Description',"
+                  - generic [ref=f18e283]: "type: 'text',"
+                  - generic [ref=f18e284]: "rows: 3,"
+                  - generic [ref=f18e285]: "},"
+                  - generic [ref=f18e286]: "{"
+                  - generic [ref=f18e287]: "name: 'image',"
+                  - generic [ref=f18e288]: "title: 'Image',"
+                  - generic [ref=f18e289]: "type: 'image',"
+                  - generic [ref=f18e290]: "options: {"
+                  - generic [ref=f18e291]: "hotspot: true,"
+                  - generic [ref=f18e292]: "},"
+                  - generic [ref=f18e293]: "fields: ["
+                  - generic [ref=f18e294]: "{"
+                  - generic [ref=f18e295]: "name: 'alt',"
+                  - generic [ref=f18e296]: "title: 'Alt Text',"
+                  - generic [ref=f18e297]: "type: 'string',"
+                  - generic [ref=f18e298]: "},"
+                  - generic [ref=f18e299]: "],"
+                  - generic [ref=f18e300]: "},"
+                  - generic [ref=f18e301]: "],"
+                  - generic [ref=f18e302]: "}"
+                - button "Copy code" [ref=f18e303] [cursor=pointer]
+            - generic [ref=f18e307]:
+              - generic [ref=f18e308]:
+                - generic [ref=f18e309]: Sanity Studio
+                - generic [ref=f18e314]:
+                  - generic [ref=f18e315]: Structure
+                  - generic [ref=f18e316]: Vision
+                  - generic [ref=f18e317]: Presentation
+                - generic [ref=f18e318]: ME
+              - generic [ref=f18e321]:
+                - generic [ref=f18e322]:
+                  - paragraph [ref=f18e324]: Documents
+                  - navigation [ref=f18e325]:
+                    - button "Homepage" [ref=f18e326] [cursor=pointer]
+                    - button "About" [ref=f18e329] [cursor=pointer]
+                    - button "Our Story" [ref=f18e332] [cursor=pointer]
+                    - button "Facebook A/B Test" [ref=f18e335] [cursor=pointer]
+                - generic [ref=f18e338]:
+                  - paragraph [ref=f18e340]: Homepage
+                  - generic [ref=f18e342]:
+                    - generic:
+                      - paragraph
+                    - generic [ref=f18e343]:
+                      - generic [ref=f18e344]:
+                        - generic [ref=f18e345]:
+                          - generic [ref=f18e346]:
+                            - generic [ref=f18e347]: Title
+                            - button "Field actions" [ref=f18e349] [cursor=pointer]
+                            - button "Add a comment" [ref=f18e353] [cursor=pointer]
+                          - textbox "Title" [ref=f18e357]: Homepage
+                        - generic [ref=f18e358]:
+                          - generic [ref=f18e359]:
+                            - generic [ref=f18e360]: Slug
+                            - button "Field actions" [ref=f18e362] [cursor=pointer]
+                            - button "Add a comment" [ref=f18e366] [cursor=pointer]
+                          - generic [ref=f18e369]:
+                            - generic [ref=f18e370]:
+                              - generic:
+                                - textbox "Slug"
+                            - button "Generate" [ref=f18e371] [cursor=pointer]
+                        - generic [ref=f18e372]:
+                          - generic [ref=f18e373]:
+                            - generic [ref=f18e374]: Description
+                            - button "Field actions" [ref=f18e376] [cursor=pointer]
+                            - button "Add a comment" [ref=f18e380] [cursor=pointer]
+                          - textbox "Description" [ref=f18e383]: Something something description
+                        - generic [ref=f18e384]:
+                          - generic [ref=f18e385]:
+                            - generic [ref=f18e386]: Image
+                            - button "Field actions" [ref=f18e388] [cursor=pointer]
+                            - button "Add a comment" [ref=f18e392] [cursor=pointer]
+                          - generic [ref=f18e395]:
+                            - button "Image" [ref=f18e396]
+                            - button "Image options" [ref=f18e399] [cursor=pointer]
+                      - generic [ref=f18e402]:
+                        - generic [ref=f18e403]: No changes yet
+                        - button "Publish" [disabled] [ref=f18e404] [cursor=pointer]
+          - generic [ref=f18e405]:
+            - paragraph [ref=f18e406]:
+              - button "Tell your agent" [ref=f18e407] [cursor=pointer]
+              - text: what you need, or write it in TypeScript. Your content model updates in Studio instantly.
+            - paragraph
+            - paragraph [ref=f18e408]: No migrations, no config files.
+          - complementary [ref=f18e409]:
+            - generic [ref=f18e410]:
+              - heading "All-stars" [level=3] [ref=f18e412]
+              - list [ref=f18e413]:
+                - listitem [ref=f18e415]:
+                  - img "Amplitude" [ref=f18e417]
+                - listitem [ref=f18e419]:
+                  - img "PUMA" [ref=f18e421]
+                - listitem [ref=f18e423]:
+                  - img "Figma" [ref=f18e425]
+                - listitem [ref=f18e427]:
+                  - img "Arc'teryx" [ref=f18e429]
+                - listitem [ref=f18e431]:
+                  - img "Skims" [ref=f18e433]
+                - listitem [ref=f18e435]:
+                  - img "Loom" [ref=f18e437]
+                - listitem [ref=f18e439]:
+                  - img "Shopify" [ref=f18e441]
+                - listitem [ref=f18e443]:
+                  - img "Sonos" [ref=f18e445]
+        - generic [ref=f18e447]:
+          - generic [ref=f18e450]:
+            - paragraph [ref=f18e451]:
+              - generic [ref=f18e452]: Make it yours
+              - text: Make it yours
+            - link [ref=f18e453] [cursor=pointer]:
+              - /url: "#every-team-works-differently-your-cms-should-too"
+              - heading "Every team works differently. Your CMS should too. Every team works differently. Your CMS should too." [level=2] [ref=f18e454]:
+                - generic [ref=f18e455]: Every team works differently. Your CMS should too.
+                - text: Every team works differently. Your CMS should too.
+          - generic [ref=f18e457]:
+            - generic [ref=f18e458]:
+              - button "Previous" [ref=f18e459] [cursor=pointer]
+              - button "Next" [ref=f18e464] [cursor=pointer]
+            - list [ref=f18e468]:
+              - listitem [ref=f18e469]
+              - generic [ref=f18e470]:
+                - listitem [ref=f18e471]:
+                  - figure [ref=f18e472]:
+                    - img "A 3D rendering of a white floor lamp with a control panel showing its rotation set to 45 degrees and head angle to 35 degrees." [ref=f18e479]
+                    - paragraph [ref=f18e481]: "Custom input components: a 3D product configurator built directly into the editing interface."
+                - listitem [ref=f18e482]:
+                  - figure [ref=f18e483]:
+                    - img "A map with orange trails, overlaid with a Sanity SDK developer terminal and a trail details popup." [ref=f18e490]
+                    - paragraph [ref=f18e492]: "App SDK: embed any React application inside Studio. Here, a trail mapping tool with live data."
+                - listitem [ref=f18e493]:
+                  - figure [ref=f18e494]:
+                    - img "An image of a person walking on a transparent blue surface, overlaid with UI elements confirming \"Image uploaded\" and \"Alt text generated\"." [ref=f18e501]
+                    - paragraph [ref=f18e503]: "Functions: auto-generate alt text when images are uploaded. No external infrastructure needed."
+                - listitem [ref=f18e504]:
+                  - figure [ref=f18e505]:
+                    - img "Stack of studios" [ref=f18e512]
+                    - paragraph [ref=f18e514]: Multiple Studios configured for different teams, each with its own schema and workflows.
+              - listitem [ref=f18e515]
+          - generic [ref=f18e516]:
+            - list [ref=f18e518]:
+              - listitem [ref=f18e519]:
+                - paragraph [ref=f18e521]: Model your business
+                - paragraph [ref=f18e523]: Content types that match your products or services. Version-controller TypeScript.
+              - listitem [ref=f18e524]:
+                - paragraph [ref=f18e526]: Design the editing experience
+                - paragraph [ref=f18e528]: Every field exactly where your editors need it. Custom React components.
+              - listitem [ref=f18e529]:
+                - paragraph [ref=f18e531]: Organize how you work
+                - paragraph [ref=f18e533]: Group content by team, campaign or market.
+              - listitem [ref=f18e534]:
+                - paragraph [ref=f18e536]: Automate and run your own apps
+                - paragraph [ref=f18e538]: Use workflows for human + agent collaboration. Build your own applications running on your existing content (no more integrations).
+            - paragraph
+          - complementary [ref=f18e539]:
+            - generic [ref=f18e543]:
+              - heading "Customize your Studio" [level=3] [ref=f18e544]
+              - list [ref=f18e545]:
+                - listitem [ref=f18e546]:
+                  - generic [ref=f18e547]: →
+                  - link "Studio customization" [ref=f18e548] [cursor=pointer]:
+                    - /url: /docs/studio/studio-customization
+                - listitem [ref=f18e549]:
+                  - generic [ref=f18e550]: →
+                  - link "Structure tool and Structure builder" [ref=f18e551] [cursor=pointer]:
+                    - /url: /docs/studio/structure-introduction
+                - listitem [ref=f18e552]:
+                  - generic [ref=f18e553]: →
+                  - link "Developing plugins" [ref=f18e554] [cursor=pointer]:
+                    - /url: /docs/studio/developing-plugins
+                - listitem [ref=f18e555]:
+                  - generic [ref=f18e556]: →
+                  - link "Studio excellence" [ref=f18e557] [cursor=pointer]:
+                    - /url: /learn/course/studio-excellence
+        - generic [ref=f18e559]:
+          - generic [ref=f18e562]:
+            - paragraph [ref=f18e563]:
+              - generic [ref=f18e564]: Work together
+              - text: Work together
+            - link [ref=f18e565] [cursor=pointer]:
+              - /url: "#everyone-in-the-same-document-agents-too"
+              - heading "Everyone in the same document. Agents too. Everyone in the same document. Agents too." [level=2] [ref=f18e566]:
+                - generic [ref=f18e567]: Everyone in the same document. Agents too.
+                - text: Everyone in the same document. Agents too.
+          - generic [ref=f18e569]:
+            - generic [ref=f18e570]:
+              - button "Previous" [ref=f18e571] [cursor=pointer]
+              - button "Next" [ref=f18e576] [cursor=pointer]
+            - list [ref=f18e580]:
+              - listitem [ref=f18e581]
+              - generic [ref=f18e582]:
+                - listitem [ref=f18e583]:
+                  - figure [ref=f18e584]:
+                    - img "Image cropping interface with a person's red and blue-lit face, and a comment asking for feedback." [ref=f18e591]
+                    - paragraph [ref=f18e593]: Inline comments on any field. Review images, leave feedback, and resolve without leaving Studio.
+                - listitem [ref=f18e594]:
+                  - figure [ref=f18e595]:
+                    - img "A digital document editor displaying features for customizing workflows and real-time collaboration, with a \"CHANGED BY Kim\" notification." [ref=f18e602]
+                    - paragraph [ref=f18e604]: Real-time multiplayer editing. See who's changing what, field by field, as it happens.
+                - listitem [ref=f18e605]:
+                  - figure [ref=f18e606]:
+                    - 'img "A content management interface showing an \"Upcoming: Spring Release\" with actions like Add, Change, and Unpublish for various content types." [ref=f18e613]'
+                    - paragraph [ref=f18e615]: "Content Releases: bundle changes across documents. Preview together, publish on schedule."
+                - listitem [ref=f18e616]:
+                  - figure [ref=f18e617]:
+                    - img "Task creation form with 'Assigned to Rubio', a deadline of '01-03-2026', and an open calendar for May 2026 highlighting the 1st." [ref=f18e624]
+                    - paragraph [ref=f18e626]: Tasks with deadlines and assignments. Track review work where the content lives.
+              - listitem [ref=f18e627]
+          - list [ref=f18e630]:
+            - listitem [ref=f18e631]:
+              - paragraph [ref=f18e633]: Multiplayer editing
+              - paragraph [ref=f18e635]: Same document, multiple editors, character-level sync. No locking, no merge conflicts, no "someone else is editing this."
+            - listitem [ref=f18e636]:
+              - paragraph [ref=f18e638]: Comments and tasks
+              - paragraph [ref=f18e640]: Assign reviews, give feedback, and resolve inline. The conversation happens where the content lives.
+            - listitem [ref=f18e641]:
+              - paragraph [ref=f18e643]: Version history
+              - paragraph [ref=f18e645]: Every change tracked. Compare any two versions. Restore anything. Same safety net your code has.
+            - listitem [ref=f18e646]:
+              - paragraph [ref=f18e648]: Content Releases
+              - paragraph [ref=f18e650]: Bundle changes across documents. Preview together. Publish on schedule or on demand.
+          - complementary [ref=f18e651]:
+            - blockquote [ref=f18e654]:
+              - generic [ref=f18e655]:
+                - paragraph [ref=f18e657]:
+                  - generic [aria-hidden] [ref=f18e658]: “
+                  - text: Sanity's live preview feature was huge for Mejuri's content team, making it much easier to visualize page changes and catch issues before publishing – and this is something we just couldn’t get with our old CMS.
+                  - generic [aria-hidden] [ref=f18e659]: ”
+                - generic [ref=f18e661]:
+                  - paragraph [ref=f18e662]: Rigel St Pierre
+                  - paragraph [ref=f18e663]: Senior Director of Engineering
+        - generic [ref=f18e665]:
+          - generic [ref=f18e668]:
+            - paragraph [ref=f18e669]:
+              - generic [ref=f18e670]: AI included
+              - text: AI included
+            - link [ref=f18e671] [cursor=pointer]:
+              - /url: "#agents-know-your-content"
+              - heading "Agents know your content Agents know your content" [level=2] [ref=f18e672]:
+                - generic [ref=f18e673]: Agents know your content
+                - text: Agents know your content
+          - generic [ref=f18e676]:
+            - generic [ref=f18e678]:
+              - generic [ref=f18e679]:
+                - blockquote [ref=f18e681]: Replace all instances of 'acme-corp.com' with 'acme.io'
+                - generic [ref=f18e682]:
+                  - paragraph [ref=f18e683]: Scanning 4,247 blog posts...
+                  - paragraph [ref=f18e684]: Found 'acme-corp.com' in:├─ 14 post bodies├─ 6 author bios└─ 26 meta descriptions
+                  - generic [ref=f18e686]:
+                    - heading "Replaced all instances -> 'acme.io'" [level=3] [ref=f18e693]
+                    - generic [ref=f18e694]: view
+                  - paragraph [ref=f18e696]: Changes are in a bundle for your review.
+              - generic [ref=f18e697]:
+                - generic [ref=f18e698]: "Context: Marketing site"
+                - button [ref=f18e704] [cursor=pointer]
+            - generic [ref=f18e707]:
+              - button "SEO audit" [ref=f18e708] [cursor=pointer]
+              - button "Press to post" [ref=f18e710] [cursor=pointer]
+              - button "Rebrand URLs" [ref=f18e712] [cursor=pointer]
+              - button "Go global" [ref=f18e716] [cursor=pointer]
+          - list [ref=f18e720]:
+            - listitem [ref=f18e721]:
+              - paragraph [ref=f18e723]: Content Agent
+              - paragraph [ref=f18e725]: Ask questions, draft copy, translate, audit, bulk edit. Schema-aware, so it works with your structure, not around it.
+            - listitem [ref=f18e726]:
+              - paragraph [ref=f18e728]: Works with your agents
+              - paragraph [ref=f18e730]: Claude, Cursor, or LLM of choice read and write your schema and content via MCP.
+            - listitem [ref=f18e731]:
+              - paragraph [ref=f18e733]: AI in every field
+              - paragraph [ref=f18e735]: Drafts, alt text, and summaries where you already work.
+            - listitem [ref=f18e736]:
+              - paragraph [ref=f18e738]: Governed by default
+              - paragraph [ref=f18e740]: Agents follow your roles, and every edit goes through review. Your design.
+          - complementary [ref=f18e741]:
+            - generic [ref=f18e745]:
+              - heading "Related use cases" [level=3] [ref=f18e746]
+              - list [ref=f18e747]:
+                - listitem [ref=f18e748]:
+                  - generic [ref=f18e749]: →
+                  - link "Content Agent introduction" [ref=f18e750] [cursor=pointer]:
+                    - /url: /docs/content-agent/introduction
+                - listitem [ref=f18e751]:
+                  - generic [ref=f18e752]: →
+                  - link "Agent API introduction" [ref=f18e753] [cursor=pointer]:
+                    - /url: /docs/agent-actions/introduction
+                - listitem [ref=f18e754]:
+                  - generic [ref=f18e755]: →
+                  - link "AI translations guide" [ref=f18e756] [cursor=pointer]:
+                    - /url: /ai-translations
+                - listitem [ref=f18e757]:
+                  - generic [ref=f18e758]: →
+                  - link "Content audit guide" [ref=f18e759] [cursor=pointer]:
+                    - /url: /content-audit-content-agent
+                - listitem [ref=f18e760]:
+                  - generic [ref=f18e761]: →
+                  - link "AI shopping assistant guide" [ref=f18e762] [cursor=pointer]:
+                    - /url: /sanity-context-ecommerce
+        - generic [ref=f18e764]:
+          - generic [ref=f18e767]:
+            - paragraph [ref=f18e768]:
+              - generic [ref=f18e769]: Developer Experience
+              - text: Developer Experience
+            - link [ref=f18e770] [cursor=pointer]:
+              - /url: "#built-for-devs-whove-seen-too-many-cms-migrations"
+              - heading "Built for devs who've seen too many CMS migrations Built for devs who've seen too many CMS migrations" [level=2] [ref=f18e771]:
+                - generic [ref=f18e772]: Built for devs who've seen too many CMS migrations
+                - text: Built for devs who've seen too many CMS migrations
+          - generic [ref=f18e774]:
+            - generic [ref=f18e775]:
+              - button "Previous" [ref=f18e776] [cursor=pointer]
+              - button "Next" [ref=f18e781] [cursor=pointer]
+            - list [ref=f18e785]:
+              - listitem [ref=f18e786]
+              - generic [ref=f18e787]:
+                - listitem [ref=f18e788]:
+                  - figure [ref=f18e789]:
+                    - 'img "GitHub pull request showing code additions for ''required'' validation rules in the `authors.ts` file." [ref=f18e796]'
+                    - paragraph [ref=f18e798]: "Schema as code: validation rules in TypeScript, reviewed in a pull request like any other code."
+                - listitem [ref=f18e799]:
+                  - figure [ref=f18e800]:
+                    - img "A code editor displaying TypeScript code, an autocomplete menu suggesting 'overview' for 'page.', and a type definition tooltip for 'PortableTextBlock'." [ref=f18e807]
+                    - paragraph [ref=f18e809]: "TypeGen: full type safety for your content. Autocomplete and type checking in your editor."
+                - listitem [ref=f18e810]:
+                  - figure [ref=f18e811]:
+                    - img "A dark mode chat interface with the text \"Build a sports analytics storytelling platform powered by Sanity\" typed in the input field." [ref=f18e818]
+                    - paragraph [ref=f18e820]: AI-powered project scaffolding. Describe what you want to build, get a working starter.
+                - listitem [ref=f18e821]:
+                  - figure [ref=f18e822]:
+                    - 'img "A dark terminal shows the `npx skills add sanity-io/agent-toolkit` command, displaying a list of four skills available for installation, with two selected." [ref=f18e829]'
+                    - paragraph [ref=f18e831]: "Agent Skills: install AI context packages for Claude, Cursor, and Copilot in one command."
+              - listitem [ref=f18e832]
+          - list [ref=f18e835]:
+            - listitem [ref=f18e836]:
+              - paragraph [ref=f18e838]: Git-native workflow
+              - paragraph [ref=f18e840]: Schema in your repo. Content model changes go through PRs. Roll back like any code.
+            - listitem [ref=f18e841]:
+              - paragraph [ref=f18e843]: TypeScript throughout
+              - paragraph [ref=f18e845]: Schema types, GROQ query types, component props. Catch errors before production, not after.
+            - listitem [ref=f18e846]:
+              - paragraph [ref=f18e848]: Portable Text
+              - paragraph [ref=f18e850]: Rich content as structured data. Render anywhere. Customize the editor and the output independently.
+            - listitem [ref=f18e851]:
+              - paragraph [ref=f18e853]: One command to start
+              - paragraph [ref=f18e855]:
+                - code [ref=f18e856]: npm create sanity@latest
+                - text: to a working Studio. Not hours of config. Minutes.
+          - complementary [ref=f18e857]:
+            - generic [ref=f18e861]:
+              - heading "Documentation" [level=3] [ref=f18e862]
+              - list [ref=f18e863]:
+                - listitem [ref=f18e864]:
+                  - generic [ref=f18e865]: →
+                  - link "Getting started with Sanity Studio" [ref=f18e866] [cursor=pointer]:
+                    - /url: /docs/studio/installation
+                - listitem [ref=f18e867]:
+                  - generic [ref=f18e868]: →
+                  - link "The Studio excellence course" [ref=f18e869] [cursor=pointer]:
+                    - /url: /learn/course/studio-excellence
+                - listitem [ref=f18e870]:
+                  - generic [ref=f18e871]: →
+                  - link "Portable Text" [ref=f18e872] [cursor=pointer]:
+                    - /url: /docs/studio/portable-text-editor-configuration
+                - listitem [ref=f18e873]:
+                  - generic [ref=f18e874]: →
+                  - link "TypeGen" [ref=f18e875] [cursor=pointer]:
+                    - /url: /docs/apis-and-sdks/sanity-typegen
+                - listitem [ref=f18e876]:
+                  - generic [ref=f18e877]: →
+                  - link "Schema and content migrations" [ref=f18e878] [cursor=pointer]:
+                    - /url: /docs/content-lake/schema-and-content-migrations
+                - listitem [ref=f18e879]:
+                  - generic [ref=f18e880]: ↗︎
+                  - link "HTTP API reference" [ref=f18e881] [cursor=pointer]:
+                    - /url: https://reference.sanity.io
+                - listitem [ref=f18e882]:
+                  - generic [ref=f18e883]: →
+                  - link "GROQ query cheat sheet" [ref=f18e884] [cursor=pointer]:
+                    - /url: /docs/content-lake/query-cheat-sheet
+        - generic [ref=f18e886]:
+          - generic [ref=f18e889]:
+            - paragraph [ref=f18e890]:
+              - generic [ref=f18e891]: What you get
+              - text: What you get
+            - link [ref=f18e892] [cursor=pointer]:
+              - /url: "#all-of-this-out-of-the-box"
+              - heading "All of this, out of the box All of this, out of the box" [level=2] [ref=f18e893]:
+                - generic [ref=f18e894]: All of this, out of the box
+                - text: All of this, out of the box
+          - generic [ref=f18e896]:
+            - list [ref=f18e900]:
+              - listitem [ref=f18e901]:
+                - heading "Authoring and editing" [level=3] [ref=f18e903]
+              - listitem [ref=f18e904]:
+                - link "Visual Editing" [ref=f18e905] [cursor=pointer]:
+                  - /url: /docs/visual-editing
+                - generic [ref=f18e907]:
+                  - paragraph [ref=f18e909]: AE01
+                  - generic [ref=f18e910]:
+                    - generic [ref=f18e911]:
+                      - heading "Visual Editing" [level=4] [ref=f18e912]
+                      - generic [ref=f18e913]: →
+                    - paragraph [ref=f18e914]: Click to edit on your live site. Works with Next.js, Nuxt, Svelte, Remix, and Astro.
+              - listitem [ref=f18e915]:
+                - link "Media Library" [ref=f18e916] [cursor=pointer]:
+                  - /url: /media-library
+                - generic [ref=f18e918]:
+                  - paragraph [ref=f18e920]: AE02
+                  - generic [ref=f18e921]:
+                    - generic [ref=f18e922]:
+                      - heading "Media Library" [level=4] [ref=f18e923]
+                      - generic [ref=f18e924]: →
+                    - paragraph [ref=f18e925]: Upload, organize, and transform images and files. Persistent URLs, signed URLs, video streaming, AI alt text.
+              - listitem [ref=f18e926]:
+                - link "Canvas" [ref=f18e927] [cursor=pointer]:
+                  - /url: /canvas
+                - generic [ref=f18e929]:
+                  - paragraph [ref=f18e931]: AE03
+                  - generic [ref=f18e932]:
+                    - generic [ref=f18e933]:
+                      - heading "Canvas" [level=4] [ref=f18e934]
+                      - generic [ref=f18e935]: →
+                    - paragraph [ref=f18e936]: AI writing tool with contextual notes. Ground suggestions in your research, style guides, and facts. Map to structured Studio fields.
+              - listitem [ref=f18e937]:
+                - link "Portable Text Editor" [ref=f18e938] [cursor=pointer]:
+                  - /url: /docs/studio/portable-text-editor-configuration
+                - generic [ref=f18e940]:
+                  - paragraph [ref=f18e942]: AE04
+                  - generic [ref=f18e943]:
+                    - generic [ref=f18e944]:
+                      - heading "Portable Text Editor" [level=4] [ref=f18e945]
+                      - generic [ref=f18e946]: →
+                    - paragraph [ref=f18e947]: Rich text as structured data. Customizable blocks, annotations, inline objects. Render to any format.
+              - listitem [ref=f18e948]:
+                - link "Copy and paste" [ref=f18e949] [cursor=pointer]:
+                  - /url: /docs/user-guides/field-copy-and-paste
+                - generic [ref=f18e951]:
+                  - paragraph [ref=f18e953]: AE05
+                  - generic [ref=f18e954]:
+                    - generic [ref=f18e955]:
+                      - heading "Copy and paste" [level=4] [ref=f18e956]
+                      - generic [ref=f18e957]: →
+                    - paragraph [ref=f18e958]: Duplicate content between documents. Complex structures, references, images. Keyboard shortcuts.
+              - listitem [ref=f18e959]:
+                - link "Localization" [ref=f18e960] [cursor=pointer]:
+                  - /url: /docs/studio/localization
+                - generic [ref=f18e962]:
+                  - paragraph [ref=f18e964]: AE06
+                  - generic [ref=f18e965]:
+                    - generic [ref=f18e966]:
+                      - heading "Localization" [level=4] [ref=f18e967]
+                      - generic [ref=f18e968]: →
+                    - paragraph [ref=f18e969]: Field-level or document-level. Your choice of pattern. Works with AI translation.
+              - listitem [ref=f18e970]:
+                - link "Localized UI" [ref=f18e971] [cursor=pointer]:
+                  - /url: /docs/studio/localizing-studio-ui
+                - generic [ref=f18e973]:
+                  - paragraph [ref=f18e975]: AE07
+                  - generic [ref=f18e976]:
+                    - generic [ref=f18e977]:
+                      - heading "Localized UI" [level=4] [ref=f18e978]
+                      - generic [ref=f18e979]: →
+                    - paragraph [ref=f18e980]: Editorial UI in your team's own languages. More than 50+ language supported. Fully customizable.
+            - list [ref=f18e984]:
+              - listitem [ref=f18e985]:
+                - heading "Schema and Customization" [level=3] [ref=f18e987]
+              - listitem [ref=f18e988]:
+                - link "Schema-as-code" [ref=f18e989] [cursor=pointer]:
+                  - /url: /guides/how-to-configure-schemas
+                - generic [ref=f18e991]:
+                  - paragraph [ref=f18e993]: SC01
+                  - generic [ref=f18e994]:
+                    - generic [ref=f18e995]:
+                      - heading "Schema-as-code" [level=4] [ref=f18e996]
+                      - generic [ref=f18e997]: →
+                    - paragraph [ref=f18e998]: Content types in TypeScript. Version controlled. Type-safe. Deploys with your CI/CD.
+              - listitem [ref=f18e999]:
+                - generic [ref=f18e1000]:
+                  - paragraph [ref=f18e1002]: SC02
+                  - generic [ref=f18e1003]:
+                    - heading "Custom input components" [level=4] [ref=f18e1005]
+                    - paragraph [ref=f18e1006]: Replace any field with your own React component. From simple tweaks to full integrations.
+              - listitem [ref=f18e1007]:
+                - link "Structure builder" [ref=f18e1008] [cursor=pointer]:
+                  - /url: /docs/studio/structure-introduction
+                - generic [ref=f18e1010]:
+                  - paragraph [ref=f18e1012]: SC03
+                  - generic [ref=f18e1013]:
+                    - generic [ref=f18e1014]:
+                      - heading "Structure builder" [level=4] [ref=f18e1015]
+                      - generic [ref=f18e1016]: →
+                    - paragraph [ref=f18e1017]: Control sidebar navigation, document lists, filtered views. Organize by workflow or programmatically by content.
+              - listitem [ref=f18e1018]:
+                - link "Validation rules" [ref=f18e1019] [cursor=pointer]:
+                  - /url: /docs/studio/validation
+                - generic [ref=f18e1021]:
+                  - paragraph [ref=f18e1023]: SC04
+                  - generic [ref=f18e1024]:
+                    - generic [ref=f18e1025]:
+                      - heading "Validation rules" [level=4] [ref=f18e1026]
+                      - generic [ref=f18e1027]: →
+                    - paragraph [ref=f18e1028]: Required fields, min/max, regex, custom logic. Enforce content quality at the schema level.
+              - listitem [ref=f18e1029]:
+                - link "Image hotspot and crop" [ref=f18e1030] [cursor=pointer]:
+                  - /url: /docs/apis-and-sdks/presenting-images
+                - generic [ref=f18e1032]:
+                  - paragraph [ref=f18e1034]: SC05
+                  - generic [ref=f18e1035]:
+                    - generic [ref=f18e1036]:
+                      - heading "Image hotspot and crop" [level=4] [ref=f18e1037]
+                      - generic [ref=f18e1038]: →
+                    - paragraph [ref=f18e1039]: Set focal points and crop regions per image. Responsive output. Works with any frontend framework.
+              - listitem [ref=f18e1040]:
+                - link "Localization" [ref=f18e1041] [cursor=pointer]:
+                  - /url: /docs/studio/localization
+                - generic [ref=f18e1043]:
+                  - paragraph [ref=f18e1045]: SC06
+                  - generic [ref=f18e1046]:
+                    - generic [ref=f18e1047]:
+                      - heading "Localization" [level=4] [ref=f18e1048]
+                      - generic [ref=f18e1049]: →
+                    - paragraph [ref=f18e1050]: Field-level or document-level. Your choice of pattern. Works with AI translation.
+              - listitem [ref=f18e1051]:
+                - link "Document actions" [ref=f18e1052] [cursor=pointer]:
+                  - /url: /docs/studio/document-actions
+                - generic [ref=f18e1054]:
+                  - paragraph [ref=f18e1056]: SC07
+                  - generic [ref=f18e1057]:
+                    - generic [ref=f18e1058]:
+                      - heading "Document actions" [level=4] [ref=f18e1059]
+                      - generic [ref=f18e1060]: →
+                    - paragraph [ref=f18e1061]: Customize the publish button. Add custom workflows, approval steps, or integrations. Triggered on any document action.
+            - list [ref=f18e1065]:
+              - listitem [ref=f18e1066]:
+                - heading "Collaboration and Publishing" [level=3] [ref=f18e1068]
+              - listitem [ref=f18e1069]:
+                - link "Multiplayer editing" [ref=f18e1070] [cursor=pointer]:
+                  - /url: /docs/content-lake/realtime-updates
+                - generic [ref=f18e1072]:
+                  - paragraph [ref=f18e1074]: CO01
+                  - generic [ref=f18e1075]:
+                    - generic [ref=f18e1076]:
+                      - heading "Multiplayer editing" [level=4] [ref=f18e1077]
+                      - generic [ref=f18e1078]: →
+                    - paragraph [ref=f18e1079]: Same document, multiple editors, character-level sync. No locking. No merge conflicts.
+              - listitem [ref=f18e1080]:
+                - link "Comments and tasks" [ref=f18e1081] [cursor=pointer]:
+                  - /url: /docs/studio/comments
+                - generic [ref=f18e1083]:
+                  - paragraph [ref=f18e1085]: CO02
+                  - generic [ref=f18e1086]:
+                    - generic [ref=f18e1087]:
+                      - heading "Comments and tasks" [level=4] [ref=f18e1088]
+                      - generic [ref=f18e1089]: →
+                    - paragraph [ref=f18e1090]: Assign reviews, give feedback, resolve inline. Collaboration where the content lives.
+              - listitem [ref=f18e1091]:
+                - link "Version history" [ref=f18e1092] [cursor=pointer]:
+                  - /url: /docs/user-guides/history-experience
+                - generic [ref=f18e1094]:
+                  - paragraph [ref=f18e1096]: CO03
+                  - generic [ref=f18e1097]:
+                    - generic [ref=f18e1098]:
+                      - heading "Version history" [level=4] [ref=f18e1099]
+                      - generic [ref=f18e1100]: →
+                    - paragraph [ref=f18e1101]: Every change tracked. Compare versions side by side. Restore anything.
+              - listitem [ref=f18e1102]:
+                - link "Scheduled Drafts" [ref=f18e1103] [cursor=pointer]:
+                  - /url: /docs/studio/scheduled-drafts-user-guide
+                - generic [ref=f18e1105]:
+                  - paragraph [ref=f18e1107]: CO04
+                  - generic [ref=f18e1108]:
+                    - generic [ref=f18e1109]:
+                      - heading "Scheduled Drafts" [level=4] [ref=f18e1110]
+                      - generic [ref=f18e1111]: →
+                    - paragraph [ref=f18e1112]: Schedule individual documents for future publication. Pauses automatically when edited.
+              - listitem [ref=f18e1113]:
+                - link "Content Releases" [ref=f18e1114] [cursor=pointer]:
+                  - /url: /content-releases
+                - generic [ref=f18e1116]:
+                  - paragraph [ref=f18e1118]: CO05
+                  - generic [ref=f18e1119]:
+                    - generic [ref=f18e1120]:
+                      - heading "Content Releases" [level=4] [ref=f18e1121]
+                      - generic [ref=f18e1122]: →
+                    - paragraph [ref=f18e1123]: Bundle changes across documents. Preview together. Publish on schedule or on demand.
+              - listitem [ref=f18e1124]:
+                - link "Roles and permissions" [ref=f18e1125] [cursor=pointer]:
+                  - /url: /docs/user-guides/roles
+                - generic [ref=f18e1127]:
+                  - paragraph [ref=f18e1129]: CO06
+                  - generic [ref=f18e1130]:
+                    - generic [ref=f18e1131]:
+                      - heading "Roles and permissions" [level=4] [ref=f18e1132]
+                      - generic [ref=f18e1133]: →
+                    - paragraph [ref=f18e1134]: Control who can read, edit, or publish. Custom roles. Field-level access control.
+              - listitem [ref=f18e1135]:
+                - link "Review Changes" [ref=f18e1136] [cursor=pointer]:
+                  - /url: /blog/review-changes
+                - generic [ref=f18e1138]:
+                  - paragraph [ref=f18e1140]: CO07
+                  - generic [ref=f18e1141]:
+                    - generic [ref=f18e1142]:
+                      - heading "Review Changes" [level=4] [ref=f18e1143]
+                      - generic [ref=f18e1144]: →
+                    - paragraph [ref=f18e1145]: See exactly what changed before publishing. Field-by-field diff view. Catch mistakes before they go live.
+            - list [ref=f18e1149]:
+              - listitem [ref=f18e1150]:
+                - heading "AI and Agentic Workflows" [level=3] [ref=f18e1152]
+              - listitem [ref=f18e1153]:
+                - link "Content Agent" [ref=f18e1154] [cursor=pointer]:
+                  - /url: /content-agent
+                - generic [ref=f18e1156]:
+                  - paragraph [ref=f18e1158]: AI01
+                  - generic [ref=f18e1159]:
+                    - generic [ref=f18e1160]:
+                      - heading "Content Agent" [level=4] [ref=f18e1161]
+                      - generic [ref=f18e1162]: →
+                    - paragraph [ref=f18e1163]: Find, audit, translate, bulk edit content in conversation. Schema-aware. Human approval required.
+              - listitem [ref=f18e1164]:
+                - link "AI Assist" [ref=f18e1165] [cursor=pointer]:
+                  - /url: /docs/studio/install-and-configure-sanity-ai-assist
+                - generic [ref=f18e1167]:
+                  - paragraph [ref=f18e1169]: AI02
+                  - generic [ref=f18e1170]:
+                    - generic [ref=f18e1171]:
+                      - heading "AI Assist" [level=4] [ref=f18e1172]
+                      - generic [ref=f18e1173]: →
+                    - paragraph [ref=f18e1174]: Inline AI at the field level. Generate, translate, improve content with custom instructions.
+              - listitem [ref=f18e1175]:
+                - link "Agent Actions" [ref=f18e1176] [cursor=pointer]:
+                  - /url: /docs/agent-actions/introduction
+                - generic [ref=f18e1178]:
+                  - paragraph [ref=f18e1180]: AI03
+                  - generic [ref=f18e1181]:
+                    - generic [ref=f18e1182]:
+                      - heading "Agent Actions" [level=4] [ref=f18e1183]
+                      - generic [ref=f18e1184]: →
+                    - paragraph [ref=f18e1185]: Developer APIs for AI operations. Generate, Transform, Translate, Patch. Run from anywhere.
+              - listitem [ref=f18e1186]:
+                - link "Image generation" [ref=f18e1187] [cursor=pointer]:
+                  - /url: /docs/agent-actions/agent-actions-image-generation
+                - generic [ref=f18e1189]:
+                  - paragraph [ref=f18e1191]: AI04
+                  - generic [ref=f18e1192]:
+                    - generic [ref=f18e1193]:
+                      - heading "Image generation" [level=4] [ref=f18e1194]
+                      - generic [ref=f18e1195]: →
+                    - paragraph [ref=f18e1196]: Generate and transform images with AI directly inside your documents.
+              - listitem [ref=f18e1197]:
+                - link "Canvas" [ref=f18e1198] [cursor=pointer]:
+                  - /url: /docs/canvas/structuring-content
+                - generic [ref=f18e1200]:
+                  - paragraph [ref=f18e1202]: AI05
+                  - generic [ref=f18e1203]:
+                    - generic [ref=f18e1204]:
+                      - heading "Canvas" [level=4] [ref=f18e1205]
+                      - generic [ref=f18e1206]: →
+                    - paragraph [ref=f18e1207]: Draft in freeform, then map to structured fields. AI-assisted writing with contextual notes, grounded in your research and style guides.
+              - listitem [ref=f18e1208]:
+                - link "Agent Context" [ref=f18e1209] [cursor=pointer]:
+                  - /url: /context
+                - generic [ref=f18e1211]:
+                  - paragraph [ref=f18e1213]: AI06
+                  - generic [ref=f18e1214]:
+                    - generic [ref=f18e1215]:
+                      - heading "Agent Context" [level=4] [ref=f18e1216]
+                      - generic [ref=f18e1217]: →
+                    - paragraph [ref=f18e1218]: Connect Claude, Cursor, and any MCP-compatible AI tool directly to your content. Schema-aware. Read and write from any AI environment.
+              - listitem [ref=f18e1219]:
+                - link "Agent Skills" [ref=f18e1220] [cursor=pointer]:
+                  - /url: /blog/introducing-sanity-agent-skills
+                - generic [ref=f18e1222]:
+                  - paragraph [ref=f18e1224]: AI07
+                  - generic [ref=f18e1225]:
+                    - generic [ref=f18e1226]:
+                      - heading "Agent Skills" [level=4] [ref=f18e1227]
+                      - generic [ref=f18e1228]: →
+                    - paragraph [ref=f18e1229]: Teach any AI tool how to work with Sanity. Installable context packages for Claude, Cursor, Copilot, and more.
+          - generic:
+            - generic:
+              - heading [level=3]
+          - complementary
+        - generic [ref=f18e1233]:
+          - generic [ref=f18e1234]:
+            - generic [ref=f18e1235]:
+              - heading "Your content, your workflows, your agents" [level=2] [ref=f18e1236]
+              - paragraph [ref=f18e1237]: Start building for free, or talk to us about your setup
+            - generic [ref=f18e1238]:
+              - link "Request a demo" [ref=f18e1239] [cursor=pointer]:
+                - /url: /contact/sales
+              - link "Get started" [ref=f18e1240] [cursor=pointer]:
+                - /url: /get-started?ref=studio
+          - generic [ref=f18e1242]:
+            - link "Automate the work nobody wants to do" [ref=f18e1244] [cursor=pointer]:
+              - /url: /content-agent
+              - article [ref=f18e1245]:
+                - generic [ref=f18e1248]:
+                  - paragraph [ref=f18e1249]: Content Agent
+                  - paragraph [ref=f18e1250]: Automate the work nobody wants to do
+                  - paragraph [ref=f18e1251]: The AI agent built to run content operations at scale. Run bulk edits, content audits, and more through conversation, in minutes.
+            - link "Build tools that fit how your team works" [ref=f18e1253] [cursor=pointer]:
+              - /url: /app-sdk
+              - article [ref=f18e1254]:
+                - generic [ref=f18e1257]:
+                  - paragraph [ref=f18e1258]: App SDK
+                  - paragraph [ref=f18e1259]: Build tools that fit how your team works
+                  - paragraph [ref=f18e1260]: Build custom editorial applications for your team with built-in authentication and one-command deploy. All using React hooks.
+            - link "One place for every asset" [ref=f18e1262] [cursor=pointer]:
+              - /url: /media-library
+              - article [ref=f18e1263]:
+                - generic [ref=f18e1266]:
+                  - paragraph [ref=f18e1267]: Media Library
+                  - paragraph [ref=f18e1268]: One place for every asset
+                  - paragraph [ref=f18e1269]: Structured, queryable, and versioned media that live alongside your content and serves your whole organization.
+            - link "Ship updates together, not one by one" [ref=f18e1271] [cursor=pointer]:
+              - /url: /content-releases
+              - article [ref=f18e1272]:
+                - generic [ref=f18e1275]:
+                  - paragraph [ref=f18e1276]: Content Releases
+                  - paragraph [ref=f18e1277]: Ship updates together, not one by one
+                  - paragraph [ref=f18e1278]: Bundle changes across your site, preview them together, and publish everything at once — on schedule or on demand.
+    - contentinfo [ref=f18e1279]:
+      - heading "Footer" [level=2] [ref=f18e1280]
+      - generic [ref=f18e1281]:
+        - generic [ref=f18e1282]:
+          - generic [ref=f18e1283]:
+            - link "Join our community on Discord →" [ref=f18e1284] [cursor=pointer]:
+              - /url: https://snty.link/community
+            - generic [ref=f18e1285]:
+              - paragraph [ref=f18e1286]: Subscribe to our newsletter
+              - generic [ref=f18e1288]:
+                - generic [ref=f18e1289]:
+                  - textbox "Email address" [ref=f18e1290]:
+                    - /placeholder: you@company.com
+                  - button "Subscribe" [ref=f18e1291] [cursor=pointer]
+                - status
+                - generic:
+                  - generic [ref=f18e1292]:
+                    - checkbox "I agree to receive email communications from Sanity. I can unsubscribe at any time." [ref=f18e1293]
+                    - generic [ref=f18e1294]: I agree to receive email communications from Sanity. I can unsubscribe at any time.
+                  - paragraph [ref=f18e1295]:
+                    - text: This site is protected by reCAPTCHA and the Google
+                    - link "Privacy Policy" [ref=f18e1296] [cursor=pointer]:
+                      - /url: https://policies.google.com/privacy
+                    - text: and
+                    - link "Terms of Service" [ref=f18e1297] [cursor=pointer]:
+                      - /url: https://policies.google.com/terms
+                    - text: apply.
+          - navigation "Footer" [ref=f18e1298]:
+            - generic [ref=f18e1299]:
+              - heading "Products" [level=3] [ref=f18e1300]
+              - list [ref=f18e1301]:
+                - listitem [ref=f18e1302]:
+                  - link "Sanity Studio" [ref=f18e1303] [cursor=pointer]:
+                    - /url: /studio
+                - listitem [ref=f18e1304]:
+                  - link "Media Library" [ref=f18e1305] [cursor=pointer]:
+                    - /url: /media-library
+                - listitem [ref=f18e1306]:
+                  - link "Sanity Context" [ref=f18e1307] [cursor=pointer]:
+                    - /url: /context
+                - listitem [ref=f18e1308]:
+                  - link "Canvas" [ref=f18e1309] [cursor=pointer]:
+                    - /url: /canvas-old
+                - listitem [ref=f18e1310]:
+                  - link "Content Agent" [ref=f18e1311] [cursor=pointer]:
+                    - /url: /content-agent
+                - listitem [ref=f18e1312]:
+                  - link "MCP Server" [ref=f18e1313] [cursor=pointer]:
+                    - /url: /mcp
+                - listitem [ref=f18e1314]:
+                  - link "Content Releases" [ref=f18e1315] [cursor=pointer]:
+                    - /url: /content-releases
+                - listitem [ref=f18e1316]:
+                  - link "Insights" [ref=f18e1317] [cursor=pointer]:
+                    - /url: /insights
+                - listitem [ref=f18e1318]:
+                  - link "App SDK" [ref=f18e1319] [cursor=pointer]:
+                    - /url: /app-sdk
+                - listitem [ref=f18e1320]:
+                  - link "Content Lake" [ref=f18e1321] [cursor=pointer]:
+                    - /url: /content-lake
+                - listitem [ref=f18e1322]:
+                  - link "Live CDN" [ref=f18e1323] [cursor=pointer]:
+                    - /url: /live-cdn
+                - listitem [ref=f18e1324]:
+                  - link "Functions" [ref=f18e1325] [cursor=pointer]:
+                    - /url: /functions
+                - listitem [ref=f18e1326]:
+                  - link "Agent Actions" [ref=f18e1327] [cursor=pointer]:
+                    - /url: /agent-actions
+                - listitem [ref=f18e1328]:
+                  - link "AI Assist" [ref=f18e1329] [cursor=pointer]:
+                    - /url: /ai-assist
+                - listitem [ref=f18e1330]:
+                  - link "Use cases" [ref=f18e1331] [cursor=pointer]:
+                    - /url: /cms-use-cases
+            - generic [ref=f18e1332]:
+              - heading "Resources" [level=3] [ref=f18e1333]
+              - list [ref=f18e1334]:
+                - listitem [ref=f18e1335]:
+                  - link "Docs" [ref=f18e1336] [cursor=pointer]:
+                    - /url: /docs
+                - listitem [ref=f18e1337]:
+                  - link "Sanity 101" [ref=f18e1338] [cursor=pointer]:
+                    - /url: https://snty.link/101
+                - listitem [ref=f18e1339]:
+                  - link "Sanity Learn" [ref=f18e1340] [cursor=pointer]:
+                    - /url: /learn
+                - listitem [ref=f18e1341]:
+                  - link "Tools and plugins" [ref=f18e1342] [cursor=pointer]:
+                    - /url: /plugins
+                - listitem [ref=f18e1343]:
+                  - link "Pioneers" [ref=f18e1344] [cursor=pointer]:
+                    - /url: /pioneers
+                - listitem [ref=f18e1345]:
+                  - link "Frameworks" [ref=f18e1346] [cursor=pointer]:
+                    - /url: /exchange/frameworks
+                - listitem [ref=f18e1347]:
+                  - link "Templates" [ref=f18e1348] [cursor=pointer]:
+                    - /url: /templates
+                - listitem [ref=f18e1349]:
+                  - link "Schemas and snippets" [ref=f18e1350] [cursor=pointer]:
+                    - /url: /recipes
+                - listitem [ref=f18e1351]:
+                  - link "Guides" [ref=f18e1352] [cursor=pointer]:
+                    - /url: /guides
+                - listitem [ref=f18e1353]:
+                  - link "Headless CMS explained" [ref=f18e1354] [cursor=pointer]:
+                    - /url: /headless-cms
+                - listitem [ref=f18e1355]:
+                  - link "Resource library" [ref=f18e1356] [cursor=pointer]:
+                    - /url: /resources
+                - listitem [ref=f18e1357]:
+                  - link "Explainers" [ref=f18e1358] [cursor=pointer]:
+                    - /url: /explainers
+                - listitem [ref=f18e1359]:
+                  - link "Enterprise CMS guides" [ref=f18e1360] [cursor=pointer]:
+                    - /url: https://www.enterprisecms.org
+                - listitem [ref=f18e1361]:
+                  - link "Headless CMS guides" [ref=f18e1362] [cursor=pointer]:
+                    - /url: https://headlesscms.guide
+                - listitem [ref=f18e1363]:
+                  - link "Enhancing your CMS with AI" [ref=f18e1364] [cursor=pointer]:
+                    - /url: https://www.llmcms.org/
+                - listitem [ref=f18e1365]:
+                  - link "Agent context guides" [ref=f18e1366] [cursor=pointer]:
+                    - /url: https://www.agent-context.org
+                - listitem [ref=f18e1367]:
+                  - link "Hackathon showcase" [ref=f18e1368] [cursor=pointer]:
+                    - /url: /hackathon/oct-2026
+                - listitem [ref=f18e1369]:
+                  - link "Compare Sanity" [ref=f18e1370] [cursor=pointer]:
+                    - /url: /compare-sanity
+                - listitem [ref=f18e1371]:
+                  - link "Glossary" [ref=f18e1372] [cursor=pointer]:
+                    - /url: /glossary
+                - listitem [ref=f18e1373]:
+                  - link "Pricing" [ref=f18e1374] [cursor=pointer]:
+                    - /url: /pricing
+                - listitem [ref=f18e1375]:
+                  - link "For agents" [ref=f18e1376] [cursor=pointer]:
+                    - /url: /llms.txt
+            - generic [ref=f18e1377]:
+              - heading "Company" [level=3] [ref=f18e1378]
+              - list [ref=f18e1379]:
+                - listitem [ref=f18e1380]:
+                  - link "Contact" [ref=f18e1381] [cursor=pointer]:
+                    - /url: /contact
+                - listitem [ref=f18e1382]:
+                  - link "Blog" [ref=f18e1383] [cursor=pointer]:
+                    - /url: /blog
+                - listitem [ref=f18e1384]:
+                  - link "Engineering" [ref=f18e1385] [cursor=pointer]:
+                    - /url: /engineering
+                - listitem [ref=f18e1386]:
+                  - link "Shop" [ref=f18e1387] [cursor=pointer]:
+                    - /url: https://sanity.market
+                - listitem [ref=f18e1388]:
+                  - link "Events & webinars" [ref=f18e1389] [cursor=pointer]:
+                    - /url: /events
+                - listitem [ref=f18e1391]:
+                  - link "Careers" [ref=f18e1392] [cursor=pointer]:
+                    - /url: /careers
+                - listitem [ref=f18e1394]:
+                  - link "Changelog" [ref=f18e1395] [cursor=pointer]:
+                    - /url: /changelog
+                - listitem [ref=f18e1396]:
+                  - link "Customer stories" [ref=f18e1397] [cursor=pointer]:
+                    - /url: /customers
+                - listitem [ref=f18e1398]:
+                  - link "Agency partners" [ref=f18e1399] [cursor=pointer]:
+                    - /url: /agency-partners
+                - listitem [ref=f18e1400]:
+                  - link "Technology partners" [ref=f18e1401] [cursor=pointer]:
+                    - /url: /technology-partners
+            - generic [ref=f18e1402]:
+              - heading "Trust and compliance" [level=3] [ref=f18e1403]
+              - list [ref=f18e1404]:
+                - listitem [ref=f18e1405]:
+                  - link "Privacy policy" [ref=f18e1406] [cursor=pointer]:
+                    - /url: /legal/privacy
+                - listitem [ref=f18e1407]:
+                  - link "Terms of service" [ref=f18e1408] [cursor=pointer]:
+                    - /url: /legal/tos
+                - listitem [ref=f18e1409]:
+                  - link "Data processing addendum" [ref=f18e1410] [cursor=pointer]:
+                    - /url: /legal/dpa
+                - listitem [ref=f18e1411]:
+                  - link "Accessibility statement" [ref=f18e1412] [cursor=pointer]:
+                    - /url: /accessibility
+                - listitem [ref=f18e1413]:
+                  - link "Transparency statement" [ref=f18e1414] [cursor=pointer]:
+                    - /url: https://cdn.sanity.io/files/3do82whm/next/5aa5ff26e73b00e842d1c3735dd7d618c8892626.pdf
+                - listitem [ref=f18e1415]:
+                  - link "Security and compliance" [ref=f18e1416] [cursor=pointer]:
+                    - /url: /security
+                - listitem [ref=f18e1417]:
+                  - link "Responsible disclosure" [ref=f18e1418] [cursor=pointer]:
+                    - /url: /responsible-disclosure
+                - listitem [ref=f18e1419]:
+                  - link "Report abuse" [ref=f18e1420] [cursor=pointer]:
+                    - /url: /abuse
+                - listitem [ref=f18e1421]:
+                  - link "Open Source Pledge" [ref=f18e1422] [cursor=pointer]:
+                    - /url: https://opensourcepledge.com/members/sanity/
+                - listitem [ref=f18e1423]:
+                  - button "Cookie preferences" [ref=f18e1424] [cursor=pointer]
+        - generic [ref=f18e1436]:
+          - generic [ref=f18e1437]:
+            - heading "Keep in touch" [level=3] [ref=f18e1438]
+            - list [ref=f18e1439]:
+              - listitem [ref=f18e1440]:
+                - link "GitHub" [ref=f18e1441] [cursor=pointer]:
+                  - /url: https://github.com/sanity-io
+              - listitem [ref=f18e1444]:
+                - link "YouTube" [ref=f18e1445] [cursor=pointer]:
+                  - /url: https://www.youtube.com/@sanity_io
+              - listitem [ref=f18e1448]:
+                - link "LinkedIn" [ref=f18e1449] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/sanity-io
+              - listitem [ref=f18e1452]:
+                - link "Bluesky" [ref=f18e1453] [cursor=pointer]:
+                  - /url: https://bsky.app/profile/sanity.io
+              - listitem [ref=f18e1456]:
+                - link "X (formerly Twitter)" [ref=f18e1457] [cursor=pointer]:
+                  - /url: https://x.com/sanity_io
+              - listitem [ref=f18e1460]:
+                - link "RSS" [ref=f18e1461] [cursor=pointer]:
+                  - /url: /feed/rss
+              - listitem [ref=f18e1464]:
+                - link "Discord" [ref=f18e1465] [cursor=pointer]:
+                  - /url: /community/join
+          - generic [ref=f18e1468]:
+            - generic [ref=f18e1469]:
+              - paragraph [ref=f18e1470]: © Sanity 2026
+              - generic [ref=f18e1471]:
+                - paragraph [ref=f18e1472]: OSL, NOR (CET)
+                - paragraph [ref=f18e1473]: SFO, USA (PST)
+            - link [ref=f18e1475] [cursor=pointer]:
+              - /url: https://www.sanity-status.com
+            - radiogroup "Change Site Theme" [ref=f18e1480]:
+              - radio "Light mode" [ref=f18e1482]
+              - generic [ref=f18e1483] [cursor=pointer]
+              - radio "System theme" [ref=f18e1486]
+              - generic [ref=f18e1487] [cursor=pointer]
+              - radio "Dark mode" [ref=f18e1490]
+              - generic [ref=f18e1491] [cursor=pointer]

@@ -1,0 +1,65 @@
+{
+ "slug": "admin-tabler",
+ "url": "https://preview.tabler.io/",
+ "measure_url": "",
+ "started": "2026-12-10T07:58:14.849Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://preview.tabler.io/",
+   "log": [
+    "goto 200 1664ms",
+    "load: networkidle 723ms",
+    "load: quiet 0ms"
+   ],
+   "n": 4164,
+   "roots": 4,
+   "inter": 651,
+   "ms": 999
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://preview.tabler.io/",
+   "log": [
+    "goto 200 1443ms",
+    "load: networkidle 712ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 3898ms",
+    "run3-forward: quiet 0ms",
+    "run3-back: networkidle 1566ms",
+    "run3-back: quiet 0ms"
+   ],
+   "n": 4164,
+   "roots": 4,
+   "inter": 651,
+   "ms": 955
+  },
+  "run3": {
+   "status": "captured",
+   "spa": false,
+   "choice": {
+    "kind": "a",
+    "href": "https://preview.tabler.io/?theme=dark",
+    "text": "Enable dark mode"
+   },
+   "backMethod": "click-nav-link",
+   "endUrl": "https://preview.tabler.io/",
+   "startUrl": "https://preview.tabler.io/",
+   "cap": {
+    "n": 4164,
+    "roots": 4,
+    "inter": 651,
+    "ms": 933
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T07:58:39.778Z",
+ "result": "ok"
+}

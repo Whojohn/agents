@@ -1,0 +1,30 @@
+{
+ "slug": "p-gamma-app",
+ "url": "https://gamma.app/",
+ "measure_url": "",
+ "started": "2026-12-10T08:25:13.514Z",
+ "runs": {
+  "run1": {
+   "status": "blocked",
+   "http": 403,
+   "blocked": true,
+   "reasons": [
+    "http 403",
+    "block text: just a moment"
+   ],
+   "title": "Just a moment...",
+   "textLen": 16,
+   "log": [
+    "goto 403 351ms",
+    "load: networkidle TIMEOUT after 30003ms",
+    "load: quiet TIMEOUT 1000ms (inflight 2)"
+   ]
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "result": "skipped: http 403; block text: just a moment"
+}

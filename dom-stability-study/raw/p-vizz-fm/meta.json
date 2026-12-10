@@ -1,0 +1,65 @@
+{
+ "slug": "p-vizz-fm",
+ "url": "https://vizz.fm",
+ "measure_url": "",
+ "started": "2026-12-10T08:18:21.048Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://vizz.fm/",
+   "log": [
+    "goto 200 444ms",
+    "load: networkidle 1540ms",
+    "load: quiet 0ms"
+   ],
+   "n": 467,
+   "roots": 1,
+   "inter": 80,
+   "ms": 309
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://vizz.fm/",
+   "log": [
+    "goto 200 266ms",
+    "load: networkidle 1677ms",
+    "load: quiet 100ms",
+    "run3-forward: networkidle 1ms",
+    "run3-forward: quiet 701ms",
+    "run3-back: networkidle 0ms",
+    "run3-back: quiet 705ms"
+   ],
+   "n": 467,
+   "roots": 1,
+   "inter": 80,
+   "ms": 705
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://vizz.fm/#how-it-works",
+    "text": "How It Works"
+   },
+   "backMethod": "click-nav-link",
+   "endUrl": "https://vizz.fm/",
+   "startUrl": "https://vizz.fm/",
+   "cap": {
+    "n": 469,
+    "roots": 1,
+    "inter": 80,
+    "ms": 381
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:18:39.378Z",
+ "result": "ok"
+}

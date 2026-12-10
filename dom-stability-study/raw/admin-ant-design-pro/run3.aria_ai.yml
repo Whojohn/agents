@@ -1,0 +1,381 @@
+- generic [ref=e5]:
+  - complementary [ref=e7]:
+    - generic [ref=e8]:
+      - menu [ref=e10]:
+        - menuitem [ref=e11] [cursor=pointer]:
+          - link "home Welcome" [active] [ref=e13]:
+            - /url: /welcome
+            - generic [ref=e14]:
+              - img "home" [ref=e16]
+              - generic [ref=e19]: Welcome
+        - menuitem "crown Admin" [ref=e20] [cursor=pointer]:
+          - generic [ref=e22]:
+            - img "crown" [ref=e24]
+            - generic [ref=e27]: Admin
+        - menuitem "dashboard Dashboard" [expanded] [ref=e28] [cursor=pointer]:
+          - generic [ref=e30]:
+            - img "dashboard" [ref=e32]
+            - generic [ref=e35]: Dashboard
+        - menu [ref=e36]:
+          - menuitem [ref=e37] [cursor=pointer]:
+            - link "Analysis" [ref=e39]:
+              - /url: /dashboard/analysis
+          - menuitem [ref=e42] [cursor=pointer]:
+            - link "Monitor" [ref=e44]:
+              - /url: /dashboard/monitor
+          - menuitem [ref=e47] [cursor=pointer]:
+            - link "Workplace" [ref=e49]:
+              - /url: /dashboard/workplace
+        - menuitem "form Form" [ref=e52] [cursor=pointer]:
+          - generic [ref=e54]:
+            - img "form" [ref=e56]
+            - generic [ref=e60]: Form
+        - menuitem "table List" [ref=e61] [cursor=pointer]:
+          - generic [ref=e63]:
+            - img "table" [ref=e65]
+            - generic [ref=e68]: List
+        - menuitem "profile Profile" [ref=e69] [cursor=pointer]:
+          - generic [ref=e71]:
+            - img "profile" [ref=e73]
+            - generic [ref=e76]: Profile
+        - menuitem "check-circle Result" [ref=e77] [cursor=pointer]:
+          - generic [ref=e79]:
+            - img "check-circle" [ref=e81]
+            - generic [ref=e85]: Result
+        - menuitem "warning Exception" [ref=e86] [cursor=pointer]:
+          - generic [ref=e88]:
+            - img "warning" [ref=e90]
+            - generic [ref=e93]: Exception
+        - menuitem "user Account" [ref=e94] [cursor=pointer]:
+          - generic [ref=e96]:
+            - img "user" [ref=e98]
+            - generic [ref=e101]: Account
+        - menuitem [ref=e102] [cursor=pointer]:
+          - link "robot AI Assistant" [ref=e104]:
+            - /url: /chatbot
+            - generic [ref=e105]:
+              - img "robot" [ref=e107]
+              - generic [ref=e110]: AI Assistant
+      - generic:
+        - menu
+      - generic [ref=e111] [cursor=pointer]
+  - generic [ref=e114]:
+    - banner [ref=e115]
+    - banner [ref=e116]:
+      - generic [ref=e117]:
+        - generic [ref=e119] [cursor=pointer]:
+          - img "logo" [ref=e120]
+          - heading "Ant Design Pro" [level=1] [ref=e121]
+        - generic [ref=e125]:
+          - button "使用文档" [ref=e127] [cursor=pointer]:
+            - img "book" [ref=e129]
+          - button "历史版本" [ref=e133] [cursor=pointer]:
+            - img "fork" [ref=e134]
+          - button "语言切换" [ref=e138] [cursor=pointer]:
+            - img "global" [ref=e139]
+          - generic [ref=e142] [cursor=pointer]: ProUser
+    - main [ref=e147]:
+      - generic [ref=e675]:
+        - generic [ref=e676]:
+          - generic [ref=e678]:
+            - generic [ref=e679]: 总销售额
+            - generic [ref=e683]:
+              - generic [ref=e685]:
+                - generic [ref=e686]:
+                  - text: 总销售额
+                  - img "info-circle" [ref=e688] [cursor=pointer]
+                - generic [ref=e692]: ¥ 126,560
+              - generic [ref=e694]:
+                - generic [ref=e695]:
+                  - generic [ref=e696]: 周同比12%
+                  - img "caret-up" [ref=e698]
+                - generic [ref=e701]:
+                  - generic [ref=e702]: 日同比11%
+                  - img "caret-down" [ref=e704]
+              - generic [ref=e707]: 日销售额￥12,423
+          - generic [ref=e710]:
+            - generic [ref=e711]: 访问量
+            - generic [ref=e715]:
+              - generic [ref=e717]:
+                - generic [ref=e718]:
+                  - text: 访问量
+                  - img "info-circle" [ref=e720] [cursor=pointer]
+                - generic [ref=e724]: 8,846
+              - generic [ref=e729]: 日访问量1,234
+          - generic [ref=e732]:
+            - generic [ref=e733]: 支付笔数
+            - generic [ref=e737]:
+              - generic [ref=e739]:
+                - generic [ref=e740]:
+                  - text: 支付笔数
+                  - img "info-circle" [ref=e742] [cursor=pointer]
+                - generic [ref=e746]: 6,560
+              - generic [ref=e751]: 转化率60%
+          - generic [ref=e754]:
+            - generic [ref=e755]: 运营活动效果
+            - generic [ref=e759]:
+              - generic [ref=e761]:
+                - generic [ref=e762]:
+                  - text: 运营活动效果
+                  - img "info-circle" [ref=e764] [cursor=pointer]
+                - generic [ref=e768]: 78%
+              - progressbar [ref=e771]:
+                - generic "78%" [ref=e775]
+              - generic [ref=e777]:
+                - generic [ref=e778]:
+                  - generic [ref=e779]: 周同比12%
+                  - img "caret-up" [ref=e781]
+                - generic [ref=e784]:
+                  - generic [ref=e785]: 日同比11%
+                  - img "caret-down" [ref=e787]
+        - generic [ref=e792]:
+          - tablist [ref=e793]:
+            - generic [ref=e795]:
+              - tab "销售额" [selected] [ref=e797] [cursor=pointer]
+              - tab "访问量" [ref=e799] [cursor=pointer]
+            - generic [ref=e801]:
+              - generic [ref=e802]:
+                - button "今日" [ref=e803] [cursor=pointer]
+                - button "本周" [ref=e805] [cursor=pointer]
+                - button "本月" [ref=e807] [cursor=pointer]
+                - button "本年" [ref=e809] [cursor=pointer]
+              - generic [ref=e811]:
+                - textbox "Start date" [ref=e813]: 2026-01-01
+                - generic "to" [ref=e815]:
+                  - img "swap-right" [ref=e816]
+                - textbox "End date" [ref=e820]: 2026-12-31
+                - generic:
+                  - img "calendar"
+                - button [ref=e821] [cursor=pointer]:
+                  - img "close-circle" [ref=e822]
+          - tabpanel "销售额" [ref=e827]:
+            - generic [ref=e834]:
+              - heading "门店销售额排名" [level=4] [ref=e835]
+              - list [ref=e836]:
+                - listitem [ref=e837]:
+                  - generic [ref=e838]: "1"
+                  - generic "工专路 0 号店" [ref=e839]
+                  - generic [ref=e840]: 323,234
+                - listitem [ref=e841]:
+                  - generic [ref=e842]: "2"
+                  - generic "工专路 1 号店" [ref=e843]
+                  - generic [ref=e844]: 323,234
+                - listitem [ref=e845]:
+                  - generic [ref=e846]: "3"
+                  - generic "工专路 2 号店" [ref=e847]
+                  - generic [ref=e848]: 323,234
+                - listitem [ref=e849]:
+                  - generic [ref=e850]: "4"
+                  - generic "工专路 3 号店" [ref=e851]
+                  - generic [ref=e852]: 323,234
+                - listitem [ref=e853]:
+                  - generic [ref=e854]: "5"
+                  - generic "工专路 4 号店" [ref=e855]
+                  - generic [ref=e856]: 323,234
+                - listitem [ref=e857]:
+                  - generic [ref=e858]: "6"
+                  - generic "工专路 5 号店" [ref=e859]
+                  - generic [ref=e860]: 323,234
+                - listitem [ref=e861]:
+                  - generic [ref=e862]: "7"
+                  - generic "工专路 6 号店" [ref=e863]
+                  - generic [ref=e864]: 323,234
+        - generic [ref=e865]:
+          - generic [ref=e867]:
+            - generic [ref=e869]:
+              - generic [ref=e870]: 线上热门搜索
+              - img "ellipsis" [ref=e873] [cursor=pointer]
+            - generic [ref=e876]:
+              - generic [ref=e877]:
+                - generic [ref=e879]:
+                  - generic [ref=e881]:
+                    - text: 搜索用户数
+                    - img "info-circle" [ref=e882]
+                  - generic [ref=e886]:
+                    - text: 12,321
+                    - generic [ref=e887]:
+                      - text: "17.1"
+                      - img "caret-up" [ref=e888]
+                - generic [ref=e894]:
+                  - generic [ref=e896]:
+                    - text: 人均搜索次数
+                    - img "info-circle" [ref=e897]
+                  - generic [ref=e901]:
+                    - text: "2.7"
+                    - generic [ref=e902]:
+                      - text: "26.2"
+                      - img "caret-down" [ref=e903]
+              - generic [ref=e910]:
+                - table [ref=e914]:
+                  - rowgroup [ref=e915]:
+                    - row [ref=e916]:
+                      - columnheader "排名" [ref=e917]
+                      - columnheader "搜索关键词" [ref=e918]
+                      - columnheader "用户数" [ref=e919] [cursor=pointer]
+                      - columnheader "周涨幅" [ref=e930] [cursor=pointer]
+                  - rowgroup [ref=e941]:
+                    - row [ref=e942]:
+                      - cell "1" [ref=e943]
+                      - cell [ref=e944]:
+                        - link "搜索关键词-0" [ref=e945] [cursor=pointer]:
+                          - /url: /
+                      - cell "494" [ref=e946]
+                      - cell "68% caret-up" [ref=e947]:
+                        - generic [ref=e948]:
+                          - generic [ref=e949]: 68%
+                          - img "caret-up" [ref=e952]
+                    - row [ref=e955]:
+                      - cell "2" [ref=e956]
+                      - cell [ref=e957]:
+                        - link "搜索关键词-1" [ref=e958] [cursor=pointer]:
+                          - /url: /
+                      - cell "881" [ref=e959]
+                      - cell "39% caret-down" [ref=e960]:
+                        - generic [ref=e961]:
+                          - generic [ref=e962]: 39%
+                          - img "caret-down" [ref=e965]
+                    - row [ref=e968]:
+                      - cell "3" [ref=e969]
+                      - cell [ref=e970]:
+                        - link "搜索关键词-2" [ref=e971] [cursor=pointer]:
+                          - /url: /
+                      - cell "535" [ref=e972]
+                      - cell "20% caret-up" [ref=e973]:
+                        - generic [ref=e974]:
+                          - generic [ref=e975]: 20%
+                          - img "caret-up" [ref=e978]
+                    - row [ref=e981]:
+                      - cell "4" [ref=e982]
+                      - cell [ref=e983]:
+                        - link "搜索关键词-3" [ref=e984] [cursor=pointer]:
+                          - /url: /
+                      - cell "652" [ref=e985]
+                      - cell "50% caret-up" [ref=e986]:
+                        - generic [ref=e987]:
+                          - generic [ref=e988]: 50%
+                          - img "caret-up" [ref=e991]
+                    - row [ref=e994]:
+                      - cell "5" [ref=e995]
+                      - cell [ref=e996]:
+                        - link "搜索关键词-4" [ref=e997] [cursor=pointer]:
+                          - /url: /
+                      - cell "427" [ref=e998]
+                      - cell "62% caret-up" [ref=e999]:
+                        - generic [ref=e1000]:
+                          - generic [ref=e1001]: 62%
+                          - img "caret-up" [ref=e1004]
+                - list [ref=e1007]:
+                  - listitem "Previous Page" [ref=e1008]:
+                    - button [disabled] [ref=e1009]:
+                      - img "left" [ref=e1010]
+                  - listitem "1" [ref=e1013] [cursor=pointer]
+                  - listitem "2" [ref=e1015] [cursor=pointer]
+                  - listitem "3" [ref=e1017] [cursor=pointer]
+                  - listitem "4" [ref=e1019] [cursor=pointer]
+                  - listitem "5" [ref=e1021] [cursor=pointer]
+                  - listitem "Next 5 Pages" [ref=e1023] [cursor=pointer]:
+                    - generic [ref=e1025]:
+                      - img "double-right" [ref=e1026]
+                      - generic [ref=e1029]: •••
+                  - listitem "10" [ref=e1030] [cursor=pointer]
+                  - listitem "Next Page" [ref=e1032] [cursor=pointer]:
+                    - button [ref=e1033]:
+                      - img "right" [ref=e1034]
+          - generic [ref=e1038]:
+            - generic [ref=e1040]:
+              - generic [ref=e1041]: 销售额类别占比
+              - generic [ref=e1043]:
+                - img "ellipsis" [ref=e1045] [cursor=pointer]
+                - radiogroup "segmented control" [ref=e1048]:
+                  - generic [ref=e1049]:
+                    - generic [ref=e1050] [cursor=pointer]:
+                      - radio "全部渠道" [checked]
+                      - generic "全部渠道" [ref=e1051]
+                    - generic [ref=e1052] [cursor=pointer]:
+                      - radio "线上"
+                      - generic "线上" [ref=e1053]
+                    - generic [ref=e1054] [cursor=pointer]:
+                      - radio "门店"
+                      - generic "门店" [ref=e1055]
+            - generic [ref=e1056]: 销售额
+        - generic [ref=e1061]:
+          - tablist [ref=e1062]:
+            - generic [ref=e1064]:
+              - tab "Stores 0 转化率 90%" [selected] [ref=e1066] [cursor=pointer]:
+                - generic [ref=e1069]:
+                  - generic "Stores 0" [ref=e1070]
+                  - generic "转化率" [ref=e1071]
+                  - generic: 90%
+              - tab "Stores 1 转化率 80%" [ref=e1076] [cursor=pointer]:
+                - generic [ref=e1079]:
+                  - generic "Stores 1" [ref=e1080]
+                  - generic "转化率" [ref=e1081]
+                  - generic: 80%
+              - tab "Stores 2 转化率 10%" [ref=e1086] [cursor=pointer]:
+                - generic [ref=e1089]:
+                  - generic "Stores 2" [ref=e1090]
+                  - generic "转化率" [ref=e1091]
+                  - generic: 10%
+              - tab "Stores 3 转化率 40%" [ref=e1096] [cursor=pointer]:
+                - generic [ref=e1099]:
+                  - generic "Stores 3" [ref=e1100]
+                  - generic "转化率" [ref=e1101]
+                  - generic: 40%
+              - tab "Stores 4 转化率 50%" [ref=e1106] [cursor=pointer]:
+                - generic [ref=e1109]:
+                  - generic "Stores 4" [ref=e1110]
+                  - generic "转化率" [ref=e1111]
+                  - generic: 50%
+              - tab "Stores 5 转化率 10%" [ref=e1116] [cursor=pointer]:
+                - generic [ref=e1119]:
+                  - generic "Stores 5" [ref=e1120]
+                  - generic "转化率" [ref=e1121]
+                  - generic: 10%
+              - tab "Stores 6 转化率 70%" [ref=e1126] [cursor=pointer]:
+                - generic [ref=e1129]:
+                  - generic "Stores 6" [ref=e1130]
+                  - generic "转化率" [ref=e1131]
+                  - generic: 70%
+              - tab "Stores 7 转化率 80%" [ref=e1136] [cursor=pointer]:
+                - generic [ref=e1139]:
+                  - generic "Stores 7" [ref=e1140]
+                  - generic "转化率" [ref=e1141]
+                  - generic: 80%
+              - tab "Stores 8 转化率 30%" [ref=e1146] [cursor=pointer]:
+                - generic [ref=e1149]:
+                  - generic "Stores 8" [ref=e1150]
+                  - generic "转化率" [ref=e1151]
+                  - generic: 30%
+              - tab "Stores 9 转化率 30%" [ref=e1156] [cursor=pointer]:
+                - generic [ref=e1159]:
+                  - generic "Stores 9" [ref=e1160]
+                  - generic "转化率" [ref=e1161]
+                  - generic: 30%
+            - button [ref=e1166]:
+              - img "ellipsis" [ref=e1167]
+          - tabpanel [ref=e1172]
+      - img "setting" [ref=e651] [cursor=pointer]
+    - generic [ref=e654]:
+      - generic [ref=e655]: Ant Design Pro © 2026
+      - generic [ref=e656]:
+        - generic [ref=e657]:
+          - generic [ref=e658]: ver
+          - link "6.0.1" [ref=e659] [cursor=pointer]:
+            - /url: https://github.com/ant-design/ant-design-pro
+          - link "2db826c" [ref=e660] [cursor=pointer]:
+            - /url: https://github.com/ant-design/ant-design-pro/commit/2db826cb350e46206252197f416a0a22f2b9bbfe
+        - separator [ref=e661]
+        - generic [ref=e662]:
+          - generic [ref=e663]: Umi
+          - link "4.6.51" [ref=e664] [cursor=pointer]:
+            - /url: https://umijs.org/
+        - separator [ref=e665]
+        - generic [ref=e666]:
+          - generic [ref=e667]: Utoo
+          - link "1.4.3" [ref=e668] [cursor=pointer]:
+            - /url: https://utoo.land
+        - separator [ref=e669]
+        - link [ref=e670] [cursor=pointer]:
+          - /url: https://github.com/ant-design/ant-design-pro
+          - img "github" [ref=e671]
+          - text: GitHub

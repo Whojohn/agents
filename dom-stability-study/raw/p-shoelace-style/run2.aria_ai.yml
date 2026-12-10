@@ -1,0 +1,559 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - generic [ref=e3]:
+    - link "View Shoelace on GitHub" [ref=e4] [cursor=pointer]:
+      - /url: https://github.com/shoelace-style/shoelace
+    - link "Follow Shoelace on Twitter" [ref=e8] [cursor=pointer]:
+      - /url: https://twitter.com/shoelace_style
+    - generic [ref=e13]:
+      - generic "Press \\ to toggle" [ref=e15] [cursor=pointer]:
+        - button "Press \\ to toggle" [ref=e16]
+      - generic:
+        - generic: Light
+        - generic: Dark
+        - generic: System
+  - dialog "Shoelace is now Web Awesome!" [ref=e27]:
+    - generic [ref=e28]:
+      - generic:
+        - heading [level=2] [ref=e33]:
+          - text: Shoelace is now
+          - link "Web Awesome" [ref=e34] [cursor=pointer]:
+            - /url: https://webawesome.com?utm_source=shoelace-docs&utm_medium=web&utm_campaign=wa-dialog
+          - text: "!"
+        - generic [ref=e35]:
+          - paragraph [ref=e36]:
+            - text: Web Awesome has an even bigger library of free
+            - link "components" [ref=e37] [cursor=pointer]:
+              - /url: https://webawesome.com/docs/components/?utm_source=shoelace-docs&utm_medium=web&utm_campaign=wa-dialog
+            - text: . Plus
+            - link "themes" [ref=e38] [cursor=pointer]:
+              - /url: https://webawesome.com/docs/themes/?utm_source=shoelace-docs&utm_medium=web&utm_campaign=wa-dialog
+            - text: ","
+            - link "utilities" [ref=e39] [cursor=pointer]:
+              - /url: https://webawesome.com/docs/utilities/?utm_source=shoelace-docs&utm_medium=web&utm_campaign=wa-dialog
+            - text: ","
+            - link "patterns" [ref=e40] [cursor=pointer]:
+              - /url: https://webawesome.com/docs/patterns/?utm_source=shoelace-docs&utm_medium=web&utm_campaign=wa-dialog
+            - text: ", and more!"
+          - paragraph [ref=e41]:
+            - strong [ref=e42]: Still open source. Still free. With more Awesome.
+          - separator [ref=e43]
+          - generic [ref=e45]:
+            - link "Migrate to Web Awesome!" [ref=e47] [cursor=pointer]:
+              - /url: https://webawesome.com/docs/resources/migrating-from-shoelace?utm_source=shoelace-docs&utm_medium=web&utm_campaign=wa-dialog
+            - button "No, thanks" [ref=e50] [cursor=pointer]
+    - contentinfo [ref=e52]:
+      - generic [ref=e54]:
+        - strong [ref=e55]: Shoelace Is Sunset with no active development
+        - paragraph [ref=e56]: Use Web Awesome for ongoing work, issues, and features.
+  - complementary [ref=e57]:
+    - generic [ref=e58]:
+      - link [ref=e59] [cursor=pointer]:
+        - /url: /
+        - img "Shoelace" [ref=e60]
+      - generic [ref=e61]: 2.20.1
+    - generic [ref=e62]:
+      - link "Code" [ref=e64] [cursor=pointer]:
+        - /url: https://github.com/shoelace-style/shoelace
+      - link "Star" [ref=e67] [cursor=pointer]:
+        - /url: https://github.com/shoelace-style/shoelace/stargazers
+      - link "Follow" [ref=e70] [cursor=pointer]:
+        - /url: https://twitter.com/shoelace_style
+    - button "Search" [ref=e72] [cursor=pointer]
+    - navigation [ref=e77]:
+      - list [ref=e78]:
+        - listitem [ref=e79]:
+          - heading "Getting Started" [level=2] [ref=e80]
+          - list [ref=e81]:
+            - listitem [ref=e82]:
+              - link "Home" [ref=e83] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=e84]:
+              - link "Installation" [ref=e85] [cursor=pointer]:
+                - /url: /getting-started/installation
+            - listitem [ref=e86]:
+              - link "Usage" [ref=e87] [cursor=pointer]:
+                - /url: /getting-started/usage
+            - listitem [ref=e88]:
+              - link "Themes" [ref=e89] [cursor=pointer]:
+                - /url: /getting-started/themes
+            - listitem [ref=e90]:
+              - link "Customizing" [ref=e91] [cursor=pointer]:
+                - /url: /getting-started/customizing
+            - listitem [ref=e92]:
+              - link "Form Controls" [ref=e93] [cursor=pointer]:
+                - /url: /getting-started/form-controls
+            - listitem [ref=e94]:
+              - link "Localization" [ref=e95] [cursor=pointer]:
+                - /url: /getting-started/localization
+        - listitem [ref=e96]:
+          - heading "Frameworks" [level=2] [ref=e97]
+          - list [ref=e98]:
+            - listitem [ref=e99]:
+              - link "React" [ref=e100] [cursor=pointer]:
+                - /url: /frameworks/react
+            - listitem [ref=e101]:
+              - link "Vue" [ref=e102] [cursor=pointer]:
+                - /url: /frameworks/vue
+            - listitem [ref=e103]:
+              - link "Angular" [ref=e104] [cursor=pointer]:
+                - /url: /frameworks/angular
+            - listitem [ref=e105]:
+              - link "Svelte" [ref=e106] [cursor=pointer]:
+                - /url: /frameworks/svelte
+        - listitem [ref=e107]:
+          - heading "Resources" [level=2] [ref=e108]
+          - list [ref=e109]:
+            - listitem [ref=e110]:
+              - link "Community" [ref=e111] [cursor=pointer]:
+                - /url: /resources/community
+            - listitem [ref=e112]:
+              - link "Help & Support" [ref=e113] [cursor=pointer]:
+                - /url: https://github.com/shoelace-style/shoelace/discussions
+            - listitem [ref=e114]:
+              - link "Accessibility" [ref=e115] [cursor=pointer]:
+                - /url: /resources/accessibility
+            - listitem [ref=e116]:
+              - link "Contributing" [ref=e117] [cursor=pointer]:
+                - /url: /resources/contributing
+            - listitem [ref=e118]:
+              - link "Changelog" [ref=e119] [cursor=pointer]:
+                - /url: /resources/changelog
+        - listitem [ref=e120]:
+          - heading "Components" [level=2] [ref=e121]
+          - list [ref=e122]:
+            - listitem [ref=e123]:
+              - link "Alert" [ref=e124] [cursor=pointer]:
+                - /url: /components/alert
+            - listitem [ref=e125]:
+              - link "Animated Image" [ref=e126] [cursor=pointer]:
+                - /url: /components/animated-image
+            - listitem [ref=e127]:
+              - link "Animation" [ref=e128] [cursor=pointer]:
+                - /url: /components/animation
+            - listitem [ref=e129]:
+              - link "Avatar" [ref=e130] [cursor=pointer]:
+                - /url: /components/avatar
+            - listitem [ref=e131]:
+              - link "Badge" [ref=e132] [cursor=pointer]:
+                - /url: /components/badge
+            - listitem [ref=e133]:
+              - link "Breadcrumb" [ref=e134] [cursor=pointer]:
+                - /url: /components/breadcrumb
+            - listitem [ref=e135]:
+              - link "Breadcrumb Item" [ref=e136] [cursor=pointer]:
+                - /url: /components/breadcrumb-item
+            - listitem [ref=e137]:
+              - link "Button" [ref=e138] [cursor=pointer]:
+                - /url: /components/button
+            - listitem [ref=e139]:
+              - link "Button Group" [ref=e140] [cursor=pointer]:
+                - /url: /components/button-group
+            - listitem [ref=e141]:
+              - link "Card" [ref=e142] [cursor=pointer]:
+                - /url: /components/card
+            - listitem [ref=e143]:
+              - link "Carousel" [ref=e144] [cursor=pointer]:
+                - /url: /components/carousel
+            - listitem [ref=e145]:
+              - link "Carousel Item" [ref=e146] [cursor=pointer]:
+                - /url: /components/carousel-item
+            - listitem [ref=e147]:
+              - link "Checkbox" [ref=e148] [cursor=pointer]:
+                - /url: /components/checkbox
+            - listitem [ref=e149]:
+              - link "Color Picker" [ref=e150] [cursor=pointer]:
+                - /url: /components/color-picker
+            - listitem [ref=e151]:
+              - link "Copy Button" [ref=e152] [cursor=pointer]:
+                - /url: /components/copy-button
+            - listitem [ref=e153]:
+              - link "Details" [ref=e154] [cursor=pointer]:
+                - /url: /components/details
+            - listitem [ref=e155]:
+              - link "Dialog" [ref=e156] [cursor=pointer]:
+                - /url: /components/dialog
+            - listitem [ref=e157]:
+              - link "Divider" [ref=e158] [cursor=pointer]:
+                - /url: /components/divider
+            - listitem [ref=e159]:
+              - link "Drawer" [ref=e160] [cursor=pointer]:
+                - /url: /components/drawer
+            - listitem [ref=e161]:
+              - link "Dropdown" [ref=e162] [cursor=pointer]:
+                - /url: /components/dropdown
+            - listitem [ref=e163]:
+              - link "Format Bytes" [ref=e164] [cursor=pointer]:
+                - /url: /components/format-bytes
+            - listitem [ref=e165]:
+              - link "Format Date" [ref=e166] [cursor=pointer]:
+                - /url: /components/format-date
+            - listitem [ref=e167]:
+              - link "Format Number" [ref=e168] [cursor=pointer]:
+                - /url: /components/format-number
+            - listitem [ref=e169]:
+              - link "Icon" [ref=e170] [cursor=pointer]:
+                - /url: /components/icon
+            - listitem [ref=e171]:
+              - link "Icon Button" [ref=e172] [cursor=pointer]:
+                - /url: /components/icon-button
+            - listitem [ref=e173]:
+              - link "Image Comparer" [ref=e174] [cursor=pointer]:
+                - /url: /components/image-comparer
+            - listitem [ref=e175]:
+              - link "Include" [ref=e176] [cursor=pointer]:
+                - /url: /components/include
+            - listitem [ref=e177]:
+              - link "Input" [ref=e178] [cursor=pointer]:
+                - /url: /components/input
+            - listitem [ref=e179]:
+              - link "Menu" [ref=e180] [cursor=pointer]:
+                - /url: /components/menu
+            - listitem [ref=e181]:
+              - link "Menu Item" [ref=e182] [cursor=pointer]:
+                - /url: /components/menu-item
+            - listitem [ref=e183]:
+              - link "Menu Label" [ref=e184] [cursor=pointer]:
+                - /url: /components/menu-label
+            - listitem [ref=e185]:
+              - link "Mutation Observer" [ref=e186] [cursor=pointer]:
+                - /url: /components/mutation-observer
+            - listitem [ref=e187]:
+              - link "Option" [ref=e188] [cursor=pointer]:
+                - /url: /components/option
+            - listitem [ref=e189]:
+              - link "Popup" [ref=e190] [cursor=pointer]:
+                - /url: /components/popup
+            - listitem [ref=e191]:
+              - link "Progress Bar" [ref=e192] [cursor=pointer]:
+                - /url: /components/progress-bar
+            - listitem [ref=e193]:
+              - link "Progress Ring" [ref=e194] [cursor=pointer]:
+                - /url: /components/progress-ring
+            - listitem [ref=e195]:
+              - link "QR Code" [ref=e196] [cursor=pointer]:
+                - /url: /components/qr-code
+            - listitem [ref=e197]:
+              - link "Radio" [ref=e198] [cursor=pointer]:
+                - /url: /components/radio
+            - listitem [ref=e199]:
+              - link "Radio Button" [ref=e200] [cursor=pointer]:
+                - /url: /components/radio-button
+            - listitem [ref=e201]:
+              - link "Radio Group" [ref=e202] [cursor=pointer]:
+                - /url: /components/radio-group
+            - listitem [ref=e203]:
+              - link "Range" [ref=e204] [cursor=pointer]:
+                - /url: /components/range
+            - listitem [ref=e205]:
+              - link "Rating" [ref=e206] [cursor=pointer]:
+                - /url: /components/rating
+            - listitem [ref=e207]:
+              - link "Relative Time" [ref=e208] [cursor=pointer]:
+                - /url: /components/relative-time
+            - listitem [ref=e209]:
+              - link "Resize Observer" [ref=e210] [cursor=pointer]:
+                - /url: /components/resize-observer
+            - listitem [ref=e211]:
+              - link "Select" [ref=e212] [cursor=pointer]:
+                - /url: /components/select
+            - listitem [ref=e213]:
+              - link "Skeleton" [ref=e214] [cursor=pointer]:
+                - /url: /components/skeleton
+            - listitem [ref=e215]:
+              - link "Spinner" [ref=e216] [cursor=pointer]:
+                - /url: /components/spinner
+            - listitem [ref=e217]:
+              - link "Split Panel" [ref=e218] [cursor=pointer]:
+                - /url: /components/split-panel
+            - listitem [ref=e219]:
+              - link "Switch" [ref=e220] [cursor=pointer]:
+                - /url: /components/switch
+            - listitem [ref=e221]:
+              - link "Tab" [ref=e222] [cursor=pointer]:
+                - /url: /components/tab
+            - listitem [ref=e223]:
+              - link "Tab Group" [ref=e224] [cursor=pointer]:
+                - /url: /components/tab-group
+            - listitem [ref=e225]:
+              - link "Tab Panel" [ref=e226] [cursor=pointer]:
+                - /url: /components/tab-panel
+            - listitem [ref=e227]:
+              - link "Tag" [ref=e228] [cursor=pointer]:
+                - /url: /components/tag
+            - listitem [ref=e229]:
+              - link "Textarea" [ref=e230] [cursor=pointer]:
+                - /url: /components/textarea
+            - listitem [ref=e231]:
+              - link "Tooltip" [ref=e232] [cursor=pointer]:
+                - /url: /components/tooltip
+            - listitem [ref=e233]:
+              - link "Tree" [ref=e234] [cursor=pointer]:
+                - /url: /components/tree
+            - listitem [ref=e235]:
+              - link "Tree Item" [ref=e236] [cursor=pointer]:
+                - /url: /components/tree-item
+            - listitem [ref=e237]:
+              - link "Visually Hidden" [ref=e238] [cursor=pointer]:
+                - /url: /components/visually-hidden
+        - listitem [ref=e239]:
+          - heading "Design Tokens" [level=2] [ref=e240]
+          - list [ref=e241]:
+            - listitem [ref=e242]:
+              - link "Typography" [ref=e243] [cursor=pointer]:
+                - /url: /tokens/typography
+            - listitem [ref=e244]:
+              - link "Color" [ref=e245] [cursor=pointer]:
+                - /url: /tokens/color
+            - listitem [ref=e246]:
+              - link "Spacing" [ref=e247] [cursor=pointer]:
+                - /url: /tokens/spacing
+            - listitem [ref=e248]:
+              - link "Elevation" [ref=e249] [cursor=pointer]:
+                - /url: /tokens/elevation
+            - listitem [ref=e250]:
+              - link "Border Radius" [ref=e251] [cursor=pointer]:
+                - /url: /tokens/border-radius
+            - listitem [ref=e252]:
+              - link "Transition" [ref=e253] [cursor=pointer]:
+                - /url: /tokens/transition
+            - listitem [ref=e254]:
+              - link "Z-index" [ref=e255] [cursor=pointer]:
+                - /url: /tokens/z-index
+            - listitem [ref=e256]:
+              - link "More Tokens" [ref=e257] [cursor=pointer]:
+                - /url: /tokens/more
+        - listitem [ref=e258]:
+          - heading "Tutorials" [level=2] [ref=e259]
+          - list [ref=e260]:
+            - listitem [ref=e261]:
+              - link "Integrating with Astro" [ref=e262] [cursor=pointer]:
+                - /url: /tutorials/integrating-with-astro
+            - listitem [ref=e263]:
+              - link "Integrating with Laravel" [ref=e264] [cursor=pointer]:
+                - /url: /tutorials/integrating-with-laravel
+            - listitem [ref=e265]:
+              - link "Integrating with NextJS" [ref=e266] [cursor=pointer]:
+                - /url: /tutorials/integrating-with-nextjs
+            - listitem [ref=e267]:
+              - link "Integrating with Rails" [ref=e268] [cursor=pointer]:
+                - /url: /tutorials/integrating-with-rails
+  - main [ref=e269]:
+    - article [ref=e270]:
+      - generic [ref=e271]:
+        - generic [ref=e272]:
+          - generic [ref=e273]:
+            - img "Shoelace" [ref=e274]
+            - heading [level=1] [ref=e275]:
+              - generic [ref=e276]: "Shoelace:"
+              - text: A forward-thinking library of web components.
+            - list [ref=e277]:
+              - listitem [ref=e278]: Works with all frameworks 🧩
+              - listitem [ref=e279]: Works with CDNs 🚛
+              - listitem [ref=e280]: Fully customizable with CSS 🎨
+              - listitem [ref=e281]: Includes a dark theme 🌛
+              - listitem [ref=e282]: Built with accessibility in mind ♿️
+              - listitem [ref=e283]:
+                - text: First-class
+                - link "React support" [ref=e284] [cursor=pointer]:
+                  - /url: /frameworks/react
+                - text: ⚛️
+              - listitem [ref=e285]: Built-in localization 💬
+              - listitem [ref=e286]: Open source 😸
+              - listitem [ref=e287]:
+                - link "More awesome than ever" [ref=e288] [cursor=pointer]:
+                  - /url: https://blog.fontawesome.com/shoelace-joins-font-awesome/
+                - img "Awesome emoji" [ref=e289]
+          - img "Cartoon of people assembling components while standing on a giant laptop." [ref=e291]
+        - paragraph [ref=e293]:
+          - link [ref=e294] [cursor=pointer]:
+            - /url: https://www.jsdelivr.com/package/npm/@shoelace-style/shoelace
+            - img "jsDelivr" [ref=e295]
+          - link [ref=e296] [cursor=pointer]:
+            - /url: https://www.npmjs.com/package/@shoelace-style/shoelace
+            - img "npm" [ref=e297]
+          - link [ref=e298] [cursor=pointer]:
+            - /url: https://github.com/shoelace-style/shoelace/blob/next/LICENSE.md
+            - img "License" [ref=e299]
+          - link [ref=e300] [cursor=pointer]:
+            - /url: https://discord.gg/mg8f26C
+            - img "Discord" [ref=e301]
+          - link [ref=e302] [cursor=pointer]:
+            - /url: https://twitter.com/shoelace_style
+            - img "Twitter" [ref=e303]
+          - link [ref=e304] [cursor=pointer]:
+            - /url: https://github.com/shoelace-style/shoelace
+            - img "Sponsor" [ref=e305]
+        - heading [level=2] [ref=e306]:
+          - text: Quick Start
+          - link "Direct link to \"Quick Start\"" [ref=e307] [cursor=pointer]:
+            - /url: "#quick-start"
+            - text: "#"
+        - paragraph [ref=e308]: Add the following code to your page.
+        - generic [ref=e309]:
+          - code [ref=e310]:
+            - generic [ref=e311]:
+              - generic [ref=e312]: <link
+              - text: rel
+              - generic [ref=e313]: ="stylesheet"
+              - text: href
+              - generic [ref=e314]: ="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.20.1/cdn/themes/light.css"
+              - text: />
+            - generic [ref=e315]:
+              - generic [ref=e316]: <script
+              - text: type
+              - generic [ref=e317]: ="module"
+              - text: src
+              - generic [ref=e318]: ="https://cdn.jsdelivr.net/npm/@shoelace-style/shoelace@2.20.1/cdn/shoelace-autoloader.js"
+              - text: ">"
+            - generic [ref=e319]:
+              - generic [ref=e320]: </script
+              - text: ">"
+          - button [ref=e323] [cursor=pointer]
+        - paragraph [ref=e328]: "Now you have access to all of Shoelace’s components! Try adding a button:"
+        - generic [ref=e329]:
+          - button "Click me" [ref=e332] [cursor=pointer]
+          - generic [ref=e340]:
+            - code [ref=e341]:
+              - generic [ref=e342]:
+                - generic [ref=e343]: <sl-button
+                - text: ">"
+              - text: Click me
+              - generic [ref=e344]:
+                - generic [ref=e345]: </sl-button
+                - text: ">"
+            - button [ref=e348] [cursor=pointer]
+          - button "Source" [expanded] [ref=e354] [cursor=pointer]
+        - alert [ref=e357]:
+          - text: i
+          - paragraph [ref=e358]:
+            - text: This will activate Shoelace’s experimental autoloader, which registers components on the fly as you use them. To learn more about it, or for other ways to install Shoelace, refer to the
+            - link "installation instructions" [ref=e359] [cursor=pointer]:
+              - /url: getting-started/installation
+            - text: .
+        - heading [level=2] [ref=e360]:
+          - text: New to Web Components?
+          - link "Direct link to \"New to Web Components?\"" [ref=e361] [cursor=pointer]:
+            - /url: "#new-to-web-components"
+            - text: "#"
+        - paragraph [ref=e362]:
+          - strong [ref=e363]: TL;DR
+          - text: – we finally have a way to create
+          - link "our own HTML elements" [ref=e364] [cursor=pointer]:
+            - /url: https://html.spec.whatwg.org/multipage/custom-elements.html
+          - text: and use them in any framework we want!
+        - paragraph [ref=e365]: Thanks to the popularity of frameworks such as Angular, Vue, and React, component-driven development has become a part of our every day lives. Components help us encapsulate styles and behaviors into reusable building blocks. They make a lot of sense in terms of design, development, and testing.
+        - paragraph [ref=e366]:
+          - text: Unfortunately,
+          - emphasis [ref=e367]: framework-specific
+          - text: "components fail us in a number of ways:"
+        - list [ref=e368]:
+          - listitem [ref=e369]: You can only use them in the framework they’re designed for 🔒
+          - listitem [ref=e370]: Their lifespan is limited to that of the framework’s ⏳
+          - listitem [ref=e371]: New frameworks/versions can lead to breaking changes, requiring substantial effort to update components 😭
+        - paragraph [ref=e372]:
+          - text: Web components solve these problems. They’re
+          - link "supported by all modern browsers" [ref=e373] [cursor=pointer]:
+            - /url: https://caniuse.com/#feat=custom-elementsv1
+          - text: ", they’re framework-agnostic, and they’re"
+          - link "part of the standard" [ref=e374] [cursor=pointer]:
+            - /url: https://developer.mozilla.org/en-US/docs/Web/Web_Components
+          - text: ", so we know they’ll be supported for many years to come."
+        - paragraph [ref=e375]: This is the technology that Shoelace is built on.
+        - heading [level=2] [ref=e376]:
+          - text: What Problem Does This Solve?
+          - link "Direct link to \"What Problem Does This Solve?\"" [ref=e377] [cursor=pointer]:
+            - /url: "#what-problem-does-this-solve"
+            - text: "#"
+        - paragraph [ref=e378]: Shoelace provides a collection of professionally designed, highly customizable UI components built on a framework agnostic technology. Why spend hundreds of hours (or more) building a design system from scratch? Why make a component library that only works with one framework?
+        - paragraph [ref=e379]: "With Shoelace, you can:"
+        - list [ref=e380]:
+          - listitem [ref=e381]: Start building things faster (no need to roll your own buttons)
+          - listitem [ref=e382]: Build multiple apps with different frameworks that all share the same UI components
+          - listitem [ref=e383]: Fully customize components to match your existing designs
+          - listitem [ref=e384]: Incrementally adopt components as needed (no need to ditch your framework)
+          - listitem [ref=e385]: Upgrade or switch frameworks without rebuilding foundational components
+        - paragraph [ref=e386]:
+          - text: If your organization is looking to build a design system,
+          - link "Shoelace will save you thousands of dollars" [ref=e387] [cursor=pointer]:
+            - /url: https://medium.com/eightshapes-llc/and-you-thought-buttons-were-easy-26eb5b5c1871
+          - text: . All the foundational components you need are right here, ready to be customized for your brand. And since it’s built on web standards, browsers will continue to support it for many years to come.
+        - paragraph [ref=e388]: Whether you use Shoelace as a starting point for your organization’s design system or for a fun personal project, there’s no limit to what you can do with it.
+        - heading [level=2] [ref=e389]:
+          - text: Browser Support
+          - link "Direct link to \"Browser Support\"" [ref=e390] [cursor=pointer]:
+            - /url: "#browser-support"
+            - text: "#"
+        - paragraph [ref=e391]: Shoelace is tested in the latest two versions of the following browsers.
+        - img "Chrome" [ref=e392]
+        - img "Edge" [ref=e393]
+        - img "Firefox" [ref=e394]
+        - img "Opera" [ref=e395]
+        - img "Safari" [ref=e396]
+        - paragraph [ref=e397]: Critical bug fixes in earlier versions will be addressed based on their severity and impact.
+        - paragraph [ref=e398]: If you need to support IE11 or pre-Chromium Edge, this library isn’t for you. Although web components can (to some degree) be polyfilled for legacy browsers, supporting them is outside the scope of this project. If you’re using Shoelace in such a browser, you’re gonna have a bad time. ⛷
+        - heading [level=2] [ref=e399]:
+          - text: License
+          - link "Direct link to \"License\"" [ref=e400] [cursor=pointer]:
+            - /url: "#license"
+            - text: "#"
+        - paragraph [ref=e401]:
+          - text: Shoelace was created in New Hampshire by
+          - link "Cory LaViska" [ref=e402] [cursor=pointer]:
+            - /url: https://twitter.com/cory_laviska
+          - text: . It’s available under the terms of the
+          - link "MIT license" [ref=e403] [cursor=pointer]:
+            - /url: https://github.com/shoelace-style/shoelace/blob/next/LICENSE.md
+          - text: .
+        - heading [level=2] [ref=e404]:
+          - text: Attribution
+          - link "Direct link to \"Attribution\"" [ref=e405] [cursor=pointer]:
+            - /url: "#attribution"
+            - text: "#"
+        - paragraph [ref=e406]: Special thanks to the following projects and individuals that help make Shoelace possible.
+        - list [ref=e407]:
+          - listitem [ref=e408]:
+            - text: Components are built with
+            - link "Lit" [ref=e409] [cursor=pointer]:
+              - /url: https://lit.dev/
+          - listitem [ref=e410]:
+            - text: Component metadata is generated by the
+            - link "Custom Elements Manifest Analyzer" [ref=e411] [cursor=pointer]:
+              - /url: https://github.com/open-wc/custom-elements-manifest
+          - listitem [ref=e412]:
+            - text: Documentation is powered by
+            - link "11ty" [ref=e413] [cursor=pointer]:
+              - /url: https://www.11ty.dev/
+          - listitem [ref=e414]:
+            - text: CDN services are provided by
+            - link "jsDelivr" [ref=e415] [cursor=pointer]:
+              - /url: https://www.jsdelivr.com/
+          - listitem [ref=e416]:
+            - text: Color primitives are inspired by
+            - link "Tailwind" [ref=e417] [cursor=pointer]:
+              - /url: https://tailwindcss.com/
+          - listitem [ref=e418]:
+            - text: Icons are courtesy of
+            - link "Bootstrap Icons" [ref=e419] [cursor=pointer]:
+              - /url: https://icons.getbootstrap.com/
+          - listitem [ref=e420]:
+            - text: The homepage illustration is courtesy of
+            - link "unDraw" [ref=e421] [cursor=pointer]:
+              - /url: https://undraw.co/
+          - listitem [ref=e422]:
+            - text: Positioning of dropdowns, tooltips, et al is handled by
+            - link "Floating UI" [ref=e423] [cursor=pointer]:
+              - /url: https://floating-ui.com/
+          - listitem [ref=e424]:
+            - text: Animations are courtesy of
+            - link "animate.css" [ref=e425] [cursor=pointer]:
+              - /url: https://animate.style/
+          - listitem [ref=e426]:
+            - text: Search is powered by
+            - link "Lunr" [ref=e427] [cursor=pointer]:
+              - /url: https://lunrjs.com/
+          - listitem [ref=e428]:
+            - text: The Shoelace logo was designed with a single shoelace by
+            - link "Adam K Olson" [ref=e429] [cursor=pointer]:
+              - /url: https://twitter.com/adamkolson

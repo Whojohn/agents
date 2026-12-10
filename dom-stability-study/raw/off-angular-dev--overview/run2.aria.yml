@@ -1,0 +1,514 @@
+- button "Skip to main content"
+- progressbar "Page load progress"
+- navigation:
+  - list:
+    - listitem:
+      - link "Angular homepage":
+        - /url: /
+        - img
+      - button "Select Angular version":
+        - text: v22
+        - img
+    - listitem:
+      - button "Open search dialog with Control K": ctrl K
+    - listitem:
+      - link "Docs":
+        - /url: /docs
+    - listitem:
+      - link "Tutorials":
+        - /url: /tutorials
+    - listitem:
+      - link "Playground":
+        - /url: /playground
+        - img
+        - text: Playground
+    - listitem:
+      - link "Reference":
+        - /url: /reference
+  - button "Open social media links"
+  - 'button "Change theme. Current theme: auto"'
+- list:
+  - listitem:
+    - text: Introduction
+    - list:
+      - listitem:
+        - link "What is Angular?":
+          - /url: /overview
+      - listitem:
+        - link "Installation":
+          - /url: /installation
+      - listitem:
+        - button "Essentials": Essentials chevron_right
+      - listitem:
+        - link "Start coding! 🚀":
+          - /url: /tutorials/learn-angular
+  - listitem:
+    - text: In-depth Guides
+    - list:
+      - listitem:
+        - button "Signals": Signals Updated chevron_right
+      - listitem:
+        - button "Components": Components chevron_right
+      - listitem:
+        - button "Templates": Templates chevron_right
+      - listitem:
+        - button "Directives": Directives chevron_right
+      - listitem:
+        - button "Dependency Injection": Dependency Injection Updated chevron_right
+      - listitem:
+        - button "Routing": Routing Updated chevron_right
+      - listitem:
+        - button "Forms": Forms Updated chevron_right
+      - listitem:
+        - button "HTTP Client": HTTP Client chevron_right
+      - listitem:
+        - button "Server-side & hybrid-rendering": Server-side & hybrid-rendering chevron_right
+      - listitem:
+        - button "Testing": Testing chevron_right
+      - listitem:
+        - button "Angular Aria": Angular Aria New chevron_right
+      - listitem:
+        - button "Internationalization": Internationalization chevron_right
+      - listitem:
+        - button "Animations": Animations chevron_right
+      - listitem:
+        - link "Drag and drop":
+          - /url: /guide/drag-drop
+  - listitem:
+    - text: Build with AI
+    - list:
+      - listitem:
+        - link "Get Started":
+          - /url: /ai
+      - listitem:
+        - link "LLM prompts and AI IDE setup":
+          - /url: /ai/develop-with-ai
+      - listitem:
+        - link "Agent Skills":
+          - /url: /ai/agent-skills
+          - text: Agent Skills New
+      - listitem:
+        - link "Angular CLI MCP Server setup":
+          - /url: /ai/mcp
+      - listitem:
+        - link "Angular AI Tutor":
+          - /url: /ai/ai-tutor
+      - listitem:
+        - link "Design Patterns":
+          - /url: /ai/design-patterns
+      - listitem:
+        - link "WebMCP":
+          - /url: /ai/webmcp
+          - text: WebMCP New
+  - listitem:
+    - text: Developer Tools
+    - list:
+      - listitem:
+        - button "Angular CLI": Angular CLI chevron_right
+      - listitem:
+        - button "Libraries": Libraries chevron_right
+      - listitem:
+        - button "DevTools": DevTools chevron_right
+      - listitem:
+        - link "Language Service":
+          - /url: /tools/language-service
+  - listitem:
+    - text: Best Practices
+    - list:
+      - listitem:
+        - link "Style Guide":
+          - /url: /style-guide
+      - listitem:
+        - link "Security":
+          - /url: /best-practices/security
+      - listitem:
+        - link "Accessibility":
+          - /url: /best-practices/a11y
+      - listitem:
+        - link "Unhandled errors in Angular":
+          - /url: /best-practices/error-handling
+      - listitem:
+        - button "Performance": Performance chevron_right
+      - listitem:
+        - link "Keeping up-to-date":
+          - /url: /update
+  - listitem:
+    - text: Developer Events
+    - list:
+      - listitem:
+        - link "Angular v22 Release":
+          - /url: /events/v22
+          - text: Angular v22 Release New
+      - listitem:
+        - link "Angular v21 Release":
+          - /url: /events/v21
+  - listitem:
+    - text: Extended Ecosystem
+    - list:
+      - listitem:
+        - link "NgModules":
+          - /url: /guide/ngmodules/overview
+      - listitem:
+        - button "Legacy Animations": Legacy Animations chevron_right
+      - listitem:
+        - button "Using RxJS with Angular": Using RxJS with Angular chevron_right
+      - listitem:
+        - button "Service Workers & PWAs": Service Workers & PWAs chevron_right
+      - listitem:
+        - link "Web workers":
+          - /url: /ecosystem/web-workers
+      - listitem:
+        - link "Custom build pipeline":
+          - /url: /ecosystem/custom-build-pipeline
+      - listitem:
+        - link "Tailwind":
+          - /url: /guide/tailwind
+      - listitem:
+        - link "Angular Fire":
+          - /url: https://github.com/angular/angularfire#readme
+          - text: Angular Fire open_in_new
+      - listitem:
+        - link "Google Maps":
+          - /url: https://github.com/angular/components/tree/main/src/google-maps#readme
+          - text: Google Maps open_in_new
+      - listitem:
+        - link "Google Pay":
+          - /url: https://github.com/google-pay/google-pay-button#angular
+          - text: Google Pay open_in_new
+      - listitem:
+        - link "YouTube player":
+          - /url: https://github.com/angular/components/blob/main/src/youtube-player/README.md
+          - text: YouTube player open_in_new
+      - listitem:
+        - link "Angular CDK":
+          - /url: https://material.angular.dev/cdk/categories
+          - text: Angular CDK open_in_new
+      - listitem:
+        - link "Angular Material":
+          - /url: https://material.angular.dev/
+          - text: Angular Material open_in_new
+- paragraph: This site uses cookies from Google to deliver its services and to analyze traffic.
+- link "Learn more about how Google uses cookies":
+  - /url: https://policies.google.com/technologies/cookies
+  - text: Learn more Learn more Learn more
+- button "Ok, Got it": Ok, Got it Ok, Got it Ok, Got it
+- main:
+  - heading "What is Angular?" [level=1]
+  - link "Edit this page":
+    - /url: https://github.com/angular/angular/edit/main/adev/src/content/introduction/what-is-angular.md
+  - paragraph: Angular is a web framework that empowers developers to build fast, reliable applications that users love.
+  - img
+  - text: Maintained by a dedicated team at Google, Angular provides a broad suite of tools, APIs, and libraries to simplify and streamline your development workflow. Angular gives you a solid platform on which to build fast, reliable applications that scale with both the size of your team and the size of your codebase. Angular.dev is the official home for Angular documentation.
+  - img
+  - heading "Want to see some code?" [level=6]
+  - link "Essentials An overview of what it's like to use Angular":
+    - /url: essentials
+    - img
+    - heading "Essentials" [level=3]
+    - paragraph: An overview of what it's like to use Angular
+  - link "Tutorials Step-by-step instructions in your browser":
+    - /url: tutorials
+    - img
+    - heading "Tutorials" [level=3]
+    - paragraph: Step-by-step instructions in your browser
+  - complementary:
+    - navigation:
+      - heading "On this page" [level=2]
+      - list:
+        - listitem:
+          - link "Features that power your development":
+            - /url: /overview#features-that-power-your-development
+        - listitem:
+          - link "Develop applications faster than ever":
+            - /url: /overview#develop-applications-faster-than-ever
+        - listitem:
+          - link "Ship with confidence":
+            - /url: /overview#ship-with-confidence
+        - listitem:
+          - link "Works at any scale":
+            - /url: /overview#works-at-any-scale
+        - listitem:
+          - link "Open-source first":
+            - /url: /overview#open-source-first
+        - listitem:
+          - link "A thriving community":
+            - /url: /overview#a-thriving-community
+    - button "Back to the top"
+  - heading "Link to Features that power your development" [level=2]:
+    - link "Link to Features that power your development":
+      - /url: /overview#features-that-power-your-development
+      - text: Features that power your development
+  - img
+  - link "Components Angular components make it easy to split your code into well-encapsulated parts. Get started with Components":
+    - /url: essentials/components
+    - img
+    - heading "Components" [level=3]
+    - paragraph: Angular components make it easy to split your code into well-encapsulated parts.
+    - text: Get started with Components
+  - link "Angular Signals Our fine-grained reactivity model, combined with compile-time optimizations, simplifies development and helps build faster apps by default. Explore Angular Signals":
+    - /url: essentials/signals
+    - img
+    - heading "Angular Signals" [level=3]
+    - paragraph: Our fine-grained reactivity model, combined with compile-time optimizations, simplifies development and helps build faster apps by default.
+    - text: Explore Angular Signals
+  - link "Server-side rendering Angular supports both server-side rendering (SSR) and static site generation (SSG) along with full DOM hydration. Read about SSR":
+    - /url: guide/ssr
+    - img
+    - heading "Server-side rendering" [level=3]
+    - paragraph: Angular supports both server-side rendering (SSR) and static site generation (SSG) along with full DOM hydration.
+    - text: Read about SSR
+  - link "Dependency injection Easily share code across components throughout your entire application. Explore Dependency Injection":
+    - /url: essentials/dependency-injection
+    - img
+    - heading "Dependency injection" [level=3]
+    - paragraph: Easily share code across components throughout your entire application.
+    - text: Explore Dependency Injection
+  - link "Angular Routing Provides a feature-rich navigation toolkit, including support for route guards, data resolution, lazy-loading, and much more. Explore Angular Routing":
+    - /url: guide/routing
+    - img
+    - heading "Angular Routing" [level=3]
+    - paragraph: Provides a feature-rich navigation toolkit, including support for route guards, data resolution, lazy-loading, and much more.
+    - text: Explore Angular Routing
+  - link "Forms in Angular Provides a standardized system for form participation and validation. Explore Forms":
+    - /url: guide/forms
+    - img
+    - heading "Forms in Angular" [level=3]
+    - paragraph: Provides a standardized system for form participation and validation.
+    - text: Explore Forms
+  - heading "Link to Develop applications faster than ever" [level=2]:
+    - link "Link to Develop applications faster than ever":
+      - /url: /overview#develop-applications-faster-than-ever
+      - text: Develop applications faster than ever
+  - img
+  - link "CLI Angular CLI gets your project running in under a minute with the commands you need to grow into a deployed production application. Angular CLI":
+    - /url: tools/cli
+    - img
+    - heading "CLI" [level=3]
+    - paragraph: Angular CLI gets your project running in under a minute with the commands you need to grow into a deployed production application.
+    - text: Angular CLI
+  - link "DevTools Angular DevTools sits alongside your browser's developer tools. It helps debug and analyze your app, including a component tree inspector, dependency injection tree view, and custom performance profiling flame chart. Angular DevTools":
+    - /url: tools/devtools
+    - img
+    - heading "DevTools" [level=3]
+    - paragraph: Angular DevTools sits alongside your browser's developer tools. It helps debug and analyze your app, including a component tree inspector, dependency injection tree view, and custom performance profiling flame chart.
+    - text: Angular DevTools
+  - link "ng update Angular CLI's ng update runs automated code transformations that automatically handle routine breaking changes, dramatically simplifying major version updates. Keeping up with the latest version keeps your app as fast and secure as possible. ng update":
+    - /url: update
+    - img
+    - heading "ng update" [level=3]
+    - paragraph:
+      - text: Angular CLI's
+      - code: ng update
+      - text: runs automated code transformations that automatically handle routine breaking changes, dramatically simplifying major version updates. Keeping up with the latest version keeps your app as fast and secure as possible.
+    - text: ng update
+  - link "Language Service Angular's IDE language service powers code completion, navigation, refactoring, and real-time diagnostics in your favorite editor. Language Service":
+    - /url: tools/language-service
+    - img
+    - heading "Language Service" [level=3]
+    - paragraph: Angular's IDE language service powers code completion, navigation, refactoring, and real-time diagnostics in your favorite editor.
+    - text: Language Service
+  - heading "Link to Ship with confidence" [level=2]:
+    - link "Link to Ship with confidence":
+      - /url: /overview#ship-with-confidence
+      - text: Ship with confidence
+  - img
+  - link "Verified commit-by-commit against Google's colossal monorepo Every Angular commit is checked against hundreds of thousands of tests in Google's internal code repository, representing countless real-world scenarios. Angular is committed to stability for some of Google’s largest products, including Google Cloud. This commitment ensures changes are well-tested, backwards compatible, and include migration tools whenever possible. Learn about Google's monorepo":
+    - /url: https://cacm.acm.org/research/why-google-stores-billions-of-lines-of-code-in-a-single-repository/
+    - heading "Verified commit-by-commit against Google's colossal monorepo" [level=3]
+    - paragraph: Every Angular commit is checked against hundreds of thousands of tests in Google's internal code repository, representing countless real-world scenarios.
+    - paragraph: Angular is committed to stability for some of Google’s largest products, including Google Cloud. This commitment ensures changes are well-tested, backwards compatible, and include migration tools whenever possible.
+    - text: Learn about Google's monorepo
+  - link "Clear support policies and predictable release schedule Angular's predictable, time-based release schedule gives your organization confidence in the stability and backwards compatibility of the framework. Long Term Support (LTS) windows make sure you get critical security fixes when you need them. First-party update tools, guides and automated migration schematics help keep your apps up-to-date with the latest advancements to the framework and the web platform. Versioning & releasing":
+    - /url: reference/releases
+    - heading "Clear support policies and predictable release schedule" [level=3]
+    - paragraph: Angular's predictable, time-based release schedule gives your organization confidence in the stability and backwards compatibility of the framework. Long Term Support (LTS) windows make sure you get critical security fixes when you need them. First-party update tools, guides and automated migration schematics help keep your apps up-to-date with the latest advancements to the framework and the web platform.
+    - text: Versioning & releasing
+  - heading "Link to Works at any scale" [level=2]:
+    - link "Link to Works at any scale":
+      - /url: /overview#works-at-any-scale
+      - text: Works at any scale
+  - img
+  - link "Reach users everywhere with internationalization support Angular's internationalization features handle message translations and formatting, including support for unicode standard ICU syntax. Internationalization":
+    - /url: guide/i18n
+    - heading "Reach users everywhere with internationalization support" [level=3]
+    - paragraph: Angular's internationalization features handle message translations and formatting, including support for unicode standard ICU syntax.
+    - text: Internationalization
+  - link "Protect your users with security by default In collaboration with Google's world-class security engineers, Angular aims to make development safe by default. Built-in security features, including HTML sanitization and trusted type support, help protect your users from common vulnerabilities like cross-site scripting and cross-site request forgery. Security":
+    - /url: best-practices/security
+    - heading "Protect your users with security by default" [level=3]
+    - paragraph: In collaboration with Google's world-class security engineers, Angular aims to make development safe by default. Built-in security features, including HTML sanitization and trusted type support, help protect your users from common vulnerabilities like cross-site scripting and cross-site request forgery.
+    - text: Security
+  - link "Keep large teams productive with Vite and esbuild Angular CLI includes a fast, modern build pipeline using Vite and esbuild. Developers report building projects with hundreds of thousands of lines of code in less than a minute. Vite and esbuild":
+    - /url: tools/cli/build-system-migration
+    - heading "Keep large teams productive with Vite and esbuild" [level=3]
+    - paragraph: Angular CLI includes a fast, modern build pipeline using Vite and esbuild. Developers report building projects with hundreds of thousands of lines of code in less than a minute.
+    - text: Vite and esbuild
+  - heading "Proven in some of Google's largest web apps" [level=3]
+  - paragraph:
+    - text: Large Google products build on top of Angular's architecture and help develop new features that further improve Angular's scalability, from
+    - link "Google Fonts ":
+      - /url: https://fonts.google.com/
+    - text: to
+    - link "Google Cloud ":
+      - /url: https://console.cloud.google.com
+    - text: .
+  - heading "Link to Open-source first" [level=2]:
+    - link "Link to Open-source first":
+      - /url: /overview#open-source-first
+      - text: Open-source first
+  - img
+  - link "Made in the open on GitHub Curious what we’re working on? Every PR and commit is available on our GitHub. Run into an issue or bug? We triage GitHub issues regularly to ensure we’re responsive and engaged with our community, and solving the real world problems you’re facing. Star our GitHub":
+    - /url: https://github.com/angular/angular
+    - heading "Made in the open on GitHub" [level=3]
+    - paragraph: Curious what we’re working on? Every PR and commit is available on our GitHub. Run into an issue or bug? We triage GitHub issues regularly to ensure we’re responsive and engaged with our community, and solving the real world problems you’re facing.
+    - text: Star our GitHub
+  - link "Built with transparency Our team publishes a public roadmap of our current and future work and values your feedback. We publish Request for Comments (RFCs) to collect feedback on larger feature changes and ensure the community voice is heard while shaping the future direction of Angular. Read our public roadmap":
+    - /url: roadmap
+    - heading "Built with transparency" [level=3]
+    - paragraph: Our team publishes a public roadmap of our current and future work and values your feedback. We publish Request for Comments (RFCs) to collect feedback on larger feature changes and ensure the community voice is heard while shaping the future direction of Angular.
+    - text: Read our public roadmap
+  - heading "Link to A thriving community" [level=2]:
+    - link "Link to A thriving community":
+      - /url: /overview#a-thriving-community
+      - text: A thriving community
+  - img
+  - link "Courses, blogs and resources Our community is composed of talented developers, writers, instructors, podcasters, and more. The Google for Developers library is just a sample of the high quality resources available for new and experienced developers to continue developing. Check out DevLibrary":
+    - /url: https://devlibrary.withgoogle.com/products/angular?sort=added
+    - heading "Courses, blogs and resources" [level=3]
+    - paragraph: Our community is composed of talented developers, writers, instructors, podcasters, and more. The Google for Developers library is just a sample of the high quality resources available for new and experienced developers to continue developing.
+    - text: Check out DevLibrary
+  - link "Open Source We are thankful for the open source contributors who make Angular a better framework for everyone. From fixing a typo in the docs, to adding major features, we encourage anyone interested to get started on our GitHub. Contribute to Angular":
+    - /url: https://github.com/angular/angular/blob/main/CONTRIBUTING.md
+    - heading "Open Source" [level=3]
+    - paragraph: We are thankful for the open source contributors who make Angular a better framework for everyone. From fixing a typo in the docs, to adding major features, we encourage anyone interested to get started on our GitHub.
+    - text: Contribute to Angular
+  - link "Community partnerships Our team partners with individuals, educators, and enterprises to ensure we consistently are supporting developers. Angular Google Developer Experts (GDEs) represent community leaders around the world educating, organizing, and developing with Angular. Enterprise partnerships help ensure that Angular scales well for technology industry leaders. Meet the Angular GDEs":
+    - /url: https://developers.google.com/community/experts/directory?specialization=angular
+    - heading "Community partnerships" [level=3]
+    - paragraph: Our team partners with individuals, educators, and enterprises to ensure we consistently are supporting developers. Angular Google Developer Experts (GDEs) represent community leaders around the world educating, organizing, and developing with Angular. Enterprise partnerships help ensure that Angular scales well for technology industry leaders.
+    - text: Meet the Angular GDEs
+  - heading "Partnering with other Google technologies" [level=3]
+  - paragraph: Angular partners closely with other Google technologies and teams to improve the web.
+  - paragraph:
+    - text: Our ongoing partnership with Chrome’s Aurora actively explores improvements to user experience across the web, developing built-in performance optimizations like
+    - code: NgOptimizedImage
+    - text: and improvements to Angular’s Core Web Vitals.
+  - paragraph:
+    - text: We are also working with
+    - link "Firebase ":
+      - /url: https://firebase.google.com/
+    - text: ","
+    - link "TensorFlow ":
+      - /url: https://www.tensorflow.org/
+    - text: ","
+    - link "Flutter ":
+      - /url: https://flutter.dev/
+    - text: ","
+    - link "Material Design ":
+      - /url: https://m3.material.io/
+    - text: ", and"
+    - link "Google Cloud ":
+      - /url: https://cloud.google.com/
+    - text: to ensure we provide meaningful integrations across the developer workflow.
+  - text: check_circle
+  - heading "Join the momentum!" [level=3]
+  - navigation:
+    - link "Read Angular's roadmap":
+      - /url: roadmap
+    - link "Try out our playground":
+      - /url: playground
+    - link "Learn with tutorials":
+      - /url: tutorials
+    - link "Watch our YouTube course ":
+      - /url: https://youtube.com/playlist?list=PL1w1q3fL4pmj9k1FrJ3Pe91EPub2_h4jF
+    - link "Reference our APIs":
+      - /url: api
+- contentinfo:
+  - heading "Social Media" [level=2]
+  - list:
+    - listitem:
+      - link "Blog":
+        - /url: https://blog.angular.dev
+    - listitem:
+      - link "X (formerly Twitter)":
+        - /url: https://x.com/angular
+    - listitem:
+      - link "Bluesky":
+        - /url: https://bsky.app/profile/angular.dev
+    - listitem:
+      - link "YouTube":
+        - /url: https://www.youtube.com/angular
+    - listitem:
+      - link "Discord":
+        - /url: https://discord.gg/angular
+    - listitem:
+      - link "GitHub":
+        - /url: https://github.com/angular/angular
+    - listitem:
+      - link "Stack Overflow":
+        - /url: https://stackoverflow.com/questions/tagged/angular
+  - heading "Community" [level=2]
+  - list:
+    - listitem:
+      - link "Contribute":
+        - /url: https://github.com/angular/angular/blob/main/CONTRIBUTING.md
+    - listitem:
+      - link "Code of Conduct":
+        - /url: https://github.com/angular/code-of-conduct/blob/main/CODE_OF_CONDUCT.md
+    - listitem:
+      - link "Report Issues":
+        - /url: https://github.com/angular/angular/issues
+    - listitem:
+      - link "Google's DevLibrary":
+        - /url: https://devlibrary.withgoogle.com/products/angular?sort=updated
+    - listitem:
+      - link "Angular Google Developer Experts":
+        - /url: https://developers.google.com/community/experts/directory?specialization=angular
+  - heading "Resources" [level=2]
+  - list:
+    - listitem:
+      - link "Press Kit":
+        - /url: /press-kit
+    - listitem:
+      - link "Roadmap":
+        - /url: /roadmap
+  - heading "Community translations" [level=2]
+  - list:
+    - listitem:
+      - link "Azərbaycanca":
+        - /url: https://angular.az/
+    - listitem:
+      - link "Español":
+        - /url: https://docs.angular.lat/
+    - listitem:
+      - link "Français":
+        - /url: https://docs.angulardevs.fr/
+    - listitem:
+      - link "Oʻzbekcha":
+        - /url: https://ilyoskhuja.github.io/angular-uz/
+    - listitem:
+      - link "Türkçe":
+        - /url: https://angular-docs.tr/
+    - listitem:
+      - link "Русский":
+        - /url: https://angular-docs.ru/
+    - listitem:
+      - link "한국어":
+        - /url: https://angular.kr/
+    - listitem:
+      - link "日本語版":
+        - /url: https://angular.jp/
+    - listitem:
+      - link "简体中文版":
+        - /url: https://angular.cn/
+    - listitem:
+      - link "正體中文版":
+        - /url: https://dev.angular.tw/
+  - paragraph:
+    - text: Super-powered by Google ©2010-2026. Code licensed under an
+    - link "MIT-style License":
+      - /url: /license
+    - text: . Documentation licensed under
+    - link "CC BY 4.0":
+      - /url: https://creativecommons.org/licenses/by/4.0/
+    - text: . Built by Angular at v22.3.3+sha-82eacbd.

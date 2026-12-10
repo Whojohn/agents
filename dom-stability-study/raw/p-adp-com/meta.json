@@ -1,0 +1,65 @@
+{
+ "slug": "p-adp-com",
+ "url": "https://adp.com/",
+ "measure_url": "",
+ "started": "2026-12-10T08:18:56.247Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://www.adp.com/",
+   "log": [
+    "goto 200 1822ms",
+    "load: networkidle TIMEOUT after 30001ms",
+    "load: quiet TIMEOUT 1000ms (inflight 1)"
+   ],
+   "n": 2386,
+   "roots": 2,
+   "inter": 248,
+   "ms": 699
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://www.adp.com/",
+   "log": [
+    "goto 200 1482ms",
+    "load: networkidle TIMEOUT after 30000ms",
+    "load: quiet TIMEOUT 1000ms (inflight 1)",
+    "run3-forward: networkidle TIMEOUT after 30000ms",
+    "run3-forward: quiet TIMEOUT 1000ms (inflight 1)",
+    "run3-back: networkidle TIMEOUT after 30002ms",
+    "run3-back: quiet TIMEOUT 1000ms (inflight 1)"
+   ],
+   "n": 2386,
+   "roots": 2,
+   "inter": 248,
+   "ms": 863
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://www.adp.com/how-we-differ",
+    "text": "Why ADP"
+   },
+   "backMethod": "click-nav-link",
+   "endUrl": "https://www.adp.com/",
+   "startUrl": "https://www.adp.com/",
+   "cap": {
+    "n": 2381,
+    "roots": 2,
+    "inter": 247,
+    "ms": 766
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:21:17.584Z",
+ "result": "ok"
+}

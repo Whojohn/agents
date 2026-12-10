@@ -1,0 +1,261 @@
+- paragraph: Build faster with Premium Chakra UI Components 💎
+- link "Learn more":
+  - /url: https://pro.chakra-ui.com?utm_source=chakra-ui.com
+- alert: Installation | Chakra UI
+- region "Notifications, bottom-end (alt+T)"
+- link "Skip to Content":
+  - /url: "#chakra-skip-nav"
+- banner:
+  - link "Chakra UI, Back to homepage":
+    - /url: /
+    - img
+  - link "Docs":
+    - /url: /docs/get-started/installation
+  - link "Showcase":
+    - /url: /showcase
+  - link "Blog":
+    - /url: /blog
+  - link "Guides":
+    - /url: /guides
+  - link "Sponsor Chakra UI on Open Collective":
+    - /url: https://opencollective.com/chakra-ui
+    - img
+    - text: Sponsor
+  - button "3.38.0":
+    - text: 3.38.0
+    - img
+  - button "Search... ⌘K"
+  - link "github link":
+    - /url: https://github.com/chakra-ui/chakra-ui
+    - img
+  - button:
+    - img
+  - navigation "secondary navigation":
+    - link "Get Started":
+      - /url: /docs/get-started/installation
+    - link "Components":
+      - /url: /docs/components/concepts/overview
+    - link "Charts":
+      - /url: /docs/charts/installation
+    - link "Styling":
+      - /url: /docs/styling/overview
+    - link "Theming":
+      - /url: /docs/theming/overview
+- main:
+  - complementary:
+    - text: Overview
+    - link "Installation":
+      - /url: /docs/get-started/installation
+    - link "Migration":
+      - /url: /docs/get-started/migration
+    - link "CLI":
+      - /url: /docs/get-started/cli
+    - link "Figma":
+      - /url: /docs/get-started/figma
+    - link "Contributing":
+      - /url: /docs/get-started/contributing
+    - link "Playground":
+      - /url: /playground
+      - text: Playground
+      - img
+    - link "Changelog":
+      - /url: https://github.com/chakra-ui/chakra-ui/blob/main/.changelog/v3.mdx
+      - text: Changelog
+      - img
+    - text: AI for Agents
+    - link "MCP Server":
+      - /url: /docs/get-started/ai/mcp-server
+    - link "LLMs.txt":
+      - /url: /docs/get-started/ai/llms
+    - link "AI Skills":
+      - /url: /docs/get-started/ai/skills
+    - text: Frameworks
+    - link "Next.js (App)":
+      - /url: /docs/get-started/frameworks/next-app
+    - link "Next.js (Pages)":
+      - /url: /docs/get-started/frameworks/next-pages
+    - link "Remix":
+      - /url: /docs/get-started/frameworks/remix
+    - link "Storybook":
+      - /url: /docs/get-started/frameworks/storybook
+    - link "TanStack Router":
+      - /url: /docs/get-started/frameworks/tanstack-router
+    - link "Vite":
+      - /url: /docs/get-started/frameworks/vite
+    - text: Environments
+    - link "Shadow DOM":
+      - /url: /docs/get-started/environments/shadow-dom
+    - link "Iframe":
+      - /url: /docs/get-started/environments/iframe
+  - heading "Installation" [level=1]
+  - paragraph: How to install and set up Chakra UI in your project
+  - text: AI Tip Want to skip the docs? Use our
+  - link "Agent Skills":
+    - /url: /docs/get-started/ai/skills
+  - button "Copy Page":
+    - img
+    - text: Copy Page
+  - separator
+  - button "More Markdown options":
+    - img
+  - heading "Framework Guide" [level=2]:
+    - link "Framework Guide":
+      - /url: "#framework-guide"
+  - paragraph: Chakra UI works in your favorite framework. We've put together step-by-step guides for these frameworks
+  - link "Next.js Easily add Chakra UI with Next.js app":
+    - /url: /docs/get-started/frameworks/next-app
+    - img
+    - text: Next.js
+    - paragraph: Easily add Chakra UI with Next.js app
+  - link "Vite Use Chakra UI with Vite":
+    - /url: /docs/get-started/frameworks/vite
+    - img
+    - text: Vite
+    - paragraph: Use Chakra UI with Vite
+  - link "Stackblitz Try Chakra UI in Stackblitz sandbox":
+    - /url: https://stackblitz.com/edit/chakra-ui-v3
+    - img
+    - text: Stackblitz
+    - paragraph: Try Chakra UI in Stackblitz sandbox
+  - figure:
+    - paragraph: The minimum Node.js version required is 20.x
+  - heading "Styling roadmap" [level=2]:
+    - link "Styling roadmap":
+      - /url: "#styling-roadmap"
+  - paragraph: Today, Chakra UI uses Emotion at runtime.
+  - paragraph: Our long-term direction is a zero-runtime styling model inspired by Panda CSS, rolled out in phases so existing apps can keep upgrading safely.
+  - paragraph:
+    - text: If you want to help, see the
+    - link "contributing guide":
+      - /url: /docs/get-started/contributing
+    - text: and open discussions or PRs for docs, migration tooling, and real-world adoption feedback.
+  - heading "Installation" [level=2]:
+    - link "Installation":
+      - /url: "#installation"
+  - paragraph: To manually set up Chakra UI in your project, follow the steps below.
+  - list:
+    - listitem:
+      - text: "1"
+      - heading "Install @chakra-ui/react" [level=3]:
+        - link "Install @chakra-ui/react":
+          - /url: "#install-chakra-uireact"
+          - text: Install
+          - code: "@chakra-ui/react"
+      - code: npm i @chakra-ui/react @emotion/react
+      - button:
+        - img
+    - listitem:
+      - text: "2"
+      - heading "Add snippets" [level=3]:
+        - link "Add snippets":
+          - /url: "#add-snippets"
+      - paragraph:
+        - text: Snippets are pre-built components that you can use to build your UI faster. Using the
+        - code: "@chakra-ui/cli"
+        - text: you can add snippets to your project.
+      - code: npx @chakra-ui/cli snippet add
+      - button:
+        - img
+    - listitem:
+      - text: "3"
+      - heading "Setup provider" [level=3]:
+        - link "Setup provider":
+          - /url: "#setup-provider"
+      - paragraph:
+        - text: Wrap your application with the
+        - code: Provider
+        - text: component generated in the
+        - code: components/ui/provider
+        - text: component at the root of your application.
+      - paragraph: "This provider composes the following:"
+      - list:
+        - listitem:
+          - code: ChakraProvider
+          - text: from
+          - code: "@chakra-ui/react"
+          - text: for the styling system
+        - listitem:
+          - code: ThemeProvider
+          - text: from
+          - code: next-themes
+          - text: for color mode
+      - code: "import { Provider } from \"@/components/ui/provider\" function App({ Component, pageProps }) { return ( <Provider> <Component {...pageProps} /> </Provider> ) }"
+      - button:
+        - img
+    - listitem:
+      - text: "4"
+      - heading "Update tsconfig" [level=3]:
+        - link "Update tsconfig":
+          - /url: "#update-tsconfig"
+      - paragraph:
+        - text: If you're using TypeScript, you need to update the
+        - code: compilerOptions
+        - text: "in the tsconfig file to include the following options:"
+      - code: "{ \"compilerOptions\": { \"module\": \"ESNext\", \"moduleResolution\": \"Bundler\", \"skipLibCheck\": true, \"paths\": { \"@/*\": [\"./src/*\"] } } }"
+      - button:
+        - img
+      - figure:
+        - paragraph:
+          - text: If you're using JavaScript, create a
+          - code: jsconfig.json
+          - text: file and add the above code to the file.
+    - listitem:
+      - text: "5"
+      - heading "Enjoy!" [level=3]:
+        - link "Enjoy!":
+          - /url: "#enjoy"
+      - paragraph: With the power of the snippets and the primitive components from Chakra UI, you can build your UI faster.
+      - code: "import { Button, HStack } from \"@chakra-ui/react\" const Demo = () => { return ( <HStack> <Button>Click me</Button> <Button>Click me</Button> </HStack> ) }"
+      - button:
+        - img
+  - heading "Learn" [level=2]:
+    - link "Learn":
+      - /url: "#learn"
+  - paragraph: Watch our official courses and dive into dozens of videos that will teach you everything you need to know about Chakra UI, from basics to advanced concepts.
+  - heading "Contribute" [level=2]:
+    - link "Contribute":
+      - /url: "#contribute"
+  - paragraph: Whether you're a beginner or advanced Chakra UI user, joining our community is the best way to connect with like-minded people who build great products with the library.
+  - link "Next Migration":
+    - /url: /docs/get-started/migration
+    - paragraph: Next
+    - text: Migration
+    - img
+  - complementary:
+    - navigation:
+      - paragraph: On this page
+      - link "Framework Guide":
+        - /url: "#framework-guide"
+      - link "Styling roadmap":
+        - /url: "#styling-roadmap"
+      - link "Installation":
+        - /url: "#installation"
+      - link "Install @chakra-ui/react":
+        - /url: "#install-chakra-uireact"
+      - link "Add snippets":
+        - /url: "#add-snippets"
+      - link "Setup provider":
+        - /url: "#setup-provider"
+      - link "Update tsconfig":
+        - /url: "#update-tsconfig"
+      - link "Enjoy!":
+        - /url: "#enjoy"
+      - link "Learn":
+        - /url: "#learn"
+      - link "Contribute":
+        - /url: "#contribute"
+    - link "Edit page on GitHub":
+      - /url: https://github.com/chakra-ui/chakra-ui/tree/main/apps/www/content/docs/get-started/installation.mdx
+      - img
+      - text: Edit page on GitHub
+      - img
+    - button "Scroll to top":
+      - img
+      - text: Scroll to top
+    - link "Master Chakra UI Learn how to build design systems with hands-on examples and expert guidance Watch Now":
+      - /url: https://mastery.chakra-ui.com
+      - paragraph: Master Chakra UI
+      - paragraph: Learn how to build design systems with hands-on examples and expert guidance
+      - button "Watch Now":
+        - img
+        - text: Watch Now

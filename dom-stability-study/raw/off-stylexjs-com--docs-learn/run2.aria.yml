@@ -1,0 +1,239 @@
+- banner:
+  - navigation:
+    - button
+    - link:
+      - /url: /
+      - img
+    - list:
+      - listitem:
+        - link "Docs":
+          - /url: /docs/learn
+      - listitem:
+        - link "API":
+          - /url: /docs/api
+      - listitem:
+        - link "Blog":
+          - /url: /blog
+      - listitem:
+        - link "Playground":
+          - /url: /playground
+    - list:
+      - listitem:
+        - link "GitHub":
+          - /url: https://github.com/facebook/stylex
+          - img
+    - button "Search ⌘ K"
+    - button "Light theme":
+      - img
+    - button "Dark theme":
+      - img
+    - button "System theme":
+      - img
+- main:
+  - complementary:
+    - group:
+      - paragraph: Learn
+      - link "Introduction":
+        - /url: /docs/learn
+      - link "Thinking in StyleX":
+        - /url: /docs/learn/thinking-in-stylex
+      - group:
+        - link "Installation":
+          - /url: /docs/learn/installation
+      - group:
+        - paragraph: Styles
+      - group:
+        - paragraph: Themes
+      - group:
+        - paragraph: Recipes
+      - link "Static types":
+        - /url: /docs/learn/static-types
+    - group:
+      - link "API Reference":
+        - /url: /docs/api
+    - link "LLM Resources":
+      - /url: /docs/llm-resources
+    - link "Ecosystem":
+      - /url: /docs/ecosystem
+    - link "Acknowledgements":
+      - /url: /docs/acknowledgements
+  - main:
+    - article:
+      - heading "Introduction" [level=1]
+      - paragraph: StyleX is a simple, easy-to-use JavaScript syntax and compiler for styling web apps.
+      - paragraph: StyleX combines the strengths and avoids the weaknesses of both inline styles and static CSS. Defining and using styles requires only local knowledge within a component, and avoids specificity issues while retaining features like Media Queries. StyleX builds optimized styles using collision-free atomic CSS which is superior to what could be authored and maintained by hand.
+      - heading "Features at a glance" [level=2]:
+        - link "Features at a glance":
+          - /url: "#features-at-a-glance"
+      - heading "Scalable" [level=3]
+      - list:
+        - listitem: Minimize CSS output with atomic CSS
+        - listitem: The CSS size plateaus as the codebase grows
+        - listitem: Styles remain maintainable within growing codebases
+      - heading "Predictable" [level=3]
+      - list:
+        - listitem: No "style at a distance"
+        - listitem: No specificity issues
+        - listitem: Last applied style wins for the same property
+      - heading "Composable" [level=3]
+      - list:
+        - listitem: Apply styles conditionally
+        - listitem: Merge and compose arbitrary styles
+        - listitem: Pass around styles as props
+      - heading "Fast" [level=3]
+      - list:
+        - listitem: No runtime style injection
+        - listitem: Generate a static CSS file at compile-time
+        - listitem: Tiny and fast runtime for merging class names
+      - heading "Type-Safe" [level=3]
+      - list:
+        - listitem: Type-safe APIs
+        - listitem: Type-safe styles
+        - listitem: Type-safe themes
+      - heading "Using StyleX" [level=2]:
+        - link "Using StyleX":
+          - /url: "#using-stylex"
+      - heading "Configure the compiler" [level=3]:
+        - link "Configure the compiler":
+          - /url: "#configure-the-compiler"
+      - paragraph:
+        - text: See the
+        - link "Installation":
+          - /url: /docs/learn/installation
+        - text: guide.
+      - heading "Define styles" [level=3]:
+        - link "Define styles":
+          - /url: "#define-styles"
+      - paragraph:
+        - text: Styles are defined using an object syntax and the
+        - code: create()
+        - text: API.
+      - figure:
+        - button "Copy Text"
+        - region:
+          - code: "import * as stylex from '@stylexjs/stylex'; const styles = stylex.create({ root: { width: '100%', maxWidth: 800, minHeight: 40, }, });"
+      - paragraph:
+        - text: Any number of rules can be created by using additional keys and additional calls to
+        - code: create()
+        - text: ":"
+      - figure:
+        - button "Copy Text"
+        - region:
+          - code: "import * as stylex from '@stylexjs/stylex'; const styles = stylex.create({ root: { width: '100%', maxWidth: 800, minHeight: 40, }, child: { backgroundColor: 'black', marginBlock: '1rem', }, }); const colorStyles = stylex.create({ red: { backgroundColor: 'red', borderColor: 'darkred', }, green: { backgroundColor: 'lightgreen', borderColor: 'darkgreen', }, }); function ReactDiv({ color, isActive, style }) { /* ... */ }"
+      - heading "Use styles" [level=3]:
+        - link "Use styles":
+          - /url: "#use-styles"
+      - paragraph:
+        - text: To use styles they must be passed to the
+        - code: props()
+        - text: function. Styles can be combined and applied conditionally using standard JavaScript expressions.
+      - figure:
+        - button "Copy Text"
+        - region:
+          - code: "import * as stylex from '@stylexjs/stylex'; const styles = stylex.create({ ... }); const colorStyles = stylex.create({ ... }); function ReactDiv({ color, isActive, style }) { return <div {...stylex.props( styles.main, // apply styles conditionally isActive && styles.active, // choose a style variant based on a prop colorStyles[color], // styles passed as props style, )} />; }"
+      - paragraph:
+        - text: The example above uses JSX. StyleX itself is framework agnostic. The same code works with other frameworks that accept
+        - code: className
+        - text: strings and
+        - code: style
+        - text: objects such as
+        - code: SolidJS
+        - text: ","
+        - code: Preact
+        - text: or
+        - code: Qwik
+        - text: .
+      - heading "Ideal use cases" [level=2]:
+        - link "Ideal use cases":
+          - /url: "#ideal-use-cases"
+      - paragraph: StyleX works well in a wide variety of projects. However, it was designed to meet the challenges of particular use cases.
+      - heading "Authoring UI in JavaScript" [level=3]:
+        - link "Authoring UI in JavaScript":
+          - /url: "#authoring-ui-in-javascript"
+      - paragraph: StyleX is a CSS-in-JS library, which means that it is most useful when an app's UI is authored in JavaScript. If an application uses a framework like React, Preact, Solid, lit-html, or Angular, using StyleX should be a good fit.
+      - paragraph: Some frameworks, such as Svelte and Vue use custom file formats that are compiled to JavaScript at build time. StyleX can still be used in these frameworks, but may need some custom configuration.
+      - heading "Large or growing projects" [level=3]:
+        - link "Large or growing projects":
+          - /url: "#large-or-growing-projects"
+      - paragraph: While StyleX works well for projects of all sizes, it really shines in larger applications.
+      - paragraph: Since StyleX compiles to atomic class names, a big performance benefit is that the size of the CSS bundle plateaus as a project grows.
+      - heading "Reusable components" [level=3]:
+        - link "Reusable components":
+          - /url: "#reusable-components"
+      - paragraph: The benefits of StyleX are greatest when used alongside reusable UI components.
+      - paragraph: For years, we have had to choose between "Design System" components that come with styles baked in but can be difficult to customize or "Headless" components that are completely unstyled.
+      - paragraph:
+        - text: StyleX empowers developers to build UI components that can have default styles
+        - emphasis: and
+        - text: still be customizable.
+      - paragraph: Further, the consistency enables sharing these components by publishing them to NPM. As long as the consumer of a component is also using StyleX, the styles will be merged and composed correctly without any additional configuration.
+      - link "Thinking in StyleX":
+        - /url: /docs/learn/thinking-in-stylex
+  - paragraph: On this page
+  - link "Features at a glance":
+    - /url: "#features-at-a-glance"
+  - link "Using StyleX":
+    - /url: "#using-stylex"
+  - link "Configure the compiler":
+    - /url: "#configure-the-compiler"
+  - link "Define styles":
+    - /url: "#define-styles"
+  - link "Use styles":
+    - /url: "#use-styles"
+  - link "Ideal use cases":
+    - /url: "#ideal-use-cases"
+  - link "Authoring UI in JavaScript":
+    - /url: "#authoring-ui-in-javascript"
+  - link "Large or growing projects":
+    - /url: "#large-or-growing-projects"
+  - link "Reusable components":
+    - /url: "#reusable-components"
+  - heading "Develop" [level=4]
+  - list:
+    - listitem:
+      - link "Learn":
+        - /url: /docs/learn
+    - listitem:
+      - link "API":
+        - /url: /docs/api
+  - heading "Explore" [level=4]
+  - list:
+    - listitem:
+      - link "Playground":
+        - /url: /playground
+    - listitem:
+      - link "Blog":
+        - /url: /blog
+  - heading "Participate" [level=4]
+  - list:
+    - listitem:
+      - link "GitHub":
+        - /url: https://github.com/facebook/stylex
+        - text: GitHub
+        - img
+    - listitem:
+      - link "Acknowledgements":
+        - /url: /docs/acknowledgements
+  - heading "Legal" [level=4]
+  - list:
+    - listitem:
+      - link "Privacy":
+        - /url: https://opensource.fb.com/legal/privacy/
+        - text: Privacy
+        - img
+    - listitem:
+      - link "Terms":
+        - /url: https://opensource.fb.com/legal/terms/
+        - text: Terms
+        - img
+  - link:
+    - /url: https://opensource.fb.com
+    - img
+  - text: Copyright © 2026 Meta Platforms, Inc.
+  - link:
+    - /url: https://github.com/facebook/stylex
+  - link:
+    - /url: https://x.com/stylexjs
+  - link "Bluesky":
+    - /url: https://bsky.app/profile/stylexjs.bsky.social
+    - img "Bluesky"

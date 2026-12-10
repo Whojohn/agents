@@ -1,0 +1,65 @@
+{
+ "slug": "p-backlight-dev",
+ "url": "https://backlight.dev/",
+ "measure_url": "",
+ "started": "2026-12-10T08:04:43.403Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://backlight.dev/",
+   "log": [
+    "goto 200 579ms",
+    "load: networkidle 1022ms",
+    "load: quiet 0ms"
+   ],
+   "n": 504,
+   "roots": 1,
+   "inter": 54,
+   "ms": 202
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://backlight.dev/",
+   "log": [
+    "goto 200 274ms",
+    "load: networkidle 786ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 1109ms",
+    "run3-forward: quiet 0ms",
+    "run3-back: networkidle 754ms",
+    "run3-back: quiet 0ms"
+   ],
+   "n": 504,
+   "roots": 1,
+   "inter": 54,
+   "ms": 205
+  },
+  "run3": {
+   "status": "captured",
+   "spa": false,
+   "choice": {
+    "kind": "a",
+    "href": "https://backlight.dev/features",
+    "text": "Features"
+   },
+   "backMethod": "click-nav-link",
+   "endUrl": "https://backlight.dev/",
+   "startUrl": "https://backlight.dev/",
+   "cap": {
+    "n": 504,
+    "roots": 1,
+    "inter": 54,
+    "ms": 223
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:04:59.893Z",
+ "result": "ok"
+}

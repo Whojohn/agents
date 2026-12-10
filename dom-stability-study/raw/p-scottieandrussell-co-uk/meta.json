@@ -1,0 +1,65 @@
+{
+ "slug": "p-scottieandrussell-co-uk",
+ "url": "http://scottieandrussell.co.uk/",
+ "measure_url": "",
+ "started": "2026-12-10T08:06:48.867Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://www.scottieandrussell.co.uk/",
+   "log": [
+    "goto 200 1561ms",
+    "load: networkidle 15231ms",
+    "load: quiet 0ms"
+   ],
+   "n": 742,
+   "roots": 6,
+   "inter": 80,
+   "ms": 286
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://www.scottieandrussell.co.uk/",
+   "log": [
+    "goto 200 1170ms",
+    "load: networkidle 19953ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle TIMEOUT after 30000ms",
+    "run3-forward: quiet TIMEOUT 1000ms (inflight 2)",
+    "run3-back: networkidle 4511ms",
+    "run3-back: quiet TIMEOUT 15000ms (inflight 1)"
+   ],
+   "n": 742,
+   "roots": 6,
+   "inter": 80,
+   "ms": 384
+  },
+  "run3": {
+   "status": "captured",
+   "spa": false,
+   "choice": {
+    "kind": "a",
+    "href": "https://www.scottieandrussell.co.uk/collections/all",
+    "text": "SHOP"
+   },
+   "backMethod": "click-nav-link",
+   "endUrl": "https://www.scottieandrussell.co.uk/",
+   "startUrl": "https://www.scottieandrussell.co.uk/",
+   "cap": {
+    "n": 742,
+    "roots": 6,
+    "inter": 80,
+    "ms": 331
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:08:30.252Z",
+ "result": "ok"
+}

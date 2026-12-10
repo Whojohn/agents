@@ -1,0 +1,345 @@
+{
+ "A": [
+  {
+   "package": "react",
+   "source": "user"
+  },
+  {
+   "package": "vue",
+   "source": "user"
+  },
+  {
+   "package": "@angular/core",
+   "source": "user"
+  },
+  {
+   "package": "svelte",
+   "source": "user"
+  },
+  {
+   "package": "preact",
+   "source": "user"
+  },
+  {
+   "package": "solid-js",
+   "source": "user"
+  },
+  {
+   "package": "lit",
+   "source": "user"
+  },
+  {
+   "package": "jquery",
+   "source": "user"
+  },
+  {
+   "package": "next",
+   "source": "user"
+  },
+  {
+   "package": "nuxt",
+   "source": "user"
+  },
+  {
+   "package": "astro",
+   "source": "user"
+  },
+  {
+   "package": "@sveltejs/kit",
+   "source": "user"
+  },
+  {
+   "package": "alpinejs",
+   "source": "user"
+  },
+  {
+   "package": "htmx.org",
+   "source": "user"
+  },
+  {
+   "package": "react-router",
+   "source": "added",
+   "eligible": false,
+   "note": "排除R2：主要是路由库（库模式与框架模式下载量无法区分）；State of JS 2025 meta-frameworks 中仅为 write-in(29)"
+  },
+  {
+   "package": "@tanstack/react-start",
+   "source": "added",
+   "eligible": false,
+   "note": "排除R3：State of JS 2025 仅为 write-in(235)，非主列表；且月下载量 2026-03→06 从 2.6M 涨到 78.5M（约30倍），疑似依赖/脚手架拉高"
+  },
+  {
+   "package": "@remix-run/react",
+   "source": "added",
+   "eligible": false,
+   "note": "排除R1：Remix 已并入 react-router（旧包名）"
+  },
+  {
+   "package": "@stencil/core",
+   "source": "added",
+   "eligible": true,
+   "note": "State of JS 2024/2025 front-end frameworks 主列表；Web Components 编译器（Shadow DOM）"
+  },
+  {
+   "package": "@docusaurus/core",
+   "source": "added",
+   "eligible": true,
+   "note": "State of JS 2024/2025 meta-frameworks 主列表；文档站生成器"
+  },
+  {
+   "package": "gatsby",
+   "source": "added",
+   "eligible": true,
+   "note": "State of JS 2025 meta-frameworks 主列表"
+  },
+  {
+   "package": "vitepress",
+   "source": "added",
+   "eligible": false,
+   "note": "排除R3：未出现在任何调查主列表"
+  },
+  {
+   "package": "ember-source",
+   "source": "added",
+   "eligible": false,
+   "note": "排除R3：State of JS 2024/2025 仅为 write-in"
+  }
+ ],
+ "B": [
+  {
+   "package": "tailwindcss",
+   "source": "user"
+  },
+  {
+   "package": "sass",
+   "source": "user"
+  },
+  {
+   "package": "less",
+   "source": "user"
+  },
+  {
+   "package": "styled-components",
+   "source": "user"
+  },
+  {
+   "package": "@emotion/react",
+   "source": "user"
+  },
+  {
+   "package": "bootstrap",
+   "source": "user"
+  },
+  {
+   "package": "unocss",
+   "source": "user"
+  },
+  {
+   "package": "@vanilla-extract/css",
+   "source": "user"
+  },
+  {
+   "package": "@pandacss/dev",
+   "source": "user"
+  },
+  {
+   "package": "styled-jsx",
+   "source": "user"
+  },
+  {
+   "package": "postcss",
+   "source": "added",
+   "eligible": false,
+   "note": "排除R2：CSS 转换框架，几乎所有构建链间接安装，不是可在 DOM 上体现的样式写法（若计入将排第1）"
+  },
+  {
+   "package": "@tailwindcss/vite",
+   "source": "added",
+   "eligible": false,
+   "note": "排除R1：与 tailwindcss 同一项目（v4 的 Vite 插件），不可重复计数"
+  },
+  {
+   "package": "@emotion/styled",
+   "source": "added",
+   "eligible": false,
+   "note": "排除R1：与 @emotion/react 同一项目"
+  },
+  {
+   "package": "sass-embedded",
+   "source": "added",
+   "eligible": false,
+   "note": "排除R1：与 sass 同一项目"
+  },
+  {
+   "package": "stylus",
+   "source": "added",
+   "eligible": false,
+   "note": "排除R4：最后一次发布 2024-10-20，超过12个月"
+  },
+  {
+   "package": "jss",
+   "source": "added",
+   "eligible": false,
+   "note": "排除R4：最后一次发布 2023-02-09；下载主要来自旧版 MUI v4"
+  },
+  {
+   "package": "@stylexjs/stylex",
+   "source": "added",
+   "eligible": true,
+   "note": "State of CSS 2025 CSS-in-JS 主列表(48)"
+  }
+ ],
+ "C": [
+  {
+   "package": "@mui/material",
+   "source": "user"
+  },
+  {
+   "package": "antd",
+   "source": "user"
+  },
+  {
+   "package": "element-plus",
+   "source": "user"
+  },
+  {
+   "package": "element-ui",
+   "source": "user"
+  },
+  {
+   "package": "vuetify",
+   "source": "user"
+  },
+  {
+   "package": "@chakra-ui/react",
+   "source": "user"
+  },
+  {
+   "package": "@radix-ui/react-dialog",
+   "source": "user"
+  },
+  {
+   "package": "@headlessui/react",
+   "source": "user"
+  },
+  {
+   "package": "ant-design-vue",
+   "source": "user"
+  },
+  {
+   "package": "naive-ui",
+   "source": "user"
+  },
+  {
+   "package": "primevue",
+   "source": "user"
+  },
+  {
+   "package": "primereact",
+   "source": "user"
+  },
+  {
+   "package": "quasar",
+   "source": "user"
+  },
+  {
+   "package": "react-bootstrap",
+   "source": "user"
+  },
+  {
+   "package": "@mantine/core",
+   "source": "user"
+  },
+  {
+   "package": "@arco-design/web-react",
+   "source": "user"
+  },
+  {
+   "package": "tdesign-vue-next",
+   "source": "user"
+  },
+  {
+   "package": "vant",
+   "source": "user"
+  },
+  {
+   "package": "@heroui/react",
+   "source": "user"
+  },
+  {
+   "package": "layui",
+   "source": "user"
+  },
+  {
+   "package": "radix-ui",
+   "source": "added",
+   "eligible": false,
+   "note": "排除R1：与 @radix-ui/react-dialog 同属 radix-ui/primitives（单包形式），按用户指定用 react-dialog 代表"
+  },
+  {
+   "package": "@base-ui/react",
+   "source": "added",
+   "eligible": false,
+   "note": "排除R3：State of React 2025 仅为 write-in(49)；月下载量 2025-12→2026-11 从 0.3M 涨到 127.6M"
+  },
+  {
+   "package": "react-aria-components",
+   "source": "added",
+   "eligible": true,
+   "note": "State of React 2025 component libraries 主列表(React Aria)"
+  },
+  {
+   "package": "@angular/material",
+   "source": "added",
+   "eligible": true,
+   "note": "Angular 官方组件库；用户列表中没有任何 Angular 组件库，而 @angular/core 在 A 类前10"
+  },
+  {
+   "package": "@adobe/react-spectrum",
+   "source": "added",
+   "eligible": false,
+   "note": "排除R3：未出现在调查主列表"
+  },
+  {
+   "package": "@ariakit/react",
+   "source": "added",
+   "eligible": false,
+   "note": "排除R3：State of React 2025 仅为 write-in(7)；被 @wordpress/components 依赖"
+  },
+  {
+   "package": "@ark-ui/react",
+   "source": "added",
+   "eligible": false,
+   "note": "排除R3：State of React 2025 仅为 write-in(9)；是 @chakra-ui/react v3 的依赖（registry 已核实）"
+  },
+  {
+   "package": "daisyui",
+   "source": "added",
+   "eligible": false,
+   "note": "排除R3：State of React 2025 仅为 write-in(19)；Tailwind 插件"
+  },
+  {
+   "package": "@fluentui/react-components",
+   "source": "added",
+   "eligible": false,
+   "note": "排除R3：State of React 2025 仅为 write-in(9)"
+  },
+  {
+   "package": "primeng",
+   "source": "added",
+   "eligible": true,
+   "note": "PrimeFaces 的 Angular 版；与 primevue/primereact 同族，供参考"
+  },
+  {
+   "package": "ng-zorro-antd",
+   "source": "added",
+   "eligible": true,
+   "note": "Ant Design 的 Angular 实现，中后台常见，供参考"
+  }
+ ],
+ "_repo_overrides": {
+  "primevue": "primefaces/primevue",
+  "primereact": "primefaces/primereact",
+  "primeng": "primefaces/primeng"
+ }
+}

@@ -1,0 +1,381 @@
+- banner:
+  - link "Vercel Open Source":
+    - /url: https://vercel.com/oss
+  - img
+  - navigation "Primary navigation":
+    - list:
+      - listitem:
+        - link "NextjsLogotype":
+          - /url: /
+          - img "NextjsLogotype"
+        - button "Open product menu"
+      - listitem:
+        - link "Docs":
+          - /url: /docs
+      - listitem:
+        - link "Learn":
+          - /url: /learn
+      - listitem:
+        - link "Showcase":
+          - /url: /showcase
+      - listitem:
+        - link "Blog":
+          - /url: /blog
+      - listitem:
+        - link "Templates":
+          - /url: https://vercel.com/templates/next.js
+      - listitem:
+        - link "Deploy":
+          - /url: https://vercel.com/new
+  - button "Search… ⌘K"
+  - button "Ask AI"
+  - link "GitHub repository":
+    - /url: https://github.com/vercel/next.js
+- complementary:
+  - navigation "Documentation":
+    - button "Select router":
+      - img
+      - text: Using App Router Features available in /app
+      - img
+    - button "Select documentation version":
+      - img
+      - text: Latest v16.5.1
+      - img
+    - list:
+      - listitem:
+        - link "Getting Started":
+          - /url: /docs/app/getting-started
+        - button "Getting Started" [expanded]:
+          - img
+        - list:
+          - listitem:
+            - link "Installation":
+              - /url: /docs/app/getting-started/installation
+          - listitem:
+            - link "Project Structure":
+              - /url: /docs/app/getting-started/project-structure
+          - listitem:
+            - link "Layouts and Pages":
+              - /url: /docs/app/getting-started/layouts-and-pages
+          - listitem:
+            - link "Linking and Navigating":
+              - /url: /docs/app/getting-started/linking-and-navigating
+          - listitem:
+            - link "Server and Client Components":
+              - /url: /docs/app/getting-started/server-and-client-components
+          - listitem:
+            - link "Fetching Data":
+              - /url: /docs/app/getting-started/fetching-data
+          - listitem:
+            - link "Mutating Data":
+              - /url: /docs/app/getting-started/mutating-data
+          - listitem:
+            - link "Caching":
+              - /url: /docs/app/getting-started/caching
+          - listitem:
+            - link "Revalidating":
+              - /url: /docs/app/getting-started/revalidating
+          - listitem:
+            - link "Error Handling":
+              - /url: /docs/app/getting-started/error-handling
+          - listitem:
+            - link "CSS":
+              - /url: /docs/app/getting-started/css
+          - listitem:
+            - link "Image Optimization":
+              - /url: /docs/app/getting-started/images
+          - listitem:
+            - link "Font Optimization":
+              - /url: /docs/app/getting-started/fonts
+          - listitem:
+            - link "Metadata and OG images":
+              - /url: /docs/app/getting-started/metadata-and-og-images
+          - listitem:
+            - link "Route Handlers":
+              - /url: /docs/app/getting-started/route-handlers
+          - listitem:
+            - link "Proxy":
+              - /url: /docs/app/getting-started/proxy
+          - listitem:
+            - link "Deploying":
+              - /url: /docs/app/getting-started/deploying
+          - listitem:
+            - link "Upgrading":
+              - /url: /docs/app/getting-started/upgrading
+      - listitem:
+        - link "Guides":
+          - /url: /docs/app/guides
+        - button "Guides":
+          - img
+      - listitem:
+        - link "API Reference":
+          - /url: /docs/app/api-reference
+        - button "API Reference":
+          - img
+      - listitem:
+        - link "Glossary":
+          - /url: /docs/app/glossary
+      - listitem:
+        - link "Architecture":
+          - /url: /docs/architecture
+        - button "Architecture" [expanded]:
+          - img
+        - list:
+          - listitem:
+            - link "Accessibility":
+              - /url: /docs/architecture/accessibility
+          - listitem:
+            - link "Fast Refresh":
+              - /url: /docs/architecture/fast-refresh
+          - listitem:
+            - link "Next.js Compiler":
+              - /url: /docs/architecture/nextjs-compiler
+          - listitem:
+            - link "Supported Browsers":
+              - /url: /docs/architecture/supported-browsers
+      - listitem:
+        - link "Community":
+          - /url: /docs/community
+        - button "Community" [expanded]:
+          - img
+        - list:
+          - listitem:
+            - link "Contribution Guide":
+              - /url: /docs/community/contribution-guide
+          - listitem:
+            - link "Rspack":
+              - /url: /docs/community/rspack
+- main:
+  - article:
+    - text: "This page is also available as Markdown: request this page's URL with an"
+    - code: "Accept: text/markdown"
+    - text: header. For an index of Next.js documentation, see
+    - link "/docs/llms.txt":
+      - /url: /docs/llms.txt
+    - text: .
+    - heading "Next.js Docs" [level=1]
+    - button "Copy page":
+      - img
+      - img
+    - heading "What is Next.js?" [level=2]:
+      - link "What is Next.js?":
+        - /url: "#what-is-nextjs"
+    - paragraph: Next.js is a React framework for building full-stack web applications. You use React Components to build user interfaces, and Next.js for additional features and optimizations.
+    - paragraph: It also automatically configures lower-level tools like bundlers and compilers. You can instead focus on building your product and shipping quickly.
+    - paragraph: Whether you're an individual developer or part of a larger team, Next.js can help you build interactive, dynamic, and fast React applications.
+    - heading "How to use the docs" [level=2]:
+      - link "How to use the docs":
+        - /url: "#how-to-use-the-docs"
+    - paragraph: "The docs are organized into 3 sections:"
+    - list:
+      - listitem:
+        - link "Getting Started":
+          - /url: /docs/app/getting-started
+        - text: ": Step-by-step tutorials to help you create a new application and learn the core Next.js features."
+      - listitem:
+        - link "Guides":
+          - /url: /docs/app/guides
+        - text: ": Tutorials on specific use cases, choose what's relevant to you."
+      - listitem:
+        - link "API Reference":
+          - /url: /docs/app/api-reference
+        - text: ": Detailed technical reference for every feature."
+    - paragraph:
+      - text: Use the sidebar to navigate through the sections, or search (
+      - code: Ctrl+K
+      - text: or
+      - code: Cmd+K
+      - text: ) to quickly find a page.
+    - heading "App Router and Pages Router" [level=2]:
+      - link "App Router and Pages Router":
+        - /url: "#app-router-and-pages-router"
+    - paragraph: "Next.js has two different routers:"
+    - list:
+      - listitem:
+        - strong: App Router
+        - text: ": The newer router that supports new React features like Server Components."
+      - listitem:
+        - strong: Pages Router
+        - text: ": The original router, still supported and being improved."
+    - paragraph:
+      - text: At the top of the sidebar, you'll notice a dropdown menu that allows you to switch between the
+      - link "App Router":
+        - /url: /docs/app
+      - text: and the
+      - link "Pages Router":
+        - /url: /docs/pages
+      - text: docs.
+    - heading "React version handling" [level=3]:
+      - link "React version handling":
+        - /url: "#react-version-handling"
+    - paragraph: "The App Router and Pages Router handle React versions differently:"
+    - list:
+      - listitem:
+        - paragraph:
+          - strong: App Router
+          - text: ": Uses"
+          - link "React canary releases":
+            - /url: https://react.dev/blog/2023/05/03/react-canaries
+          - text: built-in, which include all the stable React 19 changes, as well as newer features being validated in frameworks, prior to a new React release.
+      - listitem:
+        - paragraph:
+          - strong: Pages Router
+          - text: ": Uses the React version installed in your project's"
+          - code: package.json
+          - text: .
+    - paragraph: This approach ensures new React features work reliably in the App Router while maintaining backwards compatibility for existing Pages Router applications.
+    - heading "Pre-requisite knowledge" [level=2]:
+      - link "Pre-requisite knowledge":
+        - /url: "#pre-requisite-knowledge"
+    - paragraph: "Our documentation assumes some familiarity with web development. Before getting started, it'll help if you're comfortable with:"
+    - list:
+      - listitem: HTML
+      - listitem: CSS
+      - listitem: JavaScript
+      - listitem: React
+    - paragraph:
+      - text: If you're new to React or need a refresher, we recommend starting with our
+      - link "React Foundations course":
+        - /url: /learn/react-foundations
+      - text: ", and the"
+      - link "Next.js Foundations course":
+        - /url: /learn/dashboard-app
+      - text: that has you building an application as you learn.
+    - heading "Accessibility" [level=2]:
+      - link "Accessibility":
+        - /url: "#accessibility"
+    - paragraph: For the best experience when using a screen reader, we recommend using Firefox and NVDA, or Safari and VoiceOver.
+    - heading "Join our Community" [level=2]:
+      - link "Join our Community":
+        - /url: "#join-our-community"
+    - paragraph:
+      - text: If you have questions about anything related to Next.js, you're always welcome to ask our community on
+      - link "GitHub Discussions":
+        - /url: https://github.com/vercel/next.js/discussions
+      - text: ","
+      - link "Discord":
+        - /url: https://discord.com/invite/bUG2bvbtHy
+      - text: ","
+      - link "X (Twitter)":
+        - /url: https://x.com/nextjs
+      - text: ", and"
+      - link "Reddit":
+        - /url: https://www.reddit.com/r/nextjs
+      - text: .
+    - heading "Next Steps" [level=2]:
+      - link "Next Steps":
+        - /url: "#next-steps"
+    - paragraph: Create your first application and learn the core Next.js features.
+    - link "Getting Started Learn how to create full-stack web applications with the Next.js App Router.":
+      - /url: /docs/app/getting-started
+      - heading "Getting Started" [level=3]
+      - text: Learn how to create full-stack web applications with the Next.js App Router.
+    - paragraph:
+      - text: Last updated
+      - time: May 13, 2026
+    - link "Next App Router":
+      - /url: /docs/app
+      - text: Next App Router
+      - img
+  - complementary "Page navigation":
+    - navigation "On this page":
+      - paragraph: On this page
+      - link "What is Next.js?":
+        - /url: "#what-is-nextjs"
+      - link "How to use the docs":
+        - /url: "#how-to-use-the-docs"
+      - link "App Router and Pages Router":
+        - /url: "#app-router-and-pages-router"
+      - link "React version handling":
+        - /url: "#react-version-handling"
+      - link "Pre-requisite knowledge":
+        - /url: "#pre-requisite-knowledge"
+      - link "Accessibility":
+        - /url: "#accessibility"
+      - link "Join our Community":
+        - /url: "#join-our-community"
+      - link "Next Steps":
+        - /url: "#next-steps"
+      - navigation "Page actions":
+        - button "Give feedback":
+          - img
+          - text: Give feedback
+        - link "Edit this page on GitHub":
+          - /url: https://github.com/vercel/next.js/edit/canary/docs/index.mdx
+- contentinfo:
+  - heading "Get started" [level=2]
+  - link "Docs":
+    - /url: /docs
+  - link "Support Policy":
+    - /url: /support-policy
+  - link "Learn":
+    - /url: /learn
+  - link "Showcase":
+    - /url: /showcase
+  - link "Blog":
+    - /url: /blog
+  - link "Team":
+    - /url: /team
+  - link "Analytics":
+    - /url: https://vercel.com/analytics?utm_source=next-site&utm_medium=footer&utm_campaign=docs_
+  - link "Next.js Conf":
+    - /url: /conf
+  - link "Previews":
+    - /url: https://vercel.com/products/previews?utm_source=next-site&utm_medium=footer&utm_campaign=docs_
+  - link "Evals":
+    - /url: /evals
+  - heading "More" [level=2]
+  - link "Next.js Commerce":
+    - /url: https://vercel.com/templates/next.js/nextjs-commerce?utm_source=next-site&utm_medium=footer&utm_campaign=docs_
+  - link "Contact Sales":
+    - /url: https://vercel.com/contact/sales?utm_source=next-site&utm_medium=footer&utm_campaign=docs_
+  - link "Community":
+    - /url: https://community.vercel.com
+  - link "GitHub":
+    - /url: https://github.com/vercel/next.js
+  - link "Releases":
+    - /url: https://github.com/vercel/next.js/releases
+  - link "Telemetry":
+    - /url: /telemetry
+  - link "Governance":
+    - /url: /governance
+  - link "Ecosystem Working Group":
+    - /url: /ecosystem-working-group
+  - heading "About Vercel" [level=2]
+  - link "About Vercel":
+    - /url: https://vercel.com/about?utm_source=next-site&utm_medium=footer&utm_campaign=docs_
+  - link "Next.js + Vercel":
+    - /url: https://vercel.com/solutions/nextjs?utm_source=next-site&utm_medium=footer&utm_campaign=docs_
+  - link "Open Source Software":
+    - /url: https://vercel.com/oss?utm_source=next-site&utm_medium=footer&utm_campaign=docs_
+  - link "GitHub":
+    - /url: https://github.com/vercel
+  - link "Bluesky":
+    - /url: https://bsky.app/profile/vercel.com
+  - link "X":
+    - /url: https://x.com/vercel
+  - heading "Legal" [level=2]
+  - link "Privacy Policy":
+    - /url: https://vercel.com/legal/privacy-policy
+  - button "Cookie Preferences"
+  - paragraph: Subscribe to our newsletter
+  - textbox "Enter your email":
+    - /placeholder: your@email.com
+  - button "Subscribe"
+  - paragraph: Stay updated on new releases and features, guides, and case studies.
+  - img
+  - group "Select a display theme:":
+    - text: "Select a display theme:"
+    - radio "system"
+    - text: system
+    - img
+    - radio "light"
+    - text: light
+    - img
+    - radio "dark"
+    - text: dark
+    - img
+  - button "View as AI agent"
+- alert
+- img
+- img

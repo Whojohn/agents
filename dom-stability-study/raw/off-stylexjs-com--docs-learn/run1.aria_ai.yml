@@ -1,0 +1,299 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e3]:
+    - navigation [ref=e5]:
+      - button [ref=e6]
+      - link [ref=e9] [cursor=pointer]:
+        - /url: /
+      - list [ref=e14]:
+        - listitem [ref=e15]:
+          - link "Docs" [ref=e16] [cursor=pointer]:
+            - /url: /docs/learn
+        - listitem [ref=e17]:
+          - link "API" [ref=e18] [cursor=pointer]:
+            - /url: /docs/api
+        - listitem [ref=e19]:
+          - link "Blog" [ref=e20] [cursor=pointer]:
+            - /url: /blog
+        - listitem [ref=e21]:
+          - link "Playground" [ref=e22] [cursor=pointer]:
+            - /url: /playground
+      - list [ref=e23]:
+        - listitem [ref=e24]:
+          - link "GitHub" [ref=e25] [cursor=pointer]:
+            - /url: https://github.com/facebook/stylex
+      - button "Search ⌘ K" [ref=e30]:
+        - generic [ref=e34]: Search
+        - generic [ref=e35]:
+          - generic [ref=e36]: ⌘
+          - generic [ref=e37]: K
+      - generic [ref=e38]:
+        - button "Light theme" [ref=e39]
+        - button "Dark theme" [ref=e46]
+        - button "System theme" [ref=e49]
+  - main [ref=e54]:
+    - complementary [ref=e58]:
+      - group [ref=e59]:
+        - paragraph [ref=e61]: Learn
+        - generic [ref=e64]:
+          - link "Introduction" [ref=e65] [cursor=pointer]:
+            - /url: /docs/learn
+          - link "Thinking in StyleX" [ref=e66] [cursor=pointer]:
+            - /url: /docs/learn/thinking-in-stylex
+          - group [ref=e67]:
+            - link "Installation" [ref=e69] [cursor=pointer]:
+              - /url: /docs/learn/installation
+          - group [ref=e72]:
+            - paragraph [ref=e74]: Styles
+          - group [ref=e77]:
+            - paragraph [ref=e79]: Themes
+          - group [ref=e82]:
+            - paragraph [ref=e84]: Recipes
+          - link "Static types" [ref=e87] [cursor=pointer]:
+            - /url: /docs/learn/static-types
+      - group [ref=e88]:
+        - link "API Reference" [ref=e90] [cursor=pointer]:
+          - /url: /docs/api
+      - link "LLM Resources" [ref=e93] [cursor=pointer]:
+        - /url: /docs/llm-resources
+      - link "Ecosystem" [ref=e94] [cursor=pointer]:
+        - /url: /docs/ecosystem
+      - link "Acknowledgements" [ref=e95] [cursor=pointer]:
+        - /url: /docs/acknowledgements
+    - generic [ref=e97]:
+      - main [ref=e98]:
+        - article [ref=e99]:
+          - heading "Introduction" [level=1] [ref=e100]
+          - paragraph [ref=e101]: StyleX is a simple, easy-to-use JavaScript syntax and compiler for styling web apps.
+          - generic [ref=e102]:
+            - paragraph [ref=e103]: StyleX combines the strengths and avoids the weaknesses of both inline styles and static CSS. Defining and using styles requires only local knowledge within a component, and avoids specificity issues while retaining features like Media Queries. StyleX builds optimized styles using collision-free atomic CSS which is superior to what could be authored and maintained by hand.
+            - heading [level=2] [ref=e104]:
+              - link "Features at a glance" [ref=e105] [cursor=pointer]:
+                - /url: "#features-at-a-glance"
+            - generic [ref=e109]:
+              - generic [ref=e110]:
+                - heading "Scalable" [level=3] [ref=e111]
+                - list [ref=e113]:
+                  - listitem [ref=e114]: Minimize CSS output with atomic CSS
+                  - listitem [ref=e115]: The CSS size plateaus as the codebase grows
+                  - listitem [ref=e116]: Styles remain maintainable within growing codebases
+              - generic [ref=e117]:
+                - heading "Predictable" [level=3] [ref=e118]
+                - list [ref=e120]:
+                  - listitem [ref=e121]: No "style at a distance"
+                  - listitem [ref=e122]: No specificity issues
+                  - listitem [ref=e123]: Last applied style wins for the same property
+              - generic [ref=e124]:
+                - heading "Composable" [level=3] [ref=e125]
+                - list [ref=e127]:
+                  - listitem [ref=e128]: Apply styles conditionally
+                  - listitem [ref=e129]: Merge and compose arbitrary styles
+                  - listitem [ref=e130]: Pass around styles as props
+              - generic [ref=e131]:
+                - heading "Fast" [level=3] [ref=e132]
+                - list [ref=e134]:
+                  - listitem [ref=e135]: No runtime style injection
+                  - listitem [ref=e136]: Generate a static CSS file at compile-time
+                  - listitem [ref=e137]: Tiny and fast runtime for merging class names
+              - generic [ref=e138]:
+                - heading "Type-Safe" [level=3] [ref=e139]
+                - list [ref=e141]:
+                  - listitem [ref=e142]: Type-safe APIs
+                  - listitem [ref=e143]: Type-safe styles
+                  - listitem [ref=e144]: Type-safe themes
+            - heading [level=2] [ref=e145]:
+              - link "Using StyleX" [ref=e146] [cursor=pointer]:
+                - /url: "#using-stylex"
+            - heading [level=3] [ref=e150]:
+              - link "Configure the compiler" [ref=e151] [cursor=pointer]:
+                - /url: "#configure-the-compiler"
+            - paragraph [ref=e155]:
+              - text: See the
+              - link "Installation" [ref=e156] [cursor=pointer]:
+                - /url: /docs/learn/installation
+              - text: guide.
+            - heading [level=3] [ref=e157]:
+              - link "Define styles" [ref=e158] [cursor=pointer]:
+                - /url: "#define-styles"
+            - paragraph [ref=e162]:
+              - text: Styles are defined using an object syntax and the
+              - code [ref=e163]: create()
+              - text: API.
+            - figure [ref=e164]:
+              - button "Copy Text" [ref=e166]
+              - region [ref=e170]:
+                - code [ref=e172]:
+                  - generic [ref=e173]: import * as stylex from '@stylexjs/stylex';
+                  - generic [ref=e174]: "const styles = stylex.create({"
+                  - generic [ref=e175]: "root: {"
+                  - generic [ref=e176]: "width: '100%',"
+                  - generic [ref=e177]: "maxWidth: 800,"
+                  - generic [ref=e178]: "minHeight: 40,"
+                  - generic [ref=e179]: "},"
+                  - generic [ref=e180]: "});"
+            - paragraph [ref=e181]:
+              - text: Any number of rules can be created by using additional keys and additional calls to
+              - code [ref=e182]: create()
+              - text: ":"
+            - figure [ref=e183]:
+              - button "Copy Text" [ref=e185]
+              - region [ref=e189]:
+                - code [ref=e191]:
+                  - generic [ref=e192]: import * as stylex from '@stylexjs/stylex';
+                  - generic [ref=e193]: "const styles = stylex.create({"
+                  - generic [ref=e194]: "root: {"
+                  - generic [ref=e195]: "width: '100%',"
+                  - generic [ref=e196]: "maxWidth: 800,"
+                  - generic [ref=e197]: "minHeight: 40,"
+                  - generic [ref=e198]: "},"
+                  - generic [ref=e199]: "child: {"
+                  - generic [ref=e200]: "backgroundColor: 'black',"
+                  - generic [ref=e201]: "marginBlock: '1rem',"
+                  - generic [ref=e202]: "},"
+                  - generic [ref=e203]: "});"
+                  - generic [ref=e204]: "const colorStyles = stylex.create({"
+                  - generic [ref=e205]: "red: {"
+                  - generic [ref=e206]: "backgroundColor: 'red',"
+                  - generic [ref=e207]: "borderColor: 'darkred',"
+                  - generic [ref=e208]: "},"
+                  - generic [ref=e209]: "green: {"
+                  - generic [ref=e210]: "backgroundColor: 'lightgreen',"
+                  - generic [ref=e211]: "borderColor: 'darkgreen',"
+                  - generic [ref=e212]: "},"
+                  - generic [ref=e213]: "});"
+                  - generic [ref=e214]: "function ReactDiv({ color, isActive, style }) {"
+                  - generic [ref=e215]: /* ... */
+                  - generic [ref=e216]: "}"
+            - heading [level=3] [ref=e217]:
+              - link "Use styles" [ref=e218] [cursor=pointer]:
+                - /url: "#use-styles"
+            - paragraph [ref=e222]:
+              - text: To use styles they must be passed to the
+              - code [ref=e223]: props()
+              - text: function. Styles can be combined and applied conditionally using standard JavaScript expressions.
+            - figure [ref=e224]:
+              - button "Copy Text" [ref=e226]
+              - region [ref=e230]:
+                - code [ref=e232]:
+                  - generic [ref=e233]: import * as stylex from '@stylexjs/stylex';
+                  - generic [ref=e234]: "const styles = stylex.create({ ... });"
+                  - generic [ref=e235]: "const colorStyles = stylex.create({ ... });"
+                  - generic [ref=e236]: "function ReactDiv({ color, isActive, style }) {"
+                  - generic [ref=e237]: "return <div {...stylex.props("
+                  - generic [ref=e238]: styles.main,
+                  - generic [ref=e239]: // apply styles conditionally
+                  - generic [ref=e240]: isActive && styles.active,
+                  - generic [ref=e241]: // choose a style variant based on a prop
+                  - generic [ref=e242]: colorStyles[color],
+                  - generic [ref=e243]: // styles passed as props
+                  - generic [ref=e244]: style,
+                  - generic [ref=e245]: ")} />;"
+                  - generic [ref=e246]: "}"
+            - paragraph [ref=e247]:
+              - text: The example above uses JSX. StyleX itself is framework agnostic. The same code works with other frameworks that accept
+              - code [ref=e248]: className
+              - text: strings and
+              - code [ref=e249]: style
+              - text: objects such as
+              - code [ref=e250]: SolidJS
+              - text: ","
+              - code [ref=e251]: Preact
+              - text: or
+              - code [ref=e252]: Qwik
+              - text: .
+            - heading [level=2] [ref=e253]:
+              - link "Ideal use cases" [ref=e254] [cursor=pointer]:
+                - /url: "#ideal-use-cases"
+            - paragraph [ref=e258]: StyleX works well in a wide variety of projects. However, it was designed to meet the challenges of particular use cases.
+            - heading [level=3] [ref=e259]:
+              - link "Authoring UI in JavaScript" [ref=e260] [cursor=pointer]:
+                - /url: "#authoring-ui-in-javascript"
+            - paragraph [ref=e264]: StyleX is a CSS-in-JS library, which means that it is most useful when an app's UI is authored in JavaScript. If an application uses a framework like React, Preact, Solid, lit-html, or Angular, using StyleX should be a good fit.
+            - paragraph [ref=e265]: Some frameworks, such as Svelte and Vue use custom file formats that are compiled to JavaScript at build time. StyleX can still be used in these frameworks, but may need some custom configuration.
+            - heading [level=3] [ref=e266]:
+              - link "Large or growing projects" [ref=e267] [cursor=pointer]:
+                - /url: "#large-or-growing-projects"
+            - paragraph [ref=e271]: While StyleX works well for projects of all sizes, it really shines in larger applications.
+            - paragraph [ref=e272]: Since StyleX compiles to atomic class names, a big performance benefit is that the size of the CSS bundle plateaus as a project grows.
+            - heading [level=3] [ref=e273]:
+              - link "Reusable components" [ref=e274] [cursor=pointer]:
+                - /url: "#reusable-components"
+            - paragraph [ref=e278]: The benefits of StyleX are greatest when used alongside reusable UI components.
+            - paragraph [ref=e279]: For years, we have had to choose between "Design System" components that come with styles baked in but can be difficult to customize or "Headless" components that are completely unstyled.
+            - paragraph [ref=e280]:
+              - text: StyleX empowers developers to build UI components that can have default styles
+              - emphasis [ref=e281]: and
+              - text: still be customizable.
+            - paragraph [ref=e282]: Further, the consistency enables sharing these components by publishing them to NPM. As long as the consumer of a component is also using StyleX, the styles will be merged and composed correctly without any additional configuration.
+          - link "Thinking in StyleX" [ref=e284] [cursor=pointer]:
+            - /url: /docs/learn/thinking-in-stylex
+      - generic [ref=e287]:
+        - paragraph [ref=e288]: On this page
+        - generic [ref=e289]:
+          - link "Features at a glance" [ref=e290] [cursor=pointer]:
+            - /url: "#features-at-a-glance"
+          - link "Using StyleX" [ref=e291] [cursor=pointer]:
+            - /url: "#using-stylex"
+          - link "Configure the compiler" [ref=e292] [cursor=pointer]:
+            - /url: "#configure-the-compiler"
+          - link "Define styles" [ref=e293] [cursor=pointer]:
+            - /url: "#define-styles"
+          - link "Use styles" [ref=e294] [cursor=pointer]:
+            - /url: "#use-styles"
+          - link "Ideal use cases" [ref=e295] [cursor=pointer]:
+            - /url: "#ideal-use-cases"
+          - link "Authoring UI in JavaScript" [ref=e296] [cursor=pointer]:
+            - /url: "#authoring-ui-in-javascript"
+          - link "Large or growing projects" [ref=e297] [cursor=pointer]:
+            - /url: "#large-or-growing-projects"
+          - link "Reusable components" [ref=e298] [cursor=pointer]:
+            - /url: "#reusable-components"
+    - generic [ref=e300]:
+      - generic [ref=e301]:
+        - generic [ref=e302]:
+          - heading "Develop" [level=4] [ref=e303]
+          - list [ref=e304]:
+            - listitem [ref=e305]:
+              - link "Learn" [ref=e306] [cursor=pointer]:
+                - /url: /docs/learn
+            - listitem [ref=e307]:
+              - link "API" [ref=e308] [cursor=pointer]:
+                - /url: /docs/api
+        - generic [ref=e309]:
+          - heading "Explore" [level=4] [ref=e310]
+          - list [ref=e311]:
+            - listitem [ref=e312]:
+              - link "Playground" [ref=e313] [cursor=pointer]:
+                - /url: /playground
+            - listitem [ref=e314]:
+              - link "Blog" [ref=e315] [cursor=pointer]:
+                - /url: /blog
+        - generic [ref=e316]:
+          - heading "Participate" [level=4] [ref=e317]
+          - list [ref=e318]:
+            - listitem [ref=e319]:
+              - link "GitHub" [ref=e320] [cursor=pointer]:
+                - /url: https://github.com/facebook/stylex
+            - listitem [ref=e325]:
+              - link "Acknowledgements" [ref=e326] [cursor=pointer]:
+                - /url: /docs/acknowledgements
+        - generic [ref=e327]:
+          - heading "Legal" [level=4] [ref=e328]
+          - list [ref=e329]:
+            - listitem [ref=e330]:
+              - link "Privacy" [ref=e331] [cursor=pointer]:
+                - /url: https://opensource.fb.com/legal/privacy/
+            - listitem [ref=e336]:
+              - link "Terms" [ref=e337] [cursor=pointer]:
+                - /url: https://opensource.fb.com/legal/terms/
+      - link [ref=e342] [cursor=pointer]:
+        - /url: https://opensource.fb.com
+      - generic [ref=e375]:
+        - generic [ref=e376]: Copyright © 2026 Meta Platforms, Inc.
+        - generic [ref=e377]:
+          - link [ref=e378] [cursor=pointer]:
+            - /url: https://github.com/facebook/stylex
+          - link [ref=e382] [cursor=pointer]:
+            - /url: https://x.com/stylexjs
+          - link "Bluesky" [ref=e385] [cursor=pointer]:
+            - /url: https://bsky.app/profile/stylexjs.bsky.social
+            - img "Bluesky" [ref=e386]

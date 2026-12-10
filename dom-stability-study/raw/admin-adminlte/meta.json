@@ -1,0 +1,65 @@
+{
+ "slug": "admin-adminlte",
+ "url": "https://adminlte.io/themes/v3/index.html",
+ "measure_url": "",
+ "started": "2026-12-10T07:58:14.849Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://adminlte.io/themes/v3/index.html",
+   "log": [
+    "goto 200 833ms",
+    "load: networkidle 1189ms",
+    "load: quiet 0ms"
+   ],
+   "n": 1320,
+   "roots": 3,
+   "inter": 190,
+   "ms": 494
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://adminlte.io/themes/v3/index.html",
+   "log": [
+    "goto 200 789ms",
+    "load: networkidle 1268ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 927ms",
+    "run3-forward: quiet 0ms",
+    "run3-back: networkidle 721ms",
+    "run3-back: quiet 0ms"
+   ],
+   "n": 1320,
+   "roots": 3,
+   "inter": 190,
+   "ms": 417
+  },
+  "run3": {
+   "status": "captured",
+   "spa": false,
+   "choice": {
+    "kind": "a",
+    "href": "https://adminlte.io/themes/v3/index3.html",
+    "text": "Home"
+   },
+   "backMethod": "click-nav-link",
+   "endUrl": "https://adminlte.io/themes/v3/index.html",
+   "startUrl": "https://adminlte.io/themes/v3/index.html",
+   "cap": {
+    "n": 1320,
+    "roots": 3,
+    "inter": 190,
+    "ms": 404
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T07:58:33.550Z",
+ "result": "ok"
+}

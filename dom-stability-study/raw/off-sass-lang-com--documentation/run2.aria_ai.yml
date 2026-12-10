@@ -1,0 +1,206 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - paragraph [ref=e5]:
+      - strong [ref=e6]: Free Palestine
+    - generic [ref=e9]:
+      - paragraph [ref=e10]:
+        - link [ref=e11] [cursor=pointer]:
+          - /url: /
+          - img "Sass" [ref=e12]
+      - navigation "Site navigation" [ref=e13]:
+        - list [ref=e14]:
+          - listitem [ref=e15]:
+            - link "Playground" [ref=e16] [cursor=pointer]:
+              - /url: /playground
+          - listitem [ref=e17]:
+            - link "Install" [ref=e18] [cursor=pointer]:
+              - /url: /install
+          - listitem [ref=e19]:
+            - link "Learn Sass" [ref=e20] [cursor=pointer]:
+              - /url: /guide
+          - listitem [ref=e21]:
+            - link "Blog" [ref=e22] [cursor=pointer]:
+              - /url: /blog
+          - listitem [ref=e23]:
+            - link "Documentation" [ref=e24] [cursor=pointer]:
+              - /url: /documentation
+          - listitem [ref=e25]:
+            - link "Get Involved" [ref=e26] [cursor=pointer]:
+              - /url: /community
+          - listitem [ref=e27]:
+            - button "Search" [ref=e29] [cursor=pointer]:
+              - generic [ref=e34]: K
+  - main [ref=e39]:
+    - heading "Documentation" [level=1] [ref=e40]
+    - generic [ref=e43]:
+      - navigation "Content navigation" [ref=e44]:
+        - generic [ref=e45]:
+          - heading "Contents" [level=2] [ref=e46]
+          - list [ref=e47]:
+            - listitem [ref=e48]:
+              - link "Syntax ➤" [ref=e49] [cursor=pointer]:
+                - /url: /documentation/syntax/
+            - listitem [ref=e50]:
+              - link "Style Rules ➤" [ref=e51] [cursor=pointer]:
+                - /url: /documentation/style-rules/
+            - listitem [ref=e52]:
+              - link "Variables" [ref=e53] [cursor=pointer]:
+                - /url: /documentation/variables/
+            - listitem [ref=e54]:
+              - link "Interpolation" [ref=e55] [cursor=pointer]:
+                - /url: /documentation/interpolation/
+            - listitem [ref=e56]:
+              - link "At-Rules ➤" [ref=e57] [cursor=pointer]:
+                - /url: /documentation/at-rules/
+              - text: ➤
+            - listitem [ref=e58]:
+              - link "Values ➤" [ref=e59] [cursor=pointer]:
+                - /url: /documentation/values/
+            - listitem [ref=e60]:
+              - link "Operators ➤" [ref=e61] [cursor=pointer]:
+                - /url: /documentation/operators/
+            - listitem [ref=e62]:
+              - link "Built-In Modules ➤" [ref=e63] [cursor=pointer]:
+                - /url: /documentation/modules/
+            - listitem [ref=e64]:
+              - link "Breaking Changes ➤" [ref=e65] [cursor=pointer]:
+                - /url: /documentation/breaking-changes/
+            - listitem [ref=e66]:
+              - link "Command Line ➤" [ref=e67] [cursor=pointer]:
+                - /url: /documentation/cli/
+            - listitem [ref=e68]:
+              - link "JavaScript API" [ref=e69] [cursor=pointer]:
+                - /url: /documentation/js-api/
+      - generic [ref=e74]:
+        - paragraph [ref=e76]:
+          - text: Sass is a stylesheet language that’s compiled to CSS. It allows you to use
+          - link "variables" [ref=e77] [cursor=pointer]:
+            - /url: /documentation/variables
+          - text: ","
+          - link "nested rules" [ref=e78] [cursor=pointer]:
+            - /url: /documentation/style-rules#nesting
+          - text: ","
+          - link "mixins" [ref=e79] [cursor=pointer]:
+            - /url: /documentation/at-rules/mixin
+          - text: ","
+          - link "functions" [ref=e80] [cursor=pointer]:
+            - /url: /documentation/modules
+          - text: ", and more, all with a fully CSS-compatible syntax. Sass helps keep large stylesheets well-organized and makes it easy to share design within and across projects."
+        - list [ref=e81]:
+          - listitem [ref=e82]:
+            - paragraph [ref=e83]:
+              - text: If you’re looking for an introduction to Sass, check out
+              - link "the tutorial" [ref=e84] [cursor=pointer]:
+                - /url: /guide
+              - text: .
+          - listitem [ref=e85]:
+            - paragraph [ref=e86]:
+              - text: If you want to look up a built-in Sass function, look no further than
+              - link "the built-in module reference" [ref=e87] [cursor=pointer]:
+                - /url: /documentation/modules
+              - text: .
+          - listitem [ref=e88]:
+            - paragraph [ref=e89]:
+              - text: If you’re calling Sass from JavaScript, you may want the
+              - link "JS API documentation" [ref=e90] [cursor=pointer]:
+                - /url: https://github.com/sass/node-sass#usage
+              - text: .
+          - listitem [ref=e91]:
+            - paragraph [ref=e92]:
+              - text: Or the
+              - link "Dart API documentation" [ref=e93] [cursor=pointer]:
+                - /url: https://pub.dartlang.org/documentation/sass/latest/sass/sass-library.html
+              - text: if you’re calling it from Dart.
+          - listitem [ref=e94]:
+            - paragraph [ref=e95]: Otherwise, use the table of contents for the language reference!
+        - heading [level=2] [ref=e96]:
+          - text: Older Versions
+          - link "Older Versions permalink" [ref=e97] [cursor=pointer]:
+            - /url: "#older-versions"
+        - paragraph [ref=e99]:
+          - text: This documentation is written for the most recent version of the Sass language. If you’re using
+          - link "Dart Sass" [ref=e100] [cursor=pointer]:
+            - /url: /dart-sass
+          - text: 1.109.0, you’ll have access to all the features described here. But if you’re using an older version of Dart Sass or a deprecated Sass implementation like
+          - link "LibSass" [ref=e101] [cursor=pointer]:
+            - /url: /libsass
+          - text: or
+          - link "Ruby Sass" [ref=e102] [cursor=pointer]:
+            - /url: /ruby-sass
+          - text: ", there may be some behavioral differences."
+        - paragraph [ref=e103]: "Anywhere behavior differs between versions or implementations, the documentation includes a compatibility indicator like this:"
+        - generic [ref=e104]:
+          - generic [ref=e105]: "Compatibility (Feature Name):"
+          - generic [ref=e106]:
+            - term [ref=e107]: Dart Sass
+            - definition [ref=e108]: ✓
+          - generic [ref=e109]:
+            - term [ref=e110]: LibSass
+            - definition [ref=e111]: since 3.6.0
+          - generic [ref=e112]:
+            - term [ref=e113]: Ruby Sass
+            - definition [ref=e114]: ✗
+        - paragraph [ref=e115]: "Implementations with a \"✓\" fully support the feature in question, and implementations with a \"✗\" don’t support it all. Implementations with a version number started supporting the feature in question at that version. Implementations can also be marked as \"partial\":"
+        - generic [ref=e116]:
+          - generic [ref=e117]: "Compatibility:"
+          - generic [ref=e118]:
+            - term [ref=e119]: Dart Sass
+            - definition [ref=e120]: ✓
+          - generic [ref=e121]:
+            - term [ref=e122]: LibSass
+            - definition [ref=e123]: partial
+          - generic [ref=e124]:
+            - term [ref=e125]: Ruby Sass
+            - definition [ref=e126]: ✗
+          - link "➤" [ref=e128] [cursor=pointer]:
+            - /url: javascript:;
+        - paragraph [ref=e129]: This indicates that the implementation only supports some aspects of the feature. These compatibility indicators (and many others) have a "➤" button, which can be clicked to show more details about exactly how the implementations differ and which versions support which aspects of the feature in question.
+    - list [ref=e132]:
+      - listitem [ref=e133]: "Current Releases:"
+      - listitem [ref=e134]:
+        - generic [ref=e135]:
+          - link "Dart Sass" [ref=e136] [cursor=pointer]:
+            - /url: /dart-sass
+          - link "1.109.0" [ref=e137] [cursor=pointer]:
+            - /url: https://github.com/sass/dart-sass/releases/tag/1.109.0
+      - listitem [ref=e138]:
+        - generic [ref=e139]:
+          - link "LibSass" [ref=e140] [cursor=pointer]:
+            - /url: /libsass
+          - text: ⚰
+      - listitem [ref=e141]:
+        - generic [ref=e142]:
+          - link "Ruby Sass" [ref=e143] [cursor=pointer]:
+            - /url: /ruby-sass
+          - text: ⚰
+      - listitem [ref=e144]:
+        - link "Implementation Guide" [ref=e145] [cursor=pointer]:
+          - /url: /implementation
+  - contentinfo [ref=e146]:
+    - generic [ref=e148]:
+      - generic [ref=e149]:
+        - paragraph [ref=e150]:
+          - text: Sass © 2006–2026 the Sass team, and numerous contributors. It is available for use and modification under the
+          - link "MIT License" [ref=e151] [cursor=pointer]:
+            - /url: https://github.com/sass/dart-sass/blob/main/LICENSE
+          - text: .
+        - navigation [ref=e152]:
+          - list [ref=e153]:
+            - listitem [ref=e154]:
+              - link "Sass on GitHub" [ref=e155] [cursor=pointer]:
+                - /url: https://github.com/sass
+            - listitem [ref=e156]:
+              - link "Website Source Code" [ref=e157] [cursor=pointer]:
+                - /url: https://github.com/sass/sass-site
+            - listitem [ref=e158]:
+              - link "Style Guide" [ref=e159] [cursor=pointer]:
+                - /url: /styleguide
+            - listitem [ref=e160]:
+              - link "Community Guidelines" [ref=e161] [cursor=pointer]:
+                - /url: /community-guidelines
+      - generic [ref=e162]:
+        - link "@sass@front-end.social" [ref=e163] [cursor=pointer]:
+          - /url: https://front-end.social/@sass
+        - link [ref=e167] [cursor=pointer]:
+          - /url: https://www.netlify.com
+          - img "Deploys by Netlify" [ref=e168]

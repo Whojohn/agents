@@ -1,0 +1,30 @@
+{
+ "slug": "p-claude-ai",
+ "url": "https://claude.ai/",
+ "measure_url": "",
+ "started": "2026-12-10T08:28:06.109Z",
+ "runs": {
+  "run1": {
+   "status": "blocked",
+   "http": 403,
+   "blocked": true,
+   "reasons": [
+    "http 403",
+    "block text: just a moment"
+   ],
+   "title": "Just a moment...",
+   "textLen": 257,
+   "log": [
+    "goto 403 185ms",
+    "load: networkidle TIMEOUT after 30000ms",
+    "load: quiet TIMEOUT 1000ms (inflight 2)"
+   ]
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "result": "skipped: http 403; block text: just a moment"
+}

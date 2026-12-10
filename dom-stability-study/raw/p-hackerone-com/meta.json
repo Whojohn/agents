@@ -1,0 +1,65 @@
+{
+ "slug": "p-hackerone-com",
+ "url": "https://hackerone.com/",
+ "measure_url": "",
+ "started": "2026-12-10T08:08:40.000Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://www.hackerone.com/",
+   "log": [
+    "goto 200 1063ms",
+    "load: networkidle 1646ms",
+    "load: quiet 0ms"
+   ],
+   "n": 2419,
+   "roots": 12,
+   "inter": 214,
+   "ms": 967
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://www.hackerone.com/",
+   "log": [
+    "goto 200 888ms",
+    "load: networkidle 1976ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 2202ms",
+    "run3-forward: quiet TIMEOUT 15000ms (inflight 2)",
+    "run3-back: networkidle 1352ms",
+    "run3-back: quiet TIMEOUT 15000ms (inflight 2)"
+   ],
+   "n": 2419,
+   "roots": 12,
+   "inter": 214,
+   "ms": 1173
+  },
+  "run3": {
+   "status": "captured",
+   "spa": false,
+   "choice": {
+    "kind": "a",
+    "href": "https://www.hackerone.com/report/hacker-powered-security",
+    "text": "Read the HackerOne Security Research Report"
+   },
+   "backMethod": "click-nav-link",
+   "endUrl": "https://www.hackerone.com/",
+   "startUrl": "https://www.hackerone.com/",
+   "cap": {
+    "n": 2419,
+    "roots": 12,
+    "inter": 214,
+    "ms": 791
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:09:33.956Z",
+ "result": "ok"
+}

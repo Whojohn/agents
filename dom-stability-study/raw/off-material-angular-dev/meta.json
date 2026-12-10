@@ -1,0 +1,65 @@
+{
+ "slug": "off-material-angular-dev",
+ "url": "https://material.angular.dev/",
+ "measure_url": "",
+ "started": "2026-12-10T08:02:58.216Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://material.angular.dev/",
+   "log": [
+    "goto 200 476ms",
+    "load: networkidle 1328ms",
+    "load: quiet 0ms"
+   ],
+   "n": 262,
+   "roots": 4,
+   "inter": 42,
+   "ms": 194
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://material.angular.dev/",
+   "log": [
+    "goto 200 268ms",
+    "load: networkidle 1131ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 0ms",
+    "run3-forward: quiet 1281ms",
+    "run3-back: networkidle 0ms",
+    "run3-back: quiet 0ms"
+   ],
+   "n": 262,
+   "roots": 4,
+   "inter": 42,
+   "ms": 169
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://material.angular.dev/components",
+    "text": "Components"
+   },
+   "backMethod": "back-error: page.click: Timeout 10000ms exceeded.",
+   "endUrl": "https://material.angular.dev/",
+   "startUrl": "https://material.angular.dev/",
+   "cap": {
+    "n": 263,
+    "roots": 4,
+    "inter": 42,
+    "ms": 121
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:03:24.390Z",
+ "result": "ok"
+}

@@ -1,0 +1,65 @@
+{
+ "slug": "p-xquik-com",
+ "url": "https://xquik.com",
+ "measure_url": "",
+ "started": "2026-12-10T08:07:44.709Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://xquik.com/en",
+   "log": [
+    "goto 200 1143ms",
+    "load: networkidle 2576ms",
+    "load: quiet 0ms"
+   ],
+   "n": 2128,
+   "roots": 4,
+   "inter": 280,
+   "ms": 677
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://xquik.com/en",
+   "log": [
+    "goto 200 339ms",
+    "load: networkidle 1796ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 0ms",
+    "run3-forward: quiet 0ms",
+    "run3-back: networkidle 915ms",
+    "run3-back: quiet 0ms"
+   ],
+   "n": 2128,
+   "roots": 4,
+   "inter": 280,
+   "ms": 740
+  },
+  "run3": {
+   "status": "captured",
+   "spa": false,
+   "choice": {
+    "kind": "a",
+    "href": "https://xquik.com/en#pricing",
+    "text": "Pricing"
+   },
+   "backMethod": "click-nav-link",
+   "endUrl": "https://xquik.com/en",
+   "startUrl": "https://xquik.com/en",
+   "cap": {
+    "n": 2128,
+    "roots": 4,
+    "inter": 280,
+    "ms": 663
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:08:05.140Z",
+ "result": "ok"
+}

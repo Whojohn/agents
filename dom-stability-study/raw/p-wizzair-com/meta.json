@@ -1,0 +1,29 @@
+{
+ "slug": "p-wizzair-com",
+ "url": "https://wizzair.com/",
+ "measure_url": "",
+ "started": "2026-12-10T08:28:12.075Z",
+ "runs": {
+  "run1": {
+   "status": "blocked",
+   "http": 405,
+   "blocked": true,
+   "reasons": [
+    "http 405"
+   ],
+   "title": "Let's confirm you are human",
+   "textLen": 340,
+   "log": [
+    "goto 405 622ms",
+    "load: networkidle 1128ms",
+    "load: quiet 0ms"
+   ]
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "result": "skipped: http 405"
+}

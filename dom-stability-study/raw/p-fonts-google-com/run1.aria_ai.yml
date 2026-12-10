@@ -1,0 +1,449 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - link "Skip to content" [ref=e3] [cursor=pointer]:
+      - /url: "#main-content"
+    - generic [ref=e4]:
+      - navigation "Nav bar" [ref=e5]:
+        - link "Fonts" [ref=e6] [cursor=pointer]:
+          - /url: /
+          - img [aria-hidden] [ref=e9]: font_download
+        - link "Noto" [ref=e11] [cursor=pointer]:
+          - /url: /noto
+          - img [aria-hidden] [ref=e14]: language
+        - link "Icons" [ref=e16] [cursor=pointer]:
+          - /url: /icons
+          - img [aria-hidden] [ref=e19]: interests
+        - link "Knowledge" [ref=e21] [cursor=pointer]:
+          - /url: /knowledge
+          - img [aria-hidden] [ref=e24]: school
+        - link "FAQ" [ref=e26] [cursor=pointer]:
+          - /url: /faq
+          - img [aria-hidden] [ref=e29]: help
+        - button "Switch to dark theme" [ref=e33] [cursor=pointer]:
+          - img [aria-hidden] [ref=e35]: dark_mode
+      - generic [ref=e38]:
+        - dialog "Left drawer" [ref=e40]:
+          - generic [ref=e43]:
+            - generic [ref=e44]:
+              - button "Reset all filters" [disabled]:
+                - generic:
+                  - generic:
+                    - generic [aria-hidden]:
+                      - img [aria-hidden]: refresh
+                    - generic: Reset all
+              - button "Close filters drawer" [ref=e45] [cursor=pointer]:
+                - img [aria-hidden] [ref=e47]: close
+            - heading "Preview" [level=2] [ref=e51]
+            - textbox "Preview text" [ref=e57]:
+              - /placeholder: Type something
+            - generic [ref=e59]:
+              - combobox "Select a font size" [ref=e66] [cursor=pointer]:
+                - generic [ref=e67]: 40px
+              - generic [ref=e75] [cursor=pointer]:
+                - slider "font size slider" [ref=e76]: "40"
+                - generic: "40"
+            - separator [ref=e77]
+            - heading "Filter" [level=2] [ref=e79]
+            - generic [ref=e81]:
+              - button [expanded] [ref=e82] [cursor=pointer]:
+                - generic [ref=e84]:
+                  - img [aria-hidden] [ref=e86]: language
+                  - text: Language
+              - region "Language" [ref=e91]:
+                - generic [ref=e93]:
+                  - generic [ref=e97]:
+                    - generic [ref=e98]:
+                      - generic [ref=e99]: Writing system
+                      - combobox "Writing system" [ref=e101]
+                    - img [aria-hidden] [ref=e104]: arrow_drop_down
+                  - generic [ref=e108]:
+                    - generic [ref=e109]:
+                      - generic [ref=e110]: Language
+                      - combobox "Language" [ref=e112]
+                    - img [aria-hidden] [ref=e115]: arrow_drop_down
+            - generic [ref=e116]:
+              - generic [ref=e119]:
+                - button [expanded] [ref=e120] [cursor=pointer]:
+                  - generic [ref=e122]:
+                    - img [aria-hidden] [ref=e124]: sentiment_satisfied
+                    - text: Feeling
+                - region "Feeling" [ref=e129]:
+                  - listbox "Filter fonts by Feeling" [ref=e131]:
+                    - option "Business" [ref=e132] [cursor=pointer]
+                    - option "Fancy" [ref=e136] [cursor=pointer]
+                    - option "Calm" [ref=e140] [cursor=pointer]
+                    - option "Playful" [ref=e144] [cursor=pointer]
+                    - option "Cute" [ref=e148] [cursor=pointer]
+                    - option "Artistic" [ref=e152] [cursor=pointer]
+                    - option "Vintage" [ref=e156] [cursor=pointer]
+                    - option "Loud" [ref=e160] [cursor=pointer]
+                    - option "Sophisticated" [ref=e164] [cursor=pointer]
+                    - option "Futuristic" [ref=e168] [cursor=pointer]
+                    - option "Active" [ref=e172] [cursor=pointer]
+                    - option "Stiff" [ref=e176] [cursor=pointer]
+                    - option "Innovative" [ref=e180] [cursor=pointer]
+                    - option "Happy" [ref=e184] [cursor=pointer]
+                    - option "Childlike" [ref=e188] [cursor=pointer]
+                    - option "Rugged" [ref=e192] [cursor=pointer]
+                    - option "Awkward" [ref=e196] [cursor=pointer]
+                    - option "Excited" [ref=e200] [cursor=pointer]
+              - generic [ref=e206]:
+                - button [expanded] [ref=e207] [cursor=pointer]:
+                  - generic [ref=e209]:
+                    - img [aria-hidden] [ref=e211]: apparel
+                    - text: Appearance
+                - region "Appearance" [ref=e216]:
+                  - listbox "Filter fonts by Appearance" [ref=e218]:
+                    - option "Holidays" [ref=e219] [cursor=pointer]
+                    - option "Techno" [ref=e223] [cursor=pointer]
+                    - option "Monospaced" [ref=e227] [cursor=pointer]
+                    - option "Blobby" [ref=e231] [cursor=pointer]
+                    - option "Marker" [ref=e235] [cursor=pointer]
+                    - option "Art Deco" [ref=e239] [cursor=pointer]
+                    - option "Art Nouveau" [ref=e243] [cursor=pointer]
+                    - option "Distressed" [ref=e247] [cursor=pointer]
+                    - option "Stencil" [ref=e251] [cursor=pointer]
+                    - option "Wood type" [ref=e255] [cursor=pointer]
+                    - option "Medieval" [ref=e259] [cursor=pointer]
+                    - option "Blackletter" [ref=e263] [cursor=pointer]
+                    - option "Pixel" [ref=e267] [cursor=pointer]
+                    - option "Not text" [ref=e271] [cursor=pointer]
+                    - option "Tuscan" [ref=e275] [cursor=pointer]
+                    - option "Wacky" [ref=e279] [cursor=pointer]
+                    - option "Shaded" [ref=e283] [cursor=pointer]
+                    - option "Inline" [ref=e287] [cursor=pointer]
+              - generic [ref=e293]:
+                - button [expanded] [ref=e294] [cursor=pointer]:
+                  - generic [ref=e296]:
+                    - img [aria-hidden] [ref=e298]: script
+                    - text: Calligraphy
+                - region "Calligraphy" [ref=e303]:
+                  - listbox "Filter fonts by Calligraphy" [ref=e305]:
+                    - option "All" [ref=e306] [cursor=pointer]
+                    - option "Handwritten" [ref=e310] [cursor=pointer]
+                    - option "Formal" [ref=e314] [cursor=pointer]
+                    - option "Informal" [ref=e318] [cursor=pointer]
+                    - option "Upright" [ref=e322] [cursor=pointer]
+              - generic [ref=e328]:
+                - button [expanded] [ref=e329] [cursor=pointer]:
+                  - generic [ref=e331]:
+                    - img [aria-hidden] [ref=e333]: serif
+                    - text: Serif
+                - region "Serif" [ref=e338]:
+                  - listbox "Filter fonts by Serif" [ref=e340]:
+                    - option "All" [ref=e341] [cursor=pointer]
+                    - option "Transitional" [ref=e345] [cursor=pointer]
+                    - option "Slab" [ref=e349] [cursor=pointer]
+                    - option "Old Style" [ref=e353] [cursor=pointer]
+                    - option "Modern" [ref=e357] [cursor=pointer]
+                    - option "Humanist" [ref=e361] [cursor=pointer]
+                    - option "Scotch" [ref=e365] [cursor=pointer]
+                    - option "Fatface" [ref=e369] [cursor=pointer]
+                    - option "Didone" [ref=e373] [cursor=pointer]
+              - generic [ref=e379]:
+                - button [expanded] [ref=e380] [cursor=pointer]:
+                  - generic [ref=e382]:
+                    - img [aria-hidden] [ref=e384]: font_download
+                    - text: Sans Serif
+                - region "Sans Serif" [ref=e389]:
+                  - listbox "Filter fonts by Sans Serif" [ref=e391]:
+                    - option "All" [ref=e392] [cursor=pointer]
+                    - option "Humanist" [ref=e396] [cursor=pointer]
+                    - option "Geometric" [ref=e400] [cursor=pointer]
+                    - option "Neo Grotesque" [ref=e404] [cursor=pointer]
+                    - option "Rounded" [ref=e408] [cursor=pointer]
+                    - option "Superellipse" [ref=e412] [cursor=pointer]
+                    - option "Grotesque" [ref=e416] [cursor=pointer]
+                    - option "Glyphic" [ref=e420] [cursor=pointer]
+              - generic [ref=e426]:
+                - button [expanded] [ref=e427] [cursor=pointer]:
+                  - generic [ref=e429]:
+                    - img [aria-hidden] [ref=e431]: custom_typography
+                    - text: Technology
+                - region "Technology" [ref=e436]:
+                  - listbox "Filter fonts by Technology" [ref=e438]:
+                    - option [ref=e439] [cursor=pointer]:
+                      - generic "Variable" [ref=e441]
+                    - option [ref=e445] [cursor=pointer]:
+                      - generic "Color" [ref=e447]
+                    - option "None" [ref=e455] [cursor=pointer]
+              - generic [ref=e461]:
+                - button [expanded] [ref=e462] [cursor=pointer]:
+                  - generic [ref=e464]:
+                    - img [aria-hidden] [ref=e466]: interests
+                    - text: Seasonal
+                - region "Seasonal" [ref=e471]:
+                  - listbox "Filter fonts by Seasonal" [ref=e473]:
+                    - option "Lunar New Year" [ref=e474] [cursor=pointer]
+                    - option "Valentine's" [ref=e478] [cursor=pointer]
+                    - option "Holi" [ref=e482] [cursor=pointer]
+                    - option "Halloween" [ref=e486] [cursor=pointer]
+                    - option "Diwali" [ref=e490] [cursor=pointer]
+                    - option "Christmas" [ref=e494] [cursor=pointer]
+                    - option "Hanukkah" [ref=e498] [cursor=pointer]
+                    - option "Kwanzaa" [ref=e502] [cursor=pointer]
+            - generic [ref=e507]:
+              - button [expanded] [ref=e508] [cursor=pointer]:
+                - generic [ref=e510]:
+                  - img [aria-hidden] [ref=e512]: linear_scale
+                  - text: Properties
+              - region "Properties" [ref=e517]:
+                - generic [ref=e519]:
+                  - generic [ref=e520]: Number of styles
+                  - generic [ref=e521] [cursor=pointer]:
+                    - slider "Number of styles" [ref=e522]: "1"
+                    - generic: "1"
+        - generic [ref=e524]:
+          - banner [ref=e527]:
+            - generic [ref=e528]:
+              - link "Google Fonts" [ref=e530] [cursor=pointer]:
+                - /url: https://fonts.google.com/
+              - generic [ref=e542]:
+                - generic [ref=e544]:
+                  - generic [ref=e548]:
+                    - img [aria-hidden] [ref=e551]: search
+                    - combobox "Search fonts" [ref=e553]
+                  - separator [ref=e554]
+                  - generic [ref=e560] [cursor=pointer]:
+                    - generic [ref=e561]: Sort by
+                    - combobox "Select a sort order" [ref=e562]:
+                      - generic [ref=e563]: Trending
+                - generic [ref=e571]:
+                  - button "View selected families" [ref=e573] [cursor=pointer]:
+                    - img [aria-hidden] [ref=e575]: shopping_bag
+                  - generic:
+                    - dialog "View selected families.":
+                      - generic [ref=e578]: View selected families. Dismiss
+            - generic [ref=e580]:
+              - button "Close Filters panel" [expanded] [ref=e581]:
+                - generic [ref=e582]:
+                  - img [aria-hidden] [ref=e584]: close
+                  - text: Filters
+              - radiogroup [ref=e589]:
+                - radio "Row layout" [checked] [ref=e590] [cursor=pointer]:
+                  - generic [ref=e591]:
+                    - img [aria-hidden] [ref=e593]: view_list
+                    - text: Row
+                - radio "Grid layout" [ref=e594] [cursor=pointer]:
+                  - generic [ref=e595]:
+                    - img [aria-hidden] [ref=e597]: view_module
+                    - text: Grid
+                - radio "Sample layout" [ref=e598] [cursor=pointer]:
+                  - generic [ref=e599]:
+                    - img [aria-hidden] [ref=e601]: image
+                    - text: Sample
+          - generic [ref=e602]:
+            - main [ref=e603]:
+              - generic [ref=e606]:
+                - generic [ref=e609]:
+                  - generic [ref=e610]:
+                    - link "Readability How type influences readability" [ref=e612] [cursor=pointer]:
+                      - /url: https://fonts.google.com/knowledge/readability_and_accessibility/how_type_influences_readability
+                      - generic [ref=e613]:
+                        - generic [ref=e614]:
+                          - generic [ref=e615]: Readability
+                          - generic [ref=e616]: How type influences readability
+                        - img [aria-hidden] [ref=e623]: accessibility_new
+                    - link "Material design guidelines Styling text" [ref=e625] [cursor=pointer]:
+                      - /url: https://m3.material.io/styles/typography/applying-type
+                      - generic [ref=e626]:
+                        - generic [ref=e627]:
+                          - generic [ref=e628]: Material design guidelines
+                          - generic [ref=e629]: Styling text
+                        - img [aria-hidden] [ref=e636]: material_design
+                    - link "Optimize font loading Achieve faster page load times" [ref=e638] [cursor=pointer]:
+                      - /url: https://fonts.google.com/knowledge/using_type/using_web_fonts#optimizing-font-loading
+                      - generic [ref=e639]:
+                        - generic [ref=e640]:
+                          - generic [ref=e641]: Optimize font loading
+                          - generic [ref=e642]: Achieve faster page load times
+                        - img [aria-hidden] [ref=e649]: arrow_outward
+                    - link "Google Fonts API Get started with web fonts" [ref=e651] [cursor=pointer]:
+                      - /url: https://developers.google.com/fonts/docs/getting_started
+                      - generic [ref=e652]:
+                        - generic [ref=e653]:
+                          - generic [ref=e654]: Google Fonts API
+                          - generic [ref=e655]: Get started with web fonts
+                        - img [aria-hidden] [ref=e662]: code
+                    - link "Self-hosting web fonts Get the most out of self-hosting" [ref=e664] [cursor=pointer]:
+                      - /url: https://fonts.google.com/knowledge/using_type/self_hosting_web_fonts
+                      - generic [ref=e665]:
+                        - generic [ref=e666]:
+                          - generic [ref=e667]: Self-hosting web fonts
+                          - generic [ref=e668]: Get the most out of self-hosting
+                        - img [aria-hidden] [ref=e675]: arrow_outward
+                    - link "Internationalization Consider your language needs" [ref=e677] [cursor=pointer]:
+                      - /url: https://fonts.google.com/knowledge/choosing_type/choosing_reliable_typefaces
+                      - generic [ref=e678]:
+                        - generic [ref=e679]:
+                          - generic [ref=e680]: Internationalization
+                          - generic [ref=e681]: Consider your language needs
+                        - img [aria-hidden] [ref=e688]: language
+                  - button [aria-hidden] [ref=e689] [cursor=pointer]:
+                    - img [aria-hidden] [ref=e692]: arrow_forward_ios
+                - generic [ref=e695]:
+                  - heading "Find the fonts for your project" [level=1] [ref=e696]
+                  - region [ref=e697]:
+                    - generic [ref=e699]:
+                      - paragraph [ref=e700]: 1,961 of 1,961 families
+                      - button "About these results" [ref=e704]:
+                        - generic [ref=e706]:
+                          - text: About these results
+                          - img [aria-hidden] [ref=e708]: info
+                    - generic "List of font families" [ref=e712]:
+                      - generic [ref=e713]:
+                        - generic [ref=e714]:
+                          - link "Roboto. Variable (3 axes). Christian Robertson, ParaType, Font Bureau" [ref=e715] [cursor=pointer]:
+                            - /url: https://fonts.google.com/specimen/Roboto
+                            - generic [ref=e716]: Roboto
+                          - generic [aria-hidden] [ref=e717]: Variable (3 axes)
+                          - generic [aria-hidden] [ref=e718]: "| Christian Robertson, ParaType, Font Bureau"
+                        - generic [ref=e719]: Everyone has the right to freedom of thought, conscience and religion; this right includes freedom to change his religion or belief, and freedom, either alone or in community with others and in public or private, to manifest his religion or belief in teaching, practice, worship and observance. Everyone has the right to freedom of opinion and expression; this right includes freedom to hold opinions without interference and to seek, receive and impart information and ideas through any media and regardless of frontiers. Everyone has the right to rest and leisure, including reasonable limitation of working hours and periodic holidays with pay.
+                      - generic [ref=e721]:
+                        - generic [ref=e722]:
+                          - link "Hibur Mono. 1 style. TypeHabesha, Behailu Berento" [ref=e723] [cursor=pointer]:
+                            - /url: https://fonts.google.com/specimen/Hibur+Mono
+                            - generic [ref=e724]: Hibur Mono
+                          - generic [aria-hidden] [ref=e725]: 1 style
+                          - generic [aria-hidden] [ref=e726]: "| TypeHabesha, Behailu Berento"
+                        - generic [ref=e727]: እያንዳንዱ፡ሰው፡በዚህ፡ውሳን፡ውስጥ፡የተዘረዘሩት፡መብቶችና፡ነጻነቶች፡በሙሉ፡በተግባር፡እንዲውሉ፡ለሚደረግባቸው፡የኀብረሰብና፡የኢንተርናሽናል፡ሥርዓት፡የመጠቀም፡መብት፡አለው። በዚህ፡ውሳኔ፡ከላይ፡የተዘረዘረው፡ሁሉ፡በዚሁ፡ውስጥ፡የተጠቀሱትን፡ማናቸውም፡መብቶች፡ወይም፡ነጻነቶች፡ለማበላሸት፡በታሰበ፡ማንኛውም፡ዓይነት፡ተግባር፡ለማዋል፡ወይም፡ድርጊትን፡ለመፈጸም፡ለማንኛውም፡መንግሥት፡ወይም፡ድርጅት፡ወይም፡ሰው፡የተባሉ፡አይተረጎሙም። የሰው፡ልጅ፡ሁሉ፡ሲወለድ፡ነጻና፡በክብርና፡በመብትም፡እኩልነት፡ያለው፡ነው።፡የተፈጥሮ፡ማስተዋልና፡ሕሊና፡ስላለው፡አንዱ፡ሌላውን፡በወንድማማችነት፡መንፈስ፡መመልከት፡ይገባዋል። እያንዳንዱ፡ሰው፡የዘር፡የቀለም፡የጾታ፡የቋንቋ፡የሃይማኖት፡የፖለቲካ፡ወይም፡የሌላ፡ዓይነት፡አስተሳሰብ፡የብሔራዊ፡ወይም፡የኀብረተሰብ፡ታሪክ፡የሀብት፡የትውልድ፡ወይም፡የሌላ፡ደረጃ፡ልዩነት፡ሳይኖሩ፡በዚሁ፡ውሳኔ፡የተዘረዘሩት፡መብቶችንና፡ነጻነቶች፡ሁሉ፡እንዲከበሩለት፡ይገባል። ከዚህም፡በተቀረ፡አንድ፡ሰው፡ከሚኖርበት፡አገር፡ወይም፡ግዛት፡የፖለቲካ፡የአገዛዝ፡ወይም፡የኢንተርናሽናል፡አቋም፡የተነሳ፡አገሩ፡ነጻም፡ሆነ፡በሞግዚትነት፡አስተዳደር፡ወይም፡እራሱን፡ችሎ፡የማይተዳደር፡አገር፡ተወላጅ፡ቢሆንም፡በማንኛውም፡ዓይነት፡ገደብ፡ያለው፡አገዛዝ፡ሥር፡ቢሆንም፡ልዩነት፡አይፈጸምበትም።
+                      - generic [ref=e729]:
+                        - generic [ref=e730]:
+                          - link "Bitcount Grid Double. Variable (5 axes). Petr van Blokland" [ref=e731] [cursor=pointer]:
+                            - /url: https://fonts.google.com/specimen/Bitcount+Grid+Double
+                            - generic [ref=e732]: Bitcount Grid Double
+                          - generic [aria-hidden] [ref=e733]: Variable (5 axes)
+                          - generic [aria-hidden] [ref=e734]: "| Petr van Blokland"
+                        - generic [ref=e735]: Everyone has the right to freedom of thought, conscience and religion; this right includes freedom to change his religion or belief, and freedom, either alone or in community with others and in public or private, to manifest his religion or belief in teaching, practice, worship and observance. Everyone has the right to freedom of opinion and expression; this right includes freedom to hold opinions without interference and to seek, receive and impart information and ideas through any media and regardless of frontiers. Everyone has the right to rest and leisure, including reasonable limitation of working hours and periodic holidays with pay.
+                      - generic [ref=e737]:
+                        - generic [ref=e738]:
+                          - link "Open Sans. Variable (3 axes). Steve Matteson" [ref=e739] [cursor=pointer]:
+                            - /url: https://fonts.google.com/specimen/Open+Sans
+                            - generic [ref=e740]: Open Sans
+                          - generic [aria-hidden] [ref=e741]: Variable (3 axes)
+                          - generic [aria-hidden] [ref=e742]: "| Steve Matteson"
+                        - generic [ref=e743]: Everyone has the right to freedom of thought, conscience and religion; this right includes freedom to change his religion or belief, and freedom, either alone or in community with others and in public or private, to manifest his religion or belief in teaching, practice, worship and observance. Everyone has the right to freedom of opinion and expression; this right includes freedom to hold opinions without interference and to seek, receive and impart information and ideas through any media and regardless of frontiers. Everyone has the right to rest and leisure, including reasonable limitation of working hours and periodic holidays with pay.
+                      - generic [ref=e745]:
+                        - generic [ref=e746]:
+                          - link "Timmana. 1 style. Appaji Ambarisha Darbha" [ref=e747] [cursor=pointer]:
+                            - /url: https://fonts.google.com/specimen/Timmana
+                            - generic [ref=e748]: Timmana
+                          - generic [aria-hidden] [ref=e749]: 1 style
+                          - generic [aria-hidden] [ref=e750]: "| Appaji Ambarisha Darbha"
+                        - generic [ref=e751]: ప్రతి వ్యక్తికిని అభిప్రాయస్వాతంత్ర్యమునకును, భావ ప్రకటన స్వాతంత్ర్యమునకును, హక్కు గలదు. పరుల జోక్యము లేక, స్వాభిప్రాయమును గలిగియుండుటకు స్వాతంత్ర్యమును, రాజ్యసీమానిరపేక్షముగా, నెట్టి మధ్యస్థ మార్గముననైన సమాచార, సంసూచనలను అన్వేషించుటకు, పొందుటకు, ఉపపాదించుటకు, స్వాతంత్ర్యమును ఈ హక్కులో నిమిదియున్నవి. సంఘమునందలి సభ్యుడుగా, ప్రతి వ్యక్తికిని సామాజిక రక్షకు హక్కు గలదు. రాష్ట్రీయ ప్రయత్న, అంతర్ రాష్ట్రీయ సహకారముల ద్వారా, ప్రతి రాజ్యముయొక్కయు వ్యవస్థాపనా సాధన సామగ్రి ననుసరించి, తన ప్రతిపత్తికిని తన వ్యక్తిత్వముయొక్క స్వేచ్ఛాభివృద్ధికిని అత్యావశ్యకములయిన, ఆర్థిక , సాంఘిక, సాంస్కృతిక స్వత్వముల సంపాదనకు అతనికి అధికారము గలదు. పని కాలము యొక్క యుక్తపరిమితత్వమునకును, వేతన సహితములగు నియతకాలికములయిన సెలవు దినములకును, విశ్రాంతి విరామములకును, ప్రతి వ్యక్తికిని హక్కు గలదు. ఈ ప్రకటన యందు పొందుపరుపబడియున్న స్వత్వ స్వాతంత్ర్యములు సంపూర్ణముగా సిద్ధింపగల ఒక సాంఘిక అంతర్ రాష్ట్రీయవ్యవస్థకు, ప్రతి వ్యక్తికి నధికారము గలదు.
+                      - generic [ref=e753]:
+                        - generic [ref=e754]:
+                          - link "Google Sans. Variable (4 axes). Google" [ref=e755] [cursor=pointer]:
+                            - /url: https://fonts.google.com/specimen/Google+Sans
+                            - generic [ref=e756]: Google Sans
+                          - generic [aria-hidden] [ref=e757]: Variable (4 axes)
+                          - generic [aria-hidden] [ref=e758]: "| Google"
+                        - generic [ref=e759]: Everyone has the right to freedom of thought, conscience and religion; this right includes freedom to change his religion or belief, and freedom, either alone or in community with others and in public or private, to manifest his religion or belief in teaching, practice, worship and observance. Everyone has the right to freedom of opinion and expression; this right includes freedom to hold opinions without interference and to seek, receive and impart information and ideas through any media and regardless of frontiers. Everyone has the right to rest and leisure, including reasonable limitation of working hours and periodic holidays with pay.
+                      - generic [ref=e761]:
+                        - generic [ref=e762]:
+                          - link "Noto Sans Devanagari. Variable (2 axes). Google" [ref=e763] [cursor=pointer]:
+                            - /url: https://fonts.google.com/specimen/Noto+Sans+Devanagari
+                            - generic [ref=e764]: Noto Sans Devanagari
+                          - generic [aria-hidden] [ref=e765]: Variable (2 axes)
+                          - generic [aria-hidden] [ref=e766]: "| Google"
+                        - generic [ref=e767]: प्रत्येक व्यक्ति को विचार और उसकी अभिव्यक्ति की स्वतन्त्रता का अधिकार है । इसके अन्तर्गत बिना हस्तक्षेप के कोई राय रखना और किसी भी माध्यम के ज़रिए से तथा सीमाओं की परवाह न कर के किसी की मूचना और धारणा का अन्वेषण, प्रहण तथा प्रदान सम्मिलित है । समाज के एक सदस्य के रूप में प्रत्येक व्यक्ति को सामाजिक सुरक्षा का अधिकार है और प्रत्येक व्यक्ति को अपने व्यक्तित्व के उस स्वतन्त्र विकास तथा गोरव के लिए—जो राष्ट्रीय प्रयत्न या अन्तर्राष्ट्रीय सहयोग तथा प्रत्येक राज्य के संगठन एवं साधनों के अनुकूल हो—अनिकार्यतः आवश्यक आर्थिक, सामाजिक, और सांस्कृतिक अधिकारों की प्राप्ति का हक़ है । प्रत्येक व्यक्ति को विश्राम और अवकाश का अधिकार है । इसके अन्तर्गत काम के घंटों की उचित हदबन्दी और समयसमय पर मज़दूरी सहित छुट्टियां सम्मिलित है । प्रत्येक व्यक्ति को ऐसी सामाजिक और अन्तर्राष्ट्रीय व्यवस्था की प्राप्ति का अधिकार है जिसमें इस घोषणा में उल्लिखित अधिकारों और स्वतन्त्रताओं को पूर्णतः प्राप्त किया जा सके ।
+                      - generic [ref=e769]:
+                        - generic [ref=e770]:
+                          - link "Inter. Variable (3 axes). Rasmus Andersson" [ref=e771] [cursor=pointer]:
+                            - /url: https://fonts.google.com/specimen/Inter
+                            - generic [ref=e772]: Inter
+                          - generic [aria-hidden] [ref=e773]: Variable (3 axes)
+                          - generic [aria-hidden] [ref=e774]: "| Rasmus Andersson"
+                        - generic [ref=e775]: Everyone has the right to freedom of thought, conscience and religion; this right includes freedom to change his religion or belief, and freedom, either alone or in community with others and in public or private, to manifest his religion or belief in teaching, practice, worship and observance. Everyone has the right to freedom of opinion and expression; this right includes freedom to hold opinions without interference and to seek, receive and impart information and ideas through any media and regardless of frontiers. Everyone has the right to rest and leisure, including reasonable limitation of working hours and periodic holidays with pay.
+                      - generic [ref=e777]:
+                        - generic [ref=e778]:
+                          - link "Montserrat. Variable (2 axes). Julieta Ulanovsky, Sol Matas, Juan Pablo del Peral, Jacques Le Bailly" [ref=e779] [cursor=pointer]:
+                            - /url: https://fonts.google.com/specimen/Montserrat
+                            - generic [ref=e780]: Montserrat
+                          - generic [aria-hidden] [ref=e781]: Variable (2 axes)
+                          - generic [aria-hidden] [ref=e782]: "| Julieta Ulanovsky, Sol Matas, Juan Pablo del Peral, Jacques Le Bailly"
+                        - generic [ref=e783]: Everyone has the right to freedom of thought, conscience and religion; this right includes freedom to change his religion or belief, and freedom, either alone or in community with others and in public or private, to manifest his religion or belief in teaching, practice, worship and observance. Everyone has the right to freedom of opinion and expression; this right includes freedom to hold opinions without interference and to seek, receive and impart information and ideas through any media and regardless of frontiers. Everyone has the right to rest and leisure, including reasonable limitation of working hours and periodic holidays with pay.
+                      - generic [ref=e785]:
+                        - generic [ref=e786]:
+                          - link "Noto Sans Coptic. 1 style. Google" [ref=e787] [cursor=pointer]:
+                            - /url: https://fonts.google.com/specimen/Noto+Sans+Coptic
+                            - generic [ref=e788]: Noto Sans Coptic
+                          - generic [aria-hidden] [ref=e789]: 1 style
+                          - generic [aria-hidden] [ref=e790]: "| Google"
+                        - generic [ref=e791]: ⲥⲟⲩⲙⲟⲥⲉ ⲣⲱⲙⲉ ⲛⲓⲙ ⲉⲩϣⲏϣ ⲉ ⲛⲉⲩⲉⲣⲏⲩ ϩⲛ ⲟⲩⲇⲓⲕⲁⲓⲟⲥⲩⲛⲏ. ⲟⲩⲛ ϭⲟⲙ ⲙⲙⲟⲩ ⲉⲧⲣⲉⲩⲙⲉⲉⲩⲉ ⲁⲩⲱ ϣϣⲉ ⲉⲧⲣⲉⲩⲣⲙⲛⲧⲙⲁⲓⲥⲟⲛ. ⲥⲟⲩⲙⲟⲥⲉ ⲣⲱⲙⲉ ⲛⲓⲙ ⲉⲩϣⲏϣ ⲉ ⲛⲉⲩⲉⲣⲏⲩ ϩⲛ ⲟⲩⲇⲓⲕⲁⲓⲟⲥⲩⲛⲏ. ⲟⲩⲛ ϭⲟⲙ ⲙⲙⲟⲩ ⲉⲧⲣⲉⲩⲙⲉⲉⲩⲉ ⲁⲩⲱ ϣϣⲉ ⲉⲧⲣⲉⲩⲣⲙⲛⲧⲙⲁⲓⲥⲟⲛ. ⲥⲟⲩⲙⲟⲥⲉ ⲣⲱⲙⲉ ⲛⲓⲙ ⲉⲩϣⲏϣ ⲉ ⲛⲉⲩⲉⲣⲏⲩ ϩⲛ ⲟⲩⲇⲓⲕⲁⲓⲟⲥⲩⲛⲏ. ⲟⲩⲛ ϭⲟⲙ ⲙⲙⲟⲩ ⲉⲧⲣⲉⲩⲙⲉⲉⲩⲉ ⲁⲩⲱ ϣϣⲉ ⲉⲧⲣⲉⲩⲣⲙⲛⲧⲙⲁⲓⲥⲟⲛ. ⲥⲟⲩⲙⲟⲥⲉ ⲣⲱⲙⲉ ⲛⲓⲙ ⲉⲩϣⲏϣ ⲉ ⲛⲉⲩⲉⲣⲏⲩ ϩⲛ ⲟⲩⲇⲓⲕⲁⲓⲟⲥⲩⲛⲏ. ⲟⲩⲛ ϭⲟⲙ ⲙⲙⲟⲩ ⲉⲧⲣⲉⲩⲙⲉⲉⲩⲉ ⲁⲩⲱ ϣϣⲉ ⲉⲧⲣⲉⲩⲣⲙⲛⲧⲙⲁⲓⲥⲟⲛ. ⲥⲟⲩⲙⲟⲥⲉ ⲣⲱⲙⲉ ⲛⲓⲙ ⲉⲩϣⲏϣ ⲉ ⲛⲉⲩⲉⲣⲏⲩ ϩⲛ ⲟⲩⲇⲓⲕⲁⲓⲟⲥⲩⲛⲏ. ⲟⲩⲛ ϭⲟⲙ ⲙⲙⲟⲩ ⲉⲧⲣⲉⲩⲙⲉⲉⲩⲉ ⲁⲩⲱ ϣϣⲉ ⲉⲧⲣⲉⲩⲣⲙⲛⲧⲙⲁⲓⲥⲟⲛ. ⲥⲟⲩⲙⲟⲥⲉ ⲣⲱⲙⲉ ⲛⲓⲙ ⲉⲩϣⲏϣ ⲉ ⲛⲉⲩⲉⲣⲏⲩ ϩⲛ ⲟⲩⲇⲓⲕⲁⲓⲟⲥⲩⲛⲏ. ⲟⲩⲛ ϭⲟⲙ ⲙⲙⲟⲩ ⲉⲧⲣⲉⲩⲙⲉⲉⲩⲉ ⲁⲩⲱ ϣϣⲉ ⲉⲧⲣⲉⲩⲣⲙⲛⲧⲙⲁⲓⲥⲟⲛ.
+                      - generic [ref=e793]:
+                        - generic [ref=e794]:
+                          - link "Poppins. 18 styles. Indian Type Foundry, Jonny Pinhorn, Ninad Kale" [ref=e795] [cursor=pointer]:
+                            - /url: https://fonts.google.com/specimen/Poppins
+                            - generic [ref=e796]: Poppins
+                          - generic [aria-hidden] [ref=e797]: 18 styles
+                          - generic [aria-hidden] [ref=e798]: "| Indian Type Foundry, Jonny Pinhorn, Ninad Kale"
+                        - generic [ref=e799]: प्रत्येक व्यक्ति को विचार और उसकी अभिव्यक्ति की स्वतन्त्रता का अधिकार है । इसके अन्तर्गत बिना हस्तक्षेप के कोई राय रखना और किसी भी माध्यम के ज़रिए से तथा सीमाओं की परवाह न कर के किसी की मूचना और धारणा का अन्वेषण, प्रहण तथा प्रदान सम्मिलित है । समाज के एक सदस्य के रूप में प्रत्येक व्यक्ति को सामाजिक सुरक्षा का अधिकार है और प्रत्येक व्यक्ति को अपने व्यक्तित्व के उस स्वतन्त्र विकास तथा गोरव के लिए—जो राष्ट्रीय प्रयत्न या अन्तर्राष्ट्रीय सहयोग तथा प्रत्येक राज्य के संगठन एवं साधनों के अनुकूल हो—अनिकार्यतः आवश्यक आर्थिक, सामाजिक, और सांस्कृतिक अधिकारों की प्राप्ति का हक़ है । प्रत्येक व्यक्ति को विश्राम और अवकाश का अधिकार है । इसके अन्तर्गत काम के घंटों की उचित हदबन्दी और समयसमय पर मज़दूरी सहित छुट्टियां सम्मिलित है । प्रत्येक व्यक्ति को ऐसी सामाजिक और अन्तर्राष्ट्रीय व्यवस्था की प्राप्ति का अधिकार है जिसमें इस घोषणा में उल्लिखित अधिकारों और स्वतन्त्रताओं को पूर्णतः प्राप्त किया जा सके ।
+                      - generic [ref=e801]:
+                        - generic [ref=e802]:
+                          - link "Lato. 10 styles. Łukasz Dziedzic" [ref=e803] [cursor=pointer]:
+                            - /url: https://fonts.google.com/specimen/Lato
+                            - generic [ref=e804]: Lato
+                          - generic [aria-hidden] [ref=e805]: 10 styles
+                          - generic [aria-hidden] [ref=e806]: "| Łukasz Dziedzic"
+                        - generic [ref=e807]: Everyone has the right to freedom of thought, conscience and religion; this right includes freedom to change his religion or belief, and freedom, either alone or in community with others and in public or private, to manifest his religion or belief in teaching, practice, worship and observance. Everyone has the right to freedom of opinion and expression; this right includes freedom to hold opinions without interference and to seek, receive and impart information and ideas through any media and regardless of frontiers. Everyone has the right to rest and leisure, including reasonable limitation of working hours and periodic holidays with pay.
+                      - generic [ref=e809]:
+                        - generic [ref=e810]:
+                          - link "Noto Sans Japanese. Variable (1 axis). Google" [ref=e811] [cursor=pointer]:
+                            - /url: https://fonts.google.com/specimen/Noto+Sans+JP
+                            - generic [ref=e812]: Noto Sans Japanese
+                          - generic [aria-hidden] [ref=e813]: Variable (1 axis)
+                          - generic [aria-hidden] [ref=e814]: "| Google"
+                        - generic [ref=e815]: 人類社会のすべての構成員の固有の尊厳と平等で譲ることのできない権利とを承認することは、世界における自由、正義及び平和の基礎であるので、 人権の無視及び軽侮が、人類の良心を踏みにじった野蛮行為をもたらし、言論及び信仰の自由が受けられ、恐怖及び欠乏のない世界の到来が、一般の人々の最高の願望として宣言されたので、 人間が専制と圧迫とに対する最後の手段として反逆に訴えることがないようにするためには、法の支配によって人権を保護することが肝要であるので、 諸国間の友好関係の発展を促進することが肝要であるので、国際連合の諸国民は、国連憲章において、基本的人権、人間の尊厳及び価値並びに男女の同権についての信念を再確認し、かつ、一層大きな自由のうちで社会的進歩と生活水準の向上とを促進することを決意したので、 加盟国は、国際連合と協力して、人権及び基本的自由の普遍的な尊重及び遵守の促進を達成することを誓約したので、 これらの権利及び自由に対する共通の理解は、この誓約を完全にするためにもっとも重要であるので、 よって、ここに、国連総会は、 社会の各個人及び各機関が、この世界人権宣言を常に念頭に置きながら、加盟国自身の人民の間にも、また、加盟国の管轄下にある地域の人民の間にも、これらの権利と自由との尊重を指導及び教育によって促進すること並びにそれらの普遍的措置によって確保することに努力するように、すべての人民とすべての国とが達成すべき共通の基準として、この人権宣言を公布する。
+            - contentinfo [ref=e818]:
+              - generic [ref=e819]:
+                - generic [ref=e820]:
+                  - generic "Google Fonts" [ref=e821]
+                  - generic [ref=e825]: Google Fonts makes it easy to bring personality and performance to your websites and products. Our robust catalog of open-source fonts and icons makes it easy to integrate expressive type and icons seamlessly — no matter where you are in the world.
+                - generic [ref=e828]:
+                  - list [ref=e829]:
+                    - listitem [ref=e830]:
+                      - link [ref=e832] [cursor=pointer]:
+                        - /url: /about
+                        - generic [ref=e848]:
+                          - paragraph [ref=e849]: About us
+                          - paragraph [ref=e850]: Making the web more beautiful, fast, and open through great typography & icons
+                    - listitem [ref=e851]:
+                      - link [ref=e853] [cursor=pointer]:
+                        - /url: https://github.com/google/fonts
+                        - generic [ref=e861]:
+                          - paragraph [ref=e862]: Fonts GitHub
+                          - paragraph [ref=e863]: This repository contains the binary font files served by Google Fonts
+                    - listitem [ref=e864]:
+                      - link [ref=e866] [cursor=pointer]:
+                        - /url: https://github.com/google/material-design-icons
+                        - generic [ref=e874]:
+                          - paragraph [ref=e875]: Icons GitHub
+                          - paragraph [ref=e876]: This repository contains the binary font files served by Google Icons
+                  - list [ref=e877]:
+                    - listitem [ref=e878]:
+                      - link [ref=e880] [cursor=pointer]:
+                        - /url: https://fonts.googleblog.com/
+                        - generic [ref=e886]:
+                          - paragraph [ref=e887]: Fonts blog
+                          - paragraph [ref=e888]: This blog has stories about how different fonts were designed for various languages and scripts
+                    - listitem [ref=e889]:
+                      - link [ref=e891] [cursor=pointer]:
+                        - /url: https://m3.material.io/styles/typography/overview
+                        - generic [ref=e899]:
+                          - paragraph [ref=e900]: Material Design
+                          - paragraph [ref=e901]: A cross-platform design system for creating high-quality digital experiences
+                    - listitem [ref=e902]:
+                      - link [ref=e904] [cursor=pointer]:
+                        - /url: https://design.google/tags/typography
+                        - generic [ref=e910]:
+                          - paragraph [ref=e911]: Google Design
+                          - paragraph [ref=e912]: Google Design highlights the breadth and craft of design and fonts from speculation, to work-in-progress, to finished product
+              - generic [ref=e925]:
+                - link "Privacy" [ref=e926] [cursor=pointer]:
+                  - /url: https://policies.google.com/privacy?hl=en
+                - link "Terms of service" [ref=e927] [cursor=pointer]:
+                  - /url: https://policies.google.com/terms?hl=en
+            - button "Leave feedback" [ref=e928] [cursor=pointer]:
+              - img [aria-hidden] [ref=e930]: feedback
+  - generic [ref=e933]: Browse Fonts - Google Fonts

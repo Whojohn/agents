@@ -1,0 +1,759 @@
+- generic [ref=e3]:
+  - banner [ref=e4]:
+    - generic [ref=e5]:
+      - heading [level=1] [ref=e7]:
+        - link "logo Ant Design" [ref=e8] [cursor=pointer]:
+          - /url: /
+          - img "logo" [ref=e9]
+          - generic [ref=e10]: Ant Design
+      - generic [ref=e12]:
+        - generic [ref=e13]:
+          - img "Search" [ref=e14]
+          - textbox "Type keywords..." [ref=e16]
+        - menu [ref=e17]:
+          - menuitem [ref=e18] [cursor=pointer]:
+            - link "Design" [ref=e20]:
+              - /url: /docs/spec/introduce
+          - menuitem [ref=e21] [cursor=pointer]:
+            - link "Development" [active] [ref=e23]:
+              - /url: /docs/react/introduce
+          - menuitem [ref=e24] [cursor=pointer]:
+            - link "Components" [ref=e26]:
+              - /url: /components/overview/
+          - menuitem [ref=e27] [cursor=pointer]:
+            - link "Blog" [ref=e29]:
+              - /url: /docs/blog/v5-ood
+          - menuitem [ref=e30] [cursor=pointer]:
+            - link "Resources" [ref=e32]:
+              - /url: /docs/resources
+        - generic "Sponsors" [ref=e33]:
+          - link [ref=e34] [cursor=pointer]:
+            - /url: https://youmind.com?utm_source=ant-design
+            - img "YouMind" [ref=e35]
+          - link [ref=e36] [cursor=pointer]:
+            - /url: https://tractian.com?utm_source=ant-design
+            - img "TRACTIAN" [ref=e37]
+          - link [ref=e38] [cursor=pointer]:
+            - /url: https://lobehub.com?utm_source=ant-design
+            - img "LobeHub" [ref=e39]
+          - link [ref=e40] [cursor=pointer]:
+            - /url: https://coderabbit.ai?utm_source=ant-design
+            - img "CodeRabbit" [ref=e41]
+        - generic "6.7.3" [ref=e43] [cursor=pointer]:
+          - text: 6.7.3
+          - combobox [ref=e44]
+        - button "中 En" [ref=e49] [cursor=pointer]:
+          - generic [ref=e51]:
+            - generic [ref=e52]: 中
+            - generic [ref=e53]: En
+        - button "RTL Switch Button" [ref=e54] [cursor=pointer]:
+          - img [ref=e56]:
+            - img "Direction Icon" [ref=e746]
+        - button [ref=e59] [cursor=pointer]
+        - link [ref=e66] [cursor=pointer]:
+          - /url: https://github.com/ant-design/ant-design
+          - button [ref=e67]:
+            - img "github" [ref=e69]
+  - main [ref=e748]:
+    - menu [ref=e750]:
+      - menuitem [ref=e751] [cursor=pointer]:
+        - link "Ant Design of React" [ref=e753]:
+          - /url: /docs/react/introduce
+      - menuitem [ref=e756] [cursor=pointer]:
+        - link "Changelog v6.7.3" [ref=e758]:
+          - /url: /changelog
+          - generic [ref=e759]: Changelog
+          - generic [ref=e761]: v6.7.3
+      - text: Basic Usage
+      - group [ref=e762]:
+        - menuitem [ref=e763] [cursor=pointer]:
+          - link "Getting Started" [ref=e765]:
+            - /url: /docs/react/getting-started
+        - menuitem [ref=e768] [cursor=pointer]:
+          - link "Usage with Vite" [ref=e770]:
+            - /url: /docs/react/use-with-vite
+        - menuitem [ref=e773] [cursor=pointer]:
+          - link "Usage with Next.js UPDATED" [ref=e775]:
+            - /url: /docs/react/use-with-next
+            - generic [ref=e776]: Usage with Next.js
+            - generic [ref=e778]: UPDATED
+        - menuitem [ref=e779] [cursor=pointer]:
+          - link "Usage with Umi" [ref=e781]:
+            - /url: /docs/react/use-with-umi
+        - menuitem [ref=e784] [cursor=pointer]:
+          - link "Usage with Rsbuild" [ref=e786]:
+            - /url: /docs/react/use-with-rsbuild
+        - menuitem [ref=e789] [cursor=pointer]:
+          - link "Usage with Farm" [ref=e791]:
+            - /url: /docs/react/use-with-farm
+        - menuitem [ref=e794] [cursor=pointer]:
+          - link "Usage with Refine" [ref=e796]:
+            - /url: /docs/react/use-with-refine
+      - text: Others
+      - group [ref=e799]:
+        - menuitem [ref=e800] [cursor=pointer]:
+          - link "Sponsor" [ref=e802]:
+            - /url: /docs/react/sponsor
+      - text: AI
+      - group [ref=e805]:
+        - menuitem [ref=e806] [cursor=pointer]:
+          - link "For Agents NEW" [ref=e808]:
+            - /url: /docs/react/for-agents
+            - generic [ref=e809]: For Agents
+            - generic [ref=e811]: NEW
+        - menuitem [ref=e812] [cursor=pointer]:
+          - link "design.md NEW" [ref=e814]:
+            - /url: /docs/react/design-md
+            - generic [ref=e815]: design.md
+            - generic [ref=e817]: NEW
+        - menuitem [ref=e818] [cursor=pointer]:
+          - link "LLMs.txt NEW" [ref=e820]:
+            - /url: /docs/react/llms
+            - generic [ref=e821]: LLMs.txt
+            - generic [ref=e823]: NEW
+        - menuitem [ref=e824] [cursor=pointer]:
+          - link "MCP Server NEW" [ref=e826]:
+            - /url: /docs/react/mcp
+            - generic [ref=e827]: MCP Server
+            - generic [ref=e829]: NEW
+        - menuitem [ref=e830] [cursor=pointer]:
+          - link "CLI NEW" [ref=e832]:
+            - /url: /docs/react/cli
+            - generic [ref=e833]: CLI
+            - generic [ref=e835]: NEW
+      - text: Advanced
+      - group [ref=e836]:
+        - menuitem [ref=e837] [cursor=pointer]:
+          - link "Customize Theme" [ref=e839]:
+            - /url: /docs/react/customize-theme
+        - menuitem [ref=e842] [cursor=pointer]:
+          - link "CSS Compatible" [ref=e844]:
+            - /url: /docs/react/compatible-style
+        - menuitem [ref=e847] [cursor=pointer]:
+          - link "Server Side Rendering" [ref=e849]:
+            - /url: /docs/react/server-side-rendering
+        - menuitem [ref=e852] [cursor=pointer]:
+          - link "Use custom date library" [ref=e854]:
+            - /url: /docs/react/use-custom-date-library
+        - menuitem [ref=e857] [cursor=pointer]:
+          - link "Internationalization" [ref=e859]:
+            - /url: /docs/react/i18n
+        - menuitem [ref=e862] [cursor=pointer]:
+          - link "Common Props" [ref=e864]:
+            - /url: /docs/react/common-props
+      - text: Migration
+      - group [ref=e867]:
+        - menuitem [ref=e868] [cursor=pointer]:
+          - link "From v5 to v6" [ref=e870]:
+            - /url: /docs/react/migration-v6
+      - text: Other
+      - group [ref=e873]:
+        - menuitem [ref=e874] [cursor=pointer]:
+          - link "Third-Party Libraries" [ref=e876]:
+            - /url: /docs/react/recommendation
+        - menuitem [ref=e879] [cursor=pointer]:
+          - link "Contributing" [ref=e881]:
+            - /url: /docs/react/contributing
+        - menuitem [ref=e884] [cursor=pointer]:
+          - link "FAQ" [ref=e886]:
+            - /url: /docs/react/faq
+    - generic [ref=e889]:
+      - generic [ref=e892]:
+        - link "✨ Features" [ref=e894] [cursor=pointer]:
+          - /url: "#features"
+        - link "Environment Support" [ref=e896] [cursor=pointer]:
+          - /url: "#environment-support"
+        - link "Version" [ref=e898] [cursor=pointer]:
+          - /url: "#version"
+        - generic [ref=e899]:
+          - link "Installation" [ref=e900] [cursor=pointer]:
+            - /url: "#installation"
+          - link "Using npm or yarn or pnpm or bun" [ref=e902] [cursor=pointer]:
+            - /url: "#using-npm-or-yarn-or-pnpm-or-bun"
+          - link "Import in Browser" [ref=e904] [cursor=pointer]:
+            - /url: "#import-in-browser"
+        - generic [ref=e905]:
+          - link "Usage" [ref=e906] [cursor=pointer]:
+            - /url: "#usage"
+          - link "Use modularized antd" [ref=e908] [cursor=pointer]:
+            - /url: "#use-modularized-antd"
+          - link "TypeScript" [ref=e910] [cursor=pointer]:
+            - /url: "#typescript"
+        - link "Links" [ref=e912] [cursor=pointer]:
+          - /url: "#links"
+        - link "Non-React Implementations" [ref=e914] [cursor=pointer]:
+          - /url: "#non-react-implementations"
+        - link "Companies using antd" [ref=e916] [cursor=pointer]:
+          - /url: "#companies-using-antd"
+        - link "Contributing" [ref=e918] [cursor=pointer]:
+          - /url: "#contributing"
+        - link "Need Help?" [ref=e920] [cursor=pointer]:
+          - /url: "#need-help"
+      - article [ref=e921]:
+        - heading "Ant Design of React" [level=1] [ref=e923]
+        - table [ref=e928]:
+          - rowgroup [ref=e929]:
+            - row [ref=e930]:
+              - cell "Docs edit Edit this page file-text LLMs.md" [ref=e931]:
+                - generic [ref=e932]:
+                  - generic [ref=e933]: Docs
+                  - generic [ref=e935]:
+                    - link "edit Edit this page" [ref=e936] [cursor=pointer]:
+                      - /url: https://github.com/ant-design/ant-design/edit/master/docs/react/introduce.en-US.md
+                      - img "edit" [ref=e937]
+                      - generic [ref=e940]: Edit this page
+                    - link "file-text LLMs.md" [ref=e941] [cursor=pointer]:
+                      - /url: /docs/react/introduce.md
+                      - img "file-text" [ref=e942]
+                      - generic [ref=e945]: LLMs.md
+        - separator [ref=e946]
+        - generic [ref=e947]:
+          - generic [ref=e948]:
+            - paragraph [ref=e949]:
+              - text: Following the Ant Design specification, we developed a React UI library
+              - code [ref=e950]: antd
+              - text: (
+              - generic [ref=e951] [cursor=pointer]:
+                - text: Pronunciation
+                - img "sound" [ref=e952]
+              - text: ) that contains a set of high quality components and demos for building rich, interactive user interfaces.
+            - generic [ref=e955]: +
+            - separator [ref=e959]
+            - heading "✨ Features" [level=2] [ref=e960]:
+              - link [aria-hidden] [ref=e961] [cursor=pointer]:
+                - /url: "#features"
+              - text: ✨ Features
+            - list [ref=e962]:
+              - listitem [ref=e963]: 🌈 Enterprise-class UI designed for web applications.
+              - listitem [ref=e964]: 📦 A set of high-quality React components out of the box.
+              - listitem [ref=e965]: 🛡 Written in TypeScript with predictable static types.
+              - listitem [ref=e966]: ⚙️ Whole package of design resources and development tools.
+              - listitem [ref=e967]: 🌍 Internationalization support for dozens of languages.
+              - listitem [ref=e968]: 🎨 Powerful theme customization in every detail.
+            - heading "Environment Support" [level=2] [ref=e969]:
+              - link [aria-hidden] [ref=e970] [cursor=pointer]:
+                - /url: "#environment-support"
+              - text: Environment Support
+            - list [ref=e971]:
+              - listitem [ref=e972]: Modern browsers
+              - listitem [ref=e973]: Server-side Rendering
+              - listitem [ref=e974]:
+                - link "Electron" [ref=e975] [cursor=pointer]:
+                  - /url: https://www.electronjs.org/
+            - table [ref=e978]:
+              - rowgroup [ref=e979]:
+                - row [ref=e980]:
+                  - columnheader [ref=e981]:
+                    - link [ref=e982] [cursor=pointer]:
+                      - /url: https://godban.github.io/browsers-support-badges/
+                      - img "Edge" [ref=e983]
+                    - text: Edge
+                  - columnheader [ref=e984]:
+                    - link [ref=e985] [cursor=pointer]:
+                      - /url: https://godban.github.io/browsers-support-badges/
+                      - img "Firefox" [ref=e986]
+                    - text: Firefox
+                  - columnheader [ref=e987]:
+                    - link [ref=e988] [cursor=pointer]:
+                      - /url: https://godban.github.io/browsers-support-badges/
+                      - img "Chrome" [ref=e989]
+                    - text: Chrome
+                  - columnheader [ref=e990]:
+                    - link [ref=e991] [cursor=pointer]:
+                      - /url: https://godban.github.io/browsers-support-badges/
+                      - img "Safari" [ref=e992]
+                    - text: Safari
+                  - columnheader [ref=e993]:
+                    - link [ref=e994] [cursor=pointer]:
+                      - /url: https://godban.github.io/browsers-support-badges/
+                      - img "Opera" [ref=e995]
+                    - text: Opera
+                  - columnheader [ref=e996]:
+                    - link [ref=e997] [cursor=pointer]:
+                      - /url: https://godban.github.io/browsers-support-badges/
+                      - img "Electron" [ref=e998]
+                    - text: Electron
+              - rowgroup [ref=e999]:
+                - row [ref=e1000]:
+                  - cell "Edge" [ref=e1001]
+                  - cell "last 2 versions" [ref=e1002]
+                  - cell "last 2 versions" [ref=e1003]
+                  - cell "last 2 versions" [ref=e1004]
+                  - cell "last 2 versions" [ref=e1005]
+                  - cell "last 2 versions" [ref=e1006]
+            - blockquote [ref=e1007]:
+              - paragraph [ref=e1008]:
+                - text: Dropped support of IE8 after
+                - code [ref=e1009]: antd 2.0
+                - text: . Dropped support of React 15 and IE9/10 after
+                - code [ref=e1010]: antd 4.0
+                - text: . Dropped support of IE after
+                - code [ref=e1011]: antd 5.0
+                - text: . Dropped support of React 16/17 after
+                - code [ref=e1012]: antd 6.0
+                - text: .
+            - heading "Version" [level=2] [ref=e1013]:
+              - link [aria-hidden] [ref=e1014] [cursor=pointer]:
+                - /url: "#version"
+              - text: Version
+            - list [ref=e1015]:
+              - listitem [ref=e1016]:
+                - text: "Stable:"
+                - link [ref=e1017] [cursor=pointer]:
+                  - /url: https://www.npmjs.org/package/antd
+                  - img "npm package" [ref=e1018]
+            - paragraph [ref=e1019]:
+              - text: "You can subscribe to this feed for new version notifications:"
+              - link "https://github.com/ant-design/ant-design/releases.atom" [ref=e1020] [cursor=pointer]:
+                - /url: https://github.com/ant-design/ant-design/releases.atom
+            - heading "Installation" [level=2] [ref=e1021]:
+              - link [aria-hidden] [ref=e1022] [cursor=pointer]:
+                - /url: "#installation"
+              - text: Installation
+            - heading "Using npm or yarn or pnpm or bun" [level=3] [ref=e1023]:
+              - link [aria-hidden] [ref=e1024] [cursor=pointer]:
+                - /url: "#using-npm-or-yarn-or-pnpm-or-bun"
+              - text: Using npm or yarn or pnpm or bun
+            - paragraph [ref=e1025]:
+              - strong [ref=e1026]:
+                - text: We recommend using
+                - link "npm" [ref=e1027] [cursor=pointer]:
+                  - /url: https://www.npmjs.com/
+                - text: or
+                - link "yarn" [ref=e1028] [cursor=pointer]:
+                  - /url: https://github.com/yarnpkg/yarn/
+                - text: or
+                - link "pnpm" [ref=e1029] [cursor=pointer]:
+                  - /url: https://pnpm.io/
+                - text: or
+                - link "bun" [ref=e1030] [cursor=pointer]:
+                  - /url: https://bun.sh/
+                - text: to install
+              - text: ", it not only makes development easier, but also allow you to take advantage of the rich ecosystem of JavaScript packages and tooling."
+          - generic [ref=e1031]:
+            - tablist [ref=e1032]:
+              - generic [ref=e1034]:
+                - tab [selected] [ref=e1036] [cursor=pointer]:
+                  - img "npm icon" [ref=e1039]
+                  - text: npm
+                - tab [ref=e1042] [cursor=pointer]
+                - tab [ref=e1048] [cursor=pointer]
+                - tab [ref=e1054] [cursor=pointer]:
+                  - img "Bun Logo" [ref=e1057]
+                  - text: Bun
+            - tabpanel "npm icon npm" [ref=e1079]:
+              - generic [ref=e1080]:
+                - generic [ref=e1081]: bash
+                - generic [ref=e1082]: $ npm install antd --save
+          - generic [ref=e1085]:
+            - paragraph [ref=e1086]:
+              - text: If you are in a bad network environment, you can try other registries and tools like
+              - link "cnpm" [ref=e1087] [cursor=pointer]:
+                - /url: https://github.com/cnpm/cnpm
+              - text: .
+            - heading "Import in Browser" [level=3] [ref=e1088]:
+              - link [aria-hidden] [ref=e1089] [cursor=pointer]:
+                - /url: "#import-in-browser"
+              - text: Import in Browser
+            - paragraph [ref=e1090]:
+              - text: Add
+              - code [ref=e1091]: script
+              - text: and
+              - code [ref=e1092]: link
+              - text: tags in your browser and use the global variable
+              - code [ref=e1093]: antd
+              - text: .
+            - paragraph [ref=e1094]:
+              - text: We provide
+              - code [ref=e1095]: antd.js
+              - text: and
+              - code [ref=e1096]: antd.min.js
+              - code [ref=e1097]: reset.css
+              - text: under
+              - link "dist" [ref=e1098] [cursor=pointer]:
+                - /url: https://unpkg.com/browse/antd@5.0.0/dist/
+              - text: folder in antd's npm package. You can also download these files directly from
+              - link [ref=e1099] [cursor=pointer]:
+                - /url: https://cdnjs.com/libraries/antd
+                - img "CDNJS" [ref=e1100]
+              - text: ","
+              - link [ref=e1101] [cursor=pointer]:
+                - /url: https://www.jsdelivr.com/package/npm/antd
+              - text: or
+              - link "unpkg" [ref=e1102] [cursor=pointer]:
+                - /url: https://unpkg.com/antd/dist
+              - text: .
+            - blockquote [ref=e1103]:
+              - paragraph [ref=e1104]:
+                - strong [ref=e1105]: We strongly discourage loading the entire files
+                - text: this will add bloat to your application and make it more difficult to receive bugfixes and updates. Antd is intended to be used in conjunction with a build tool, such as
+                - link "webpack" [ref=e1106] [cursor=pointer]:
+                  - /url: https://webpack.github.io/
+                - text: ", which will make it easy to import only the parts of antd that you are using."
+            - blockquote [ref=e1107]:
+              - paragraph [ref=e1108]:
+                - text: "Note: You should import"
+                - code [ref=e1109]: react
+                - text: ","
+                - code [ref=e1110]: react-dom
+                - text: ","
+                - code [ref=e1111]: dayjs
+                - text: before using
+                - code [ref=e1112]: antd.js
+                - text: .
+            - heading "Usage" [level=2] [ref=e1113]:
+              - link [aria-hidden] [ref=e1114] [cursor=pointer]:
+                - /url: "#usage"
+              - text: Usage
+            - generic [ref=e1115]:
+              - generic [ref=e1116]: jsx
+              - generic [ref=e1117]:
+                - generic [ref=e1118]: import React from 'react';
+                - generic [ref=e1120]: "import { DatePicker } from 'antd';"
+                - generic [ref=e1124]: "const App = () => {"
+                - generic [ref=e1126]: return <DatePicker />;
+                - generic [ref=e1128]: "};"
+                - generic [ref=e1132]: export default App;
+            - heading "Use modularized antd" [level=3] [ref=e1134]:
+              - link [aria-hidden] [ref=e1135] [cursor=pointer]:
+                - /url: "#use-modularized-antd"
+              - text: Use modularized antd
+            - paragraph [ref=e1136]:
+              - code [ref=e1137]: antd
+              - text: supports ES modules tree shaking by default.
+            - heading "TypeScript" [level=3] [ref=e1138]:
+              - link [aria-hidden] [ref=e1139] [cursor=pointer]:
+                - /url: "#typescript"
+              - text: TypeScript
+            - paragraph [ref=e1140]:
+              - code [ref=e1141]: antd
+              - text: provides a built-in ts definition, don't install
+              - code [ref=e1142]: "@types/antd"
+              - text: .
+            - heading "Links" [level=2] [ref=e1143]:
+              - link [aria-hidden] [ref=e1144] [cursor=pointer]:
+                - /url: "#links"
+              - text: Links
+            - list [ref=e1145]:
+              - listitem [ref=e1146]:
+                - link "China Mirrors" [ref=e1147] [cursor=pointer]:
+                  - /url: https://github.com/ant-design/ant-design/issues/25661
+              - listitem [ref=e1148]:
+                - link "Components" [ref=e1149] [cursor=pointer]:
+                  - /url: /components/overview
+              - listitem [ref=e1150]:
+                - link "Change Log" [ref=e1151] [cursor=pointer]:
+                  - /url: /changelog
+              - listitem [ref=e1152]:
+                - link "rc-components" [ref=e1153] [cursor=pointer]:
+                  - /url: https://react-component.github.io/
+              - listitem [ref=e1154]:
+                - link "Ant Design Icons" [ref=e1155] [cursor=pointer]:
+                  - /url: https://github.com/ant-design/ant-design-icons
+              - listitem [ref=e1156]:
+                - link "Ant Design Colors" [ref=e1157] [cursor=pointer]:
+                  - /url: https://github.com/ant-design/ant-design-colors
+              - listitem [ref=e1158]:
+                - link "🆕 Ant Design X" [ref=e1159] [cursor=pointer]:
+                  - /url: https://x.ant.design/index-cn
+              - listitem [ref=e1160]:
+                - link "Ant Design Pro" [ref=e1161] [cursor=pointer]:
+                  - /url: https://pro.ant.design/
+              - listitem [ref=e1162]:
+                - link "Pro Components" [ref=e1163] [cursor=pointer]:
+                  - /url: https://procomponents.ant.design
+              - listitem [ref=e1164]:
+                - link "Ant Design Mobile" [ref=e1165] [cursor=pointer]:
+                  - /url: https://mobile.ant.design
+              - listitem [ref=e1166]:
+                - link "Ant Design Mini" [ref=e1167] [cursor=pointer]:
+                  - /url: https://mini.ant.design
+              - listitem [ref=e1168]:
+                - link "Ant Design Charts" [ref=e1169] [cursor=pointer]:
+                  - /url: https://charts.ant.design
+              - listitem [ref=e1170]:
+                - link "Ant Design Web3" [ref=e1171] [cursor=pointer]:
+                  - /url: https://web3.ant.design
+              - listitem [ref=e1172]:
+                - link "🤖 Ant Design CLI" [ref=e1173] [cursor=pointer]:
+                  - /url: https://github.com/ant-design/ant-design-cli
+              - listitem [ref=e1174]:
+                - link "Landing Pages" [ref=e1175] [cursor=pointer]:
+                  - /url: https://landing.ant.design
+              - listitem [ref=e1176]:
+                - link "Ant Motion" [ref=e1177] [cursor=pointer]:
+                  - /url: https://motion.ant.design
+              - listitem [ref=e1178]:
+                - link "Scaffold Market" [ref=e1179] [cursor=pointer]:
+                  - /url: https://scaffold.ant.design
+              - listitem [ref=e1180]:
+                - link "Developer Instruction" [ref=e1181] [cursor=pointer]:
+                  - /url: https://github.com/ant-design/ant-design/wiki/Development
+              - listitem [ref=e1182]:
+                - link "Versioning Release Note" [ref=e1183] [cursor=pointer]:
+                  - /url: https://github.com/ant-design/ant-design/wiki/%E8%BD%AE%E5%80%BC%E8%A7%84%E5%88%99%E5%92%8C%E7%89%88%E6%9C%AC%E5%8F%91%E5%B8%83%E6%B5%81%E7%A8%8B
+              - listitem [ref=e1184]:
+                - link "FAQ" [ref=e1185] [cursor=pointer]:
+                  - /url: /docs/react/faq
+              - listitem [ref=e1186]:
+                - link "CodeSandbox Template" [ref=e1187] [cursor=pointer]:
+                  - /url: https://u.ant.design/reproduce
+                - text: for bug reports
+              - listitem [ref=e1188]:
+                - link "Awesome Ant Design" [ref=e1189] [cursor=pointer]:
+                  - /url: https://github.com/websemantics/awesome-ant-design
+              - listitem [ref=e1190]:
+                - link "Customize Theme" [ref=e1191] [cursor=pointer]:
+                  - /url: /docs/react/customize-theme
+              - listitem [ref=e1192]:
+                - link "How to Apply for Being A Collaborator" [ref=e1193] [cursor=pointer]:
+                  - /url: https://github.com/ant-design/ant-design/wiki/Collaborators#how-to-apply-for-being-a-collaborator
+            - heading "Non-React Implementations" [level=2] [ref=e1194]:
+              - link [aria-hidden] [ref=e1195] [cursor=pointer]:
+                - /url: "#non-react-implementations"
+              - text: Non-React Implementations
+            - paragraph [ref=e1196]:
+              - text: React is used to encapsulate a library of components which embody our design language. We welcome the community to implement our design system
+              - link "in other front-end frameworks" [ref=e1197] [cursor=pointer]:
+                - /url: /docs/spec/introduce#front-end-implementation
+              - text: of their choice.
+            - heading "Companies using antd" [level=2] [ref=e1198]:
+              - link [aria-hidden] [ref=e1199] [cursor=pointer]:
+                - /url: "#companies-using-antd"
+              - text: Companies using antd
+            - paragraph [ref=e1200]:
+              - text: Ant Design is widely used for building enterprise-level websites both domestically and internationally. You can refer to wappalyzer for reference data. If your company or product uses Ant Design, let us know
+              - link "here" [ref=e1201] [cursor=pointer]:
+                - /url: https://github.com/ant-design/ant-design/issues/477
+              - text: "!"
+            - heading "Contributing" [level=2] [ref=e1202]:
+              - link [aria-hidden] [ref=e1203] [cursor=pointer]:
+                - /url: "#contributing"
+              - text: Contributing
+            - paragraph [ref=e1204]:
+              - text: Please read our
+              - link "CONTRIBUTING.md" [ref=e1205] [cursor=pointer]:
+                - /url: https://github.com/ant-design/ant-design/blob/master/.github/CONTRIBUTING.md
+              - text: first.
+            - paragraph [ref=e1206]:
+              - text: If you'd like to help us improve antd, just create a
+              - link "Pull Request" [ref=e1207] [cursor=pointer]:
+                - /url: https://github.com/ant-design/ant-design/pulls
+              - text: . Feel free to report bugs and issues
+              - link "here" [ref=e1208] [cursor=pointer]:
+                - /url: https://new-issue.ant.design/
+              - text: .
+            - blockquote [ref=e1209]:
+              - paragraph [ref=e1210]:
+                - text: If you're new to posting issues, we ask that you read
+                - link [ref=e1211] [cursor=pointer]:
+                  - /url: https://www.catb.org/~esr/faqs/smart-questions.html
+                  - emphasis [ref=e1212]: How To Ask Questions The Smart Way
+                - text: and
+                - link "How to Ask a Question in Open Source Community" [ref=e1213] [cursor=pointer]:
+                  - /url: https://github.com/seajs/seajs/issues/545
+                - text: and
+                - link "How to Report Bugs Effectively" [ref=e1214] [cursor=pointer]:
+                  - /url: https://www.chiark.greenend.org.uk/~sgtatham/bugs.html
+                - text: prior to posting. Well written bug reports help us help you!
+            - heading "Need Help?" [level=2] [ref=e1215]:
+              - link [aria-hidden] [ref=e1216] [cursor=pointer]:
+                - /url: "#need-help"
+              - text: Need Help?
+            - paragraph [ref=e1217]:
+              - text: For questions on how to use antd, please post questions to
+              - link "GitHub Discussions" [ref=e1218] [cursor=pointer]:
+                - /url: https://github.com/ant-design/ant-design/discussions
+              - text: using the
+              - code [ref=e1219]: Q&A
+              - text: tag or
+              - link [ref=e1220] [cursor=pointer]:
+                - /url: https://stackoverflow.com/questions/tagged/antd
+                - img "Stack Overflow" [ref=e1221]
+              - text: using the
+              - code [ref=e1222]: antd
+              - text: tag.
+            - paragraph [ref=e1223]:
+              - text: As always, we encourage experienced users to help those who are not familiar with
+              - code [ref=e1224]: antd
+              - text: "!"
+        - generic [ref=e1226]:
+          - generic [ref=e1227]: Document Contributors
+          - generic [ref=e1228]:
+            - generic [ref=e1229]:
+              - img "zuo-wentao" [ref=e1231]
+              - img "QDyanbing" [ref=e1233]
+              - img "dogledogle" [ref=e1235]
+              - img "afc163" [ref=e1237]
+              - img "li-jia-nan" [ref=e1239]
+            - button "Document Contributors (37)" [ref=e1240] [cursor=pointer]:
+              - generic [ref=e1241]: "+32"
+      - link [ref=e1243] [cursor=pointer]:
+        - /url: /changelog
+        - text: Changelog
+        - img "right" [ref=e1244]
+      - generic [ref=e1247]:
+        - generic [ref=e1249]:
+          - generic [ref=e1250]:
+            - heading "Resources" [level=2] [ref=e1251]
+            - link "Ant Design X" [ref=e1253] [cursor=pointer]:
+              - /url: https://x.ant.design
+            - link "Ant Design Charts" [ref=e1255] [cursor=pointer]:
+              - /url: https://charts.ant.design
+            - link "Ant Design Pro" [ref=e1257] [cursor=pointer]:
+              - /url: https://pro.ant.design
+            - link "Pro Components" [ref=e1259] [cursor=pointer]:
+              - /url: https://procomponents.ant.design
+            - link "Ant Design Mobile" [ref=e1261] [cursor=pointer]:
+              - /url: https://mobile.ant.design
+            - link "Ant Design Mini" [ref=e1263] [cursor=pointer]:
+              - /url: https://mini.ant.design
+            - link "Ant Design Web3" [ref=e1265] [cursor=pointer]:
+              - /url: https://web3.ant.design
+            - generic [ref=e1266]:
+              - link "Ant Design Landing" [ref=e1267] [cursor=pointer]:
+                - /url: https://landing.ant.design
+              - text: "-Landing Templates"
+            - generic [ref=e1268]:
+              - link "Scaffolds" [ref=e1269] [cursor=pointer]:
+                - /url: https://scaffold.ant.design
+              - text: "-Scaffold Market"
+            - generic [ref=e1270]:
+              - link "Umi" [ref=e1271] [cursor=pointer]:
+                - /url: https://umijs.org
+              - text: "-React Application Framework"
+            - generic [ref=e1272]:
+              - link "dumi" [ref=e1273] [cursor=pointer]:
+                - /url: https://d.umijs.org
+              - text: "-Component doc generator"
+            - generic [ref=e1274]:
+              - link "qiankun" [ref=e1275] [cursor=pointer]:
+                - /url: https://qiankun.umijs.org
+              - text: "-Micro-Frontends Framework"
+            - generic [ref=e1276]:
+              - link "Ant Motion" [ref=e1277] [cursor=pointer]:
+                - /url: https://motion.ant.design
+              - text: "-Motion Solution"
+            - link "China Mirror 🇨🇳" [ref=e1279] [cursor=pointer]:
+              - /url: https://ant-design.antgroup.com
+          - generic [ref=e1280]:
+            - heading "Community" [level=2] [ref=e1281]
+            - link [ref=e1283] [cursor=pointer]:
+              - /url: https://github.com/websemantics/awesome-ant-design
+              - img "ant-design" [ref=e1285]
+              - text: Awesome Ant Design
+            - link [ref=e1289] [cursor=pointer]:
+              - /url: http://medium.com/ant-design/
+              - img "medium" [ref=e1291]
+              - text: Medium
+            - link [ref=e1295] [cursor=pointer]:
+              - /url: http://x.com/antdesignui
+              - img "x" [ref=e1297]
+              - text: X
+            - link [ref=e1301] [cursor=pointer]:
+              - /url: https://yuque.com/ant-design/ant-design
+              - img "yuque logo" [ref=e1303]
+              - text: Ant Design in YuQue
+            - link [ref=e1305] [cursor=pointer]:
+              - /url: https://www.zhihu.com/column/c_1564262000561106944
+              - img "zhihu" [ref=e1307]
+              - text: Ant Design in Zhihu
+            - link [ref=e1311] [cursor=pointer]:
+              - /url: https://www.zhihu.com/column/c_1543658574504751104
+              - img "zhihu" [ref=e1313]
+              - text: Experience Cloud Blog
+            - generic [ref=e1316]:
+              - link [ref=e1317] [cursor=pointer]:
+                - /url: https://seeconf.antfin.com/
+                - img "seeconf logo" [ref=e1319]
+                - text: SEE Conf
+              - text: "-Experience Tech Conference"
+          - generic [ref=e1320]:
+            - heading "Help" [level=2] [ref=e1321]
+            - link [ref=e1323] [cursor=pointer]:
+              - /url: https://github.com/ant-design/ant-design
+              - img "github" [ref=e1325]
+              - text: GitHub
+            - link [ref=e1329] [cursor=pointer]:
+              - /url: /changelog
+              - img "history" [ref=e1331]
+              - text: Change Log
+            - link [ref=e1335] [cursor=pointer]:
+              - /url: /docs/react/faq
+              - img "question-circle" [ref=e1337]
+              - text: FAQ
+            - link [ref=e1342] [cursor=pointer]:
+              - /url: https://ant.design/docs/react/for-agents.md
+              - img "robot" [ref=e1344]
+              - text: For Agents
+            - link [ref=e1348] [cursor=pointer]:
+              - /url: https://new-issue.ant.design/
+              - img "bug" [ref=e1350]
+              - text: Bug Report
+            - link [ref=e1355] [cursor=pointer]:
+              - /url: https://github.com/ant-design/ant-design/issues
+              - img "issues-close" [ref=e1357]
+              - text: Issues
+            - link [ref=e1361] [cursor=pointer]:
+              - /url: https://github.com/ant-design/ant-design/discussions
+              - img "message" [ref=e1363]
+              - text: Discussions
+            - link [ref=e1367] [cursor=pointer]:
+              - /url: http://stackoverflow.com/questions/tagged/antd
+              - img "question-circle" [ref=e1369]
+              - text: StackOverflow
+            - link [ref=e1374] [cursor=pointer]:
+              - /url: https://segmentfault.com/t/antd
+              - img "question-circle" [ref=e1376]
+              - text: SegmentFault
+          - generic [ref=e1380]:
+            - heading [level=2] [ref=e1381]:
+              - img "Ant XTech logo" [ref=e1383]
+              - text: More Products
+            - generic [ref=e1384]:
+              - link [ref=e1385] [cursor=pointer]:
+                - /url: https://yuque.com
+                - img "yuque logo" [ref=e1387]
+                - text: YuQue
+              - text: "-Document Collaboration Platform"
+            - generic [ref=e1388]:
+              - link [ref=e1389] [cursor=pointer]:
+                - /url: https://antv.antgroup.com
+                - img "AntV logo" [ref=e1391]
+                - text: AntV
+              - text: "-Data Visualization"
+            - generic [ref=e1392]:
+              - link [ref=e1393] [cursor=pointer]:
+                - /url: https://eggjs.org
+                - img "Egg logo" [ref=e1395]
+                - text: Egg
+              - text: "-Enterprise Node.js Framework"
+            - generic [ref=e1396]:
+              - link [ref=e1397] [cursor=pointer]:
+                - /url: https://kitchen.alipay.com
+                - img "Kitchen logo" [ref=e1399]
+                - text: Kitchen
+              - text: "-Sketch Toolkit"
+            - generic [ref=e1400]:
+              - link [ref=e1401] [cursor=pointer]:
+                - /url: https://galacean.antgroup.com/
+                - img "Galacean logo" [ref=e1403]
+                - text: Galacean
+              - text: "-Interactive Graphics Solution"
+            - generic [ref=e1404]:
+              - link [ref=e1405] [cursor=pointer]:
+                - /url: https://weavefox.cn/
+                - img "WeaveFox logo" [ref=e1407]
+                - text: WeaveFox
+              - text: "-AI Development with WeaveFox 🦊"
+            - link [ref=e1409] [cursor=pointer]:
+              - /url: https://xtech.antfin.com/
+              - img "xtech logo" [ref=e1411]
+              - text: Ant Financial Experience Tech
+            - link [ref=e1413] [cursor=pointer]:
+              - /url: /theme-editor
+              - img "bg-colors" [ref=e1415]
+              - text: Theme Editor
+        - generic [ref=e1419]:
+          - generic [ref=e1420]: Made with ❤ by
+          - generic [ref=e1421]: Ant Group and Ant Design Community

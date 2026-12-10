@@ -1,0 +1,65 @@
+{
+ "slug": "off-radix-ui-com",
+ "url": "https://www.radix-ui.com/primitives/docs/overview/introduction",
+ "measure_url": "",
+ "started": "2026-12-10T08:02:16.032Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://www.radix-ui.com/primitives/docs/overview/introduction",
+   "log": [
+    "goto 200 563ms",
+    "load: networkidle 9049ms",
+    "load: quiet 0ms"
+   ],
+   "n": 477,
+   "roots": 44,
+   "inter": 92,
+   "ms": 389
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://www.radix-ui.com/primitives/docs/overview/introduction",
+   "log": [
+    "goto 200 233ms",
+    "load: networkidle 9206ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 0ms",
+    "run3-forward: quiet 0ms",
+    "run3-back: networkidle 0ms",
+    "run3-back: quiet 0ms"
+   ],
+   "n": 477,
+   "roots": 44,
+   "inter": 92,
+   "ms": 280
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://www.radix-ui.com/primitives/docs/overview/introduction#vision",
+    "text": "Vision"
+   },
+   "backMethod": "history.back",
+   "endUrl": "https://www.radix-ui.com/primitives/docs/overview/introduction",
+   "startUrl": "https://www.radix-ui.com/primitives/docs/overview/introduction",
+   "cap": {
+    "n": 477,
+    "roots": 44,
+    "inter": 92,
+    "ms": 443
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:02:47.389Z",
+ "result": "ok"
+}

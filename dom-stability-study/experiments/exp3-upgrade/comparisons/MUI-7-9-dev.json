@@ -1,0 +1,557 @@
+{
+ "a": {
+  "file": "/home/user/agents/dom-stability-study/experiments/exp3-upgrade/captures/mui7-dev.json",
+  "snapshot": "settled",
+  "variant": "mui7-dev"
+ },
+ "b": {
+  "file": "/home/user/agents/dom-stability-study/experiments/exp3-upgrade/captures/mui9-dev.json",
+  "snapshot": "settled",
+  "variant": "mui9-dev"
+ },
+ "regions": {
+  "topnav": {
+   "countA": 11,
+   "countB": 11,
+   "aligned": 11,
+   "alignedBy": {
+    "path": 11,
+    "tagText": 0,
+    "pathTag": 0
+   },
+   "unalignedA": 0,
+   "unalignedB": 0,
+   "unalignedExamplesA": [],
+   "unalignedExamplesB": [],
+   "elementsWithAnyAttrChange": 5,
+   "kinds": {
+    "classTokens": {
+     "changed": 5,
+     "presentA": 11,
+     "presentB": 11,
+     "examples": [
+      {
+       "path": "header:1>div:1>div:1>div:1>div:1",
+       "tag": "div",
+       "text": "Home Products Pricing About",
+       "before": "MuiTabs-flexContainer MuiTabs-list css-hzcega-MuiTabs-list",
+       "after": "MuiTabs-list css-hzcega-MuiTabs-list"
+      },
+      {
+       "path": "header:1>div:1>div:1>div:1>div:1>button:1",
+       "tag": "button",
+       "text": "Home",
+       "before": "Mui-selected MuiButtonBase-root MuiTab-root MuiTab-textColorInherit css-veleun-MuiButtonBase-root-MuiTab-root",
+       "after": "Mui-selected MuiButtonBase-root MuiTab-root MuiTab-textColorInherit css-s2zpby-MuiButtonBase-root-MuiTab-root"
+      },
+      {
+       "path": "header:1>div:1>div:1>div:1>div:1>button:2",
+       "tag": "button",
+       "text": "Products",
+       "before": "MuiButtonBase-root MuiTab-root MuiTab-textColorInherit css-veleun-MuiButtonBase-root-MuiTab-root",
+       "after": "MuiButtonBase-root MuiTab-root MuiTab-textColorInherit css-s2zpby-MuiButtonBase-root-MuiTab-root"
+      },
+      {
+       "path": "header:1>div:1>div:1>div:1>div:1>button:3",
+       "tag": "button",
+       "text": "Pricing",
+       "before": "MuiButtonBase-root MuiTab-root MuiTab-textColorInherit css-veleun-MuiButtonBase-root-MuiTab-root",
+       "after": "MuiButtonBase-root MuiTab-root MuiTab-textColorInherit css-s2zpby-MuiButtonBase-root-MuiTab-root"
+      },
+      {
+       "path": "header:1>div:1>div:1>div:1>div:1>button:4",
+       "tag": "button",
+       "text": "About",
+       "before": "MuiButtonBase-root MuiTab-root MuiTab-textColorInherit css-veleun-MuiButtonBase-root-MuiTab-root",
+       "after": "MuiButtonBase-root MuiTab-root MuiTab-textColorInherit css-s2zpby-MuiButtonBase-root-MuiTab-root"
+      }
+     ]
+    },
+    "id": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "dataV": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "dataOther": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "aria": {
+     "changed": 0,
+     "presentA": 5,
+     "presentB": 5,
+     "examples": []
+    },
+    "idref": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "role": {
+     "changed": 0,
+     "presentA": 5,
+     "presentB": 5,
+     "examples": []
+    },
+    "text": {
+     "changed": 0,
+     "presentA": 10,
+     "presentB": 10,
+     "examples": []
+    },
+    "otherAttrs": {
+     "changed": 0,
+     "presentA": 4,
+     "presentB": 4,
+     "examples": []
+    },
+    "styleLen": {
+     "changed": 0,
+     "presentA": 3,
+     "presentB": 3,
+     "examples": []
+    }
+   },
+   "tokenStats": {
+    "tokensA": 41,
+    "tokensB": 40,
+    "removed": 5,
+    "added": 4,
+    "kept": 36,
+    "reassigned": 0,
+    "distinctA": 29,
+    "distinctB": 28,
+    "distinctCommon": 27,
+    "onlyA": [
+     "MuiTabs-flexContainer",
+     "css-veleun-MuiButtonBase-root-MuiTab-root"
+    ],
+    "onlyB": [
+     "css-s2zpby-MuiButtonBase-root-MuiTab-root"
+    ]
+   },
+   "structure": {
+    "lenA": 11,
+    "lenB": 11,
+    "lcs": 11,
+    "lcsRatio": 1,
+    "identical": true,
+    "maxDepthA": 5,
+    "maxDepthB": 5,
+    "tagsA": {
+     "header": 1,
+     "div": 4,
+     "span": 2,
+     "button": 4
+    },
+    "tagsB": {
+     "header": 1,
+     "div": 4,
+     "span": 2,
+     "button": 4
+    },
+    "rolesA": {
+     "tablist": 1,
+     "tab": 4
+    },
+    "rolesB": {
+     "tablist": 1,
+     "tab": 4
+    },
+    "idsA": 0,
+    "idsB": 0
+   }
+  },
+  "sidemenu": {
+   "countA": 28,
+   "countB": 28,
+   "aligned": 28,
+   "alignedBy": {
+    "path": 28,
+    "tagText": 0,
+    "pathTag": 0
+   },
+   "unalignedA": 0,
+   "unalignedB": 0,
+   "unalignedExamplesA": [],
+   "unalignedExamplesB": [],
+   "elementsWithAnyAttrChange": 8,
+   "kinds": {
+    "classTokens": {
+     "changed": 8,
+     "presentA": 28,
+     "presentB": 28,
+     "examples": [
+      {
+       "path": "div:1>div:1",
+       "tag": "div",
+       "text": "Dashboard Orders Customers Act",
+       "before": "MuiDrawer-paper MuiDrawer-paperAnchorDockedLeft MuiDrawer-paperAnchorLeft MuiPaper-elevation MuiPaper-elevation0 MuiPaper-root css-1lwhjos-MuiPaper-root-MuiDrawer-paper",
+       "after": "MuiDrawer-paper MuiPaper-elevation MuiPaper-elevation0 MuiPaper-root css-1lwhjos-MuiPaper-root-MuiDrawer-paper"
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:1",
+       "tag": "div",
+       "text": "Dashboard",
+       "before": "Mui-selected MuiButtonBase-root MuiListItemButton-gutters MuiListItemButton-root css-4bx69l-MuiButtonBase-root-MuiListItemButton-root",
+       "after": "Mui-selected MuiButtonBase-root MuiListItemButton-gutters MuiListItemButton-root css-1xhxvii-MuiButtonBase-root-MuiListItemButton-root"
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:2",
+       "tag": "div",
+       "text": "Orders",
+       "before": "MuiButtonBase-root MuiListItemButton-gutters MuiListItemButton-root css-4bx69l-MuiButtonBase-root-MuiListItemButton-root",
+       "after": "MuiButtonBase-root MuiListItemButton-gutters MuiListItemButton-root css-1xhxvii-MuiButtonBase-root-MuiListItemButton-root"
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:3",
+       "tag": "div",
+       "text": "Customers",
+       "before": "MuiButtonBase-root MuiListItemButton-gutters MuiListItemButton-root css-4bx69l-MuiButtonBase-root-MuiListItemButton-root",
+       "after": "MuiButtonBase-root MuiListItemButton-gutters MuiListItemButton-root css-1xhxvii-MuiButtonBase-root-MuiListItemButton-root"
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:4>div:1>div:1>div:1>div:1",
+       "tag": "div",
+       "text": "Active",
+       "before": "MuiButtonBase-root MuiListItemButton-gutters MuiListItemButton-root css-11q7ogd-MuiButtonBase-root-MuiListItemButton-root",
+       "after": "MuiButtonBase-root MuiListItemButton-gutters MuiListItemButton-root css-gc2rq9-MuiButtonBase-root-MuiListItemButton-root"
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:4>div:1>div:1>div:1>div:2",
+       "tag": "div",
+       "text": "Archived",
+       "before": "MuiButtonBase-root MuiListItemButton-gutters MuiListItemButton-root css-11q7ogd-MuiButtonBase-root-MuiListItemButton-root",
+       "after": "MuiButtonBase-root MuiListItemButton-gutters MuiListItemButton-root css-gc2rq9-MuiButtonBase-root-MuiListItemButton-root"
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:5",
+       "tag": "div",
+       "text": "Reports",
+       "before": "MuiButtonBase-root MuiListItemButton-gutters MuiListItemButton-root css-4bx69l-MuiButtonBase-root-MuiListItemButton-root",
+       "after": "MuiButtonBase-root MuiListItemButton-gutters MuiListItemButton-root css-1xhxvii-MuiButtonBase-root-MuiListItemButton-root"
+      },
+      {
+       "path": "div:1>div:1>nav:1>div:6",
+       "tag": "div",
+       "text": "Settings",
+       "before": "MuiButtonBase-root MuiListItemButton-gutters MuiListItemButton-root css-4bx69l-MuiButtonBase-root-MuiListItemButton-root",
+       "after": "MuiButtonBase-root MuiListItemButton-gutters MuiListItemButton-root css-1xhxvii-MuiButtonBase-root-MuiListItemButton-root"
+      }
+     ]
+    },
+    "id": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "dataV": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "dataOther": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "aria": {
+     "changed": 0,
+     "presentA": 1,
+     "presentB": 1,
+     "examples": []
+    },
+    "idref": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "role": {
+     "changed": 0,
+     "presentA": 7,
+     "presentB": 7,
+     "examples": []
+    },
+    "text": {
+     "changed": 0,
+     "presentA": 28,
+     "presentB": 28,
+     "examples": []
+    },
+    "otherAttrs": {
+     "changed": 0,
+     "presentA": 7,
+     "presentB": 7,
+     "examples": []
+    },
+    "styleLen": {
+     "changed": 0,
+     "presentA": 2,
+     "presentB": 2,
+     "examples": []
+    }
+   },
+   "tokenStats": {
+    "tokensA": 97,
+    "tokensB": 95,
+    "removed": 9,
+    "added": 7,
+    "kept": 88,
+    "reassigned": 0,
+    "distinctA": 35,
+    "distinctB": 33,
+    "distinctCommon": 31,
+    "onlyA": [
+     "MuiDrawer-paperAnchorLeft",
+     "MuiDrawer-paperAnchorDockedLeft",
+     "css-4bx69l-MuiButtonBase-root-MuiListItemButton-root",
+     "css-11q7ogd-MuiButtonBase-root-MuiListItemButton-root"
+    ],
+    "onlyB": [
+     "css-1xhxvii-MuiButtonBase-root-MuiListItemButton-root",
+     "css-gc2rq9-MuiButtonBase-root-MuiListItemButton-root"
+    ]
+   },
+   "structure": {
+    "lenA": 28,
+    "lenB": 28,
+    "lcs": 28,
+    "lcsRatio": 1,
+    "identical": true,
+    "maxDepthA": 9,
+    "maxDepthB": 9,
+    "tagsA": {
+     "div": 20,
+     "nav": 1,
+     "span": 7
+    },
+    "tagsB": {
+     "div": 20,
+     "nav": 1,
+     "span": 7
+    },
+    "rolesA": {
+     "button": 7
+    },
+    "rolesB": {
+     "button": 7
+    },
+    "idsA": 0,
+    "idsB": 0
+   }
+  },
+  "content": {
+   "countA": 3,
+   "countB": 3,
+   "aligned": 3,
+   "alignedBy": {
+    "path": 3,
+    "tagText": 0,
+    "pathTag": 0
+   },
+   "unalignedA": 0,
+   "unalignedB": 0,
+   "unalignedExamplesA": [],
+   "unalignedExamplesB": [],
+   "elementsWithAnyAttrChange": 3,
+   "kinds": {
+    "classTokens": {
+     "changed": 3,
+     "presentA": 3,
+     "presentB": 3,
+     "examples": [
+      {
+       "path": "button:1",
+       "tag": "button",
+       "text": "Save",
+       "before": "MuiButton-colorPrimary MuiButton-contained MuiButton-containedPrimary MuiButton-containedSizeMedium MuiButton-root MuiButton-sizeMedium MuiButtonBase-root css-74d805-MuiButtonBase-root-MuiButton-root",
+       "after": "MuiButton-colorPrimary MuiButton-contained MuiButton-root MuiButton-sizeMedium MuiButtonBase-root css-i572rh-MuiButtonBase-root-MuiButton-root"
+      },
+      {
+       "path": "button:2",
+       "tag": "button",
+       "text": "Cancel",
+       "before": "MuiButton-colorPrimary MuiButton-outlined MuiButton-outlinedPrimary MuiButton-outlinedSizeMedium MuiButton-root MuiButton-sizeMedium MuiButtonBase-root css-1blvszr-MuiButtonBase-root-MuiButton-root",
+       "after": "MuiButton-colorPrimary MuiButton-outlined MuiButton-root MuiButton-sizeMedium MuiButtonBase-root css-ghlk6w-MuiButtonBase-root-MuiButton-root"
+      },
+      {
+       "path": "button:3",
+       "tag": "button",
+       "text": "Delete",
+       "before": "MuiButton-colorError MuiButton-contained MuiButton-containedError MuiButton-containedSizeMedium MuiButton-root MuiButton-sizeMedium MuiButtonBase-root css-1f7qp0x-MuiButtonBase-root-MuiButton-root",
+       "after": "MuiButton-colorError MuiButton-contained MuiButton-root MuiButton-sizeMedium MuiButtonBase-root css-1x8vmgs-MuiButtonBase-root-MuiButton-root"
+      }
+     ]
+    },
+    "id": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "dataV": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "dataOther": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "aria": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "idref": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "role": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    },
+    "text": {
+     "changed": 0,
+     "presentA": 3,
+     "presentB": 3,
+     "examples": []
+    },
+    "otherAttrs": {
+     "changed": 0,
+     "presentA": 3,
+     "presentB": 3,
+     "examples": []
+    },
+    "styleLen": {
+     "changed": 0,
+     "presentA": 0,
+     "presentB": 0,
+     "examples": []
+    }
+   },
+   "tokenStats": {
+    "tokensA": 24,
+    "tokensB": 18,
+    "removed": 9,
+    "added": 3,
+    "kept": 15,
+    "reassigned": 0,
+    "distinctA": 15,
+    "distinctB": 10,
+    "distinctCommon": 7,
+    "onlyA": [
+     "MuiButton-containedPrimary",
+     "MuiButton-containedSizeMedium",
+     "css-74d805-MuiButtonBase-root-MuiButton-root",
+     "MuiButton-outlinedPrimary",
+     "MuiButton-outlinedSizeMedium",
+     "css-1blvszr-MuiButtonBase-root-MuiButton-root",
+     "MuiButton-containedError",
+     "css-1f7qp0x-MuiButtonBase-root-MuiButton-root"
+    ],
+    "onlyB": [
+     "css-i572rh-MuiButtonBase-root-MuiButton-root",
+     "css-ghlk6w-MuiButtonBase-root-MuiButton-root",
+     "css-1x8vmgs-MuiButtonBase-root-MuiButton-root"
+    ]
+   },
+   "structure": {
+    "lenA": 3,
+    "lenB": 3,
+    "lcs": 3,
+    "lcsRatio": 1,
+    "identical": true,
+    "maxDepthA": 0,
+    "maxDepthB": 0,
+    "tagsA": {
+     "button": 3
+    },
+    "tagsB": {
+     "button": 3
+    },
+    "rolesA": {},
+    "rolesB": {},
+    "idsA": 0,
+    "idsB": 0
+   }
+  }
+ },
+ "total": {
+  "countA": 42,
+  "countB": 42,
+  "aligned": 42,
+  "elementsWithAnyAttrChange": 16,
+  "kinds": {
+   "classTokens": {
+    "changed": 16,
+    "presentA": 42
+   },
+   "id": {
+    "changed": 0,
+    "presentA": 0
+   },
+   "dataV": {
+    "changed": 0,
+    "presentA": 0
+   },
+   "dataOther": {
+    "changed": 0,
+    "presentA": 0
+   },
+   "aria": {
+    "changed": 0,
+    "presentA": 6
+   },
+   "idref": {
+    "changed": 0,
+    "presentA": 0
+   },
+   "role": {
+    "changed": 0,
+    "presentA": 12
+   },
+   "text": {
+    "changed": 0,
+    "presentA": 41
+   },
+   "otherAttrs": {
+    "changed": 0,
+    "presentA": 14
+   },
+   "styleLen": {
+    "changed": 0,
+    "presentA": 5
+   }
+  },
+  "tokenStats": {
+   "tokensA": 162,
+   "removed": 23,
+   "added": 14,
+   "kept": 139,
+   "reassigned": 0
+  }
+ }
+}

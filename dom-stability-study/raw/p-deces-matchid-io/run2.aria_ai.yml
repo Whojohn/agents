@@ -1,0 +1,41 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - img "matchID Logo" [ref=e5]
+      - generic [ref=e7]:
+        - text: Fichier des décès
+        - paragraph [ref=e8]:
+          - text: Recherche libre parmi
+          - strong [ref=e9]: 27 millions de décès
+          - text: depuis 1970
+      - navigation "Menu principal" [ref=e11]:
+        - list [ref=e12]:
+          - listitem [ref=e13]:
+            - button " Recherche" [ref=e14] [cursor=pointer]
+          - listitem [ref=e15]:
+            - link "Appariement" [ref=e16] [cursor=pointer]:
+              - /url: /link
+          - listitem [ref=e17]:
+            - link "À propos" [ref=e18] [cursor=pointer]:
+              - /url: /about
+          - listitem [ref=e19]:
+            - button [ref=e20] [cursor=pointer]
+      - text: 
+  - main [ref=e26]:
+    - generic [ref=e28]:
+      - generic [ref=e34]:
+        - generic "Recherche avancée" [ref=e35]
+        - generic [ref=e42]:
+          - strong [ref=e44]: Recherche simplifiée
+          - generic [ref=e45]:
+            - generic [ref=e46]: Nom, prénom, date de naissance ou de décès
+            - textbox "Nom, prénom, date de naissance ou de décès" [ref=e48]:
+              - /placeholder: Pompidou Georges 02/04/1974
+      - generic [ref=e54]:
+        - paragraph [ref=e55]:
+          - link [ref=e56] [cursor=pointer]:
+            - /url: /search
+            - text: Recherchez parmi
+            - strong [ref=e57]: 27 millions de décès
+            - text: depuis 1970 dans les enregistrements officiels de l'INSEE
+        - paragraph [ref=e58]: 29357141 enregistrements, mise à jour le 09/12/2026 dernier décès enregistré le 30/11/2026 (2026-m11) deces-ui version 0.4.0-b0318e -api/1.0.0-k8s

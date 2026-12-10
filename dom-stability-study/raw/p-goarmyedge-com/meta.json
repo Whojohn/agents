@@ -1,0 +1,52 @@
+{
+ "slug": "p-goarmyedge-com",
+ "url": "https://www.goarmyedge.com/",
+ "measure_url": "",
+ "started": "2026-12-10T08:10:11.858Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://www.goarmyedge.com/",
+   "log": [
+    "goto 200 707ms",
+    "load: networkidle 1038ms",
+    "load: quiet 0ms"
+   ],
+   "n": 176,
+   "roots": 2,
+   "inter": 32,
+   "ms": 134
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://www.goarmyedge.com/",
+   "log": [
+    "goto 200 624ms",
+    "load: networkidle 1150ms",
+    "load: quiet 0ms"
+   ],
+   "n": 176,
+   "roots": 2,
+   "inter": 32,
+   "ms": 187
+  },
+  "run3": {
+   "status": "click-failed",
+   "choice": {
+    "kind": "a",
+    "href": "https://www.goarmyedge.com/football",
+    "text": "Football"
+   },
+   "error": "page.click: Timeout 10000ms exceeded."
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:10:32.813Z",
+ "result": "ok"
+}

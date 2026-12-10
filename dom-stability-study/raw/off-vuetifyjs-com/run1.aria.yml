@@ -1,0 +1,575 @@
+- banner:
+  - img
+  - link "Vuetify0 v1.4 is here New TimePicker and createCalendar, plus useDate without an adapter Read the post":
+    - /url: https://vtfy.link/announcing-vuetify0-v1-4
+    - text: Vuetify0 v1.4 is here New TimePicker and createCalendar, plus useDate without an adapter
+    - link "Read the post":
+      - /url: https://vtfy.link/announcing-vuetify0-v1-4
+    - button
+- navigation
+- banner:
+  - link:
+    - /url: /
+    - img
+  - button "SearchCtrl+K"
+  - link "Blog":
+    - /url: /en/blog/
+  - button "Learn"
+  - button "Support"
+  - button "Ecosystem"
+  - link "Playground":
+    - /url: https://play.vuetifyjs.com
+  - link "One":
+    - /url: /en/one/
+  - separator
+  - link:
+    - /url: https://store.vuetifyjs.com/?utm_source=vuetifyjs.com&utm_medium=toolbar
+  - link:
+    - /url: https://github.com/vuetifyjs/vuetify
+  - button
+  - button
+  - separator
+  - button "Login"
+- navigation:
+  - list:
+    - option "Introduction"
+    - option "Getting started"
+    - group:
+      - link "Installation":
+        - /url: /en/getting-started/installation/
+      - link "Vuetify MCP":
+        - /url: /en/getting-started/mcp/
+      - link "Frequently asked questions":
+        - /url: /en/getting-started/frequently-asked-questions/
+      - link "Wireframes":
+        - /url: /en/getting-started/wireframes/
+      - link "Unit testing":
+        - /url: /en/getting-started/unit-testing/
+      - link "Browser support":
+        - /url: /en/getting-started/browser-support/
+      - link "Upgrade guide":
+        - /url: /en/getting-started/upgrade-guide/
+      - link "Release notes":
+        - /url: /en/getting-started/release-notes/
+      - link "Contributing":
+        - /url: /en/getting-started/contributing/
+    - option "Features"
+    - option "Styles and animations"
+    - option "Common concepts"
+    - option "Components"
+    - option "API"
+    - option "Directives"
+    - option "Labs"
+    - option "Resources"
+    - option "About"
+  - separator
+  - link:
+    - /url: https://github.com/vuetifyjs/vuetify/commit/undefined
+  - link "4.4.0":
+    - /url: /en/getting-started/release-notes/?version=v4.4.0
+- navigation:
+  - text: Contents
+  - list:
+    - listitem:
+      - link "Installation":
+        - /url: /en/getting-started/installation/#installation
+    - listitem:
+      - link "Using Vite":
+        - /url: /en/getting-started/installation/#using-vite
+    - listitem:
+      - link "Using Nuxt 3":
+        - /url: /en/getting-started/installation/#using-nuxt-3
+    - listitem:
+      - link "Manual setup":
+        - /url: /en/getting-started/installation/#manual-setup
+    - listitem:
+      - link "vuetify-nuxt-module":
+        - /url: /en/getting-started/installation/#vuetify-nuxt-module
+    - listitem:
+      - link "Using Laravel":
+        - /url: /en/getting-started/installation/#using-laravel
+    - listitem:
+      - link "Using CDN":
+        - /url: /en/getting-started/installation/#using-cdn
+    - listitem:
+      - link "Using as ES Module with CDN":
+        - /url: /en/getting-started/installation/#using-as-es-module-with-cdn
+    - listitem:
+      - link "Using Vitepress":
+        - /url: /en/getting-started/installation/#using-vitepress
+    - listitem:
+      - link "Existing projects":
+        - /url: /en/getting-started/installation/#existing-projects
+    - listitem:
+      - link "Fonts":
+        - /url: /en/getting-started/installation/#fonts
+    - listitem:
+      - link "Option A — Install via @fontsource/roboto":
+        - /url: /en/getting-started/installation/#option-a-2014-install-via-40fontsource-roboto
+    - listitem:
+      - link "Option B — Install via unplugin-fonts + @fontsource (recommended)":
+        - /url: /en/getting-started/installation/#option-b-2014-install-via-unplugin-fonts-2b-40fontsource-recommended
+    - listitem:
+      - link "SSR caveats":
+        - /url: /en/getting-started/installation/#ssr-caveats
+    - listitem:
+      - link "Exposed exports":
+        - /url: /en/getting-started/installation/#exposed-exports
+    - listitem:
+      - link "JS / TS":
+        - /url: /en/getting-started/installation/#js-ts
+    - listitem:
+      - link "SASS":
+        - /url: /en/getting-started/installation/#sass
+    - listitem:
+      - link "Nightly Builds":
+        - /url: /en/getting-started/installation/#nightly-builds
+    - listitem:
+      - link "Questions":
+        - /url: /en/getting-started/installation/#questions
+  - link "Sponsors":
+    - /url: /en/introduction/sponsors-and-backers/
+  - link "DeepCloud AG":
+    - /url: https://www.deepcloud.swiss
+    - img "DeepCloud AG":
+      - img "DeepCloud AG"
+  - link "Abacus Research AG":
+    - /url: https://www.abacus.ch
+    - img "Abacus Research AG":
+      - img "Abacus Research AG"
+  - link "Hoop Corporate Services SA":
+    - /url: https://www.hoop.swiss
+    - img "Hoop Corporate Services SA":
+      - img "Hoop Corporate Services SA"
+  - link "Support":
+    - /url: /en/introduction/sponsors-and-backers/
+- button
+- main:
+  - heading "Get started with Vuetify 4" [level=1]
+  - paragraph: Get started with Vuetify, the world’s most popular Vue.js framework for building feature rich, blazing fast applications.
+  - link "Edit this page":
+    - /url: https://github.com/vuetifyjs/vuetify/edit/master/packages/docs/src/pages/en/getting-started/installation.md
+  - text: Copy Page as Markdown
+  - heading "Installation" [level=2]
+  - paragraph:
+    - text: Vuetify has support for multiple different installation paths with the most common scaffolding tool being
+    - link "create-vuetify":
+      - /url: https://github.com/vuetifyjs/create-vuetify
+  - paragraph: "For more information regarding supported package managers, please visit their official websites:"
+  - list:
+    - listitem:
+      - link "pnpm":
+        - /url: https://pnpm.io/
+    - listitem:
+      - link "yarn":
+        - /url: https://yarnpkg.com/
+    - listitem:
+      - link "npm":
+        - /url: https://npmjs.org/
+    - listitem:
+      - link "bun":
+        - /url: https://bun.sh/package-manager
+  - heading "Using Vite" [level=2]
+  - paragraph: "To get started with Vuetify 4, simply paste the following code into your terminal:"
+  - tablist:
+    - tab "pnpm" [selected]
+    - tab "yarn"
+    - tab "npm"
+    - tab "bun"
+  - code: pnpm create vuetify
+  - text: sh
+  - paragraph: This command prompts you with a few options before generating your scaffolded Vue / Vuetify 4 project.
+  - code: "success Installed \"create-vuetify@x.x.x\" with binaries: - create-vuetify ? Project name: ❯ vuetify-project // the folder to generate your application ? Use TypeScript?: ❯ No / Yes ? Would you like to install dependencies with yarn, npm, or pnpm?: ❯ yarn npm pnpm bun none"
+  - text: sh
+  - paragraph:
+    - text: After making your selections,
+    - link "create-vuetify":
+      - /url: https://github.com/vuetifyjs/create-vuetify
+    - text: will generate the structure for your new application.
+  - paragraph: "Once the scaffold is complete, start the vite development server by running the following commands:"
+  - code: cd vuetify-project pnpm dev
+  - text: sh ads via vuetify
+  - heading "Using Nuxt 3" [level=2]
+  - paragraph:
+    - link "Nuxt":
+      - /url: https://nuxt.com/
+    - text: is an open-source framework that has helpful features to quickly get you started with developing a full-stack Vue app, such as file-based routing, SSR and component auto-imports.
+  - heading "Manual setup" [level=3]
+  - paragraph:
+    - text: Nuxt is powered by Nitro and can be used with Vite or Webpack 5 bundlers, so the steps to get Vuetify working in Nuxt 3 are quite similar to
+    - link "the manual steps described below":
+      - /url: /en/getting-started/installation/#existing-projects
+    - text: .
+  - paragraph: "Start off creating a nuxt app by executing the following commands:"
+  - tablist:
+    - tab "pnpm" [selected]
+    - tab "yarn"
+    - tab "npm"
+    - tab "bun"
+  - code: "pnpx nuxi@latest init <project-name> cd <project-name> # Create a .npmrc file with shamefully-hoist=true pnpm install"
+  - text: sh
+  - paragraph: "and then install the required Vuetify modules as dependencies:"
+  - tablist:
+    - tab "pnpm" [selected]
+    - tab "yarn"
+    - tab "npm"
+    - tab "bun"
+  - code: pnpm i -D vuetify vite-plugin-vuetify pnpm i @mdi/font
+  - text: sh
+  - paragraph:
+    - text: Next, integrate the following entries into your
+    - code: nuxt.config.ts
+    - text: "file:"
+  - text: nuxt.config.ts
+  - code: "import vuetify, { transformAssetUrls } from 'vite-plugin-vuetify' export default defineNuxtConfig({ //... build: { transpile: ['vuetify'], }, vite: { plugins: [ // @ts-expect-error vuetify({ autoImport: true }), ], vue: { template: { transformAssetUrls, }, }, }, })"
+  - text: ts
+  - paragraph:
+    - text: Nuxt allows you to change its Vite config by using its built-in hook
+    - code: vite:extendConfig
+    - text: . In its callback function, add the Vuetify plugin to the array of Vite plugins. To resolve relative asset URLs that are passed to Vuetify components such as
+    - code: VImg
+    - text: (e.g.
+    - code: ~/assets/img/some.png
+    - text: ) the
+    - code: transformAssetUrls
+    - text: function needs to be added in the
+    - code: vite
+    - text: entry .
+  - paragraph:
+    - text: In the next step, initialize Vuetify and add it to the main Vue app instance. This can be done in the
+    - code: plugins
+    - text: folder as any plugin that is placed in this folder will be automatically loaded by Nuxt at startup.
+  - text: ~/plugins/vuetify.ts
+  - code: "// import this after install `@mdi/font` package import '@mdi/font/css/materialdesignicons.css' import 'vuetify/styles' import { createVuetify } from 'vuetify' export default defineNuxtPlugin((app) => { const vuetify = createVuetify({ // ... your configuration }) app.vueApp.use(vuetify) })"
+  - text: ts
+  - paragraph:
+    - text: Finally, add Vuetify’s root
+    - code: VApp
+    - text: component either in
+    - code: ~/app.vue
+    - text: or
+    - code: ~/layouts/default.vue
+    - text: ", for example:"
+  - text: app.vue
+  - code: <template> <NuxtLayout> <v-app> <NuxtPage /> </v-app> </NuxtLayout> </template>
+  - text: html
+  - paragraph: or
+  - text: ~/layouts/default.vue
+  - code: <template> <v-app> <!-- .... --> </v-app> </template>
+  - text: html
+  - paragraph: You should now have access to all Vuetify components and tools in the Nuxt app.
+  - heading "vuetify-nuxt-module" [level=3]
+  - paragraph:
+    - text: Alternatively, you can use the
+    - link "vuetify-nuxt-module":
+      - /url: https://github.com/vuetifyjs/nuxt-module
+    - text: (works only with Vite). The module is strongly opinionated and has a built-in default configuration out of the box. You can use it without any configuration, and it will work for most use cases.
+  - paragraph:
+    - text: Check the
+    - link "documentation":
+      - /url: https://nuxt.vuetifyjs.com/
+    - text: for more information on how to use it.
+  - heading "Using Laravel" [level=2]
+  - paragraph:
+    - text: The
+    - code: createApp()
+    - text: setup may differ, especially if your Laravel application uses
+    - link "inertiajs":
+      - /url: https://inertiajs.com/docs/v3/installation/client-side-setup
+    - text: . As long as you chain with
+    - code: .use()
+    - text: ", Vuetify should be properly registered and available."
+  - text: resources/js/app.ts
+  - code: "import { createApp } from 'vue' // Vuetify import '@mdi/font/css/materialdesignicons.css' import 'vuetify/styles' import { createVuetify } from 'vuetify' const app = createApp() // Register Vuetify as plugin const vuetify = createVuetify() app.use(vuetify).mount(\"#app\")"
+  - text: js vite-config.ts
+  - code: "import vuetify from 'vite-plugin-vuetify' // ... other imports export default defineConfig({ plugins: [ // ... other plugins vuetify({ autoImport: true }), ], })"
+  - text: js
+  - paragraph:
+    - text: If font is defined at
+    - code: resources/views/app.blade.php
+    - text: ", Vuetify’s font settings will not take effect."
+  - heading "Using CDN" [level=2]
+  - paragraph:
+    - text: We recommend using the latest version of Vuetify 4 from
+    - link "jsdelivr":
+      - /url: https://www.jsdelivr.com/
+    - text: . All components and styles are included.
+  - paragraph:
+    - code: https://cdn.jsdelivr.net/npm/vuetify@4.4.0/dist/vuetify.min.css
+  - paragraph:
+    - code: https://cdn.jsdelivr.net/npm/vuetify@4.4.0/dist/vuetify.min.js
+  - paragraph: "Remember to include additional script for Vue.js. See full example below:"
+  - code: "<!DOCTYPE html> <html> <head> <meta charset=\"utf-8\"> <meta name=\"viewport\" content=\"width=device-width\"> <!-- ... --> <link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/vuetify@{{ version }]/dist/vuetify.min.css\" /> </head> <body> <div id=\"app\"> <v-app> <v-container> <v-text-field label=\"My field\" /> </v-container> </v-app> </div> <script src=\"https://cdn.jsdelivr.net/npm/vue@{{ version }}/dist/vue.global.prod.js\"></script> <script src=\"https://cdn.jsdelivr.net/npm/vuetify@{{ version }}/dist/vuetify.min.js\"></script> <script> const { createApp } = Vue const { createVuetify } = Vuetify const vuetify = createVuetify() const app = createApp() app.use(vuetify).mount('#app') </script> </body> </html>"
+  - text: html
+  - heading "Using as ES Module with CDN" [level=2]
+  - paragraph:
+    - text: To import Vuetify (and Vue) using an
+    - link "import map":
+      - /url: https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/script/type/importmap
+    - text: you can use the same CDN but contain it in a ES module without tooling
+  - alert:
+    - paragraph:
+      - text: Unlike regular CDN links, import map expects
+      - code: .../vuetify.esm.js
+      - text: (
+      - strong: "*esm.js"
+      - text: instead of
+      - strong: "*.min.js"
+      - text: )
+  - code: "<head> <link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/vuetify@{{ version }}/dist/vuetify.min.css\" /> <link rel=\"stylesheet\" href=\"https://cdn.jsdelivr.net/npm/@mdi/font@latest/css/materialdesignicons.min.css\" /> <link rel=\"stylesheet\" href=\"https://fonts.bunny.net/css?family=roboto:400,500,700\" /> <script type=\"importmap\"> { \"imports\": { \"vue\": \"https://cdn.jsdelivr.net/npm/vue@latest/dist/vue.esm-browser.js\", \"vuetify\": \"https://cdn.jsdelivr.net/npm/vuetify@{{ version }}/dist/vuetify.esm.js\" } } </script> </head>"
+  - text: html
+  - code: "<script type=\"module\"> import { createApp, ref, computed } from \"vue\" import { createVuetify } from \"vuetify\" //... setup as usual </script>"
+  - text: html
+  - heading "Using Vitepress" [level=2]
+  - paragraph: You can use Vuetify’s components in your Vitepress static site.
+  - paragraph: After initializing your Vitepress project, add Vuetify to your dependencies
+  - tablist:
+    - tab "pnpm" [selected]
+    - tab "yarn"
+    - tab "npm"
+    - tab "bun"
+  - code: pnpm i vuetify
+  - text: sh
+  - paragraph:
+    - text: Then, in your
+    - code: .vitepress/theme/index.ts
+  - code: "import DefaultTheme from 'vitepress/theme' import 'vuetify/styles' import * as components from 'vuetify/components' import * as directives from 'vuetify/directives' import { createVuetify } from 'vuetify' const vuetify = createVuetify({ components, directives }) export default { extends: DefaultTheme, enhanceApp({ app }) { app.use(vuetify) }, }"
+  - text: ts
+  - heading "Existing projects" [level=2]
+  - paragraph: Follow these steps if for example you are adding Vuetify to an existing project, or simply do not want to use a scaffolding tool.
+  - tablist:
+    - tab "pnpm" [selected]
+    - tab "yarn"
+    - tab "npm"
+    - tab "bun"
+  - code: pnpm i vuetify
+  - text: sh
+  - alert:
+    - paragraph:
+      - strong: "TIP:"
+    - paragraph:
+      - text: If you are upgrading from an earlier version of Vuetify, make sure to check out our
+      - link "Upgrade Guide":
+        - /url: /en/getting-started/upgrade-guide/
+  - paragraph: In the file where you create the Vue application, add the following code
+  - code: "import { createApp } from 'vue' // Vuetify import 'vuetify/styles' import { createVuetify } from 'vuetify' import * as components from 'vuetify/components' import * as directives from 'vuetify/directives' // Components import App from './App.vue' const vuetify = createVuetify({ components, directives, }) createApp(App).use(vuetify).mount('#app')"
+  - text: js
+  - paragraph:
+    - text: This will include all components and directives regardless of whether or not you are using them. If you instead only want to include used components, have a look at the
+    - link "Vite":
+      - /url: https://npmjs.com/package/vite-plugin-vuetify
+    - text: or
+    - link "Webpack":
+      - /url: https://npmjs.com/package/webpack-plugin-vuetify
+    - text: plugins, depending on your setup. The plugins also makes it possible to customize SCSS variables.
+  - paragraph:
+    - text: Lastly, do not forget to install
+    - link "icons":
+      - /url: /en/features/icon-fonts/
+    - text: .
+  - heading "Fonts" [level=2]
+  - paragraph:
+    - text: Vuetify uses Roboto as its default font. To ensure your project renders correctly, you need to add the Roboto font yourself. We recommend using @fontsource/roboto or bundling with unplugin-fonts which is the default used in
+    - link "vuetify-create":
+      - /url: https://github.com/vuetifyjs/create
+    - text: installations.
+  - heading "Option A — Install via @fontsource/roboto" [level=3]
+  - tablist:
+    - tab "pnpm" [selected]
+    - tab "yarn"
+    - tab "npm"
+    - tab "bun"
+  - code: pnpm i @fontsource/roboto
+  - text: sh
+  - paragraph: "Then import the styles you need in your main.ts or main.js:"
+  - code: import '@fontsource/roboto/100.css' import '@fontsource/roboto/300.css' import '@fontsource/roboto/400.css' import '@fontsource/roboto/500.css' import '@fontsource/roboto/700.css' import '@fontsource/roboto/900.css' /* optional italic styles */ import '@fontsource/roboto/100-italic.css' import '@fontsource/roboto/300-italic.css' import '@fontsource/roboto/400-italic.css' import '@fontsource/roboto/500-italic.css' import '@fontsource/roboto/700-italic.css' import '@fontsource/roboto/900-italic.css'
+  - text: js
+  - heading "Option B — Install via unplugin-fonts + @fontsource (recommended)" [level=3]
+  - tablist:
+    - tab "pnpm" [selected]
+    - tab "yarn"
+    - tab "npm"
+    - tab "bun"
+  - code: pnpm i --save-dev unplugin-fonts pnpm i @fontsource/roboto
+  - text: sh
+  - paragraph: "Update your vite.config.ts:"
+  - code: "import { defineConfig } from 'vite' import ViteFonts from 'unplugin-fonts/vite' export default defineConfig({ plugins: [ ViteFonts({ fontsource: { families: [ { name: 'Roboto', weights: [100, 300, 400, 500, 700, 900], styles: ['normal', 'italic'], }, ], }, }), ], })"
+  - text: ts
+  - paragraph: "And import the generated CSS once in your main.ts or main.js:"
+  - code: import 'unfonts.css'
+  - text: ts
+  - heading "SSR caveats" [level=2]
+  - paragraph:
+    - text: Vue 3 has no way to automatically detect if SSR is used — so nuxt, gridsome, and other SSR frameworks must manually set the
+    - code: ssr
+    - text: option to
+    - code: "true"
+    - text: in order to properly render the application.
+  - text: src/plugins/vuetify.js
+  - code: "import '@mdi/font/css/materialdesignicons.css' import 'vuetify/styles' const vuetify = createVuetify({ ssr: true, })"
+  - text: js
+  - heading "Exposed exports" [level=2]
+  - paragraph: "The following export paths exist for the Vuetify framework:"
+  - heading "JS / TS" [level=3]
+  - table:
+    - rowgroup:
+      - row "Name Description":
+        - columnheader "Name"
+        - columnheader "Description"
+    - rowgroup:
+      - row "vuetify Main entry point. Contains createVuetify() and public composables.":
+        - cell "vuetify":
+          - code: vuetify
+        - cell "Main entry point. Contains createVuetify() and public composables.":
+          - text: Main entry point. Contains
+          - code: createVuetify()
+          - text: and public composables.
+      - row "vuetify/styles Precompiled global CSS (reset, utilities, etc.), no component styles. Will be redirected to SASS if styles.configFile is set in vite or webpack.":
+        - cell "vuetify/styles":
+          - code: vuetify/styles
+        - cell "Precompiled global CSS (reset, utilities, etc.), no component styles. Will be redirected to SASS if styles.configFile is set in vite or webpack.":
+          - text: Precompiled global CSS (reset, utilities, etc.), no component styles. Will be redirected to SASS if
+          - code: styles.configFile
+          - text: is set in vite or webpack.
+      - row "vuetify/components All components. Not recommended as it will include all components during development, slowing down your build.":
+        - cell "vuetify/components":
+          - code: vuetify/components
+        - cell "All components. Not recommended as it will include all components during development, slowing down your build."
+      - row "vuetify/components/<name> Individual components. Grouped by top-level name, for example VListItem, VListGroup, and VListItemTitle are all in vuetify/components/VList.":
+        - cell "vuetify/components/<name>":
+          - code: vuetify/components/<name>
+        - cell "Individual components. Grouped by top-level name, for example VListItem, VListGroup, and VListItemTitle are all in vuetify/components/VList.":
+          - text: Individual components. Grouped by top-level name, for example VListItem, VListGroup, and VListItemTitle are all in
+          - code: vuetify/components/VList
+          - text: .
+      - row "vuetify/directives All directives.":
+        - cell "vuetify/directives":
+          - code: vuetify/directives
+        - cell "All directives."
+      - row "vuetify/directives/<name> Individual directives.":
+        - cell "vuetify/directives/<name>":
+          - code: vuetify/directives/<name>
+        - cell "Individual directives."
+      - row "vuetify/blueprints/<name> Preset collections of prop defaults.":
+        - cell "vuetify/blueprints/<name>":
+          - code: vuetify/blueprints/<name>
+        - cell "Preset collections of prop defaults."
+      - row "vuetify/locale Translations for strings in vuetify components. Each language is a named export.":
+        - cell "vuetify/locale":
+          - code: vuetify/locale
+        - cell "Translations for strings in vuetify components. Each language is a named export."
+      - row "vuetify/locale/adapters/<name> Adapters to retrieve translations from other libraries such as vue-i18n.":
+        - cell "vuetify/locale/adapters/<name>":
+          - code: vuetify/locale/adapters/<name>
+        - cell "Adapters to retrieve translations from other libraries such as vue-i18n."
+      - row "vuetify/iconsets/<name> Icon presets, see Icon Fonts":
+        - cell "vuetify/iconsets/<name>":
+          - code: vuetify/iconsets/<name>
+        - cell "Icon presets, see Icon Fonts":
+          - text: Icon presets, see
+          - link "Icon Fonts":
+            - /url: /en/features/icon-fonts/
+  - heading "SASS" [level=3]
+  - paragraph:
+    - text: See
+    - link "SASS Variables":
+      - /url: /en/features/sass-variables/
+    - text: for more information.
+  - table:
+    - rowgroup:
+      - row "Name Description":
+        - columnheader "Name"
+        - columnheader "Description"
+    - rowgroup:
+      - row "vuetify Global CSS (reset, utilities, etc.), no component styles. Equivalent to vuetify/styles in JS.":
+        - cell "vuetify":
+          - code: vuetify
+        - cell "Global CSS (reset, utilities, etc.), no component styles. Equivalent to vuetify/styles in JS.":
+          - text: Global CSS (reset, utilities, etc.), no component styles. Equivalent to
+          - code: vuetify/styles
+          - text: in JS.
+      - row "vuetify/settings All SASS variables, including component variables.":
+        - cell "vuetify/settings":
+          - code: vuetify/settings
+        - cell "All SASS variables, including component variables."
+      - row "vuetify/tools Mixins and functions.":
+        - cell "vuetify/tools":
+          - code: vuetify/tools
+        - cell "Mixins and functions."
+  - heading "Nightly Builds" [level=2]
+  - paragraph:
+    - text: The three development branches (
+    - code: master
+    - text: ","
+    - code: dev
+    - text: ", and"
+    - code: next
+    - text: ) are automatically published to NPM at 1200 UTC under the
+    - link "@vuetify/nightly":
+      - /url: https://www.npmjs.com/package/@vuetify/nightly?activeTab=versions
+      - code: "@vuetify/nightly"
+    - text: namespace. They may be outdated or buggy and are therefore not officially supported and are only supplied for testing purposes. These builds can be installed with a
+    - link "package alias":
+      - /url: https://docs.npmjs.com/cli/v8/commands/npm-install#:~:text=Install%20a%20package%20under%20a%20custom%20alias
+    - text: .
+  - table:
+    - rowgroup:
+      - row "Branch name Purpose package.json entry Changelog":
+        - columnheader "Branch name"
+        - columnheader "Purpose"
+        - columnheader "package.json entry"
+        - columnheader "Changelog"
+    - rowgroup:
+      - 'row "master Bug fixes \"vuetify\": \"npm:@vuetify/nightly@latest\" Changelog"':
+        - cell "master":
+          - code: master
+        - cell "Bug fixes"
+        - 'cell "\"vuetify\": \"npm:@vuetify/nightly@latest\""':
+          - code: "\"vuetify\": \"npm:@vuetify/nightly@latest\""
+        - cell "Changelog":
+          - link "Changelog":
+            - /url: https://unpkg.com/@vuetify/nightly@latest/CHANGELOG.md
+      - 'row "dev New features \"vuetify\": \"npm:@vuetify/nightly@dev\" Changelog"':
+        - cell "dev":
+          - code: dev
+        - cell "New features"
+        - 'cell "\"vuetify\": \"npm:@vuetify/nightly@dev\""':
+          - code: "\"vuetify\": \"npm:@vuetify/nightly@dev\""
+        - cell "Changelog":
+          - link "Changelog":
+            - /url: https://unpkg.com/@vuetify/nightly@dev/CHANGELOG.md
+      - 'row "next Breaking changes \"vuetify\": \"npm:@vuetify/nightly@next\" Changelog"':
+        - cell "next":
+          - code: next
+        - cell "Breaking changes"
+        - 'cell "\"vuetify\": \"npm:@vuetify/nightly@next\""':
+          - code: "\"vuetify\": \"npm:@vuetify/nightly@next\""
+        - cell "Changelog":
+          - link "Changelog":
+            - /url: https://unpkg.com/@vuetify/nightly@next/CHANGELOG.md
+  - code: "\"devDependencies\": { - \"vuetify\": \"^3.3.0\" + \"vuetify\": \"npm:@vuetify/nightly@3.3.0-master.2023-05-21\" }"
+  - heading "Questions" [level=2]
+  - paragraph:
+    - text: Have a question that belongs here? Tell us in our
+    - link "Discord Community":
+      - /url: https://community.vuetifyjs.com/
+    - text: or create a request on our
+    - link "Issue Generator":
+      - /url: https://issues.vuetifyjs.com/
+    - text: .
+  - heading "Ready for more?" [level=2]
+  - text: Continue your learning with related content selected by the
+  - link "Team":
+    - /url: /en/about/meet-the-team/
+  - text: or move between pages by using the navigation links below.
+  - link "Contributing Getting started":
+    - /url: /en/getting-started/contributing/
+  - link "Roadmap Introduction":
+    - /url: /en/introduction/roadmap/
+  - link "Release notes Getting started":
+    - /url: /en/getting-started/release-notes/
+  - separator
+  - link "For Enterprise":
+    - /url: /en/introduction/enterprise-support/
+  - link "Vuetify MCP":
+    - /url: /en/getting-started/mcp/

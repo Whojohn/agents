@@ -1,0 +1,65 @@
+{
+ "slug": "off-react-spectrum-adobe-com--react-aria-components-html",
+ "url": "https://react-spectrum.adobe.com/react-aria/components.html",
+ "measure_url": "",
+ "started": "2026-12-10T08:02:35.975Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://react-aria.adobe.com/",
+   "log": [
+    "goto 200 1476ms",
+    "load: networkidle 767ms",
+    "load: quiet 0ms"
+   ],
+   "n": 2976,
+   "roots": 1,
+   "inter": 211,
+   "ms": 780
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://react-aria.adobe.com/",
+   "log": [
+    "goto 200 437ms",
+    "load: networkidle 1442ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 1ms",
+    "run3-forward: quiet 0ms",
+    "run3-back: networkidle 1ms",
+    "run3-back: quiet 803ms"
+   ],
+   "n": 2976,
+   "roots": 1,
+   "inter": 211,
+   "ms": 952
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://react-aria.adobe.com/getting-started",
+    "text": "Docs"
+   },
+   "backMethod": "click-nav-link",
+   "endUrl": "https://react-aria.adobe.com/",
+   "startUrl": "https://react-aria.adobe.com/",
+   "cap": {
+    "n": 2976,
+    "roots": 1,
+    "inter": 211,
+    "ms": 830
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:02:55.214Z",
+ "result": "ok"
+}

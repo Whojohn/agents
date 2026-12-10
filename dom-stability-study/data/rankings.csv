@@ -1,0 +1,71 @@
+category,rank_in_category,in_top10,package,last_month_downloads,period_start,period_end,github_repo,github_stars,stars_source,stars_api_github_search,latest_version,deprecated,candidate_source,eligible,note
+A,1,True,react,1171508824,2026-11-09,2026-12-08,react/react,252541,ungh.cc,252501,19.3.1,,user,True,
+A,2,True,next,398691438,2026-11-09,2026-12-08,vercel/next.js,144063,ungh.cc,144056,16.5.1,,user,True,
+A,,False,react-router,346988028,2026-11-09,2026-12-08,remix-run/react-router,56666,ungh.cc,56668,8.5.4,,added,False,排除R2：主要是路由库（库模式与框架模式下载量无法区分）；State of JS 2025 meta-frameworks 中仅为 write-in(29)
+A,3,True,preact,262810476,2026-11-09,2026-12-08,preactjs/preact,39048,ungh.cc,39043,11.3.0,,user,True,
+A,4,True,vue,115487717,2026-11-09,2026-12-08,vuejs/core,55312,ungh.cc,55217,3.5.47,,user,True,
+A,5,True,jquery,75919675,2026-11-09,2026-12-08,jquery/jquery,60064,ungh.cc,60063,4.1.0,,user,True,
+A,,False,@tanstack/react-start,65848302,2026-11-09,2026-12-08,TanStack/router,15505,ungh.cc,15507,1.170.1,,added,False,排除R3：State of JS 2025 仅为 write-in(235)，非主列表；且月下载量 2026-03→06 从 2.6M 涨到 78.5M（约30倍），疑似依赖/脚手架拉高
+A,6,True,solid-js,55276034,2026-11-09,2026-12-08,solidjs/solid,37130,ungh.cc,37132,2.0.5,,user,True,
+A,7,True,astro,54309927,2026-11-09,2026-12-08,withastro/astro,64675,ungh.cc,64675,7.4.14,,user,True,
+A,8,True,svelte,44848274,2026-11-09,2026-12-08,sveltejs/svelte,90358,ungh.cc,90279,5.60.2,,user,True,
+A,9,True,lit,44488708,2026-11-09,2026-12-08,lit/lit,21923,ungh.cc,21925,3.3.3,,user,True,
+A,10,True,@angular/core,37116015,2026-11-09,2026-12-08,angular/angular,101760,ungh.cc,101676,22.3.3,,user,True,
+A,11,False,@sveltejs/kit,21799850,2026-11-09,2026-12-08,sveltejs/kit,20940,ungh.cc,20938,3.5.2,,user,True,
+A,12,False,nuxt,15540151,2026-11-09,2026-12-08,nuxt/nuxt,61215,ungh.cc,61210,4.7.1,,user,True,
+A,13,False,@stencil/core,9015714,2026-11-09,2026-12-08,stenciljs/core,13165,ungh.cc,13166,4.45.6,,added,True,State of JS 2024/2025 front-end frameworks 主列表；Web Components 编译器（Shadow DOM）
+A,14,False,@docusaurus/core,8875714,2026-11-09,2026-12-08,meta/docusaurus,66876,ungh.cc,66889,3.10.2,,added,True,State of JS 2024/2025 meta-frameworks 主列表；文档站生成器
+A,,False,vitepress,8533765,2026-11-09,2026-12-08,vuejs/vitepress,18573,ungh.cc,18575,1.6.4,,added,False,排除R3：未出现在任何调查主列表
+A,15,False,alpinejs,4951050,2026-11-09,2026-12-08,alpinejs/alpine,32065,ungh.cc,32063,3.17.6,,user,True,
+A,,False,@remix-run/react,3987868,2026-11-09,2026-12-08,remix-run/remix,33577,ungh.cc,33570,2.17.5,,added,False,排除R1：Remix 已并入 react-router（旧包名）
+A,16,False,htmx.org,2384115,2026-11-09,2026-12-08,bigskysoftware/htmx,49674,ungh.cc,49674,2.0.11,,user,True,
+A,,False,ember-source,1728017,2026-11-09,2026-12-08,emberjs/ember.js,22570,ungh.cc,22568,7.4.2,,added,False,排除R3：State of JS 2024/2025 仅为 write-in
+A,17,False,gatsby,1411895,2026-11-09,2026-12-08,gatsbyjs/gatsby,55914,ungh.cc,55912,5.16.1,,added,True,State of JS 2025 meta-frameworks 主列表
+B,,False,postcss,1880507958,2026-11-09,2026-12-08,postcss/postcss,28982,ungh.cc,28978,8.5.34,,added,False,排除R2：CSS 转换框架，几乎所有构建链间接安装，不是可在 DOM 上体现的样式写法（若计入将排第1）
+B,1,True,tailwindcss,806786262,2026-11-09,2026-12-08,tailwindlabs/tailwindcss,99240,ungh.cc,99242,4.3.5,,user,True,
+B,2,True,styled-jsx,367391698,2026-11-09,2026-12-08,vercel/styled-jsx,7768,ungh.cc,7768,5.1.7,,user,True,
+B,,False,@tailwindcss/vite,304329884,2026-11-09,2026-12-08,tailwindlabs/tailwindcss,99240,ungh.cc,99242,4.3.5,,added,False,排除R1：与 tailwindcss 同一项目（v4 的 Vite 插件），不可重复计数
+B,3,True,sass,191583265,2026-11-09,2026-12-08,sass/dart-sass,4243,ungh.cc,4243,1.109.0,,user,True,
+B,4,True,@emotion/react,125101732,2026-11-09,2026-12-08,emotion-js/emotion,18047,ungh.cc,18044,11.14.0,,user,True,
+B,,False,@emotion/styled,80729035,2026-11-09,2026-12-08,emotion-js/emotion,18047,ungh.cc,18044,11.14.1,,added,False,排除R1：与 @emotion/react 同一项目
+B,5,True,styled-components,64058063,2026-11-09,2026-12-08,styled-components/styled-components,41044,ungh.cc,41043,6.7.0,,user,True,
+B,6,True,less,63058931,2026-11-09,2026-12-08,less/less.js,17002,ungh.cc,17003,4.9.1,,user,True,
+B,,False,sass-embedded,49257752,2026-11-09,2026-12-08,sass/embedded-host-node,231,ungh.cc,231,1.109.0,,added,False,排除R1：与 sass 同一项目
+B,7,True,bootstrap,35311555,2026-11-09,2026-12-08,twbs/bootstrap,175175,ungh.cc,175179,5.3.9,,user,True,
+B,,False,stylus,15718759,2026-11-09,2026-12-08,stylus/stylus,11318,ungh.cc,11318,0.64.0,,added,False,排除R4：最后一次发布 2024-10-20，超过12个月
+B,8,True,@vanilla-extract/css,15044803,2026-11-09,2026-12-08,vanilla-extract-css/vanilla-extract,10460,ungh.cc,10460,1.21.3,,user,True,
+B,,False,jss,12675820,2026-11-09,2026-12-08,cssinjs/jss,7039,ungh.cc,7039,10.10.0,,added,False,排除R4：最后一次发布 2023-02-09；下载主要来自旧版 MUI v4
+B,9,True,@stylexjs/stylex,11550392,2026-11-09,2026-12-08,meta/stylex,10560,ungh.cc,10560,0.19.2,,added,True,State of CSS 2025 CSS-in-JS 主列表(48)
+B,10,True,@pandacss/dev,3832935,2026-11-09,2026-12-08,chakra-ui/panda,6271,ungh.cc,6272,2.6.0,,user,True,
+B,11,False,unocss,3726459,2026-11-09,2026-12-08,unocss/unocss,19000,ungh.cc,19000,66.14.0,,user,True,
+C,1,True,@radix-ui/react-dialog,427794607,2026-11-09,2026-12-08,radix-ui/primitives,19834,ungh.cc,19835,1.3.4,,user,True,
+C,,False,@base-ui/react,136530381,2026-11-09,2026-12-08,mui/base-ui,11600,ungh.cc,11606,1.9.0,,added,False,排除R3：State of React 2025 仅为 write-in(49)；月下载量 2025-12→2026-11 从 0.3M 涨到 127.6M
+C,,False,radix-ui,124754542,2026-11-09,2026-12-08,radix-ui/primitives,19834,ungh.cc,19835,1.8.4,,added,False,排除R1：与 @radix-ui/react-dialog 同属 radix-ui/primitives（单包形式），按用户指定用 react-dialog 代表
+C,2,True,@mui/material,64334100,2026-11-09,2026-12-08,mui/material-ui,99472,ungh.cc,99473,9.6.0,,user,True,
+C,3,True,@headlessui/react,43210620,2026-11-09,2026-12-08,tailwindlabs/headlessui,28859,ungh.cc,28859,2.2.10,,user,True,
+C,4,True,react-aria-components,38776511,2026-11-09,2026-12-08,adobe/react-spectrum,16119,ungh.cc,16123,1.23.0,,added,True,State of React 2025 component libraries 主列表(React Aria)
+C,5,True,antd,23304082,2026-11-09,2026-12-08,ant-design/ant-design,100536,ungh.cc,100538,6.7.3,,user,True,
+C,6,True,@mantine/core,16676752,2026-11-09,2026-12-08,mantinedev/mantine,32093,ungh.cc,32097,9.9.0,,user,True,
+C,7,True,@angular/material,14326645,2026-11-09,2026-12-08,angular/components,25049,ungh.cc,25049,22.3.2,,added,True,Angular 官方组件库；用户列表中没有任何 Angular 组件库，而 @angular/core 在 A 类前10
+C,8,True,@chakra-ui/react,10039786,2026-11-09,2026-12-08,chakra-ui/chakra-ui,40791,ungh.cc,40791,3.38.0,,user,True,
+C,,False,@adobe/react-spectrum,9375876,2026-11-09,2026-12-08,adobe/react-spectrum,16119,ungh.cc,16123,3.47.8,,added,False,排除R3：未出现在调查主列表
+C,,False,@ariakit/react,9261130,2026-11-09,2026-12-08,ariakit/ariakit,8671,ungh.cc,8674,0.4.44,,added,False,排除R3：State of React 2025 仅为 write-in(7)；被 @wordpress/components 依赖
+C,9,True,react-bootstrap,7399121,2026-11-09,2026-12-08,react-bootstrap/react-bootstrap,22613,ungh.cc,22616,2.10.10,,user,True,
+C,,False,@ark-ui/react,6439081,2026-11-09,2026-12-08,chakra-ui/ark,5506,ungh.cc,5506,5.40.1,,added,False,排除R3：State of React 2025 仅为 write-in(9)；是 @chakra-ui/react v3 的依赖（registry 已核实）
+C,,False,daisyui,6388329,2026-11-09,2026-12-08,saadeghi/daisyui,43149,ungh.cc,43151,5.8.3,,added,False,排除R3：State of React 2025 仅为 write-in(19)；Tailwind 插件
+C,10,True,vuetify,6091474,2026-11-09,2026-12-08,vuetifyjs/vuetify,41063,ungh.cc,41063,4.4.0,,user,True,
+C,11,False,primevue,4882752,2026-11-09,2026-12-08,primefaces/primevue,14454,ungh.cc,14453,5.0.6,,user,True,
+C,12,False,@heroui/react,4826130,2026-11-09,2026-12-08,heroui-inc/heroui,31390,ungh.cc,31394,3.2.9,,user,True,
+C,13,False,primeng,4025252,2026-11-09,2026-12-08,primefaces/primeng,12488,ungh.cc,12487,22.1.6,,added,True,PrimeFaces 的 Angular 版；与 primevue/primereact 同族，供参考
+C,14,False,element-plus,3851306,2026-11-09,2026-12-08,element-plus/element-plus,27902,ungh.cc,27903,2.14.9,,user,True,
+C,,False,@fluentui/react-components,2793108,2026-11-09,2026-12-08,microsoft/fluentui,20463,ungh.cc,20463,9.75.3,,added,False,排除R3：State of React 2025 仅为 write-in(9)
+C,15,False,quasar,2550278,2026-11-09,2026-12-08,quasarframework/quasar,27199,ungh.cc,27199,2.36.0,,user,True,
+C,16,False,primereact,1824905,2026-11-09,2026-12-08,primefaces/primereact,8310,ungh.cc,8311,11.2.4,,user,True,
+C,17,False,ng-zorro-antd,1044521,2026-11-09,2026-12-08,NG-ZORRO/ng-zorro-antd,9202,ungh.cc,9203,22.2.1,,added,True,Ant Design 的 Angular 实现，中后台常见，供参考
+C,18,False,ant-design-vue,1034775,2026-11-09,2026-12-08,vueComponent/ant-design-vue,21746,ungh.cc,21746,4.2.6,,user,True,
+C,19,False,naive-ui,946738,2026-11-09,2026-12-08,tusen-ai/naive-ui,18636,ungh.cc,18636,2.45.3,,user,True,
+C,20,False,element-ui,796860,2026-11-09,2026-12-08,ElemeFE/element,53958,ungh.cc,53957,2.15.14,,user,True,
+C,21,False,vant,740236,2026-11-09,2026-12-08,youzan/vant,24434,ungh.cc,24435,4.10.2,,user,True,
+C,22,False,@arco-design/web-react,449205,2026-11-09,2026-12-08,arco-design/arco-design,5786,ungh.cc,5786,2.66.19,,user,True,
+C,23,False,tdesign-vue-next,215071,2026-11-09,2026-12-08,Tencent/tdesign-vue-next,2212,ungh.cc,2212,1.21.1,,user,True,
+C,24,False,layui,31929,2026-11-09,2026-12-08,layui/layui,30601,ungh.cc,30603,2.13.9,,user,True,

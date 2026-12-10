@@ -1,0 +1,29 @@
+{
+ "slug": "p-housing-com",
+ "url": "https://housing.com/",
+ "measure_url": "",
+ "started": "2026-12-10T08:28:06.109Z",
+ "runs": {
+  "run1": {
+   "status": "blocked",
+   "http": 406,
+   "blocked": true,
+   "reasons": [
+    "http 406"
+   ],
+   "title": "Security Alert",
+   "textLen": 808,
+   "log": [
+    "goto 406 138ms",
+    "load: networkidle 714ms",
+    "load: quiet 0ms"
+   ]
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "result": "skipped: http 406"
+}

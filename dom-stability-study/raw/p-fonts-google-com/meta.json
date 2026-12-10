@@ -1,0 +1,65 @@
+{
+ "slug": "p-fonts-google-com",
+ "url": "https://fonts.google.com/",
+ "measure_url": "",
+ "started": "2026-12-10T08:09:54.489Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://fonts.google.com/",
+   "log": [
+    "goto 200 596ms",
+    "load: networkidle 2131ms",
+    "load: quiet 0ms"
+   ],
+   "n": 1620,
+   "roots": 6,
+   "inter": 140,
+   "ms": 678
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://fonts.google.com/",
+   "log": [
+    "goto 200 1137ms",
+    "load: networkidle 1738ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 0ms",
+    "run3-forward: quiet 1203ms",
+    "run3-back: networkidle 0ms",
+    "run3-back: quiet 502ms"
+   ],
+   "n": 1620,
+   "roots": 6,
+   "inter": 140,
+   "ms": 698
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://fonts.google.com/noto",
+    "text": "language\nNoto"
+   },
+   "backMethod": "click-nav-link",
+   "endUrl": "https://fonts.google.com/",
+   "startUrl": "https://fonts.google.com/",
+   "cap": {
+    "n": 1616,
+    "roots": 6,
+    "inter": 139,
+    "ms": 446
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:10:15.412Z",
+ "result": "ok"
+}

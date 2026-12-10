@@ -1,0 +1,265 @@
+- link "Radix Homepage":
+  - /url: /
+  - img
+  - text: Radix Homepage
+- link "Made by WorkOS":
+  - /url: https://workos.com
+- link "Themes":
+  - /url: /
+- link "Primitives":
+  - /url: /primitives
+- link "Icons":
+  - /url: /icons
+- link "Colors":
+  - /url: /colors
+- link "Documentation":
+  - /url: /primitives/docs
+- link "Case studies":
+  - /url: /primitives/case-studies
+- link "Blog":
+  - /url: /blog
+- link "View GitHub":
+  - /url: https://github.com/radix-ui/primitives
+  - img
+- button "Toggle theme":
+  - img
+- button "Search. Press Slash key to search quickly.":
+  - img
+  - text: Search
+- heading "Overview" [level=4]
+- link "Introduction":
+  - /url: /primitives/docs/overview/introduction
+- link "Getting started":
+  - /url: /primitives/docs/overview/getting-started
+- link "Accessibility":
+  - /url: /primitives/docs/overview/accessibility
+- link "Releases":
+  - /url: /primitives/docs/overview/releases
+- heading "Guides" [level=4]
+- link "Styling":
+  - /url: /primitives/docs/guides/styling
+- link "Animation":
+  - /url: /primitives/docs/guides/animation
+- link "Composition":
+  - /url: /primitives/docs/guides/composition
+- link "Server-side rendering":
+  - /url: /primitives/docs/guides/server-side-rendering
+- heading "Components" [level=4]
+- link "Accordion":
+  - /url: /primitives/docs/components/accordion
+- link "Alert Dialog":
+  - /url: /primitives/docs/components/alert-dialog
+- link "Aspect Ratio":
+  - /url: /primitives/docs/components/aspect-ratio
+- link "Avatar":
+  - /url: /primitives/docs/components/avatar
+- link "Checkbox":
+  - /url: /primitives/docs/components/checkbox
+- link "Collapsible":
+  - /url: /primitives/docs/components/collapsible
+- link "Context Menu":
+  - /url: /primitives/docs/components/context-menu
+- link "Dialog":
+  - /url: /primitives/docs/components/dialog
+- link "Dropdown Menu":
+  - /url: /primitives/docs/components/dropdown-menu
+- link "Form Preview":
+  - /url: /primitives/docs/components/form
+- link "Hover Card":
+  - /url: /primitives/docs/components/hover-card
+- link "Label":
+  - /url: /primitives/docs/components/label
+- link "Menubar":
+  - /url: /primitives/docs/components/menubar
+- link "Navigation Menu":
+  - /url: /primitives/docs/components/navigation-menu
+- link "One-Time Password Field Preview":
+  - /url: /primitives/docs/components/one-time-password-field
+- link "Password Toggle Field Preview":
+  - /url: /primitives/docs/components/password-toggle-field
+- link "Popover":
+  - /url: /primitives/docs/components/popover
+- link "Progress":
+  - /url: /primitives/docs/components/progress
+- link "Radio Group":
+  - /url: /primitives/docs/components/radio-group
+- link "Scroll Area":
+  - /url: /primitives/docs/components/scroll-area
+- link "Select":
+  - /url: /primitives/docs/components/select
+- link "Separator":
+  - /url: /primitives/docs/components/separator
+- link "Slider":
+  - /url: /primitives/docs/components/slider
+- link "Switch":
+  - /url: /primitives/docs/components/switch
+- link "Tabs":
+  - /url: /primitives/docs/components/tabs
+- link "Toast":
+  - /url: /primitives/docs/components/toast
+- link "Toggle":
+  - /url: /primitives/docs/components/toggle
+- link "Toggle Group":
+  - /url: /primitives/docs/components/toggle-group
+- link "Toolbar":
+  - /url: /primitives/docs/components/toolbar
+- link "Tooltip":
+  - /url: /primitives/docs/components/tooltip
+- heading "Utilities" [level=4]
+- link "Accessible Icon":
+  - /url: /primitives/docs/utilities/accessible-icon
+- link "Direction Provider":
+  - /url: /primitives/docs/utilities/direction-provider
+- link "Portal":
+  - /url: /primitives/docs/utilities/portal
+- link "Slot":
+  - /url: /primitives/docs/utilities/slot
+- link "Visually Hidden":
+  - /url: /primitives/docs/utilities/visually-hidden
+- heading "Introduction" [level=1]
+- paragraph: An open-source UI component library for building high-quality, accessible design systems and web apps.
+- paragraph: Radix Primitives is a low-level UI component library with a focus on accessibility, customization and developer experience. You can use these components either as the base layer of your design system, or adopt them incrementally.
+- heading "Vision" [level=2]:
+  - link "Vision":
+    - /url: "#vision"
+- paragraph:
+  - text: Most of us share similar definitions for common UI patterns like accordion, checkbox, combobox, dialog, dropdown, select, slider, and tooltip. These UI patterns are
+  - link "documented by WAI-ARIA":
+    - /url: https://www.w3.org/TR/wai-aria-practices/#aria_ex
+    - text: documented by WAI-ARIA
+    - img
+  - text: and generally understood by the community.
+- paragraph: However, the implementations provided to us by the web platform are inadequate. They're either non-existent, lacking in functionality, or cannot be customized sufficiently.
+- paragraph: So, developers are forced to build custom components; an incredibly difficult task. As a result, most components on the web are inaccessible, non-performant, and lacking important features.
+- paragraph: Our goal is to create a well-funded, open-source component library that the community can use to build accessible design systems.
+- heading "Key Features" [level=2]:
+  - link "Key Features":
+    - /url: "#key-features"
+- heading "Accessible" [level=3]:
+  - link "Accessible":
+    - /url: "#accessible"
+- paragraph:
+  - text: Components adhere to the
+  - link "WAI-ARIA design patterns":
+    - /url: https://www.w3.org/TR/wai-aria-practices-1.2
+    - text: WAI-ARIA design patterns
+    - img
+  - text: where possible. We handle many of the difficult implementation details related to accessibility, including aria and role attributes, focus management, and keyboard navigation. Learn more in our
+  - link "accessibility":
+    - /url: ./accessibility
+  - text: overview.
+- heading "Unstyled" [level=3]:
+  - link "Unstyled":
+    - /url: "#unstyled"
+- paragraph:
+  - text: Components ship without styles, giving you complete control over the look and feel. Components can be styled with any styling solution. Learn more in our
+  - link "styling":
+    - /url: ../guides/styling
+  - text: guide.
+- heading "Opened" [level=3]:
+  - link "Opened":
+    - /url: "#opened"
+- paragraph: Radix Primitives are designed to be customized to suit your needs. Our open component architecture provides you granular access to each component part, so you can wrap them and add your own event listeners, props, or refs.
+- heading "Uncontrolled" [level=3]:
+  - link "Uncontrolled":
+    - /url: "#uncontrolled"
+- paragraph: Where applicable, components are uncontrolled by default but can also be controlled, alternatively. All of the behavior wiring is handled internally, so you can get up and running as smoothly as possible, without needing to create any local states.
+- heading "Developer experience" [level=3]:
+  - link "Developer experience":
+    - /url: "#developer-experience"
+- paragraph:
+  - text: One of our main goals is to provide the best possible developer experience. Radix Primitives provides a fully-typed API. All components share a similar API, creating a consistent and predictable experience. We've also implemented an
+  - code: asChild
+  - text: prop, giving users full control over the rendered element.
+- heading "Incremental adoption" [level=3]:
+  - link "Incremental adoption":
+    - /url: "#incremental-adoption"
+- paragraph:
+  - text: We recommend installing the
+  - code: radix-ui
+  - text: package and importing the primitives you need. This is the simplest way to get started, prevent version conflicts or duplication, and makes it easy to manage updates. The package is tree-shakeable, so you should only ship the components you use.
+- code: npm install radix-ui
+- button "Copy code to clipboard":
+  - img
+- code: "import { Dialog, DropdownMenu, Tooltip } from \"radix-ui\";"
+- button "Copy code to clipboard":
+  - img
+- paragraph: "Alternatively, each primitive can be installed individually:"
+- code: npm install @radix-ui/react-dialog npm install @radix-ui/react-dropdown-menu npm install @radix-ui/react-tooltip
+- button "Copy code to clipboard":
+  - img
+- code: import * as Dialog from "@radix-ui/react-dialog"; import * as DropdownMenu from "@radix-ui/react-dropdown-menu"; import * as Tooltip from "@radix-ui/react-tooltip";
+- button "Copy code to clipboard":
+  - img
+- paragraph: When installing separately, we recommend updating all Radix packages together to prevent duplication of shared dependencies and keep your bundle size down.
+- heading "Community" [level=2]:
+  - link "Community":
+    - /url: "#community"
+- paragraph:
+  - text: To get involved with the Radix community, ask questions and share tips,
+  - link "Join our Discord":
+    - /url: https://discord.com/invite/7Xb99uG
+    - text: Join our Discord
+    - img
+  - text: .
+- paragraph:
+  - text: To receive updates on new primitives, announcements, blog posts, and general Radix tips, follow along on
+  - link "Bluesky":
+    - /url: https://bsky.app/profile/radix-ui.com
+    - text: Bluesky
+    - img
+  - text: or
+  - link "Twitter":
+    - /url: https://twitter.com/radix_ui
+    - text: Twitter
+    - img
+  - text: .
+- paragraph: To file issues, request features, and contribute, check out our GitHub.
+- list:
+  - listitem:
+    - link "GitHub repo":
+      - /url: https://github.com/radix-ui/primitives
+      - text: GitHub repo
+      - img
+  - listitem:
+    - link "Code of conduct":
+      - /url: https://github.com/radix-ui/primitives/blob/main/CODE_OF_CONDUCT.md
+      - text: Code of conduct
+      - img
+- complementary:
+  - navigation "Quick nav":
+    - heading "Quick nav" [level=4]
+    - list:
+      - listitem:
+        - link "Vision":
+          - /url: "#vision"
+      - listitem:
+        - link "Key Features":
+          - /url: "#key-features"
+      - listitem:
+        - link "Accessible":
+          - /url: "#accessible"
+      - listitem:
+        - link "Unstyled":
+          - /url: "#unstyled"
+      - listitem:
+        - link "Opened":
+          - /url: "#opened"
+      - listitem:
+        - link "Uncontrolled":
+          - /url: "#uncontrolled"
+      - listitem:
+        - link "Developer experience":
+          - /url: "#developer-experience"
+      - listitem:
+        - link "Incremental adoption":
+          - /url: "#incremental-adoption"
+      - listitem:
+        - link "Community":
+          - /url: "#community"
+- text: Next
+- link "Getting started":
+  - /url: /primitives/docs/overview/getting-started
+- link "Edit this page on GitHub.":
+  - /url: https://github.com/radix-ui/website/edit/main/data/primitives/docs/overview/introduction.mdx
+- alert

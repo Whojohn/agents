@@ -1,0 +1,65 @@
+{
+ "slug": "off-nextjs-org--docs",
+ "url": "https://nextjs.org/docs",
+ "measure_url": "",
+ "started": "2026-12-10T07:59:47.651Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://nextjs.org/docs",
+   "log": [
+    "goto 200 438ms",
+    "load: networkidle 1768ms",
+    "load: quiet 0ms"
+   ],
+   "n": 700,
+   "roots": 3,
+   "inter": 148,
+   "ms": 304
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://nextjs.org/docs",
+   "log": [
+    "goto 200 176ms",
+    "load: networkidle 1872ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 1ms",
+    "run3-forward: quiet 0ms",
+    "run3-back: networkidle 0ms",
+    "run3-back: quiet 0ms"
+   ],
+   "n": 700,
+   "roots": 3,
+   "inter": 148,
+   "ms": 315
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://nextjs.org/",
+    "text": ""
+   },
+   "backMethod": "click-nav-link",
+   "endUrl": "https://nextjs.org/docs",
+   "startUrl": "https://nextjs.org/docs",
+   "cap": {
+    "n": 700,
+    "roots": 3,
+    "inter": 148,
+    "ms": 236
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:00:04.015Z",
+ "result": "ok"
+}

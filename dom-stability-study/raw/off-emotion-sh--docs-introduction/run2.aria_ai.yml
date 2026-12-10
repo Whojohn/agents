@@ -1,0 +1,351 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - link "🇺🇦 STOP WAR IN UKRAINE 🇺🇦" [ref=e3] [cursor=pointer]:
+      - /url: https://supportukrainenow.org
+    - banner [ref=e6]:
+      - generic [ref=e7]:
+        - link [ref=e8] [cursor=pointer]:
+          - /url: /
+          - img "Avatar" [ref=e9]
+          - heading "Emotion" [level=3] [ref=e10]
+        - navigation [ref=e11]:
+          - list [ref=e12]:
+            - listitem [ref=e13]:
+              - link "Docs" [ref=e14] [cursor=pointer]:
+                - /url: /docs
+            - listitem [ref=e15]:
+              - link "Community" [ref=e16] [cursor=pointer]:
+                - /url: /docs/community
+            - listitem [ref=e17]:
+              - link "GitHub" [ref=e18] [cursor=pointer]:
+                - /url: https://github.com/emotion-js/emotion
+            - listitem [ref=e19]:
+              - link "Slack" [ref=e20] [cursor=pointer]:
+                - /url: https://join.slack.com/t/emotion-slack/shared_invite/zt-rmtwsy74-2uvyFdz5uxa8OiMguJJeuQ
+            - listitem [ref=e21]:
+              - link "v10 Docs" [ref=e22] [cursor=pointer]:
+                - /url: https://5faaafd0bd0f3f0008469537--emotion.netlify.app
+    - generic [ref=e24]:
+      - main [ref=e25]:
+        - generic [ref=e26]:
+          - heading "Introduction" [level=1] [ref=e27]
+          - link "✏️ Edit this page" [ref=e28] [cursor=pointer]:
+            - /url: https://github.com/emotion-js/emotion/edit/main/docs/introduction.mdx
+        - paragraph [ref=e29]: Emotion is a library designed for writing css styles with JavaScript. It provides powerful and predictable style composition in addition to a great developer experience with features such as source maps, labels, and testing utilities. Both string and object styles are supported.
+        - separator [ref=e30]
+        - paragraph [ref=e31]: There are two primary methods of using Emotion. The first is framework agnostic and the second is for use with React.
+        - heading "Framework Agnostic" [level=3] [ref=e32]
+        - code [ref=e35]: npm i @emotion/css
+        - paragraph [ref=e36]:
+          - strong [ref=e37]:
+            - link [ref=e38] [cursor=pointer]:
+              - /url: /docs/@emotion/css
+              - code [ref=e39]: "@emotion/css"
+              - text: documentation
+        - paragraph [ref=e40]:
+          - text: The
+          - link "@emotion/css" [ref=e41] [cursor=pointer]:
+            - /url: https://www.npmjs.com/package/@emotion/css
+          - text: package is framework agnostic and the simplest way to use Emotion.
+        - list [ref=e42]:
+          - listitem [ref=e43]:
+            - paragraph [ref=e44]: Requires no additional setup, babel plugin, or other config changes.
+          - listitem [ref=e45]:
+            - paragraph [ref=e46]: Has support for auto vendor-prefixing, nested selectors, and media queries.
+          - listitem [ref=e47]:
+            - paragraph [ref=e48]:
+              - text: You simply prefer to use the
+              - code [ref=e49]: css
+              - text: function to generate class names and
+              - code [ref=e50]: cx
+              - text: to compose them.
+          - listitem [ref=e51]:
+            - paragraph [ref=e52]:
+              - text: Server side rendering requires
+              - link "additional work to set up" [ref=e53] [cursor=pointer]:
+                - /url: /docs/ssr#api
+        - generic [ref=e55]:
+          - generic [ref=e56]:
+            - textbox [ref=e57]: "import { css } from '@emotion/css' const color = 'white' render( <div className={css` padding: 32px; background-color: hotpink; font-size: 24px; border-radius: 4px; &:hover { color: ${color}; } `} > Hover to change color. </div> )"
+            - generic [aria-hidden]:
+              - generic: "import { css } from '@emotion/css'"
+              - generic: const color = 'white'
+              - generic: render(
+              - generic: <div
+              - generic: "className={css`"
+              - generic: "padding: 32px;"
+              - generic: "background-color: hotpink;"
+              - generic: "font-size: 24px;"
+              - generic: "border-radius: 4px;"
+              - generic: "&:hover {"
+              - generic: "color: ${color};"
+              - generic: "}"
+              - generic: "`}"
+              - generic: ">"
+              - generic: Hover to change color.
+              - generic: </div>
+              - generic: )
+          - generic [ref=e58]:
+            - generic [ref=e59]: Hover to change color.
+            - generic [ref=e61]: (Edit code to see changes)
+        - heading "React" [level=3] [ref=e62]
+        - code [ref=e65]: npm i @emotion/react
+        - paragraph [ref=e66]:
+          - text: The
+          - link "@emotion/react" [ref=e67] [cursor=pointer]:
+            - /url: https://www.npmjs.com/package/@emotion/react
+          - text: package requires React and is recommended for users of that framework if possible.
+        - list [ref=e68]:
+          - listitem [ref=e69]:
+            - paragraph [ref=e70]: Best when using React with a build environment that can be configured.
+          - listitem [ref=e71]:
+            - paragraph [ref=e72]:
+              - code [ref=e73]: css
+              - text: prop support
+            - list [ref=e74]:
+              - listitem [ref=e75]:
+                - paragraph [ref=e76]:
+                  - text: Similar to the
+                  - code [ref=e77]: style
+                  - text: prop, but also has support for auto vendor-prefixing, nested selectors, and media queries.
+              - listitem [ref=e78]:
+                - paragraph [ref=e79]:
+                  - text: Allows developers to skip the
+                  - code [ref=e80]: styled
+                  - text: API abstraction and style components and elements directly.
+              - listitem [ref=e81]:
+                - paragraph [ref=e82]:
+                  - text: The
+                  - code [ref=e83]: css
+                  - text: prop also accepts a function that is called with your theme as an argument allowing developers easy access to common and customizable values.
+              - listitem [ref=e84]:
+                - paragraph [ref=e85]: Reduces boilerplate when composing components and styled with emotion.
+          - listitem [ref=e86]:
+            - paragraph [ref=e87]: Server side rendering with zero configuration.
+          - listitem [ref=e88]:
+            - paragraph [ref=e89]: Theming works out of the box.
+          - listitem [ref=e90]:
+            - paragraph [ref=e91]: ESLint plugins available to ensure proper patterns and configuration are set.
+        - paragraph [ref=e92]:
+          - strong [ref=e93]:
+            - link [ref=e94] [cursor=pointer]:
+              - /url: /docs/css-prop
+              - code [ref=e95]: "@emotion/react"
+              - text: css prop documentation
+        - generic [ref=e97]:
+          - generic [ref=e98]:
+            - textbox [ref=e99]: "import { css } from '@emotion/react' const color = 'white' render( <div css={css` padding: 32px; background-color: hotpink; font-size: 24px; border-radius: 4px; &:hover { color: ${color}; } `} > Hover to change color. </div> )"
+            - generic [aria-hidden]:
+              - generic: "import { css } from '@emotion/react'"
+              - generic: const color = 'white'
+              - generic: render(
+              - generic: <div
+              - generic: "css={css`"
+              - generic: "padding: 32px;"
+              - generic: "background-color: hotpink;"
+              - generic: "font-size: 24px;"
+              - generic: "border-radius: 4px;"
+              - generic: "&:hover {"
+              - generic: "color: ${color};"
+              - generic: "}"
+              - generic: "`}"
+              - generic: ">"
+              - generic: Hover to change color.
+              - generic: </div>
+              - generic: )
+          - generic [ref=e100]:
+            - generic [ref=e101]: Hover to change color.
+            - generic [ref=e103]: (Edit code to see changes)
+        - code [ref=e106]: npm i @emotion/styled @emotion/react
+        - paragraph [ref=e107]:
+          - text: The
+          - link "@emotion/styled" [ref=e108] [cursor=pointer]:
+            - /url: https://www.npmjs.com/package/@emotion/styled
+          - text: package is for those who prefer to use the
+          - code [ref=e109]: styled.div
+          - text: style API for creating components.
+        - paragraph [ref=e110]:
+          - strong [ref=e111]:
+            - link [ref=e112] [cursor=pointer]:
+              - /url: /docs/styled
+              - code [ref=e113]: "@emotion/styled"
+              - text: documentation
+        - generic [ref=e115]:
+          - generic [ref=e116]:
+            - textbox [ref=e117]: "import styled from '@emotion/styled' const Button = styled.button` padding: 32px; background-color: hotpink; font-size: 24px; border-radius: 4px; color: black; font-weight: bold; &:hover { color: white; } ` render(<Button>This my button component.</Button>)"
+            - generic [aria-hidden]:
+              - generic: import styled from '@emotion/styled'
+              - generic: "const Button = styled.button`"
+              - generic: "padding: 32px;"
+              - generic: "background-color: hotpink;"
+              - generic: "font-size: 24px;"
+              - generic: "border-radius: 4px;"
+              - generic: "color: black;"
+              - generic: "font-weight: bold;"
+              - generic: "&:hover {"
+              - generic: "color: white;"
+              - generic: "}"
+              - generic: "`"
+              - generic: render(<Button>This my button component.</Button>)
+          - generic [ref=e118]:
+            - button "This my button component." [ref=e120] [cursor=pointer]
+            - generic [ref=e121]: (Edit code to see changes)
+        - heading "Browser requirements" [level=3] [ref=e122]
+        - paragraph [ref=e123]: Emotion supports all popular browsers and Internet Explorer 11.
+        - heading "Libraries that Inspired Us" [level=3] [ref=e124]
+        - list [ref=e125]:
+          - listitem [ref=e126]:
+            - link "\"original\" glam" [ref=e127] [cursor=pointer]:
+              - /url: https://github.com/threepointone/glam/tree/e9bca3950f12503246ed7fccad5cf13e5e9c86e3
+          - listitem [ref=e128]:
+            - link "glam" [ref=e129] [cursor=pointer]:
+              - /url: https://github.com/threepointone/glam
+          - listitem [ref=e130]:
+            - link "glamor" [ref=e131] [cursor=pointer]:
+              - /url: https://github.com/threepointone/glamor
+          - listitem [ref=e132]:
+            - link "styled-components" [ref=e133] [cursor=pointer]:
+              - /url: https://www.styled-components.com/
+          - listitem [ref=e134]:
+            - link "glamorous" [ref=e135] [cursor=pointer]:
+              - /url: https://glamorous.rocks
+      - complementary [ref=e136]:
+        - generic [ref=e139]:
+          - generic [ref=e140]:
+            - link [ref=e141] [cursor=pointer]:
+              - /url: https://srv.carbonads.net/ads/click/x/GTND4277CYAI62QYCWA4YKQUF6SDV23WCVBDEZ3JCAAIK2JLC6AI627KF6YIEK3JCKAI627UCESIKK7YCYYDV27KC6SIL2JYFTAIKK3EHJNCLSIZ
+              - img "ads via Carbon" [ref=e142]
+            - link "Innovate faster with enterprise-ready AI, enhanced by Gemini models. Get started for free." [ref=e143] [cursor=pointer]:
+              - /url: https://srv.carbonads.net/ads/click/x/GTND4277CYAI62QYCWA4YKQUF6SDV23WCVBDEZ3JCAAIK2JLC6AI627KF6YIEK3JCKAI627UCESIKK7YCYYDV27KC6SIL2JYFTAIKK3EHJNCLSIZ
+          - link "ads via Carbon" [ref=e144] [cursor=pointer]:
+            - /url: http://carbonads.net/?utm_source=emotionsh&utm_medium=ad_via_link&utm_campaign=in_unit&utm_term=carbon
+        - button "Search" [ref=e145] [cursor=pointer]:
+          - generic [ref=e150]: K
+        - heading "Getting Started" [level=3] [ref=e155]
+        - list [ref=e156]:
+          - listitem [ref=e157]:
+            - link "Introduction" [ref=e158] [cursor=pointer]:
+              - /url: /docs/introduction
+          - listitem [ref=e159]:
+            - link "Install" [ref=e160] [cursor=pointer]:
+              - /url: /docs/install
+          - listitem [ref=e161]:
+            - link "The css Prop" [ref=e162] [cursor=pointer]:
+              - /url: /docs/css-prop
+          - listitem [ref=e163]:
+            - link "Styled Components" [ref=e164] [cursor=pointer]:
+              - /url: /docs/styled
+          - listitem [ref=e165]:
+            - link "Composition" [ref=e166] [cursor=pointer]:
+              - /url: /docs/composition
+          - listitem [ref=e167]:
+            - link "Object Styles" [ref=e168] [cursor=pointer]:
+              - /url: /docs/object-styles
+          - listitem [ref=e169]:
+            - link "Nested Selectors" [ref=e170] [cursor=pointer]:
+              - /url: /docs/nested
+          - listitem [ref=e171]:
+            - link "Media Queries" [ref=e172] [cursor=pointer]:
+              - /url: /docs/media-queries
+          - listitem [ref=e173]:
+            - link "Global Styles" [ref=e174] [cursor=pointer]:
+              - /url: /docs/globals
+          - listitem [ref=e175]:
+            - link "Package Summaries" [ref=e176] [cursor=pointer]:
+              - /url: /docs/package-summary
+        - heading "Advanced" [level=3] [ref=e177]
+        - list [ref=e178]:
+          - listitem [ref=e179]:
+            - link "Best Practices" [ref=e180] [cursor=pointer]:
+              - /url: /docs/best-practices
+          - listitem [ref=e181]:
+            - link "Keyframes" [ref=e182] [cursor=pointer]:
+              - /url: /docs/keyframes
+          - listitem [ref=e183]:
+            - link "Server Side Rendering" [ref=e184] [cursor=pointer]:
+              - /url: /docs/ssr
+          - listitem [ref=e185]:
+            - link "Attaching Props" [ref=e186] [cursor=pointer]:
+              - /url: /docs/with-props
+          - listitem [ref=e187]:
+            - link "Theming" [ref=e188] [cursor=pointer]:
+              - /url: /docs/theming
+          - listitem [ref=e189]:
+            - link "Labels" [ref=e190] [cursor=pointer]:
+              - /url: /docs/labels
+          - listitem [ref=e191]:
+            - link "Class Names" [ref=e192] [cursor=pointer]:
+              - /url: /docs/class-names
+          - listitem [ref=e193]:
+            - link "CacheProvider" [ref=e194] [cursor=pointer]:
+              - /url: /docs/cache-provider
+          - listitem [ref=e195]:
+            - link "Performance" [ref=e196] [cursor=pointer]:
+              - /url: /docs/performance
+          - listitem [ref=e197]:
+            - link "For Library Authors" [ref=e198] [cursor=pointer]:
+              - /url: /docs/for-library-authors
+        - heading "Tooling" [level=3] [ref=e199]
+        - list [ref=e200]:
+          - listitem [ref=e201]:
+            - link "Babel Plugin" [ref=e202] [cursor=pointer]:
+              - /url: /docs/babel
+          - listitem [ref=e203]:
+            - link "Babel Macros" [ref=e204] [cursor=pointer]:
+              - /url: /docs/babel-macros
+          - listitem [ref=e205]:
+            - link "Source Maps" [ref=e206] [cursor=pointer]:
+              - /url: /docs/source-maps
+          - listitem [ref=e207]:
+            - link "Snapshot Testing" [ref=e208] [cursor=pointer]:
+              - /url: /docs/testing
+          - listitem [ref=e209]:
+            - link "TypeScript" [ref=e210] [cursor=pointer]:
+              - /url: /docs/typescript
+          - listitem [ref=e211]:
+            - link "eslint-plugin-react" [ref=e212] [cursor=pointer]:
+              - /url: /docs/eslint-plugin-react
+        - heading "Packages" [level=3] [ref=e213]
+        - list [ref=e214]:
+          - listitem [ref=e215]:
+            - link "@emotion/react" [ref=e216] [cursor=pointer]:
+              - /url: /docs/@emotion/react
+          - listitem [ref=e217]:
+            - link "@emotion/styled" [ref=e218] [cursor=pointer]:
+              - /url: /docs/@emotion/styled
+          - listitem [ref=e219]:
+            - link "@emotion/cache" [ref=e220] [cursor=pointer]:
+              - /url: /docs/@emotion/cache
+          - listitem [ref=e221]:
+            - link "@emotion/css" [ref=e222] [cursor=pointer]:
+              - /url: /docs/@emotion/css
+          - listitem [ref=e223]:
+            - link "@emotion/babel-plugin" [ref=e224] [cursor=pointer]:
+              - /url: /docs/@emotion/babel-plugin
+          - listitem [ref=e225]:
+            - link "@emotion/eslint-plugin" [ref=e226] [cursor=pointer]:
+              - /url: /docs/@emotion/eslint-plugin
+          - listitem [ref=e227]:
+            - link "@emotion/server" [ref=e228] [cursor=pointer]:
+              - /url: /docs/@emotion/server
+          - listitem [ref=e229]:
+            - link "@emotion/jest" [ref=e230] [cursor=pointer]:
+              - /url: /docs/@emotion/jest
+          - listitem [ref=e231]:
+            - link "@emotion/native" [ref=e232] [cursor=pointer]:
+              - /url: /docs/@emotion/native
+          - listitem [ref=e233]:
+            - link "@emotion/primitives" [ref=e234] [cursor=pointer]:
+              - /url: /docs/@emotion/primitives
+          - listitem [ref=e235]:
+            - link "@emotion/babel-preset-css-prop" [ref=e236] [cursor=pointer]:
+              - /url: /docs/@emotion/babel-preset-css-prop
+        - heading "Posts" [level=3] [ref=e237]
+        - list [ref=e238]:
+          - listitem [ref=e239]:
+            - link "Emotion 11" [ref=e240] [cursor=pointer]:
+              - /url: /docs/emotion-11
+          - listitem [ref=e241]:
+            - link "Migrating to Emotion 10" [ref=e242] [cursor=pointer]:
+              - /url: /docs/migrating-to-emotion-10
+  - alert [ref=e243]

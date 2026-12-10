@@ -1,0 +1,627 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - paragraph [ref=e3]: We use cookies on our site to enhance your user experience, provide personalized content, and analyze our traffic.
+    - generic [ref=e4]:
+      - button "Accept all" [ref=e5] [cursor=pointer]
+      - button "Reject non-essential" [ref=e6] [cursor=pointer]
+      - generic [ref=e7]:
+        - button "Preferences" [ref=e8] [cursor=pointer]
+        - link "Visit the Silktide Consent Manager page" [ref=e10]:
+          - /url: https://silktide.com/consent-manager
+  - alert [ref=e594]: "Website Audit Tool: SEO & Performance"
+  - generic [ref=e595]:
+    - navigation "Main navigation" [ref=e596]:
+      - generic [ref=e597]:
+        - generic [ref=e598]:
+          - link "AuditZap" [ref=e599] [cursor=pointer]:
+            - /url: /
+          - generic [ref=e604]:
+            - link "Free tools" [ref=e605] [cursor=pointer]:
+              - /url: /tools
+            - link "Pricing" [ref=e606] [cursor=pointer]:
+              - /url: /pricing
+            - link "Agencies" [ref=e607] [cursor=pointer]:
+              - /url: /agencies
+            - link "AI Visibility" [ref=e608] [cursor=pointer]:
+              - /url: /ai-visibility
+            - link "Demo" [ref=e609] [cursor=pointer]:
+              - /url: /demo
+        - generic [ref=e610]:
+          - button "Toggle dark mode" [ref=e611]
+          - generic [ref=e614]:
+            - link "Sign in" [ref=e615] [cursor=pointer]:
+              - /url: /login
+            - link "Run free audit" [ref=e616] [cursor=pointer]:
+              - /url: /signup
+    - main [ref=e617]:
+      - region [ref=e618]:
+        - generic [ref=e619]:
+          - generic [ref=e620]:
+            - generic [ref=e621]:
+              - text: AI fix instructions
+              - generic [ref=e622]: for WordPress, Shopify, Webflow & more
+            - heading "Find what's broken on your site. Get the exact fix." [level=1] [ref=e623]: Find what's broken on your site.Get the exact fix.
+            - paragraph [ref=e624]: Audit any URL in 2 minutes. We run 40 checks across up to 100 pages on Pro (10 on Free) and write the fix for your platform, ranked by impact.
+            - form "Run a free website audit" [ref=e625]:
+              - generic [ref=e626]: Website URL to audit
+              - generic [ref=e627]:
+                - generic [aria-hidden] [ref=e628]: https://
+                - textbox "Website URL to audit" [ref=e629]:
+                  - /placeholder: yoursite.com
+              - button "Run free audit" [ref=e630]
+            - generic [ref=e633]:
+              - generic [ref=e634]: 3 free audits a month
+              - generic [ref=e638]: Results in 2 minutes
+              - generic [ref=e642]: No card needed
+          - generic [ref=e647]:
+            - 'img "Sample report: the six highest priority issues on a fictional site, with the AI fix for the first." [ref=e648]':
+              - generic:
+                - generic:
+                  - list:
+                    - generic:
+                      - generic: Priority
+                      - generic: Issue
+                      - generic: Category
+                      - generic: Status
+                    - button "High priority 9/10 Largest Contentful Paint (LCP) Start here Performance FAIL":
+                      - generic:
+                        - generic:
+                          - text: High
+                          - generic: priority
+                        - generic: 9/10
+                      - generic:
+                        - generic: Largest Contentful Paint (LCP)
+                        - generic:
+                          - generic "Highest impact score in this report, a good place to start.": Start here
+                      - generic: Performance
+                      - generic: FAIL
+                      - generic [aria-hidden]: ›
+                    - button "High priority 8/10 Broken internal links (4xx) 3 internal links return a 404 error. These waste crawl budget and hurt rankings. Affects 3 links. Critical FAIL":
+                      - generic:
+                        - generic:
+                          - text: High
+                          - generic: priority
+                        - generic: 8/10
+                      - generic:
+                        - generic: Broken internal links (4xx)
+                        - generic:
+                          - generic: 3 internal links return a 404 error. These waste crawl budget and hurt rankings.
+                          - generic [aria-hidden]: · 3 links
+                          - generic: Affects 3 links.
+                      - generic: Critical
+                      - generic: FAIL
+                      - generic [aria-hidden]: ›
+                    - 'button "High priority 8/10 Uncompressed images >100kb 8 images over 100kb and not compressed. Combined excess weight: 4.6MB. Affects 8 images. Performance FAIL"':
+                      - generic:
+                        - generic:
+                          - text: High
+                          - generic: priority
+                        - generic: 8/10
+                      - generic:
+                        - generic: Uncompressed images >100kb
+                        - generic:
+                          - generic: "8 images over 100kb and not compressed. Combined excess weight: 4.6MB."
+                          - generic [aria-hidden]: · 8 images
+                          - generic: Affects 8 images.
+                      - generic: Performance
+                      - generic: FAIL
+                      - generic [aria-hidden]: ›
+                    - button "High priority 8/10 Mobile-friendliness Google PageSpeed flags tap targets on mobile that are too small or too close together. SEO WARN":
+                      - generic:
+                        - generic:
+                          - text: High
+                          - generic: priority
+                        - generic: 8/10
+                      - generic:
+                        - generic: Mobile-friendliness
+                        - generic: Google PageSpeed flags tap targets on mobile that are too small or too close together.
+                      - generic: SEO
+                      - generic: WARN
+                      - generic [aria-hidden]: ›
+                    - button "High priority 7/10 Missing H1 2 pages have no H1 tag. H1 is a primary ranking signal - pages without one are at a structural SEO disadvantage. Affects 2 pages. Critical FAIL":
+                      - generic:
+                        - generic:
+                          - text: High
+                          - generic: priority
+                        - generic: 7/10
+                      - generic:
+                        - generic: Missing H1
+                        - generic:
+                          - generic: 2 pages have no H1 tag. H1 is a primary ranking signal - pages without one are at a structural SEO disadvantage.
+                          - generic [aria-hidden]: · 2 pages
+                          - generic: Affects 2 pages.
+                      - generic: Critical
+                      - generic: FAIL
+                      - generic [aria-hidden]: ›
+                    - button "High priority 7/10 Missing Open Graph tags 12 pages are missing og:title, og:description or og:image. These pages show poorly when shared on LinkedIn, Slack or X. Affects 12 pages. SEO FAIL":
+                      - generic:
+                        - generic:
+                          - text: High
+                          - generic: priority
+                        - generic: 7/10
+                      - generic:
+                        - generic: Missing Open Graph tags
+                        - generic:
+                          - generic: 12 pages are missing og:title, og:description or og:image. These pages show poorly when shared on LinkedIn, Slack or X.
+                          - generic [aria-hidden]: · 12 pages
+                          - generic: Affects 12 pages.
+                      - generic: SEO
+                      - generic: FAIL
+                      - generic [aria-hidden]: ›
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic: AI fix · impact 9/10
+                        - generic: FAIL
+                      - heading "Largest Contentful Paint (LCP)" [level=3]
+                      - paragraph: How long until the main part of the page is visible.
+                      - generic: LCP is 5.2s (poor - should be under 2.5s). Your hero image is the LCP element and loads too slowly.
+                    - generic:
+                      - generic:
+                        - paragraph:
+                          - text: Your hero image (
+                          - code: /images/hero-2024.jpg
+                          - text: at 1.9MB) is the culprit.
+                        - list:
+                          - listitem: Convert to WebP - cuts file size ~70%.
+                          - listitem:
+                            - text: Add
+                            - code: width
+                            - text: and
+                            - code: height
+                            - text: attributes to prevent layout shift.
+                          - listitem:
+                            - text: Add
+                            - code: fetchpriority="high"
+                            - text: so the browser fetches it first.
+                          - listitem: Serve from a CDN with edge caching.
+                        - paragraph: "Expected LCP: ~1.8s."
+                      - paragraph: This check needs a full crawl. Run a re-audit to verify it.
+                      - generic:
+                        - button "Copy fix"
+            - paragraph [ref=e649]:
+              - link "See the full sample report" [ref=e650] [cursor=pointer]:
+                - /url: /demo
+      - region "Who uses AuditZap" [ref=e651]:
+        - generic [ref=e653]:
+          - generic [ref=e659]: Built for
+          - generic [ref=e660]: freelancers and consultants
+          - generic [ref=e661]:
+            - generic [aria-hidden] [ref=e662]: ·
+            - text: small businesses
+          - generic [ref=e663]:
+            - generic [aria-hidden] [ref=e664]: ·
+            - text: agencies auditing client sites
+      - generic [ref=e666]:
+        - generic [ref=e667]: How it works
+        - heading "Three steps. Two minutes. One actionable list." [level=2] [ref=e670]
+        - paragraph [ref=e671]: No spreadsheets to read. No jargon to translate. Just an audit, with the issues that hurt your search visibility most at the top.
+        - generic [ref=e672]:
+          - article [ref=e673]:
+            - generic [ref=e674]:
+              - generic [ref=e675]: "1"
+              - text: CRAWL
+            - heading "Drop in a URL." [level=3] [ref=e676]
+            - paragraph [ref=e677]: We crawl up to 100 pages on Pro (10 on Free), test your home page in a simulated mobile run, and run all 40 checks across the crawl and your domain.
+          - article [ref=e680]:
+            - generic [ref=e681]:
+              - generic [ref=e682]: "2"
+              - text: SCAN
+            - heading "40 checks. All of them." [level=3] [ref=e683]
+            - paragraph [ref=e684]: Critical issues, Core Web Vitals, SEO, security headers, email auth, TLS, and 9 AI Visibility checks that roll up into an AI Visibility score. We run every check on every audit, on every plan.
+          - article [ref=e687]:
+            - generic [ref=e688]:
+              - generic [ref=e689]: "3"
+              - text: FIX
+            - heading "AI writes the fix." [level=3] [ref=e690]
+            - paragraph [ref=e691]: On Pro, every issue we could measure gets a plain-English fix, written for your CMS when we detect it, telling you what to change and where, ranked by impact. Free gives you the fix for your highest-impact issue.
+        - generic [ref=e694]:
+          - generic [ref=e695]:
+            - text: AI fix instructions tailored to
+            - strong [ref=e696]: your CMS
+          - generic [ref=e697]:
+            - link "WordPress" [ref=e698] [cursor=pointer]:
+              - /url: /for/wordpress
+            - link "Shopify" [ref=e699] [cursor=pointer]:
+              - /url: /for/shopify
+            - link "WooCommerce" [ref=e700] [cursor=pointer]:
+              - /url: /for/woocommerce
+            - link "Webflow" [ref=e701] [cursor=pointer]:
+              - /url: /for/webflow
+            - link "Squarespace" [ref=e702] [cursor=pointer]:
+              - /url: /for/squarespace
+            - generic [ref=e703]: Next.js
+            - link "Wix" [ref=e704] [cursor=pointer]:
+              - /url: /for/wix
+            - generic [ref=e705]: Ghost
+      - generic [ref=e707]:
+        - generic [ref=e708]: The engine
+        - heading "Every audit runs all 40 checks." [level=2] [ref=e711]
+        - paragraph [ref=e712]: From broken links to Core Web Vitals to how AI answer engines like ChatGPT and Perplexity see your site. Free and Pro both scan all 40. Pro hands you the AI fix for each one, ranked by impact.
+        - paragraph [ref=e713]:
+          - text: See how AuditZap stacks up against other
+          - link "AI answer auditing tools" [ref=e714] [cursor=pointer]:
+            - /url: /best-ai-website-audit-tools
+          - text: .
+        - generic [ref=e715]:
+          - generic [ref=e716]:
+            - generic [ref=e717]:
+              - generic [ref=e718]:
+                - link "Critical" [ref=e721] [cursor=pointer]:
+                  - /url: /guides/audit-checklist
+                - generic [ref=e722]: "09"
+              - list [ref=e723]:
+                - listitem [ref=e724]:
+                  - generic [ref=e728]:
+                    - text: Broken internal links (4xx)
+                    - generic [ref=e729]: Links on your site that lead to a missing page.
+                - listitem [ref=e730]:
+                  - generic [ref=e734]:
+                    - text: Missing title tag
+                    - generic [ref=e735]: The page has no title for search results and browser tabs.
+                - listitem [ref=e736]:
+                  - generic [ref=e740]:
+                    - text: Duplicate title tags
+                    - generic [ref=e741]: Several pages share one title, so Google cannot tell them apart.
+              - link "and 6 more" [ref=e742] [cursor=pointer]:
+                - /url: /checks#category-critical
+            - generic [ref=e743]:
+              - generic [ref=e744]:
+                - link "Performance" [ref=e747] [cursor=pointer]:
+                  - /url: /guides/core-web-vitals
+                - generic [ref=e748]: "06"
+              - list [ref=e749]:
+                - listitem [ref=e750]:
+                  - generic [ref=e754]:
+                    - text: Largest Contentful Paint (LCP)
+                    - generic [ref=e755]: How long until the main part of the page is visible.
+                - listitem [ref=e756]:
+                  - generic [ref=e760]:
+                    - text: Cumulative Layout Shift (CLS)
+                    - generic [ref=e761]: How much the page jumps around while it loads.
+                - listitem [ref=e762]:
+                  - generic [ref=e766]:
+                    - text: Interaction to Next Paint (INP)
+                    - generic [ref=e767]: How quickly the page responds to a tap or click.
+              - link "and 3 more" [ref=e768] [cursor=pointer]:
+                - /url: /checks#category-performance
+            - generic [ref=e769]:
+              - generic [ref=e770]:
+                - generic [ref=e771]: SEO
+                - generic [ref=e773]: "06"
+              - list [ref=e774]:
+                - listitem [ref=e775]:
+                  - generic [ref=e779]:
+                    - text: Missing Open Graph tags
+                    - generic [ref=e780]: The title and picture shown when the page is shared.
+                - listitem [ref=e781]:
+                  - generic [ref=e785]:
+                    - text: Sitemap.xml valid
+                    - generic [ref=e786]: The list of pages you hand to search engines.
+                - listitem [ref=e787]:
+                  - generic [ref=e791]:
+                    - text: Mobile-friendliness
+                    - generic [ref=e792]: Whether the page works on a phone.
+              - link "and 3 more" [ref=e793] [cursor=pointer]:
+                - /url: /checks#category-seo
+            - generic [ref=e794]:
+              - generic [ref=e795]:
+                - generic [ref=e796]: Quick wins
+                - generic [ref=e798]: "10"
+              - list [ref=e799]:
+                - listitem [ref=e800]:
+                  - generic [ref=e804]:
+                    - text: Meta description length
+                    - generic [ref=e805]: Summaries too short or too long to show in full.
+                - listitem [ref=e806]:
+                  - generic [ref=e810]:
+                    - text: Title tag length
+                    - generic [ref=e811]: Titles too short or too long for the search result.
+                - listitem [ref=e812]:
+                  - generic [ref=e816]:
+                    - text: Images missing alt text
+                    - generic [ref=e817]: Pictures with no description for screen readers and Google.
+              - link "and 7 more" [ref=e818] [cursor=pointer]:
+                - /url: /checks#category-quick-wins
+            - generic [ref=e819]:
+              - generic [ref=e820]:
+                - link "AI Visibility" [ref=e823] [cursor=pointer]:
+                  - /url: /ai-visibility
+                - generic [ref=e824]: "09"
+              - list [ref=e825]:
+                - listitem [ref=e826]:
+                  - generic [ref=e830]:
+                    - text: llms.txt file
+                    - generic [ref=e831]: A short plain-text summary of your site written for AI assistants.
+                - listitem [ref=e832]:
+                  - generic [ref=e836]:
+                    - text: AI crawler access
+                    - generic [ref=e837]: Whether the bots behind ChatGPT, Perplexity and Claude may read your pages.
+                - listitem [ref=e838]:
+                  - generic [ref=e842]:
+                    - text: AI crawler firewall blocking
+                    - generic [ref=e843]: A firewall or CDN turning AI bots away even when robots.txt allows them.
+              - link "and 6 more" [ref=e844] [cursor=pointer]:
+                - /url: /checks#category-ai-visibility
+          - link "See all 40 checks" [ref=e846] [cursor=pointer]:
+            - /url: /checks
+      - generic [ref=e848]:
+        - generic [ref=e849]: Customers
+        - heading "What people say after their first audit." [level=2] [ref=e852]
+        - paragraph [ref=e853]: Real accounts, real sites.
+        - article [ref=e855]:
+          - img "5 out of 5 stars" [ref=e856]:
+            - generic [aria-hidden] [ref=e857]: ★
+            - generic [aria-hidden] [ref=e858]: ★
+            - generic [aria-hidden] [ref=e859]: ★
+            - generic [aria-hidden] [ref=e860]: ★
+            - generic [aria-hidden] [ref=e861]: ★
+          - paragraph [ref=e862]: I've been using it on one of mine and client's site for past few days now. Auditzap was able to pick important details that I'd overlooked on the site which have now been implemented thanks to the feedback. Ps. the AI feedback is awesome! it even guides you on what you need to do..! Can't wait for more features to be added!
+          - generic [ref=e863]:
+            - generic [aria-hidden] [ref=e864]: SS
+            - generic [ref=e865]:
+              - paragraph [ref=e866]: Sami Samiuddin
+              - paragraph [ref=e867]: Lead Developer · Finn Partners
+      - generic [ref=e869]:
+        - generic [ref=e870]: Pricing
+        - heading "Simple pricing" [level=2] [ref=e873]
+        - paragraph [ref=e874]: Start free. Upgrade when the AI fixes start paying for themselves.
+        - generic [ref=e875]:
+          - generic [ref=e876]: Monthly
+          - switch "Toggle annual billing" [ref=e877]
+          - generic [ref=e880]:
+            - text: Annual
+            - generic [ref=e881]: Save $99/yr
+        - generic [ref=e882]:
+          - article [ref=e883]:
+            - generic [ref=e884]: Free · Forever
+            - generic [ref=e885]:
+              - generic [ref=e886]: $0
+              - generic [ref=e887]: / month
+            - paragraph [ref=e888]: Check one site, and we re-check it every week.
+            - link "Start free" [ref=e889] [cursor=pointer]:
+              - /url: /signup
+            - list [ref=e890]:
+              - listitem [ref=e891]: 3 audits a month
+              - listitem [ref=e895]: All 40 checks with details
+              - listitem [ref=e899]: 1 AI fix per audit
+              - listitem [ref=e903]: 10 pages per crawl
+              - listitem [ref=e907]: Weekly monitoring of 1 site
+              - listitem [ref=e911]:
+                - generic [ref=e915]: "Not included on Free:"
+                - text: PDF reports
+            - paragraph [ref=e916]: No card needed
+          - article [ref=e917]:
+            - generic "Recommended plan" [ref=e918]: RECOMMENDED
+            - generic [ref=e919]: Pro
+            - generic [ref=e920]:
+              - generic [ref=e921]: $29
+              - generic [ref=e922]: / month
+              - generic [ref=e923]: or $249 a year
+            - paragraph [ref=e924]: For one business that wants every issue fixed and its site watched.
+            - link "Get Pro" [ref=e925] [cursor=pointer]:
+              - /url: /signup?plan=pro
+            - list [ref=e926]:
+              - listitem [ref=e927]: AI fix instructions for every issue
+              - listitem [ref=e931]: All 40 checks with details
+              - listitem [ref=e935]: Watermark-free PDF reports
+              - listitem [ref=e939]: Weekly monitoring of up to 5 sites
+              - listitem [ref=e943]: Slack and Zapier notifications
+              - listitem [ref=e947]: 100 pages per crawl
+            - link "Sample PDFs" [ref=e951] [cursor=pointer]:
+              - /url: /sample-report#pro
+            - paragraph [ref=e952]: Cancel anytime · No contract
+          - article [ref=e953]:
+            - generic [ref=e954]: Agency
+            - generic [ref=e955]:
+              - generic [ref=e956]: $79
+              - generic [ref=e957]: / month
+            - paragraph [ref=e958]: For people auditing other people's sites.
+            - link "Get Agency · $79/mo" [ref=e959] [cursor=pointer]:
+              - /url: /signup?plan=agency
+            - list [ref=e960]:
+              - listitem [ref=e961]: Everything in Pro
+              - listitem [ref=e965]: Embeddable audit widget
+              - listitem [ref=e969]: White-label PDF reports (your logo and colours)
+              - listitem [ref=e973]:
+                - link "REST API access" [ref=e977] [cursor=pointer]:
+                  - /url: /docs/api
+              - listitem [ref=e978]: Weekly monitoring of up to 25 sites
+              - listitem [ref=e982]: 250 pages per crawl
+              - listitem [ref=e986]: Lead capture dashboard
+            - generic [ref=e990]:
+              - link "Sample PDFs" [ref=e991] [cursor=pointer]:
+                - /url: /sample-report#agency
+              - generic [aria-hidden] [ref=e992]: ·
+              - link "More for agencies" [ref=e993] [cursor=pointer]:
+                - /url: /agencies
+            - paragraph [ref=e994]: Billed monthly · Cancel anytime
+        - generic [ref=e995]:
+          - generic [ref=e996]:
+            - paragraph [ref=e997]: Don't want a subscription? Get one full audit report for $9.
+            - paragraph [ref=e998]: Up to 100 pages, an AI fix for every issue and a downloadable PDF. One payment, that's it.
+          - link "Get one report · $9" [ref=e999] [cursor=pointer]:
+            - /url: /signup?plan=report
+        - paragraph [ref=e1000]:
+          - link "Interactive demo →" [ref=e1001] [cursor=pointer]:
+            - /url: /demo
+      - generic [ref=e1003]:
+        - generic [ref=e1004]: FAQ
+        - heading "Things people ask." [level=2] [ref=e1007]
+        - generic [ref=e1009]:
+          - group [ref=e1010]:
+            - heading "Is AuditZap really free?" [level=3] [ref=e1012] [cursor=pointer]
+          - group [ref=e1015]:
+            - heading "What does AuditZap check?" [level=3] [ref=e1017] [cursor=pointer]
+          - group [ref=e1020]:
+            - heading "Does AuditZap check whether AI search engines can cite my site?" [level=3] [ref=e1022] [cursor=pointer]
+          - group [ref=e1025]:
+            - heading "How is this different from Google Search Console?" [level=3] [ref=e1027] [cursor=pointer]
+          - group [ref=e1030]:
+            - heading "How is this different from Ahrefs Webmaster Tools?" [level=3] [ref=e1032] [cursor=pointer]
+          - group [ref=e1035]:
+            - heading "How long does an audit take?" [level=3] [ref=e1037] [cursor=pointer]
+          - group [ref=e1040]:
+            - heading "Do I need technical knowledge?" [level=3] [ref=e1042] [cursor=pointer]
+      - region "Get started" [ref=e1046]:
+        - generic [ref=e1048]:
+          - generic [ref=e1049]:
+            - heading "Audit your site. Get the fix list." [level=2] [ref=e1050]
+            - paragraph [ref=e1051]: AI fixes for every issue, PDF reports and weekly monitoring. From $29 a month.
+            - link "See plans and pricing" [ref=e1052] [cursor=pointer]:
+              - /url: /pricing
+          - generic [ref=e1055]:
+            - generic [ref=e1056]: Run a free audit
+            - form "Run a free website audit from the CTA" [ref=e1057]:
+              - generic [ref=e1058]: Website URL to audit
+              - generic [ref=e1059]:
+                - generic [aria-hidden] [ref=e1060]: https://
+                - textbox "Website URL to audit" [ref=e1061]:
+                  - /placeholder: yoursite.com
+              - button "Run free audit" [ref=e1062]
+            - generic [ref=e1065]:
+              - generic [ref=e1066]: Free account
+              - generic [ref=e1067]: No card needed
+    - contentinfo [ref=e1068]:
+      - generic [ref=e1069]:
+        - generic [ref=e1070]:
+          - generic [ref=e1071]:
+            - link "AuditZap" [ref=e1072] [cursor=pointer]:
+              - /url: /
+            - paragraph [ref=e1077]: AI-powered website audits with fix instructions ranked by impact.
+          - generic [ref=e1078]:
+            - heading "Product" [level=3] [ref=e1079]
+            - list [ref=e1080]:
+              - listitem [ref=e1081]:
+                - link "All checks" [ref=e1082] [cursor=pointer]:
+                  - /url: /checks
+              - listitem [ref=e1083]:
+                - link "AI Visibility" [ref=e1084] [cursor=pointer]:
+                  - /url: /ai-visibility
+              - listitem [ref=e1085]:
+                - link "GEO audit" [ref=e1086] [cursor=pointer]:
+                  - /url: /geo-audit
+              - listitem [ref=e1087]:
+                - link "Pricing" [ref=e1088] [cursor=pointer]:
+                  - /url: /pricing
+              - listitem [ref=e1089]:
+                - link "Interactive demo" [ref=e1090] [cursor=pointer]:
+                  - /url: /demo
+              - listitem [ref=e1091]:
+                - link "Sample PDFs" [ref=e1092] [cursor=pointer]:
+                  - /url: /sample-report
+              - listitem [ref=e1093]:
+                - link "Audit widget" [ref=e1094] [cursor=pointer]:
+                  - /url: /embed
+              - listitem [ref=e1095]:
+                - link "API docs" [ref=e1096] [cursor=pointer]:
+                  - /url: /docs/api
+          - generic [ref=e1097]:
+            - heading "Free tools" [level=3] [ref=e1098]
+            - list [ref=e1099]:
+              - listitem [ref=e1100]:
+                - link "Broken link checker" [ref=e1101] [cursor=pointer]:
+                  - /url: /tools/broken-link-checker
+              - listitem [ref=e1102]:
+                - link "404 checker" [ref=e1103] [cursor=pointer]:
+                  - /url: /tools/404-checker
+              - listitem [ref=e1104]:
+                - link "Alt text checker" [ref=e1105] [cursor=pointer]:
+                  - /url: /tools/alt-text-checker
+              - listitem [ref=e1106]:
+                - link "llms.txt checker" [ref=e1107] [cursor=pointer]:
+                  - /url: /tools/llms-txt-checker
+              - listitem [ref=e1108]:
+                - link "llms.txt generator" [ref=e1109] [cursor=pointer]:
+                  - /url: /tools/llms-txt-generator
+              - listitem [ref=e1110]:
+                - link "Core Web Vitals checker" [ref=e1111] [cursor=pointer]:
+                  - /url: /tools/core-web-vitals-checker
+              - listitem [ref=e1112]:
+                - link "All 21 tools" [ref=e1113] [cursor=pointer]:
+                  - /url: /tools
+          - generic [ref=e1114]:
+            - heading "Who it is for" [level=3] [ref=e1115]
+            - list [ref=e1116]:
+              - listitem [ref=e1117]:
+                - link "WordPress audit" [ref=e1118] [cursor=pointer]:
+                  - /url: /for/wordpress
+              - listitem [ref=e1119]:
+                - link "Shopify audit" [ref=e1120] [cursor=pointer]:
+                  - /url: /for/shopify
+              - listitem [ref=e1121]:
+                - link "WooCommerce audit" [ref=e1122] [cursor=pointer]:
+                  - /url: /for/woocommerce
+              - listitem [ref=e1123]:
+                - link "Squarespace audit" [ref=e1124] [cursor=pointer]:
+                  - /url: /for/squarespace
+              - listitem [ref=e1125]:
+                - link "Wix audit" [ref=e1126] [cursor=pointer]:
+                  - /url: /for/wix
+              - listitem [ref=e1127]:
+                - link "Webflow audit" [ref=e1128] [cursor=pointer]:
+                  - /url: /for/webflow
+              - listitem [ref=e1129]:
+                - link "Agencies" [ref=e1130] [cursor=pointer]:
+                  - /url: /agencies
+          - generic [ref=e1131]:
+            - heading "Learn" [level=3] [ref=e1132]
+            - list [ref=e1133]:
+              - listitem [ref=e1134]:
+                - link "Guides" [ref=e1135] [cursor=pointer]:
+                  - /url: /guides
+              - listitem [ref=e1136]:
+                - link "Blog" [ref=e1137] [cursor=pointer]:
+                  - /url: /blog
+              - listitem [ref=e1138]:
+                - link "What's new" [ref=e1139] [cursor=pointer]:
+                  - /url: /changelog
+              - listitem [ref=e1140]:
+                - link "RSS feed" [ref=e1141] [cursor=pointer]:
+                  - /url: /feed.xml
+          - generic [ref=e1142]:
+            - heading "Compare" [level=3] [ref=e1143]
+            - list [ref=e1144]:
+              - listitem [ref=e1145]:
+                - link "Compare tools" [ref=e1146] [cursor=pointer]:
+                  - /url: /compare
+              - listitem [ref=e1147]:
+                - link "Best free audit tools" [ref=e1148] [cursor=pointer]:
+                  - /url: /best-free-website-audit-tools
+              - listitem [ref=e1149]:
+                - link "Best SEO audit tools" [ref=e1150] [cursor=pointer]:
+                  - /url: /best-seo-audit-tools
+              - listitem [ref=e1151]:
+                - link "Best AI audit tools" [ref=e1152] [cursor=pointer]:
+                  - /url: /best-ai-website-audit-tools
+          - generic [ref=e1153]:
+            - heading "Company" [level=3] [ref=e1154]
+            - list [ref=e1155]:
+              - listitem [ref=e1156]:
+                - link "Contact" [ref=e1157] [cursor=pointer]:
+                  - /url: /contact
+              - listitem [ref=e1158]:
+                - link "Security" [ref=e1159] [cursor=pointer]:
+                  - /url: /security
+              - listitem [ref=e1160]:
+                - link "Our crawler" [ref=e1161] [cursor=pointer]:
+                  - /url: /bot
+              - listitem [ref=e1162]:
+                - link "Privacy" [ref=e1163] [cursor=pointer]:
+                  - /url: /privacy
+              - listitem [ref=e1164]:
+                - link "Terms" [ref=e1165] [cursor=pointer]:
+                  - /url: /terms
+              - listitem [ref=e1166]:
+                - link "Cookies" [ref=e1167] [cursor=pointer]:
+                  - /url: /cookies
+              - listitem [ref=e1168]:
+                - link "Refunds" [ref=e1169] [cursor=pointer]:
+                  - /url: /refund
+        - generic [ref=e1170]:
+          - generic [ref=e1171]:
+            - generic [ref=e1172]: © 2026 AuditZap
+            - link "Sign in" [ref=e1173] [cursor=pointer]:
+              - /url: /login
+          - button "Consent preferences" [ref=e1175]

@@ -1,0 +1,65 @@
+{
+ "slug": "p-data-aliyun-com--product-sc",
+ "url": "https://data.aliyun.com/product/sc",
+ "measure_url": "",
+ "started": "2026-12-10T08:21:48.419Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://www.aliyun.com/product/flink",
+   "log": [
+    "goto 200 6056ms",
+    "load: networkidle 17941ms",
+    "load: quiet 0ms"
+   ],
+   "n": 1917,
+   "roots": 4,
+   "inter": 434,
+   "ms": 834
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://www.aliyun.com/product/flink",
+   "log": [
+    "goto 200 5375ms",
+    "load: networkidle 9693ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle TIMEOUT after 30006ms",
+    "run3-forward: quiet TIMEOUT 1000ms (inflight 21)",
+    "run3-back: networkidle TIMEOUT after 30001ms",
+    "run3-back: quiet TIMEOUT 1000ms (inflight 24)"
+   ],
+   "n": 1931,
+   "roots": 4,
+   "inter": 433,
+   "ms": 951
+  },
+  "run3": {
+   "status": "captured",
+   "spa": false,
+   "choice": {
+    "kind": "a",
+    "href": "https://www.aliyun.com/",
+    "text": ""
+   },
+   "backMethod": "history.back",
+   "endUrl": "https://www.aliyun.com/product/flink",
+   "startUrl": "https://www.aliyun.com/product/flink",
+   "cap": {
+    "n": 1935,
+    "roots": 4,
+    "inter": 434,
+    "ms": 882
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:23:47.590Z",
+ "result": "ok"
+}

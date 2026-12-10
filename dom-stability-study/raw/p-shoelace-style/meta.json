@@ -1,0 +1,52 @@
+{
+ "slug": "p-shoelace-style",
+ "url": "https://shoelace.style/",
+ "measure_url": "",
+ "started": "2026-12-10T08:05:30.009Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://shoelace.style/",
+   "log": [
+    "goto 200 1260ms",
+    "load: networkidle 579ms",
+    "load: quiet 0ms"
+   ],
+   "n": 610,
+   "roots": 1,
+   "inter": 141,
+   "ms": 313
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://shoelace.style/",
+   "log": [
+    "goto 200 899ms",
+    "load: networkidle 581ms",
+    "load: quiet 0ms"
+   ],
+   "n": 610,
+   "roots": 1,
+   "inter": 141,
+   "ms": 254
+  },
+  "run3": {
+   "status": "click-failed",
+   "choice": {
+    "kind": "a",
+    "href": "https://shoelace.style/getting-started/usage",
+    "text": "Usage"
+   },
+   "error": "page.click: Timeout 10000ms exceeded."
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:05:51.065Z",
+ "result": "ok"
+}

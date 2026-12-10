@@ -1,0 +1,65 @@
+{
+ "slug": "p-coderabbit-ai",
+ "url": "https://www.coderabbit.ai/",
+ "measure_url": "",
+ "started": "2026-12-10T08:05:43.425Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://www.coderabbit.ai/",
+   "log": [
+    "goto 200 590ms",
+    "load: networkidle 4676ms",
+    "load: quiet 0ms"
+   ],
+   "n": 2976,
+   "roots": 6,
+   "inter": 118,
+   "ms": 1204
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://www.coderabbit.ai/",
+   "log": [
+    "goto 200 353ms",
+    "load: networkidle 5748ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 0ms",
+    "run3-forward: quiet 2510ms",
+    "run3-back: networkidle 0ms",
+    "run3-back: quiet 1002ms"
+   ],
+   "n": 2976,
+   "roots": 6,
+   "inter": 118,
+   "ms": 962
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://www.coderabbit.ai/customers",
+    "text": "Customers"
+   },
+   "backMethod": "click-nav-link",
+   "endUrl": "https://www.coderabbit.ai/",
+   "startUrl": "https://www.coderabbit.ai/",
+   "cap": {
+    "n": 2986,
+    "roots": 6,
+    "inter": 118,
+    "ms": 739
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:06:12.910Z",
+ "result": "ok"
+}

@@ -1,0 +1,29 @@
+{
+ "slug": "p-solana-com",
+ "url": "https://solana.com/",
+ "measure_url": "",
+ "started": "2026-12-10T08:28:30.998Z",
+ "runs": {
+  "run1": {
+   "status": "blocked",
+   "http": 429,
+   "blocked": true,
+   "reasons": [
+    "http 429"
+   ],
+   "title": "Vercel Security Checkpoint",
+   "textLen": 133,
+   "log": [
+    "goto 429 165ms",
+    "load: networkidle 972ms",
+    "load: quiet 0ms"
+   ]
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "result": "skipped: http 429"
+}

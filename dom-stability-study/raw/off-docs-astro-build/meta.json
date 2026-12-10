@@ -1,0 +1,65 @@
+{
+ "slug": "off-docs-astro-build",
+ "url": "https://docs.astro.build/",
+ "measure_url": "",
+ "started": "2026-12-10T08:00:36.416Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://docs.astro.build/en/getting-started/",
+   "log": [
+    "goto 200 174ms",
+    "load: networkidle 1394ms",
+    "load: quiet 0ms"
+   ],
+   "n": 1391,
+   "roots": 3,
+   "inter": 300,
+   "ms": 384
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://docs.astro.build/en/getting-started/",
+   "log": [
+    "goto 200 91ms",
+    "load: networkidle 1203ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 0ms",
+    "run3-forward: quiet 0ms",
+    "run3-back: networkidle 0ms",
+    "run3-back: quiet 0ms"
+   ],
+   "n": 1391,
+   "roots": 3,
+   "inter": 300,
+   "ms": 330
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://docs.astro.build/en/getting-started/#__tab-tutorial",
+    "text": "Tutorial"
+   },
+   "backMethod": "none-needed(url unchanged)",
+   "endUrl": "https://docs.astro.build/en/getting-started/",
+   "startUrl": "https://docs.astro.build/en/getting-started/",
+   "cap": {
+    "n": 1391,
+    "roots": 3,
+    "inter": 300,
+    "ms": 387
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:00:51.638Z",
+ "result": "ok"
+}

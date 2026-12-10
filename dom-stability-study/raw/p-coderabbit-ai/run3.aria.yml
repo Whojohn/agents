@@ -1,0 +1,434 @@
+- dialog "privacy banner":
+  - paragraph: By clicking “Accept”, you agree to the storing of cookies on your device to enhance site navigation, analyze site usage, and assist in our marketing efforts.
+  - button "Deny"
+  - button "Manage Cookies"
+  - button "Accept"
+  - link "Learn more about Ketch for data privacy (opens in a new tab)":
+    - /url: https://www.ketch.com/?utm_campaign=customer%20banner&utm_source=ketchcookiebanner&utm_medium=banner&org=coderabbit
+- link "Skip to content":
+  - /url: https://www.coderabbit.ai/#main-content
+- region "Announcement":
+  - paragraph:
+    - text: Introducing the v2 review harness and usage-based pricing.
+    - 'link "Read the blog: Introducing the v2 review harness and usage-based pricing."':
+      - /url: https://www.coderabbit.ai/blog/v2-review-harness-usage-based-pricing-model
+      - text: "Read the blog : Introducing the v2 review harness and usage-based pricing."
+  - button "Close announcement"
+- banner:
+  - link "CodeRabbit home":
+    - /url: https://www.coderabbit.ai/
+  - navigation "Primary navigation":
+    - button "Product"
+    - link "Customers":
+      - /url: https://www.coderabbit.ai/customers
+    - link "Pricing":
+      - /url: https://www.coderabbit.ai/pricing
+    - button "Resources"
+    - link "Contact Us":
+      - /url: https://www.coderabbit.ai/contact-us
+  - link "Log In":
+    - /url: https://app.coderabbit.ai/login?cr_acquisition_id=3380e614-2290-4642-a247-12cddd60fbcb&attribution_version=1
+  - link "Get a free trial":
+    - /url: https://app.coderabbit.ai/login?free-trial=&cr_acquisition_id=3380e614-2290-4642-a247-12cddd60fbcb&attribution_version=1
+- main:
+  - paragraph: Agentic change management
+  - heading "The fastest path from idea to done, without sacrificing quality, security, or control" [level=1]
+  - paragraph: Trust everything you ship with CodeRabbit
+  - link "Try it for free":
+    - /url: https://app.coderabbit.ai/login?free-trial=&cr_acquisition_id=3380e614-2290-4642-a247-12cddd60fbcb&attribution_version=1
+  - group "Explore CodeRabbit workflows":
+    - button "01 Review every PR automatically" [pressed]:
+      - text: "01"
+      - strong: Review
+      - text: every PR automatically
+    - button "02 Prioritize":
+      - text: "02"
+      - strong: Prioritize
+    - button "03 Understand":
+      - text: "03"
+      - strong: Understand
+    - button "04 Secure":
+      - text: "04"
+      - strong: Secure
+    - button "05 Verify":
+      - text: "05"
+      - strong: Verify
+  - group "Hero feature carousel controls":
+    - button "Pause automatic feature rotation"
+  - link "Read the Swiggy case study in a new tab":
+    - /url: /case-studies/how-coderabbit-is-helping-swiggy-ship-faster
+  - link "Read the Visma case study in a new tab":
+    - /url: /case-studies/how-visma-found-the-enhance-code-quality-and-streamline-reviews
+  - link "Read the Trivago case study in a new tab":
+    - /url: /case-studies/trivago-raises-the-floor-for-code-review-with-coderabbit
+  - img "Campfire logo"
+  - link "Read the Clerk case study in a new tab":
+    - /url: /case-studies/inside-clerks-40-percent-faster-merge-workflow-with-coderabbit
+  - link "Read the Task Rabbit case study in a new tab":
+    - /url: /case-studies/taskrabbit-cut-merge-time-by-25-before-adopting-coding-agents
+  - paragraph:
+    - text: Trusted by
+    - strong: 20K
+    - text: customers
+  - paragraph:
+    - strong: 8.5M
+    - text: Repositories
+  - paragraph: Most installed AI App on
+  - text: GitHub GitLab
+  - region "NVIDIA customer quote":
+    - figure:
+      - blockquote:
+        - paragraph: We're using CodeRabbit all over NVIDIA
+        - strong: Jensen Huang
+        - text: ", Founder & CEO ,"
+        - img "NVIDIA"
+      - link "Watch the NVIDIA customer story in a new tab":
+        - /url: https://www.youtube.com/watch?v=Fo9jgL_x7hU
+  - region "Fast code. Faster chaos.":
+    - heading "Fast code. Faster chaos." [level=2]
+    - paragraph: Coding agents are flooding pipelines with massive PRs faster than teams can validate, prioritize, understand, secure, or test them.
+    - region "Validate your code with best-in-class reviews":
+      - paragraph: 01 CodeRabbit Review
+      - heading "Validate your code with best-in-class reviews" [level=3]
+      - paragraph: We pioneered AI code reviews and have best-in-class context. Our automated reviews are the central validation layer for AI code.
+      - figure "AI code review — first-pass review with codebase context":
+        - text: "acme/platform #482 1/3"
+        - article:
+          - text: coderabbitai bot reviewed 2m ago
+          - paragraph: Invalidate the cache after the mutation.
+          - paragraph: The record updates, but the stale project key remains in Redis.
+          - paragraph: "- await db.project.update(input)"
+          - paragraph: + await updateProjectAndInvalidate(input)
+        - article:
+          - text: codex coding agent replied 1m ago Fixed in
+          - code: 9f2c4a1
+          - text: — invalidation now runs after the transaction, with a regression test for the stale-cache path.
+        - article: coderabbitai bot checked now Verified. The cache is cleared after commit and the new test covers the failure mode.
+      - list:
+        - listitem:
+          - heading "Dozens more points of context" [level=4]
+          - paragraph: We bring in more context than any other tool for reviews that actually understand your codebase.
+        - listitem:
+          - button "Agent loops with reviews Loops with your coding agents to address all the review feedback." [pressed]
+        - listitem:
+          - button "Continuous learning Auto learns from your usage and adapts to your team's preferences."
+        - listitem:
+          - button "Pre-Merge Checks & Post-Merge Actions Enforce standards before merge. Complete follow-up work after."
+        - listitem:
+          - heading "Customizable" [level=4]
+          - paragraph: Customize everything from your coding guidelines to your workflow and review style with Quiet, Chill, and Assertive profiles.
+      - 'link "See a sample review : Validate your code with best-in-class reviews"':
+        - /url: https://github.com/TanStack/tanstack.com/pull/1075#issuecomment-5124000913
+    - region "Prioritize PRs that matter, automate the rest":
+      - paragraph: 02 CodeRabbit Triage
+      - heading "Prioritize PRs that matter, automate the rest" [level=3]
+      - paragraph: With more PRs than ever ballooning your queue, CodeRabbit Triage scores, ranks, and routes them to ship value faster.
+      - figure "CodeRabbit Triage — value, risk, and reviewer routing"
+      - list:
+        - listitem:
+          - heading "Prioritize value" [level=4]
+          - paragraph: Ship changes with high business impact first.
+        - listitem:
+          - heading "Rank risk" [level=4]
+          - paragraph: Fast-track safe, routine PRs and review high-risks ones carefully.
+        - listitem:
+          - heading "Choose the right reviewer" [level=4]
+          - paragraph: Auto-assign the right reviewer with the PR for a faster review.
+        - listitem:
+          - heading "Understand your queue" [level=4]
+          - paragraph: A Kanban board for PRs that helps you understand your queue at a glance.
+      - 'link "Learn more : Prioritize PRs that matter, automate the rest"':
+        - /url: /triage
+    - region "Understand every change, however big or complex":
+      - paragraph: 03 CodeRabbit Explain
+      - heading "Understand every change, however big or complex" [level=3]
+      - paragraph: Git platforms make massive diffs confusing. Understand a thousand-line diff in minutes.
+      - figure "Change Stack — a guided walkthrough of a large diff"
+      - list:
+        - listitem:
+          - heading "PR interface for agentic code" [level=4]
+          - paragraph: Created with teams deploying long-running agents in mind.
+        - listitem:
+          - heading "Approve with context, not guesswork" [level=4]
+          - paragraph: Understand what it means, not just what changed.
+        - listitem:
+          - heading "Close the explainability gap" [level=4]
+          - paragraph: "Visualize the impact across layers with:"
+          - list:
+            - listitem: Semantic diffs
+            - listitem: Blast radius context
+            - listitem: Architectural diagrams
+    - region "Continuously find and fix threats in your codebase":
+      - paragraph: 04 CodeRabbit Secure
+      - heading "Continuously find and fix threats in your codebase" [level=3]
+      - paragraph: Ditch outdated pattern matching tools and get continuous monitoring from CodeRabbit Secure.
+      - figure "CodeRabbit Security — continuous monitoring and verified fixes"
+      - list:
+        - listitem:
+          - heading "AI threats need AI tools" [level=4]
+          - paragraph: With LLMs, time to exploit is <1 day for disclosed vulnerabilities.
+        - listitem:
+          - heading "Beyond patterns" [level=4]
+          - paragraph: Reasons across your codebase to find what rules can’t.
+        - listitem:
+          - heading "Continuous monitoring" [level=4]
+          - paragraph: "Monitor with:"
+          - list:
+            - listitem: Scheduled deep scans
+            - listitem: Scans on every PR
+        - listitem:
+          - heading "Verify & repair" [level=4]
+          - paragraph: Verifies findings to reduce false positives and then fixes it in a PR.
+      - 'link "Learn more : Continuously find and fix threats in your codebase"':
+        - /url: /secure
+    - region "Catch functional bugs with agentic QA.":
+      - paragraph: 05 Verify
+      - heading "Catch functional bugs with agentic QA." [level=3]
+      - paragraph: CodeRabbit Verify generates user journeys from your codebase and tests them against your application. Inspect test failures with recordings, screenshots and logs, then send the evidence to your coding agent for a fix.
+      - figure "Catch functional bugs with agentic QA.":
+        - text: CodeRabbit Verify Demo
+        - paragraph: Apply checkout discounts
+        - group "Illustrative checkout test run":
+          - paragraph: Generated scenarios
+          - text: 2 failed 1 passed
+          - group "Generated scenarios":
+            - button "Apply discount at checkout 01 · Failed" [pressed]
+            - button "Keep discount after refresh 02 · Failed"
+            - button "Reject an invalid coupon 03 · Passed"
+          - paragraph: Generated from the PR diff and codebase context
+          - tablist "Test evidence":
+            - tab "Recording" [selected]
+            - tab "Screenshot"
+            - tab "Logs"
+          - tabpanel "Recording":
+            - text: /checkout/confirmation USD
+            - paragraph: Order confirmed
+            - text: Cotton hoodie Quantity 1 $100.00 SAVE20 Coupon applied
+            - term: Subtotal
+            - definition: $100.00
+            - term: Discount
+            - definition: −$20.00
+            - term: Total
+            - definition: $80.00
+            - status:
+              - paragraph: "Expected $80.00. Example charge: $100.00."
+            - button "Replay demo"
+            - text: 00:24 / 00:24
+            - group "Illustrative test run":
+              - button "00:05 Apply coupon"
+              - button "00:16 Check out"
+              - button "00:24 Inspect charge" [pressed]
+        - text: Illustrative test run Chromium · 00:24
+      - list:
+        - listitem:
+          - heading "Test PR changes" [level=4]
+          - paragraph: Generate test scenarios from your PR diff and run them against your application.
+        - listitem:
+          - heading "Auto-generate user journeys for regression testing" [level=4]
+          - paragraph: Generate user journeys from your codebase, including steps and expected outcomes. Run them against your application to catch regressions.
+        - listitem:
+          - heading "Inspect recorded evidence" [level=4]
+          - paragraph: Compare expected behavior with the test results, then send bugs and blockers to your coding agent with the evidence included.
+      - 'link "Learn more about Verify : Catch functional bugs with agentic QA."':
+        - /url: /verify
+    - region "Best-in-class context.":
+      - paragraph: Shared intelligence
+      - heading "Best-in-class context." [level=3]
+      - paragraph: Across each step, we pull in dozens more points of context than other tools.
+      - tablist "Context capabilities":
+        - tab "Codegraph" [selected]:
+          - text: Codegraph
+          - paragraph: Builds a deterministic map of every possible node affected by the change.
+        - tab "Adaptive systems"
+        - tab "Business context"
+        - tab "Review generation"
+        - tab "Ensemble of models & tools"
+      - tabpanel "Codegraph":
+        - img "Context visualization for Codegraph"
+    - region "More ways to tame the chaos.":
+      - heading "More ways to tame the chaos." [level=3]
+      - region "CodeRabbit for Slack and CodeRabbit Plan":
+        - img "CodeRabbit and Slack"
+        - heading "CodeRabbit for Slack" [level=4]
+        - paragraph: The same codebase intelligence that powers every review powers an agent that helps teams with things like planning, incident response, and triage.
+        - article "Triage":
+          - heading "Triage" [level=4]
+          - paragraph: Your error monitoring, deployment alerts, and incident feeds all post to Slack. CodeRabbit Agent monitors and triages incidents, investigates, and suggests a fix.
+          - 'img "Slack channel showing CodeRabbit in #checkout-alerts"'
+        - article "Support":
+          - heading "Support" [level=4]
+          - paragraph: CodeRabbit Agent triages support cases, gathers customer and codebase context, and drafts responses.
+        - article "Response":
+          - heading "Response" [level=4]
+          - paragraph: CodeRabbit cross-references errors with merged PRs, codebase history, and past incidents to root out the underlying cause.
+        - article "Plan":
+          - heading "Plan" [level=4]
+          - paragraph: Reduce AI rework and improve ROI by helping teams define scope, assumptions, and success criteria before code is generated.
+    - region "Raise the quality bar. Lower the review burden.":
+      - paragraph: Customer outcomes
+      - heading "Raise the quality bar. Lower the review burden." [level=2]
+      - 'link "Case study: Writer"':
+        - /url: /case-studies/buy-vs-build-why-writer-bought-their-ai-code-review-tool
+        - img "Writer"
+        - term: suggestion acceptance
+        - definition: 70%
+        - paragraph: 30% time savings across 50 pull requests per day.
+        - text: "Case study : Writer"
+      - 'link "Case study: Abnormal"':
+        - /url: /case-studies/how-abnormal-ai-scales-autonomous-development-with-coderabbit
+        - img "Abnormal"
+        - term: reviewer hours saved
+        - definition: 100+
+        - paragraph: In 30 days, with 65%+ acceptance on critical findings.
+        - text: "Case study : Abnormal"
+      - 'link "Case study: Swiggy"':
+        - /url: /case-studies/how-coderabbit-is-helping-swiggy-ship-faster
+        - img "Swiggy"
+        - term: faster pull request merges
+        - definition: 70%
+        - paragraph: 30% fewer review cycles per pull request.
+        - text: "Case study : Swiggy"
+      - 'link "Case study: Clerk"':
+        - /url: /case-studies/inside-clerks-40-percent-faster-merge-workflow-with-coderabbit
+        - img "Clerk"
+        - term: faster merge workflow
+        - definition: 40%
+        - paragraph: 70% acceptance of potential bugs flagged in review.
+        - text: "Case study : Clerk"
+    - paragraph: Get started with CodeRabbit
+    - link "Get a free trial":
+      - /url: https://app.coderabbit.ai/login?free-trial=&cr_acquisition_id=3380e614-2290-4642-a247-12cddd60fbcb&attribution_version=1
+- contentinfo:
+  - link "CodeRabbit home":
+    - /url: https://www.coderabbit.ai/
+  - 'combobox "Select language, current: English"': English
+  - link "CodeRabbit on discord":
+    - /url: https://discord.gg/coderabbit
+  - link "CodeRabbit on x":
+    - /url: https://x.com/coderabbitai
+  - link "CodeRabbit on linkedin":
+    - /url: https://www.linkedin.com/company/coderabbitai
+  - link "CodeRabbit on bluesky":
+    - /url: https://bsky.app/profile/coderabbitai.bsky.social
+  - link "CodeRabbit RSS feed":
+    - /url: https://www.coderabbit.ai/feed
+  - navigation "Footer":
+    - heading "Product" [level=2]
+    - list:
+      - listitem:
+        - link "CodeRabbit Review":
+          - /url: https://www.coderabbit.ai/review
+      - listitem:
+        - link "CodeRabbit Triage":
+          - /url: https://www.coderabbit.ai/triage
+      - listitem:
+        - link "CodeRabbit Explain":
+          - /url: https://www.coderabbit.ai/explain
+      - listitem:
+        - link "CodeRabbit Secure":
+          - /url: https://www.coderabbit.ai/secure
+      - listitem:
+        - link "CodeRabbit Verify":
+          - /url: https://www.coderabbit.ai/verify
+      - listitem:
+        - link "CodeRabbit Agent":
+          - /url: https://www.coderabbit.ai/agent
+    - heading "Explore" [level=2]
+    - list:
+      - listitem:
+        - link "Pricing":
+          - /url: https://www.coderabbit.ai/pricing
+      - listitem:
+        - link "Enterprise":
+          - /url: https://www.coderabbit.ai/enterprise
+      - listitem:
+        - link "Customers":
+          - /url: https://www.coderabbit.ai/customers
+      - listitem:
+        - link "Contact Sales":
+          - /url: https://www.coderabbit.ai/contact-us/sales
+    - heading "Resources" [level=2]
+    - list:
+      - listitem:
+        - link "Blog":
+          - /url: https://www.coderabbit.ai/blog
+      - listitem:
+        - link "Docs":
+          - /url: https://docs.coderabbit.ai/
+      - listitem:
+        - link "Changelog":
+          - /url: https://docs.coderabbit.ai/changelog/
+      - listitem:
+        - link "Case Studies":
+          - /url: https://www.coderabbit.ai/case-studies
+      - listitem:
+        - link "Events & Webinars":
+          - /url: https://www.coderabbit.ai/events
+      - listitem:
+        - link "Reports & Guides":
+          - /url: https://www.coderabbit.ai/whitepapers
+    - heading "Company" [level=2]
+    - list:
+      - listitem:
+        - link "About Us":
+          - /url: https://www.coderabbit.ai/about-us
+      - listitem:
+        - link "Careers":
+          - /url: https://www.coderabbit.ai/careers
+      - listitem:
+        - link "Newsroom":
+          - /url: https://www.coderabbit.ai/newsroom
+      - listitem:
+        - link "Brand Guidelines":
+          - /url: https://www.coderabbit.ai/brand
+      - listitem:
+        - link "Press Kit":
+          - /url: https://www.coderabbit.ai/press-kit
+      - listitem:
+        - link "Partnerships":
+          - /url: https://www.coderabbit.ai/partnership
+      - listitem:
+        - link "Startup Program":
+          - /url: https://www.coderabbit.ai/startup-program
+      - listitem:
+        - link "Open Source":
+          - /url: https://www.coderabbit.ai/oss
+    - heading "Trust & support" [level=2]
+    - list:
+      - listitem:
+        - link "Trust Center":
+          - /url: https://trust.coderabbit.ai/
+      - listitem:
+        - link "Vulnerability Disclosure":
+          - /url: https://www.coderabbit.ai/vulnerability-disclosure
+      - listitem:
+        - link "System Status":
+          - /url: https://status.coderabbit.ai/
+      - listitem:
+        - link "Support":
+          - /url: https://www.coderabbit.ai/contact-us/support
+      - listitem:
+        - link "FAQ":
+          - /url: https://www.coderabbit.ai/faq
+  - heading "Sign up for our newsletter" [level=2]
+  - textbox "Sign up for our newsletter":
+    - /placeholder: youremail@domain.com
+  - button "Subscribe"
+  - paragraph:
+    - text: By signing up you agree to our
+    - link "Terms of Use":
+      - /url: https://www.coderabbit.ai/legal/terms-of-service
+    - text: and authorize CodeRabbit to provide occasional updates about products and solutions. You understand that you can opt out at any time and that your data will be handled in accordance with
+    - link "CodeRabbit Privacy Policy":
+      - /url: https://www.coderabbit.ai/privacy-policy
+  - link "Legal":
+    - /url: https://www.coderabbit.ai/legal
+  - link "Privacy Policy":
+    - /url: https://www.coderabbit.ai/privacy-policy
+  - link "DPA":
+    - /url: https://www.coderabbit.ai/legal/dpa
+  - link "Accessibility":
+    - /url: https://www.coderabbit.ai/accessibility
+  - paragraph: CodeRabbit Inc. © 2026
+- alert: CodeRabbit | Governance & Control for Agentic Development
+- iframe

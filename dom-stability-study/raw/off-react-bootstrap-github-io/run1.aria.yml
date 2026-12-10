@@ -1,0 +1,347 @@
+- region "Skip to main content":
+  - link "Skip to main content":
+    - /url: "#__docusaurus_skipToContent_fallback"
+- navigation "Main":
+  - link "React Bootstrap Logo React Bootstrap":
+    - /url: /
+    - img "React Bootstrap Logo"
+    - text: React Bootstrap
+  - link "Getting Started":
+    - /url: /docs/getting-started/introduction
+  - link "Components":
+    - /url: /docs/components/accordion
+  - button "v3.0.0-beta.7 (Bootstrap 5)"
+  - link "GitHub(opens in new tab)":
+    - /url: https://github.com/react-bootstrap/react-bootstrap
+    - text: GitHub
+    - img "(opens in new tab)"
+  - button "Switch between dark and light mode (currently dark mode)":
+    - img
+  - button "Search (Control+k)": Search Ctrl K
+- complementary:
+  - navigation "Docs sidebar":
+    - list:
+      - listitem:
+        - button "Getting started" [expanded]
+        - list:
+          - listitem:
+            - link "Introduction":
+              - /url: /docs/getting-started/introduction
+          - listitem:
+            - link "Why React-Bootstrap?":
+              - /url: /docs/getting-started/why-react-bootstrap
+          - listitem:
+            - link "Theming":
+              - /url: /docs/getting-started/theming
+          - listitem:
+            - link "Color modes":
+              - /url: /docs/getting-started/color-modes
+          - listitem:
+            - link "Getting help":
+              - /url: /docs/getting-started/support
+          - listitem:
+            - link "RTL":
+              - /url: /docs/getting-started/rtl
+      - listitem:
+        - button "Layout"
+      - listitem:
+        - button "Forms"
+      - listitem:
+        - button "Components"
+      - listitem:
+        - button "Utilities"
+      - listitem:
+        - button "Migrating"
+      - listitem:
+        - link "About":
+          - /url: /docs/about
+- main:
+  - article:
+    - navigation "Breadcrumbs":
+      - list:
+        - listitem:
+          - link "Home page":
+            - /url: /
+            - img
+        - listitem: Getting started
+        - listitem: Introduction
+    - heading "Introduction" [level=1]
+    - paragraph: Learn how to include React Bootstrap in your project.
+    - link "ads via Carbon":
+      - /url: https://srv.carbonads.net/ads/click/x/GTND4277CYAI65QECY74YKQUF6SDV23WCVBDEZ3JCAAIK2JLC6AITKQKC6YIL2QECA7IV2QYCYBIE2JYCTYD427KC6SIL2JYFTAIKK3EHJNCLSIZ
+      - img "ads via Carbon"
+    - link "Start solving your business challenges with a Google Cloud $300 credit.":
+      - /url: https://srv.carbonads.net/ads/click/x/GTND4277CYAI65QECY74YKQUF6SDV23WCVBDEZ3JCAAIK2JLC6AITKQKC6YIL2QECA7IV2QYCYBIE2JYCTYD427KC6SIL2JYFTAIKK3EHJNCLSIZ
+    - link "ads via Carbon":
+      - /url: http://carbonads.net/?utm_source=react-bootstrapgithubio&utm_medium=ad_via_link&utm_campaign=in_unit&utm_term=carbon
+    - heading "InstallationDirect link to Installation" [level=2]:
+      - text: Installation
+      - link "Direct link to Installation":
+        - /url: "#installation"
+        - text: "#"
+    - paragraph: The best way to consume React-Bootstrap is via the npm package.
+    - paragraph:
+      - text: If you plan on customizing the Bootstrap Sass files, or don't want to use a CDN for the stylesheet, it may be helpful to install
+      - link "vanilla Bootstrap":
+        - /url: https://getbootstrap.com/docs/5.3/getting-started/download/#npm
+      - text: as well.
+    - code: npm install react-bootstrap bootstrap
+    - button "Copy code to clipboard"
+    - heading "Importing ComponentsDirect link to Importing Components" [level=2]:
+      - text: Importing Components
+      - link "Direct link to Importing Components":
+        - /url: "#importing-components"
+        - text: "#"
+    - paragraph:
+      - text: "You should import individual components like:"
+      - code: react-bootstrap/Button
+      - text: rather than the entire library. Doing so pulls in only the specific components that you use, which can significantly reduce the amount of code you end up sending to the client.
+    - code: "import Button from 'react-bootstrap/Button'; // or less ideally import { Button } from 'react-bootstrap';"
+    - button "Copy code to clipboard"
+    - heading "Browser globalsDirect link to Browser globals" [level=3]:
+      - text: Browser globals
+      - link "Direct link to Browser globals":
+        - /url: "#browser-globals"
+        - text: "#"
+    - paragraph:
+      - text: We provide
+      - code: react-bootstrap.js
+      - text: and
+      - code: react-bootstrap.min.js
+      - text: bundles with all components exported on the
+      - code: window.ReactBootstrap
+      - text: object. These bundles are available on
+      - link "jsDelivr":
+        - /url: https://www.jsdelivr.com/package/npm/react-bootstrap
+      - text: ", as well as in the npm package."
+    - code: <script src="https://cdn.jsdelivr.net/npm/react/umd/react.production.min.js" crossorigin></script> <script src="https://cdn.jsdelivr.net/npm/react-dom/umd/react-dom.production.min.js" crossorigin></script> <script src="https://cdn.jsdelivr.net/npm/react-bootstrap@next/dist/react-bootstrap.min.js" crossorigin></script> <script>var Alert = ReactBootstrap.Alert;</script>
+    - button "Toggle word wrap"
+    - button "Copy code to clipboard"
+    - heading "ExamplesDirect link to Examples" [level=2]:
+      - text: Examples
+      - link "Direct link to Examples":
+        - /url: "#examples"
+        - text: "#"
+    - paragraph:
+      - text: React-Bootstrap has started a repo with a few basic CodeSandbox examples.
+      - link "Click here":
+        - /url: https://github.com/react-bootstrap/code-sandbox-examples/blob/master/README.md
+      - text: to check them out.
+    - heading "StylesheetsDirect link to Stylesheets" [level=2]:
+      - text: Stylesheets
+      - link "Direct link to Stylesheets":
+        - /url: "#stylesheets"
+        - text: "#"
+    - paragraph:
+      - text: Because React-Bootstrap doesn't depend on a very precise version of Bootstrap, we don't ship with any included CSS. However, some stylesheet
+      - strong: is required
+      - text: to use these components.
+    - heading "CSSDirect link to CSS" [level=3]:
+      - text: CSS
+      - link "Direct link to CSS":
+        - /url: "#css"
+        - text: "#"
+    - code: "{ /* The following line can be included in your src/index.js or App.js file */ } import 'bootstrap/dist/css/bootstrap.min.css';"
+    - button "Copy code to clipboard"
+    - paragraph:
+      - text: How and which Bootstrap styles you include is up to you, but the simplest way is to include the latest styles from the CDN. A little more information about the benefits of using a CDN can be found
+      - link "here":
+        - /url: https://www.w3schools.com/bootstrap/bootstrap_get_started.asp
+      - text: .
+    - code: <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous" />
+    - button "Copy code to clipboard"
+    - heading "SassDirect link to Sass" [level=3]:
+      - text: Sass
+      - link "Direct link to Sass":
+        - /url: "#sass"
+        - text: "#"
+    - paragraph:
+      - text: In case you are using
+      - strong: Sass
+      - text: the simplest way is to include the Bootstrap’s source Sass files in your main Sass file and then require it on your
+      - code: src/index.js
+      - text: or
+      - code: App.js
+      - text: file. This applies to a typical
+      - code: create-react-app
+      - text: application in other use cases you might have to setup the bundler of your choice to compile Sass/SCSS stylesheets to CSS.
+    - code: /* The following line can be included in a src/App.scss */ @import '~bootstrap/scss/bootstrap';
+    - button "Copy code to clipboard"
+    - code: /* The following line can be included in your src/index.js or App.js file */ import './App.scss';
+    - button "Copy code to clipboard"
+    - heading "Customize BootstrapDirect link to Customize Bootstrap" [level=4]:
+      - text: Customize Bootstrap
+      - link "Direct link to Customize Bootstrap":
+        - /url: "#customize-bootstrap"
+        - text: "#"
+    - paragraph: "If you wish to customize the Bootstrap theme or any Bootstrap variables you can create a custom Sass file:"
+    - code: "/* The following block can be included in a custom.scss */ /* make the customizations */ $theme-colors: ( 'info': tomato, 'danger': teal ); /* import bootstrap to set changes */ @import '~bootstrap/scss/bootstrap';"
+    - button "Copy code to clipboard"
+    - paragraph: ... And import it on the main Sass file.
+    - code: /* The following line can be included in a src/App.scss */ @import 'custom';
+    - button "Copy code to clipboard"
+    - heading "Advanced usageDirect link to Advanced usage" [level=3]:
+      - text: Advanced usage
+      - link "Direct link to Advanced usage":
+        - /url: "#advanced-usage"
+        - text: "#"
+    - paragraph:
+      - text: See
+      - link "the Bootstrap docs":
+        - /url: https://getbootstrap.com/docs/5.3/customize/overview
+      - text: for more advanced use cases and details about customizing stylesheets.
+    - heading "as Prop APIDirect link to as-prop-api" [level=2]:
+      - code: as
+      - text: Prop API
+      - link "Direct link to as-prop-api":
+        - /url: "#as-prop-api"
+        - text: "#"
+    - paragraph: With certain React-Bootstrap components, you may want to modify the component or HTML tag that is rendered.
+    - paragraph:
+      - text: If you want to keep all the styling of a particular React-Bootstrap component but switch the component that is finally rendered (whether it's a different React-Bootstrap component, a different custom component, or a different HTML tag) you can use the
+      - code: as
+      - text: prop to do so.
+    - paragraph:
+      - text: The example below passes an anchor to the
+      - code: as
+      - text: prop in a
+      - code: Button
+      - text: component. This ultimately causes a
+      - code: a
+      - text: tag to be rendered but with the same styles as a
+      - code: Button
+      - text: component.
+    - text: Result
+    - button "Button as link"
+    - button "Button as link"
+    - text: Live Editor
+    - textbox: "<Stack direction=\"horizontal\" gap={2}> <Button as=\"a\" variant=\"primary\"> Button as link </Button> <Button as=\"a\" variant=\"success\"> Button as link </Button> </Stack>;"
+    - button "Copy code to clipboard"
+    - paragraph:
+      - text: Below is an illustration of passing a React Bootstrap component. It contains a
+      - code: Badge
+      - text: component and a
+      - code: Button
+      - text: component that have been supplied to the
+      - code: as
+      - text: prop. This finally results in the rendering of a
+      - code: Button
+      - text: component with the same styles as a
+      - code: Badge
+      - text: component.
+    - text: Result
+    - heading "Example heading New" [level=1]:
+      - text: Example heading
+      - button "New"
+    - text: Live Editor
+    - textbox: "import Badge from 'react-bootstrap/Badge'; import Button from 'react-bootstrap/Button'; function Example() { return ( <div> <h1> Example heading <Badge bg=\"secondary\" as={Button}> New </Badge> </h1> </div> ); } export default Example;"
+    - button "Copy code to clipboard"
+    - heading "ThemesDirect link to Themes" [level=2]:
+      - text: Themes
+      - link "Direct link to Themes":
+        - /url: "#themes"
+        - text: "#"
+    - paragraph: React-Bootstrap is compatible with existing Bootstrap themes. Just follow the installation instructions for your theme of choice.
+    - alert:
+      - img
+      - text: Watch out!
+      - paragraph: Because React-Bootstrap completely reimplements Bootstrap's JavaScript, it's not automatically compatible with themes that extend the default JavaScript behaviors.
+    - alert:
+      - img
+      - text: Create React App
+      - paragraph:
+        - text: If you would like to add a custom theme on your app using Create React App, they have additional documentation for Create React App and Bootstrap
+        - link "here":
+          - /url: https://create-react-app.dev/docs/adding-bootstrap/#using-a-custom-theme
+    - heading "Browser supportDirect link to Browser support" [level=2]:
+      - text: Browser support
+      - link "Direct link to Browser support":
+        - /url: "#browser-support"
+        - text: "#"
+    - paragraph:
+      - text: We aim to support all browsers supported by both
+      - link "React":
+        - /url: http://facebook.github.io/react/docs/working-with-the-browser.html#browser-support-and-polyfills
+      - text: and
+      - link "Bootstrap":
+        - /url: https://getbootstrap.com/docs/5.3/getting-started/browsers-devices/#supported-browsers
+      - text: .
+  - navigation "Docs pages":
+    - link "Next Why React-Bootstrap? »":
+      - /url: /docs/getting-started/why-react-bootstrap
+  - list:
+    - listitem:
+      - link "Installation":
+        - /url: "#installation"
+    - listitem:
+      - link "Importing Components":
+        - /url: "#importing-components"
+      - list:
+        - listitem:
+          - link "Browser globals":
+            - /url: "#browser-globals"
+    - listitem:
+      - link "Examples":
+        - /url: "#examples"
+    - listitem:
+      - link "Stylesheets":
+        - /url: "#stylesheets"
+      - list:
+        - listitem:
+          - link "CSS":
+            - /url: "#css"
+        - listitem:
+          - link "Sass":
+            - /url: "#sass"
+        - listitem:
+          - link "Advanced usage":
+            - /url: "#advanced-usage"
+    - listitem:
+      - link "as Prop API":
+        - /url: "#as-prop-api"
+        - code: as
+        - text: Prop API
+    - listitem:
+      - link "Themes":
+        - /url: "#themes"
+    - listitem:
+      - link "Browser support":
+        - /url: "#browser-support"
+- contentinfo:
+  - text: Docs
+  - list:
+    - listitem:
+      - link "Getting Started":
+        - /url: /docs/getting-started/introduction
+    - listitem:
+      - link "Layout":
+        - /url: /docs/layout/breakpoints
+    - listitem:
+      - link "Forms":
+        - /url: /docs/forms/overview
+    - listitem:
+      - link "Components":
+        - /url: /docs/components/accordion
+    - listitem:
+      - link "Utilities":
+        - /url: /docs/utilities/transitions
+  - text: Community
+  - list:
+    - listitem:
+      - link "Stack Overflow(opens in new tab)":
+        - /url: https://stackoverflow.com/questions/tagged/react-bootstrap
+        - text: Stack Overflow
+        - img "(opens in new tab)"
+    - listitem:
+      - link "Discord(opens in new tab)":
+        - /url: https://discord.gg/AKfs9vpvRW
+        - text: Discord
+        - img "(opens in new tab)"
+  - text: More
+  - list:
+    - listitem:
+      - link "GitHub(opens in new tab)":
+        - /url: https://github.com/react-bootstrap/react-bootstrap
+        - text: GitHub
+        - img "(opens in new tab)"
+  - text: Copyright © 2026 React Bootstrap. Built with Docusaurus.

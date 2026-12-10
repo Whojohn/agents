@@ -1,0 +1,46 @@
+{
+ "slug": "p-ttp-cbp-dhs-gov",
+ "url": "https://ttp.cbp.dhs.gov/",
+ "measure_url": "",
+ "started": "2026-12-10T08:05:33.721Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://ttp.cbp.dhs.gov/",
+   "log": [
+    "goto 200 856ms",
+    "load: networkidle 1078ms",
+    "load: quiet 0ms"
+   ],
+   "n": 1315,
+   "roots": 2,
+   "inter": 158,
+   "ms": 390
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://ttp.cbp.dhs.gov/",
+   "log": [
+    "goto 200 518ms",
+    "load: networkidle 1215ms",
+    "load: quiet 0ms"
+   ],
+   "n": 1315,
+   "roots": 2,
+   "inter": 158,
+   "ms": 328
+  },
+  "run3": {
+   "status": "no-nav-link"
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:05:45.334Z",
+ "result": "ok"
+}

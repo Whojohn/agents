@@ -1,0 +1,65 @@
+{
+ "slug": "off-emotion-sh--docs-introduction",
+ "url": "https://emotion.sh/docs/introduction",
+ "measure_url": "",
+ "started": "2026-12-10T08:01:24.746Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://emotion.sh/docs/introduction",
+   "log": [
+    "goto 200 663ms",
+    "load: networkidle 1232ms",
+    "load: quiet 100ms"
+   ],
+   "n": 575,
+   "roots": 2,
+   "inter": 72,
+   "ms": 214
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://emotion.sh/docs/introduction",
+   "log": [
+    "goto 200 215ms",
+    "load: networkidle 1332ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 1248ms",
+    "run3-forward: quiet 0ms",
+    "run3-back: networkidle 1ms",
+    "run3-back: quiet 0ms"
+   ],
+   "n": 577,
+   "roots": 2,
+   "inter": 72,
+   "ms": 255
+  },
+  "run3": {
+   "status": "captured",
+   "spa": false,
+   "choice": {
+    "kind": "a",
+    "href": "https://emotion.sh/",
+    "text": "Emotion"
+   },
+   "backMethod": "none-needed(url unchanged)",
+   "endUrl": "https://emotion.sh/docs/introduction",
+   "startUrl": "https://emotion.sh/docs/introduction",
+   "cap": {
+    "n": 577,
+    "roots": 2,
+    "inter": 72,
+    "ms": 210
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:01:41.552Z",
+ "result": "ok"
+}

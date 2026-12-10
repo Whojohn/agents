@@ -1,0 +1,65 @@
+{
+ "slug": "off-stylexjs-com--docs-learn",
+ "url": "https://stylexjs.com/docs/learn",
+ "measure_url": "",
+ "started": "2026-12-10T08:01:58.383Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://stylexjs.com/docs/learn",
+   "log": [
+    "goto 200 329ms",
+    "load: networkidle 670ms",
+    "load: quiet 0ms"
+   ],
+   "n": 681,
+   "roots": 2,
+   "inter": 111,
+   "ms": 253
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://stylexjs.com/docs/learn",
+   "log": [
+    "goto 200 161ms",
+    "load: networkidle 708ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 0ms",
+    "run3-forward: quiet 701ms",
+    "run3-back: networkidle 3ms",
+    "run3-back: quiet 0ms"
+   ],
+   "n": 681,
+   "roots": 2,
+   "inter": 111,
+   "ms": 351
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://stylexjs.com/",
+    "text": ""
+   },
+   "backMethod": "click-nav-link",
+   "endUrl": "https://stylexjs.com/docs/learn",
+   "startUrl": "https://stylexjs.com/docs/learn",
+   "cap": {
+    "n": 681,
+    "roots": 2,
+    "inter": 111,
+    "ms": 323
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:02:13.158Z",
+ "result": "ok"
+}

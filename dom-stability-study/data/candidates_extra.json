@@ -1,0 +1,348 @@
+[
+ {
+  "category": "A",
+  "package": "react-router",
+  "github_repo": "remix-run/react-router",
+  "last_month_downloads": 346988028,
+  "downloads_period": "2026-11-09..2026-12-08",
+  "reason": "Framework mode (Remix v3 merged into React Router v7) is a meta-framework; Remix and React Router write-ins appear in State of JS 2024/2025. Missed by the user's list.",
+  "evidence_urls": [
+   "https://api.npmjs.org/downloads/point/last-month/react-router",
+   "https://registry.npmjs.org/react-router",
+   "https://2025.stateofjs.com/en-US/libraries/meta-frameworks/",
+   "https://2024.stateofjs.com/en-US/libraries/meta-frameworks/"
+  ],
+  "caveats": "Counts the library-mode router (usage far broader than framework mode); DOM-level locators are unaffected but downloads overstate meta-framework usage. Classify as meta-framework only for framework-mode apps."
+ },
+ {
+  "category": "A",
+  "package": "@tanstack/react-start",
+  "github_repo": "TanStack/router",
+  "last_month_downloads": 65848302,
+  "downloads_period": "2026-11-09..2026-12-08",
+  "reason": "Top write-in meta-framework in State of JS 2025 (235 mentions, 1st in 'Other Meta-Frameworks'; also 4th among other front-end frameworks).",
+  "evidence_urls": [
+   "https://api.npmjs.org/downloads/point/last-month/@tanstack/react-start",
+   "https://registry.npmjs.org/@tanstack/react-start",
+   "https://2025.stateofjs.com/en-US/libraries/meta-frameworks/",
+   "https://2025.stateofjs.com/en-US/libraries/front-end-frameworks/"
+  ],
+  "caveats": "Package is young; downloads could be inflated by CI/templates/shared TanStack deps (not verified). @tanstack/start has only 33,468 (legacy name)."
+ },
+ {
+  "category": "A",
+  "package": "@stencil/core",
+  "github_repo": "stenciljs/core",
+  "last_month_downloads": 9015714,
+  "downloads_period": "2026-11-09..2026-12-08",
+  "reason": "Listed in State of JS 2024 front-end frameworks (235 used-at-work) but absent from user's list.",
+  "evidence_urls": [
+   "https://api.npmjs.org/downloads/point/last-month/@stencil/core",
+   "https://registry.npmjs.org/@stencil/core",
+   "https://2024.stateofjs.com/en-US/libraries/front-end-frameworks/",
+   "https://2025.stateofjs.com/en-US/libraries/front-end-frameworks/"
+  ],
+  "caveats": "Compiler for web components; also used by Ionic internally (@ionic/core is built with it) so downloads include transitive installs."
+ },
+ {
+  "category": "A",
+  "package": "@docusaurus/core",
+  "github_repo": "facebook/docusaurus",
+  "last_month_downloads": 8875714,
+  "downloads_period": "2026-11-09..2026-12-08",
+  "reason": "Listed in State of JS 2024/2025 meta-frameworks (596 used-at-work in 2024).",
+  "evidence_urls": [
+   "https://api.npmjs.org/downloads/point/last-month/@docusaurus/core",
+   "https://registry.npmjs.org/@docusaurus/core",
+   "https://2024.stateofjs.com/en-US/libraries/meta-frameworks/",
+   "https://2025.stateofjs.com/en-US/libraries/meta-frameworks/"
+  ],
+  "caveats": "Docs-site generator, React-based; arguably not a general app framework."
+ },
+ {
+  "category": "A",
+  "package": "vitepress",
+  "github_repo": "vuejs/vitepress",
+  "last_month_downloads": 8533765,
+  "downloads_period": "2026-11-09..2026-12-08",
+  "reason": "Vue-ecosystem static-site/docs framework; 16 write-ins in State of JS 2024 meta-frameworks. Included for download level, survey case is weak.",
+  "evidence_urls": [
+   "https://api.npmjs.org/downloads/point/last-month/vitepress",
+   "https://registry.npmjs.org/vitepress",
+   "https://2024.stateofjs.com/en-US/libraries/meta-frameworks/"
+  ],
+  "caveats": "Docs generator pulled in by many OSS doc sites; latest release 2025-08-05 (1.6.4), so downloads partly reflect CI installs."
+ },
+ {
+  "category": "A",
+  "package": "@remix-run/react",
+  "github_repo": "remix-run/remix",
+  "last_month_downloads": 3987868,
+  "downloads_period": "2026-11-09..2026-12-08",
+  "reason": "Remix 720 used-at-work in State of JS 2024; 25 write-ins 2025.",
+  "evidence_urls": [
+   "https://api.npmjs.org/downloads/point/last-month/@remix-run/react",
+   "https://registry.npmjs.org/@remix-run/react",
+   "https://2024.stateofjs.com/en-US/libraries/meta-frameworks/",
+   "https://2025.stateofjs.com/en-US/libraries/front-end-frameworks/"
+  ],
+  "caveats": "Legacy name: Remix v3 continues under react-router; last release 2.17.5 (2026-06-01). Not deprecated on npm."
+ },
+ {
+  "category": "A",
+  "package": "@ionic/core",
+  "github_repo": "ionic-team/ionic-framework",
+  "last_month_downloads": 2795872,
+  "downloads_period": "2026-11-09..2026-12-08",
+  "reason": "Mainstream hybrid/web-component UI framework; absent from State of JS lists read, so case is download-based only.",
+  "evidence_urls": [
+   "https://api.npmjs.org/downloads/point/last-month/@ionic/core",
+   "https://registry.npmjs.org/@ionic/core"
+  ],
+  "caveats": "Ships web components; its Shadow DOM matters for locator stability. Weak survey evidence."
+ },
+ {
+  "category": "A",
+  "package": "ember-source",
+  "github_repo": "emberjs/ember.js",
+  "last_month_downloads": 1728017,
+  "downloads_period": "2026-11-09..2026-12-08",
+  "reason": "2nd among front-end framework write-ins in State of JS 2024 (62) and 2025 (49).",
+  "evidence_urls": [
+   "https://api.npmjs.org/downloads/point/last-month/ember-source",
+   "https://registry.npmjs.org/ember-source",
+   "https://2024.stateofjs.com/en-US/libraries/front-end-frameworks/",
+   "https://2025.stateofjs.com/en-US/libraries/front-end-frameworks/"
+  ],
+  "caveats": "Download level is far below the rest of list A; include only if the ranking cuts by survey rather than downloads."
+ },
+ {
+  "category": "B",
+  "package": "postcss",
+  "github_repo": "postcss/postcss",
+  "last_month_downloads": 1880507958,
+  "downloads_period": "2026-11-09..2026-12-08",
+  "reason": "2nd pre/post-processor in State of CSS 2025 (1,517) and 2024 (2,622).",
+  "evidence_urls": [
+   "https://api.npmjs.org/downloads/point/last-month/postcss",
+   "https://registry.npmjs.org/postcss",
+   "https://2025.stateofcss.com/en-US/other-tools/",
+   "https://2024.stateofcss.com/en-US/tools/"
+  ],
+  "caveats": "Transitively pulled by nearly every bundler and Tailwind; not a 'styling approach' in itself. Same apples-to-oranges issue as sass/less."
+ },
+ {
+  "category": "B",
+  "package": "@tailwindcss/vite",
+  "github_repo": "tailwindlabs/tailwindcss",
+  "last_month_downloads": 304329884,
+  "downloads_period": "2026-11-09..2026-12-08",
+  "reason": "Tailwind v4 install package; user's list only had 'tailwindcss' (806.8M). #1 CSS framework in State of CSS 2024/2025.",
+  "evidence_urls": [
+   "https://api.npmjs.org/downloads/point/last-month/@tailwindcss/vite",
+   "https://registry.npmjs.org/@tailwindcss/vite",
+   "https://2025.stateofcss.com/en-US/other-tools/",
+   "https://2024.stateofcss.com/en-US/tools/"
+  ],
+  "caveats": "Do NOT sum with tailwindcss: same installs. @tailwindcss/postcss (258,274,162) is the sibling; both are plugin packages of one approach. Included to show how v4 splits downloads."
+ },
+ {
+  "category": "B",
+  "package": "@emotion/styled",
+  "github_repo": "emotion-js/emotion",
+  "last_month_downloads": 80729035,
+  "downloads_period": "2026-11-09..2026-12-08",
+  "reason": "Emotion is 4th CSS-in-JS in State of CSS 2025 (382); user listed only @emotion/react.",
+  "evidence_urls": [
+   "https://api.npmjs.org/downloads/point/last-month/@emotion/styled",
+   "https://registry.npmjs.org/@emotion/styled",
+   "https://2025.stateofcss.com/en-US/other-tools/",
+   "https://2024.stateofcss.com/en-US/tools/"
+  ],
+  "caveats": "Part of the same project as @emotion/react; do not double count. Both heavily pulled by MUI/Chakra."
+ },
+ {
+  "category": "B",
+  "package": "sass-embedded",
+  "github_repo": "sass/embedded-host-node",
+  "last_month_downloads": 49257752,
+  "downloads_period": "2026-11-09..2026-12-08",
+  "reason": "Sass is #1 preprocessor in State of CSS 2025 (2,434); sass-embedded is the faster build used by Vite/others.",
+  "evidence_urls": [
+   "https://api.npmjs.org/downloads/point/last-month/sass-embedded",
+   "https://registry.npmjs.org/sass-embedded",
+   "https://2025.stateofcss.com/en-US/other-tools/"
+  ],
+  "caveats": "Same project as sass; pulled transitively by tooling (e.g. Angular CLI/Vite). Do not sum with sass."
+ },
+ {
+  "category": "B",
+  "package": "stylus",
+  "github_repo": "stylus/stylus",
+  "last_month_downloads": 15718759,
+  "downloads_period": "2026-11-09..2026-12-08",
+  "reason": "Stylus listed in State of CSS 2024/2025 preprocessors (78 in 2025).",
+  "evidence_urls": [
+   "https://api.npmjs.org/downloads/point/last-month/stylus",
+   "https://registry.npmjs.org/stylus",
+   "https://2025.stateofcss.com/en-US/other-tools/",
+   "https://2024.stateofcss.com/en-US/tools/"
+  ],
+  "caveats": "Last release 2024-10-20; downloads are largely legacy tooling."
+ },
+ {
+  "category": "B",
+  "package": "jss",
+  "github_repo": "cssinjs/jss",
+  "last_month_downloads": 12675820,
+  "downloads_period": "2026-11-09..2026-12-08",
+  "reason": "JSS 6th CSS-in-JS in State of CSS 2024 (210), 7th in 2025 (88).",
+  "evidence_urls": [
+   "https://api.npmjs.org/downloads/point/last-month/jss",
+   "https://registry.npmjs.org/jss",
+   "https://2025.stateofcss.com/en-US/other-tools/",
+   "https://2024.stateofcss.com/en-US/tools/"
+  ],
+  "caveats": "Last release 2023-02-09; @mui/styles (4,742,790) is deprecated per npm. Downloads mostly legacy MUI v4."
+ },
+ {
+  "category": "B",
+  "package": "@stylexjs/stylex",
+  "github_repo": "facebook/stylex",
+  "last_month_downloads": 11550392,
+  "downloads_period": "2026-11-09..2026-12-08",
+  "reason": "StyleX in State of CSS 2024 (98) and 2025 (48); Meta-backed.",
+  "evidence_urls": [
+   "https://api.npmjs.org/downloads/point/last-month/@stylexjs/stylex",
+   "https://registry.npmjs.org/@stylexjs/stylex",
+   "https://2025.stateofcss.com/en-US/other-tools/",
+   "https://2024.stateofcss.com/en-US/tools/"
+  ],
+  "caveats": "Version 0.x. Used by Meta-affiliated projects; moderate survey share."
+ },
+ {
+  "category": "B",
+  "package": "daisyui",
+  "github_repo": "saadeghi/daisyui",
+  "last_month_downloads": 6388329,
+  "downloads_period": "2026-11-09..2026-12-08",
+  "reason": "Tailwind component plugin; 19 mentions in 'Other UI libraries' in State of React 2025 (2nd).",
+  "evidence_urls": [
+   "https://api.npmjs.org/downloads/point/last-month/daisyui",
+   "https://registry.npmjs.org/daisyui",
+   "https://2025.stateofreact.com/en-US/libraries/component-libraries/"
+  ],
+  "caveats": "Requires Tailwind, so overlaps with tailwindcss. Arguably category C rather than B. Not in State of CSS top-10 frameworks I read."
+ },
+ {
+  "category": "C",
+  "package": "@base-ui/react",
+  "github_repo": "mui/base-ui",
+  "last_month_downloads": 136530381,
+  "downloads_period": "2026-11-09..2026-12-08",
+  "reason": "Top write-in UI library in State of React 2025 (Base UI: 49); successor of deprecated @mui/base and renamed from @base-ui-components/react (3,758,997 still downloaded).",
+  "evidence_urls": [
+   "https://api.npmjs.org/downloads/point/last-month/@base-ui/react",
+   "https://registry.npmjs.org/@base-ui/react",
+   "https://2025.stateofreact.com/en-US/libraries/component-libraries/"
+  ],
+  "caveats": "Headless, unstyled. Large downloads likely include transitive use (e.g. @mui/x-data-grid depends on @base-ui/utils; unverified for @base-ui/react itself). Both names are one project; sum or use the new name."
+ },
+ {
+  "category": "C",
+  "package": "radix-ui",
+  "github_repo": "radix-ui/primitives",
+  "last_month_downloads": 124754542,
+  "downloads_period": "2026-11-09..2026-12-08",
+  "reason": "Unified package of Radix primitives, replacing per-component @radix-ui/react-* (user used @radix-ui/react-dialog 427.8M as shadcn proxy).",
+  "evidence_urls": [
+   "https://api.npmjs.org/downloads/point/last-month/radix-ui",
+   "https://registry.npmjs.org/radix-ui",
+   "https://2025.stateofreact.com/en-US/libraries/component-libraries/"
+  ],
+  "caveats": "Radix/shadcn counts are driven by shadcn/ui scaffolding. Headless. Do not add to @radix-ui/react-dialog; they overlap."
+ },
+ {
+  "category": "C",
+  "package": "react-aria-components",
+  "github_repo": "adobe/react-spectrum",
+  "last_month_downloads": 38776511,
+  "downloads_period": "2026-11-09..2026-12-08",
+  "reason": "React Aria is listed in State of React 2025 component libraries; also the base of @heroui/react v3.",
+  "evidence_urls": [
+   "https://api.npmjs.org/downloads/point/last-month/react-aria-components",
+   "https://registry.npmjs.org/react-aria-components",
+   "https://2025.stateofreact.com/en-US/libraries/component-libraries/"
+  ],
+  "caveats": "Headless; heavy transitive use (HeroUI depends on it, verified from the registry). @adobe/react-spectrum (9,375,876) is the styled sibling."
+ },
+ {
+  "category": "C",
+  "package": "@angular/material",
+  "github_repo": "angular/components",
+  "last_month_downloads": 14326645,
+  "downloads_period": "2026-11-09..2026-12-08",
+  "reason": "Dominant component library of the Angular ecosystem, missing from the user's list (which has no Angular libs).",
+  "evidence_urls": [
+   "https://api.npmjs.org/downloads/point/last-month/@angular/material",
+   "https://registry.npmjs.org/@angular/material"
+  ],
+  "caveats": "Angular-only; not in State of React. No survey data read. primeng (4,025,252) and ng-zorro-antd (1,044,521) are the other Angular candidates."
+ },
+ {
+  "category": "C",
+  "package": "@adobe/react-spectrum",
+  "github_repo": "adobe/react-spectrum",
+  "last_month_downloads": 9375876,
+  "downloads_period": "2026-11-09..2026-12-08",
+  "reason": "Styled Adobe design system; React Aria family.",
+  "evidence_urls": [
+   "https://api.npmjs.org/downloads/point/last-month/@adobe/react-spectrum",
+   "https://registry.npmjs.org/@adobe/react-spectrum",
+   "https://2025.stateofreact.com/en-US/libraries/component-libraries/"
+  ],
+  "caveats": "Overlaps react-aria-components; counted as separate package here."
+ },
+ {
+  "category": "C",
+  "package": "@ariakit/react",
+  "github_repo": "ariakit/ariakit",
+  "last_month_downloads": 9261130,
+  "downloads_period": "2026-11-09..2026-12-08",
+  "reason": "7 mentions in State of React 2025 'Other UI libraries'.",
+  "evidence_urls": [
+   "https://api.npmjs.org/downloads/point/last-month/@ariakit/react",
+   "https://registry.npmjs.org/@ariakit/react",
+   "https://2025.stateofreact.com/en-US/libraries/component-libraries/"
+  ],
+  "caveats": "Headless. Download level roughly comparable to react-bootstrap (7,399,121)."
+ },
+ {
+  "category": "C",
+  "package": "@ark-ui/react",
+  "github_repo": "chakra-ui/ark",
+  "last_month_downloads": 6439081,
+  "downloads_period": "2026-11-09..2026-12-08",
+  "reason": "9 mentions in State of React 2025 'Other UI libraries'.",
+  "evidence_urls": [
+   "https://api.npmjs.org/downloads/point/last-month/@ark-ui/react",
+   "https://registry.npmjs.org/@ark-ui/react",
+   "https://2025.stateofreact.com/en-US/libraries/component-libraries/"
+  ],
+  "caveats": "Headless; used by Park UI / Chakra v3 ecosystem (transitive use likely, unverified)."
+ },
+ {
+  "category": "C",
+  "package": "@fluentui/react-components",
+  "github_repo": "microsoft/fluentui",
+  "last_month_downloads": 2793108,
+  "downloads_period": "2026-11-09..2026-12-08",
+  "reason": "Fluent UI: 9 mentions in State of React 2025 'Other UI libraries'. @fluentui/react (2,238,925) is the older v8.",
+  "evidence_urls": [
+   "https://api.npmjs.org/downloads/point/last-month/@fluentui/react-components",
+   "https://registry.npmjs.org/@fluentui/react-components",
+   "https://2025.stateofreact.com/en-US/libraries/component-libraries/"
+  ],
+  "caveats": "Downloads close to the lowest items of the user's list; Microsoft first-party products drive installs."
+ }
+]

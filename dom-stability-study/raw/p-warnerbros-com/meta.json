@@ -1,0 +1,52 @@
+{
+ "slug": "p-warnerbros-com",
+ "url": "https://www.warnerbros.com/",
+ "measure_url": "",
+ "started": "2026-12-10T08:06:22.492Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://www.warnerbros.com/",
+   "log": [
+    "goto 200 1540ms",
+    "load: networkidle 1717ms",
+    "load: quiet 0ms"
+   ],
+   "n": 897,
+   "roots": 4,
+   "inter": 118,
+   "ms": 333
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://www.warnerbros.com/",
+   "log": [
+    "goto 200 990ms",
+    "load: networkidle 1275ms",
+    "load: quiet 0ms"
+   ],
+   "n": 897,
+   "roots": 4,
+   "inter": 118,
+   "ms": 276
+  },
+  "run3": {
+   "status": "click-failed",
+   "choice": {
+    "kind": "a",
+    "href": "https://www.warnerbros.com/movies",
+    "text": "Movies"
+   },
+   "error": "page.click: Timeout 10000ms exceeded."
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:06:45.866Z",
+ "result": "ok"
+}

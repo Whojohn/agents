@@ -1,0 +1,65 @@
+{
+ "slug": "p-leesa-com",
+ "url": "https://leesa.com/",
+ "measure_url": "",
+ "started": "2026-12-10T08:26:02.993Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://www.leesa.com/",
+   "log": [
+    "goto 200 722ms",
+    "load: networkidle TIMEOUT after 30001ms",
+    "load: quiet 0ms"
+   ],
+   "n": 1423,
+   "roots": 4,
+   "inter": 217,
+   "ms": 544
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://www.leesa.com/",
+   "log": [
+    "goto 200 616ms",
+    "load: networkidle 3665ms",
+    "load: quiet TIMEOUT 15000ms (inflight 1)",
+    "run3-forward: networkidle 0ms",
+    "run3-forward: quiet TIMEOUT 15000ms (inflight 1)",
+    "run3-back: networkidle TIMEOUT after 30001ms",
+    "run3-back: quiet TIMEOUT 1000ms (inflight 1)"
+   ],
+   "n": 1423,
+   "roots": 4,
+   "inter": 217,
+   "ms": 515
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://www.leesa.com/collections/mattresses",
+    "text": "Mattresses"
+   },
+   "backMethod": "click-nav-link",
+   "endUrl": "https://www.leesa.com/",
+   "startUrl": "https://www.leesa.com/",
+   "cap": {
+    "n": 2222,
+    "roots": 4,
+    "inter": 283,
+    "ms": 548
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:27:52.320Z",
+ "result": "ok"
+}

@@ -1,0 +1,148 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - text: This site uses cookies from Google to deliver its services and to analyze traffic.
+    - generic [ref=e4]:
+      - link "More details" [ref=e5] [cursor=pointer]:
+        - /url: https://policies.google.com/technologies/cookies
+      - button "Okay, got it" [ref=e9]
+  - navigation "Top Toolbar" [ref=e14]:
+    - link "Skip to main content" [ref=e16] [cursor=pointer]:
+      - /url: ""
+    - link "Angular Material" [ref=e20] [cursor=pointer]:
+      - /url: /
+      - generic [ref=e27]: Material
+    - link "Components" [ref=e30] [cursor=pointer]:
+      - /url: /components
+    - link "CDK" [ref=e34] [cursor=pointer]:
+      - /url: /cdk
+    - link "Guides" [ref=e38] [cursor=pointer]:
+      - /url: /guides
+    - button "Select a version" [ref=e43]:
+      - img [aria-hidden] [ref=e44]: arrow_drop_down
+      - generic [ref=e45]: 22.3.2
+    - button "Select a theme" [ref=e49] [cursor=pointer]:
+      - img [aria-hidden] [ref=e50]: format_color_fill
+    - link "GitHub Repository" [ref=e53] [cursor=pointer]:
+      - /url: https://github.com/angular/components
+      - generic [ref=e56]: GitHub
+  - generic [ref=e59]:
+    - banner "Get started" [ref=e60]:
+      - generic [ref=e61]:
+        - generic [ref=e62]:
+          - heading "Angular Material" [level=1] [ref=e63]
+          - heading "Material Design components for Angular" [level=2] [ref=e64]
+        - link "Get started" [ref=e66] [cursor=pointer]:
+          - /url: /guide/getting-started
+    - main [ref=e70]:
+      - generic [ref=e71]:
+        - generic [ref=e72]:
+          - heading "High quality" [level=2] [ref=e73]
+          - paragraph [ref=e74]: Internationalized and accessible components for everyone. Well tested to ensure performance and reliability.
+          - paragraph [ref=e75]: Straightforward APIs with consistent cross platform behaviour.
+        - generic [ref=e76]:
+          - heading "Versatile" [level=2] [ref=e77]
+          - paragraph [ref=e78]: Provide tools that help developers build their own custom components with common interaction patterns.
+          - paragraph [ref=e79]: Customizable within the bounds of the Material Design specification.
+        - generic [ref=e80]:
+          - heading "Frictionless" [level=2] [ref=e81]
+          - paragraph [ref=e82]: Built by the Angular team to integrate seamlessly with Angular.
+          - paragraph [ref=e83]: Start from scratch or drop into your existing applications.
+      - separator [ref=e84]
+      - generic [ref=e85]:
+        - generic [ref=e86]:
+          - heading "Featured components" [level=2] [ref=e87]
+          - link "View all components" [ref=e88] [cursor=pointer]:
+            - /url: /components
+            - img [aria-hidden] [ref=e90]: chevron_right
+        - generic [ref=e93]:
+          - region [ref=e94]:
+            - list [ref=e95]:
+              - listitem [ref=e96] [cursor=pointer]: Datepicker
+              - listitem [ref=e98] [cursor=pointer]: Input
+              - listitem [ref=e100] [cursor=pointer]: Slide toggle
+              - listitem [ref=e102] [cursor=pointer]: Slider
+              - listitem [ref=e104] [cursor=pointer]: Button
+          - button [aria-hidden] [ref=e106] [cursor=pointer]:
+            - img [aria-hidden] [ref=e107]: navigate_next
+      - separator [ref=e110]
+      - generic [ref=e111]:
+        - generic [ref=e112]:
+          - heading "Guides" [level=2] [ref=e113]
+          - link "View all guides" [ref=e114] [cursor=pointer]:
+            - /url: /guides
+            - img [aria-hidden] [ref=e116]: chevron_right
+        - generic "Guides" [ref=e119]:
+          - region [ref=e120]:
+            - list [ref=e121]:
+              - listitem [ref=e122] [cursor=pointer]:
+                - generic [ref=e123]:
+                  - generic [ref=e124]: Getting started
+                  - generic [ref=e125]: Add Angular Material to your project!
+              - listitem [ref=e126] [cursor=pointer]:
+                - generic [ref=e127]:
+                  - generic [ref=e128]: Theming Angular Material
+                  - generic [ref=e129]: Customize your application with Angular Material's theming system.
+              - listitem [ref=e130] [cursor=pointer]:
+                - generic [ref=e131]:
+                  - generic [ref=e132]: Theming your components
+                  - generic [ref=e133]: Applying Angular Material theming to your own components
+              - listitem [ref=e134] [cursor=pointer]:
+                - generic [ref=e135]:
+                  - generic [ref=e136]: Schematics
+                  - generic [ref=e137]: Use schematics to quickly generate views with Material Design components.
+              - listitem [ref=e138] [cursor=pointer]:
+                - generic [ref=e139]:
+                  - generic [ref=e140]: Custom form field control
+                  - generic [ref=e141]: "Build a custom control that integrates with `<mat-form-field>`."
+              - listitem [ref=e142] [cursor=pointer]:
+                - generic [ref=e143]:
+                  - generic [ref=e144]: Custom stepper using the CdkStepper
+                  - generic [ref=e145]: Create a custom stepper component using Angular CDK.
+              - listitem [ref=e146] [cursor=pointer]:
+                - generic [ref=e147]:
+                  - generic [ref=e148]: Testing with component harnesses
+                  - generic [ref=e149]: Write tests with component harnesses for convenience and meaningful results.
+              - listitem [ref=e150] [cursor=pointer]:
+                - generic [ref=e151]:
+                  - generic [ref=e152]: Theming Angular Material with Material 2
+                  - generic [ref=e153]: Customize your application with Angular Material's theming system.
+          - button [aria-hidden] [ref=e154] [cursor=pointer]:
+            - img [aria-hidden] [ref=e155]: navigate_next
+    - list [ref=e160]:
+      - listitem [ref=e161]:
+        - link [ref=e162] [cursor=pointer]:
+          - /url: https://stackoverflow.com/questions/tagged/angular-material
+          - img "StackOverflow icon" [ref=e163]
+          - text: StackOverflow
+        - generic [ref=e164]:
+          - text: Questions tagged with
+          - link "angular-material" [ref=e165] [cursor=pointer]:
+            - /url: https://stackoverflow.com/questions/tagged/angular-material
+          - text: or
+          - link "angular-cdk" [ref=e166] [cursor=pointer]:
+            - /url: https://stackoverflow.com/questions/tagged/angular-cdk
+      - listitem [ref=e167]:
+        - link [ref=e168] [cursor=pointer]:
+          - /url: https://discord.gg/angular
+          - img "Discord icon" [ref=e169]
+          - text: Discord
+        - generic [ref=e170]: Angular Community on Discord
+      - listitem [ref=e171]:
+        - link [ref=e172] [cursor=pointer]:
+          - /url: https://x.com/angular
+          - img "X icon" [ref=e173]
+          - text: X
+        - generic [ref=e174]: Connect with @angular on X
+      - listitem [ref=e175]:
+        - link "Angular Blog" [ref=e176] [cursor=pointer]:
+          - /url: https://blog.angular.dev
+        - generic [ref=e183]: News and Tips from the Angular Team
+    - contentinfo [ref=e185]:
+      - generic [ref=e186]:
+        - link "Learn Angular" [ref=e195] [cursor=pointer]:
+          - /url: https://angular.dev
+        - generic [ref=e197]:
+          - generic [ref=e198]: Powered by Google LLC ©2010-2026.
+          - link "Code licensed under an MIT-style License." [ref=e199] [cursor=pointer]:
+            - /url: https://github.com/angular/components/blob/main/LICENSE
+          - generic [ref=e200]: Documentation licensed under CC BY 4.0.

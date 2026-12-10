@@ -1,0 +1,100 @@
+- link "Skip to Main":
+  - /url: "#content"
+- list:
+  - listitem:
+    - button "Shadcn Admin Vite + ShadcnUI"
+- text: General
+- list:
+  - listitem:
+    - link "Dashboard":
+      - /url: /
+  - listitem:
+    - link "Tasks":
+      - /url: /tasks
+  - listitem:
+    - link "Apps":
+      - /url: /apps
+  - listitem:
+    - link "Chats 3":
+      - /url: /chats
+  - listitem:
+    - link "Users":
+      - /url: /users
+- text: Pages
+- list:
+  - listitem:
+    - button "Auth"
+  - listitem:
+    - button "Errors"
+- text: Other
+- list:
+  - listitem:
+    - button "Settings"
+  - listitem:
+    - link "Help Center":
+      - /url: /help-center
+- text: Sponsored
+- link "Shadcnblocks (opens in a new tab)":
+  - /url: https://www.shadcnblocks.com/admin-dashboard
+- list:
+  - listitem:
+    - button "SN satnaing satnaingdev@gmail.com"
+- button "Toggle Sidebar"
+- banner:
+  - button "Toggle Sidebar"
+  - navigation:
+    - link "Overview":
+      - /url: /dashboard/overview
+    - link "Customers" [disabled]
+    - link "Products" [disabled]
+    - link "Settings" [disabled]
+  - button "Search ⌘ K"
+  - button "Toggle theme"
+  - button "Open theme settings"
+  - button "SN"
+- main:
+  - heading "Dashboard" [level=1]
+  - button "Download"
+  - tablist:
+    - tab "Overview" [selected]
+    - tab "Analytics"
+    - tab "Reports" [disabled]
+    - tab "Notifications" [disabled]
+  - tabpanel "Overview":
+    - text: Total Revenue
+    - img
+    - text: $45,231.89
+    - paragraph: +20.1% from last month
+    - text: Subscriptions
+    - img
+    - text: "+2350"
+    - paragraph: +180.1% from last month
+    - text: Sales
+    - img
+    - text: +12,234
+    - paragraph: +19% from last month
+    - text: Active Now
+    - img
+    - text: "+573"
+    - paragraph: +201 since last hour
+    - text: Overview
+    - application: Jan Feb Mar Apr May Jun Jul Aug Sep Oct Nov Dec $0 $1500 $3000 $4500 $6000
+    - text: Recent Sales You made 265 sales this month. OM
+    - paragraph: Olivia Martin
+    - paragraph: olivia.martin@email.com
+    - text: +$1,999.00 JL
+    - paragraph: Jackson Lee
+    - paragraph: jackson.lee@email.com
+    - text: +$39.00 IN
+    - paragraph: Isabella Nguyen
+    - paragraph: isabella.nguyen@email.com
+    - text: +$299.00 WK
+    - paragraph: William Kim
+    - paragraph: will@email.com
+    - text: +$99.00 SD
+    - paragraph: Sofia Davis
+    - paragraph: sofia.davis@email.com
+    - text: +$39.00
+- heading "Command Palette" [level=2]
+- paragraph: Search for a command to run...
+- region "Notifications alt+T"

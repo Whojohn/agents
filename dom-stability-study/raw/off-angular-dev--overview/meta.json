@@ -1,0 +1,65 @@
+{
+ "slug": "off-angular-dev--overview",
+ "url": "https://angular.dev/overview",
+ "measure_url": "",
+ "started": "2026-12-10T08:00:54.640Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://angular.dev/overview",
+   "log": [
+    "goto 200 504ms",
+    "load: networkidle 1336ms",
+    "load: quiet 0ms"
+   ],
+   "n": 877,
+   "roots": 5,
+   "inter": 139,
+   "ms": 338
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://angular.dev/overview",
+   "log": [
+    "goto 200 420ms",
+    "load: networkidle 645ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 1ms",
+    "run3-forward: quiet 901ms",
+    "run3-back: networkidle 0ms",
+    "run3-back: quiet 0ms"
+   ],
+   "n": 877,
+   "roots": 5,
+   "inter": 139,
+   "ms": 338
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://angular.dev/",
+    "text": "Angular homepage"
+   },
+   "backMethod": "history.back",
+   "endUrl": "https://angular.dev/overview",
+   "startUrl": "https://angular.dev/overview",
+   "cap": {
+    "n": 877,
+    "roots": 5,
+    "inter": 139,
+    "ms": 237
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:01:10.682Z",
+ "result": "ok"
+}

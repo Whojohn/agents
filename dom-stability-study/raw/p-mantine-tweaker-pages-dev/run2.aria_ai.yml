@@ -1,0 +1,137 @@
+- generic [ref=e3]:
+  - heading "Mantine Tweaker" [level=1] [ref=e4]
+  - generic [ref=e5]:
+    - textbox "Select a theme" [ref=e14]
+    - button "Alternar esquema de cores" [ref=e16] [cursor=pointer]
+    - button "Alternar esquema de cores" [ref=e20] [cursor=pointer]
+  - link "All themes are provided by tweakcn" [ref=e25] [cursor=pointer]:
+    - /url: https://tweakcn.com/
+  - generic [ref=e26]:
+    - paragraph [ref=e27]:
+      - text: This is an experimental project inspired by
+      - link "MantineHub" [ref=e28] [cursor=pointer]:
+        - /url: https://mantinehub.com/
+      - text: ","
+      - link "tweakcn" [ref=e29] [cursor=pointer]:
+        - /url: https://tweakcn.com/
+      - text: ", and other Mantine theme editors. However, it follows a different approach it overlays the colors used by Mantine itself."
+    - paragraph [ref=e30]: Note that some themes may not be fully functional and may require manual adjustments. This project is still a work in progress, and in the future, it may be able to copy the Mantine createTheme object.
+    - link "GitHub Repo" [ref=e31] [cursor=pointer]:
+      - /url: https://github.com/NunoLima10/mantine-tweaker/
+  - generic [ref=e32]:
+    - paragraph [ref=e33]: Gray
+    - generic [ref=e34]:
+      - button [ref=e35] [cursor=pointer]
+      - button [ref=e36] [cursor=pointer]
+      - button [ref=e37] [cursor=pointer]
+      - button [ref=e38] [cursor=pointer]
+      - button [ref=e39] [cursor=pointer]
+      - button [ref=e40] [cursor=pointer]
+      - button [ref=e41] [cursor=pointer]
+      - button [ref=e42] [cursor=pointer]
+      - button [ref=e43] [cursor=pointer]
+      - button [ref=e44] [cursor=pointer]
+    - paragraph [ref=e45]: Dark
+    - generic [ref=e46]:
+      - button [ref=e47] [cursor=pointer]
+      - button [ref=e48] [cursor=pointer]
+      - button [ref=e49] [cursor=pointer]
+      - button [ref=e50] [cursor=pointer]
+      - button [ref=e51] [cursor=pointer]
+      - button [ref=e52] [cursor=pointer]
+      - button [ref=e53] [cursor=pointer]
+      - button [ref=e54] [cursor=pointer]
+      - button [ref=e55] [cursor=pointer]
+      - button [ref=e56] [cursor=pointer]
+    - paragraph [ref=e57]: Primary
+    - generic [ref=e58]:
+      - button [ref=e59] [cursor=pointer]
+      - button [ref=e60] [cursor=pointer]
+      - button [ref=e61] [cursor=pointer]
+      - button [ref=e62] [cursor=pointer]
+      - button [ref=e63] [cursor=pointer]
+      - button [ref=e64] [cursor=pointer]
+      - button [ref=e65] [cursor=pointer]
+      - button [ref=e66] [cursor=pointer]
+      - button [ref=e67] [cursor=pointer]
+      - button [ref=e68] [cursor=pointer]
+  - separator
+  - generic [ref=e69]:
+    - paragraph [ref=e70]: Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi tempore voluptas vitae error velit, modi exercitationem dolor, distinctio saepe molestias quidem voluptatem. Harum asperiores sapiente accusamus provident expedita magni voluptatibus!
+    - paragraph [ref=e71]: Lorem ipsum dolor sit amet consectetur adipisicing elit. Sequi tempore voluptas vitae error velit, modi exercitationem dolor, distinctio saepe molestias quidem voluptatem. Harum asperiores sapiente accusamus provident expedita magni voluptatibus!
+  - generic [ref=e72]:
+    - button "Toggle menu" [ref=e73] [cursor=pointer]
+    - button "Open modal" [ref=e76] [cursor=pointer]
+  - alert [ref=e79]:
+    - generic [ref=e80]:
+      - generic [ref=e81]: We notify you that
+      - generic [ref=e82]: You are now obligated to give a star to Mantine project on GitHub
+    - button [ref=e83] [cursor=pointer]
+  - generic [ref=e86]:
+    - button "Button" [ref=e87] [cursor=pointer]
+    - button "Button" [ref=e90] [cursor=pointer]
+    - button "Button" [ref=e93] [cursor=pointer]
+    - button "Button" [ref=e96] [cursor=pointer]
+    - button "Button" [ref=e99] [cursor=pointer]
+    - button "Button" [ref=e102] [cursor=pointer]
+    - button "Button" [ref=e105] [cursor=pointer]
+    - button "Button" [disabled] [ref=e108]
+  - generic [ref=e111]:
+    - button "Button" [ref=e112] [cursor=pointer]
+    - button "Button" [ref=e115] [cursor=pointer]
+    - button "Button" [ref=e118] [cursor=pointer]
+    - button "Button" [ref=e121] [cursor=pointer]
+    - button "Button" [ref=e124] [cursor=pointer]
+    - button "Button" [ref=e127] [cursor=pointer]
+    - button "Button" [ref=e130] [cursor=pointer]
+    - button "Button" [disabled] [ref=e133]
+  - generic [ref=e136]:
+    - generic [ref=e137]:
+      - checkbox "Awesome chip" [checked]
+      - generic [ref=e138] [cursor=pointer]: Awesome chip
+    - generic [ref=e143]:
+      - checkbox "Awesome chip" [checked]
+      - generic [ref=e144] [cursor=pointer]: Awesome chip
+    - generic [ref=e149]:
+      - checkbox "Awesome chip" [checked]
+      - generic [ref=e150] [cursor=pointer]: Awesome chip
+  - generic [ref=e155]:
+    - group "Personal information" [ref=e156]:
+      - generic [ref=e158]:
+        - generic [ref=e159]: Your name
+        - textbox "Your name" [ref=e161]
+      - generic [ref=e162]:
+        - generic [ref=e163]: Email
+        - textbox "Email" [ref=e165]
+      - generic [ref=e166]:
+        - generic [ref=e167]: Error
+        - textbox "Error" [invalid] [ref=e169]
+        - paragraph [ref=e170]: Some erro
+    - generic [ref=e171]:
+      - link "With icon" [ref=e172] [cursor=pointer]:
+        - /url: "#required-for-focus"
+      - link "With right section" [ref=e179] [cursor=pointer]:
+        - /url: "#required-for-focus"
+      - link "Disabled":
+        - /url: "#required-for-focus"
+      - link "3 With description Additional information" [ref=e190] [cursor=pointer]:
+        - /url: "#required-for-focus"
+        - generic [ref=e191]: "3"
+        - generic [ref=e194]:
+          - text: With description
+          - generic [ref=e195]: Additional information
+      - generic [ref=e196] [cursor=pointer]: Active subtle
+      - link "Active light" [ref=e204] [cursor=pointer]:
+        - /url: "#required-for-focus"
+      - link "Active filled" [ref=e212] [cursor=pointer]:
+        - /url: "#required-for-focus"
+  - generic [ref=e220]:
+    - tablist [ref=e221]:
+      - tab "Gallery" [selected] [ref=e222] [cursor=pointer]
+      - tab "Messages" [ref=e229] [cursor=pointer]
+      - tab "Settings" [ref=e234] [cursor=pointer]
+    - tabpanel "Gallery" [ref=e240]: Gallery tab content
+  - button "Button with tooltip" [ref=e246] [cursor=pointer]
+  - generic [ref=e249]:
+    - paragraph [ref=e250]: Paper is the most basic ui component
+    - paragraph [ref=e251]: Use it to create cards, dropdowns, modals and other components that require background with shadow

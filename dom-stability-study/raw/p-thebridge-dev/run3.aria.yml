@@ -1,0 +1,229 @@
+- region "This website uses cookies":
+  - link "Cookiebot by Usercentrics - opens in a new window":
+    - /url: https://www.cookiebot.com/en/what-is-behind-powered-by-cookiebot/?utm_source=banner_cb&utm_medium=referral&utm_content=v2
+  - tabpanel "Consent":
+    - heading "This website uses cookies" [level=2]
+    - text: We use cookies to personalise content and ads, to provide social media features and to analyse our traffic. We also share information about your use of our site with our social media, advertising and analytics partners who may combine it with other information that you’ve provided to them or that they’ve collected from your use of their services.
+    - group "Consent Selection":
+      - text: Consent Selection
+      - strong: Necessary
+      - checkbox "Necessary" [checked] [disabled]
+      - strong: Preferences
+      - switch "Preferences"
+      - strong: Statistics
+      - switch "Statistics"
+      - strong: Marketing
+      - switch "Marketing"
+    - link "Show details":
+      - /url: "#"
+  - button "Allow all"
+  - button "Allow selection"
+  - button "Deny"
+- banner:
+  - link "Bridge home":
+    - /url: /
+    - img "The Bridge"
+    - text: BRIDGE
+  - navigation "Primary":
+    - list:
+      - listitem:
+        - link "Identity & Auth":
+          - /url: /identity
+      - listitem:
+        - link "Pricing":
+          - /url: /pricing
+      - listitem:
+        - link "Company":
+          - /url: /#founder
+      - listitem:
+        - link "Docs":
+          - /url: /docs
+  - link "Login":
+    - /url: https://app.thebridge.dev/?utm_source=direct&utm_medium=none&landing_path=%2F&capture=direct
+  - link "Sign up":
+    - /url: https://api.thebridge.dev/auth/url/signup/606b3215efbe6b0008aee09d?redirect_uri=https%3A%2F%2Fapp.thebridge.dev%2Fauth%2Foauth-callback&utm_source=direct&utm_medium=none&landing_path=%2F&capture=direct
+- main:
+  - main:
+    - heading "Go Live in a day" [level=1]:
+      - text: Go
+      - img "Live"
+      - text: in a day
+    - paragraph: A developer’s go-to service for setup of logins, users, payments, subscriptions, and features.
+    - heading "Flip Switch" [level=3]
+    - complementary "Flip the switch promo":
+      - button "Sign up":
+        - img "Switch is off"
+      - heading "Start 2 min" [level=3]
+      - text: For free No credit card needed
+    - region:
+      - group "How it works video":
+        - 'img "Iman Pouya introducing The Bridge: auth, billing and feature flags in one place"'
+        - button "Play video"
+        - text: how it works
+    - region:
+      - list:
+        - listitem:
+          - article:
+            - img "Portrait of Sam Sam"
+            - blockquote:
+              - img
+              - text: No more late-night testing
+              - paragraph: We recently started using feature flags, and it has been fantastic to enable and disable features in real-time without needing any new releases. No more late-night testing in production!
+            - heading "Sam Sam" [level=5]
+            - text: Founder of Monok.com
+        - listitem:
+          - article:
+            - img "Portrait of Simon Norrman"
+            - blockquote:
+              - img
+              - text: Must-have for every app!
+              - paragraph: Thanks to The Bridge, I can dive straight into building my idea, rather than the things around it. It's an out-of-the-box solution that still offers tons of customization—The Bridge is a must-have for every app!
+            - heading "Simon Norrman" [level=5]
+            - text: Founder of gyded.me
+        - listitem:
+          - article:
+            - img "Portrait of Tomasz Wójcik"
+            - blockquote:
+              - img
+              - text: Easy to use
+              - paragraph: The Bridge is fantastic! Easy to use, amazing docs, and frees me up to focus on the real business logic. Development just got faster!
+            - heading "Tomasz Wójcik" [level=5]
+            - text: Consultant at blackfoot.pl
+    - region "Feature overview":
+      - img "Check badge"
+      - heading "Sign up Login" [level=3]
+      - paragraph:
+        - text: Supercharge your app with
+        - link "authentication and user management":
+          - /url: /identity
+        - text: . Deliver a polished sign-up and login flow with customizable front-end views that match your brand.
+      - paragraph:
+        - text: Behind the scenes, you’ll have a control center to manage users and roles (RBAC), plus one-click integrations for social logins, MFA,
+        - link "passkeys":
+          - /url: /identity/implement-passkeys
+        - text: ", SSO and more."
+      - link "Get started":
+        - /url: https://api.thebridge.dev/auth/url/signup/606b3215efbe6b0008aee09d?redirect_uri=https%3A%2F%2Fapp.thebridge.dev%2Fauth%2Foauth-callback&utm_source=direct&utm_medium=none&landing_path=%2F&capture=direct
+      - img "Feature stack illustration"
+    - region "Feature overview":
+      - img "Payments stack illustration"
+      - img "Check badge"
+      - heading "Payment Subscriptions" [level=3]
+      - paragraph: Monetize your app in minutes. With one-click payment integration, you can launch subscription tiers instantly and let users upgrade, downgrade, or cancel without extra code.
+      - paragraph: Test pricing strategies, highlight premium features, and craft enterprise-grade packages with ease.
+      - link "Get started":
+        - /url: https://api.thebridge.dev/auth/url/signup/606b3215efbe6b0008aee09d?redirect_uri=https%3A%2F%2Fapp.thebridge.dev%2Fauth%2Foauth-callback&utm_source=direct&utm_medium=none&landing_path=%2F&capture=direct
+    - region "Feature overview":
+      - img "Check badge"
+      - heading "Feature Flags" [level=3]
+      - paragraph: Enable or disable features in real time to launch or roll back without redeploying.
+      - paragraph: Introduce beta features to early adopters, or tailor feature sets for specific clients.
+      - paragraph: Control access by subscription plan, role, client, or user device — however you want.
+      - link "Get started":
+        - /url: https://api.thebridge.dev/auth/url/signup/606b3215efbe6b0008aee09d?redirect_uri=https%3A%2F%2Fapp.thebridge.dev%2Fauth%2Foauth-callback&utm_source=direct&utm_medium=none&landing_path=%2F&capture=direct
+      - img "Feature flags stack illustration"
+    - region:
+      - heading "All‑in‑One" [level=3]
+      - heading "COMMAND BRIDGE" [level=2]
+      - list:
+        - listitem:
+          - link "SIGN UP & LOGIN":
+            - /url: "#signup-login"
+            - heading "SIGN UP & LOGIN" [level=5]
+        - listitem:
+          - link "PAYMENT & SUBSCRIPTIONS":
+            - /url: "#payments"
+            - heading "PAYMENT & SUBSCRIPTIONS" [level=5]
+        - listitem:
+          - link "FEATURE FLAGS":
+            - /url: "#feature-flags"
+            - heading "FEATURE FLAGS" [level=5]
+      - heading "No mess, just clarity" [level=3]
+      - text: Manage everything from one control center, making it easy to share with product owners, customer success, and the rest of your team.
+    - region "Start small or Go all in":
+      - heading "Start small or Go all in" [level=3]:
+        - text: Start small
+        - img "or"
+        - text: Go all in
+      - list "Start small or Go all in":
+        - listitem:
+          - article:
+            - img "Rabbit icon"
+            - paragraph: Quick to start
+            - paragraph: Whether launching from scratch or plugging into an existing app, setup takes just minutes. Even a full migration can be done within the hour.
+        - listitem:
+          - article:
+            - img "Cherry icon"
+            - paragraph: Cherrypick
+            - paragraph: All modules work stand-alone or together. Expand as you grow — and if the command bridge isn’t enough, our full API has you covered.
+        - listitem:
+          - article:
+            - img "Umbrella icon"
+            - paragraph: Simple by design
+            - paragraph: One redirect, one callback, one token update. That’s it. No magic — just simplicity that feels magical.
+      - link "Documentation Arrow icon":
+        - /url: /docs
+        - text: Documentation
+        - img "Arrow icon"
+    - region:
+      - article:
+        - img "Save months illustration"
+        - heading "A VALID SHORTCUT" [level=4]
+        - paragraph: Save months of development by skipping the heavy lifting — all essentials are ready for you out of the box. Start building your product right away.
+      - article:
+        - heading "MINIMUM MAINTENANCE" [level=4]
+        - paragraph: Forget endless updates and fixes. Security, bug patches, and improvements are continuously handled, so you can focus on creating value.
+        - img "Value diagram"
+    - region:
+      - figure:
+        - img "Founder portrait"
+      - heading "We know what it’s like to build products" [level=4]
+      - paragraph: We’ve done it hundreds of times, and we want fellow developers, artists, and entrepreneurs to spend more time creating — not reinventing the wheel.
+      - paragraph: The Bridge was born to simplify the journey from idea to product. First for our own projects, and now for yours.
+      - paragraph: "For engineers like us, the real focus should be innovation. But too often, routine tasks steal time and energy. The Bridge changes that. It handles the essentials so you can focus on what matters most: building features your users will love. — From Iman, Oscar & the whole Bridge team 💜"
+      - link "iman-linked-in Iman Pouya":
+        - /url: https://www.linkedin.com/in/iman-pouya-45723421/
+        - img "iman-linked-in"
+        - text: Iman Pouya
+    - region:
+      - heading "Maximum Security" [level=3]
+      - list:
+        - listitem:
+          - article:
+            - img "ISO 27001 badge"
+            - paragraph: ISO 27001 Certified
+            - paragraph: Your data stays safe and confidential with us. Security is part of everything we do.
+        - listitem:
+          - article:
+            - img "GDPR compliant badge"
+            - paragraph: GDPR Compliant
+            - paragraph: We protect personal data with care. Compliance is built in, so your customers stay safe and confident.
+        - listitem:
+          - article:
+            - img "Detectify penetration tested badge"
+            - paragraph: Penetration tested
+            - paragraph: The Bridge is continuously tested with regular security checks to ensure your data stays protected.
+      - link "MORE ABOUT SECURITY Arrow icon":
+        - /url: /security
+        - text: MORE ABOUT SECURITY
+        - img "Arrow icon"
+- contentinfo:
+  - list
+  - link "The Bridge home":
+    - /url: /
+    - img "The Bridge Logo"
+  - paragraph: © 2026 Nebulr
+  - list:
+    - listitem:
+      - link "Security":
+        - /url: /security
+    - listitem:
+      - link "Terms":
+        - /url: /legal/terms
+    - listitem:
+      - link "Privacy":
+        - /url: /legal/privacy
+    - listitem:
+      - link "Cookies":
+        - /url: /legal/cookies
+- text: "The Bridge: Auth, Payments, Subscriptions & Feature Flags"

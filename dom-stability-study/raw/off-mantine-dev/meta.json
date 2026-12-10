@@ -1,0 +1,65 @@
+{
+ "slug": "off-mantine-dev",
+ "url": "https://mantine.dev/",
+ "measure_url": "",
+ "started": "2026-12-10T08:02:50.390Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://mantine.dev/",
+   "log": [
+    "goto 200 967ms",
+    "load: networkidle 2004ms",
+    "load: quiet 0ms"
+   ],
+   "n": 2953,
+   "roots": 1,
+   "inter": 210,
+   "ms": 829
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://mantine.dev/",
+   "log": [
+    "goto 200 637ms",
+    "load: networkidle 1435ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 1ms",
+    "run3-forward: quiet 0ms",
+    "run3-back: networkidle 0ms",
+    "run3-back: quiet 0ms"
+   ],
+   "n": 2953,
+   "roots": 1,
+   "inter": 210,
+   "ms": 985
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://mantine.dev/colors-generator/",
+    "text": "Colors generator"
+   },
+   "backMethod": "click-nav-link",
+   "endUrl": "https://mantine.dev/",
+   "startUrl": "https://mantine.dev/",
+   "cap": {
+    "n": 2958,
+    "roots": 1,
+    "inter": 210,
+    "ms": 831
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:03:09.734Z",
+ "result": "ok"
+}

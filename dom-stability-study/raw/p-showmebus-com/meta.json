@@ -1,0 +1,65 @@
+{
+ "slug": "p-showmebus-com",
+ "url": "https://showmebus.com/",
+ "measure_url": "",
+ "started": "2026-12-10T08:08:44.801Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://showmebus.com/",
+   "log": [
+    "goto 200 953ms",
+    "load: networkidle 1351ms",
+    "load: quiet 0ms"
+   ],
+   "n": 751,
+   "roots": 25,
+   "inter": 89,
+   "ms": 752
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://showmebus.com/",
+   "log": [
+    "goto 200 1013ms",
+    "load: networkidle 1263ms",
+    "load: quiet 100ms",
+    "run3-forward: networkidle 0ms",
+    "run3-forward: quiet 902ms",
+    "run3-back: networkidle 0ms",
+    "run3-back: quiet 0ms"
+   ],
+   "n": 751,
+   "roots": 25,
+   "inter": 89,
+   "ms": 384
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://showmebus.com/en",
+    "text": "ShowMeBus"
+   },
+   "backMethod": "history.back",
+   "endUrl": "https://showmebus.com/",
+   "startUrl": "https://showmebus.com/",
+   "cap": {
+    "n": 751,
+    "roots": 25,
+    "inter": 89,
+    "ms": 434
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:09:03.223Z",
+ "result": "ok"
+}

@@ -1,0 +1,65 @@
+{
+ "slug": "off-vuejs-org--guide-introduction-html",
+ "url": "https://vuejs.org/guide/introduction.html",
+ "measure_url": "",
+ "started": "2026-12-10T08:00:07.016Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://vuejs.org/guide/introduction.html",
+   "log": [
+    "goto 200 561ms",
+    "load: networkidle 1275ms",
+    "load: quiet 0ms"
+   ],
+   "n": 1168,
+   "roots": 3,
+   "inter": 207,
+   "ms": 330
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://vuejs.org/guide/introduction.html",
+   "log": [
+    "goto 200 243ms",
+    "load: networkidle 1318ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 0ms",
+    "run3-forward: quiet 901ms",
+    "run3-back: networkidle 0ms",
+    "run3-back: quiet 0ms"
+   ],
+   "n": 1168,
+   "roots": 3,
+   "inter": 207,
+   "ms": 302
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://vuejs.org/",
+    "text": "Vue.js"
+   },
+   "backMethod": "back-error: page.click: Timeout 10000ms exceeded.",
+   "endUrl": "https://vuejs.org/guide/introduction.html",
+   "startUrl": "https://vuejs.org/guide/introduction.html",
+   "cap": {
+    "n": 1168,
+    "roots": 3,
+    "inter": 207,
+    "ms": 243
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:00:33.416Z",
+ "result": "ok"
+}

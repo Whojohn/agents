@@ -1,0 +1,167 @@
+- banner:
+  - link "Back to home":
+    - /url: /
+- complementary:
+  - text: Overview
+  - link "Getting Started":
+    - /url: /documentation/getting-started/
+  - link "Styling":
+    - /url: /documentation/styling/
+  - link "Theming":
+    - /url: /documentation/theming/
+  - link "Composition":
+    - /url: /documentation/style-composition/
+  - link "Test Environments":
+    - /url: /documentation/test-environments/
+  - text: API
+  - link "style":
+    - /url: /documentation/api/style/
+  - link "styleVariants":
+    - /url: /documentation/api/style-variants/
+  - link "createVar":
+    - /url: /documentation/api/create-var/
+  - link "fallbackVar":
+    - /url: /documentation/api/fallback-var/
+  - link "createTheme":
+    - /url: /documentation/api/create-theme/
+  - link "createThemeContract":
+    - /url: /documentation/api/create-theme-contract/
+  - link "assignVars":
+    - /url: /documentation/api/assign-vars/
+  - link "fontFace":
+    - /url: /documentation/api/font-face/
+  - link "keyframes":
+    - /url: /documentation/api/keyframes/
+  - link "createContainer":
+    - /url: /documentation/api/create-container/
+  - link "layer":
+    - /url: /documentation/api/layer/
+  - link "createViewTransition":
+    - /url: /documentation/api/create-view-transition/
+  - link "addFunctionSerializer":
+    - /url: /documentation/api/add-function-serializer/
+  - text: Global API
+  - link "globalStyle":
+    - /url: /documentation/global-api/global-style/
+  - link "createGlobalTheme":
+    - /url: /documentation/global-api/create-global-theme/
+  - link "createGlobalThemeContract":
+    - /url: /documentation/global-api/create-global-theme-contract/
+  - link "globalFontFace":
+    - /url: /documentation/global-api/global-font-face/
+  - link "createGlobalVar":
+    - /url: /documentation/global-api/create-global-var/
+  - link "globalKeyframes":
+    - /url: /documentation/global-api/global-keyframes/
+  - link "globalLayer":
+    - /url: /documentation/global-api/global-layer/
+  - text: Packages
+  - link "Sprinkles":
+    - /url: /documentation/packages/sprinkles/
+  - link "Recipes":
+    - /url: /documentation/packages/recipes/
+  - link "Dynamic":
+    - /url: /documentation/packages/dynamic/
+  - link "CSS Utils":
+    - /url: /documentation/packages/css-utils/
+  - text: Integrations
+  - link "Astro":
+    - /url: /documentation/integrations/astro/
+  - link "esbuild":
+    - /url: /documentation/integrations/esbuild/
+  - link "Gatsby":
+    - /url: /documentation/integrations/gatsby/
+  - link "Next.js":
+    - /url: /documentation/integrations/next/
+  - link "Parcel":
+    - /url: /documentation/integrations/parcel/
+  - link "Remix":
+    - /url: /documentation/integrations/remix/
+  - link "Rollup":
+    - /url: /documentation/integrations/rollup/
+  - link "Vite":
+    - /url: /documentation/integrations/vite/
+  - link "Webpack":
+    - /url: /documentation/integrations/webpack/
+  - text: Community
+  - link "GitHub":
+    - /url: https://github.com/vanilla-extract-css/vanilla-extract
+  - link "Discussions":
+    - /url: https://github.com/vanilla-extract-css/vanilla-extract/discussions
+  - link "Discord":
+    - /url: https://discord.gg/6nCfPwwz6w
+- button "Search":
+  - img
+  - text: Search
+  - img
+  - text: K
+- button "☀️"
+- main:
+  - heading "Getting Started" [level=1]:
+    - link "Getting Started":
+      - /url: "#getting-started"
+  - heading "Installation" [level=2]:
+    - link "Installation":
+      - /url: "#installation"
+  - code: npm install @vanilla-extract/css
+  - heading "Bundler Integration" [level=2]:
+    - link "Bundler Integration":
+      - /url: "#bundler-integration"
+  - paragraph: Vanilla-extract requires that you have set up a bundler and configured it to handle CSS. This allows your styles to be handled the same as any other dependencies in your code, importing and bundling only what is required.
+  - paragraph: "Install your integration of preference:"
+  - list:
+    - listitem:
+      - link "vite":
+        - /url: /documentation/integrations/vite/
+    - listitem:
+      - link "esbuild":
+        - /url: /documentation/integrations/esbuild/
+    - listitem:
+      - link "webpack":
+        - /url: /documentation/integrations/webpack/
+    - listitem:
+      - link "next":
+        - /url: /documentation/integrations/next/
+    - listitem:
+      - link "parcel":
+        - /url: /documentation/integrations/parcel/
+    - listitem:
+      - link "rollup":
+        - /url: /documentation/integrations/rollup/
+    - listitem:
+      - link "gatsby":
+        - /url: /documentation/integrations/gatsby/
+  - heading "Create a style" [level=2]:
+    - link "Create a style":
+      - /url: "#create-a-style"
+  - paragraph:
+    - text: A stylesheet can be made by adding a
+    - code: .css.ts
+    - text: file into your project.
+  - paragraph: "For example:"
+  - text: styles.css.ts
+  - code: "import { style } from '@vanilla-extract/css'; export const container = style({ padding: 10 });"
+  - text: CSS
+  - code: ".styles_container__1e1toqw0 { padding: 10px; }"
+  - paragraph: "Importantly, this does two things:"
+  - list:
+    - listitem: creates a locally scoped class
+    - listitem: exports the generated class name.
+  - heading "Apply the style" [level=2]:
+    - link "Apply the style":
+      - /url: "#apply-the-style"
+  - paragraph: To apply the style to an element, we need to import it from our stylesheet.
+  - paragraph:
+    - text: By importing the style we receive the scoped class name that was generated and we can apply it to the
+    - code: class
+    - text: attribute on the element.
+  - radio "app.ts" [checked]
+  - text: app.ts
+  - code: "import { container } from './styles.css.ts'; document.write(` <section class=\"${container}\"> ... </section> `);"
+  - radio "styles.css.ts"
+  - text: styles.css.ts
+  - paragraph: As a side effect of this import, the CSS is also processed by the selected bundler integration and handled accordingly.
+  - link "Next Styling":
+    - /url: /documentation/styling/
+    - text: Next Styling
+    - img

@@ -1,0 +1,260 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - navigation "Main" [ref=e3]:
+      - generic [ref=e4]:
+        - link "Styled-components home" [ref=e6] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e7]: styled-components
+        - generic [ref=e10]:
+          - navigation "Social links" [ref=e11]:
+            - link "styled-components on GitHub" [ref=e12] [cursor=pointer]:
+              - /url: https://github.com/styled-components
+          - button "Switch to light mode" [ref=e15] [cursor=pointer]
+    - navigation "Documentation sidebar" [ref=e18]:
+      - navigation "Site navigation" [ref=e19]:
+        - button "Search (Ctrl+K)" [ref=e23] [cursor=pointer]:
+          - generic [ref=e24]: Search
+          - generic [ref=e28]: K
+        - link [ref=e34] [cursor=pointer]:
+          - /url: /
+        - link [ref=e39] [cursor=pointer]:
+          - /url: /llms.txt
+        - generic [ref=e43]:
+          - link [active] [ref=e44] [cursor=pointer]:
+            - /url: /docs
+          - generic [ref=e232]:
+            - link "v7 (alpha)" [ref=e233] [cursor=pointer]:
+              - /url: /docs/v7
+            - link "The Basics" [ref=e234] [cursor=pointer]:
+              - /url: /docs/basics
+            - link "Advanced" [ref=e235] [cursor=pointer]:
+              - /url: /docs/advanced
+            - link "API Reference" [ref=e236] [cursor=pointer]:
+              - /url: /docs/api
+            - link "Tooling" [ref=e237] [cursor=pointer]:
+              - /url: /docs/tooling
+            - link "FAQs" [ref=e238] [cursor=pointer]:
+              - /url: /docs/faqs
+        - link "Native CanIUse New" [ref=e57] [cursor=pointer]:
+          - /url: /docs/compatibility
+          - text: Native CanIUse
+          - generic [ref=e61]: New
+        - link [ref=e63] [cursor=pointer]:
+          - /url: /blog
+        - link [ref=e69] [cursor=pointer]:
+          - /url: /ecosystem
+        - link [ref=e74] [cursor=pointer]:
+          - /url: /releases
+        - link "Donate Help Needed" [ref=e79] [cursor=pointer]:
+          - /url: https://opencollective.com/styled-components
+          - text: Donate
+          - generic [ref=e83]: Help Needed
+    - main [ref=e85]:
+      - generic [ref=e239]:
+        - heading "Documentation" [level=1] [ref=e241]
+        - paragraph [ref=e242]: Utilizing tagged template literals (a recent addition to JavaScript) and the power of CSS, styled-components allows you to write actual CSS code to style your components. It also removes the mapping between components and styles – using components as a low-level styling construct could not be easier!
+        - generic [ref=e243]:
+          - generic [ref=e244]:
+            - heading [level=2] [ref=e245]:
+              - link "v7 (alpha)" [ref=e246] [cursor=pointer]:
+                - /url: /docs/v7
+            - heading [level=3] [ref=e247]:
+              - link "What's new in v7" [ref=e248] [cursor=pointer]:
+                - /url: /docs/v7#whats-new-in-v7
+            - heading [level=3] [ref=e249]:
+              - link "Migrating from v6" [ref=e250] [cursor=pointer]:
+                - /url: /docs/v7#migrating-from-v6
+            - heading [level=3] [ref=e251]:
+              - link "React Native gets modern CSS" [ref=e252] [cursor=pointer]:
+                - /url: /docs/v7#react-native-gets-modern-css
+            - heading [level=3] [ref=e253]:
+              - link "Plugins moved to a dedicated subpath" [ref=e254] [cursor=pointer]:
+                - /url: /docs/v7#plugins-moved-to-a-dedicated-subpath
+          - generic [ref=e255]:
+            - heading [level=2] [ref=e256]:
+              - link "The Basics" [ref=e257] [cursor=pointer]:
+                - /url: /docs/basics
+            - heading [level=3] [ref=e258]:
+              - link "Motivation" [ref=e259] [cursor=pointer]:
+                - /url: /docs/basics#motivation
+            - heading [level=3] [ref=e260]:
+              - link "Installation" [ref=e261] [cursor=pointer]:
+                - /url: /docs/basics#installation
+            - heading [level=3] [ref=e262]:
+              - link "Getting Started" [ref=e263] [cursor=pointer]:
+                - /url: /docs/basics#getting-started
+            - heading [level=3] [ref=e264]:
+              - link "Adapting based on props" [ref=e265] [cursor=pointer]:
+                - /url: /docs/basics#adapting-based-on-props
+            - heading [level=3] [ref=e266]:
+              - link "Extending styles" [ref=e267] [cursor=pointer]:
+                - /url: /docs/basics#extending-styles
+            - heading [level=3] [ref=e268]:
+              - link "Styling any component" [ref=e269] [cursor=pointer]:
+                - /url: /docs/basics#styling-any-component
+            - heading [level=3] [ref=e270]:
+              - link "Passed props" [ref=e271] [cursor=pointer]:
+                - /url: /docs/basics#passed-props
+            - heading [level=3] [ref=e272]:
+              - link "Coming from CSS" [ref=e273] [cursor=pointer]:
+                - /url: /docs/basics#coming-from-css
+            - heading [level=3] [ref=e274]:
+              - link "Attaching additional props" [ref=e275] [cursor=pointer]:
+                - /url: /docs/basics#attaching-additional-props
+            - heading [level=3] [ref=e276]:
+              - link "Animations" [ref=e277] [cursor=pointer]:
+                - /url: /docs/basics#animations
+            - heading [level=3] [ref=e278]:
+              - link "React Native" [ref=e279] [cursor=pointer]:
+                - /url: /docs/basics#react-native
+          - generic [ref=e280]:
+            - heading [level=2] [ref=e281]:
+              - link "Advanced" [ref=e282] [cursor=pointer]:
+                - /url: /docs/advanced
+            - heading [level=3] [ref=e283]:
+              - link "Theming" [ref=e284] [cursor=pointer]:
+                - /url: /docs/advanced#theming
+            - heading [level=3] [ref=e285]:
+              - link "Server Side Rendering" [ref=e286] [cursor=pointer]:
+                - /url: /docs/advanced#server-side-rendering
+            - heading [level=3] [ref=e287]:
+              - link "Performance" [ref=e288] [cursor=pointer]:
+                - /url: /docs/advanced#performance
+            - heading [level=3] [ref=e289]:
+              - link "Existing CSS" [ref=e290] [cursor=pointer]:
+                - /url: /docs/advanced#existing-css
+            - heading [level=3] [ref=e291]:
+              - link "Referring to other components" [ref=e292] [cursor=pointer]:
+                - /url: /docs/advanced#referring-to-other-components
+            - heading [level=3] [ref=e293]:
+              - link "Style Objects" [ref=e294] [cursor=pointer]:
+                - /url: /docs/advanced#style-objects
+            - heading [level=3] [ref=e295]:
+              - link "Accessibility" [ref=e296] [cursor=pointer]:
+                - /url: /docs/advanced#accessibility
+            - heading [level=3] [ref=e297]:
+              - link "Refs" [ref=e298] [cursor=pointer]:
+                - /url: /docs/advanced#refs
+            - heading [level=3] [ref=e299]:
+              - link "Security" [ref=e300] [cursor=pointer]:
+                - /url: /docs/advanced#security
+            - heading [level=3] [ref=e301]:
+              - link "Tagged Template Literals" [ref=e302] [cursor=pointer]:
+                - /url: /docs/advanced#tagged-template-literals
+          - generic [ref=e303]:
+            - heading [level=2] [ref=e304]:
+              - link "API Reference" [ref=e305] [cursor=pointer]:
+                - /url: /docs/api
+            - heading [level=3] [ref=e306]:
+              - link "Primary" [ref=e307] [cursor=pointer]:
+                - /url: /docs/api#primary
+            - heading [level=3] [ref=e308]:
+              - link "Helpers" [ref=e309] [cursor=pointer]:
+                - /url: /docs/api#helpers
+            - heading [level=3] [ref=e310]:
+              - link "Test Utilities" [ref=e311] [cursor=pointer]:
+                - /url: /docs/api#test-utilities
+            - heading [level=3] [ref=e312]:
+              - link "Supported CSS" [ref=e313] [cursor=pointer]:
+                - /url: /docs/api#supported-css
+            - heading [level=3] [ref=e314]:
+              - link "TypeScript" [ref=e315] [cursor=pointer]:
+                - /url: /docs/api#typescript
+            - heading [level=3] [ref=e316]:
+              - link "Previous APIs" [ref=e317] [cursor=pointer]:
+                - /url: /docs/api#previous-apis
+          - generic [ref=e318]:
+            - heading [level=2] [ref=e319]:
+              - link "Tooling" [ref=e320] [cursor=pointer]:
+                - /url: /docs/tooling
+            - heading [level=3] [ref=e321]:
+              - link "Vite" [ref=e322] [cursor=pointer]:
+                - /url: /docs/tooling#vite
+            - heading [level=3] [ref=e323]:
+              - link "SWC Plugin" [ref=e324] [cursor=pointer]:
+                - /url: /docs/tooling#swc-plugin
+            - heading [level=3] [ref=e325]:
+              - link "Babel Plugin" [ref=e326] [cursor=pointer]:
+                - /url: /docs/tooling#babel-plugin
+            - heading [level=3] [ref=e327]:
+              - link "Testing" [ref=e328] [cursor=pointer]:
+                - /url: /docs/tooling#testing
+            - heading [level=3] [ref=e329]:
+              - link "Stylelint" [ref=e330] [cursor=pointer]:
+                - /url: /docs/tooling#stylelint
+            - heading [level=3] [ref=e331]:
+              - link "TypeScript Plugin" [ref=e332] [cursor=pointer]:
+                - /url: /docs/tooling#typescript-plugin
+            - heading [level=3] [ref=e333]:
+              - link "Syntax Highlighting" [ref=e334] [cursor=pointer]:
+                - /url: /docs/tooling#syntax-highlighting
+            - heading [level=3] [ref=e335]:
+              - link "Styled Theming" [ref=e336] [cursor=pointer]:
+                - /url: /docs/tooling#styled-theming
+          - generic [ref=e337]:
+            - heading [level=2] [ref=e338]:
+              - link "FAQs" [ref=e339] [cursor=pointer]:
+                - /url: /docs/faqs
+            - generic [ref=e340]:
+              - heading "Migration" [level=4] [ref=e341]
+              - heading [level=3] [ref=e342]:
+                - link "What do I need to do to migrate to v7?" [ref=e343] [cursor=pointer]:
+                  - /url: /docs/v7#migrating-from-v6
+              - heading [level=3] [ref=e344]:
+                - link "What do I need to do to migrate to v6?" [ref=e345] [cursor=pointer]:
+                  - /url: /docs/faqs#what-do-i-need-to-do-to-migrate-to-v6
+              - heading [level=3] [ref=e346]:
+                - link "What do I need to do to migrate to v5?" [ref=e347] [cursor=pointer]:
+                  - /url: /docs/faqs#what-do-i-need-to-do-to-migrate-to-v5
+            - generic [ref=e348]:
+              - heading "Styling Patterns" [level=4] [ref=e349]
+              - heading [level=3] [ref=e350]:
+                - link "How should I handle dynamic styles?" [ref=e351] [cursor=pointer]:
+                  - /url: /docs/faqs#how-should-i-handle-dynamic-styles
+              - heading [level=3] [ref=e352]:
+                - link "When to use attrs?" [ref=e353] [cursor=pointer]:
+                  - /url: /docs/faqs#when-to-use-attrs
+              - heading [level=3] [ref=e354]:
+                - link "Why should I avoid declaring styled components in the render method?" [ref=e355] [cursor=pointer]:
+                  - /url: /docs/faqs#why-should-i-avoid-declaring-styled-components-in-the-render-method
+              - heading [level=3] [ref=e356]:
+                - link "Can I nest rules?" [ref=e357] [cursor=pointer]:
+                  - /url: /docs/faqs#can-i-nest-rules
+              - heading [level=3] [ref=e358]:
+                - link "How can I override styles with higher specificity?" [ref=e359] [cursor=pointer]:
+                  - /url: /docs/faqs#how-can-i-override-styles-with-higher-specificity
+              - heading [level=3] [ref=e360]:
+                - link "How can I override inline styles?" [ref=e361] [cursor=pointer]:
+                  - /url: /docs/faqs#how-can-i-override-inline-styles
+              - heading [level=3] [ref=e362]:
+                - link "Can I use css frameworks?" [ref=e363] [cursor=pointer]:
+                  - /url: /docs/faqs#can-i-use-css-frameworks
+            - generic [ref=e364]:
+              - heading "Troubleshooting" [level=4] [ref=e365]
+              - heading [level=3] [ref=e366]:
+                - link "Why am I getting HTML attribute warnings?" [ref=e367] [cursor=pointer]:
+                  - /url: /docs/faqs#why-am-i-getting-html-attribute-warnings
+              - heading [level=3] [ref=e368]:
+                - link "Why do my DOM nodes have two classes?" [ref=e369] [cursor=pointer]:
+                  - /url: /docs/faqs#why-do-my-dom-nodes-have-two-classes
+              - heading [level=3] [ref=e370]:
+                - link "Why am I getting a warning about several instances of module on the page?" [ref=e371] [cursor=pointer]:
+                  - /url: /docs/faqs#why-am-i-getting-a-warning-about-several-instances-of-module-on-the-page
+              - heading [level=3] [ref=e372]:
+                - link "How do I fix flickering text after server side rendering?" [ref=e373] [cursor=pointer]:
+                  - /url: /docs/faqs#how-do-i-fix-flickering-text-after-server-side-rendering
+              - heading [level=3] [ref=e374]:
+                - link "How can I fix issues when using npm link or yarn link?" [ref=e375] [cursor=pointer]:
+                  - /url: /docs/faqs#how-can-i-fix-issues-when-using-npm-link-or-yarn-link
+              - heading [level=3] [ref=e376]:
+                - link "Missing Declarations for styled-components/native?" [ref=e377] [cursor=pointer]:
+                  - /url: /docs/faqs#missing-declarations-for-styled-componentsnative
+            - generic [ref=e378]:
+              - heading "General" [level=4] [ref=e379]
+              - heading [level=3] [ref=e380]:
+                - link "Which browsers are supported?" [ref=e381] [cursor=pointer]:
+                  - /url: /docs/faqs#which-browsers-are-supported
+              - heading [level=3] [ref=e382]:
+                - link "I am a library author. Should I bundle styled-components with my library?" [ref=e383] [cursor=pointer]:
+                  - /url: /docs/faqs#i-am-a-library-author.-should-i-bundle-styled-components-with-my-library
+  - alert [ref=e231]: Documentation | styled-components

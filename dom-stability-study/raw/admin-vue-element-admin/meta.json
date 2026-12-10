@@ -1,0 +1,71 @@
+{
+ "slug": "admin-vue-element-admin",
+ "url": "https://panjiachen.github.io/vue-element-admin/#/login",
+ "measure_url": "",
+ "started": "2026-12-10T07:58:14.849Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://panjiachen.github.io/vue-element-admin/#/dashboard",
+   "log": [
+    "goto 200 939ms",
+    "load: networkidle 1078ms",
+    "load: quiet 0ms",
+    "login click ok",
+    "after-login: networkidle 0ms",
+    "after-login: quiet 1703ms"
+   ],
+   "n": 862,
+   "roots": 2,
+   "inter": 172,
+   "ms": 354
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://panjiachen.github.io/vue-element-admin/#/dashboard",
+   "log": [
+    "goto 200 328ms",
+    "load: networkidle 1195ms",
+    "load: quiet 0ms",
+    "login click ok",
+    "after-login: networkidle 0ms",
+    "after-login: quiet 1502ms",
+    "run3-forward: networkidle 0ms",
+    "run3-forward: quiet 1103ms",
+    "run3-back: networkidle 0ms",
+    "run3-back: quiet 1002ms"
+   ],
+   "n": 862,
+   "roots": 2,
+   "inter": 172,
+   "ms": 335
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://panjiachen.github.io/vue-element-admin/#/documentation/index",
+    "text": "Documentation"
+   },
+   "backMethod": "click-nav-link",
+   "endUrl": "https://panjiachen.github.io/vue-element-admin/#/dashboard",
+   "startUrl": "https://panjiachen.github.io/vue-element-admin/#/dashboard",
+   "cap": {
+    "n": 862,
+    "roots": 2,
+    "inter": 172,
+    "ms": 268
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T07:58:40.087Z",
+ "result": "ok"
+}

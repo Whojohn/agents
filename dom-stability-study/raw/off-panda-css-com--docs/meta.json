@@ -1,0 +1,65 @@
+{
+ "slug": "off-panda-css-com--docs",
+ "url": "https://panda-css.com/docs",
+ "measure_url": "",
+ "started": "2026-12-10T08:02:05.437Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://panda-css.com/docs",
+   "log": [
+    "goto 200 394ms",
+    "load: networkidle 1815ms",
+    "load: quiet 0ms"
+   ],
+   "n": 331,
+   "roots": 3,
+   "inter": 65,
+   "ms": 183
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://panda-css.com/docs",
+   "log": [
+    "goto 200 186ms",
+    "load: networkidle 1463ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 0ms",
+    "run3-forward: quiet 0ms",
+    "run3-back: networkidle 0ms",
+    "run3-back: quiet 0ms"
+   ],
+   "n": 331,
+   "roots": 3,
+   "inter": 65,
+   "ms": 288
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://panda-css.com/",
+    "text": "Panda CSS home"
+   },
+   "backMethod": "click-nav-link",
+   "endUrl": "https://panda-css.com/docs",
+   "startUrl": "https://panda-css.com/docs",
+   "cap": {
+    "n": 331,
+    "roots": 3,
+    "inter": 65,
+    "ms": 144
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:02:21.116Z",
+ "result": "ok"
+}

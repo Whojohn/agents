@@ -1,0 +1,65 @@
+{
+ "slug": "off-ant-design--docs-react-introduce",
+ "url": "https://ant.design/docs/react/introduce",
+ "measure_url": "",
+ "started": "2026-12-10T08:02:37.430Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://ant.design/docs/react/introduce",
+   "log": [
+    "goto 200 606ms",
+    "load: networkidle 2813ms",
+    "load: quiet 0ms"
+   ],
+   "n": 945,
+   "roots": 3,
+   "inter": 205,
+   "ms": 363
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://ant.design/docs/react/introduce",
+   "log": [
+    "goto 200 523ms",
+    "load: networkidle 2640ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 0ms",
+    "run3-forward: quiet 2106ms",
+    "run3-back: networkidle 0ms",
+    "run3-back: quiet 804ms"
+   ],
+   "n": 945,
+   "roots": 3,
+   "inter": 205,
+   "ms": 706
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://ant.design/",
+    "text": "Ant Design"
+   },
+   "backMethod": "click-nav-link",
+   "endUrl": "https://ant.design/docs/react/introduce",
+   "startUrl": "https://ant.design/docs/react/introduce",
+   "cap": {
+    "n": 945,
+    "roots": 3,
+    "inter": 205,
+    "ms": 467
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:03:00.195Z",
+ "result": "ok"
+}

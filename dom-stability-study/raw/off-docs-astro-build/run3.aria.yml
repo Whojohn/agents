@@ -1,0 +1,164 @@
+- link "Skip to content":
+  - /url: "#_top"
+- banner:
+  - link "Astro":
+    - /url: https://astro.build/
+    - img
+  - link "Docs":
+    - /url: /en/getting-started/
+    - img
+  - button "Search":
+    - img
+    - text: Search
+  - link "GitHub":
+    - /url: https://github.com/withastro/astro
+  - link "Discord":
+    - /url: https://astro.build/chat
+  - text: Select theme
+  - combobox "Select theme":
+    - option "Dark"
+    - option "Light"
+    - option "Auto" [selected]
+  - text: Select language
+  - combobox "Select language":
+    - option "English" [selected]
+    - option "Deutsch"
+    - option "Português do Brasil"
+    - option "Español"
+    - option "简体中文"
+    - option "正體中文"
+    - option "Français"
+    - option "हिन्दी"
+    - option "العربية"
+    - option "日本語"
+    - option "한국어"
+    - option "Polski"
+    - option "Русский"
+    - option "Italiano"
+- navigation "Main":
+  - tablist:
+    - tab "Tutorial" [selected]
+    - tab "Guide"
+    - tab "Reference"
+    - tab "Ecosystem"
+  - tabpanel "Tutorial":
+    - list:
+      - listitem:
+        - link "Introduction":
+          - /url: /en/tutorial/0-introduction/
+      - listitem:
+        - link "Unit 1 - Setup":
+          - /url: /en/tutorial/1-setup/
+      - listitem:
+        - link "Unit 2 - Pages":
+          - /url: /en/tutorial/2-pages/
+      - listitem:
+        - link "Unit 3 - Components":
+          - /url: /en/tutorial/3-components/
+      - listitem:
+        - link "Unit 4 - Layouts":
+          - /url: /en/tutorial/4-layouts/
+      - listitem:
+        - link "Unit 5 - Astro API":
+          - /url: /en/tutorial/5-astro-api/
+      - listitem:
+        - link "Unit 6 - Astro Islands":
+          - /url: /en/tutorial/6-islands/
+  - heading "Sponsored by" [level=2]
+  - link "Netlify":
+    - /url: https://www.netlify.com/?utm_campaign=Astro-2024&utm_source=astro-referral
+  - link "Cloudflare":
+    - /url: https://www.cloudflare.com/?utm_source=astro&utm_medium=astro&utm_campaign=astro
+  - link "Mux":
+    - /url: https://www.mux.com/?utm_campaign=21819274-Astro&utm_source=astro
+  - link "Image Kit":
+    - /url: https://imagekit.io/?utm_source=astro&utm_medium=astro&utm_campaign=astro
+  - link "Mintlify":
+    - /url: https://www.mintlify.com/?utm_source=astro&utm_medium=astro&utm_campaign=astro
+- main:
+  - text: Astro v7 is here!
+  - link "Learn how to upgrade your site":
+    - /url: /en/guides/upgrade-to/v7/
+  - heading "Astro Docs" [level=1]
+  - paragraph: Guides, resources, and API references to help you build with Astro.
+  - link "Install Astro":
+    - /url: /en/install-and-setup/
+  - link "Learn about Astro’s features":
+    - /url: /en/concepts/why-astro/
+  - paragraph:
+    - text: Powered by Astro and our open-source contributors.
+    - link "Join us!":
+      - /url: /en/contribute/
+  - article:
+    - paragraph: What will you build with Astro?
+    - paragraph:
+      - text: Explore
+      - link "Astro starter themes":
+        - /url: https://astro.build/themes/
+      - text: for blogs, portfolios, docs, landing pages, SaaS, marketing, ecommerce sites, and more!
+  - article:
+    - paragraph: Take a guided tour
+    - paragraph:
+      - text: Complete our introductory
+      - link "Build a Blog Tutorial":
+        - /url: /en/tutorial/0-introduction/
+      - text: to learn the basics and create your first Astro site.
+  - article:
+    - paragraph: Start a new project
+    - figure "Terminal window":
+      - text: Terminal window
+      - code: "# create a new project with npm npm create astro@latest"
+      - button "Copy to clipboard"
+    - paragraph:
+      - text: Our
+      - link "installation guide":
+        - /url: /en/install-and-setup/
+      - text: has step-by-step instructions for installing Astro using our CLI wizard, creating a new project from an existing Astro GitHub repository, and for installing Astro manually.
+  - article:
+    - paragraph: Learn
+    - list:
+      - listitem:
+        - link "Astro’s main features":
+          - /url: /en/concepts/why-astro/
+      - listitem:
+        - link "Islands architecture":
+          - /url: /en/concepts/islands/
+      - listitem:
+        - link "Astro components":
+          - /url: /en/basics/astro-components/
+      - listitem:
+        - link "The Astro template syntax":
+          - /url: /en/reference/astro-syntax/
+  - article:
+    - paragraph: Extend
+    - list:
+      - listitem:
+        - link "Add integrations like React and Partytown":
+          - /url: /en/guides/integrations/
+      - listitem:
+        - link "Create type safe content collections":
+          - /url: /en/guides/content-collections/
+      - listitem:
+        - link "Enhance navigation with view transitions":
+          - /url: /en/guides/view-transitions/
+      - listitem:
+        - link "Connect a headless CMS to your project":
+          - /url: /en/guides/cms/
+  - heading "Have a question or want to get involved?" [level=2]
+  - link "Join our Discord":
+    - /url: https://astro.build/chat
+  - complementary "Learn Astro with Coding in Public":
+    - heading "Learn Astro with Coding in Public" [level=2]:
+      - text: Learn Astro with
+      - strong: Coding in Public
+    - paragraph: 150+ video lessons
+    - link "Get 20% off":
+      - /url: https://learnastro.dev?code=ASTRO_PROMO
+  - link "Contribute":
+    - /url: /en/contribute/
+  - link "Community":
+    - /url: https://astro.build/chat
+    - img
+    - text: Community
+  - link "Sponsor":
+    - /url: https://opencollective.com/astrodotbuild

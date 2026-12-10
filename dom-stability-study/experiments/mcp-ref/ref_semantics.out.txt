@@ -1,0 +1,52 @@
+--s1
+- generic [active] [ref=e1]:
+  - navigation [ref=e2]:
+    - link "Home" [ref=e3] [cursor=pointer]:
+      - /url: "#a"
+    - link "Docs" [ref=e4] [cursor=pointer]:
+      - /url: "#b"
+  - main [ref=e5]:
+    - button "Save" [ref=e6]
+    - button "Load" [ref=e7]
+--s1 again
+- generic [active] [ref=e1]:
+  - navigation [ref=e2]:
+    - link "Home" [ref=e3] [cursor=pointer]:
+      - /url: "#a"
+    - link "Docs" [ref=e4] [cursor=pointer]:
+      - /url: "#b"
+  - main [ref=e5]:
+    - button "Save" [ref=e6]
+    - button "Load" [ref=e7]
+--after re-create main
+- generic [active] [ref=e1]:
+  - navigation [ref=e2]:
+    - link "Home" [ref=e3] [cursor=pointer]:
+      - /url: "#a"
+    - link "Docs" [ref=e4] [cursor=pointer]:
+      - /url: "#b"
+  - main [ref=e5]:
+    - button "Save" [ref=e8]
+    - button "Load" [ref=e9]
+--after insert banner
+- generic [active] [ref=e1]:
+  - button "Banner" [ref=e10]
+  - navigation [ref=e2]:
+    - link "Home" [ref=e3] [cursor=pointer]:
+      - /url: "#a"
+    - link "Docs" [ref=e4] [cursor=pointer]:
+      - /url: "#b"
+  - main [ref=e5]:
+    - button "Save" [ref=e8]
+    - button "Load" [ref=e9]
+--fresh page with banner
+- generic [active] [ref=e1]:
+  - button "Banner" [ref=e2]
+  - navigation [ref=e3]:
+    - link "Home" [ref=e4] [cursor=pointer]:
+      - /url: "#a"
+    - link "Docs" [ref=e5] [cursor=pointer]:
+      - /url: "#b"
+  - main [ref=e6]:
+    - button "Save" [ref=e7]
+    - button "Load" [ref=e8]

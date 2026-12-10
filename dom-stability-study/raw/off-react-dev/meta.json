@@ -1,0 +1,65 @@
+{
+ "slug": "off-react-dev",
+ "url": "https://react.dev/",
+ "measure_url": "",
+ "started": "2026-12-10T07:59:30.485Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://react.dev/",
+   "log": [
+    "goto 200 537ms",
+    "load: networkidle 765ms",
+    "load: quiet 0ms"
+   ],
+   "n": 1716,
+   "roots": 6,
+   "inter": 137,
+   "ms": 484
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://react.dev/",
+   "log": [
+    "goto 200 355ms",
+    "load: networkidle 793ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 1ms",
+    "run3-forward: quiet 1502ms",
+    "run3-back: networkidle 0ms",
+    "run3-back: quiet 701ms"
+   ],
+   "n": 1716,
+   "roots": 6,
+   "inter": 137,
+   "ms": 540
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://react.dev/versions",
+    "text": "v19.3"
+   },
+   "backMethod": "click-nav-link",
+   "endUrl": "https://react.dev/",
+   "startUrl": "https://react.dev/",
+   "cap": {
+    "n": 1714,
+    "roots": 6,
+    "inter": 137,
+    "ms": 439
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T07:59:47.930Z",
+ "result": "ok"
+}

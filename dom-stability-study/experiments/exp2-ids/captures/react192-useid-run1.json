@@ -1,0 +1,3765 @@
+{
+ "meta": {
+  "exp": "exp2-ids",
+  "variant": "react192-useid-run1",
+  "url": "http://127.0.0.1:5103/",
+  "finalUrl": "http://127.0.0.1:5103/",
+  "title": "exp2 react useId",
+  "capturedAt": "2026-12-10T08:00:24.619Z",
+  "playwright": "1.63.0",
+  "browser": "chromium 158.0.8127.88",
+  "project": "react192-useid",
+  "condition": "run1",
+  "buildMs": 264,
+  "dependencies": {
+   "react": "19.2.9",
+   "react-dom": "19.2.9"
+  },
+  "steps": [
+   {
+    "do": "click",
+    "selector": "button:has-text(\"Actions\")"
+   },
+   {
+    "do": "snapshot",
+    "label": "ddOpen1",
+    "settle": 800
+   },
+   {
+    "do": "click",
+    "selector": "button:has-text(\"Actions\")"
+   },
+   {
+    "do": "snapshot",
+    "label": "ddClosed",
+    "settle": 800
+   },
+   {
+    "do": "click",
+    "selector": "button:has-text(\"Actions\")"
+   },
+   {
+    "do": "snapshot",
+    "label": "ddOpen2",
+    "settle": 800
+   },
+   {
+    "do": "click",
+    "selector": "button:has-text(\"Actions\")"
+   },
+   {
+    "do": "wait",
+    "ms": 400
+   },
+   {
+    "do": "click",
+    "selector": "button:has-text(\"Customers\")"
+   },
+   {
+    "do": "snapshot",
+    "label": "subOpen1",
+    "settle": 800
+   },
+   {
+    "do": "click",
+    "selector": "button:has-text(\"Customers\")"
+   },
+   {
+    "do": "snapshot",
+    "label": "subClosed",
+    "settle": 800
+   },
+   {
+    "do": "click",
+    "selector": "button:has-text(\"Customers\")"
+   },
+   {
+    "do": "snapshot",
+    "label": "subOpen2",
+    "settle": 800
+   },
+   {
+    "do": "click",
+    "selector": "button:has-text(\"Customers\")"
+   },
+   {
+    "do": "wait",
+    "ms": 400
+   },
+   {
+    "do": "click",
+    "selector": "button[role=tab]:has-text(\"Details\")"
+   },
+   {
+    "do": "snapshot",
+    "label": "tab2",
+    "settle": 800
+   },
+   {
+    "do": "click",
+    "selector": "[data-exp-toggle]"
+   },
+   {
+    "do": "wait",
+    "ms": 300
+   },
+   {
+    "do": "click",
+    "selector": "[data-exp-toggle]"
+   },
+   {
+    "do": "snapshot",
+    "label": "tabsRemounted",
+    "settle": 800
+   }
+  ],
+  "consoleMessages": [],
+  "durationMs": 9373
+ },
+ "head": {
+  "styleCount": 0,
+  "styleInHead": 0,
+  "dataStyled": 0,
+  "dataEmotion": [],
+  "dataViteDevId": 0,
+  "dataCssHash": 0,
+  "dataTokenHash": 0,
+  "styleAttrNames": {},
+  "linkStylesheets": [],
+  "styles": []
+ },
+ "snapshots": {
+  "initial": {
+   "regions": {
+    "main": {
+     "selector": "[data-exp-region=\"main\"]",
+     "exclude": null,
+     "elementCount": 22,
+     "elements": [
+      {
+       "path": "div:1",
+       "depth": 0,
+       "tag": "div",
+       "text": "Actions",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {},
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>button:1",
+       "depth": 1,
+       "tag": "button",
+       "text": "Actions",
+       "ownText": "Actions",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "aria-haspopup": "menu",
+        "aria-expanded": "false"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1",
+       "depth": 0,
+       "tag": "nav",
+       "text": "Dashboard Orders Customers Reports Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "aria-label": "Side menu"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1",
+       "depth": 1,
+       "tag": "ul",
+       "text": "Dashboard Orders Customers Reports Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menubar",
+        "aria-orientation": "vertical"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:1",
+       "depth": 2,
+       "tag": "li",
+       "text": "Dashboard",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:1>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Dashboard",
+       "ownText": "Dashboard",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "href": "#dashboard"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:2",
+       "depth": 2,
+       "tag": "li",
+       "text": "Orders",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:2>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Orders",
+       "ownText": "Orders",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "href": "#orders"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3",
+       "depth": 2,
+       "tag": "li",
+       "text": "Customers",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3>button:1",
+       "depth": 3,
+       "tag": "button",
+       "text": "Customers",
+       "ownText": "Customers",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "role": "menuitem",
+        "aria-haspopup": "menu",
+        "aria-expanded": "false",
+        "aria-controls": "_r_1_"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:4",
+       "depth": 2,
+       "tag": "li",
+       "text": "Reports",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:4>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Reports",
+       "ownText": "Reports",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "href": "#reports"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:5",
+       "depth": 2,
+       "tag": "li",
+       "text": "Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:5>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Settings",
+       "ownText": "Settings",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "href": "#settings"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2",
+       "depth": 0,
+       "tag": "div",
+       "text": "Overview Details History Overview content Details content History content",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {},
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:1",
+       "depth": 1,
+       "tag": "div",
+       "text": "Overview Details History",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "tablist"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:1>button:1",
+       "depth": 2,
+       "tag": "button",
+       "text": "Overview",
+       "ownText": "Overview",
+       "id": "_r_2_-tab-0",
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "role": "tab",
+        "id": "_r_2_-tab-0",
+        "aria-selected": "true",
+        "aria-controls": "_r_2_-panel-0"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:1>button:2",
+       "depth": 2,
+       "tag": "button",
+       "text": "Details",
+       "ownText": "Details",
+       "id": "_r_2_-tab-1",
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "role": "tab",
+        "id": "_r_2_-tab-1",
+        "aria-selected": "false",
+        "aria-controls": "_r_2_-panel-1"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:1>button:3",
+       "depth": 2,
+       "tag": "button",
+       "text": "History",
+       "ownText": "History",
+       "id": "_r_2_-tab-2",
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "role": "tab",
+        "id": "_r_2_-tab-2",
+        "aria-selected": "false",
+        "aria-controls": "_r_2_-panel-2"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:2",
+       "depth": 1,
+       "tag": "div",
+       "text": "Overview content",
+       "ownText": "Overview content",
+       "id": "_r_2_-panel-0",
+       "classList": [],
+       "attrs": {
+        "role": "tabpanel",
+        "id": "_r_2_-panel-0",
+        "aria-labelledby": "_r_2_-tab-0"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:3",
+       "depth": 1,
+       "tag": "div",
+       "text": "Details content",
+       "ownText": "Details content",
+       "id": "_r_2_-panel-1",
+       "classList": [],
+       "attrs": {
+        "role": "tabpanel",
+        "id": "_r_2_-panel-1",
+        "aria-labelledby": "_r_2_-tab-1",
+        "hidden": ""
+       },
+       "styleLen": 0,
+       "visible": false
+      },
+      {
+       "path": "div:2>div:4",
+       "depth": 1,
+       "tag": "div",
+       "text": "History content",
+       "ownText": "History content",
+       "id": "_r_2_-panel-2",
+       "classList": [],
+       "attrs": {
+        "role": "tabpanel",
+        "id": "_r_2_-panel-2",
+        "aria-labelledby": "_r_2_-tab-2",
+        "hidden": ""
+       },
+       "styleLen": 0,
+       "visible": false
+      }
+     ],
+     "outerHTML": "<div data-exp-region=\"main\"><div><button type=\"button\" aria-haspopup=\"menu\" aria-expanded=\"false\">Actions</button></div><nav aria-label=\"Side menu\"><ul role=\"menubar\" aria-orientation=\"vertical\"><li role=\"none\"><a role=\"menuitem\" href=\"#dashboard\">Dashboard</a></li><li role=\"none\"><a role=\"menuitem\" href=\"#orders\">Orders</a></li><li role=\"none\"><button type=\"button\" role=\"menuitem\" aria-haspopup=\"menu\" aria-expanded=\"false\" aria-controls=\"_r_1_\">Customers</button></li><li role=\"none\"><a role=\"menuitem\" href=\"#reports\">Reports</a></li><li role=\"none\"><a role=\"menuitem\" href=\"#settings\">Settings</a></li></ul></nav><div><div role=\"tablist\"><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-0\" aria-selected=\"true\" aria-controls=\"_r_2_-panel-0\">Overview</button><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-1\" aria-selected=\"false\" aria-controls=\"_r_2_-panel-1\">Details</button><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-2\" aria-selected=\"false\" aria-controls=\"_r_2_-panel-2\">History</button></div><div role=\"tabpanel\" id=\"_r_2_-panel-0\" aria-labelledby=\"_r_2_-tab-0\">Overview content</div><div role=\"tabpanel\" id=\"_r_2_-panel-1\" aria-labelledby=\"_r_2_-tab-1\" hidden=\"\">Details content</div><div role=\"tabpanel\" id=\"_r_2_-panel-2\" aria-labelledby=\"_r_2_-tab-2\" hidden=\"\">History content</div></div></div>",
+     "ariaSnapshot": "- button \"Actions\"\n- navigation \"Side menu\":\n  - menubar:\n    - menuitem \"Dashboard\"\n    - menuitem \"Orders\"\n    - menuitem \"Customers\"\n    - menuitem \"Reports\"\n    - menuitem \"Settings\"\n- tablist:\n  - tab \"Overview\" [selected]\n  - tab \"Details\"\n  - tab \"History\"\n- tabpanel \"Overview\": Overview content"
+    },
+    "extra": {
+     "selector": "[data-exp-region=\"extra\"]",
+     "missing": true
+    },
+    "portals": {
+     "selector": "body",
+     "exclude": "#root, #app, script, style, noscript, link",
+     "elementCount": 0,
+     "elements": [],
+     "outerHTML": "<body><div id=\"root\"><div><p>React 19.2.9</p><button type=\"button\" data-exp-toggle=\"true\">Toggle tabs</button><div data-exp-region=\"main\"><div><button type=\"button\" aria-haspopup=\"menu\" aria-expanded=\"false\">Actions</button></div><nav aria-label=\"Side menu\"><ul role=\"menubar\" aria-orientation=\"vertical\"><li role=\"none\"><a role=\"menuitem\" href=\"#dashboard\">Dashboard</a></li><li role=\"none\"><a role=\"menuitem\" href=\"#orders\">Orders</a></li><li role=\"none\"><button type=\"button\" role=\"menuitem\" aria-haspopup=\"menu\" aria-expanded=\"false\" aria-controls=\"_r_1_\">Customers</button></li><li role=\"none\"><a role=\"menuitem\" href=\"#reports\">Reports</a></li><li role=\"none\"><a role=\"menuitem\" href=\"#settings\">Settings</a></li></ul></nav><div><div role=\"tablist\"><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-0\" aria-selected=\"true\" aria-controls=\"_r_2_-panel-0\">Overview</button><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-1\" aria-selected=\"false\" aria-controls=\"_r_2_-panel-1\">Details</button><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-2\" aria-selected=\"false\" aria-controls=\"_r_2_-panel-2\">History</button></div><div role=\"tabpanel\" id=\"_r_2_-panel-0\" aria-labelledby=\"_r_2_-tab-0\">Overview content</div><div role=\"tabpanel\" id=\"_r_2_-panel-1\" aria-labelledby=\"_r_2_-tab-1\" hidden=\"\">Details content</div><div role=\"tabpanel\" id=\"_r_2_-panel-2\" aria-labelledby=\"_r_2_-tab-2\" hidden=\"\">History content</div></div></div></div></div>\n\n</body>",
+     "ariaSnapshot": "- paragraph: React 19.2.9\n- button \"Toggle tabs\"\n- button \"Actions\"\n- navigation \"Side menu\":\n  - menubar:\n    - menuitem \"Dashboard\"\n    - menuitem \"Orders\"\n    - menuitem \"Customers\"\n    - menuitem \"Reports\"\n    - menuitem \"Settings\"\n- tablist:\n  - tab \"Overview\" [selected]\n  - tab \"Details\"\n  - tab \"History\"\n- tabpanel \"Overview\": Overview content"
+    }
+   },
+   "head": {
+    "styleCount": 0,
+    "styleInHead": 0,
+    "dataStyled": 0,
+    "dataEmotion": [],
+    "dataViteDevId": 0,
+    "dataCssHash": 0,
+    "dataTokenHash": 0,
+    "styleAttrNames": {},
+    "linkStylesheets": [],
+    "styles": []
+   }
+  },
+  "ddOpen1": {
+   "regions": {
+    "main": {
+     "selector": "[data-exp-region=\"main\"]",
+     "exclude": null,
+     "elementCount": 22,
+     "elements": [
+      {
+       "path": "div:1",
+       "depth": 0,
+       "tag": "div",
+       "text": "Actions",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {},
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>button:1",
+       "depth": 1,
+       "tag": "button",
+       "text": "Actions",
+       "ownText": "Actions",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "aria-haspopup": "menu",
+        "aria-expanded": "true",
+        "aria-controls": "_r_0_"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1",
+       "depth": 0,
+       "tag": "nav",
+       "text": "Dashboard Orders Customers Reports Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "aria-label": "Side menu"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1",
+       "depth": 1,
+       "tag": "ul",
+       "text": "Dashboard Orders Customers Reports Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menubar",
+        "aria-orientation": "vertical"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:1",
+       "depth": 2,
+       "tag": "li",
+       "text": "Dashboard",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:1>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Dashboard",
+       "ownText": "Dashboard",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "href": "#dashboard"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:2",
+       "depth": 2,
+       "tag": "li",
+       "text": "Orders",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:2>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Orders",
+       "ownText": "Orders",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "href": "#orders"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3",
+       "depth": 2,
+       "tag": "li",
+       "text": "Customers",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3>button:1",
+       "depth": 3,
+       "tag": "button",
+       "text": "Customers",
+       "ownText": "Customers",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "role": "menuitem",
+        "aria-haspopup": "menu",
+        "aria-expanded": "false",
+        "aria-controls": "_r_1_"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:4",
+       "depth": 2,
+       "tag": "li",
+       "text": "Reports",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:4>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Reports",
+       "ownText": "Reports",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "href": "#reports"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:5",
+       "depth": 2,
+       "tag": "li",
+       "text": "Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:5>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Settings",
+       "ownText": "Settings",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "href": "#settings"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2",
+       "depth": 0,
+       "tag": "div",
+       "text": "Overview Details History Overview content Details content History content",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {},
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:1",
+       "depth": 1,
+       "tag": "div",
+       "text": "Overview Details History",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "tablist"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:1>button:1",
+       "depth": 2,
+       "tag": "button",
+       "text": "Overview",
+       "ownText": "Overview",
+       "id": "_r_2_-tab-0",
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "role": "tab",
+        "id": "_r_2_-tab-0",
+        "aria-selected": "true",
+        "aria-controls": "_r_2_-panel-0"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:1>button:2",
+       "depth": 2,
+       "tag": "button",
+       "text": "Details",
+       "ownText": "Details",
+       "id": "_r_2_-tab-1",
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "role": "tab",
+        "id": "_r_2_-tab-1",
+        "aria-selected": "false",
+        "aria-controls": "_r_2_-panel-1"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:1>button:3",
+       "depth": 2,
+       "tag": "button",
+       "text": "History",
+       "ownText": "History",
+       "id": "_r_2_-tab-2",
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "role": "tab",
+        "id": "_r_2_-tab-2",
+        "aria-selected": "false",
+        "aria-controls": "_r_2_-panel-2"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:2",
+       "depth": 1,
+       "tag": "div",
+       "text": "Overview content",
+       "ownText": "Overview content",
+       "id": "_r_2_-panel-0",
+       "classList": [],
+       "attrs": {
+        "role": "tabpanel",
+        "id": "_r_2_-panel-0",
+        "aria-labelledby": "_r_2_-tab-0"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:3",
+       "depth": 1,
+       "tag": "div",
+       "text": "Details content",
+       "ownText": "Details content",
+       "id": "_r_2_-panel-1",
+       "classList": [],
+       "attrs": {
+        "role": "tabpanel",
+        "id": "_r_2_-panel-1",
+        "aria-labelledby": "_r_2_-tab-1",
+        "hidden": ""
+       },
+       "styleLen": 0,
+       "visible": false
+      },
+      {
+       "path": "div:2>div:4",
+       "depth": 1,
+       "tag": "div",
+       "text": "History content",
+       "ownText": "History content",
+       "id": "_r_2_-panel-2",
+       "classList": [],
+       "attrs": {
+        "role": "tabpanel",
+        "id": "_r_2_-panel-2",
+        "aria-labelledby": "_r_2_-tab-2",
+        "hidden": ""
+       },
+       "styleLen": 0,
+       "visible": false
+      }
+     ],
+     "outerHTML": "<div data-exp-region=\"main\"><div><button type=\"button\" aria-haspopup=\"menu\" aria-expanded=\"true\" aria-controls=\"_r_0_\">Actions</button></div><nav aria-label=\"Side menu\"><ul role=\"menubar\" aria-orientation=\"vertical\"><li role=\"none\"><a role=\"menuitem\" href=\"#dashboard\">Dashboard</a></li><li role=\"none\"><a role=\"menuitem\" href=\"#orders\">Orders</a></li><li role=\"none\"><button type=\"button\" role=\"menuitem\" aria-haspopup=\"menu\" aria-expanded=\"false\" aria-controls=\"_r_1_\">Customers</button></li><li role=\"none\"><a role=\"menuitem\" href=\"#reports\">Reports</a></li><li role=\"none\"><a role=\"menuitem\" href=\"#settings\">Settings</a></li></ul></nav><div><div role=\"tablist\"><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-0\" aria-selected=\"true\" aria-controls=\"_r_2_-panel-0\">Overview</button><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-1\" aria-selected=\"false\" aria-controls=\"_r_2_-panel-1\">Details</button><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-2\" aria-selected=\"false\" aria-controls=\"_r_2_-panel-2\">History</button></div><div role=\"tabpanel\" id=\"_r_2_-panel-0\" aria-labelledby=\"_r_2_-tab-0\">Overview content</div><div role=\"tabpanel\" id=\"_r_2_-panel-1\" aria-labelledby=\"_r_2_-tab-1\" hidden=\"\">Details content</div><div role=\"tabpanel\" id=\"_r_2_-panel-2\" aria-labelledby=\"_r_2_-tab-2\" hidden=\"\">History content</div></div></div>",
+     "ariaSnapshot": "- button \"Actions\" [expanded]\n- navigation \"Side menu\":\n  - menubar:\n    - menuitem \"Dashboard\"\n    - menuitem \"Orders\"\n    - menuitem \"Customers\"\n    - menuitem \"Reports\"\n    - menuitem \"Settings\"\n- tablist:\n  - tab \"Overview\" [selected]\n  - tab \"Details\"\n  - tab \"History\"\n- tabpanel \"Overview\": Overview content"
+    },
+    "extra": {
+     "selector": "[data-exp-region=\"extra\"]",
+     "missing": true
+    },
+    "portals": {
+     "selector": "body",
+     "exclude": "#root, #app, script, style, noscript, link",
+     "elementCount": 4,
+     "elements": [
+      {
+       "path": "ul:1",
+       "depth": 0,
+       "tag": "ul",
+       "text": "Edit Duplicate Archive",
+       "ownText": "",
+       "id": "_r_0_",
+       "classList": [],
+       "attrs": {
+        "id": "_r_0_",
+        "role": "menu",
+        "aria-label": "Actions menu"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "ul:1>li:1",
+       "depth": 1,
+       "tag": "li",
+       "text": "Edit",
+       "ownText": "Edit",
+       "id": "_r_3_-item-0",
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "id": "_r_3_-item-0",
+        "tabindex": "-1"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "ul:1>li:2",
+       "depth": 1,
+       "tag": "li",
+       "text": "Duplicate",
+       "ownText": "Duplicate",
+       "id": "_r_3_-item-1",
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "id": "_r_3_-item-1",
+        "tabindex": "-1"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "ul:1>li:3",
+       "depth": 1,
+       "tag": "li",
+       "text": "Archive",
+       "ownText": "Archive",
+       "id": "_r_3_-item-2",
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "id": "_r_3_-item-2",
+        "tabindex": "-1"
+       },
+       "styleLen": 0,
+       "visible": true
+      }
+     ],
+     "outerHTML": "<body><div id=\"root\"><div><p>React 19.2.9</p><button type=\"button\" data-exp-toggle=\"true\">Toggle tabs</button><div data-exp-region=\"main\"><div><button type=\"button\" aria-haspopup=\"menu\" aria-expanded=\"true\" aria-controls=\"_r_0_\">Actions</button></div><nav aria-label=\"Side menu\"><ul role=\"menubar\" aria-orientation=\"vertical\"><li role=\"none\"><a role=\"menuitem\" href=\"#dashboard\">Dashboard</a></li><li role=\"none\"><a role=\"menuitem\" href=\"#orders\">Orders</a></li><li role=\"none\"><button type=\"button\" role=\"menuitem\" aria-haspopup=\"menu\" aria-expanded=\"false\" aria-controls=\"_r_1_\">Customers</button></li><li role=\"none\"><a role=\"menuitem\" href=\"#reports\">Reports</a></li><li role=\"none\"><a role=\"menuitem\" href=\"#settings\">Settings</a></li></ul></nav><div><div role=\"tablist\"><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-0\" aria-selected=\"true\" aria-controls=\"_r_2_-panel-0\">Overview</button><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-1\" aria-selected=\"false\" aria-controls=\"_r_2_-panel-1\">Details</button><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-2\" aria-selected=\"false\" aria-controls=\"_r_2_-panel-2\">History</button></div><div role=\"tabpanel\" id=\"_r_2_-panel-0\" aria-labelledby=\"_r_2_-tab-0\">Overview content</div><div role=\"tabpanel\" id=\"_r_2_-panel-1\" aria-labelledby=\"_r_2_-tab-1\" hidden=\"\">Details content</div><div role=\"tabpanel\" id=\"_r_2_-panel-2\" aria-labelledby=\"_r_2_-tab-2\" hidden=\"\">History content</div></div></div></div></div>\n\n<ul id=\"_r_0_\" role=\"menu\" aria-label=\"Actions menu\"><li role=\"menuitem\" id=\"_r_3_-item-0\" tabindex=\"-1\">Edit</li><li role=\"menuitem\" id=\"_r_3_-item-1\" tabindex=\"-1\">Duplicate</li><li role=\"menuitem\" id=\"_r_3_-item-2\" tabindex=\"-1\">Archive</li></ul></body>",
+     "ariaSnapshot": "- paragraph: React 19.2.9\n- button \"Toggle tabs\"\n- button \"Actions\" [expanded]\n- navigation \"Side menu\":\n  - menubar:\n    - menuitem \"Dashboard\"\n    - menuitem \"Orders\"\n    - menuitem \"Customers\"\n    - menuitem \"Reports\"\n    - menuitem \"Settings\"\n- tablist:\n  - tab \"Overview\" [selected]\n  - tab \"Details\"\n  - tab \"History\"\n- tabpanel \"Overview\": Overview content\n- menu \"Actions menu\":\n  - menuitem \"Edit\"\n  - menuitem \"Duplicate\"\n  - menuitem \"Archive\""
+    }
+   },
+   "head": {
+    "styleCount": 0,
+    "styleInHead": 0,
+    "dataStyled": 0,
+    "dataEmotion": [],
+    "dataViteDevId": 0,
+    "dataCssHash": 0,
+    "dataTokenHash": 0,
+    "styleAttrNames": {},
+    "linkStylesheets": [],
+    "styles": []
+   }
+  },
+  "ddClosed": {
+   "regions": {
+    "main": {
+     "selector": "[data-exp-region=\"main\"]",
+     "exclude": null,
+     "elementCount": 22,
+     "elements": [
+      {
+       "path": "div:1",
+       "depth": 0,
+       "tag": "div",
+       "text": "Actions",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {},
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>button:1",
+       "depth": 1,
+       "tag": "button",
+       "text": "Actions",
+       "ownText": "Actions",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "aria-haspopup": "menu",
+        "aria-expanded": "false"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1",
+       "depth": 0,
+       "tag": "nav",
+       "text": "Dashboard Orders Customers Reports Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "aria-label": "Side menu"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1",
+       "depth": 1,
+       "tag": "ul",
+       "text": "Dashboard Orders Customers Reports Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menubar",
+        "aria-orientation": "vertical"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:1",
+       "depth": 2,
+       "tag": "li",
+       "text": "Dashboard",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:1>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Dashboard",
+       "ownText": "Dashboard",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "href": "#dashboard"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:2",
+       "depth": 2,
+       "tag": "li",
+       "text": "Orders",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:2>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Orders",
+       "ownText": "Orders",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "href": "#orders"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3",
+       "depth": 2,
+       "tag": "li",
+       "text": "Customers",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3>button:1",
+       "depth": 3,
+       "tag": "button",
+       "text": "Customers",
+       "ownText": "Customers",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "role": "menuitem",
+        "aria-haspopup": "menu",
+        "aria-expanded": "false",
+        "aria-controls": "_r_1_"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:4",
+       "depth": 2,
+       "tag": "li",
+       "text": "Reports",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:4>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Reports",
+       "ownText": "Reports",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "href": "#reports"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:5",
+       "depth": 2,
+       "tag": "li",
+       "text": "Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:5>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Settings",
+       "ownText": "Settings",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "href": "#settings"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2",
+       "depth": 0,
+       "tag": "div",
+       "text": "Overview Details History Overview content Details content History content",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {},
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:1",
+       "depth": 1,
+       "tag": "div",
+       "text": "Overview Details History",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "tablist"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:1>button:1",
+       "depth": 2,
+       "tag": "button",
+       "text": "Overview",
+       "ownText": "Overview",
+       "id": "_r_2_-tab-0",
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "role": "tab",
+        "id": "_r_2_-tab-0",
+        "aria-selected": "true",
+        "aria-controls": "_r_2_-panel-0"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:1>button:2",
+       "depth": 2,
+       "tag": "button",
+       "text": "Details",
+       "ownText": "Details",
+       "id": "_r_2_-tab-1",
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "role": "tab",
+        "id": "_r_2_-tab-1",
+        "aria-selected": "false",
+        "aria-controls": "_r_2_-panel-1"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:1>button:3",
+       "depth": 2,
+       "tag": "button",
+       "text": "History",
+       "ownText": "History",
+       "id": "_r_2_-tab-2",
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "role": "tab",
+        "id": "_r_2_-tab-2",
+        "aria-selected": "false",
+        "aria-controls": "_r_2_-panel-2"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:2",
+       "depth": 1,
+       "tag": "div",
+       "text": "Overview content",
+       "ownText": "Overview content",
+       "id": "_r_2_-panel-0",
+       "classList": [],
+       "attrs": {
+        "role": "tabpanel",
+        "id": "_r_2_-panel-0",
+        "aria-labelledby": "_r_2_-tab-0"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:3",
+       "depth": 1,
+       "tag": "div",
+       "text": "Details content",
+       "ownText": "Details content",
+       "id": "_r_2_-panel-1",
+       "classList": [],
+       "attrs": {
+        "role": "tabpanel",
+        "id": "_r_2_-panel-1",
+        "aria-labelledby": "_r_2_-tab-1",
+        "hidden": ""
+       },
+       "styleLen": 0,
+       "visible": false
+      },
+      {
+       "path": "div:2>div:4",
+       "depth": 1,
+       "tag": "div",
+       "text": "History content",
+       "ownText": "History content",
+       "id": "_r_2_-panel-2",
+       "classList": [],
+       "attrs": {
+        "role": "tabpanel",
+        "id": "_r_2_-panel-2",
+        "aria-labelledby": "_r_2_-tab-2",
+        "hidden": ""
+       },
+       "styleLen": 0,
+       "visible": false
+      }
+     ],
+     "outerHTML": "<div data-exp-region=\"main\"><div><button type=\"button\" aria-haspopup=\"menu\" aria-expanded=\"false\">Actions</button></div><nav aria-label=\"Side menu\"><ul role=\"menubar\" aria-orientation=\"vertical\"><li role=\"none\"><a role=\"menuitem\" href=\"#dashboard\">Dashboard</a></li><li role=\"none\"><a role=\"menuitem\" href=\"#orders\">Orders</a></li><li role=\"none\"><button type=\"button\" role=\"menuitem\" aria-haspopup=\"menu\" aria-expanded=\"false\" aria-controls=\"_r_1_\">Customers</button></li><li role=\"none\"><a role=\"menuitem\" href=\"#reports\">Reports</a></li><li role=\"none\"><a role=\"menuitem\" href=\"#settings\">Settings</a></li></ul></nav><div><div role=\"tablist\"><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-0\" aria-selected=\"true\" aria-controls=\"_r_2_-panel-0\">Overview</button><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-1\" aria-selected=\"false\" aria-controls=\"_r_2_-panel-1\">Details</button><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-2\" aria-selected=\"false\" aria-controls=\"_r_2_-panel-2\">History</button></div><div role=\"tabpanel\" id=\"_r_2_-panel-0\" aria-labelledby=\"_r_2_-tab-0\">Overview content</div><div role=\"tabpanel\" id=\"_r_2_-panel-1\" aria-labelledby=\"_r_2_-tab-1\" hidden=\"\">Details content</div><div role=\"tabpanel\" id=\"_r_2_-panel-2\" aria-labelledby=\"_r_2_-tab-2\" hidden=\"\">History content</div></div></div>",
+     "ariaSnapshot": "- button \"Actions\"\n- navigation \"Side menu\":\n  - menubar:\n    - menuitem \"Dashboard\"\n    - menuitem \"Orders\"\n    - menuitem \"Customers\"\n    - menuitem \"Reports\"\n    - menuitem \"Settings\"\n- tablist:\n  - tab \"Overview\" [selected]\n  - tab \"Details\"\n  - tab \"History\"\n- tabpanel \"Overview\": Overview content"
+    },
+    "extra": {
+     "selector": "[data-exp-region=\"extra\"]",
+     "missing": true
+    },
+    "portals": {
+     "selector": "body",
+     "exclude": "#root, #app, script, style, noscript, link",
+     "elementCount": 0,
+     "elements": [],
+     "outerHTML": "<body><div id=\"root\"><div><p>React 19.2.9</p><button type=\"button\" data-exp-toggle=\"true\">Toggle tabs</button><div data-exp-region=\"main\"><div><button type=\"button\" aria-haspopup=\"menu\" aria-expanded=\"false\">Actions</button></div><nav aria-label=\"Side menu\"><ul role=\"menubar\" aria-orientation=\"vertical\"><li role=\"none\"><a role=\"menuitem\" href=\"#dashboard\">Dashboard</a></li><li role=\"none\"><a role=\"menuitem\" href=\"#orders\">Orders</a></li><li role=\"none\"><button type=\"button\" role=\"menuitem\" aria-haspopup=\"menu\" aria-expanded=\"false\" aria-controls=\"_r_1_\">Customers</button></li><li role=\"none\"><a role=\"menuitem\" href=\"#reports\">Reports</a></li><li role=\"none\"><a role=\"menuitem\" href=\"#settings\">Settings</a></li></ul></nav><div><div role=\"tablist\"><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-0\" aria-selected=\"true\" aria-controls=\"_r_2_-panel-0\">Overview</button><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-1\" aria-selected=\"false\" aria-controls=\"_r_2_-panel-1\">Details</button><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-2\" aria-selected=\"false\" aria-controls=\"_r_2_-panel-2\">History</button></div><div role=\"tabpanel\" id=\"_r_2_-panel-0\" aria-labelledby=\"_r_2_-tab-0\">Overview content</div><div role=\"tabpanel\" id=\"_r_2_-panel-1\" aria-labelledby=\"_r_2_-tab-1\" hidden=\"\">Details content</div><div role=\"tabpanel\" id=\"_r_2_-panel-2\" aria-labelledby=\"_r_2_-tab-2\" hidden=\"\">History content</div></div></div></div></div>\n\n</body>",
+     "ariaSnapshot": "- paragraph: React 19.2.9\n- button \"Toggle tabs\"\n- button \"Actions\"\n- navigation \"Side menu\":\n  - menubar:\n    - menuitem \"Dashboard\"\n    - menuitem \"Orders\"\n    - menuitem \"Customers\"\n    - menuitem \"Reports\"\n    - menuitem \"Settings\"\n- tablist:\n  - tab \"Overview\" [selected]\n  - tab \"Details\"\n  - tab \"History\"\n- tabpanel \"Overview\": Overview content"
+    }
+   },
+   "head": {
+    "styleCount": 0,
+    "styleInHead": 0,
+    "dataStyled": 0,
+    "dataEmotion": [],
+    "dataViteDevId": 0,
+    "dataCssHash": 0,
+    "dataTokenHash": 0,
+    "styleAttrNames": {},
+    "linkStylesheets": [],
+    "styles": []
+   }
+  },
+  "ddOpen2": {
+   "regions": {
+    "main": {
+     "selector": "[data-exp-region=\"main\"]",
+     "exclude": null,
+     "elementCount": 22,
+     "elements": [
+      {
+       "path": "div:1",
+       "depth": 0,
+       "tag": "div",
+       "text": "Actions",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {},
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>button:1",
+       "depth": 1,
+       "tag": "button",
+       "text": "Actions",
+       "ownText": "Actions",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "aria-haspopup": "menu",
+        "aria-expanded": "true",
+        "aria-controls": "_r_0_"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1",
+       "depth": 0,
+       "tag": "nav",
+       "text": "Dashboard Orders Customers Reports Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "aria-label": "Side menu"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1",
+       "depth": 1,
+       "tag": "ul",
+       "text": "Dashboard Orders Customers Reports Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menubar",
+        "aria-orientation": "vertical"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:1",
+       "depth": 2,
+       "tag": "li",
+       "text": "Dashboard",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:1>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Dashboard",
+       "ownText": "Dashboard",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "href": "#dashboard"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:2",
+       "depth": 2,
+       "tag": "li",
+       "text": "Orders",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:2>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Orders",
+       "ownText": "Orders",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "href": "#orders"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3",
+       "depth": 2,
+       "tag": "li",
+       "text": "Customers",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3>button:1",
+       "depth": 3,
+       "tag": "button",
+       "text": "Customers",
+       "ownText": "Customers",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "role": "menuitem",
+        "aria-haspopup": "menu",
+        "aria-expanded": "false",
+        "aria-controls": "_r_1_"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:4",
+       "depth": 2,
+       "tag": "li",
+       "text": "Reports",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:4>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Reports",
+       "ownText": "Reports",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "href": "#reports"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:5",
+       "depth": 2,
+       "tag": "li",
+       "text": "Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:5>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Settings",
+       "ownText": "Settings",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "href": "#settings"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2",
+       "depth": 0,
+       "tag": "div",
+       "text": "Overview Details History Overview content Details content History content",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {},
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:1",
+       "depth": 1,
+       "tag": "div",
+       "text": "Overview Details History",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "tablist"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:1>button:1",
+       "depth": 2,
+       "tag": "button",
+       "text": "Overview",
+       "ownText": "Overview",
+       "id": "_r_2_-tab-0",
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "role": "tab",
+        "id": "_r_2_-tab-0",
+        "aria-selected": "true",
+        "aria-controls": "_r_2_-panel-0"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:1>button:2",
+       "depth": 2,
+       "tag": "button",
+       "text": "Details",
+       "ownText": "Details",
+       "id": "_r_2_-tab-1",
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "role": "tab",
+        "id": "_r_2_-tab-1",
+        "aria-selected": "false",
+        "aria-controls": "_r_2_-panel-1"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:1>button:3",
+       "depth": 2,
+       "tag": "button",
+       "text": "History",
+       "ownText": "History",
+       "id": "_r_2_-tab-2",
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "role": "tab",
+        "id": "_r_2_-tab-2",
+        "aria-selected": "false",
+        "aria-controls": "_r_2_-panel-2"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:2",
+       "depth": 1,
+       "tag": "div",
+       "text": "Overview content",
+       "ownText": "Overview content",
+       "id": "_r_2_-panel-0",
+       "classList": [],
+       "attrs": {
+        "role": "tabpanel",
+        "id": "_r_2_-panel-0",
+        "aria-labelledby": "_r_2_-tab-0"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:3",
+       "depth": 1,
+       "tag": "div",
+       "text": "Details content",
+       "ownText": "Details content",
+       "id": "_r_2_-panel-1",
+       "classList": [],
+       "attrs": {
+        "role": "tabpanel",
+        "id": "_r_2_-panel-1",
+        "aria-labelledby": "_r_2_-tab-1",
+        "hidden": ""
+       },
+       "styleLen": 0,
+       "visible": false
+      },
+      {
+       "path": "div:2>div:4",
+       "depth": 1,
+       "tag": "div",
+       "text": "History content",
+       "ownText": "History content",
+       "id": "_r_2_-panel-2",
+       "classList": [],
+       "attrs": {
+        "role": "tabpanel",
+        "id": "_r_2_-panel-2",
+        "aria-labelledby": "_r_2_-tab-2",
+        "hidden": ""
+       },
+       "styleLen": 0,
+       "visible": false
+      }
+     ],
+     "outerHTML": "<div data-exp-region=\"main\"><div><button type=\"button\" aria-haspopup=\"menu\" aria-expanded=\"true\" aria-controls=\"_r_0_\">Actions</button></div><nav aria-label=\"Side menu\"><ul role=\"menubar\" aria-orientation=\"vertical\"><li role=\"none\"><a role=\"menuitem\" href=\"#dashboard\">Dashboard</a></li><li role=\"none\"><a role=\"menuitem\" href=\"#orders\">Orders</a></li><li role=\"none\"><button type=\"button\" role=\"menuitem\" aria-haspopup=\"menu\" aria-expanded=\"false\" aria-controls=\"_r_1_\">Customers</button></li><li role=\"none\"><a role=\"menuitem\" href=\"#reports\">Reports</a></li><li role=\"none\"><a role=\"menuitem\" href=\"#settings\">Settings</a></li></ul></nav><div><div role=\"tablist\"><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-0\" aria-selected=\"true\" aria-controls=\"_r_2_-panel-0\">Overview</button><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-1\" aria-selected=\"false\" aria-controls=\"_r_2_-panel-1\">Details</button><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-2\" aria-selected=\"false\" aria-controls=\"_r_2_-panel-2\">History</button></div><div role=\"tabpanel\" id=\"_r_2_-panel-0\" aria-labelledby=\"_r_2_-tab-0\">Overview content</div><div role=\"tabpanel\" id=\"_r_2_-panel-1\" aria-labelledby=\"_r_2_-tab-1\" hidden=\"\">Details content</div><div role=\"tabpanel\" id=\"_r_2_-panel-2\" aria-labelledby=\"_r_2_-tab-2\" hidden=\"\">History content</div></div></div>",
+     "ariaSnapshot": "- button \"Actions\" [expanded]\n- navigation \"Side menu\":\n  - menubar:\n    - menuitem \"Dashboard\"\n    - menuitem \"Orders\"\n    - menuitem \"Customers\"\n    - menuitem \"Reports\"\n    - menuitem \"Settings\"\n- tablist:\n  - tab \"Overview\" [selected]\n  - tab \"Details\"\n  - tab \"History\"\n- tabpanel \"Overview\": Overview content"
+    },
+    "extra": {
+     "selector": "[data-exp-region=\"extra\"]",
+     "missing": true
+    },
+    "portals": {
+     "selector": "body",
+     "exclude": "#root, #app, script, style, noscript, link",
+     "elementCount": 4,
+     "elements": [
+      {
+       "path": "ul:1",
+       "depth": 0,
+       "tag": "ul",
+       "text": "Edit Duplicate Archive",
+       "ownText": "",
+       "id": "_r_0_",
+       "classList": [],
+       "attrs": {
+        "id": "_r_0_",
+        "role": "menu",
+        "aria-label": "Actions menu"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "ul:1>li:1",
+       "depth": 1,
+       "tag": "li",
+       "text": "Edit",
+       "ownText": "Edit",
+       "id": "_r_4_-item-0",
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "id": "_r_4_-item-0",
+        "tabindex": "-1"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "ul:1>li:2",
+       "depth": 1,
+       "tag": "li",
+       "text": "Duplicate",
+       "ownText": "Duplicate",
+       "id": "_r_4_-item-1",
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "id": "_r_4_-item-1",
+        "tabindex": "-1"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "ul:1>li:3",
+       "depth": 1,
+       "tag": "li",
+       "text": "Archive",
+       "ownText": "Archive",
+       "id": "_r_4_-item-2",
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "id": "_r_4_-item-2",
+        "tabindex": "-1"
+       },
+       "styleLen": 0,
+       "visible": true
+      }
+     ],
+     "outerHTML": "<body><div id=\"root\"><div><p>React 19.2.9</p><button type=\"button\" data-exp-toggle=\"true\">Toggle tabs</button><div data-exp-region=\"main\"><div><button type=\"button\" aria-haspopup=\"menu\" aria-expanded=\"true\" aria-controls=\"_r_0_\">Actions</button></div><nav aria-label=\"Side menu\"><ul role=\"menubar\" aria-orientation=\"vertical\"><li role=\"none\"><a role=\"menuitem\" href=\"#dashboard\">Dashboard</a></li><li role=\"none\"><a role=\"menuitem\" href=\"#orders\">Orders</a></li><li role=\"none\"><button type=\"button\" role=\"menuitem\" aria-haspopup=\"menu\" aria-expanded=\"false\" aria-controls=\"_r_1_\">Customers</button></li><li role=\"none\"><a role=\"menuitem\" href=\"#reports\">Reports</a></li><li role=\"none\"><a role=\"menuitem\" href=\"#settings\">Settings</a></li></ul></nav><div><div role=\"tablist\"><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-0\" aria-selected=\"true\" aria-controls=\"_r_2_-panel-0\">Overview</button><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-1\" aria-selected=\"false\" aria-controls=\"_r_2_-panel-1\">Details</button><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-2\" aria-selected=\"false\" aria-controls=\"_r_2_-panel-2\">History</button></div><div role=\"tabpanel\" id=\"_r_2_-panel-0\" aria-labelledby=\"_r_2_-tab-0\">Overview content</div><div role=\"tabpanel\" id=\"_r_2_-panel-1\" aria-labelledby=\"_r_2_-tab-1\" hidden=\"\">Details content</div><div role=\"tabpanel\" id=\"_r_2_-panel-2\" aria-labelledby=\"_r_2_-tab-2\" hidden=\"\">History content</div></div></div></div></div>\n\n<ul id=\"_r_0_\" role=\"menu\" aria-label=\"Actions menu\"><li role=\"menuitem\" id=\"_r_4_-item-0\" tabindex=\"-1\">Edit</li><li role=\"menuitem\" id=\"_r_4_-item-1\" tabindex=\"-1\">Duplicate</li><li role=\"menuitem\" id=\"_r_4_-item-2\" tabindex=\"-1\">Archive</li></ul></body>",
+     "ariaSnapshot": "- paragraph: React 19.2.9\n- button \"Toggle tabs\"\n- button \"Actions\" [expanded]\n- navigation \"Side menu\":\n  - menubar:\n    - menuitem \"Dashboard\"\n    - menuitem \"Orders\"\n    - menuitem \"Customers\"\n    - menuitem \"Reports\"\n    - menuitem \"Settings\"\n- tablist:\n  - tab \"Overview\" [selected]\n  - tab \"Details\"\n  - tab \"History\"\n- tabpanel \"Overview\": Overview content\n- menu \"Actions menu\":\n  - menuitem \"Edit\"\n  - menuitem \"Duplicate\"\n  - menuitem \"Archive\""
+    }
+   },
+   "head": {
+    "styleCount": 0,
+    "styleInHead": 0,
+    "dataStyled": 0,
+    "dataEmotion": [],
+    "dataViteDevId": 0,
+    "dataCssHash": 0,
+    "dataTokenHash": 0,
+    "styleAttrNames": {},
+    "linkStylesheets": [],
+    "styles": []
+   }
+  },
+  "subOpen1": {
+   "regions": {
+    "main": {
+     "selector": "[data-exp-region=\"main\"]",
+     "exclude": null,
+     "elementCount": 27,
+     "elements": [
+      {
+       "path": "div:1",
+       "depth": 0,
+       "tag": "div",
+       "text": "Actions",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {},
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>button:1",
+       "depth": 1,
+       "tag": "button",
+       "text": "Actions",
+       "ownText": "Actions",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "aria-haspopup": "menu",
+        "aria-expanded": "false"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1",
+       "depth": 0,
+       "tag": "nav",
+       "text": "Dashboard Orders Customers Active Archived Reports Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "aria-label": "Side menu"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1",
+       "depth": 1,
+       "tag": "ul",
+       "text": "Dashboard Orders Customers Active Archived Reports Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menubar",
+        "aria-orientation": "vertical"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:1",
+       "depth": 2,
+       "tag": "li",
+       "text": "Dashboard",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:1>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Dashboard",
+       "ownText": "Dashboard",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "href": "#dashboard"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:2",
+       "depth": 2,
+       "tag": "li",
+       "text": "Orders",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:2>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Orders",
+       "ownText": "Orders",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "href": "#orders"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3",
+       "depth": 2,
+       "tag": "li",
+       "text": "Customers Active Archived",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3>button:1",
+       "depth": 3,
+       "tag": "button",
+       "text": "Customers",
+       "ownText": "Customers",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "role": "menuitem",
+        "aria-haspopup": "menu",
+        "aria-expanded": "true",
+        "aria-controls": "_r_1_"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3>ul:1",
+       "depth": 3,
+       "tag": "ul",
+       "text": "Active Archived",
+       "ownText": "",
+       "id": "_r_1_",
+       "classList": [],
+       "attrs": {
+        "id": "_r_1_",
+        "role": "menu",
+        "aria-label": "Customers"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3>ul:1>li:1",
+       "depth": 4,
+       "tag": "li",
+       "text": "Active",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3>ul:1>li:1>a:1",
+       "depth": 5,
+       "tag": "a",
+       "text": "Active",
+       "ownText": "Active",
+       "id": "_r_5_-0",
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "id": "_r_5_-0",
+        "href": "#active"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3>ul:1>li:2",
+       "depth": 4,
+       "tag": "li",
+       "text": "Archived",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3>ul:1>li:2>a:1",
+       "depth": 5,
+       "tag": "a",
+       "text": "Archived",
+       "ownText": "Archived",
+       "id": "_r_5_-1",
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "id": "_r_5_-1",
+        "href": "#archived"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:4",
+       "depth": 2,
+       "tag": "li",
+       "text": "Reports",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:4>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Reports",
+       "ownText": "Reports",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "href": "#reports"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:5",
+       "depth": 2,
+       "tag": "li",
+       "text": "Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:5>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Settings",
+       "ownText": "Settings",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "href": "#settings"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2",
+       "depth": 0,
+       "tag": "div",
+       "text": "Overview Details History Overview content Details content History content",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {},
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:1",
+       "depth": 1,
+       "tag": "div",
+       "text": "Overview Details History",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "tablist"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:1>button:1",
+       "depth": 2,
+       "tag": "button",
+       "text": "Overview",
+       "ownText": "Overview",
+       "id": "_r_2_-tab-0",
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "role": "tab",
+        "id": "_r_2_-tab-0",
+        "aria-selected": "true",
+        "aria-controls": "_r_2_-panel-0"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:1>button:2",
+       "depth": 2,
+       "tag": "button",
+       "text": "Details",
+       "ownText": "Details",
+       "id": "_r_2_-tab-1",
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "role": "tab",
+        "id": "_r_2_-tab-1",
+        "aria-selected": "false",
+        "aria-controls": "_r_2_-panel-1"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:1>button:3",
+       "depth": 2,
+       "tag": "button",
+       "text": "History",
+       "ownText": "History",
+       "id": "_r_2_-tab-2",
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "role": "tab",
+        "id": "_r_2_-tab-2",
+        "aria-selected": "false",
+        "aria-controls": "_r_2_-panel-2"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:2",
+       "depth": 1,
+       "tag": "div",
+       "text": "Overview content",
+       "ownText": "Overview content",
+       "id": "_r_2_-panel-0",
+       "classList": [],
+       "attrs": {
+        "role": "tabpanel",
+        "id": "_r_2_-panel-0",
+        "aria-labelledby": "_r_2_-tab-0"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:3",
+       "depth": 1,
+       "tag": "div",
+       "text": "Details content",
+       "ownText": "Details content",
+       "id": "_r_2_-panel-1",
+       "classList": [],
+       "attrs": {
+        "role": "tabpanel",
+        "id": "_r_2_-panel-1",
+        "aria-labelledby": "_r_2_-tab-1",
+        "hidden": ""
+       },
+       "styleLen": 0,
+       "visible": false
+      },
+      {
+       "path": "div:2>div:4",
+       "depth": 1,
+       "tag": "div",
+       "text": "History content",
+       "ownText": "History content",
+       "id": "_r_2_-panel-2",
+       "classList": [],
+       "attrs": {
+        "role": "tabpanel",
+        "id": "_r_2_-panel-2",
+        "aria-labelledby": "_r_2_-tab-2",
+        "hidden": ""
+       },
+       "styleLen": 0,
+       "visible": false
+      }
+     ],
+     "outerHTML": "<div data-exp-region=\"main\"><div><button type=\"button\" aria-haspopup=\"menu\" aria-expanded=\"false\">Actions</button></div><nav aria-label=\"Side menu\"><ul role=\"menubar\" aria-orientation=\"vertical\"><li role=\"none\"><a role=\"menuitem\" href=\"#dashboard\">Dashboard</a></li><li role=\"none\"><a role=\"menuitem\" href=\"#orders\">Orders</a></li><li role=\"none\"><button type=\"button\" role=\"menuitem\" aria-haspopup=\"menu\" aria-expanded=\"true\" aria-controls=\"_r_1_\">Customers</button><ul id=\"_r_1_\" role=\"menu\" aria-label=\"Customers\"><li role=\"none\"><a role=\"menuitem\" id=\"_r_5_-0\" href=\"#active\">Active</a></li><li role=\"none\"><a role=\"menuitem\" id=\"_r_5_-1\" href=\"#archived\">Archived</a></li></ul></li><li role=\"none\"><a role=\"menuitem\" href=\"#reports\">Reports</a></li><li role=\"none\"><a role=\"menuitem\" href=\"#settings\">Settings</a></li></ul></nav><div><div role=\"tablist\"><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-0\" aria-selected=\"true\" aria-controls=\"_r_2_-panel-0\">Overview</button><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-1\" aria-selected=\"false\" aria-controls=\"_r_2_-panel-1\">Details</button><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-2\" aria-selected=\"false\" aria-controls=\"_r_2_-panel-2\">History</button></div><div role=\"tabpanel\" id=\"_r_2_-panel-0\" aria-labelledby=\"_r_2_-tab-0\">Overview content</div><div role=\"tabpanel\" id=\"_r_2_-panel-1\" aria-labelledby=\"_r_2_-tab-1\" hidden=\"\">Details content</div><div role=\"tabpanel\" id=\"_r_2_-panel-2\" aria-labelledby=\"_r_2_-tab-2\" hidden=\"\">History content</div></div></div>",
+     "ariaSnapshot": "- button \"Actions\"\n- navigation \"Side menu\":\n  - menubar:\n    - menuitem \"Dashboard\"\n    - menuitem \"Orders\"\n    - menuitem \"Customers\" [expanded]\n    - menu \"Customers\":\n      - menuitem \"Active\"\n      - menuitem \"Archived\"\n    - menuitem \"Reports\"\n    - menuitem \"Settings\"\n- tablist:\n  - tab \"Overview\" [selected]\n  - tab \"Details\"\n  - tab \"History\"\n- tabpanel \"Overview\": Overview content"
+    },
+    "extra": {
+     "selector": "[data-exp-region=\"extra\"]",
+     "missing": true
+    },
+    "portals": {
+     "selector": "body",
+     "exclude": "#root, #app, script, style, noscript, link",
+     "elementCount": 0,
+     "elements": [],
+     "outerHTML": "<body><div id=\"root\"><div><p>React 19.2.9</p><button type=\"button\" data-exp-toggle=\"true\">Toggle tabs</button><div data-exp-region=\"main\"><div><button type=\"button\" aria-haspopup=\"menu\" aria-expanded=\"false\">Actions</button></div><nav aria-label=\"Side menu\"><ul role=\"menubar\" aria-orientation=\"vertical\"><li role=\"none\"><a role=\"menuitem\" href=\"#dashboard\">Dashboard</a></li><li role=\"none\"><a role=\"menuitem\" href=\"#orders\">Orders</a></li><li role=\"none\"><button type=\"button\" role=\"menuitem\" aria-haspopup=\"menu\" aria-expanded=\"true\" aria-controls=\"_r_1_\">Customers</button><ul id=\"_r_1_\" role=\"menu\" aria-label=\"Customers\"><li role=\"none\"><a role=\"menuitem\" id=\"_r_5_-0\" href=\"#active\">Active</a></li><li role=\"none\"><a role=\"menuitem\" id=\"_r_5_-1\" href=\"#archived\">Archived</a></li></ul></li><li role=\"none\"><a role=\"menuitem\" href=\"#reports\">Reports</a></li><li role=\"none\"><a role=\"menuitem\" href=\"#settings\">Settings</a></li></ul></nav><div><div role=\"tablist\"><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-0\" aria-selected=\"true\" aria-controls=\"_r_2_-panel-0\">Overview</button><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-1\" aria-selected=\"false\" aria-controls=\"_r_2_-panel-1\">Details</button><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-2\" aria-selected=\"false\" aria-controls=\"_r_2_-panel-2\">History</button></div><div role=\"tabpanel\" id=\"_r_2_-panel-0\" aria-labelledby=\"_r_2_-tab-0\">Overview content</div><div role=\"tabpanel\" id=\"_r_2_-panel-1\" aria-labelledby=\"_r_2_-tab-1\" hidden=\"\">Details content</div><div role=\"tabpanel\" id=\"_r_2_-panel-2\" aria-labelledby=\"_r_2_-tab-2\" hidden=\"\">History content</div></div></div></div></div>\n\n</body>",
+     "ariaSnapshot": "- paragraph: React 19.2.9\n- button \"Toggle tabs\"\n- button \"Actions\"\n- navigation \"Side menu\":\n  - menubar:\n    - menuitem \"Dashboard\"\n    - menuitem \"Orders\"\n    - menuitem \"Customers\" [expanded]\n    - menu \"Customers\":\n      - menuitem \"Active\"\n      - menuitem \"Archived\"\n    - menuitem \"Reports\"\n    - menuitem \"Settings\"\n- tablist:\n  - tab \"Overview\" [selected]\n  - tab \"Details\"\n  - tab \"History\"\n- tabpanel \"Overview\": Overview content"
+    }
+   },
+   "head": {
+    "styleCount": 0,
+    "styleInHead": 0,
+    "dataStyled": 0,
+    "dataEmotion": [],
+    "dataViteDevId": 0,
+    "dataCssHash": 0,
+    "dataTokenHash": 0,
+    "styleAttrNames": {},
+    "linkStylesheets": [],
+    "styles": []
+   }
+  },
+  "subClosed": {
+   "regions": {
+    "main": {
+     "selector": "[data-exp-region=\"main\"]",
+     "exclude": null,
+     "elementCount": 22,
+     "elements": [
+      {
+       "path": "div:1",
+       "depth": 0,
+       "tag": "div",
+       "text": "Actions",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {},
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>button:1",
+       "depth": 1,
+       "tag": "button",
+       "text": "Actions",
+       "ownText": "Actions",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "aria-haspopup": "menu",
+        "aria-expanded": "false"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1",
+       "depth": 0,
+       "tag": "nav",
+       "text": "Dashboard Orders Customers Reports Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "aria-label": "Side menu"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1",
+       "depth": 1,
+       "tag": "ul",
+       "text": "Dashboard Orders Customers Reports Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menubar",
+        "aria-orientation": "vertical"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:1",
+       "depth": 2,
+       "tag": "li",
+       "text": "Dashboard",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:1>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Dashboard",
+       "ownText": "Dashboard",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "href": "#dashboard"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:2",
+       "depth": 2,
+       "tag": "li",
+       "text": "Orders",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:2>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Orders",
+       "ownText": "Orders",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "href": "#orders"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3",
+       "depth": 2,
+       "tag": "li",
+       "text": "Customers",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3>button:1",
+       "depth": 3,
+       "tag": "button",
+       "text": "Customers",
+       "ownText": "Customers",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "role": "menuitem",
+        "aria-haspopup": "menu",
+        "aria-expanded": "false",
+        "aria-controls": "_r_1_"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:4",
+       "depth": 2,
+       "tag": "li",
+       "text": "Reports",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:4>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Reports",
+       "ownText": "Reports",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "href": "#reports"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:5",
+       "depth": 2,
+       "tag": "li",
+       "text": "Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:5>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Settings",
+       "ownText": "Settings",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "href": "#settings"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2",
+       "depth": 0,
+       "tag": "div",
+       "text": "Overview Details History Overview content Details content History content",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {},
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:1",
+       "depth": 1,
+       "tag": "div",
+       "text": "Overview Details History",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "tablist"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:1>button:1",
+       "depth": 2,
+       "tag": "button",
+       "text": "Overview",
+       "ownText": "Overview",
+       "id": "_r_2_-tab-0",
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "role": "tab",
+        "id": "_r_2_-tab-0",
+        "aria-selected": "true",
+        "aria-controls": "_r_2_-panel-0"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:1>button:2",
+       "depth": 2,
+       "tag": "button",
+       "text": "Details",
+       "ownText": "Details",
+       "id": "_r_2_-tab-1",
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "role": "tab",
+        "id": "_r_2_-tab-1",
+        "aria-selected": "false",
+        "aria-controls": "_r_2_-panel-1"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:1>button:3",
+       "depth": 2,
+       "tag": "button",
+       "text": "History",
+       "ownText": "History",
+       "id": "_r_2_-tab-2",
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "role": "tab",
+        "id": "_r_2_-tab-2",
+        "aria-selected": "false",
+        "aria-controls": "_r_2_-panel-2"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:2",
+       "depth": 1,
+       "tag": "div",
+       "text": "Overview content",
+       "ownText": "Overview content",
+       "id": "_r_2_-panel-0",
+       "classList": [],
+       "attrs": {
+        "role": "tabpanel",
+        "id": "_r_2_-panel-0",
+        "aria-labelledby": "_r_2_-tab-0"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:3",
+       "depth": 1,
+       "tag": "div",
+       "text": "Details content",
+       "ownText": "Details content",
+       "id": "_r_2_-panel-1",
+       "classList": [],
+       "attrs": {
+        "role": "tabpanel",
+        "id": "_r_2_-panel-1",
+        "aria-labelledby": "_r_2_-tab-1",
+        "hidden": ""
+       },
+       "styleLen": 0,
+       "visible": false
+      },
+      {
+       "path": "div:2>div:4",
+       "depth": 1,
+       "tag": "div",
+       "text": "History content",
+       "ownText": "History content",
+       "id": "_r_2_-panel-2",
+       "classList": [],
+       "attrs": {
+        "role": "tabpanel",
+        "id": "_r_2_-panel-2",
+        "aria-labelledby": "_r_2_-tab-2",
+        "hidden": ""
+       },
+       "styleLen": 0,
+       "visible": false
+      }
+     ],
+     "outerHTML": "<div data-exp-region=\"main\"><div><button type=\"button\" aria-haspopup=\"menu\" aria-expanded=\"false\">Actions</button></div><nav aria-label=\"Side menu\"><ul role=\"menubar\" aria-orientation=\"vertical\"><li role=\"none\"><a role=\"menuitem\" href=\"#dashboard\">Dashboard</a></li><li role=\"none\"><a role=\"menuitem\" href=\"#orders\">Orders</a></li><li role=\"none\"><button type=\"button\" role=\"menuitem\" aria-haspopup=\"menu\" aria-expanded=\"false\" aria-controls=\"_r_1_\">Customers</button></li><li role=\"none\"><a role=\"menuitem\" href=\"#reports\">Reports</a></li><li role=\"none\"><a role=\"menuitem\" href=\"#settings\">Settings</a></li></ul></nav><div><div role=\"tablist\"><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-0\" aria-selected=\"true\" aria-controls=\"_r_2_-panel-0\">Overview</button><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-1\" aria-selected=\"false\" aria-controls=\"_r_2_-panel-1\">Details</button><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-2\" aria-selected=\"false\" aria-controls=\"_r_2_-panel-2\">History</button></div><div role=\"tabpanel\" id=\"_r_2_-panel-0\" aria-labelledby=\"_r_2_-tab-0\">Overview content</div><div role=\"tabpanel\" id=\"_r_2_-panel-1\" aria-labelledby=\"_r_2_-tab-1\" hidden=\"\">Details content</div><div role=\"tabpanel\" id=\"_r_2_-panel-2\" aria-labelledby=\"_r_2_-tab-2\" hidden=\"\">History content</div></div></div>",
+     "ariaSnapshot": "- button \"Actions\"\n- navigation \"Side menu\":\n  - menubar:\n    - menuitem \"Dashboard\"\n    - menuitem \"Orders\"\n    - menuitem \"Customers\"\n    - menuitem \"Reports\"\n    - menuitem \"Settings\"\n- tablist:\n  - tab \"Overview\" [selected]\n  - tab \"Details\"\n  - tab \"History\"\n- tabpanel \"Overview\": Overview content"
+    },
+    "extra": {
+     "selector": "[data-exp-region=\"extra\"]",
+     "missing": true
+    },
+    "portals": {
+     "selector": "body",
+     "exclude": "#root, #app, script, style, noscript, link",
+     "elementCount": 0,
+     "elements": [],
+     "outerHTML": "<body><div id=\"root\"><div><p>React 19.2.9</p><button type=\"button\" data-exp-toggle=\"true\">Toggle tabs</button><div data-exp-region=\"main\"><div><button type=\"button\" aria-haspopup=\"menu\" aria-expanded=\"false\">Actions</button></div><nav aria-label=\"Side menu\"><ul role=\"menubar\" aria-orientation=\"vertical\"><li role=\"none\"><a role=\"menuitem\" href=\"#dashboard\">Dashboard</a></li><li role=\"none\"><a role=\"menuitem\" href=\"#orders\">Orders</a></li><li role=\"none\"><button type=\"button\" role=\"menuitem\" aria-haspopup=\"menu\" aria-expanded=\"false\" aria-controls=\"_r_1_\">Customers</button></li><li role=\"none\"><a role=\"menuitem\" href=\"#reports\">Reports</a></li><li role=\"none\"><a role=\"menuitem\" href=\"#settings\">Settings</a></li></ul></nav><div><div role=\"tablist\"><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-0\" aria-selected=\"true\" aria-controls=\"_r_2_-panel-0\">Overview</button><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-1\" aria-selected=\"false\" aria-controls=\"_r_2_-panel-1\">Details</button><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-2\" aria-selected=\"false\" aria-controls=\"_r_2_-panel-2\">History</button></div><div role=\"tabpanel\" id=\"_r_2_-panel-0\" aria-labelledby=\"_r_2_-tab-0\">Overview content</div><div role=\"tabpanel\" id=\"_r_2_-panel-1\" aria-labelledby=\"_r_2_-tab-1\" hidden=\"\">Details content</div><div role=\"tabpanel\" id=\"_r_2_-panel-2\" aria-labelledby=\"_r_2_-tab-2\" hidden=\"\">History content</div></div></div></div></div>\n\n</body>",
+     "ariaSnapshot": "- paragraph: React 19.2.9\n- button \"Toggle tabs\"\n- button \"Actions\"\n- navigation \"Side menu\":\n  - menubar:\n    - menuitem \"Dashboard\"\n    - menuitem \"Orders\"\n    - menuitem \"Customers\"\n    - menuitem \"Reports\"\n    - menuitem \"Settings\"\n- tablist:\n  - tab \"Overview\" [selected]\n  - tab \"Details\"\n  - tab \"History\"\n- tabpanel \"Overview\": Overview content"
+    }
+   },
+   "head": {
+    "styleCount": 0,
+    "styleInHead": 0,
+    "dataStyled": 0,
+    "dataEmotion": [],
+    "dataViteDevId": 0,
+    "dataCssHash": 0,
+    "dataTokenHash": 0,
+    "styleAttrNames": {},
+    "linkStylesheets": [],
+    "styles": []
+   }
+  },
+  "subOpen2": {
+   "regions": {
+    "main": {
+     "selector": "[data-exp-region=\"main\"]",
+     "exclude": null,
+     "elementCount": 27,
+     "elements": [
+      {
+       "path": "div:1",
+       "depth": 0,
+       "tag": "div",
+       "text": "Actions",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {},
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>button:1",
+       "depth": 1,
+       "tag": "button",
+       "text": "Actions",
+       "ownText": "Actions",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "aria-haspopup": "menu",
+        "aria-expanded": "false"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1",
+       "depth": 0,
+       "tag": "nav",
+       "text": "Dashboard Orders Customers Active Archived Reports Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "aria-label": "Side menu"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1",
+       "depth": 1,
+       "tag": "ul",
+       "text": "Dashboard Orders Customers Active Archived Reports Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menubar",
+        "aria-orientation": "vertical"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:1",
+       "depth": 2,
+       "tag": "li",
+       "text": "Dashboard",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:1>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Dashboard",
+       "ownText": "Dashboard",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "href": "#dashboard"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:2",
+       "depth": 2,
+       "tag": "li",
+       "text": "Orders",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:2>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Orders",
+       "ownText": "Orders",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "href": "#orders"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3",
+       "depth": 2,
+       "tag": "li",
+       "text": "Customers Active Archived",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3>button:1",
+       "depth": 3,
+       "tag": "button",
+       "text": "Customers",
+       "ownText": "Customers",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "role": "menuitem",
+        "aria-haspopup": "menu",
+        "aria-expanded": "true",
+        "aria-controls": "_r_1_"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3>ul:1",
+       "depth": 3,
+       "tag": "ul",
+       "text": "Active Archived",
+       "ownText": "",
+       "id": "_r_1_",
+       "classList": [],
+       "attrs": {
+        "id": "_r_1_",
+        "role": "menu",
+        "aria-label": "Customers"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3>ul:1>li:1",
+       "depth": 4,
+       "tag": "li",
+       "text": "Active",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3>ul:1>li:1>a:1",
+       "depth": 5,
+       "tag": "a",
+       "text": "Active",
+       "ownText": "Active",
+       "id": "_r_6_-0",
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "id": "_r_6_-0",
+        "href": "#active"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3>ul:1>li:2",
+       "depth": 4,
+       "tag": "li",
+       "text": "Archived",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3>ul:1>li:2>a:1",
+       "depth": 5,
+       "tag": "a",
+       "text": "Archived",
+       "ownText": "Archived",
+       "id": "_r_6_-1",
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "id": "_r_6_-1",
+        "href": "#archived"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:4",
+       "depth": 2,
+       "tag": "li",
+       "text": "Reports",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:4>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Reports",
+       "ownText": "Reports",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "href": "#reports"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:5",
+       "depth": 2,
+       "tag": "li",
+       "text": "Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:5>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Settings",
+       "ownText": "Settings",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "href": "#settings"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2",
+       "depth": 0,
+       "tag": "div",
+       "text": "Overview Details History Overview content Details content History content",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {},
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:1",
+       "depth": 1,
+       "tag": "div",
+       "text": "Overview Details History",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "tablist"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:1>button:1",
+       "depth": 2,
+       "tag": "button",
+       "text": "Overview",
+       "ownText": "Overview",
+       "id": "_r_2_-tab-0",
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "role": "tab",
+        "id": "_r_2_-tab-0",
+        "aria-selected": "true",
+        "aria-controls": "_r_2_-panel-0"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:1>button:2",
+       "depth": 2,
+       "tag": "button",
+       "text": "Details",
+       "ownText": "Details",
+       "id": "_r_2_-tab-1",
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "role": "tab",
+        "id": "_r_2_-tab-1",
+        "aria-selected": "false",
+        "aria-controls": "_r_2_-panel-1"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:1>button:3",
+       "depth": 2,
+       "tag": "button",
+       "text": "History",
+       "ownText": "History",
+       "id": "_r_2_-tab-2",
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "role": "tab",
+        "id": "_r_2_-tab-2",
+        "aria-selected": "false",
+        "aria-controls": "_r_2_-panel-2"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:2",
+       "depth": 1,
+       "tag": "div",
+       "text": "Overview content",
+       "ownText": "Overview content",
+       "id": "_r_2_-panel-0",
+       "classList": [],
+       "attrs": {
+        "role": "tabpanel",
+        "id": "_r_2_-panel-0",
+        "aria-labelledby": "_r_2_-tab-0"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:3",
+       "depth": 1,
+       "tag": "div",
+       "text": "Details content",
+       "ownText": "Details content",
+       "id": "_r_2_-panel-1",
+       "classList": [],
+       "attrs": {
+        "role": "tabpanel",
+        "id": "_r_2_-panel-1",
+        "aria-labelledby": "_r_2_-tab-1",
+        "hidden": ""
+       },
+       "styleLen": 0,
+       "visible": false
+      },
+      {
+       "path": "div:2>div:4",
+       "depth": 1,
+       "tag": "div",
+       "text": "History content",
+       "ownText": "History content",
+       "id": "_r_2_-panel-2",
+       "classList": [],
+       "attrs": {
+        "role": "tabpanel",
+        "id": "_r_2_-panel-2",
+        "aria-labelledby": "_r_2_-tab-2",
+        "hidden": ""
+       },
+       "styleLen": 0,
+       "visible": false
+      }
+     ],
+     "outerHTML": "<div data-exp-region=\"main\"><div><button type=\"button\" aria-haspopup=\"menu\" aria-expanded=\"false\">Actions</button></div><nav aria-label=\"Side menu\"><ul role=\"menubar\" aria-orientation=\"vertical\"><li role=\"none\"><a role=\"menuitem\" href=\"#dashboard\">Dashboard</a></li><li role=\"none\"><a role=\"menuitem\" href=\"#orders\">Orders</a></li><li role=\"none\"><button type=\"button\" role=\"menuitem\" aria-haspopup=\"menu\" aria-expanded=\"true\" aria-controls=\"_r_1_\">Customers</button><ul id=\"_r_1_\" role=\"menu\" aria-label=\"Customers\"><li role=\"none\"><a role=\"menuitem\" id=\"_r_6_-0\" href=\"#active\">Active</a></li><li role=\"none\"><a role=\"menuitem\" id=\"_r_6_-1\" href=\"#archived\">Archived</a></li></ul></li><li role=\"none\"><a role=\"menuitem\" href=\"#reports\">Reports</a></li><li role=\"none\"><a role=\"menuitem\" href=\"#settings\">Settings</a></li></ul></nav><div><div role=\"tablist\"><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-0\" aria-selected=\"true\" aria-controls=\"_r_2_-panel-0\">Overview</button><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-1\" aria-selected=\"false\" aria-controls=\"_r_2_-panel-1\">Details</button><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-2\" aria-selected=\"false\" aria-controls=\"_r_2_-panel-2\">History</button></div><div role=\"tabpanel\" id=\"_r_2_-panel-0\" aria-labelledby=\"_r_2_-tab-0\">Overview content</div><div role=\"tabpanel\" id=\"_r_2_-panel-1\" aria-labelledby=\"_r_2_-tab-1\" hidden=\"\">Details content</div><div role=\"tabpanel\" id=\"_r_2_-panel-2\" aria-labelledby=\"_r_2_-tab-2\" hidden=\"\">History content</div></div></div>",
+     "ariaSnapshot": "- button \"Actions\"\n- navigation \"Side menu\":\n  - menubar:\n    - menuitem \"Dashboard\"\n    - menuitem \"Orders\"\n    - menuitem \"Customers\" [expanded]\n    - menu \"Customers\":\n      - menuitem \"Active\"\n      - menuitem \"Archived\"\n    - menuitem \"Reports\"\n    - menuitem \"Settings\"\n- tablist:\n  - tab \"Overview\" [selected]\n  - tab \"Details\"\n  - tab \"History\"\n- tabpanel \"Overview\": Overview content"
+    },
+    "extra": {
+     "selector": "[data-exp-region=\"extra\"]",
+     "missing": true
+    },
+    "portals": {
+     "selector": "body",
+     "exclude": "#root, #app, script, style, noscript, link",
+     "elementCount": 0,
+     "elements": [],
+     "outerHTML": "<body><div id=\"root\"><div><p>React 19.2.9</p><button type=\"button\" data-exp-toggle=\"true\">Toggle tabs</button><div data-exp-region=\"main\"><div><button type=\"button\" aria-haspopup=\"menu\" aria-expanded=\"false\">Actions</button></div><nav aria-label=\"Side menu\"><ul role=\"menubar\" aria-orientation=\"vertical\"><li role=\"none\"><a role=\"menuitem\" href=\"#dashboard\">Dashboard</a></li><li role=\"none\"><a role=\"menuitem\" href=\"#orders\">Orders</a></li><li role=\"none\"><button type=\"button\" role=\"menuitem\" aria-haspopup=\"menu\" aria-expanded=\"true\" aria-controls=\"_r_1_\">Customers</button><ul id=\"_r_1_\" role=\"menu\" aria-label=\"Customers\"><li role=\"none\"><a role=\"menuitem\" id=\"_r_6_-0\" href=\"#active\">Active</a></li><li role=\"none\"><a role=\"menuitem\" id=\"_r_6_-1\" href=\"#archived\">Archived</a></li></ul></li><li role=\"none\"><a role=\"menuitem\" href=\"#reports\">Reports</a></li><li role=\"none\"><a role=\"menuitem\" href=\"#settings\">Settings</a></li></ul></nav><div><div role=\"tablist\"><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-0\" aria-selected=\"true\" aria-controls=\"_r_2_-panel-0\">Overview</button><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-1\" aria-selected=\"false\" aria-controls=\"_r_2_-panel-1\">Details</button><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-2\" aria-selected=\"false\" aria-controls=\"_r_2_-panel-2\">History</button></div><div role=\"tabpanel\" id=\"_r_2_-panel-0\" aria-labelledby=\"_r_2_-tab-0\">Overview content</div><div role=\"tabpanel\" id=\"_r_2_-panel-1\" aria-labelledby=\"_r_2_-tab-1\" hidden=\"\">Details content</div><div role=\"tabpanel\" id=\"_r_2_-panel-2\" aria-labelledby=\"_r_2_-tab-2\" hidden=\"\">History content</div></div></div></div></div>\n\n</body>",
+     "ariaSnapshot": "- paragraph: React 19.2.9\n- button \"Toggle tabs\"\n- button \"Actions\"\n- navigation \"Side menu\":\n  - menubar:\n    - menuitem \"Dashboard\"\n    - menuitem \"Orders\"\n    - menuitem \"Customers\" [expanded]\n    - menu \"Customers\":\n      - menuitem \"Active\"\n      - menuitem \"Archived\"\n    - menuitem \"Reports\"\n    - menuitem \"Settings\"\n- tablist:\n  - tab \"Overview\" [selected]\n  - tab \"Details\"\n  - tab \"History\"\n- tabpanel \"Overview\": Overview content"
+    }
+   },
+   "head": {
+    "styleCount": 0,
+    "styleInHead": 0,
+    "dataStyled": 0,
+    "dataEmotion": [],
+    "dataViteDevId": 0,
+    "dataCssHash": 0,
+    "dataTokenHash": 0,
+    "styleAttrNames": {},
+    "linkStylesheets": [],
+    "styles": []
+   }
+  },
+  "tab2": {
+   "regions": {
+    "main": {
+     "selector": "[data-exp-region=\"main\"]",
+     "exclude": null,
+     "elementCount": 22,
+     "elements": [
+      {
+       "path": "div:1",
+       "depth": 0,
+       "tag": "div",
+       "text": "Actions",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {},
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>button:1",
+       "depth": 1,
+       "tag": "button",
+       "text": "Actions",
+       "ownText": "Actions",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "aria-haspopup": "menu",
+        "aria-expanded": "false"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1",
+       "depth": 0,
+       "tag": "nav",
+       "text": "Dashboard Orders Customers Reports Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "aria-label": "Side menu"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1",
+       "depth": 1,
+       "tag": "ul",
+       "text": "Dashboard Orders Customers Reports Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menubar",
+        "aria-orientation": "vertical"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:1",
+       "depth": 2,
+       "tag": "li",
+       "text": "Dashboard",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:1>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Dashboard",
+       "ownText": "Dashboard",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "href": "#dashboard"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:2",
+       "depth": 2,
+       "tag": "li",
+       "text": "Orders",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:2>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Orders",
+       "ownText": "Orders",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "href": "#orders"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3",
+       "depth": 2,
+       "tag": "li",
+       "text": "Customers",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3>button:1",
+       "depth": 3,
+       "tag": "button",
+       "text": "Customers",
+       "ownText": "Customers",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "role": "menuitem",
+        "aria-haspopup": "menu",
+        "aria-expanded": "false",
+        "aria-controls": "_r_1_"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:4",
+       "depth": 2,
+       "tag": "li",
+       "text": "Reports",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:4>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Reports",
+       "ownText": "Reports",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "href": "#reports"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:5",
+       "depth": 2,
+       "tag": "li",
+       "text": "Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:5>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Settings",
+       "ownText": "Settings",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "href": "#settings"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2",
+       "depth": 0,
+       "tag": "div",
+       "text": "Overview Details History Overview content Details content History content",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {},
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:1",
+       "depth": 1,
+       "tag": "div",
+       "text": "Overview Details History",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "tablist"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:1>button:1",
+       "depth": 2,
+       "tag": "button",
+       "text": "Overview",
+       "ownText": "Overview",
+       "id": "_r_2_-tab-0",
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "role": "tab",
+        "id": "_r_2_-tab-0",
+        "aria-selected": "false",
+        "aria-controls": "_r_2_-panel-0"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:1>button:2",
+       "depth": 2,
+       "tag": "button",
+       "text": "Details",
+       "ownText": "Details",
+       "id": "_r_2_-tab-1",
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "role": "tab",
+        "id": "_r_2_-tab-1",
+        "aria-selected": "true",
+        "aria-controls": "_r_2_-panel-1"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:1>button:3",
+       "depth": 2,
+       "tag": "button",
+       "text": "History",
+       "ownText": "History",
+       "id": "_r_2_-tab-2",
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "role": "tab",
+        "id": "_r_2_-tab-2",
+        "aria-selected": "false",
+        "aria-controls": "_r_2_-panel-2"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:2",
+       "depth": 1,
+       "tag": "div",
+       "text": "Overview content",
+       "ownText": "Overview content",
+       "id": "_r_2_-panel-0",
+       "classList": [],
+       "attrs": {
+        "role": "tabpanel",
+        "id": "_r_2_-panel-0",
+        "aria-labelledby": "_r_2_-tab-0",
+        "hidden": ""
+       },
+       "styleLen": 0,
+       "visible": false
+      },
+      {
+       "path": "div:2>div:3",
+       "depth": 1,
+       "tag": "div",
+       "text": "Details content",
+       "ownText": "Details content",
+       "id": "_r_2_-panel-1",
+       "classList": [],
+       "attrs": {
+        "role": "tabpanel",
+        "id": "_r_2_-panel-1",
+        "aria-labelledby": "_r_2_-tab-1"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:4",
+       "depth": 1,
+       "tag": "div",
+       "text": "History content",
+       "ownText": "History content",
+       "id": "_r_2_-panel-2",
+       "classList": [],
+       "attrs": {
+        "role": "tabpanel",
+        "id": "_r_2_-panel-2",
+        "aria-labelledby": "_r_2_-tab-2",
+        "hidden": ""
+       },
+       "styleLen": 0,
+       "visible": false
+      }
+     ],
+     "outerHTML": "<div data-exp-region=\"main\"><div><button type=\"button\" aria-haspopup=\"menu\" aria-expanded=\"false\">Actions</button></div><nav aria-label=\"Side menu\"><ul role=\"menubar\" aria-orientation=\"vertical\"><li role=\"none\"><a role=\"menuitem\" href=\"#dashboard\">Dashboard</a></li><li role=\"none\"><a role=\"menuitem\" href=\"#orders\">Orders</a></li><li role=\"none\"><button type=\"button\" role=\"menuitem\" aria-haspopup=\"menu\" aria-expanded=\"false\" aria-controls=\"_r_1_\">Customers</button></li><li role=\"none\"><a role=\"menuitem\" href=\"#reports\">Reports</a></li><li role=\"none\"><a role=\"menuitem\" href=\"#settings\">Settings</a></li></ul></nav><div><div role=\"tablist\"><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-0\" aria-selected=\"false\" aria-controls=\"_r_2_-panel-0\">Overview</button><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-1\" aria-selected=\"true\" aria-controls=\"_r_2_-panel-1\">Details</button><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-2\" aria-selected=\"false\" aria-controls=\"_r_2_-panel-2\">History</button></div><div role=\"tabpanel\" id=\"_r_2_-panel-0\" aria-labelledby=\"_r_2_-tab-0\" hidden=\"\">Overview content</div><div role=\"tabpanel\" id=\"_r_2_-panel-1\" aria-labelledby=\"_r_2_-tab-1\">Details content</div><div role=\"tabpanel\" id=\"_r_2_-panel-2\" aria-labelledby=\"_r_2_-tab-2\" hidden=\"\">History content</div></div></div>",
+     "ariaSnapshot": "- button \"Actions\"\n- navigation \"Side menu\":\n  - menubar:\n    - menuitem \"Dashboard\"\n    - menuitem \"Orders\"\n    - menuitem \"Customers\"\n    - menuitem \"Reports\"\n    - menuitem \"Settings\"\n- tablist:\n  - tab \"Overview\"\n  - tab \"Details\" [selected]\n  - tab \"History\"\n- tabpanel \"Details\": Details content"
+    },
+    "extra": {
+     "selector": "[data-exp-region=\"extra\"]",
+     "missing": true
+    },
+    "portals": {
+     "selector": "body",
+     "exclude": "#root, #app, script, style, noscript, link",
+     "elementCount": 0,
+     "elements": [],
+     "outerHTML": "<body><div id=\"root\"><div><p>React 19.2.9</p><button type=\"button\" data-exp-toggle=\"true\">Toggle tabs</button><div data-exp-region=\"main\"><div><button type=\"button\" aria-haspopup=\"menu\" aria-expanded=\"false\">Actions</button></div><nav aria-label=\"Side menu\"><ul role=\"menubar\" aria-orientation=\"vertical\"><li role=\"none\"><a role=\"menuitem\" href=\"#dashboard\">Dashboard</a></li><li role=\"none\"><a role=\"menuitem\" href=\"#orders\">Orders</a></li><li role=\"none\"><button type=\"button\" role=\"menuitem\" aria-haspopup=\"menu\" aria-expanded=\"false\" aria-controls=\"_r_1_\">Customers</button></li><li role=\"none\"><a role=\"menuitem\" href=\"#reports\">Reports</a></li><li role=\"none\"><a role=\"menuitem\" href=\"#settings\">Settings</a></li></ul></nav><div><div role=\"tablist\"><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-0\" aria-selected=\"false\" aria-controls=\"_r_2_-panel-0\">Overview</button><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-1\" aria-selected=\"true\" aria-controls=\"_r_2_-panel-1\">Details</button><button type=\"button\" role=\"tab\" id=\"_r_2_-tab-2\" aria-selected=\"false\" aria-controls=\"_r_2_-panel-2\">History</button></div><div role=\"tabpanel\" id=\"_r_2_-panel-0\" aria-labelledby=\"_r_2_-tab-0\" hidden=\"\">Overview content</div><div role=\"tabpanel\" id=\"_r_2_-panel-1\" aria-labelledby=\"_r_2_-tab-1\">Details content</div><div role=\"tabpanel\" id=\"_r_2_-panel-2\" aria-labelledby=\"_r_2_-tab-2\" hidden=\"\">History content</div></div></div></div></div>\n\n</body>",
+     "ariaSnapshot": "- paragraph: React 19.2.9\n- button \"Toggle tabs\"\n- button \"Actions\"\n- navigation \"Side menu\":\n  - menubar:\n    - menuitem \"Dashboard\"\n    - menuitem \"Orders\"\n    - menuitem \"Customers\"\n    - menuitem \"Reports\"\n    - menuitem \"Settings\"\n- tablist:\n  - tab \"Overview\"\n  - tab \"Details\" [selected]\n  - tab \"History\"\n- tabpanel \"Details\": Details content"
+    }
+   },
+   "head": {
+    "styleCount": 0,
+    "styleInHead": 0,
+    "dataStyled": 0,
+    "dataEmotion": [],
+    "dataViteDevId": 0,
+    "dataCssHash": 0,
+    "dataTokenHash": 0,
+    "styleAttrNames": {},
+    "linkStylesheets": [],
+    "styles": []
+   }
+  },
+  "tabsRemounted": {
+   "regions": {
+    "main": {
+     "selector": "[data-exp-region=\"main\"]",
+     "exclude": null,
+     "elementCount": 22,
+     "elements": [
+      {
+       "path": "div:1",
+       "depth": 0,
+       "tag": "div",
+       "text": "Actions",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {},
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:1>button:1",
+       "depth": 1,
+       "tag": "button",
+       "text": "Actions",
+       "ownText": "Actions",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "aria-haspopup": "menu",
+        "aria-expanded": "false"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1",
+       "depth": 0,
+       "tag": "nav",
+       "text": "Dashboard Orders Customers Reports Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "aria-label": "Side menu"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1",
+       "depth": 1,
+       "tag": "ul",
+       "text": "Dashboard Orders Customers Reports Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menubar",
+        "aria-orientation": "vertical"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:1",
+       "depth": 2,
+       "tag": "li",
+       "text": "Dashboard",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:1>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Dashboard",
+       "ownText": "Dashboard",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "href": "#dashboard"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:2",
+       "depth": 2,
+       "tag": "li",
+       "text": "Orders",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:2>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Orders",
+       "ownText": "Orders",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "href": "#orders"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3",
+       "depth": 2,
+       "tag": "li",
+       "text": "Customers",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:3>button:1",
+       "depth": 3,
+       "tag": "button",
+       "text": "Customers",
+       "ownText": "Customers",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "role": "menuitem",
+        "aria-haspopup": "menu",
+        "aria-expanded": "false",
+        "aria-controls": "_r_1_"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:4",
+       "depth": 2,
+       "tag": "li",
+       "text": "Reports",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:4>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Reports",
+       "ownText": "Reports",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "href": "#reports"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:5",
+       "depth": 2,
+       "tag": "li",
+       "text": "Settings",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "none"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "nav:1>ul:1>li:5>a:1",
+       "depth": 3,
+       "tag": "a",
+       "text": "Settings",
+       "ownText": "Settings",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "menuitem",
+        "href": "#settings"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2",
+       "depth": 0,
+       "tag": "div",
+       "text": "Overview Details History Overview content Details content History content",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {},
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:1",
+       "depth": 1,
+       "tag": "div",
+       "text": "Overview Details History",
+       "ownText": "",
+       "id": null,
+       "classList": [],
+       "attrs": {
+        "role": "tablist"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:1>button:1",
+       "depth": 2,
+       "tag": "button",
+       "text": "Overview",
+       "ownText": "Overview",
+       "id": "_r_7_-tab-0",
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "role": "tab",
+        "id": "_r_7_-tab-0",
+        "aria-selected": "true",
+        "aria-controls": "_r_7_-panel-0"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:1>button:2",
+       "depth": 2,
+       "tag": "button",
+       "text": "Details",
+       "ownText": "Details",
+       "id": "_r_7_-tab-1",
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "role": "tab",
+        "id": "_r_7_-tab-1",
+        "aria-selected": "false",
+        "aria-controls": "_r_7_-panel-1"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:1>button:3",
+       "depth": 2,
+       "tag": "button",
+       "text": "History",
+       "ownText": "History",
+       "id": "_r_7_-tab-2",
+       "classList": [],
+       "attrs": {
+        "type": "button",
+        "role": "tab",
+        "id": "_r_7_-tab-2",
+        "aria-selected": "false",
+        "aria-controls": "_r_7_-panel-2"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:2",
+       "depth": 1,
+       "tag": "div",
+       "text": "Overview content",
+       "ownText": "Overview content",
+       "id": "_r_7_-panel-0",
+       "classList": [],
+       "attrs": {
+        "role": "tabpanel",
+        "id": "_r_7_-panel-0",
+        "aria-labelledby": "_r_7_-tab-0"
+       },
+       "styleLen": 0,
+       "visible": true
+      },
+      {
+       "path": "div:2>div:3",
+       "depth": 1,
+       "tag": "div",
+       "text": "Details content",
+       "ownText": "Details content",
+       "id": "_r_7_-panel-1",
+       "classList": [],
+       "attrs": {
+        "role": "tabpanel",
+        "id": "_r_7_-panel-1",
+        "aria-labelledby": "_r_7_-tab-1",
+        "hidden": ""
+       },
+       "styleLen": 0,
+       "visible": false
+      },
+      {
+       "path": "div:2>div:4",
+       "depth": 1,
+       "tag": "div",
+       "text": "History content",
+       "ownText": "History content",
+       "id": "_r_7_-panel-2",
+       "classList": [],
+       "attrs": {
+        "role": "tabpanel",
+        "id": "_r_7_-panel-2",
+        "aria-labelledby": "_r_7_-tab-2",
+        "hidden": ""
+       },
+       "styleLen": 0,
+       "visible": false
+      }
+     ],
+     "outerHTML": "<div data-exp-region=\"main\"><div><button type=\"button\" aria-haspopup=\"menu\" aria-expanded=\"false\">Actions</button></div><nav aria-label=\"Side menu\"><ul role=\"menubar\" aria-orientation=\"vertical\"><li role=\"none\"><a role=\"menuitem\" href=\"#dashboard\">Dashboard</a></li><li role=\"none\"><a role=\"menuitem\" href=\"#orders\">Orders</a></li><li role=\"none\"><button type=\"button\" role=\"menuitem\" aria-haspopup=\"menu\" aria-expanded=\"false\" aria-controls=\"_r_1_\">Customers</button></li><li role=\"none\"><a role=\"menuitem\" href=\"#reports\">Reports</a></li><li role=\"none\"><a role=\"menuitem\" href=\"#settings\">Settings</a></li></ul></nav><div><div role=\"tablist\"><button type=\"button\" role=\"tab\" id=\"_r_7_-tab-0\" aria-selected=\"true\" aria-controls=\"_r_7_-panel-0\">Overview</button><button type=\"button\" role=\"tab\" id=\"_r_7_-tab-1\" aria-selected=\"false\" aria-controls=\"_r_7_-panel-1\">Details</button><button type=\"button\" role=\"tab\" id=\"_r_7_-tab-2\" aria-selected=\"false\" aria-controls=\"_r_7_-panel-2\">History</button></div><div role=\"tabpanel\" id=\"_r_7_-panel-0\" aria-labelledby=\"_r_7_-tab-0\">Overview content</div><div role=\"tabpanel\" id=\"_r_7_-panel-1\" aria-labelledby=\"_r_7_-tab-1\" hidden=\"\">Details content</div><div role=\"tabpanel\" id=\"_r_7_-panel-2\" aria-labelledby=\"_r_7_-tab-2\" hidden=\"\">History content</div></div></div>",
+     "ariaSnapshot": "- button \"Actions\"\n- navigation \"Side menu\":\n  - menubar:\n    - menuitem \"Dashboard\"\n    - menuitem \"Orders\"\n    - menuitem \"Customers\"\n    - menuitem \"Reports\"\n    - menuitem \"Settings\"\n- tablist:\n  - tab \"Overview\" [selected]\n  - tab \"Details\"\n  - tab \"History\"\n- tabpanel \"Overview\": Overview content"
+    },
+    "extra": {
+     "selector": "[data-exp-region=\"extra\"]",
+     "missing": true
+    },
+    "portals": {
+     "selector": "body",
+     "exclude": "#root, #app, script, style, noscript, link",
+     "elementCount": 0,
+     "elements": [],
+     "outerHTML": "<body><div id=\"root\"><div><p>React 19.2.9</p><button type=\"button\" data-exp-toggle=\"true\">Toggle tabs</button><div data-exp-region=\"main\"><div><button type=\"button\" aria-haspopup=\"menu\" aria-expanded=\"false\">Actions</button></div><nav aria-label=\"Side menu\"><ul role=\"menubar\" aria-orientation=\"vertical\"><li role=\"none\"><a role=\"menuitem\" href=\"#dashboard\">Dashboard</a></li><li role=\"none\"><a role=\"menuitem\" href=\"#orders\">Orders</a></li><li role=\"none\"><button type=\"button\" role=\"menuitem\" aria-haspopup=\"menu\" aria-expanded=\"false\" aria-controls=\"_r_1_\">Customers</button></li><li role=\"none\"><a role=\"menuitem\" href=\"#reports\">Reports</a></li><li role=\"none\"><a role=\"menuitem\" href=\"#settings\">Settings</a></li></ul></nav><div><div role=\"tablist\"><button type=\"button\" role=\"tab\" id=\"_r_7_-tab-0\" aria-selected=\"true\" aria-controls=\"_r_7_-panel-0\">Overview</button><button type=\"button\" role=\"tab\" id=\"_r_7_-tab-1\" aria-selected=\"false\" aria-controls=\"_r_7_-panel-1\">Details</button><button type=\"button\" role=\"tab\" id=\"_r_7_-tab-2\" aria-selected=\"false\" aria-controls=\"_r_7_-panel-2\">History</button></div><div role=\"tabpanel\" id=\"_r_7_-panel-0\" aria-labelledby=\"_r_7_-tab-0\">Overview content</div><div role=\"tabpanel\" id=\"_r_7_-panel-1\" aria-labelledby=\"_r_7_-tab-1\" hidden=\"\">Details content</div><div role=\"tabpanel\" id=\"_r_7_-panel-2\" aria-labelledby=\"_r_7_-tab-2\" hidden=\"\">History content</div></div></div></div></div>\n\n</body>",
+     "ariaSnapshot": "- paragraph: React 19.2.9\n- button \"Toggle tabs\"\n- button \"Actions\"\n- navigation \"Side menu\":\n  - menubar:\n    - menuitem \"Dashboard\"\n    - menuitem \"Orders\"\n    - menuitem \"Customers\"\n    - menuitem \"Reports\"\n    - menuitem \"Settings\"\n- tablist:\n  - tab \"Overview\" [selected]\n  - tab \"Details\"\n  - tab \"History\"\n- tabpanel \"Overview\": Overview content"
+    }
+   },
+   "head": {
+    "styleCount": 0,
+    "styleInHead": 0,
+    "dataStyled": 0,
+    "dataEmotion": [],
+    "dataViteDevId": 0,
+    "dataCssHash": 0,
+    "dataTokenHash": 0,
+    "styleAttrNames": {},
+    "linkStylesheets": [],
+    "styles": []
+   }
+  }
+ }
+}

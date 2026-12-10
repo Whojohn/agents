@@ -1,0 +1,65 @@
+{
+ "slug": "p-ambient-rvx-web-app",
+ "url": "https://ambient-rvx.web.app/",
+ "measure_url": "",
+ "started": "2026-12-10T08:04:36.055Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://ambient-rvx.web.app/",
+   "log": [
+    "goto 200 457ms",
+    "load: networkidle 764ms",
+    "load: quiet 0ms"
+   ],
+   "n": 570,
+   "roots": 1,
+   "inter": 233,
+   "ms": 264
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://ambient-rvx.web.app/",
+   "log": [
+    "goto 200 227ms",
+    "load: networkidle 604ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 1ms",
+    "run3-forward: quiet 802ms",
+    "run3-back: networkidle 0ms",
+    "run3-back: quiet 0ms"
+   ],
+   "n": 570,
+   "roots": 1,
+   "inter": 233,
+   "ms": 203
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://ambient-rvx.web.app/playground/intro",
+    "text": "Playground"
+   },
+   "backMethod": "click-nav-link",
+   "endUrl": "https://ambient-rvx.web.app/",
+   "startUrl": "https://ambient-rvx.web.app/",
+   "cap": {
+    "n": 570,
+    "roots": 1,
+    "inter": 233,
+    "ms": 188
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:04:50.809Z",
+ "result": "ok"
+}

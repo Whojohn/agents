@@ -1,0 +1,65 @@
+{
+ "slug": "p-thebridge-dev",
+ "url": "https://thebridge.dev",
+ "measure_url": "",
+ "started": "2026-12-10T08:05:02.894Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://thebridge.dev/",
+   "log": [
+    "goto 200 572ms",
+    "load: networkidle 6776ms",
+    "load: quiet 0ms"
+   ],
+   "n": 866,
+   "roots": 2,
+   "inter": 81,
+   "ms": 321
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://thebridge.dev/",
+   "log": [
+    "goto 200 418ms",
+    "load: networkidle 6739ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 1ms",
+    "run3-forward: quiet 1102ms",
+    "run3-back: networkidle 0ms",
+    "run3-back: quiet 0ms"
+   ],
+   "n": 866,
+   "roots": 2,
+   "inter": 81,
+   "ms": 324
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://thebridge.dev/identity",
+    "text": "IDENTITY & AUTH"
+   },
+   "backMethod": "click-nav-link",
+   "endUrl": "https://thebridge.dev/",
+   "startUrl": "https://thebridge.dev/",
+   "cap": {
+    "n": 866,
+    "roots": 2,
+    "inter": 81,
+    "ms": 286
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:05:30.717Z",
+ "result": "ok"
+}

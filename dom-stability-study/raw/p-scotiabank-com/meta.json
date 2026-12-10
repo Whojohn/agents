@@ -1,0 +1,46 @@
+{
+ "slug": "p-scotiabank-com",
+ "url": "https://scotiabank.com/",
+ "measure_url": "",
+ "started": "2026-12-10T08:26:13.180Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://www.scotiabank.com/global/en/global-site.html",
+   "log": [
+    "goto 200 1442ms",
+    "load: networkidle TIMEOUT after 30000ms",
+    "load: quiet TIMEOUT 1000ms (inflight 1)"
+   ],
+   "n": 757,
+   "roots": 1,
+   "inter": 175,
+   "ms": 234
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://www.scotiabank.com/global/en/global-site.html",
+   "log": [
+    "goto 200 1007ms",
+    "load: networkidle TIMEOUT after 30001ms",
+    "load: quiet TIMEOUT 1000ms (inflight 1)"
+   ],
+   "n": 757,
+   "roots": 1,
+   "inter": 175,
+   "ms": 235
+  },
+  "run3": {
+   "status": "no-nav-link"
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:27:25.301Z",
+ "result": "ok"
+}

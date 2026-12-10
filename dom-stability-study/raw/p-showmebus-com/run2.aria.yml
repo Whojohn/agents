@@ -1,0 +1,348 @@
+- banner:
+  - link "ShowMeBus":
+    - /url: https://showmebus.com/en
+    - img "ShowMeBus"
+  - navigation "Primary navigation":
+    - link "Book tickets":
+      - /url: https://showmebus.com/en#book
+    - link "Routes":
+      - /url: https://showmebus.com/en/routes
+    - link "Timetable":
+      - /url: https://showmebus.com/en/timetable
+    - link "Stations":
+      - /url: https://showmebus.com/en/stations
+    - link "Bus rent":
+      - /url: https://showmebus.com/en/bus-rental
+    - link "Manage booking":
+      - /url: https://showmebus.com/manage-booking
+    - link "FAQ":
+      - /url: https://showmebus.com/en/faq
+  - button "Change language": en
+  - button "Sign in"
+- main:
+  - img "Modern coach travelling along the Albanian Adriatic coast"
+  - paragraph: Book fast, travel far
+  - heading "Your next city is closer than it looks." [level=1]
+  - paragraph: Find the right departure, book at a clear price, and carry every journey in one place.
+  - paragraph: Buy a bus ticket online
+  - paragraph: Live schedules, current fares, secure checkout.
+  - group "Journey type":
+    - button "One way" [pressed]
+    - button "Round trip"
+  - paragraph: Live bookable connections only
+  - text: From
+  - combobox "From"
+  - button "Swap origin and destination" [disabled]
+  - text: To
+  - combobox "To" [disabled]
+  - text: Departure
+  - button "Choose your route first" [disabled]
+  - text: Passengers
+  - button "1 passenger(s)"
+  - button "Search trips" [disabled]
+  - link "Protected payments Card details stay with the payment provider.":
+    - /url: https://showmebus.com/en/payment-security
+    - strong: Protected payments
+    - text: Card details stay with the payment provider.
+  - link "Clear booking terms Review operator conditions before you pay.":
+    - /url: https://showmebus.com/en/refund-and-cancellation-policy
+    - strong: Clear booking terms
+    - text: Review operator conditions before you pay.
+  - link "Local booking support Reach the ShowMeBus team in Tirana.":
+    - /url: https://showmebus.com/en/contact
+    - strong: Local booking support
+    - text: Reach the ShowMeBus team in Tirana.
+  - paragraph: Real routes and prices
+  - heading "The region, connected." [level=2]
+  - paragraph: See the next available services and continue directly to the journey details.
+  - link "View all routes":
+    - /url: https://showmebus.com/en/routes
+  - link "01 Tirana Pogradec KEI SHPK · Tirana East Bus Terminal → Pogradec Bus Station 09:30 2h 30m Seats available 10 Dec 2026 from €10.00":
+    - /url: /trips/69789/checkout?origin_station_id=174&destination_station_id=10&adult_count=1&child_count=0
+    - text: "01"
+    - paragraph: Tirana
+    - paragraph: Pogradec
+    - paragraph: KEI SHPK · Tirana East Bus Terminal → Pogradec Bus Station
+    - text: 09:30 2h 30m Seats available
+    - paragraph: 10 Dec 2026
+    - paragraph: from €10.00
+  - link "02 Tirana Ohrid EuroBus · Tirana East Bus Terminal → Ohrid Bus Station 09:45 2h 50m Seats available 10 Dec 2026 from €15.00":
+    - /url: /trips/846/checkout?origin_station_id=174&destination_station_id=227&adult_count=1&child_count=0
+    - text: "02"
+    - paragraph: Tirana
+    - paragraph: Ohrid
+    - paragraph: EuroBus · Tirana East Bus Terminal → Ohrid Bus Station
+    - text: 09:45 2h 50m Seats available
+    - paragraph: 10 Dec 2026
+    - paragraph: from €15.00
+  - link "03 Podgorica Ulcinj Zejdin Tours · Podgorica Main Bus Station → Ulcinj Bus Station 09:50 1h 45m Seats available 10 Dec 2026 from €7.00":
+    - /url: /trips/124021/checkout?origin_station_id=222&destination_station_id=224&adult_count=1&child_count=0
+    - text: "03"
+    - paragraph: Podgorica
+    - paragraph: Ulcinj
+    - paragraph: Zejdin Tours · Podgorica Main Bus Station → Ulcinj Bus Station
+    - text: 09:50 1h 45m Seats available
+    - paragraph: 10 Dec 2026
+    - paragraph: from €7.00
+  - link "04 Pristina Skopje Amalfi Tours · Pristina Bus Station → Skopje Central Bus Station 10:00 1h 55m Seats available 10 Dec 2026 from €10.00":
+    - /url: /trips/61084/checkout?origin_station_id=238&destination_station_id=228&adult_count=1&child_count=0
+    - text: "04"
+    - paragraph: Pristina
+    - paragraph: Skopje
+    - paragraph: Amalfi Tours · Pristina Bus Station → Skopje Central Bus Station
+    - text: 10:00 1h 55m Seats available
+    - paragraph: 10 Dec 2026
+    - paragraph: from €10.00
+  - region "Two journeys. One better fare.":
+    - paragraph: Return for less
+    - heading "Two journeys. One better fare." [level=2]
+    - paragraph: Choose both directions with the same operator and unlock the round-trip price shown below.
+    - paragraph: 01–03 / 03
+    - button "Round trip 01" [disabled]
+    - button "Round trip 01" [disabled]
+    - link "Tirana ↔ Pristina. Round-trip total €25.00 · save €15.00 with Kei Reisen":
+      - /url: /en/search?trip_type=round_trip&origin_station_id=174&destination_station_id=238&departure_date=2026-12-10&return_date=2026-12-10&adult_count=1&child_count=0
+      - text: 01 Round trip
+      - heading "Tirana ↔ Pristina" [level=3]
+      - paragraph: Kei Reisen
+      - paragraph: Round trip
+      - paragraph: €25.00
+      - deletion: €40.00
+      - paragraph: Round-trip total €25.00 · save €15.00 with Kei Reisen
+    - link "Pristina ↔ Skopje. Round-trip total €16.00 · save €4.00 with Amalfi Tours":
+      - /url: /en/search?trip_type=round_trip&origin_station_id=238&destination_station_id=228&departure_date=2026-12-10&return_date=2026-12-10&adult_count=1&child_count=0
+      - text: 02 Round trip
+      - heading "Pristina ↔ Skopje" [level=3]
+      - paragraph: Amalfi Tours
+      - paragraph: Round trip
+      - paragraph: €16.00
+      - deletion: €20.00
+      - paragraph: Round-trip total €16.00 · save €4.00 with Amalfi Tours
+    - link "Belgrade ↔ Pristina. Round-trip total €30.00 · save €10.00 with Adio Tours":
+      - /url: /en/search?trip_type=round_trip&origin_station_id=231&destination_station_id=238&departure_date=2026-12-10&return_date=2026-12-10&adult_count=1&child_count=0
+      - text: 03 Round trip
+      - heading "Belgrade ↔ Pristina" [level=3]
+      - paragraph: Adio Tours
+      - paragraph: Round trip
+      - paragraph: €30.00
+      - deletion: €40.00
+      - paragraph: Round-trip total €30.00 · save €10.00 with Adio Tours
+  - paragraph: From search to seat
+  - heading "One calm path from idea to departure." [level=2]
+  - paragraph: We bring live routes from independent operators into one place where travellers can search, compare and book with confidence.
+  - text: Search Travel
+  - article:
+    - text: "01"
+    - heading "Search" [level=3]
+    - paragraph: Choose where you are leaving from, where you are going and when.
+  - article:
+    - text: "02"
+    - heading "Compare" [level=3]
+    - paragraph: See current operators, departure times, journey duration and fares.
+  - article:
+    - text: "03"
+    - heading "Book" [level=3]
+    - paragraph: Enter traveller details and complete a secure booking in one flow.
+  - article:
+    - text: "04"
+    - heading "Travel" [level=3]
+    - paragraph: Keep the ticket and boarding information ready for departure.
+  - link "Search journeys":
+    - /url: "#book"
+  - paragraph: Where to next
+  - heading "Go somewhere worth remembering." [level=2]
+  - paragraph: Browse destinations currently connected by bookable departures.
+  - link "Explore destinations":
+    - /url: https://showmebus.com/en/destinations
+  - link "XK 33 active route(s) Pristina from €10.00":
+    - /url: /en/search?origin_station_id=228&destination_station_id=238&departure_date=2026-12-10&adult_count=1&child_count=0
+    - text: XK
+    - paragraph: 33 active route(s)
+    - heading "Pristina" [level=2]
+    - paragraph: from €10.00
+  - link "XK 30 active route(s) Prizren from €15.00":
+    - /url: /en/search?origin_station_id=425&destination_station_id=239&departure_date=2026-12-11&adult_count=1&child_count=0
+    - text: XK
+    - paragraph: 30 active route(s)
+    - heading "Prizren" [level=2]
+    - paragraph: from €15.00
+  - link "ME 16 active route(s) Bar from €2.00":
+    - /url: /en/search?origin_station_id=398&destination_station_id=96&departure_date=2026-12-10&adult_count=1&child_count=0
+    - text: ME
+    - paragraph: 16 active route(s)
+    - heading "Bar" [level=2]
+    - paragraph: from €2.00
+  - link "MK 14 active route(s) Skopje from €10.00":
+    - /url: /en/search?origin_station_id=238&destination_station_id=228&departure_date=2026-12-10&adult_count=1&child_count=0
+    - text: MK
+    - paragraph: 14 active route(s)
+    - heading "Skopje" [level=2]
+    - paragraph: from €10.00
+  - link "ME 12 active route(s) Podgorica from €3.00":
+    - /url: /en/search?origin_station_id=407&destination_station_id=222&departure_date=2026-12-10&adult_count=1&child_count=0
+    - text: ME
+    - paragraph: 12 active route(s)
+    - heading "Podgorica" [level=2]
+    - paragraph: from €3.00
+  - paragraph: ShowMeBus in your pocket
+  - heading "Your ticket. Your journey. One tap away." [level=2]
+  - paragraph: Search routes, book securely, and keep every journey ready on your phone.
+  - group "Download the ShowMeBus mobile app":
+    - 'link "Download the ShowMeBus mobile app: App Store"':
+      - /url: https://apps.apple.com/us/app/showmebus/id6761659694
+      - text: Download on the App Store
+    - 'link "Download the ShowMeBus mobile app: Google Play"':
+      - /url: https://play.google.com/store/apps/details?id=com.showmebus.app
+      - text: Get it on Google Play
+  - text: Tickets on your phone Journey details ready
+  - paragraph: ShowMeBus
+  - paragraph: Your journey is ready
+  - paragraph: Mobile ticket
+  - paragraph: Ticket ready
+  - paragraph: Departure
+  - paragraph: Tirana
+  - paragraph: Arrival
+  - paragraph: Prishtina
+  - text: Ready for boarding Tickets on your phone ✓ Journey details ready
+  - paragraph: The ShowMeBus journal
+  - heading "Stories for the road ahead." [level=2]
+  - paragraph: Practical border notes, destination ideas, and honest advice for travelling the Balkans by bus.
+  - link "Explore the travel journal":
+    - /url: https://showmebus.com/en/blog
+  - article:
+    - 'link "Read article: Shkoder to Theth by Bus: Tickets, Timetables and Travel Guide"':
+      - /url: https://showmebus.com/en/blog/shkoder-to-theth-by-bus-guide
+    - text: Travel Guides
+    - time: Oct 11, 2026
+    - text: 2 min read
+    - 'heading "Shkoder to Theth by Bus: Tickets, Timetables and Travel Guide" [level=2]'
+    - text: Read article
+  - article:
+    - 'link "Read article: What to Do in Albania: 13 Best Things to See & Do"':
+      - /url: https://showmebus.com/en/blog/what-to-do-in-albania
+    - text: Albania Travel Guide
+    - time: Aug 27, 2026
+    - text: 1 min read
+    - 'heading "What to Do in Albania: 13 Best Things to See & Do" [level=2]'
+    - text: Read article
+  - article:
+    - 'link "Read article: Prishtina to Belgrade Bus: Tickets, Timetable & Prices"':
+      - /url: https://showmebus.com/en/blog/prishtina-to-belgrade-by-bus
+    - text: Bus Travel Guides
+    - time: Aug 24, 2026
+    - text: 5 min read
+    - 'heading "Prishtina to Belgrade Bus: Tickets, Timetable & Prices" [level=2]'
+    - text: Read article
+  - paragraph: Manage booking
+  - heading "Your journey details, when you need them." [level=2]
+  - paragraph: Sign in to view upcoming journeys, or recover a guest booking through a secure email link.
+  - button "Sign in to my journeys"
+  - link "Find a guest booking":
+    - /url: https://showmebus.com/manage-booking
+- contentinfo:
+  - link "ShowMeBus":
+    - /url: https://showmebus.com/en
+    - img "ShowMeBus"
+  - paragraph: Book fast, travel far
+  - paragraph: Search and manage regional bus journeys through one clear marketplace.
+  - group "Download the ShowMeBus mobile app":
+    - 'link "Download the ShowMeBus mobile app: App Store"':
+      - /url: https://apps.apple.com/us/app/showmebus/id6761659694
+      - text: Download on the App Store
+    - 'link "Download the ShowMeBus mobile app: Google Play"':
+      - /url: https://play.google.com/store/apps/details?id=com.showmebus.app
+      - text: Get it on Google Play
+  - link "Facebook":
+    - /url: https://www.facebook.com/people/Showmebus/61560757553842/
+  - link "Instagram":
+    - /url: https://instagram.com/showme.bus
+  - link "YouTube":
+    - /url: https://www.youtube.com/@showmebus_ticket
+  - link "WhatsApp":
+    - /url: https://wa.me/355698489227
+  - link "TikTok":
+    - /url: https://www.tiktok.com/@showmebus
+  - navigation "Travel":
+    - heading "Travel" [level=2]
+    - link "Book tickets":
+      - /url: https://showmebus.com/en#book
+    - link "Routes":
+      - /url: https://showmebus.com/en/routes
+    - link "Timetable":
+      - /url: https://showmebus.com/en/timetable
+    - link "Destinations":
+      - /url: https://showmebus.com/en/destinations
+    - link "Stations":
+      - /url: https://showmebus.com/en/stations
+    - link "Bus rent":
+      - /url: https://showmebus.com/en/bus-rental
+    - link "Blog":
+      - /url: https://showmebus.com/en/blog
+    - link "Manage booking":
+      - /url: https://showmebus.com/manage-booking
+  - navigation "Company":
+    - heading "Company" [level=2]
+    - link "Our story":
+      - /url: https://showmebus.com/en/our-story
+    - link "FAQ":
+      - /url: https://showmebus.com/en/faq
+    - link "Partners":
+      - /url: https://showmebus.com/en/our-partners
+    - link "Partner with us":
+      - /url: https://showmebus.com/en/partner-with-us
+    - link "Careers":
+      - /url: https://showmebus.com/en/hiring
+    - link "Contact":
+      - /url: https://showmebus.com/en/contact
+    - link "Customer reviews":
+      - /url: https://maps.app.goo.gl/Mp4QpJbVvPvcPC6k8
+    - link "Become a reseller":
+      - /url: https://showmebus.com/en/become-a-reseller
+  - navigation "Legal":
+    - heading "Legal" [level=2]
+    - link "Terms":
+      - /url: https://showmebus.com/en/terms-and-conditions
+    - link "Privacy":
+      - /url: https://showmebus.com/en/privacy-policy
+    - link "Cookie policy":
+      - /url: https://showmebus.com/en/cookie-policy
+    - link "Refund policy":
+      - /url: https://showmebus.com/en/refund-and-cancellation-policy
+    - link "Payment security":
+      - /url: https://showmebus.com/en/payment-security
+    - link "Legal notice":
+      - /url: https://showmebus.com/en/legal-notice
+    - link "Status page":
+      - /url: https://status.showmebus.com/
+  - heading "Account and support" [level=2]
+  - text: Terminali TEG Tirana, Albania
+  - link "info@showmebus.com":
+    - /url: mailto:info@showmebus.com
+  - link "+355698489227":
+    - /url: tel:+355698489227
+  - text: "VAT: M41811030D"
+  - list:
+    - listitem:
+      - img "Visa": VISA
+    - listitem:
+      - img "Mastercard": mastercard
+    - listitem:
+      - img "PayPal": Pay Pal
+    - listitem:
+      - img "Maestro": maestro
+  - paragraph: © 2026 ShowMeBus. All rights reserved.
+  - link "INFASO Marketing":
+    - /url: https://infasomarketing.com/
+  - button "Cookie preferences"
+- dialog "Your privacy choices":
+  - heading "Your privacy choices" [level=2]
+  - paragraph: Optional cookies help us understand journeys and improve relevant marketing. Necessary security stays active.
+  - text: Necessary
+  - checkbox "Necessary" [checked] [disabled]
+  - text: Analytics
+  - checkbox "Analytics"
+  - text: Marketing
+  - checkbox "Marketing"
+  - button "Reject non-essential"
+  - button "Save choices"
+  - button "Accept all"

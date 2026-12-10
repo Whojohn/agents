@@ -1,0 +1,65 @@
+{
+ "slug": "off-lesscss-org",
+ "url": "https://lesscss.org/",
+ "measure_url": "",
+ "started": "2026-12-10T08:01:38.567Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://lesscss.org/",
+   "log": [
+    "goto 200 604ms",
+    "load: networkidle 889ms",
+    "load: quiet 0ms"
+   ],
+   "n": 598,
+   "roots": 2,
+   "inter": 70,
+   "ms": 272
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://lesscss.org/",
+   "log": [
+    "goto 200 503ms",
+    "load: networkidle 1121ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 829ms",
+    "run3-forward: quiet 0ms",
+    "run3-back: networkidle 755ms",
+    "run3-back: quiet 0ms"
+   ],
+   "n": 597,
+   "roots": 2,
+   "inter": 70,
+   "ms": 253
+  },
+  "run3": {
+   "status": "captured",
+   "spa": false,
+   "choice": {
+    "kind": "a",
+    "href": "https://lesscss.org/usage/",
+    "text": "Using Less.js"
+   },
+   "backMethod": "click-nav-link",
+   "endUrl": "https://lesscss.org/#",
+   "startUrl": "https://lesscss.org/",
+   "cap": {
+    "n": 597,
+    "roots": 2,
+    "inter": 70,
+    "ms": 214
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:01:55.379Z",
+ "result": "ok"
+}

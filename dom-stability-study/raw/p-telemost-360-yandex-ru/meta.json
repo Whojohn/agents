@@ -1,0 +1,43 @@
+{
+ "slug": "p-telemost-360-yandex-ru",
+ "url": "https://telemost.360.yandex.ru/",
+ "measure_url": "",
+ "started": "2026-12-10T08:25:02.165Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://telemost.yandex.ru/",
+   "log": [
+    "goto 200 2189ms",
+    "load: networkidle 12841ms",
+    "load: quiet 0ms"
+   ],
+   "n": 2063,
+   "roots": 3,
+   "inter": 26,
+   "ms": 674
+  },
+  "run2": {
+   "status": "blocked",
+   "http": 200,
+   "blocked": true,
+   "reasons": [
+    "near-empty page (textLen 8)"
+   ],
+   "title": "Яндекс Телемост",
+   "textLen": 8,
+   "log": [
+    "goto 200 2248ms",
+    "load: networkidle 5126ms",
+    "load: quiet 0ms"
+   ]
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "result": "skipped: near-empty page (textLen 8)"
+}

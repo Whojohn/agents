@@ -1,0 +1,65 @@
+{
+ "slug": "p-starter-hive-vercel-app",
+ "url": "https://starter-hive.vercel.app/",
+ "measure_url": "",
+ "started": "2026-12-10T08:03:27.391Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://starter-hive.vercel.app/",
+   "log": [
+    "goto 200 562ms",
+    "load: networkidle 846ms",
+    "load: quiet 0ms"
+   ],
+   "n": 68,
+   "roots": 1,
+   "inter": 15,
+   "ms": 94
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://starter-hive.vercel.app/",
+   "log": [
+    "goto 200 317ms",
+    "load: networkidle 828ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 0ms",
+    "run3-forward: quiet 1907ms",
+    "run3-back: networkidle 0ms",
+    "run3-back: quiet 0ms"
+   ],
+   "n": 68,
+   "roots": 1,
+   "inter": 15,
+   "ms": 124
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://starter-hive.vercel.app/contributors",
+    "text": "Contributors"
+   },
+   "backMethod": "click-nav-link",
+   "endUrl": "https://starter-hive.vercel.app/",
+   "startUrl": "https://starter-hive.vercel.app/",
+   "cap": {
+    "n": 68,
+    "roots": 1,
+    "inter": 15,
+    "ms": 82
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:03:43.364Z",
+ "result": "ok"
+}

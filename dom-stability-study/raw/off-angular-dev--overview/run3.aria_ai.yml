@@ -1,0 +1,572 @@
+- generic [ref=e2]:
+  - button "Skip to main content" [ref=e3] [cursor=pointer]
+  - generic:
+    - progressbar "Page load progress"
+  - navigation [ref=e6]:
+    - list [ref=e7]:
+      - listitem [ref=e8]:
+        - link "Angular homepage" [ref=e9] [cursor=pointer]:
+          - /url: /
+        - button "Select Angular version" [ref=e15] [cursor=pointer]: v22
+      - listitem [ref=e18]:
+        - button "Open search dialog with Control K" [ref=e19] [cursor=pointer]:
+          - generic [ref=e22]:
+            - generic [ref=e23]: ctrl
+            - generic [ref=e24]: K
+      - listitem [ref=e25]:
+        - link "Docs" [ref=e26] [cursor=pointer]:
+          - /url: /docs
+      - listitem [ref=e30]:
+        - link "Tutorials" [ref=e31] [cursor=pointer]:
+          - /url: /tutorials
+      - listitem [ref=e35]:
+        - link "Playground" [ref=e36] [cursor=pointer]:
+          - /url: /playground
+      - listitem [ref=e40]:
+        - link "Reference" [ref=e41] [cursor=pointer]:
+          - /url: /reference
+    - generic [ref=e45]:
+      - button "Open social media links" [ref=e47] [cursor=pointer]:
+        - generic [aria-hidden] [ref=e48]: more_horiz
+      - 'button "Change theme. Current theme: auto" [ref=e50] [cursor=pointer]':
+        - generic [aria-hidden] [ref=e51]: routine
+  - list [ref=e703]:
+    - listitem [ref=e704]:
+      - generic "Introduction" [ref=e705]
+      - list [ref=e707]:
+        - listitem [ref=e708]:
+          - link "What is Angular?" [ref=e709] [cursor=pointer]:
+            - /url: /overview
+        - listitem [ref=e711]:
+          - link "Installation" [ref=e712] [cursor=pointer]:
+            - /url: /installation
+        - listitem [ref=e714]:
+          - button "Essentials" [ref=e715] [cursor=pointer]: chevron_right
+        - listitem [ref=e717]:
+          - link "Start coding! 🚀" [ref=e718] [cursor=pointer]:
+            - /url: /tutorials/learn-angular
+    - listitem [ref=e720]:
+      - generic "In-depth Guides" [ref=e721]
+      - list [ref=e723]:
+        - listitem [ref=e724]:
+          - button "Signals" [ref=e725] [cursor=pointer]:
+            - generic [ref=e726]: Signals Updated
+            - text: chevron_right
+        - listitem [ref=e727]:
+          - button "Components" [ref=e728] [cursor=pointer]: chevron_right
+        - listitem [ref=e730]:
+          - button "Templates" [ref=e731] [cursor=pointer]: chevron_right
+        - listitem [ref=e733]:
+          - button "Directives" [ref=e734] [cursor=pointer]: chevron_right
+        - listitem [ref=e736]:
+          - button "Dependency Injection" [ref=e737] [cursor=pointer]:
+            - generic [ref=e738]: Dependency Injection Updated
+            - text: chevron_right
+        - listitem [ref=e739]:
+          - button "Routing" [ref=e740] [cursor=pointer]:
+            - generic [ref=e741]: Routing Updated
+            - text: chevron_right
+        - listitem [ref=e742]:
+          - button "Forms" [ref=e743] [cursor=pointer]:
+            - generic [ref=e744]: Forms Updated
+            - text: chevron_right
+        - listitem [ref=e745]:
+          - button "HTTP Client" [ref=e746] [cursor=pointer]: chevron_right
+        - listitem [ref=e748]:
+          - button "Server-side & hybrid-rendering" [ref=e749] [cursor=pointer]: chevron_right
+        - listitem [ref=e751]:
+          - button "Testing" [ref=e752] [cursor=pointer]: chevron_right
+        - listitem [ref=e754]:
+          - button "Angular Aria" [ref=e755] [cursor=pointer]:
+            - generic [ref=e756]: Angular Aria New
+            - text: chevron_right
+        - listitem [ref=e757]:
+          - button "Internationalization" [ref=e758] [cursor=pointer]: chevron_right
+        - listitem [ref=e760]:
+          - button "Animations" [ref=e761] [cursor=pointer]: chevron_right
+        - listitem [ref=e763]:
+          - link "Drag and drop" [ref=e764] [cursor=pointer]:
+            - /url: /guide/drag-drop
+    - listitem [ref=e766]:
+      - generic "Build with AI" [ref=e767]
+      - list [ref=e769]:
+        - listitem [ref=e770]:
+          - link "Get Started" [ref=e771] [cursor=pointer]:
+            - /url: /ai
+        - listitem [ref=e773]:
+          - link "LLM prompts and AI IDE setup" [ref=e774] [cursor=pointer]:
+            - /url: /ai/develop-with-ai
+        - listitem [ref=e776]:
+          - link "Agent Skills" [ref=e777] [cursor=pointer]:
+            - /url: /ai/agent-skills
+            - generic [ref=e778]: Agent Skills New
+        - listitem [ref=e779]:
+          - link "Angular CLI MCP Server setup" [ref=e780] [cursor=pointer]:
+            - /url: /ai/mcp
+        - listitem [ref=e782]:
+          - link "Angular AI Tutor" [ref=e783] [cursor=pointer]:
+            - /url: /ai/ai-tutor
+        - listitem [ref=e785]:
+          - link "Design Patterns" [ref=e786] [cursor=pointer]:
+            - /url: /ai/design-patterns
+        - listitem [ref=e788]:
+          - link "WebMCP" [ref=e789] [cursor=pointer]:
+            - /url: /ai/webmcp
+            - generic [ref=e790]: WebMCP New
+    - listitem [ref=e791]:
+      - generic "Developer Tools" [ref=e792]
+      - list [ref=e794]:
+        - listitem [ref=e795]:
+          - button "Angular CLI" [ref=e796] [cursor=pointer]: chevron_right
+        - listitem [ref=e798]:
+          - button "Libraries" [ref=e799] [cursor=pointer]: chevron_right
+        - listitem [ref=e801]:
+          - button "DevTools" [ref=e802] [cursor=pointer]: chevron_right
+        - listitem [ref=e804]:
+          - link "Language Service" [ref=e805] [cursor=pointer]:
+            - /url: /tools/language-service
+    - listitem [ref=e807]:
+      - generic "Best Practices" [ref=e808]
+      - list [ref=e810]:
+        - listitem [ref=e811]:
+          - link "Style Guide" [ref=e812] [cursor=pointer]:
+            - /url: /style-guide
+        - listitem [ref=e814]:
+          - link "Security" [ref=e815] [cursor=pointer]:
+            - /url: /best-practices/security
+        - listitem [ref=e817]:
+          - link "Accessibility" [ref=e818] [cursor=pointer]:
+            - /url: /best-practices/a11y
+        - listitem [ref=e820]:
+          - link "Unhandled errors in Angular" [ref=e821] [cursor=pointer]:
+            - /url: /best-practices/error-handling
+        - listitem [ref=e823]:
+          - button "Performance" [ref=e824] [cursor=pointer]: chevron_right
+        - listitem [ref=e826]:
+          - link "Keeping up-to-date" [ref=e827] [cursor=pointer]:
+            - /url: /update
+    - listitem [ref=e829]:
+      - generic "Developer Events" [ref=e830]
+      - list [ref=e832]:
+        - listitem [ref=e833]:
+          - link "Angular v22 Release" [ref=e834] [cursor=pointer]:
+            - /url: /events/v22
+            - generic [ref=e835]: Angular v22 Release New
+        - listitem [ref=e836]:
+          - link "Angular v21 Release" [ref=e837] [cursor=pointer]:
+            - /url: /events/v21
+    - listitem [ref=e839]:
+      - generic "Extended Ecosystem" [ref=e840]
+      - list [ref=e842]:
+        - listitem [ref=e843]:
+          - link "NgModules" [ref=e844] [cursor=pointer]:
+            - /url: /guide/ngmodules/overview
+        - listitem [ref=e846]:
+          - button "Legacy Animations" [ref=e847] [cursor=pointer]: chevron_right
+        - listitem [ref=e849]:
+          - button "Using RxJS with Angular" [ref=e850] [cursor=pointer]: chevron_right
+        - listitem [ref=e852]:
+          - button "Service Workers & PWAs" [ref=e853] [cursor=pointer]: chevron_right
+        - listitem [ref=e855]:
+          - link "Web workers" [ref=e856] [cursor=pointer]:
+            - /url: /ecosystem/web-workers
+        - listitem [ref=e858]:
+          - link "Custom build pipeline" [ref=e859] [cursor=pointer]:
+            - /url: /ecosystem/custom-build-pipeline
+        - listitem [ref=e861]:
+          - link "Tailwind" [ref=e862] [cursor=pointer]:
+            - /url: /guide/tailwind
+        - listitem [ref=e864]:
+          - link "Angular Fire" [ref=e865] [cursor=pointer]:
+            - /url: https://github.com/angular/angularfire#readme
+            - generic [ref=e866]: Angular Fire open_in_new
+        - listitem [ref=e867]:
+          - link "Google Maps" [ref=e868] [cursor=pointer]:
+            - /url: https://github.com/angular/components/tree/main/src/google-maps#readme
+            - generic [ref=e869]: Google Maps open_in_new
+        - listitem [ref=e870]:
+          - link "Google Pay" [ref=e871] [cursor=pointer]:
+            - /url: https://github.com/google-pay/google-pay-button#angular
+            - generic [ref=e872]: Google Pay open_in_new
+        - listitem [ref=e873]:
+          - link "YouTube player" [ref=e874] [cursor=pointer]:
+            - /url: https://github.com/angular/components/blob/main/src/youtube-player/README.md
+            - generic [ref=e875]: YouTube player open_in_new
+        - listitem [ref=e876]:
+          - link "Angular CDK" [ref=e877] [cursor=pointer]:
+            - /url: https://material.angular.dev/cdk/categories
+            - generic [ref=e878]: Angular CDK open_in_new
+        - listitem [ref=e879]:
+          - link "Angular Material" [ref=e880] [cursor=pointer]:
+            - /url: https://material.angular.dev/
+            - generic [ref=e881]: Angular Material open_in_new
+  - generic [ref=e235]:
+    - generic [ref=e237]:
+      - paragraph [ref=e240]: This site uses cookies from Google to deliver its services and to analyze traffic.
+      - generic [ref=e241]:
+        - link "Learn more about how Google uses cookies" [ref=e242] [cursor=pointer]:
+          - /url: https://policies.google.com/technologies/cookies
+          - text: Learn more Learn more Learn more
+        - button "Ok, Got it" [ref=e243] [cursor=pointer]: Ok, Got it Ok, Got it Ok, Got it
+    - main [ref=e883]:
+      - generic [ref=e886]:
+        - generic [ref=e887]:
+          - heading "What is Angular?" [level=1] [ref=e888]
+          - link "Edit this page" [ref=e889] [cursor=pointer]:
+            - /url: https://github.com/angular/angular/edit/main/adev/src/content/introduction/what-is-angular.md
+            - generic [aria-hidden] [ref=e890]: edit
+        - paragraph [ref=e891]: Angular is a web framework that empowers developers to build fast, reliable applications that users love.
+      - generic [ref=e902]: Maintained by a dedicated team at Google, Angular provides a broad suite of tools, APIs, and libraries to simplify and streamline your development workflow. Angular gives you a solid platform on which to build fast, reliable applications that scale with both the size of your team and the size of your codebase. Angular.dev is the official home for Angular documentation.
+      - generic [ref=e903]:
+        - heading "Want to see some code?" [level=6] [ref=e907]
+        - generic [ref=e909]:
+          - link [ref=e910] [cursor=pointer]:
+            - /url: essentials
+            - generic [ref=e911]:
+              - heading "Essentials" [level=3] [ref=e915]
+              - paragraph [ref=e916]: An overview of what it's like to use Angular
+          - link [ref=e917] [cursor=pointer]:
+            - /url: tutorials
+            - generic [ref=e918]:
+              - heading "Tutorials" [level=3] [ref=e923]
+              - paragraph [ref=e924]: Step-by-step instructions in your browser
+      - complementary [ref=e926]:
+        - navigation [ref=e927]:
+          - heading "On this page" [level=2] [ref=e929]
+          - list [ref=e930]:
+            - listitem [ref=e931]:
+              - link "Features that power your development" [ref=e932] [cursor=pointer]:
+                - /url: /overview#features-that-power-your-development
+            - listitem [ref=e933]:
+              - link "Develop applications faster than ever" [ref=e934] [cursor=pointer]:
+                - /url: /overview#develop-applications-faster-than-ever
+            - listitem [ref=e935]:
+              - link "Ship with confidence" [ref=e936] [cursor=pointer]:
+                - /url: /overview#ship-with-confidence
+            - listitem [ref=e937]:
+              - link "Works at any scale" [ref=e938] [cursor=pointer]:
+                - /url: /overview#works-at-any-scale
+            - listitem [ref=e939]:
+              - link "Open-source first" [ref=e940] [cursor=pointer]:
+                - /url: /overview#open-source-first
+            - listitem [ref=e941]:
+              - link "A thriving community" [ref=e942] [cursor=pointer]:
+                - /url: /overview#a-thriving-community
+        - button "Back to the top" [ref=e943] [cursor=pointer]:
+          - generic [aria-hidden] [ref=e944]: arrow_upward_alt
+          - text: Back to the top
+      - generic [ref=e945]:
+        - heading [level=2] [ref=e947]:
+          - link "Link to Features that power your development" [ref=e948] [cursor=pointer]:
+            - /url: /overview#features-that-power-your-development
+            - text: Features that power your development
+            - generic "Copy link to Features that power your development" [ref=e949]:
+              - generic [aria-hidden] [ref=e950]: 
+        - generic [ref=e975]:
+          - link "Components Angular components make it easy to split your code into well-encapsulated parts. Get started with Components" [ref=e976] [cursor=pointer]:
+            - /url: essentials/components
+            - generic [ref=e977]:
+              - heading "Components" [level=3] [ref=e983]
+              - paragraph [ref=e984]: Angular components make it easy to split your code into well-encapsulated parts.
+            - generic [ref=e985]: Get started with Components
+          - link "Angular Signals Our fine-grained reactivity model, combined with compile-time optimizations, simplifies development and helps build faster apps by default. Explore Angular Signals" [ref=e986] [cursor=pointer]:
+            - /url: essentials/signals
+            - generic [ref=e987]:
+              - heading "Angular Signals" [level=3] [ref=e994]
+              - paragraph [ref=e995]: Our fine-grained reactivity model, combined with compile-time optimizations, simplifies development and helps build faster apps by default.
+            - generic [ref=e996]: Explore Angular Signals
+          - link "Server-side rendering Angular supports both server-side rendering (SSR) and static site generation (SSG) along with full DOM hydration. Read about SSR" [ref=e997] [cursor=pointer]:
+            - /url: guide/ssr
+            - generic [ref=e998]:
+              - heading "Server-side rendering" [level=3] [ref=e1005]
+              - paragraph [ref=e1006]: Angular supports both server-side rendering (SSR) and static site generation (SSG) along with full DOM hydration.
+            - generic [ref=e1007]: Read about SSR
+          - link "Dependency injection Easily share code across components throughout your entire application. Explore Dependency Injection" [ref=e1008] [cursor=pointer]:
+            - /url: essentials/dependency-injection
+            - generic [ref=e1009]:
+              - heading "Dependency injection" [level=3] [ref=e1013]
+              - paragraph [ref=e1014]: Easily share code across components throughout your entire application.
+            - generic [ref=e1015]: Explore Dependency Injection
+          - link "Angular Routing Provides a feature-rich navigation toolkit, including support for route guards, data resolution, lazy-loading, and much more. Explore Angular Routing" [ref=e1016] [cursor=pointer]:
+            - /url: guide/routing
+            - generic [ref=e1017]:
+              - heading "Angular Routing" [level=3] [ref=e1021]
+              - paragraph [ref=e1022]: Provides a feature-rich navigation toolkit, including support for route guards, data resolution, lazy-loading, and much more.
+            - generic [ref=e1023]: Explore Angular Routing
+          - link "Forms in Angular Provides a standardized system for form participation and validation. Explore Forms" [ref=e1024] [cursor=pointer]:
+            - /url: guide/forms
+            - generic [ref=e1025]:
+              - heading "Forms in Angular" [level=3] [ref=e1029]
+              - paragraph [ref=e1030]: Provides a standardized system for form participation and validation.
+            - generic [ref=e1031]: Explore Forms
+      - generic [ref=e1032]:
+        - heading [level=2] [ref=e1034]:
+          - link "Link to Develop applications faster than ever" [ref=e1035] [cursor=pointer]:
+            - /url: /overview#develop-applications-faster-than-ever
+            - text: Develop applications faster than ever
+            - generic "Copy link to Develop applications faster than ever" [ref=e1036]:
+              - generic [aria-hidden] [ref=e1037]: 
+        - generic [ref=e1050]:
+          - link "CLI Angular CLI gets your project running in under a minute with the commands you need to grow into a deployed production application. Angular CLI" [ref=e1051] [cursor=pointer]:
+            - /url: tools/cli
+            - generic [ref=e1052]:
+              - heading "CLI" [level=3] [ref=e1059]
+              - paragraph [ref=e1060]: Angular CLI gets your project running in under a minute with the commands you need to grow into a deployed production application.
+            - generic [ref=e1061]: Angular CLI
+          - link "DevTools Angular DevTools sits alongside your browser's developer tools. It helps debug and analyze your app, including a component tree inspector, dependency injection tree view, and custom performance profiling flame chart. Angular DevTools" [ref=e1062] [cursor=pointer]:
+            - /url: tools/devtools
+            - generic [ref=e1063]:
+              - heading "DevTools" [level=3] [ref=e1068]
+              - paragraph [ref=e1069]: Angular DevTools sits alongside your browser's developer tools. It helps debug and analyze your app, including a component tree inspector, dependency injection tree view, and custom performance profiling flame chart.
+            - generic [ref=e1070]: Angular DevTools
+          - link "ng update Angular CLI's ng update runs automated code transformations that automatically handle routine breaking changes, dramatically simplifying major version updates. Keeping up with the latest version keeps your app as fast and secure as possible. ng update" [ref=e1071] [cursor=pointer]:
+            - /url: update
+            - generic [ref=e1072]:
+              - heading "ng update" [level=3] [ref=e1076]
+              - paragraph [ref=e1077]:
+                - text: Angular CLI's
+                - code [ref=e1078]: ng update
+                - text: runs automated code transformations that automatically handle routine breaking changes, dramatically simplifying major version updates. Keeping up with the latest version keeps your app as fast and secure as possible.
+            - generic [ref=e1079]: ng update
+          - link "Language Service Angular's IDE language service powers code completion, navigation, refactoring, and real-time diagnostics in your favorite editor. Language Service" [ref=e1080] [cursor=pointer]:
+            - /url: tools/language-service
+            - generic [ref=e1081]:
+              - heading "Language Service" [level=3] [ref=e1085]
+              - paragraph [ref=e1086]: Angular's IDE language service powers code completion, navigation, refactoring, and real-time diagnostics in your favorite editor.
+            - generic [ref=e1087]: Language Service
+      - generic [ref=e1088]:
+        - heading [level=2] [ref=e1090]:
+          - link "Link to Ship with confidence" [ref=e1091] [cursor=pointer]:
+            - /url: /overview#ship-with-confidence
+            - text: Ship with confidence
+            - generic "Copy link to Ship with confidence" [ref=e1092]:
+              - generic [aria-hidden] [ref=e1093]: 
+        - generic [ref=e1106]:
+          - link "Verified commit-by-commit against Google's colossal monorepo Every Angular commit is checked against hundreds of thousands of tests in Google's internal code repository, representing countless real-world scenarios. Angular is committed to stability for some of Google’s largest products, including Google Cloud. This commitment ensures changes are well-tested, backwards compatible, and include migration tools whenever possible. Learn about Google's monorepo" [ref=e1107] [cursor=pointer]:
+            - /url: https://cacm.acm.org/research/why-google-stores-billions-of-lines-of-code-in-a-single-repository/
+            - generic [ref=e1108]:
+              - heading "Verified commit-by-commit against Google's colossal monorepo" [level=3] [ref=e1109]
+              - paragraph [ref=e1110]: Every Angular commit is checked against hundreds of thousands of tests in Google's internal code repository, representing countless real-world scenarios.
+              - paragraph [ref=e1111]: Angular is committed to stability for some of Google’s largest products, including Google Cloud. This commitment ensures changes are well-tested, backwards compatible, and include migration tools whenever possible.
+            - generic [ref=e1112]: Learn about Google's monorepo
+          - link "Clear support policies and predictable release schedule Angular's predictable, time-based release schedule gives your organization confidence in the stability and backwards compatibility of the framework. Long Term Support (LTS) windows make sure you get critical security fixes when you need them. First-party update tools, guides and automated migration schematics help keep your apps up-to-date with the latest advancements to the framework and the web platform. Versioning & releasing" [ref=e1113] [cursor=pointer]:
+            - /url: reference/releases
+            - generic [ref=e1114]:
+              - heading "Clear support policies and predictable release schedule" [level=3] [ref=e1115]
+              - paragraph [ref=e1116]: Angular's predictable, time-based release schedule gives your organization confidence in the stability and backwards compatibility of the framework. Long Term Support (LTS) windows make sure you get critical security fixes when you need them. First-party update tools, guides and automated migration schematics help keep your apps up-to-date with the latest advancements to the framework and the web platform.
+            - generic [ref=e1117]: Versioning & releasing
+      - generic [ref=e1118]:
+        - heading [level=2] [ref=e1120]:
+          - link "Link to Works at any scale" [ref=e1121] [cursor=pointer]:
+            - /url: /overview#works-at-any-scale
+            - text: Works at any scale
+            - generic "Copy link to Works at any scale" [ref=e1122]:
+              - generic [aria-hidden] [ref=e1123]: 
+        - generic [ref=e1150]:
+          - link "Reach users everywhere with internationalization support Angular's internationalization features handle message translations and formatting, including support for unicode standard ICU syntax. Internationalization" [ref=e1151] [cursor=pointer]:
+            - /url: guide/i18n
+            - generic [ref=e1152]:
+              - heading "Reach users everywhere with internationalization support" [level=3] [ref=e1153]
+              - paragraph [ref=e1154]: Angular's internationalization features handle message translations and formatting, including support for unicode standard ICU syntax.
+            - generic [ref=e1155]: Internationalization
+          - link "Protect your users with security by default In collaboration with Google's world-class security engineers, Angular aims to make development safe by default. Built-in security features, including HTML sanitization and trusted type support, help protect your users from common vulnerabilities like cross-site scripting and cross-site request forgery. Security" [ref=e1156] [cursor=pointer]:
+            - /url: best-practices/security
+            - generic [ref=e1157]:
+              - heading "Protect your users with security by default" [level=3] [ref=e1158]
+              - paragraph [ref=e1159]: In collaboration with Google's world-class security engineers, Angular aims to make development safe by default. Built-in security features, including HTML sanitization and trusted type support, help protect your users from common vulnerabilities like cross-site scripting and cross-site request forgery.
+            - generic [ref=e1160]: Security
+          - link "Keep large teams productive with Vite and esbuild Angular CLI includes a fast, modern build pipeline using Vite and esbuild. Developers report building projects with hundreds of thousands of lines of code in less than a minute. Vite and esbuild" [ref=e1161] [cursor=pointer]:
+            - /url: tools/cli/build-system-migration
+            - generic [ref=e1162]:
+              - heading "Keep large teams productive with Vite and esbuild" [level=3] [ref=e1163]
+              - paragraph [ref=e1164]: Angular CLI includes a fast, modern build pipeline using Vite and esbuild. Developers report building projects with hundreds of thousands of lines of code in less than a minute.
+            - generic [ref=e1165]: Vite and esbuild
+          - generic [ref=e1167]:
+            - heading "Proven in some of Google's largest web apps" [level=3] [ref=e1168]
+            - paragraph [ref=e1169]:
+              - text: Large Google products build on top of Angular's architecture and help develop new features that further improve Angular's scalability, from
+              - link "Google Fonts " [ref=e1170] [cursor=pointer]:
+                - /url: https://fonts.google.com/
+              - text: to
+              - link "Google Cloud " [ref=e1171] [cursor=pointer]:
+                - /url: https://console.cloud.google.com
+              - text: .
+      - generic [ref=e1172]:
+        - heading [level=2] [ref=e1174]:
+          - link "Link to Open-source first" [ref=e1175] [cursor=pointer]:
+            - /url: /overview#open-source-first
+            - text: Open-source first
+            - generic "Copy link to Open-source first" [ref=e1176]:
+              - generic [aria-hidden] [ref=e1177]: 
+        - generic [ref=e1192]:
+          - link "Made in the open on GitHub Curious what we’re working on? Every PR and commit is available on our GitHub. Run into an issue or bug? We triage GitHub issues regularly to ensure we’re responsive and engaged with our community, and solving the real world problems you’re facing. Star our GitHub" [ref=e1193] [cursor=pointer]:
+            - /url: https://github.com/angular/angular
+            - generic [ref=e1194]:
+              - heading "Made in the open on GitHub" [level=3] [ref=e1195]
+              - paragraph [ref=e1196]: Curious what we’re working on? Every PR and commit is available on our GitHub. Run into an issue or bug? We triage GitHub issues regularly to ensure we’re responsive and engaged with our community, and solving the real world problems you’re facing.
+            - generic [ref=e1197]: Star our GitHub
+          - link "Built with transparency Our team publishes a public roadmap of our current and future work and values your feedback. We publish Request for Comments (RFCs) to collect feedback on larger feature changes and ensure the community voice is heard while shaping the future direction of Angular. Read our public roadmap" [ref=e1198] [cursor=pointer]:
+            - /url: roadmap
+            - generic [ref=e1199]:
+              - heading "Built with transparency" [level=3] [ref=e1200]
+              - paragraph [ref=e1201]: Our team publishes a public roadmap of our current and future work and values your feedback. We publish Request for Comments (RFCs) to collect feedback on larger feature changes and ensure the community voice is heard while shaping the future direction of Angular.
+            - generic [ref=e1202]: Read our public roadmap
+      - generic [ref=e1203]:
+        - heading [level=2] [ref=e1205]:
+          - link "Link to A thriving community" [ref=e1206] [cursor=pointer]:
+            - /url: /overview#a-thriving-community
+            - text: A thriving community
+            - generic "Copy link to A thriving community" [ref=e1207]:
+              - generic [aria-hidden] [ref=e1208]: 
+        - generic [ref=e1235]:
+          - link "Courses, blogs and resources Our community is composed of talented developers, writers, instructors, podcasters, and more. The Google for Developers library is just a sample of the high quality resources available for new and experienced developers to continue developing. Check out DevLibrary" [ref=e1236] [cursor=pointer]:
+            - /url: https://devlibrary.withgoogle.com/products/angular?sort=added
+            - generic [ref=e1237]:
+              - heading "Courses, blogs and resources" [level=3] [ref=e1238]
+              - paragraph [ref=e1239]: Our community is composed of talented developers, writers, instructors, podcasters, and more. The Google for Developers library is just a sample of the high quality resources available for new and experienced developers to continue developing.
+            - generic [ref=e1240]: Check out DevLibrary
+          - link "Open Source We are thankful for the open source contributors who make Angular a better framework for everyone. From fixing a typo in the docs, to adding major features, we encourage anyone interested to get started on our GitHub. Contribute to Angular" [ref=e1241] [cursor=pointer]:
+            - /url: https://github.com/angular/angular/blob/main/CONTRIBUTING.md
+            - generic [ref=e1242]:
+              - heading "Open Source" [level=3] [ref=e1243]
+              - paragraph [ref=e1244]: We are thankful for the open source contributors who make Angular a better framework for everyone. From fixing a typo in the docs, to adding major features, we encourage anyone interested to get started on our GitHub.
+            - generic [ref=e1245]: Contribute to Angular
+          - link "Community partnerships Our team partners with individuals, educators, and enterprises to ensure we consistently are supporting developers. Angular Google Developer Experts (GDEs) represent community leaders around the world educating, organizing, and developing with Angular. Enterprise partnerships help ensure that Angular scales well for technology industry leaders. Meet the Angular GDEs" [ref=e1246] [cursor=pointer]:
+            - /url: https://developers.google.com/community/experts/directory?specialization=angular
+            - generic [ref=e1247]:
+              - heading "Community partnerships" [level=3] [ref=e1248]
+              - paragraph [ref=e1249]: Our team partners with individuals, educators, and enterprises to ensure we consistently are supporting developers. Angular Google Developer Experts (GDEs) represent community leaders around the world educating, organizing, and developing with Angular. Enterprise partnerships help ensure that Angular scales well for technology industry leaders.
+            - generic [ref=e1250]: Meet the Angular GDEs
+          - generic [ref=e1252]:
+            - heading "Partnering with other Google technologies" [level=3] [ref=e1253]
+            - paragraph [ref=e1254]: Angular partners closely with other Google technologies and teams to improve the web.
+            - paragraph [ref=e1255]:
+              - text: Our ongoing partnership with Chrome’s Aurora actively explores improvements to user experience across the web, developing built-in performance optimizations like
+              - code [ref=e1256]: NgOptimizedImage
+              - text: and improvements to Angular’s Core Web Vitals.
+            - paragraph [ref=e1257]:
+              - text: We are also working with
+              - link "Firebase " [ref=e1258] [cursor=pointer]:
+                - /url: https://firebase.google.com/
+              - text: ","
+              - link "TensorFlow " [ref=e1259] [cursor=pointer]:
+                - /url: https://www.tensorflow.org/
+              - text: ","
+              - link "Flutter " [ref=e1260] [cursor=pointer]:
+                - /url: https://flutter.dev/
+              - text: ","
+              - link "Material Design " [ref=e1261] [cursor=pointer]:
+                - /url: https://m3.material.io/
+              - text: ", and"
+              - link "Google Cloud " [ref=e1262] [cursor=pointer]:
+                - /url: https://cloud.google.com/
+              - text: to ensure we provide meaningful integrations across the developer workflow.
+      - generic [ref=e1263]:
+        - text: check_circle
+        - heading "Join the momentum!" [level=3] [ref=e1264]
+        - navigation [ref=e1265]:
+          - link "Read Angular's roadmap" [ref=e1266] [cursor=pointer]:
+            - /url: roadmap
+          - link "Try out our playground" [ref=e1267] [cursor=pointer]:
+            - /url: playground
+          - link "Learn with tutorials" [ref=e1268] [cursor=pointer]:
+            - /url: tutorials
+          - link "Watch our YouTube course " [ref=e1269] [cursor=pointer]:
+            - /url: https://youtube.com/playlist?list=PL1w1q3fL4pmj9k1FrJ3Pe91EPub2_h4jF
+          - link "Reference our APIs" [ref=e1270] [cursor=pointer]:
+            - /url: api
+    - contentinfo [ref=e632]:
+      - generic [ref=e633]:
+        - generic [ref=e634]:
+          - generic [ref=e635]:
+            - heading "Social Media" [level=2] [ref=e636]
+            - list [ref=e637]:
+              - listitem [ref=e638]:
+                - link "Blog" [ref=e639] [cursor=pointer]:
+                  - /url: https://blog.angular.dev
+              - listitem [ref=e640]:
+                - link "X (formerly Twitter)" [ref=e641] [cursor=pointer]:
+                  - /url: https://x.com/angular
+              - listitem [ref=e642]:
+                - link "Bluesky" [ref=e643] [cursor=pointer]:
+                  - /url: https://bsky.app/profile/angular.dev
+              - listitem [ref=e644]:
+                - link "YouTube" [ref=e645] [cursor=pointer]:
+                  - /url: https://www.youtube.com/angular
+              - listitem [ref=e646]:
+                - link "Discord" [ref=e647] [cursor=pointer]:
+                  - /url: https://discord.gg/angular
+              - listitem [ref=e648]:
+                - link "GitHub" [ref=e649] [cursor=pointer]:
+                  - /url: https://github.com/angular/angular
+              - listitem [ref=e650]:
+                - link "Stack Overflow" [ref=e651] [cursor=pointer]:
+                  - /url: https://stackoverflow.com/questions/tagged/angular
+          - generic [ref=e652]:
+            - heading "Community" [level=2] [ref=e653]
+            - list [ref=e654]:
+              - listitem [ref=e655]:
+                - link "Contribute" [ref=e656] [cursor=pointer]:
+                  - /url: https://github.com/angular/angular/blob/main/CONTRIBUTING.md
+              - listitem [ref=e657]:
+                - link "Code of Conduct" [ref=e658] [cursor=pointer]:
+                  - /url: https://github.com/angular/code-of-conduct/blob/main/CODE_OF_CONDUCT.md
+              - listitem [ref=e659]:
+                - link "Report Issues" [ref=e660] [cursor=pointer]:
+                  - /url: https://github.com/angular/angular/issues
+              - listitem [ref=e661]:
+                - link "Google's DevLibrary" [ref=e662] [cursor=pointer]:
+                  - /url: https://devlibrary.withgoogle.com/products/angular?sort=updated
+              - listitem [ref=e663]:
+                - link "Angular Google Developer Experts" [ref=e664] [cursor=pointer]:
+                  - /url: https://developers.google.com/community/experts/directory?specialization=angular
+          - generic [ref=e665]:
+            - heading "Resources" [level=2] [ref=e666]
+            - list [ref=e667]:
+              - listitem [ref=e668]:
+                - link "Press Kit" [ref=e669] [cursor=pointer]:
+                  - /url: /press-kit
+              - listitem [ref=e670]:
+                - link "Roadmap" [ref=e671] [cursor=pointer]:
+                  - /url: /roadmap
+          - generic [ref=e672]:
+            - heading "Community translations" [level=2] [ref=e673]
+            - list [ref=e674]:
+              - listitem [ref=e675]:
+                - link "Azərbaycanca" [ref=e676] [cursor=pointer]:
+                  - /url: https://angular.az/
+              - listitem [ref=e677]:
+                - link "Español" [ref=e678] [cursor=pointer]:
+                  - /url: https://docs.angular.lat/
+              - listitem [ref=e679]:
+                - link "Français" [ref=e680] [cursor=pointer]:
+                  - /url: https://docs.angulardevs.fr/
+              - listitem [ref=e681]:
+                - link "Oʻzbekcha" [ref=e682] [cursor=pointer]:
+                  - /url: https://ilyoskhuja.github.io/angular-uz/
+              - listitem [ref=e683]:
+                - link "Türkçe" [ref=e684] [cursor=pointer]:
+                  - /url: https://angular-docs.tr/
+              - listitem [ref=e685]:
+                - link "Русский" [ref=e686] [cursor=pointer]:
+                  - /url: https://angular-docs.ru/
+              - listitem [ref=e687]:
+                - link "한국어" [ref=e688] [cursor=pointer]:
+                  - /url: https://angular.kr/
+              - listitem [ref=e689]:
+                - link "日本語版" [ref=e690] [cursor=pointer]:
+                  - /url: https://angular.jp/
+              - listitem [ref=e691]:
+                - link "简体中文版" [ref=e692] [cursor=pointer]:
+                  - /url: https://angular.cn/
+              - listitem [ref=e693]:
+                - link "正體中文版" [ref=e694] [cursor=pointer]:
+                  - /url: https://dev.angular.tw/
+        - paragraph [ref=e695]:
+          - text: Super-powered by Google ©2010-2026. Code licensed under an
+          - link "MIT-style License" [ref=e696] [cursor=pointer]:
+            - /url: /license
+          - text: . Documentation licensed under
+          - link "CC BY 4.0" [ref=e697] [cursor=pointer]:
+            - /url: https://creativecommons.org/licenses/by/4.0/
+          - text: . Built by Angular at v22.3.3+sha-82eacbd.

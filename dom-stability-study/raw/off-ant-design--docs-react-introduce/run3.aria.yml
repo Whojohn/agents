@@ -1,0 +1,648 @@
+- banner:
+  - heading "logo Ant Design" [level=1]:
+    - link "logo Ant Design":
+      - /url: /
+      - img "logo"
+      - text: Ant Design
+  - img "Search"
+  - textbox "Type keywords..."
+  - menu:
+    - menuitem "Design":
+      - link "Design":
+        - /url: /docs/spec/introduce
+    - menuitem "Development":
+      - link "Development":
+        - /url: /docs/react/introduce
+    - menuitem "Components":
+      - link "Components":
+        - /url: /components/overview/
+    - menuitem "Blog":
+      - link "Blog":
+        - /url: /docs/blog/v5-ood
+    - menuitem "Resources":
+      - link "Resources":
+        - /url: /docs/resources
+  - link "YouMind":
+    - /url: https://youmind.com?utm_source=ant-design
+    - img "YouMind"
+  - link "TRACTIAN":
+    - /url: https://tractian.com?utm_source=ant-design
+    - img "TRACTIAN"
+  - link "LobeHub":
+    - /url: https://lobehub.com?utm_source=ant-design
+    - img "LobeHub"
+  - link "CodeRabbit":
+    - /url: https://coderabbit.ai?utm_source=ant-design
+    - img "CodeRabbit"
+  - text: 6.7.3
+  - combobox
+  - button "中 En"
+  - button "RTL Switch Button":
+    - img:
+      - img "Direction Icon"
+  - button:
+    - img
+  - link "github":
+    - /url: https://github.com/ant-design/ant-design
+    - button "github":
+      - img "github"
+- main:
+  - menu:
+    - menuitem "Ant Design of React":
+      - link "Ant Design of React":
+        - /url: /docs/react/introduce
+    - menuitem "Changelog v6.7.3":
+      - link "Changelog v6.7.3":
+        - /url: /changelog
+    - text: Basic Usage
+    - group:
+      - menuitem "Getting Started":
+        - link "Getting Started":
+          - /url: /docs/react/getting-started
+      - menuitem "Usage with Vite":
+        - link "Usage with Vite":
+          - /url: /docs/react/use-with-vite
+      - menuitem "Usage with Next.js UPDATED":
+        - link "Usage with Next.js UPDATED":
+          - /url: /docs/react/use-with-next
+      - menuitem "Usage with Umi":
+        - link "Usage with Umi":
+          - /url: /docs/react/use-with-umi
+      - menuitem "Usage with Rsbuild":
+        - link "Usage with Rsbuild":
+          - /url: /docs/react/use-with-rsbuild
+      - menuitem "Usage with Farm":
+        - link "Usage with Farm":
+          - /url: /docs/react/use-with-farm
+      - menuitem "Usage with Refine":
+        - link "Usage with Refine":
+          - /url: /docs/react/use-with-refine
+    - text: Others
+    - group:
+      - menuitem "Sponsor":
+        - link "Sponsor":
+          - /url: /docs/react/sponsor
+    - text: AI
+    - group:
+      - menuitem "For Agents NEW":
+        - link "For Agents NEW":
+          - /url: /docs/react/for-agents
+      - menuitem "design.md NEW":
+        - link "design.md NEW":
+          - /url: /docs/react/design-md
+      - menuitem "LLMs.txt NEW":
+        - link "LLMs.txt NEW":
+          - /url: /docs/react/llms
+      - menuitem "MCP Server NEW":
+        - link "MCP Server NEW":
+          - /url: /docs/react/mcp
+      - menuitem "CLI NEW":
+        - link "CLI NEW":
+          - /url: /docs/react/cli
+    - text: Advanced
+    - group:
+      - menuitem "Customize Theme":
+        - link "Customize Theme":
+          - /url: /docs/react/customize-theme
+      - menuitem "CSS Compatible":
+        - link "CSS Compatible":
+          - /url: /docs/react/compatible-style
+      - menuitem "Server Side Rendering":
+        - link "Server Side Rendering":
+          - /url: /docs/react/server-side-rendering
+      - menuitem "Use custom date library":
+        - link "Use custom date library":
+          - /url: /docs/react/use-custom-date-library
+      - menuitem "Internationalization":
+        - link "Internationalization":
+          - /url: /docs/react/i18n
+      - menuitem "Common Props":
+        - link "Common Props":
+          - /url: /docs/react/common-props
+    - text: Migration
+    - group:
+      - menuitem "From v5 to v6":
+        - link "From v5 to v6":
+          - /url: /docs/react/migration-v6
+    - text: Other
+    - group:
+      - menuitem "Third-Party Libraries":
+        - link "Third-Party Libraries":
+          - /url: /docs/react/recommendation
+      - menuitem "Contributing":
+        - link "Contributing":
+          - /url: /docs/react/contributing
+      - menuitem "FAQ":
+        - link "FAQ":
+          - /url: /docs/react/faq
+  - link "✨ Features":
+    - /url: "#features"
+  - link "Environment Support":
+    - /url: "#environment-support"
+  - link "Version":
+    - /url: "#version"
+  - link "Installation":
+    - /url: "#installation"
+  - link "Using npm or yarn or pnpm or bun":
+    - /url: "#using-npm-or-yarn-or-pnpm-or-bun"
+  - link "Import in Browser":
+    - /url: "#import-in-browser"
+  - link "Usage":
+    - /url: "#usage"
+  - link "Use modularized antd":
+    - /url: "#use-modularized-antd"
+  - link "TypeScript":
+    - /url: "#typescript"
+  - link "Links":
+    - /url: "#links"
+  - link "Non-React Implementations":
+    - /url: "#non-react-implementations"
+  - link "Companies using antd":
+    - /url: "#companies-using-antd"
+  - link "Contributing":
+    - /url: "#contributing"
+  - link "Need Help?":
+    - /url: "#need-help"
+  - article:
+    - heading "Ant Design of React" [level=1]
+    - table:
+      - rowgroup:
+        - row "Docs edit Edit this page file-text LLMs.md":
+          - cell "Docs edit Edit this page file-text LLMs.md":
+            - text: Docs
+            - link "edit Edit this page":
+              - /url: https://github.com/ant-design/ant-design/edit/master/docs/react/introduce.en-US.md
+              - img "edit"
+              - text: Edit this page
+            - link "file-text LLMs.md":
+              - /url: /docs/react/introduce.md
+              - img "file-text"
+              - text: LLMs.md
+    - separator
+    - paragraph:
+      - text: Following the Ant Design specification, we developed a React UI library
+      - code: antd
+      - text: ( Pronunciation
+      - img "sound"
+      - text: ) that contains a set of high quality components and demos for building rich, interactive user interfaces.
+    - img
+    - text: +
+    - img
+    - separator
+    - heading "✨ Features" [level=2]
+    - list:
+      - listitem: 🌈 Enterprise-class UI designed for web applications.
+      - listitem: 📦 A set of high-quality React components out of the box.
+      - listitem: 🛡 Written in TypeScript with predictable static types.
+      - listitem: ⚙️ Whole package of design resources and development tools.
+      - listitem: 🌍 Internationalization support for dozens of languages.
+      - listitem: 🎨 Powerful theme customization in every detail.
+    - heading "Environment Support" [level=2]
+    - list:
+      - listitem: Modern browsers
+      - listitem: Server-side Rendering
+      - listitem:
+        - link "Electron":
+          - /url: https://www.electronjs.org/
+    - table:
+      - rowgroup:
+        - row "Edge Edge Firefox Firefox Chrome Chrome Safari Safari Opera Opera Electron Electron":
+          - columnheader "Edge Edge":
+            - link "Edge":
+              - /url: https://godban.github.io/browsers-support-badges/
+              - img "Edge"
+            - text: Edge
+          - columnheader "Firefox Firefox":
+            - link "Firefox":
+              - /url: https://godban.github.io/browsers-support-badges/
+              - img "Firefox"
+            - text: Firefox
+          - columnheader "Chrome Chrome":
+            - link "Chrome":
+              - /url: https://godban.github.io/browsers-support-badges/
+              - img "Chrome"
+            - text: Chrome
+          - columnheader "Safari Safari":
+            - link "Safari":
+              - /url: https://godban.github.io/browsers-support-badges/
+              - img "Safari"
+            - text: Safari
+          - columnheader "Opera Opera":
+            - link "Opera":
+              - /url: https://godban.github.io/browsers-support-badges/
+              - img "Opera"
+            - text: Opera
+          - columnheader "Electron Electron":
+            - link "Electron":
+              - /url: https://godban.github.io/browsers-support-badges/
+              - img "Electron"
+            - text: Electron
+      - rowgroup:
+        - row "Edge last 2 versions last 2 versions last 2 versions last 2 versions last 2 versions":
+          - cell "Edge"
+          - cell "last 2 versions"
+          - cell "last 2 versions"
+          - cell "last 2 versions"
+          - cell "last 2 versions"
+          - cell "last 2 versions"
+    - blockquote:
+      - paragraph:
+        - text: Dropped support of IE8 after
+        - code: antd 2.0
+        - text: . Dropped support of React 15 and IE9/10 after
+        - code: antd 4.0
+        - text: . Dropped support of IE after
+        - code: antd 5.0
+        - text: . Dropped support of React 16/17 after
+        - code: antd 6.0
+        - text: .
+    - heading "Version" [level=2]
+    - list:
+      - listitem:
+        - text: "Stable:"
+        - link "npm package":
+          - /url: https://www.npmjs.org/package/antd
+          - img "npm package"
+    - paragraph:
+      - text: "You can subscribe to this feed for new version notifications:"
+      - link "https://github.com/ant-design/ant-design/releases.atom":
+        - /url: https://github.com/ant-design/ant-design/releases.atom
+    - heading "Installation" [level=2]
+    - heading "Using npm or yarn or pnpm or bun" [level=3]
+    - paragraph:
+      - strong:
+        - text: We recommend using
+        - link "npm":
+          - /url: https://www.npmjs.com/
+        - text: or
+        - link "yarn":
+          - /url: https://github.com/yarnpkg/yarn/
+        - text: or
+        - link "pnpm":
+          - /url: https://pnpm.io/
+        - text: or
+        - link "bun":
+          - /url: https://bun.sh/
+        - text: to install
+      - text: ", it not only makes development easier, but also allow you to take advantage of the rich ecosystem of JavaScript packages and tooling."
+    - tablist:
+      - tab "npm icon npm" [selected]:
+        - img "npm icon"
+        - text: npm
+      - tab "yarn"
+      - tab "pnpm"
+      - tab "Bun Logo Bun":
+        - img "Bun Logo"
+        - text: Bun
+    - tabpanel "npm icon npm": bash $ npm install antd --save
+    - paragraph:
+      - text: If you are in a bad network environment, you can try other registries and tools like
+      - link "cnpm":
+        - /url: https://github.com/cnpm/cnpm
+      - text: .
+    - heading "Import in Browser" [level=3]
+    - paragraph:
+      - text: Add
+      - code: script
+      - text: and
+      - code: link
+      - text: tags in your browser and use the global variable
+      - code: antd
+      - text: .
+    - paragraph:
+      - text: We provide
+      - code: antd.js
+      - text: and
+      - code: antd.min.js
+      - code: reset.css
+      - text: under
+      - link "dist":
+        - /url: https://unpkg.com/browse/antd@5.0.0/dist/
+      - text: folder in antd's npm package. You can also download these files directly from
+      - link "CDNJS":
+        - /url: https://cdnjs.com/libraries/antd
+        - img "CDNJS"
+      - text: ","
+      - link:
+        - /url: https://www.jsdelivr.com/package/npm/antd
+      - text: or
+      - link "unpkg":
+        - /url: https://unpkg.com/antd/dist
+      - text: .
+    - blockquote:
+      - paragraph:
+        - strong: We strongly discourage loading the entire files
+        - text: this will add bloat to your application and make it more difficult to receive bugfixes and updates. Antd is intended to be used in conjunction with a build tool, such as
+        - link "webpack":
+          - /url: https://webpack.github.io/
+        - text: ", which will make it easy to import only the parts of antd that you are using."
+    - blockquote:
+      - paragraph:
+        - text: "Note: You should import"
+        - code: react
+        - text: ","
+        - code: react-dom
+        - text: ","
+        - code: dayjs
+        - text: before using
+        - code: antd.js
+        - text: .
+    - heading "Usage" [level=2]
+    - text: "jsx import React from 'react'; import { DatePicker } from 'antd'; const App = () => { return <DatePicker />; }; export default App;"
+    - heading "Use modularized antd" [level=3]
+    - paragraph:
+      - code: antd
+      - text: supports ES modules tree shaking by default.
+    - heading "TypeScript" [level=3]
+    - paragraph:
+      - code: antd
+      - text: provides a built-in ts definition, don't install
+      - code: "@types/antd"
+      - text: .
+    - heading "Links" [level=2]
+    - list:
+      - listitem:
+        - link "China Mirrors":
+          - /url: https://github.com/ant-design/ant-design/issues/25661
+      - listitem:
+        - link "Components":
+          - /url: /components/overview
+      - listitem:
+        - link "Change Log":
+          - /url: /changelog
+      - listitem:
+        - link "rc-components":
+          - /url: https://react-component.github.io/
+      - listitem:
+        - link "Ant Design Icons":
+          - /url: https://github.com/ant-design/ant-design-icons
+      - listitem:
+        - link "Ant Design Colors":
+          - /url: https://github.com/ant-design/ant-design-colors
+      - listitem:
+        - link "🆕 Ant Design X":
+          - /url: https://x.ant.design/index-cn
+      - listitem:
+        - link "Ant Design Pro":
+          - /url: https://pro.ant.design/
+      - listitem:
+        - link "Pro Components":
+          - /url: https://procomponents.ant.design
+      - listitem:
+        - link "Ant Design Mobile":
+          - /url: https://mobile.ant.design
+      - listitem:
+        - link "Ant Design Mini":
+          - /url: https://mini.ant.design
+      - listitem:
+        - link "Ant Design Charts":
+          - /url: https://charts.ant.design
+      - listitem:
+        - link "Ant Design Web3":
+          - /url: https://web3.ant.design
+      - listitem:
+        - link "🤖 Ant Design CLI":
+          - /url: https://github.com/ant-design/ant-design-cli
+      - listitem:
+        - link "Landing Pages":
+          - /url: https://landing.ant.design
+      - listitem:
+        - link "Ant Motion":
+          - /url: https://motion.ant.design
+      - listitem:
+        - link "Scaffold Market":
+          - /url: https://scaffold.ant.design
+      - listitem:
+        - link "Developer Instruction":
+          - /url: https://github.com/ant-design/ant-design/wiki/Development
+      - listitem:
+        - link "Versioning Release Note":
+          - /url: https://github.com/ant-design/ant-design/wiki/%E8%BD%AE%E5%80%BC%E8%A7%84%E5%88%99%E5%92%8C%E7%89%88%E6%9C%AC%E5%8F%91%E5%B8%83%E6%B5%81%E7%A8%8B
+      - listitem:
+        - link "FAQ":
+          - /url: /docs/react/faq
+      - listitem:
+        - link "CodeSandbox Template":
+          - /url: https://u.ant.design/reproduce
+        - text: for bug reports
+      - listitem:
+        - link "Awesome Ant Design":
+          - /url: https://github.com/websemantics/awesome-ant-design
+      - listitem:
+        - link "Customize Theme":
+          - /url: /docs/react/customize-theme
+      - listitem:
+        - link "How to Apply for Being A Collaborator":
+          - /url: https://github.com/ant-design/ant-design/wiki/Collaborators#how-to-apply-for-being-a-collaborator
+    - heading "Non-React Implementations" [level=2]
+    - paragraph:
+      - text: React is used to encapsulate a library of components which embody our design language. We welcome the community to implement our design system
+      - link "in other front-end frameworks":
+        - /url: /docs/spec/introduce#front-end-implementation
+      - text: of their choice.
+    - heading "Companies using antd" [level=2]
+    - paragraph:
+      - text: Ant Design is widely used for building enterprise-level websites both domestically and internationally. You can refer to wappalyzer for reference data. If your company or product uses Ant Design, let us know
+      - link "here":
+        - /url: https://github.com/ant-design/ant-design/issues/477
+      - text: "!"
+    - heading "Contributing" [level=2]
+    - paragraph:
+      - text: Please read our
+      - link "CONTRIBUTING.md":
+        - /url: https://github.com/ant-design/ant-design/blob/master/.github/CONTRIBUTING.md
+      - text: first.
+    - paragraph:
+      - text: If you'd like to help us improve antd, just create a
+      - link "Pull Request":
+        - /url: https://github.com/ant-design/ant-design/pulls
+      - text: . Feel free to report bugs and issues
+      - link "here":
+        - /url: https://new-issue.ant.design/
+      - text: .
+    - blockquote:
+      - paragraph:
+        - text: If you're new to posting issues, we ask that you read
+        - link "How To Ask Questions The Smart Way":
+          - /url: https://www.catb.org/~esr/faqs/smart-questions.html
+          - emphasis: How To Ask Questions The Smart Way
+        - text: and
+        - link "How to Ask a Question in Open Source Community":
+          - /url: https://github.com/seajs/seajs/issues/545
+        - text: and
+        - link "How to Report Bugs Effectively":
+          - /url: https://www.chiark.greenend.org.uk/~sgtatham/bugs.html
+        - text: prior to posting. Well written bug reports help us help you!
+    - heading "Need Help?" [level=2]
+    - paragraph:
+      - text: For questions on how to use antd, please post questions to
+      - link "GitHub Discussions":
+        - /url: https://github.com/ant-design/ant-design/discussions
+      - text: using the
+      - code: Q&A
+      - text: tag or
+      - link "Stack Overflow":
+        - /url: https://stackoverflow.com/questions/tagged/antd
+        - img "Stack Overflow"
+      - text: using the
+      - code: antd
+      - text: tag.
+    - paragraph:
+      - text: As always, we encourage experienced users to help those who are not familiar with
+      - code: antd
+      - text: "!"
+    - text: Document Contributors
+    - img "zuo-wentao"
+    - img "QDyanbing"
+    - img "dogledogle"
+    - img "afc163"
+    - img "li-jia-nan"
+    - button "Document Contributors (37)": "+32"
+  - link "Changelog right":
+    - /url: /changelog
+    - text: Changelog
+    - img "right"
+  - heading "Resources" [level=2]
+  - link "Ant Design X":
+    - /url: https://x.ant.design
+  - link "Ant Design Charts":
+    - /url: https://charts.ant.design
+  - link "Ant Design Pro":
+    - /url: https://pro.ant.design
+  - link "Pro Components":
+    - /url: https://procomponents.ant.design
+  - link "Ant Design Mobile":
+    - /url: https://mobile.ant.design
+  - link "Ant Design Mini":
+    - /url: https://mini.ant.design
+  - link "Ant Design Web3":
+    - /url: https://web3.ant.design
+  - link "Ant Design Landing":
+    - /url: https://landing.ant.design
+  - text: "-Landing Templates"
+  - link "Scaffolds":
+    - /url: https://scaffold.ant.design
+  - text: "-Scaffold Market"
+  - link "Umi":
+    - /url: https://umijs.org
+  - text: "-React Application Framework"
+  - link "dumi":
+    - /url: https://d.umijs.org
+  - text: "-Component doc generator"
+  - link "qiankun":
+    - /url: https://qiankun.umijs.org
+  - text: "-Micro-Frontends Framework"
+  - link "Ant Motion":
+    - /url: https://motion.ant.design
+  - text: "-Motion Solution"
+  - link "China Mirror 🇨🇳":
+    - /url: https://ant-design.antgroup.com
+  - heading "Community" [level=2]
+  - link "ant-design Awesome Ant Design":
+    - /url: https://github.com/websemantics/awesome-ant-design
+    - img "ant-design"
+    - text: Awesome Ant Design
+  - link "medium Medium":
+    - /url: http://medium.com/ant-design/
+    - img "medium"
+    - text: Medium
+  - link "x X":
+    - /url: http://x.com/antdesignui
+    - img "x"
+    - text: X
+  - link "yuque logo Ant Design in YuQue":
+    - /url: https://yuque.com/ant-design/ant-design
+    - img "yuque logo"
+    - text: Ant Design in YuQue
+  - link "zhihu Ant Design in Zhihu":
+    - /url: https://www.zhihu.com/column/c_1564262000561106944
+    - img "zhihu"
+    - text: Ant Design in Zhihu
+  - link "zhihu Experience Cloud Blog":
+    - /url: https://www.zhihu.com/column/c_1543658574504751104
+    - img "zhihu"
+    - text: Experience Cloud Blog
+  - link "seeconf logo SEE Conf":
+    - /url: https://seeconf.antfin.com/
+    - img "seeconf logo"
+    - text: SEE Conf
+  - text: "-Experience Tech Conference"
+  - heading "Help" [level=2]
+  - link "github GitHub":
+    - /url: https://github.com/ant-design/ant-design
+    - img "github"
+    - text: GitHub
+  - link "history Change Log":
+    - /url: /changelog
+    - img "history"
+    - text: Change Log
+  - link "question-circle FAQ":
+    - /url: /docs/react/faq
+    - img "question-circle"
+    - text: FAQ
+  - link "robot For Agents":
+    - /url: https://ant.design/docs/react/for-agents.md
+    - img "robot"
+    - text: For Agents
+  - link "bug Bug Report":
+    - /url: https://new-issue.ant.design/
+    - img "bug"
+    - text: Bug Report
+  - link "issues-close Issues":
+    - /url: https://github.com/ant-design/ant-design/issues
+    - img "issues-close"
+    - text: Issues
+  - link "message Discussions":
+    - /url: https://github.com/ant-design/ant-design/discussions
+    - img "message"
+    - text: Discussions
+  - link "question-circle StackOverflow":
+    - /url: http://stackoverflow.com/questions/tagged/antd
+    - img "question-circle"
+    - text: StackOverflow
+  - link "question-circle SegmentFault":
+    - /url: https://segmentfault.com/t/antd
+    - img "question-circle"
+    - text: SegmentFault
+  - heading "Ant XTech logo More Products" [level=2]:
+    - img "Ant XTech logo"
+    - text: More Products
+  - link "yuque logo YuQue":
+    - /url: https://yuque.com
+    - img "yuque logo"
+    - text: YuQue
+  - text: "-Document Collaboration Platform"
+  - link "AntV logo AntV":
+    - /url: https://antv.antgroup.com
+    - img "AntV logo"
+    - text: AntV
+  - text: "-Data Visualization"
+  - link "Egg logo Egg":
+    - /url: https://eggjs.org
+    - img "Egg logo"
+    - text: Egg
+  - text: "-Enterprise Node.js Framework"
+  - link "Kitchen logo Kitchen":
+    - /url: https://kitchen.alipay.com
+    - img "Kitchen logo"
+    - text: Kitchen
+  - text: "-Sketch Toolkit"
+  - link "Galacean logo Galacean":
+    - /url: https://galacean.antgroup.com/
+    - img "Galacean logo"
+    - text: Galacean
+  - text: "-Interactive Graphics Solution"
+  - link "WeaveFox logo WeaveFox":
+    - /url: https://weavefox.cn/
+    - img "WeaveFox logo"
+    - text: WeaveFox
+  - text: "-AI Development with WeaveFox 🦊"
+  - link "xtech logo Ant Financial Experience Tech":
+    - /url: https://xtech.antfin.com/
+    - img "xtech logo"
+    - text: Ant Financial Experience Tech
+  - link "bg-colors Theme Editor":
+    - /url: /theme-editor
+    - img "bg-colors"
+    - text: Theme Editor
+  - text: Made with ❤ by Ant Group and Ant Design Community

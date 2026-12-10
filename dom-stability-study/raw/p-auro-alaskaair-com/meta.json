@@ -1,0 +1,65 @@
+{
+ "slug": "p-auro-alaskaair-com",
+ "url": "https://auro.alaskaair.com/",
+ "measure_url": "",
+ "started": "2026-12-10T08:05:12.054Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://auro.alaskaair.com/#gsc.tab=0",
+   "log": [
+    "goto 200 5540ms",
+    "load: networkidle 0ms",
+    "load: quiet 0ms"
+   ],
+   "n": 941,
+   "roots": 2,
+   "inter": 123,
+   "ms": 308
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://auro.alaskaair.com/#gsc.tab=0",
+   "log": [
+    "goto 200 4343ms",
+    "load: networkidle 1ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 0ms",
+    "run3-forward: quiet 0ms",
+    "run3-back: networkidle 0ms",
+    "run3-back: quiet 0ms"
+   ],
+   "n": 941,
+   "roots": 2,
+   "inter": 123,
+   "ms": 301
+  },
+  "run3": {
+   "status": "captured",
+   "spa": true,
+   "choice": {
+    "kind": "a",
+    "href": "https://auro.alaskaair.com/design-philosophy",
+    "text": "Design philosophy"
+   },
+   "backMethod": "history.back",
+   "endUrl": "https://auro.alaskaair.com/#gsc.tab=0",
+   "startUrl": "https://auro.alaskaair.com/#gsc.tab=0",
+   "cap": {
+    "n": 941,
+    "roots": 2,
+    "inter": 123,
+    "ms": 282
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:05:34.092Z",
+ "result": "ok"
+}

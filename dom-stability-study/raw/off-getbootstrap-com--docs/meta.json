@@ -1,0 +1,65 @@
+{
+ "slug": "off-getbootstrap-com--docs",
+ "url": "https://getbootstrap.com/docs",
+ "measure_url": "",
+ "started": "2026-12-10T08:01:44.554Z",
+ "runs": {
+  "run1": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://getbootstrap.com/docs/6.0/getting-started/install/",
+   "log": [
+    "goto 200 225ms",
+    "load: networkidle 1255ms",
+    "load: quiet 0ms"
+   ],
+   "n": 1169,
+   "roots": 4,
+   "inter": 279,
+   "ms": 440
+  },
+  "run2": {
+   "status": "captured",
+   "http": 200,
+   "finalUrl": "https://getbootstrap.com/docs/6.0/getting-started/install/",
+   "log": [
+    "goto 200 141ms",
+    "load: networkidle 1916ms",
+    "load: quiet 0ms",
+    "run3-forward: networkidle 776ms",
+    "run3-forward: quiet 0ms",
+    "run3-back: networkidle 1011ms",
+    "run3-back: quiet 0ms"
+   ],
+   "n": 1166,
+   "roots": 4,
+   "inter": 279,
+   "ms": 357
+  },
+  "run3": {
+   "status": "captured",
+   "spa": false,
+   "choice": {
+    "kind": "a",
+    "href": "https://getbootstrap.com/",
+    "text": "Bootstrap"
+   },
+   "backMethod": "click-nav-link",
+   "endUrl": "https://getbootstrap.com/docs/6.0/getting-started/install/",
+   "startUrl": "https://getbootstrap.com/docs/6.0/getting-started/install/",
+   "cap": {
+    "n": 1168,
+    "roots": 4,
+    "inter": 279,
+    "ms": 380
+   }
+  }
+ },
+ "playwright": "1.63",
+ "viewport": {
+  "width": 1440,
+  "height": 900
+ },
+ "finished": "2026-12-10T08:02:02.436Z",
+ "result": "ok"
+}

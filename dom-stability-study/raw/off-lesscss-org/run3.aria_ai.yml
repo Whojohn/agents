@@ -1,0 +1,406 @@
+- generic [active] [ref=f6e1]:
+  - generic [ref=f6e4]:
+    - heading "It's CSS, with just a little more." [level=3] [ref=f6e6]
+    - paragraph [ref=f6e7]: "Use with Node.js:"
+    - code [ref=f6e8]: npm install -g less
+    - code [ref=f6e9]: "> lessc styles.less styles.css"
+    - paragraph [ref=f6e10]: "Or the browser:"
+    - code [ref=f6e11]: <link rel="stylesheet/less" type="text/css" href="styles.less" />
+    - code [ref=f6e12]:
+      - text: <script src="
+      - link "https://cdn.jsdelivr.net/npm/less" [ref=f6e13] [cursor=pointer]:
+        - /url: https://cdn.jsdelivr.net/npm/less
+      - text: "\" ></script>"
+    - paragraph [ref=f6e14]:
+      - text: Or try
+      - code [ref=f6e15]:
+        - link "the online playground" [ref=f6e16] [cursor=pointer]:
+          - /url: http://lesscss.org/less-preview
+      - text: "! 🆕"
+  - generic [ref=f6e18]:
+    - text: View the
+    - link "Less.js changelog" [ref=f6e19] [cursor=pointer]:
+      - /url: https://github.com/less/less.js/blob/master/CHANGELOG.md
+  - generic [ref=f6e21]:
+    - complementary [ref=f6e23]:
+      - list [ref=f6e25]:
+        - listitem [ref=f6e26]:
+          - link "Overview" [ref=f6e27] [cursor=pointer]:
+            - /url: "#overview"
+        - listitem [ref=f6e28]:
+          - link "Variables" [ref=f6e29] [cursor=pointer]:
+            - /url: "#variables"
+        - listitem [ref=f6e30]:
+          - link "Mixins" [ref=f6e31] [cursor=pointer]:
+            - /url: "#mixins"
+        - listitem [ref=f6e32]:
+          - link "Nesting" [ref=f6e33] [cursor=pointer]:
+            - /url: "#nesting"
+        - listitem [ref=f6e34]:
+          - link "Operations" [ref=f6e35] [cursor=pointer]:
+            - /url: "#operations"
+        - listitem [ref=f6e36]:
+          - link "Escaping" [ref=f6e37] [cursor=pointer]:
+            - /url: "#escaping"
+        - listitem [ref=f6e38]:
+          - link "Functions" [ref=f6e39] [cursor=pointer]:
+            - /url: "#functions"
+        - listitem [ref=f6e40]:
+          - link "Namespaces and Accessors" [ref=f6e41] [cursor=pointer]:
+            - /url: "#namespaces-and-accessors"
+        - listitem [ref=f6e42]:
+          - link "Maps" [ref=f6e43] [cursor=pointer]:
+            - /url: "#maps"
+        - listitem [ref=f6e44]:
+          - link "Scope" [ref=f6e45] [cursor=pointer]:
+            - /url: "#scope"
+        - listitem [ref=f6e46]:
+          - link "Comments" [ref=f6e47] [cursor=pointer]:
+            - /url: "#comments"
+        - listitem [ref=f6e48]:
+          - link "Importing" [ref=f6e49] [cursor=pointer]:
+            - /url: "#importing"
+      - generic [ref=f6e51]:
+        - generic [ref=f6e52]:
+          - link [ref=f6e53] [cursor=pointer]:
+            - /url: https://srv.carbonads.net/ads/click/x/GTND4277CYAI65QJF6S4YKQUF6SDV23WCVBDEZ3JCAAIK2JLC6AI42JKCEYDEK7NCY7IPK7LCWYI4K7UC6AD6K7KC6SIL2JYFTAIKK3EHJNCLSIZ
+            - img "ads via Carbon" [ref=f6e54]
+          - link "Future-proof infrastructure. Powerful data & analytics. No ops, just code." [ref=f6e55] [cursor=pointer]:
+            - /url: https://srv.carbonads.net/ads/click/x/GTND4277CYAI65QJF6S4YKQUF6SDV23WCVBDEZ3JCAAIK2JLC6AI42JKCEYDEK7NCY7IPK7LCWYI4K7UC6AD6K7KC6SIL2JYFTAIKK3EHJNCLSIZ
+        - link "ads via Carbon" [ref=f6e56] [cursor=pointer]:
+          - /url: http://carbonads.net/?utm_source=lesscssorg&utm_medium=ad_via_link&utm_campaign=in_unit&utm_term=carbon
+    - main [ref=f6e57]:
+      - banner [ref=f6e58]:
+        - navigation [ref=f6e60]:
+          - list [ref=f6e61]:
+            - listitem [ref=f6e62]:
+              - generic [ref=f6e63]: Overview
+            - listitem [ref=f6e64]:
+              - link "Using Less.js" [ref=f6e65] [cursor=pointer]:
+                - /url: usage/
+            - listitem [ref=f6e66]:
+              - link "Functions" [ref=f6e67] [cursor=pointer]:
+                - /url: functions/
+            - listitem [ref=f6e68]:
+              - link "In-Depth Guide" [ref=f6e69] [cursor=pointer]:
+                - /url: features/
+            - listitem [ref=f6e70]:
+              - link "Tools" [ref=f6e71] [cursor=pointer]:
+                - /url: tools/
+            - listitem [ref=f6e72]:
+              - link "About" [ref=f6e73] [cursor=pointer]:
+                - /url: about/
+          - list [ref=f6e74]:
+            - listitem [ref=f6e75]:
+              - button "Search (Ctrl+K)" [ref=f6e78] [cursor=pointer]:
+                - generic [ref=f6e79]: Search
+                - generic [ref=f6e83]: K
+            - listitem [ref=f6e88]:
+              - link "GitHub" [ref=f6e89] [cursor=pointer]:
+                - /url: "#"
+      - generic [ref=f6e92]:
+        - heading [level=1] [ref=f6e94]:
+          - link "" [ref=f6e96] [cursor=pointer]:
+            - /url: "#overview"
+          - text: Overview
+        - blockquote [ref=f6e97]:
+          - paragraph [ref=f6e98]: Less (which stands for Leaner Style Sheets) is a backwards-compatible language extension for CSS. This is the official documentation for Less, the language and Less.js, the JavaScript tool that converts your Less styles to CSS styles.
+        - paragraph [ref=f6e99]: Because Less looks just like CSS, learning it is a breeze. Less only makes a few convenient additions to the CSS language, which is one of the reasons it can be learned so quickly.
+        - list [ref=f6e100]:
+          - listitem [ref=f6e101]:
+            - emphasis [ref=f6e102]:
+              - text: For detailed documentation on Less language features, see
+              - link "Features" [ref=f6e103] [cursor=pointer]:
+                - /url: ../features/
+          - listitem [ref=f6e104]:
+            - emphasis [ref=f6e105]:
+              - text: For a list of Less Built-in functions, see
+              - link "Functions" [ref=f6e106] [cursor=pointer]:
+                - /url: ../functions/
+          - listitem [ref=f6e107]:
+            - emphasis [ref=f6e108]:
+              - text: For detailed usage instructions, see
+              - link "Using Less.js" [ref=f6e109] [cursor=pointer]:
+                - /url: ../usage/
+          - listitem [ref=f6e110]:
+            - emphasis [ref=f6e111]:
+              - text: For third-party tools for Less, see
+              - link "Tools" [ref=f6e112] [cursor=pointer]:
+                - /url: ../tools/
+        - paragraph [ref=f6e113]: What does Less add to CSS? Here's a quick overview of features.
+        - heading [level=1] [ref=f6e114]:
+          - link "" [ref=f6e116] [cursor=pointer]:
+            - /url: "#variables"
+          - text: Variables
+        - paragraph [ref=f6e117]: "These are pretty self-explanatory:"
+        - code [ref=f6e119]: "@width: 10px; @height: @width + 10px; #header { width: @width; height: @height; }"
+        - paragraph [ref=f6e120]: "Outputs:"
+        - code [ref=f6e122]: "#header { width: 10px; height: 20px; }"
+        - paragraph [ref=f6e123]:
+          - strong [ref=f6e124]:
+            - link "Learn More About Variables" [ref=f6e125] [cursor=pointer]:
+              - /url: ../features/#variables-feature
+        - heading [level=1] [ref=f6e126]:
+          - link "" [ref=f6e128] [cursor=pointer]:
+            - /url: "#mixins"
+          - text: Mixins
+        - paragraph [ref=f6e129]: "Mixins are a way of including (\"mixing in\") a bunch of properties from one rule-set into another rule-set. So say we have the following class:"
+        - code [ref=f6e131]: ".bordered { border-top: dotted 1px black; border-bottom: solid 2px black; }"
+        - paragraph [ref=f6e132]: "And we want to use these properties inside other rule-sets. Well, we just have to drop in the name of the class where we want the properties, like so:"
+        - code [ref=f6e134]: "#menu a { color: #111; .bordered(); } .post a { color: red; .bordered(); }"
+        - paragraph [ref=f6e135]:
+          - text: The properties of the
+          - code [ref=f6e136]: .bordered
+          - text: class will now appear in both
+          - code [ref=f6e137]: "#menu a"
+          - text: and
+          - code [ref=f6e138]: .post a
+          - text: . (Note that you can also use
+          - code [ref=f6e139]: "#ids"
+          - text: as mixins.)
+        - paragraph [ref=f6e140]:
+          - strong [ref=f6e141]:
+            - link "Learn More About Mixins" [ref=f6e142] [cursor=pointer]:
+              - /url: ../features/#mixins-feature
+        - heading [level=1] [ref=f6e143]:
+          - link "" [ref=f6e145] [cursor=pointer]:
+            - /url: "#nesting"
+          - text: Nesting
+        - paragraph [ref=f6e146]: "Less gives you the ability to use nesting instead of, or in combination with cascading. Let's say we have the following CSS:"
+        - code [ref=f6e148]: "#header { color: black; } #header .navigation { font-size: 12px; } #header .logo { width: 300px; }"
+        - paragraph [ref=f6e149]: "In Less, we can also write it this way:"
+        - code [ref=f6e151]: "#header { color: black; .navigation { font-size: 12px; } .logo { width: 300px; } }"
+        - paragraph [ref=f6e152]: The resulting code is more concise, and mimics the structure of your HTML.
+        - paragraph [ref=f6e153]:
+          - text: You can also bundle pseudo-selectors with your mixins using this method. Here's the classic clearfix hack, rewritten as a mixin (
+          - code [ref=f6e154]: "&"
+          - text: "represents the current selector parent):"
+        - code [ref=f6e156]: ".clearfix { display: block; zoom: 1; &:after { content: \" \"; display: block; font-size: 0; height: 0; clear: both; visibility: hidden; } }"
+        - paragraph [ref=f6e157]:
+          - strong [ref=f6e158]:
+            - link "Learn More About Parent Selectors" [ref=f6e159] [cursor=pointer]:
+              - /url: ../features/#parent-selectors-feature
+        - heading [level=2] [ref=f6e160]:
+          - link "" [ref=f6e162] [cursor=pointer]:
+            - /url: "#nesting-nested-at-rules-and-bubbling"
+          - text: Nested At-Rules and Bubbling
+        - paragraph [ref=f6e163]:
+          - text: At-rules such as
+          - code [ref=f6e164]: "@media"
+          - text: or
+          - code [ref=f6e165]: "@supports"
+          - text: can be nested in the same way as selectors. The at-rule is placed on top and relative order against other elements inside the same ruleset remains unchanged. This is called bubbling.
+        - code [ref=f6e167]: ".component { width: 300px; @media (min-width: 768px) { width: 600px; @media (min-resolution: 192dpi) { background-image: url(/img/retina2x.png); } } @media (min-width: 1280px) { width: 800px; } }"
+        - paragraph [ref=f6e168]: "outputs:"
+        - code [ref=f6e170]: ".component { width: 300px; } @media (min-width: 768px) { .component { width: 600px; } } @media (min-width: 768px) and (min-resolution: 192dpi) { .component { background-image: url(/img/retina2x.png); } } @media (min-width: 1280px) { .component { width: 800px; } }"
+        - heading [level=1] [ref=f6e171]:
+          - link "" [ref=f6e173] [cursor=pointer]:
+            - /url: "#operations"
+          - text: Operations
+        - paragraph [ref=f6e174]:
+          - text: Arithmetical operations
+          - code [ref=f6e175]: +
+          - text: ","
+          - code [ref=f6e176]: "-"
+          - text: ","
+          - code [ref=f6e177]: "*"
+          - text: ","
+          - code [ref=f6e178]: /
+          - text: "can operate on any number, color or variable. If it is possible, mathematical operations take units into account and convert numbers before adding, subtracting or comparing them. The result has leftmost explicitly stated unit type. If the conversion is impossible or not meaningful, units are ignored. Example of impossible conversion: px to cm or rad to %."
+        - code [ref=f6e180]: "// numbers are converted into the same units @conversion-1: 5cm + 10mm; // result is 6cm @conversion-2: 2 - 3cm - 5mm; // result is -1.5cm // conversion is impossible @incompatible-units: 2 + 5px - 3cm; // result is 4px // example with variables @base: 5%; @filler: @base * 2; // result is 10% @other: @base + @filler; // result is 15%"
+        - paragraph [ref=f6e181]: Multiplication and division do not convert numbers. It would not be meaningful in most cases - a length multiplied by a length gives an area and css does not support specifying areas. Less will operate on numbers as they are and assign explicitly stated unit type to the result.
+        - code [ref=f6e183]: "@base: 2cm * 3mm; // result is 6cm"
+        - paragraph [ref=f6e184]: "You can also do arithmetic on colors:"
+        - code [ref=f6e186]: "@color: (#224488 / 2); // result is #112244 background-color: #112244 + #111; // result is #223355"
+        - paragraph [ref=f6e187]:
+          - text: However, you may find Less's
+          - link "Color Functions" [ref=f6e188] [cursor=pointer]:
+            - /url: ../functions/#color-operations
+          - text: more useful.
+        - paragraph [ref=f6e189]:
+          - text: From 4.0, No division is performed outside of parens using
+          - code [ref=f6e190]: /
+          - text: operator.
+        - code [ref=f6e192]: "@color: #222 / 2; // results in `#222 / 2`, not #111 background-color: (#FFFFFF / 16); //results is #101010"
+        - paragraph [ref=f6e193]:
+          - text: You can change
+          - link "Math" [ref=f6e194] [cursor=pointer]:
+            - /url: ../usage/#less-options-math
+          - text: setting, if you want to make it always work, but not recommended.
+        - heading [level=2] [ref=f6e195]:
+          - link "" [ref=f6e197] [cursor=pointer]:
+            - /url: "#operations-calc-exception"
+          - text: calc() exception
+        - paragraph [ref=f6e198]:
+          - emphasis [ref=f6e199]:
+            - text: Released
+            - link "v3.0.0" [ref=f6e200] [cursor=pointer]:
+              - /url: https://github.com/less/less.js/blob/master/CHANGELOG.md
+        - paragraph [ref=f6e201]:
+          - text: For CSS compatibility,
+          - code [ref=f6e202]: calc()
+          - text: does not evaluate math expressions, but will evaluate variables and math in nested functions.
+        - code [ref=f6e204]: "@var: 50vh/2; width: calc(50% + (@var - 20px)); // result is calc(50% + (25vh - 20px))"
+        - heading [level=1] [ref=f6e205]:
+          - link "" [ref=f6e207] [cursor=pointer]:
+            - /url: "#escaping"
+          - text: Escaping
+        - paragraph [ref=f6e208]:
+          - text: Escaping allows you to use any arbitrary string as property or variable value. Anything inside
+          - code [ref=f6e209]: ~"anything"
+          - text: or
+          - code [ref=f6e210]: ~'anything'
+          - text: is used as is with no changes except
+          - link "interpolation" [ref=f6e211] [cursor=pointer]:
+            - /url: ../features/#variables-feature-variable-interpolation
+          - text: .
+        - code [ref=f6e213]: "@min768: ~\"(min-width: 768px)\"; .element { @media @min768 { font-size: 1.2rem; } }"
+        - paragraph [ref=f6e214]: "results in:"
+        - code [ref=f6e216]: "@media (min-width: 768px) { .element { font-size: 1.2rem; } }"
+        - paragraph [ref=f6e217]: "Note, as of Less 3.5, you can simply write:"
+        - code [ref=f6e219]: "@min768: (min-width: 768px); .element { @media @min768 { font-size: 1.2rem; } }"
+        - paragraph [ref=f6e220]: In 3.5+, many cases previously requiring "quote-escaping" are not needed.
+        - heading [level=1] [ref=f6e221]:
+          - link "" [ref=f6e223] [cursor=pointer]:
+            - /url: "#functions"
+          - text: Functions
+        - paragraph [ref=f6e224]:
+          - text: Less provides a variety of functions which transform colors, manipulate strings and do maths. They are documented fully in the
+          - link "function reference" [ref=f6e225] [cursor=pointer]:
+            - /url: ../functions/
+          - text: .
+        - paragraph [ref=f6e226]: "Using them is pretty straightforward. The following example uses percentage to convert 0.5 to 50%, increases the saturation of a base color by 5% and then sets the background color to one that is lightened by 25% and spun by 8 degrees:"
+        - code [ref=f6e228]: "@base: #f04615; @width: 0.5; .class { width: percentage(@width); // returns `50%` color: saturate(@base, 5%); background-color: spin(lighten(@base, 25%), 8); }"
+        - paragraph [ref=f6e229]:
+          - strong [ref=f6e230]:
+            - 'link "See: Function Reference" [ref=f6e231] [cursor=pointer]':
+              - /url: ../functions/
+        - heading [level=1] [ref=f6e232]:
+          - link "" [ref=f6e234] [cursor=pointer]:
+            - /url: "#namespaces-and-accessors"
+          - text: Namespaces and Accessors
+        - paragraph [ref=f6e235]:
+          - text: (Not to be confused with
+          - link [ref=f6e236] [cursor=pointer]:
+            - /url: http://www.w3.org/TR/css3-namespace/
+            - text: CSS
+            - code [ref=f6e237]: "@namespace"
+          - text: or
+          - link "namespace selectors" [ref=f6e238] [cursor=pointer]:
+            - /url: http://www.w3.org/TR/css3-selectors/#typenmsp
+          - text: ).
+        - paragraph [ref=f6e239]:
+          - text: Sometimes, you may want to group your mixins, for organizational purposes, or just to offer some encapsulation. You can do this pretty intuitively in Less. Say you want to bundle some mixins and variables under
+          - code [ref=f6e240]: "#bundle"
+          - text: ", for later reuse or distributing:"
+        - code [ref=f6e242]: "#bundle() { .button { display: block; border: 1px solid black; background-color: grey; &:hover { background-color: white; } } .tab { ... } .citation { ... } }"
+        - paragraph [ref=f6e243]:
+          - text: Now if we want to mixin the
+          - code [ref=f6e244]: .button
+          - text: class in our
+          - code [ref=f6e245]: "#header a"
+          - text: ", we can do:"
+        - code [ref=f6e247]: "#header a { color: orange; #bundle.button(); // can also be written as #bundle > .button }"
+        - paragraph [ref=f6e248]:
+          - text: "Note: append"
+          - code [ref=f6e249]: ()
+          - text: to your namespace (e.g.
+          - code [ref=f6e250]: "#bundle()"
+          - text: ) if you don't want it to appear in your CSS output i.e.
+          - code [ref=f6e251]: "#bundle .tab"
+          - text: .
+        - heading [level=1] [ref=f6e252]:
+          - link "" [ref=f6e254] [cursor=pointer]:
+            - /url: "#maps"
+          - text: Maps
+        - paragraph [ref=f6e255]: As of Less 3.5, you can also use mixins and rulesets as maps of values.
+        - code [ref=f6e257]: "#colors() { primary: blue; secondary: green; } .button { color: #colors[primary]; border: 1px solid #colors[secondary]; }"
+        - paragraph [ref=f6e258]: "This outputs, as expected:"
+        - code [ref=f6e260]: ".button { color: blue; border: 1px solid green; }"
+        - paragraph [ref=f6e261]:
+          - strong [ref=f6e262]:
+            - 'link "See also: Maps" [ref=f6e263] [cursor=pointer]':
+              - /url: ../features/#maps-feature
+        - heading [level=1] [ref=f6e264]:
+          - link "" [ref=f6e266] [cursor=pointer]:
+            - /url: "#scope"
+          - text: Scope
+        - paragraph [ref=f6e267]: Scope in Less is very similar to that of CSS. Variables and mixins are first looked for locally, and if they aren't found, it's inherited from the "parent" scope.
+        - code [ref=f6e269]: "@var: red; #page { @var: white; #header { color: @var; // white } }"
+        - paragraph [ref=f6e270]: "Like CSS custom properties, mixin and variable definitions do not have to be placed before a line where they are referenced. So the following Less code is identical to the previous example:"
+        - code [ref=f6e272]: "@var: red; #page { #header { color: @var; // white } @var: white; }"
+        - paragraph [ref=f6e273]:
+          - strong [ref=f6e274]:
+            - 'link "See also: Lazy Loading" [ref=f6e275] [cursor=pointer]':
+              - /url: ../features/#variables-feature-lazy-loading
+        - heading [level=1] [ref=f6e276]:
+          - link "" [ref=f6e278] [cursor=pointer]:
+            - /url: "#comments"
+          - text: Comments
+        - paragraph [ref=f6e279]: "Both block-style and inline comments may be used:"
+        - code [ref=f6e281]: "/* One heck of a block * style comment! */ @var: red; // Get in line! @var: white;"
+        - heading [level=1] [ref=f6e282]:
+          - link "" [ref=f6e284] [cursor=pointer]:
+            - /url: "#importing"
+          - text: Importing
+        - paragraph [ref=f6e285]:
+          - text: Importing works pretty much as expected. You can import a
+          - code [ref=f6e286]: .less
+          - text: file, and all the variables in it will be available. The extension is optionally specified for
+          - code [ref=f6e287]: .less
+          - text: files.
+        - code [ref=f6e289]: "@import \"library\"; // library.less @import \"typo.css\";"
+        - paragraph [ref=f6e290]:
+          - strong [ref=f6e291]:
+            - link "Learn More About Imports" [ref=f6e292] [cursor=pointer]:
+              - /url: ../features/#imports-feature
+  - contentinfo [ref=f6e293]:
+    - generic [ref=f6e294]:
+      - list [ref=f6e296]:
+        - listitem [ref=f6e297]:
+          - iframe [ref=f6e298]:
+            - generic:
+              - generic:
+                - link "Star less/less.js on GitHub" [ref=f7e1] [cursor=pointer]:
+                  - /url: https://github.com/less/less.js
+                  - text: Star
+                - link "17,003 stargazers on GitHub" [ref=f7e3] [cursor=pointer]:
+                  - /url: https://github.com/less/less.js/stargazers
+                  - text: 17,003
+        - listitem [ref=f6e299]:
+          - iframe [ref=f6e300]:
+            - generic:
+              - generic:
+                - link "Fork less/less.js on GitHub" [ref=f8e1] [cursor=pointer]:
+                  - /url: https://github.com/less/less.js/fork
+                  - text: Fork
+                - link "3,366 forks on GitHub" [ref=f8e3] [cursor=pointer]:
+                  - /url: https://github.com/less/less.js/network
+                  - text: 3,366
+      - paragraph [ref=f6e301]:
+        - text: Less and these docs are maintained by
+        - link "the core Less team" [ref=f6e302] [cursor=pointer]:
+          - /url: about/#team
+        - text: .
+      - paragraph [ref=f6e303]:
+        - text: Documentation source code released under the
+        - link "MIT License" [ref=f6e304] [cursor=pointer]:
+          - /url: https://github.com/less/less-docs/blob/master/LICENSE-MIT
+        - text: ", documentation under"
+        - link "CC BY 3.0" [ref=f6e305] [cursor=pointer]:
+          - /url: http://creativecommons.org/licenses/by/3.0/
+        - text: .
+      - list [ref=f6e306]:
+        - listitem [ref=f6e307]: Currently v4.1.3
+        - listitem [ref=f6e308]: ·
+        - listitem [ref=f6e309]:
+          - link "Less Language and Compiler Issues" [ref=f6e310] [cursor=pointer]:
+            - /url: https://github.com/less/less.js/issues
+        - listitem [ref=f6e311]: ·
+        - listitem [ref=f6e312]:
+          - link "Less Docs Issues" [ref=f6e313] [cursor=pointer]:
+            - /url: https://github.com/less/less-docs/issues?&state=open
+        - listitem [ref=f6e314]: ·
+        - listitem [ref=f6e315]:
+          - link "Changelog" [ref=f6e316] [cursor=pointer]:
+            - /url: https://github.com/less/less.js/blob/master/CHANGELOG.md
