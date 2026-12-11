@@ -50,7 +50,7 @@ raw/<site_id>/
     meta.json          时间、HTTP 状态、是否到达 networkidle、pre_steps、run3 过程、错误
 results/site_metrics.csv  每站一行（列说明 §9）
 results/by_tech.csv       按运行时检测到的技术分组：tech,metric,n,median,min,max,n_sites_in_group,sites
-results/by_group.csv      按 group（A/B/C/ADMIN）分组，同上（另有 ALL 行）
+results/by_group.csv      按 group（A/B/C/ADMIN）和 expected:<预期技术> 分组，同上（另有 ALL 行）
 results/classifier_audit_sample.csv  每个 class 类别 50 个 token（§5.4）
 logs/measure-run.log      运行日志
 ```
@@ -110,14 +110,16 @@ HTML 含 `cf-chl-|challenge-platform|_cf_chl_opt` 且正文 <800 字；可见（
 | Astro | `astro-island`、`data-astro-cid-*`、`/_astro/` 资源、`astro-XXXXXXXX` 类、meta generator |
 | Next.js | `/_next/` 资源、`__NEXT_DATA__`（pages router）、`self.__next_f`/`/_next/static/chunks/app/`（app router）、`#__next`；版本 `window.next.version` |
 | Nuxt | `/_nuxt/` 资源、`window.__NUXT__`/`$nuxt`/`useNuxtApp`、`script#__NUXT_DATA__`（3+） |
+| TanStack Router / Start | `window.__TSR_ROUTER__`（router-core 在客户端设置）或 `window.$_TSR`；Start 的 `$_TSR` 引导脚本水合后自删，故 **Start 与单独 Router 不区分**，统一记 `tanstack-router` |
 | 其他 | Gatsby、Remix/React Router、Qwik、Ember、Alpine（`window.Alpine` 或 `x-*` 属性≥2）、htmx（`window.htmx` 或 `hx-*` ≥2）、Hotwire、Livewire、jQuery（`jQuery.fn.jquery` 版本）、meta generator（Docusaurus/VitePress/…） |
 | Tailwind | 见下 |
 | UnoCSS | 计算样式里 `--un-*` 变量 ≥5，或 `style[data-unocss*]`，或可读样式表里 `--un-` ≥20 次 |
 | CSS Modules | 命中 cssmod-* 哈希规则（§6 R1）的 token 实例 ≥3 |
 | styled-components / emotion / antd-cssinjs / JSS / styled-jsx / Stitches / Griffel | `style[data-styled]`（版本 `data-styled-version`）或 `sc-` 类≥3 / `style[data-emotion]`（记 key）/ `style[data-css-hash]` 或 `[data-token-hash]` / `style[data-jss]` 或 jss 类≥3 / `jsx-数字` 类≥3 或 `style#__jsx-*` / stitches 类≥3 / `style[data-make-styles-bucket]` |
+| goober | `style#_goober` 或 `go<32位无符号整数>` 类（`/^go\d{5,10}$/`）≥3；来源 goober `src/core/to-hash.js`、`get-sheet.js` |
 | vanilla-extract、Panda | 只做弱判定（标 `confidence: weak(推测)`）：VE debug 类名≥3；Panda 风格 `d_flex` 等≥10 |
-| Sass / Less | **编译后运行时不可检测**，每站固定记 `css_preprocessor=undetectable`，不猜 |
-| UI 库 | 类名前缀注册表 + anchor（§6 R2），以及：Bootstrap（`window.bootstrap`、jQuery 插件 `Constructor.VERSION`、`--bs-*` 变量≥5、或类组合≥3组 / ≥2组且有 `--breakpoint-*` 变量或 bootstrap 资源）；Element 用 `--el-*` 变量或 Vue 3 判为 Element Plus，Vue 2 且无变量判为 Element UI；`ant-` 在 Vue 站点判 ant-design-vue、否则 antd，并用 cssinjs 证据给出 `≥5 / ≤4`；Prime 按框架分 PrimeReact/PrimeVue/PrimeNG；TDesign 需要 `--td-*` 变量（或 ≥3 个不同 anchor）；Naive 需要 `n-config-provider` 或内联 `--n-*` 变量≥3；Mantine/Chakra 也接受 `--mantine-*` / `--chakra-*` 变量≥5；HeroUI/NextUI：`--heroui-*`/`--nextui-*` 变量≥3 或 React displayName `HeroUI.*`；Radix：`data-radix-*` 或 `radix-` id；Headless UI：`data-headlessui-state` 或 `headlessui-` id；React Aria：`data-rac` 或 `react-aria` id；Ark/Zag（弱）：`data-scope/data-part`≥4；shadcn/ui（弱推测）：Radix + Tailwind + `data-slot`≥3；React-Bootstrap：Bootstrap+React、无 `window.bootstrap`，且 fiber displayName 命中 React-Bootstrap 组件名；daisyUI（弱）：Tailwind + daisy 主题变量 + ≥3 个 daisy 组件类 |
+| Sass / Less / Stylus | **编译后运行时不可检测**，每站固定记 `css_preprocessor=undetectable`（tech 名 `sass/less/stylus`，不进 tech_detected/by_tech），不猜 |
+| UI 库 | 类名前缀注册表 + anchor（§6 R2），以及：Bootstrap（`window.bootstrap`、jQuery 插件 `Constructor.VERSION`、`--bs-*` 变量≥5、或类组合≥3组 / ≥2组且有 `--breakpoint-*` 变量或 bootstrap 资源）；Element 用 `--el-*` 变量或 Vue 3 判为 Element Plus，Vue 2 且无变量判为 Element UI；`ant-` 在 Vue 站点判 ant-design-vue、否则 antd，并用 cssinjs 证据给出 `≥5 / ≤4`；Prime 按框架分 PrimeReact/PrimeVue/PrimeNG；TDesign 需要 `--td-*` 变量（或 ≥3 个不同 anchor）；Naive 需要 `n-config-provider` 或内联 `--n-*` 变量≥3；Mantine/Chakra 也接受 `--mantine-*` / `--chakra-*` 变量≥5；HeroUI/NextUI：`--heroui-*`/`--nextui-*` 变量≥3 或 React displayName `HeroUI.*`；Radix：`data-radix-*` 或 `radix-` id；Headless UI：`data-headlessui-state` 或 `headlessui-` id；React Aria：`data-rac` 或 `react-aria` id；Reka UI：`data-reka-*` 属性或 `reka-`/`radix-vue-` id（reka-ui `shared/useId.js` 前缀 `reka`）；Base UI：`base-ui-` id（@base-ui/react `internals/useBaseUiId.js` 前缀）；Kobalte：`data-kb-*` 属性（离线扫描元素记录）；Nebular：`nb-*` 自定义元素标签≥3；Ark/Zag（弱）：`data-scope/data-part`≥4；shadcn/ui（弱推测）：Radix + Tailwind + `data-slot`≥3；React-Bootstrap：Bootstrap+React、无 `window.bootstrap`，且 fiber displayName 命中 React-Bootstrap 组件名；daisyUI（弱）：Tailwind + daisy 主题变量 + ≥3 个 daisy 组件类 |
 
 **Tailwind 阈值与依据。** “Tailwind 风格 token”= `isTailwindish()`（variant 前缀、任意值、Tailwind 数值/关键字语法，**排除** Bootstrap 专有工具类）。
 判定：tailwindish 实例数 ≥30 且（（`--tw-*` 计算样式变量 ≥5 或样式表 `--tw-` ≥20 次或 Tailwind CDN）且占比 ≥0.05，或无变量证据时占比 ≥0.30）。
@@ -143,7 +145,7 @@ Element 的 `is-*` 状态类只有同元素上有 `el-*` 类时才算 library:el
 ### 5.2 id 分类（3.3）
 auto（自动生成）vs semantic，规则见 §6 R5。React useId 的三种格式是从 react-dom 18.0.0 / 18.3.1 / 19.0.0 / 19.1.0 / 19.1.1 / 19.2.0 / 19.3.1 的 npm 包源码确认的
 （`":"+prefix+"r"+n.toString(32)+":"`、`"«"…"»"`、`"_"+prefix+"r_"+…+"_"`；服务端/水合为 `R`+treeId，可带 `H`+计数）。编写时 `experiments/02-auto-id/useid_formats.md` 尚不存在；其后该文件给出实测结果（18.2–19.3.1，CSR/SSR），与上述源码结论一致，并据它补上了库后缀形式（antd 6 Select 的 `_r_4__list`、MUI 的 `_r_0_-label`）。identifierPrefix（如 `:px-R1:`）未纳入，实际站点罕见。
-另外按源码确认：Vue 3.5 `useId()` = `v-0`、`v-0-1`…；Element Plus `el-id-<随机 0–10000>-<计数>`。规则要求“含 4 位以上数字即 auto”，因此 `year-2024` 这类语义 id 会被误判（已知、按要求保留）。
+另外按源码确认：Vue 3.5 `useId()` = `v-0`、`v-0-1`…；Element Plus `el-id-<随机 0–10000>-<计数>`。库前缀规则（`radix-`、`headlessui-`、`react-aria-`、`base-ui-`、`reka-`）排在 React 格式之前，因为这些库把 useId 包在自己的前缀里（`radix-_r_1_`），前缀更能说明是谁生成的；Solid `createUniqueId()` 的客户端 id `cl-<n>`（Kobalte 用作后缀）记 `solid-uniqueid`。规则要求“含 4 位以上数字即 auto”，因此 `year-2024` 这类语义 id 会被误判（已知、按要求保留）。
 
 ### 5.3 交互元素（3.4）
 - **标准交互元素**：`a[href], button, input:not([type=hidden]), select, textarea, [role=button|link|menuitem|tab|checkbox], [tabindex]:not([tabindex="-1"])`（排除 `type=hidden` 是唯一偏离：它永远不可见）。
@@ -206,6 +208,7 @@ auto（自动生成）vs semantic，规则见 §6 R5。React useId 的三种格�
 | jss | `/^jss\d+$/` |  |
 | jss-named | `/^(makeStyles\|withStyles\|Private[A-Z]\w*\|Mui[A-Z]\w*\|[A-Z][A-Za-z]*)-[A-Za-z]\w*-\d+$/` |  |
 | styled-jsx | `/^jsx-\d+$/` |  |
+| goober | `/^go\d{5,10}$/` |  |
 | stitches | `/^c-[A-Za-z0-9]{5,6}(-[A-Za-z0-9]{5,6})?(-[\w-]+)?$/` | `m => /[A-Z0-9]/.test(m[0].slice(2))` |
 | mantine-hash | `/^m_[0-9a-f]{8}$/` |  |
 | emotion-keyed | `/^(mantine\|chakra\|mui\|emotion\|tss\|cx)-[a-z0-9]{5,8}$/` | `m => /\d/.test(m[0])` |
@@ -313,12 +316,14 @@ Bootstrap 词表（无前缀；仅当 Bootstrap 被检测到时归 library:boots
 
 | 子规则 | 正则 |
 |---|---|
-| react-useid-colon(18-19.0) | `/(^\|[^\w:]\|\b):(r[0-9a-v]+\|R[0-9a-v]*(H[0-9a-v]+)?):(?![A-Za-z0-9:])/` |
-| react-useid-guillemet(19.1) | `/«(r[0-9a-v]+\|R[0-9a-v]*(H[0-9a-v]+)?)»/` |
-| react-useid-underscore(19.2+) | `/(^\|[-:«])_(r_[0-9a-v]+\|R_[0-9a-v]*(H[0-9a-v]+)?)_($\|[-:»_])/` |
 | radix | `/^radix-/` |
 | headlessui | `/^headlessui-/` |
 | react-aria | `/^react-aria\d*-/` |
+| base-ui | `/^base-ui-/` |
+| reka/radix-vue | `/^(reka\|radix-vue)-/` |
+| react-useid-colon(18-19.0) | `/(^\|[^\w:]\|\b):(r[0-9a-v]+\|R[0-9a-v]*(H[0-9a-v]+)?):(?![A-Za-z0-9:])/` |
+| react-useid-guillemet(19.1) | `/«(r[0-9a-v]+\|R[0-9a-v]*(H[0-9a-v]+)?)»/` |
+| react-useid-underscore(19.2+) | `/(^\|[-:«])_(r_[0-9a-v]+\|R_[0-9a-v]*(H[0-9a-v]+)?)_($\|[-:»_])/` |
 | mui | `/^mui-.*\d/` |
 | mantine | `/^mantine-([rR][0-9a-v]+\|[a-z0-9]{6,})$/` |
 | rc | `/^rc[_-].*\d/` |
@@ -328,7 +333,7 @@ Bootstrap 词表（无前缀；仅当 Bootstrap 被检测到时归 library:boots
 | bootstrap-vue | `/^__BVID__\d+/` |
 | angular-material/cdk | `/^(mat\|cdk\|mat-mdc)-[\w-]*\d+$/` |
 | ember | `/^ember\d+$/` |
-| reka/radix-vue | `/^(reka\|radix-vue)-/` |
+| solid-uniqueid | `/(^\|[-_])cl-\d+($\|[-_])/` |
 | uuid | `/[0-9a-f]{8}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{4}-[0-9a-f]{12}/i` |
 | long-hex | `/(^\|[^0-9a-f])[0-9a-f]{12,}($\|[^0-9a-f])/i` |
 | 4+digits | `/\d{4,}/` |
@@ -461,7 +466,7 @@ function skeletonCore(recs, docW, docH) {
 
 ## 9. site_metrics.csv 列说明
 
-基本：`site_id,url,group,expected_tech,role` 来自输入；`status`（ok/partial/blocked/failed/timeout）、`reason`、`duration_s`（整站耗时，含 2×5 s 间隔）、`run3_status`、
+基本：`site_id,url,group,expected_tech,role` 来自输入；`expected_tech_all`、`input_site_ids` 来自 `data/sites_dedup_map.csv`（`--dedup-map` 可改路径）：一个被去重的页面代表的全部预期技术和输入 site_id（如 headlessui.com 同时代表 @headlessui/react 与 @headlessui/vue），无映射时等于本行的 expected_tech / site_id；`status`（ok/partial/blocked/failed/timeout）、`reason`、`duration_s`（整站耗时，含 2×5 s 间隔）、`run3_status`、
 `pre_steps_failed`、`http_status`、`networkidle_r1/r2`（1=真的到达 networkidle）、`screenshot_mode_r1`、`errors`（各 run 非致命错误）。
 
 技术栈：`tech_detected`（全部非 minor 技术，`;` 分隔，by_tech 用它分组）、`tech_framework`、`tech_meta_framework`、`tech_styling`、`tech_ui`、`tech_icons`、`tech_other`（jQuery、generator:*）、
@@ -483,7 +488,7 @@ function skeletonCore(recs, docW, docH) {
 空值 = 分母为 0 或该 run 不存在/不合格（例如 run3 not_spa）。
 
 by_tech.csv / by_group.csv：对 site_metrics 中所有数值列，在每个分组内给 `n`（有值的站点数）、`median`、`min`、`max`，以及 `n_sites_in_group` 和站点列表。
-分组：`ALL`、每个检测到的技术（一个站点可属多组）、`no-framework-detected`；by_group 按输入的 group 列。只纳入 status 为 ok/partial/timeout 且有分析结果的站点。
+分组：`ALL`、每个检测到的技术（一个站点可属多组）、`no-framework-detected`；by_group 按输入的 group 列（去重页面在 group 内只算一次），另加 `expected:<expected_tech>` 分组，去重页面计入它代表的每个预期技术。只纳入 status 为 ok/partial/timeout 且有分析结果的站点。
 
 ## 10. 已知局限 / 需要知道的口径决定
 
@@ -492,6 +497,6 @@ by_tech.csv / by_group.csv：对 site_metrics 中所有数值列，在每个分�
 - 可见性不考虑被祖先 overflow 裁掉或被遮挡的情况。
 - closed shadow root 无法统计；iframe 内容不统计。
 - 默认 UA 含 `HeadlessChrome`，部分站点可能因此拦截——按要求不伪装，记为 blocked。
-- Sass/Less 不可检测；vanilla-extract、Panda、shadcn/ui、daisyUI、Ark 为弱判定（推测）。
+- Sass/Less/Stylus 不可检测；vanilla-extract、Panda、shadcn/ui、daisyUI、Ark 为弱判定（推测）。
 - `looksRandom` 是启发式：全小写的随机串（如部分 styled-components 生成类）无法与单词区分，会落入 semantic；核查样本用于量化这类误差。
 - Tailwind 无变量时的 0.30 阈值、框架 minor 的 0.05 阈值、骨架 wrapper 的 60%/90% 阈值都是依据 10 个试点设定的，全量后应复核。

@@ -1,0 +1,583 @@
+{
+ "analysis_version": 1,
+ "site_id": "A-jquery-official",
+ "url": "https://jquery.com",
+ "group": "A",
+ "status": "ok",
+ "run3_status": "not_spa",
+ "runs": {
+  "run1": {
+   "page": {
+    "cls": {
+     "elements": 308,
+     "elements_with_class": 140,
+     "tokens_inst": 208,
+     "tokens_uniq": 93,
+     "hash_inst": 0,
+     "hash_inst_ratio": 0,
+     "hash_uniq": 0,
+     "hash_uniq_ratio": 0,
+     "library_inst": 0,
+     "library_inst_ratio": 0,
+     "library_uniq": 0,
+     "library_uniq_ratio": 0,
+     "atomic_inst": 0,
+     "atomic_inst_ratio": 0,
+     "atomic_uniq": 0,
+     "atomic_uniq_ratio": 0,
+     "semantic_inst": 208,
+     "semantic_inst_ratio": 1,
+     "semantic_uniq": 93,
+     "semantic_uniq_ratio": 1,
+     "subrules": {
+      "semantic:other": 208
+     }
+    },
+    "id": {
+     "elements_with_id": 13,
+     "auto": 0,
+     "semantic": 13,
+     "auto_ratio": 0,
+     "semantic_ratio": 1,
+     "subrules": {
+      "semantic:other": 13
+     }
+    },
+    "inter": {
+     "visible": 56,
+     "invisible": 17,
+     "standard": 56,
+     "fake_buttons": 0,
+     "ax_known": 56,
+     "ax_ignored": 0,
+     "ax_ignored_reasons": {},
+     "fake_ratio": 0,
+     "testid_ratio": 0,
+     "testid_ext_ratio": 0,
+     "named_ratio": 0.9821428571428571,
+     "btnlink": 55,
+     "btnlink_nameless": 1,
+     "btnlink_nameless_ratio": 0.01818181818181818,
+     "nameless_btnlink_of_interactive": 0.017857142857142856,
+     "fake_generic": 0,
+     "fake_generic_ratio": 0,
+     "id_ratio": 0,
+     "nonauto_id_ratio": 0,
+     "nonhash_class_ratio": 0.14285714285714285,
+     "semantic_class_ratio": 0.14285714285714285,
+     "any_class_ratio": 0.14285714285714285,
+     "links": 54,
+     "link_href_ratio": 1,
+     "shadow_ratio": 0,
+     "namesrc_aria-label": 0.01818181818181818,
+     "namesrc_aria-labelledby": 0,
+     "namesrc_contents": 0.9818181818181818,
+     "namesrc_title": 0,
+     "namesrc_alt": 0,
+     "namesrc_label": 0,
+     "namesrc_placeholder": 0,
+     "namesrc_value/implicit": 0,
+     "namesrc_other": 0,
+     "namesrc_raw": {
+      "contents": 54,
+      "aria-label": 1
+     }
+    }
+   },
+   "skel": {
+    "cls": {
+     "elements": 97,
+     "elements_with_class": 28,
+     "tokens_inst": 37,
+     "tokens_uniq": 24,
+     "hash_inst": 0,
+     "hash_inst_ratio": 0,
+     "hash_uniq": 0,
+     "hash_uniq_ratio": 0,
+     "library_inst": 0,
+     "library_inst_ratio": 0,
+     "library_uniq": 0,
+     "library_uniq_ratio": 0,
+     "atomic_inst": 0,
+     "atomic_inst_ratio": 0,
+     "atomic_uniq": 0,
+     "atomic_uniq_ratio": 0,
+     "semantic_inst": 37,
+     "semantic_inst_ratio": 1,
+     "semantic_uniq": 24,
+     "semantic_uniq_ratio": 1,
+     "subrules": {
+      "semantic:other": 37
+     }
+    },
+    "id": {
+     "elements_with_id": 4,
+     "auto": 0,
+     "semantic": 4,
+     "auto_ratio": 0,
+     "semantic_ratio": 1,
+     "subrules": {
+      "semantic:other": 4
+     }
+    },
+    "inter": {
+     "visible": 23,
+     "invisible": 17,
+     "standard": 23,
+     "fake_buttons": 0,
+     "ax_known": 23,
+     "ax_ignored": 0,
+     "ax_ignored_reasons": {},
+     "fake_ratio": 0,
+     "testid_ratio": 0,
+     "testid_ext_ratio": 0,
+     "named_ratio": 0.9565217391304348,
+     "btnlink": 22,
+     "btnlink_nameless": 1,
+     "btnlink_nameless_ratio": 0.045454545454545456,
+     "nameless_btnlink_of_interactive": 0.043478260869565216,
+     "fake_generic": 0,
+     "fake_generic_ratio": 0,
+     "id_ratio": 0,
+     "nonauto_id_ratio": 0,
+     "nonhash_class_ratio": 0.043478260869565216,
+     "semantic_class_ratio": 0.043478260869565216,
+     "any_class_ratio": 0.043478260869565216,
+     "links": 21,
+     "link_href_ratio": 1,
+     "shadow_ratio": 0,
+     "namesrc_aria-label": 0.045454545454545456,
+     "namesrc_aria-labelledby": 0,
+     "namesrc_contents": 0.9545454545454546,
+     "namesrc_title": 0,
+     "namesrc_alt": 0,
+     "namesrc_label": 0,
+     "namesrc_placeholder": 0,
+     "namesrc_value/implicit": 0,
+     "namesrc_other": 0,
+     "namesrc_raw": {
+      "contents": 21,
+      "aria-label": 1
+     }
+    }
+   },
+   "ax_method": "cdp",
+   "skeleton": {
+    "roots": [
+     {
+      "rule": "landmark:header",
+      "tag": "header",
+      "c": "",
+      "ic": 10
+     },
+     {
+      "rule": "landmark:nav",
+      "tag": "nav",
+      "c": "constrain clearfix",
+      "ic": 8
+     },
+     {
+      "rule": "landmark:aside",
+      "tag": "aside",
+      "c": "four columns",
+      "ic": 5
+     }
+    ],
+    "guards": [],
+    "rules": [
+     "landmark:aside",
+     "landmark:header",
+     "landmark:nav"
+    ],
+    "interactive_share": 0.4107142857142857,
+    "elements": 97
+   },
+   "counts": {
+    "elements": 308,
+    "shadowRoots": 0,
+    "iframes": 0,
+    "svgInternalSkipped": 1,
+    "truncated": false,
+    "closedShadowHint": 0
+   },
+   "doc_h": 1988,
+   "meta": {
+    "networkidle_reached": true,
+    "http_status": 200,
+    "screenshot_mode": "fullpage",
+    "url_final": "https://jquery.com/",
+    "ax_missing": 0
+   }
+  },
+  "run2": {
+   "page": {
+    "cls": {
+     "elements": 308,
+     "elements_with_class": 140,
+     "tokens_inst": 208,
+     "tokens_uniq": 93,
+     "hash_inst": 0,
+     "hash_inst_ratio": 0,
+     "hash_uniq": 0,
+     "hash_uniq_ratio": 0,
+     "library_inst": 0,
+     "library_inst_ratio": 0,
+     "library_uniq": 0,
+     "library_uniq_ratio": 0,
+     "atomic_inst": 0,
+     "atomic_inst_ratio": 0,
+     "atomic_uniq": 0,
+     "atomic_uniq_ratio": 0,
+     "semantic_inst": 208,
+     "semantic_inst_ratio": 1,
+     "semantic_uniq": 93,
+     "semantic_uniq_ratio": 1,
+     "subrules": {
+      "semantic:other": 208
+     }
+    },
+    "id": {
+     "elements_with_id": 13,
+     "auto": 0,
+     "semantic": 13,
+     "auto_ratio": 0,
+     "semantic_ratio": 1,
+     "subrules": {
+      "semantic:other": 13
+     }
+    },
+    "inter": {
+     "visible": 56,
+     "invisible": 17,
+     "standard": 56,
+     "fake_buttons": 0,
+     "ax_known": 56,
+     "ax_ignored": 0,
+     "ax_ignored_reasons": {},
+     "fake_ratio": 0,
+     "testid_ratio": 0,
+     "testid_ext_ratio": 0,
+     "named_ratio": 0.9821428571428571,
+     "btnlink": 55,
+     "btnlink_nameless": 1,
+     "btnlink_nameless_ratio": 0.01818181818181818,
+     "nameless_btnlink_of_interactive": 0.017857142857142856,
+     "fake_generic": 0,
+     "fake_generic_ratio": 0,
+     "id_ratio": 0,
+     "nonauto_id_ratio": 0,
+     "nonhash_class_ratio": 0.14285714285714285,
+     "semantic_class_ratio": 0.14285714285714285,
+     "any_class_ratio": 0.14285714285714285,
+     "links": 54,
+     "link_href_ratio": 1,
+     "shadow_ratio": 0,
+     "namesrc_aria-label": 0.01818181818181818,
+     "namesrc_aria-labelledby": 0,
+     "namesrc_contents": 0.9818181818181818,
+     "namesrc_title": 0,
+     "namesrc_alt": 0,
+     "namesrc_label": 0,
+     "namesrc_placeholder": 0,
+     "namesrc_value/implicit": 0,
+     "namesrc_other": 0,
+     "namesrc_raw": {
+      "contents": 54,
+      "aria-label": 1
+     }
+    }
+   },
+   "skel": {
+    "cls": {
+     "elements": 97,
+     "elements_with_class": 28,
+     "tokens_inst": 37,
+     "tokens_uniq": 24,
+     "hash_inst": 0,
+     "hash_inst_ratio": 0,
+     "hash_uniq": 0,
+     "hash_uniq_ratio": 0,
+     "library_inst": 0,
+     "library_inst_ratio": 0,
+     "library_uniq": 0,
+     "library_uniq_ratio": 0,
+     "atomic_inst": 0,
+     "atomic_inst_ratio": 0,
+     "atomic_uniq": 0,
+     "atomic_uniq_ratio": 0,
+     "semantic_inst": 37,
+     "semantic_inst_ratio": 1,
+     "semantic_uniq": 24,
+     "semantic_uniq_ratio": 1,
+     "subrules": {
+      "semantic:other": 37
+     }
+    },
+    "id": {
+     "elements_with_id": 4,
+     "auto": 0,
+     "semantic": 4,
+     "auto_ratio": 0,
+     "semantic_ratio": 1,
+     "subrules": {
+      "semantic:other": 4
+     }
+    },
+    "inter": {
+     "visible": 23,
+     "invisible": 17,
+     "standard": 23,
+     "fake_buttons": 0,
+     "ax_known": 23,
+     "ax_ignored": 0,
+     "ax_ignored_reasons": {},
+     "fake_ratio": 0,
+     "testid_ratio": 0,
+     "testid_ext_ratio": 0,
+     "named_ratio": 0.9565217391304348,
+     "btnlink": 22,
+     "btnlink_nameless": 1,
+     "btnlink_nameless_ratio": 0.045454545454545456,
+     "nameless_btnlink_of_interactive": 0.043478260869565216,
+     "fake_generic": 0,
+     "fake_generic_ratio": 0,
+     "id_ratio": 0,
+     "nonauto_id_ratio": 0,
+     "nonhash_class_ratio": 0.043478260869565216,
+     "semantic_class_ratio": 0.043478260869565216,
+     "any_class_ratio": 0.043478260869565216,
+     "links": 21,
+     "link_href_ratio": 1,
+     "shadow_ratio": 0,
+     "namesrc_aria-label": 0.045454545454545456,
+     "namesrc_aria-labelledby": 0,
+     "namesrc_contents": 0.9545454545454546,
+     "namesrc_title": 0,
+     "namesrc_alt": 0,
+     "namesrc_label": 0,
+     "namesrc_placeholder": 0,
+     "namesrc_value/implicit": 0,
+     "namesrc_other": 0,
+     "namesrc_raw": {
+      "contents": 21,
+      "aria-label": 1
+     }
+    }
+   },
+   "ax_method": "cdp",
+   "skeleton": {
+    "roots": [
+     {
+      "rule": "landmark:header",
+      "tag": "header",
+      "c": "",
+      "ic": 10
+     },
+     {
+      "rule": "landmark:nav",
+      "tag": "nav",
+      "c": "constrain clearfix",
+      "ic": 8
+     },
+     {
+      "rule": "landmark:aside",
+      "tag": "aside",
+      "c": "four columns",
+      "ic": 5
+     }
+    ],
+    "guards": [],
+    "rules": [
+     "landmark:aside",
+     "landmark:header",
+     "landmark:nav"
+    ],
+    "interactive_share": 0.4107142857142857,
+    "elements": 97
+   },
+   "counts": {
+    "elements": 308,
+    "shadowRoots": 0,
+    "iframes": 0,
+    "svgInternalSkipped": 1,
+    "truncated": false,
+    "closedShadowHint": 0
+   },
+   "doc_h": 1988,
+   "meta": {
+    "networkidle_reached": true,
+    "http_status": 200,
+    "screenshot_mode": "fullpage",
+    "url_final": "https://jquery.com/",
+    "ax_missing": 0
+   }
+  }
+ },
+ "tech": {
+  "techs": [
+   {
+    "id": "jquery",
+    "category": "library",
+    "evidence": {
+     "version": "4.1.0"
+    },
+    "version": "4.1.0"
+   },
+   {
+    "id": "generator:wordpress",
+    "category": "generator",
+    "evidence": {
+     "meta_generator": "WordPress 7.1"
+    }
+   },
+   {
+    "id": "sass/less/stylus",
+    "category": "styling",
+    "evidence": {},
+    "status": "undetectable"
+   }
+  ],
+  "tokenTotals": {
+   "total": 208,
+   "unique": 93,
+   "tailwindish": 0
+  },
+  "signals": []
+ },
+ "tech_run": "run1",
+ "class_ctx": {
+  "libs": [],
+  "atomicSite": false
+ },
+ "stability": {
+  "r1_r2": {
+   "skel_all": {
+    "n_a": 97,
+    "n_b": 97,
+    "matched": 97,
+    "align_ratio": 1,
+    "align_ratio_b": 1,
+    "ambiguous_ratio": 0.041237113402061855,
+    "id_change_rate": 0,
+    "id_pairs": 4,
+    "class_elem_change_rate": 0,
+    "class_token_change_rate": 0,
+    "class_pairs": 28,
+    "aria_elem_change_rate": 0,
+    "aria_attr_change_rate": 0,
+    "aria_pairs": 4,
+    "data_elem_change_rate": 0,
+    "data_attr_change_rate": 0,
+    "data_pairs": 1,
+    "datav_elem_change_rate": null,
+    "datav_pairs": 0,
+    "name_change_rate": 0,
+    "name_pairs": 40,
+    "class_hash_token_change_rate": null,
+    "class_hash_token_pairs": 0,
+    "class_library_token_change_rate": null,
+    "class_library_token_pairs": 0,
+    "class_atomic_token_change_rate": null,
+    "class_atomic_token_pairs": 0,
+    "class_semantic_token_change_rate": 0,
+    "class_semantic_token_pairs": 37,
+    "id_auto_change_rate": null,
+    "id_auto_pairs": 0,
+    "id_semantic_change_rate": 0,
+    "id_semantic_pairs": 4,
+    "examples": []
+   },
+   "skel_inter": {
+    "n_a": 23,
+    "n_b": 23,
+    "matched": 23,
+    "align_ratio": 1,
+    "align_ratio_b": 1,
+    "ambiguous_ratio": 0.08695652173913043,
+    "id_change_rate": null,
+    "id_pairs": 0,
+    "class_elem_change_rate": 0,
+    "class_token_change_rate": 0,
+    "class_pairs": 1,
+    "aria_elem_change_rate": 0,
+    "aria_attr_change_rate": 0,
+    "aria_pairs": 1,
+    "data_elem_change_rate": null,
+    "data_attr_change_rate": null,
+    "data_pairs": 0,
+    "datav_elem_change_rate": null,
+    "datav_pairs": 0,
+    "name_change_rate": 0,
+    "name_pairs": 23,
+    "class_hash_token_change_rate": null,
+    "class_hash_token_pairs": 0,
+    "class_library_token_change_rate": null,
+    "class_library_token_pairs": 0,
+    "class_atomic_token_change_rate": null,
+    "class_atomic_token_pairs": 0,
+    "class_semantic_token_change_rate": 0,
+    "class_semantic_token_pairs": 1,
+    "id_auto_change_rate": null,
+    "id_auto_pairs": 0,
+    "id_semantic_change_rate": null,
+    "id_semantic_pairs": 0,
+    "examples": []
+   },
+   "page_inter": {
+    "n_a": 56,
+    "n_b": 56,
+    "matched": 56,
+    "align_ratio": 1,
+    "align_ratio_b": 1,
+    "ambiguous_ratio": 0.21428571428571427,
+    "id_change_rate": null,
+    "id_pairs": 0,
+    "class_elem_change_rate": 0,
+    "class_token_change_rate": 0,
+    "class_pairs": 8,
+    "aria_elem_change_rate": 0,
+    "aria_attr_change_rate": 0,
+    "aria_pairs": 1,
+    "data_elem_change_rate": null,
+    "data_attr_change_rate": null,
+    "data_pairs": 0,
+    "datav_elem_change_rate": null,
+    "datav_pairs": 0,
+    "name_change_rate": 0,
+    "name_pairs": 56,
+    "class_hash_token_change_rate": null,
+    "class_hash_token_pairs": 0,
+    "class_library_token_change_rate": null,
+    "class_library_token_pairs": 0,
+    "class_atomic_token_change_rate": null,
+    "class_atomic_token_pairs": 0,
+    "class_semantic_token_change_rate": 0,
+    "class_semantic_token_pairs": 9,
+    "id_auto_change_rate": null,
+    "id_auto_pairs": 0,
+    "id_semantic_change_rate": null,
+    "id_semantic_pairs": 0,
+    "examples": []
+   },
+   "aria_diff": {
+    "lines_a": 250,
+    "lines_b": 250,
+    "edits": 0,
+    "changed_line_ratio": 0
+   },
+   "ai_refs": {
+    "refs_a": 200,
+    "refs_b": 200,
+    "matched": 200,
+    "align_ratio": 1,
+    "same_ref_ratio": 1,
+    "interactive_refs_a": 56,
+    "interactive_matched": 56,
+    "interactive_align_ratio": 1,
+    "interactive_same_ref_ratio": 1,
+    "max_ref_a": 246,
+    "max_ref_b": 246
+   }
+  }
+ }
+}

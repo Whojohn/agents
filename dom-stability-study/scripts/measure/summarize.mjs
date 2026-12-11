@@ -6,7 +6,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { readJSON, readGzJSON, toCSV, ensureDir, exists, median, seededSample, rng, SEED } from './lib/util.mjs';
+import { readJSON, readGzJSON, toCSV, parseCSV, ensureDir, exists, median, seededSample, rng, SEED } from './lib/util.mjs';
 import { analyzeSite } from './analyze.mjs';
 import { CATS, annotate } from './lib/metrics.mjs';
 import { classCtx } from './lib/tech.mjs';
@@ -21,6 +21,19 @@ const outDir = ensureDir(path.resolve(ROOT, A.out || 'results'));
 
 const siteDirs = fs.readdirSync(rawDir).filter(d => !d.startsWith('_') && exists(path.join(rawDir, d, 'status.json'))).sort().map(d => path.join(rawDir, d));
 if (A.reanalyze) for (const d of siteDirs) { try { analyzeSite(d); } catch (e) { console.error('analyze failed', d, e.message); } }
+
+// Optional dedup map (input_site_id → measured_site_id): one measured page can stand for several expected techs.
+const dedupPath = path.resolve(ROOT, A['dedup-map'] || 'data/sites_dedup_map.csv');
+const dedup = new Map();  // measured_site_id -> { techs:[], inputs:[] }
+if (exists(dedupPath)) {
+  for (const m of parseCSV(fs.readFileSync(dedupPath, 'utf8'))) {
+    const k = m.measured_site_id || m.input_site_id; if (!k) continue;
+    if (!dedup.has(k)) dedup.set(k, { techs: [], inputs: [] });
+    const e = dedup.get(k);
+    if (m.expected_tech && !e.techs.includes(m.expected_tech)) e.techs.push(m.expected_tech);
+    if (m.input_site_id && !e.inputs.includes(m.input_site_id)) e.inputs.push(m.input_site_id);
+  }
+}
 
 const r6 = x => (x === null || x === undefined || !Number.isFinite(x) ? null : +x.toFixed(4));
 const TECH_EXCLUDE = new Set(['sass/less/stylus']);
@@ -78,6 +91,7 @@ for (const d of siteDirs) {
   const an = readJSON(path.join(d, 'analysis.json'), null);
   const row = {
     site_id: site.site_id, url: site.url, group: site.group, expected_tech: site.expected_tech, role: site.role,
+    expected_tech_all: (dedup.get(site.site_id) || { techs: [site.expected_tech] }).techs.join(';'), input_site_ids: (dedup.get(site.site_id) || { inputs: [site.site_id] }).inputs.join(';'),
     status: st.status, reason: st.reason || (an && an.error) || '', duration_s: st.duration_s, run3_status: st.run3_status || '',
     pre_steps_failed: st.pre_steps_failed ? 1 : '',
   };
@@ -131,7 +145,8 @@ function aggregate(groupKeyFn, keyName) {
 }
 const byTech = aggregate(r => ['ALL', ...((r.tech_detected || '').split(';').filter(Boolean).map(t => t)), ...(!r.tech_framework && !r.tech_meta_framework ? ['no-framework-detected'] : [])], 'tech');
 fs.writeFileSync(path.join(outDir, 'by_tech.csv'), toCSV(byTech, ['tech', 'metric', 'n', 'median', 'min', 'max', 'n_sites_in_group', 'sites']));
-const byGroup = aggregate(r => ['ALL', r.group || 'unknown'], 'group');
+// groups: ALL, each input group, and expected:<tech> (a deduplicated page belongs to every expected tech it stands for)
+const byGroup = aggregate(r => ['ALL', r.group || 'unknown', ...String(r.expected_tech_all || r.expected_tech || '').split(';').filter(Boolean).map(t => 'expected:' + t)], 'group');
 fs.writeFileSync(path.join(outDir, 'by_group.csv'), toCSV(byGroup, ['group', 'metric', 'n', 'median', 'min', 'max', 'n_sites_in_group', 'sites']));
 console.log(`by_tech.csv: ${byTech.length} rows; by_group.csv: ${byGroup.length} rows`);
 

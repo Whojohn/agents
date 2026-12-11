@@ -2,13 +2,45 @@
  "site_id": "A-vue-prod-1",
  "url": "https://video.vice.com",
  "group": "A",
- "started_at": "2026-12-11T03:33:06.908Z",
+ "started_at": "2026-12-11T03:37:19.208Z",
  "playwright": "1.63.0",
- "runs": {},
+ "runs": {
+  "run1": {
+   "ok": true,
+   "http_status": 200,
+   "networkidle_reached": true,
+   "goto_ms": 1530,
+   "networkidle_wait_ms": 1980,
+   "capture_ms": 278,
+   "screenshot_mode": "fullpage",
+   "url_final": "https://video.vice.com/en/",
+   "errors": []
+  },
+  "run2": {
+   "ok": true,
+   "http_status": 200,
+   "networkidle_reached": true,
+   "goto_ms": 1153,
+   "networkidle_wait_ms": 2405,
+   "capture_ms": 309,
+   "screenshot_mode": "fullpage",
+   "url_final": "https://video.vice.com/en/",
+   "errors": []
+  },
+  "run3": {
+   "http_status": 200,
+   "networkidle_reached": true,
+   "goto_ms": 539,
+   "networkidle_wait_ms": 2582,
+   "url_final": "https://video.vice.com/en/",
+   "run3_status": "not_spa",
+   "errors": []
+  }
+ },
  "finished": true,
- "status": "failed",
+ "status": "ok",
  "browser_version": "158.0.8127.88",
- "reason": "page.evaluate: Target page, context or browser has been closed",
- "ended_at": "2026-12-11T03:33:12.132Z",
- "duration_s": 5
+ "run3_status": "not_spa",
+ "ended_at": "2026-12-11T03:38:04.365Z",
+ "duration_s": 45
 }

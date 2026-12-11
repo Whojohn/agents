@@ -1,0 +1,250 @@
+- text: jQuery 4.0 has been released! jQuery 3.x will now only receive critical updates. Find support for earlier versions at
+- link "herodevs.com":
+  - /url: https://www.herodevs.com/support/jquery-nes?utm_source=jQuery&utm_medium=link&utm_campaign=eol_support_jQuery
+- text: or
+- link "tuxcare.com":
+  - /url: https://tuxcare.com/lp/click-jquery-support/
+- text: .
+- banner:
+  - navigation:
+    - list:
+      - listitem:
+        - link "jQuery":
+          - /url: https://jquery.com/
+      - listitem:
+        - link "jQuery UI":
+          - /url: https://jqueryui.com/
+      - listitem:
+        - link "jQuery Mobile":
+          - /url: https://jquerymobile.com/
+      - listitem:
+        - link "Sizzle":
+          - /url: https://sizzlejs.com/
+      - listitem:
+        - link "QUnit":
+          - /url: https://qunitjs.com/
+    - list:
+      - listitem:
+        - link "Plugins":
+          - /url: https://plugins.jquery.com/
+      - listitem:
+        - link "Contribute":
+          - /url: https://contribute.jquery.org/
+      - listitem:
+        - link "Events":
+          - /url: https://events.jquery.org/
+      - listitem:
+        - link "Support":
+          - /url: https://jquery.com/support/
+      - listitem:
+        - link "OpenJS Foundation":
+          - /url: https://openjsf.org/
+- heading "jQuery" [level=2]:
+  - link "jQuery":
+    - /url: /
+- navigation:
+  - menu "Navigation":
+    - listitem:
+      - link "Download":
+        - /url: https://jquery.com/download/
+    - listitem:
+      - link "API Documentation":
+        - /url: https://api.jquery.com/
+    - listitem:
+      - link "Blog":
+        - /url: https://blog.jquery.com/
+    - listitem:
+      - link "Plugins":
+        - /url: https://plugins.jquery.com/
+    - listitem:
+      - link "Browser Support":
+        - /url: https://jquery.com/browser-support/
+    - listitem:
+      - link "Version Support":
+        - /url: https://jquery.com/support/
+  - search:
+    - searchbox "Search jQuery"
+    - button
+    - text: /
+- link "Download jQuery v4.1.0":
+  - /url: /download/
+- text: Only the latest version of jQuery is supported.
+- link "Discover Support Options":
+  - /url: /support
+- link "View Source on GitHub →":
+  - /url: https://github.com/jquery/jquery
+- link "How jQuery Works →":
+  - /url: https://learn.jquery.com/about-jquery/how-jquery-works/
+- heading "Lightweight Footprint" [level=3]
+- paragraph: Only 30kB minified and gzipped. Can also be included as an AMD module
+- heading "CSS3 Compliant" [level=3]
+- paragraph: Supports CSS3 selectors to find elements as well as in style property manipulation
+- heading "Cross-Browser" [level=3]
+- paragraph:
+  - link "Chrome, Edge, Firefox, IE, Safari, Android, iOS, and more":
+    - /url: /browser-support/
+- heading "What is jQuery?" [level=2]
+- paragraph: jQuery is a fast, small, and feature-rich JavaScript library. It makes things like HTML document traversal and manipulation, event handling, animation, and Ajax much simpler with an easy-to-use API that works across a multitude of browsers. With a combination of versatility and extensibility, jQuery has changed the way that millions of people write JavaScript.
+- complementary:
+  - heading "Resources" [level=2]
+  - list:
+    - listitem:
+      - link "jQuery Core API Documentation":
+        - /url: https://api.jquery.com
+    - listitem:
+      - link "jQuery Learning Center":
+        - /url: https://learn.jquery.com
+    - listitem:
+      - link "jQuery Blog":
+        - /url: https://blog.jquery.com
+    - listitem:
+      - link "Contribute to jQuery":
+        - /url: https://contribute.jquery.com
+    - listitem:
+      - link "Browse or Submit jQuery Bugs":
+        - /url: https://github.com/jquery/jquery/issues
+- heading "A Brief Look" [level=2]
+- heading "DOM Traversal and Manipulation" [level=3]
+- paragraph:
+  - text: Get the
+  - code: <button>
+  - text: element with the class 'continue' and change its HTML to 'Next Step...'
+- table:
+  - rowgroup:
+    - row "1 $( \"button.continue\" ).html( \"Next Step...\" )":
+      - cell "1"
+      - cell "$( \"button.continue\" ).html( \"Next Step...\" )":
+        - code: $( "button.continue" ).html( "Next Step..." )
+- heading "Event Handling" [level=3]
+- paragraph:
+  - text: Show the
+  - code: "#banner-message"
+  - text: element that is hidden with
+  - code: display:none
+  - text: in its CSS when any button in
+  - code: "#button-container"
+  - text: is clicked.
+- table:
+  - rowgroup:
+    - 'row "1 2 3 4 var hiddenBox = $( \"#banner-message\" ); $( \"#button-container button\" ).on( \"click\", function( event ) { hiddenBox.show(); });"':
+      - cell "1 2 3 4"
+      - 'cell "var hiddenBox = $( \"#banner-message\" ); $( \"#button-container button\" ).on( \"click\", function( event ) { hiddenBox.show(); });"':
+        - code: var hiddenBox = $( "#banner-message" );
+        - code: "$( \"#button-container button\" ).on( \"click\", function( event ) {"
+        - code: hiddenBox.show();
+        - code: "});"
+- heading "Ajax" [level=3]
+- paragraph:
+  - text: Call a local script on the server
+  - code: /api/getWeather
+  - text: with the query parameter
+  - code: zipcode=97201
+  - text: and replace the element
+  - code: "#weather-temp"
+  - text: "'s html with the returned text."
+- table:
+  - rowgroup:
+    - 'row "1 2 3 4 5 6 7 8 9 $.ajax({ url: \"/api/getWeather\", data: { zipcode: 97201 }, success: function( result ) { $( \"#weather-temp\" ).html( \"<strong>\" + result + \"</strong> degrees\" ); } });"':
+      - cell "1 2 3 4 5 6 7 8 9"
+      - 'cell "$.ajax({ url: \"/api/getWeather\", data: { zipcode: 97201 }, success: function( result ) { $( \"#weather-temp\" ).html( \"<strong>\" + result + \"</strong> degrees\" ); } });"':
+        - code: "$.ajax({"
+        - code: "url: \"/api/getWeather\","
+        - code: "data: {"
+        - code: "zipcode: 97201"
+        - code: "},"
+        - code: "success: function( result ) {"
+        - code: $( "#weather-temp" ).html( "<strong>" + result + "</strong> degrees" );
+        - code: "}"
+        - code: "});"
+- heading "Related Projects" [level=2]
+- heading "jQuery UI" [level=3]:
+  - link "jQuery UI":
+    - /url: https://jqueryui.com/
+- paragraph:
+  - text: This project is in maintenance-only mode.
+  - link "Learn more":
+    - /url: https://blog.jquery.com/2021/10/07/jquery-maintainers-update-and-transition-jquery-ui-as-part-of-overall-modernization-efforts/
+  - text: .
+- heading "jQuery Mobile" [level=3]:
+  - link "jQuery Mobile":
+    - /url: https://jquerymobile.com/
+- paragraph:
+  - text: This project is deprecated.
+  - link "Learn more":
+    - /url: https://blog.jqueryui.com/2021/10/jquery-maintainers-continue-modernization-initiative-with-deprecation-of-jquery-mobile/
+  - text: .
+- contentinfo:
+  - heading "Books" [level=3]
+  - list:
+    - listitem:
+      - link "Learning jQuery 4th Edition by Karl Swedberg and Jonathan Chaffer Learning jQuery Fourth Edition Karl Swedberg and Jonathan Chaffer":
+        - /url: https://www.packtpub.com/en-us/product/learning-jquery-fourth-edition-9781782163152
+        - img "Learning jQuery 4th Edition by Karl Swedberg and Jonathan Chaffer"
+        - text: Learning jQuery Fourth Edition Karl Swedberg and Jonathan Chaffer
+    - listitem:
+      - link "jQuery in Action by Bear Bibeault, Yehuda Katz, and Aurelio De Rosa jQuery in Action Bear Bibeault, Yehuda Katz, and Aurelio De Rosa":
+        - /url: https://www.manning.com/books/jquery-in-action-third-edition
+        - img "jQuery in Action by Bear Bibeault, Yehuda Katz, and Aurelio De Rosa"
+        - text: jQuery in Action Bear Bibeault, Yehuda Katz, and Aurelio De Rosa
+    - listitem:
+      - link "jQuery Succinctly by Cody Lindley jQuery Succinctly Cody Lindley":
+        - /url: https://www.syncfusion.com/ebooks/jquery
+        - img "jQuery Succinctly by Cody Lindley"
+        - text: jQuery Succinctly Cody Lindley
+  - list:
+    - listitem:
+      - link " Learning Center":
+        - /url: https://learn.jquery.com/
+    - listitem:
+      - link " Chat":
+        - /url: https://jquery.com/support/
+    - listitem:
+      - link " Twitter":
+        - /url: https://twitter.com/jquery
+    - listitem:
+      - link " GitHub":
+        - /url: https://github.com/jquery
+  - paragraph:
+    - text: Copyright 2026
+    - link "OpenJS Foundation":
+      - /url: https://openjsf.org/
+    - text: and jQuery contributors. All rights reserved. See
+    - link "jQuery License":
+      - /url: https://jquery.com/license/
+    - text: for more information. The
+    - link "OpenJS Foundation":
+      - /url: https://openjsf.org/
+    - text: has registered trademarks and uses trademarks. For a list of trademarks of the
+    - link "OpenJS Foundation":
+      - /url: https://openjsf.org/
+    - text: ", please see our"
+    - link "Trademark Policy":
+      - /url: https://trademark-policy.openjsf.org/
+    - text: and
+    - link "Trademark List":
+      - /url: https://trademark-list.openjsf.org/
+    - text: . Trademarks and logos not indicated on the
+    - link "list of OpenJS Foundation trademarks":
+      - /url: https://trademark-list.openjsf.org/
+    - text: are trademarks™ or registered® trademarks of their respective holders. Use of them does not imply any affiliation with or endorsement by them. OpenJS Foundation
+    - link "Terms of Use":
+      - /url: https://terms-of-use.openjsf.org/
+    - text: ","
+    - link "Privacy":
+      - /url: https://privacy-policy.openjsf.org/
+    - text: ","
+    - link "Code of Conduct":
+      - /url: https://code-of-conduct.openjsf.org/
+    - text: ", and"
+    - link "Cookie":
+      - /url: https://www.linuxfoundation.org/cookies
+    - text: Policies also apply.
+  - paragraph:
+    - link "Web hosting by Digital Ocean":
+      - /url: https://www.digitalocean.com/?refcode=aa1a2e950a73&utm_campaign=Referral_Invite&utm_medium=Referral_Program&utm_source=badge
+    - text: "|"
+    - link "CDN by Fastly":
+      - /url: https://www.fastly.com/
+    - text: "|"
+    - link "Powered by WordPress":
+      - /url: https://wordpress.org/

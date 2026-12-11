@@ -2,13 +2,45 @@
  "site_id": "A-vue-official",
  "url": "https://vuejs.org",
  "group": "A",
- "started_at": "2026-12-11T03:33:03.556Z",
+ "started_at": "2026-12-11T03:36:56.693Z",
  "playwright": "1.63.0",
- "runs": {},
+ "runs": {
+  "run1": {
+   "ok": true,
+   "http_status": 200,
+   "networkidle_reached": true,
+   "goto_ms": 496,
+   "networkidle_wait_ms": 1235,
+   "capture_ms": 572,
+   "screenshot_mode": "fullpage",
+   "url_final": "https://vuejs.org/",
+   "errors": []
+  },
+  "run2": {
+   "ok": true,
+   "http_status": 200,
+   "networkidle_reached": true,
+   "goto_ms": 386,
+   "networkidle_wait_ms": 1077,
+   "capture_ms": 405,
+   "screenshot_mode": "fullpage",
+   "url_final": "https://vuejs.org/",
+   "errors": []
+  },
+  "run3": {
+   "http_status": 200,
+   "networkidle_reached": true,
+   "goto_ms": 752,
+   "networkidle_wait_ms": 1197,
+   "url_final": "https://vuejs.org/",
+   "run3_status": "no_nav_link",
+   "errors": []
+  }
+ },
  "finished": true,
- "status": "failed",
+ "status": "ok",
  "browser_version": "158.0.8127.88",
- "reason": "page.evaluate: Target page, context or browser has been closed",
- "ended_at": "2026-12-11T03:33:06.907Z",
- "duration_s": 3
+ "run3_status": "no_nav_link",
+ "ended_at": "2026-12-11T03:37:19.149Z",
+ "duration_s": 22
 }

@@ -2,9 +2,26 @@
  "site_id": "A-vue-prod-2",
  "url": "https://esa.io",
  "group": "A",
- "started_at": "2026-12-11T03:33:07.247Z",
+ "started_at": "2026-12-11T03:37:32.157Z",
  "playwright": "1.63.0",
- "runs": {},
- "finished": false,
- "status": "running"
+ "runs": {
+  "run1": {
+   "http_status": 200,
+   "networkidle_reached": true,
+   "goto_ms": 1594,
+   "networkidle_wait_ms": 2944,
+   "url_final": "https://esa.io/",
+   "blocked": true,
+   "block_reasons": [
+    "captcha_iframe:https://www.recaptcha.net/recaptcha/api2/bframe?hl=en&v=iIMlVqyIGPIhVKfa-y7tyNNN"
+   ],
+   "errors": []
+  }
+ },
+ "finished": true,
+ "status": "blocked",
+ "browser_version": "158.0.8127.88",
+ "reason": "captcha_iframe:https://www.recaptcha.net/recaptcha/api2/bframe?hl=en&v=iIMlVqyIGPIhVKfa-y7tyNNN",
+ "ended_at": "2026-12-11T03:37:38.953Z",
+ "duration_s": 7
 }
