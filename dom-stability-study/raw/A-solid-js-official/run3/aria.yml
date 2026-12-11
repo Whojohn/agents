@@ -1,0 +1,457 @@
+- link "Skip to main content":
+  - /url: "#main-content"
+- banner:
+  - link "Solid home":
+    - /url: /
+    - img "Solid"
+  - navigation:
+    - menubar "Primary":
+      - menuitem "Learn"
+      - menuitem "Blog"
+      - menuitem "Community"
+      - menuitem "About"
+  - link "Solid on GitHub (opens in a new tab)":
+    - /url: https://github.com/solidjs
+  - link "Solid on Discord (opens in a new tab)":
+    - /url: https://discord.com/invite/solidjs
+  - link "Solid on Bluesky (opens in a new tab)":
+    - /url: https://bsky.app/profile/solidjs.com
+  - link "Solid on X (Twitter) (opens in a new tab)":
+    - /url: https://x.com/solid_js
+  - link "Solid on Reddit (opens in a new tab)":
+    - /url: https://www.reddit.com/r/solidjs/
+  - button "Change colour theme"
+- main:
+  - region "Fine-grained reactivity. No virtual DOM. Async built in.":
+    - link "Solid 2.0 is live. Read the latest":
+      - /url: /blog
+      - status: New
+      - text: Solid 2.0 is live. Read the latest
+    - heading "Fine-grained reactivity. No virtual DOM. Async built in." [level=1]
+    - paragraph: Simple and performant reactivity for building user interfaces. Solid 2.0 adds first-class async, optimistic actions and draft-first stores.
+    - link "Read the docs":
+      - /url: https://docs.solidjs.com
+    - link "Take the tutorial":
+      - /url: https://docs.solidjs.com/tutorial/
+    - code: npm create solid@latest
+    - button "Copy create command":
+      - status
+    - paragraph: Solid 2.0.0 is the current release.
+    - term:
+      - link "GitHub stars":
+        - /url: https://github.com/solidjs/solid
+    - definition: 37.1K
+    - term:
+      - link "npm downloads / week":
+        - /url: https://www.npmjs.com/package/solid-js
+    - definition: 14M
+    - term:
+      - link "Contributors":
+        - /url: /team
+    - definition: "244"
+  - region "Why Solid 2.0?":
+    - paragraph: Why Solid
+    - heading "Why Solid 2.0?" [level=2]
+    - paragraph: Signals, with async and mutations in the same graph.
+    - article:
+      - paragraph: No virtual DOM
+      - heading "Fine-grained reactivity" [level=3]
+      - paragraph: "Components run once. There are no re-renders, no memoization and no dependency arrays: signals update exactly the DOM nodes that read them, down to a single text node."
+    - separator
+    - article:
+      - paragraph: Async by design
+      - heading "Async is part of the graph" [level=3]
+      - paragraph: "A memo that returns a promise is still just a value: no loading flags, no cache keys and no undefined in your types. You can fetch in any component and show a loading state where you choose. The components in between don't need to know about it."
+      - term: user()
+      - definition: the value, never undefined
+      - term: isPending(user)
+      - definition: true while a refresh is in flight
+      - term: <Loading>
+      - definition: fallback on first load only
+      - term: <Errored>
+      - definition: catches a rejection
+    - separator
+    - article:
+      - paragraph: Consistent updates
+      - heading "The UI never shows half an update" [level=3]
+      - paragraph: The old content stays on screen until the new data is ready. Use isPending and latest where you need to show a pending state or the newest value.
+      - list:
+        - listitem:
+          - code: setTab("posts")
+          - text: the input changes
+        - listitem:
+          - code: isPending(() => posts())
+          - text: ask where the design needs it
+        - listitem:
+          - code: latest(tab)
+          - text: the newest value, mid-flight
+        - listitem:
+          - code: settled
+          - text: the new answer lands whole
+    - separator
+    - article:
+      - paragraph: Safe mutations
+      - heading "Optimistic UI from the write you already make" [level=3]
+      - paragraph: "Wrap a mutation in an action and the draft write you would make in a client-only app becomes the optimistic prediction. No snapshots and no rollback code: when the server settles, the guess discards itself, success or failure."
+      - list:
+        - listitem:
+          - code: setTodos(list => …)
+          - text: optimistic write shows instantly
+        - listitem:
+          - code: yield api.add(todo)
+          - text: the request is in flight
+        - listitem:
+          - code: refresh(todos)
+          - text: reconcile with the server
+        - listitem:
+          - code: settled
+          - text: the guess gives way to server data
+    - separator
+    - article:
+      - paragraph: Full stack
+      - heading "Server functions that stream live values" [level=3]
+      - paragraph: "Mark a function \"use server\" and call it like any other. Return an async generator and it is real-time: live() keeps the value current in the reactive graph, and broadcast() gives every viewer the same answer when it changes."
+      - list:
+        - listitem:
+          - code: "\"use server\""
+          - text: typed RPC, no codegen
+        - listitem:
+          - code: await getUser(id)
+          - text: in-process during SSR
+        - listitem:
+          - code: live(messages)
+          - text: an async generator stays current
+        - listitem:
+          - code: broadcast(room)
+          - text: every viewer gets the same answer
+    - separator
+    - article:
+      - paragraph: Open source
+      - heading "MIT licensed and used in production" [level=3]
+      - paragraph: MIT licensed and used in production. These numbers come live from npm and GitHub.
+      - paragraph: npm downloads / week
+      - paragraph: 14M
+      - paragraph: 37.1K GitHub stars 244 contributors
+    - separator
+    - article:
+      - paragraph: Watch
+      - heading "Solid 2.0 in nine minutes" [level=3]
+      - paragraph: "Better Stack walks through what changed: async in the reactive graph, the new Loading and Errored boundaries, optimistic updates and Start mode."
+      - 'button "Play: Solid 2 is a MASSIVE Update (Goodbye SolidStart) Loads content from a third party when you click."'
+      - link "Open in new tab (opens in a new tab)":
+        - /url: https://www.youtube.com/watch?v=sr4q-Jj7uiM
+  - region "What's new in Solid 2.0":
+    - paragraph: Solid 2.0
+    - heading "What's new in Solid 2.0" [level=2]
+    - paragraph: Solid 2.0 adds async in the reactive graph, draft-based stores and actions for optimistic UI. Edit any example to see it update.
+    - link "Migration guide":
+      - /url: https://docs.solidjs.com/migration/from-solid-1/
+    - tablist "Solid 2.0 features":
+      - tab "Async" [selected]
+      - tab "Draft stores"
+      - tab "Projections"
+      - tab "Optimistic actions"
+    - tabpanel "Async":
+      - heading "Async reads like a plain value" [level=3]
+      - paragraph: Async memos read like plain values, even when one depends on another. Pick a state and the old city list stays on screen while the new one loads, the city resets on its own, and no effect keeps them in sync.
+      - paragraph: Edit the code and the preview updates live.
+      - region "Async live example":
+        - code: "import { createMemo, createSignal, For, isPending, Loading } from \"solid-js\"; import { render } from \"@solidjs/web\"; const CITIES: Record<string, string[]> = { California: [\"Los Angeles\", \"San Francisco\", \"San Diego\"], Florida: [\"Miami\", \"Orlando\", \"Tampa\"], \"New York\": [\"New York City\", \"Buffalo\", \"Rochester\"], Texas: [\"Houston\", \"Dallas\", \"Austin\"], }; // Stand-ins for network requests. const sleep = (ms: number) => new Promise((resolve) => setTimeout(resolve, ms)); const getStates = async () => (await sleep(500), Object.keys(CITIES)); const getCities = async (state: string) => (await sleep(500), CITIES[state] ?? []); function App() { // Async memos read like plain values, even when one depends on another. const states = createMemo(getStates); const [state, setState] = createSignal(() => states()[0]); const cities = createMemo(() => getCities(state())); // A writable signal derived from the list: picking a new state resets the // city on its own, with no effect to keep them in sync. const [city, setCity] = createSignal(() => cities()[0]); return ( <Loading fallback={<p>Loading…</p>}> <select onChange={(e) => setState(e.currentTarget.value)}> <For each={states()}>{(name) => <option>{name}</option>}</For> </select>{\" \"} <select disabled={isPending(cities)} onChange={(e) => setCity(e.currentTarget.value)}> <For each={cities()}>{(name) => <option>{name}</option>}</For> </select> <p> Selection: {city()}, {state()} </p> </Loading> ); } render(() => <App />, document.getElementById(\"app\")!);"
+  - region "Libraries and tools":
+    - paragraph: Ecosystem
+    - heading "Libraries and tools" [level=2]
+    - paragraph: Official and community projects for Solid. Check each project's README for its Solid 2.0 status.
+    - list:
+      - listitem:
+        - link "Kobalte Unstyled, accessible UI components and primitives for Solid. (opens in a new tab)":
+          - /url: https://github.com/kobaltedev/kobalte
+      - listitem:
+        - link "Solid Router Universal router for Solid apps. (opens in a new tab)":
+          - /url: https://github.com/solidjs/solid-router
+      - listitem:
+        - link "Solid Primitives A community library of reactive primitives. (opens in a new tab)":
+          - /url: https://github.com/solidjs-community/solid-primitives
+      - listitem:
+        - link "SolidBase Docs and content site framework built on Solid. This site uses it. (opens in a new tab)":
+          - /url: https://github.com/kobaltedev/solidbase
+      - listitem:
+        - link "Solid Meta Manage document head tags, such as titles and meta. (opens in a new tab)":
+          - /url: https://github.com/solidjs/solid-meta
+      - listitem:
+        - link "Testing Library Solid bindings for Testing Library. (opens in a new tab)":
+          - /url: https://github.com/solidjs/solid-testing-library
+      - listitem:
+        - link "Solid Devtools Development toolbar for Solid 2.0. (opens in a new tab)":
+          - /url: https://github.com/solidjs/solid-start-devtools
+      - listitem:
+        - 'link "ESLint Plugin Solid The Solid linter: catches reactivity mistakes such as destructured props. (opens in a new tab)"':
+          - /url: https://github.com/solidjs-community/eslint-plugin-solid
+  - region "Built in the open":
+    - paragraph: Community
+    - heading "Built in the open" [level=2]
+    - paragraph: Solid is MIT licensed and developed on GitHub. Questions and help happen on Discord.
+    - list:
+      - listitem:
+        - heading "Discord" [level=3]
+        - paragraph: Ask questions and talk with the community and core team.
+        - link "Join the server":
+          - /url: https://discord.com/invite/solidjs
+      - listitem:
+        - heading "GitHub" [level=3]
+        - paragraph: Read the source, file issues and join the discussions.
+        - link "Visit Solid":
+          - /url: https://github.com/solidjs
+      - listitem:
+        - heading "Team and contributors" [level=3]
+        - paragraph: Meet the people who build and maintain Solid.
+        - link "Meet the team":
+          - /url: /team
+      - listitem:
+        - heading "Code of Conduct" [level=3]
+        - paragraph: How we keep the community welcoming for everyone.
+        - link "Read it":
+          - /url: /code-of-conduct
+  - region "Thank you to our supporters":
+    - paragraph: Sponsors
+    - heading "Thank you to our supporters" [level=2]
+    - paragraph: Sponsors pay for maintainers, infrastructure and events.
+    - heading "Supporters" [level=3]
+    - list:
+      - listitem:
+        - link "Sentry (opens in a new tab)":
+          - /url: https://sentry.io/
+      - listitem:
+        - link "CodeRabbit (opens in a new tab)":
+          - /url: https://www.coderabbit.com/
+      - listitem:
+        - link "Informaticon (opens in a new tab)":
+          - /url: https://www.informaticon.com/
+      - listitem:
+        - link "Cloudflare (opens in a new tab)":
+          - /url: https://www.cloudflare.com/
+      - listitem:
+        - link "Netlify (opens in a new tab)":
+          - /url: https://www.netlify.com/
+      - listitem:
+        - link "Builder.io (opens in a new tab)":
+          - /url: https://www.builder.io/
+      - listitem:
+        - link "Sauce Labs (opens in a new tab)":
+          - /url: https://saucelabs.com/
+      - listitem:
+        - link "Proton (opens in a new tab)":
+          - /url: https://proton.me/
+      - listitem:
+        - link "Vercel (opens in a new tab)":
+          - /url: https://vercel.com/
+      - listitem:
+        - link "JetBrains (opens in a new tab)":
+          - /url: https://www.jetbrains.com/
+      - listitem:
+        - link "Interview Pal (opens in a new tab)":
+          - /url: https://interviewpal.com/
+    - complementary "Support Solid financially":
+      - heading "Support Solid financially" [level=2]
+      - paragraph: Solid is free and open source. Money given through Open Collective pays for maintainers, infrastructure and events, and every expense is public.
+      - link "Donate on Open Collective":
+        - /url: https://opencollective.com/solid
+      - link "Visit the Solid Store":
+        - /url: /store
+  - region "Latest from the blog":
+    - paragraph: Blog
+    - heading "Latest from the blog" [level=2]
+    - paragraph: Releases, roadmaps and community news from the Solid team.
+    - list:
+      - listitem:
+        - time: November 16, 2026
+        - status: Release
+        - heading "Solid 2.0 - The Long Hold" [level=3]:
+          - link "Solid 2.0 - The Long Hold":
+            - /url: /blog/solid-2-0-the-long-hold
+        - paragraph: "Solid 2.0 reaches stable after five years: async in the reactive graph, server functions, diagnostics built for agents, and a smaller API."
+      - listitem:
+        - time: August 26, 2026
+        - status: Solid 2.0
+        - heading "Async Solid - One Graph, Two Machines" [level=3]:
+          - link "Async Solid - One Graph, Two Machines":
+            - /url: /blog/async-solid-one-graph-two-machines
+        - paragraph: "Part three of a deep dive into how Solid 2.0 handles async: server functions, streaming, live sources, and recovery, all riding the same reactive graph."
+      - listitem:
+        - time: August 24, 2026
+        - status: Solid 2.0
+        - heading "Async Solid - Write Sync, Run Async" [level=3]:
+          - link "Async Solid - Write Sync, Run Async":
+            - /url: /blog/async-solid-write-sync-run-async
+        - paragraph: "Part two of a deep dive into how Solid 2.0 handles async: how optimistic writes fall out of the client-side app you already wrote."
+    - link "View all posts":
+      - /url: /blog
+  - region "Maintainers":
+    - paragraph: Team
+    - heading "Maintainers" [level=2]
+    - paragraph: The people who maintain Solid, its tooling and its community.
+    - list:
+      - listitem:
+        - img "Ryan Carniato"
+        - link "Ryan Carniato on GitHub (opens in a new tab)":
+          - /url: https://github.com/ryansolid
+        - text: Project Founder / OSS Engineer @ Sentry
+      - listitem:
+        - img "David Di Biase"
+        - link "David Di Biase on GitHub (opens in a new tab)":
+          - /url: https://github.com/davedbase
+        - text: Community Coordinator
+      - listitem:
+        - img "Milo M."
+        - link "Milo M. on GitHub (opens in a new tab)":
+          - /url: https://github.com/modderme123
+        - text: Reactivity Designer
+      - listitem:
+        - img "Alexis Munsayac"
+        - link "Alexis Munsayac on GitHub (opens in a new tab)":
+          - /url: https://github.com/lxsmnsyc
+        - text: Seroval Maintainer
+      - listitem:
+        - img "Atila Fassina"
+        - link "Atila Fassina on GitHub (opens in a new tab)":
+          - /url: https://github.com/atilafassina
+        - text: Maintainer
+      - listitem:
+        - img "Dev Agrawal"
+        - link "Dev Agrawal on GitHub (opens in a new tab)":
+          - /url: https://github.com/devagrawal09
+        - text: Library Maintainer
+      - listitem:
+        - img "ladybluenotes"
+        - link "ladybluenotes on GitHub (opens in a new tab)":
+          - /url: https://github.com/ladybluenotes
+        - text: Maintainer
+      - listitem:
+        - img "Birk Skyum"
+        - link "Birk Skyum on GitHub (opens in a new tab)":
+          - /url: https://github.com/birkskyum
+        - text: Maintainer
+      - listitem:
+        - img "Brenley (Brenelz)"
+        - link "Brenley (Brenelz) on GitHub (opens in a new tab)":
+          - /url: https://github.com/brenelz
+        - text: Maintainer
+      - listitem:
+        - img "Katja Lutz"
+        - link "Katja Lutz on GitHub (opens in a new tab)":
+          - /url: https://github.com/katywings
+        - text: Maintainer
+      - listitem:
+        - img "Gabriel Valfridsson"
+        - link "Gabriel Valfridsson on GitHub (opens in a new tab)":
+          - /url: https://github.com/GabbeV
+        - text: Maintainer
+      - listitem:
+        - img "Brendan Allan"
+        - link "Brendan Allan on GitHub (opens in a new tab)":
+          - /url: https://github.com/Brendonovich
+        - text: Maintainer
+    - link "View all":
+      - /url: /team
+  - region "Follow Solid news":
+    - heading "Follow Solid news" [level=2]
+    - paragraph: Release news and community updates land on the blog first, then on our social channels.
+    - link "Read the blog":
+      - /url: /blog
+    - link "GitHub":
+      - /url: https://github.com/solidjs
+    - link "Discord":
+      - /url: https://discord.com/invite/solidjs
+    - link "Bluesky":
+      - /url: https://bsky.app/profile/solidjs.com
+  - region "Rep Solid with stickers and swag":
+    - heading "Rep Solid with stickers and swag" [level=2]
+    - paragraph: Shirts, stickers, mugs and more from the Solid Store. All profits go to Solid's Open Collective.
+    - link "Visit the Solid Store":
+      - /url: /store
+- contentinfo:
+  - link "Solid home":
+    - /url: /
+    - text: 2.0.0 Solid 2.0 is live
+  - list:
+    - listitem:
+      - link "GitHub":
+        - /url: https://github.com/solidjs
+    - listitem:
+      - link "Discord":
+        - /url: https://discord.com/invite/solidjs
+    - listitem:
+      - link "Bluesky":
+        - /url: https://bsky.app/profile/solidjs.com
+    - listitem:
+      - link "X (Twitter)":
+        - /url: https://x.com/solid_js
+    - listitem:
+      - link "Reddit":
+        - /url: https://www.reddit.com/r/solidjs/
+  - button "Change language"
+  - navigation "Learn":
+    - heading "Learn" [level=2]
+    - list:
+      - listitem:
+        - link "Docs (opens in a new tab)":
+          - /url: https://docs.solidjs.com
+      - listitem:
+        - link "Tutorial (opens in a new tab)":
+          - /url: https://docs.solidjs.com/tutorial/
+      - listitem:
+        - link "Playground (opens in a new tab)":
+          - /url: https://playground.solidjs.com
+      - listitem:
+        - link "Resources":
+          - /url: /resources
+      - listitem:
+        - link "Ecosystem":
+          - /url: /ecosystem
+      - listitem:
+        - link "Blog":
+          - /url: /blog
+  - navigation "Community":
+    - heading "Community" [level=2]
+    - list:
+      - listitem:
+        - link "Discord (opens in a new tab)":
+          - /url: https://discord.com/invite/solidjs
+      - listitem:
+        - link "GitHub (opens in a new tab)":
+          - /url: https://github.com/solidjs
+      - listitem:
+        - link "Reddit (opens in a new tab)":
+          - /url: https://www.reddit.com/r/solidjs/
+      - listitem:
+        - link "Team & Contributors":
+          - /url: /team
+      - listitem:
+        - link "Code of Conduct":
+          - /url: /code-of-conduct
+  - navigation "Project":
+    - heading "Project" [level=2]
+    - list:
+      - listitem:
+        - link "About":
+          - /url: /about
+      - listitem:
+        - link "Media & Brand":
+          - /url: /media
+      - listitem:
+        - link "npm (opens in a new tab)":
+          - /url: https://www.npmjs.com/package/solid-js
+      - listitem:
+        - link "Store":
+          - /url: /store
+      - listitem:
+        - link "Sponsor on Open Collective (opens in a new tab)":
+          - /url: https://opencollective.com/solid
+      - listitem:
+        - link "Website source (opens in a new tab)":
+          - /url: https://github.com/solidjs/solid-site
+  - paragraph:
+    - text: © 2026 Solid Maintainers. Released under the
+    - link "MIT License":
+      - /url: https://github.com/solidjs/solid/blob/main/LICENSE
+    - text: .
+  - paragraph: Last published Dec 1, 2026 · SolidBase 3.0.0

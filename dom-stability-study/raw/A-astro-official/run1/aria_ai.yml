@@ -1,0 +1,516 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#main"
+  - banner [ref=e4]:
+    - navigation "Primary" [ref=e5]:
+      - navigation [ref=e6]:
+        - link "Astro Logo" [ref=e7] [cursor=pointer]:
+          - /url: /
+        - generic [ref=e17]:
+          - link "Documentation" [ref=e18] [cursor=pointer]:
+            - /url: https://docs.astro.build
+          - link "Blog" [ref=e19] [cursor=pointer]:
+            - /url: /blog/
+          - group [ref=e21]:
+            - generic "Resources" [ref=e22] [cursor=pointer]
+          - group [ref=e26]:
+            - generic "Community" [ref=e27] [cursor=pointer]
+          - group [ref=e31]:
+            - generic "Enterprise" [ref=e32] [cursor=pointer]
+        - link "Go to Astro's GitHub repo" [ref=e37] [cursor=pointer]:
+          - /url: https://github.com/withastro/astro
+  - main [ref=e41]:
+    - generic [ref=e42]:
+      - generic [ref=e43]:
+        - link "Astro 7.5 Available now!" [ref=e44] [cursor=pointer]:
+          - /url: /blog/astro-750/
+          - generic [ref=e45]: Astro 7.5
+          - generic [ref=e47]: Available now!
+        - generic [ref=e51]:
+          - heading "The web framework for content-driven websites" [level=1] [ref=e52]
+          - paragraph [ref=e53]: Astro powers the world's fastest marketing sites, blogs, e-commerce websites, and more.
+        - generic [ref=e54]:
+          - link "Get Started" [ref=e55] [cursor=pointer]:
+            - /url: https://docs.astro.build/
+          - generic [ref=e58]:
+            - code [ref=e61]: npm create astro@latest
+            - generic [ref=e62]:
+              - button "Copy to clipboard" [ref=e63] [cursor=pointer]
+              - paragraph [aria-hidden] [ref=e66]: Copied!
+      - generic [ref=e68]:
+        - paragraph [ref=e69]: "Used by the largest companies around the world:"
+        - generic [ref=e70]:
+          - img "Google" [ref=e71]
+          - img "Unilever" [ref=e73]
+          - img "Visa" [ref=e75]
+          - img "Microsoft" [ref=e77]
+          - img "Porsche" [ref=e79]
+          - img "OpenAI" [ref=e81]
+          - img "Netlify" [ref=e83]
+          - img "NordVPN" [ref=e85]:
+            - generic "NordVPN logo"
+          - img "Cloudflare" [ref=e87]
+          - img "NBC News" [ref=e89]
+          - img "The Guardian" [ref=e91]
+          - img "Michelin" [ref=e93]
+          - img "Proton" [ref=e95]
+          - img "Webflow" [ref=e97]
+    - generic [ref=e99]:
+      - generic [ref=e100]:
+        - text: What is Astro?
+        - heading [level=2] [ref=e101]:
+          - strong [ref=e102]: Astro
+          - text: is a JavaScript web framework optimized for building fast, content-driven websites.
+      - generic [ref=e103]:
+        - generic [ref=e110]:
+          - heading "Server-First" [level=2] [ref=e111]
+          - paragraph [ref=e112]: Astro improves website performance by rendering components on the server, sending lightweight HTML to the browser with zero unnecessary JavaScript overhead.
+        - generic [ref=e119]:
+          - heading "Content-Driven" [level=2] [ref=e120]
+          - paragraph [ref=e121]: Astro was designed to work with your content, no matter where it lives. Load data from your file system, external API, or your favorite CMS.
+        - generic [ref=e128]:
+          - heading "Customizable" [level=2] [ref=e129]
+          - paragraph [ref=e130]: Extend Astro with your favorite tools. Bring your own JavaScript UI components, CSS libraries, themes, integrations, and more.
+    - generic [ref=e131]:
+      - generic [ref=e132]:
+        - text: Best-In-Class Performance
+        - heading [level=2] [ref=e133]:
+          - strong [ref=e134]: Astro Islands
+        - paragraph [ref=e135]: Islands optimize your website like no other web framework can. Leverage Astro's unique page load performance to improve conversion rates, Core Web Vitals, and SEO.
+      - generic [ref=e138]:
+        - paragraph [ref=e139]: "% of real-world sites with good Core Web Vitals"
+        - generic [ref=e140]:
+          - generic [ref=e141]:
+            - paragraph [ref=e142]: Astro
+            - generic [ref=e143]:
+              - img "Astro logo" [ref=e145]
+              - paragraph [ref=e147]: Astro Core Web Vitals Passing
+              - paragraph [ref=e148]: 71%
+          - generic [ref=e149]:
+            - paragraph [ref=e150]: WordPress
+            - generic [ref=e151]:
+              - img "WordPress logo" [ref=e153]
+              - paragraph [ref=e155]: WordPress Core Web Vitals Passing
+              - paragraph [ref=e156]: 48%
+          - generic [ref=e157]:
+            - paragraph [ref=e158]: Gatsby
+            - generic [ref=e159]:
+              - img "Gatsby logo" [ref=e161]
+              - paragraph [ref=e163]: Gatsby Core Web Vitals Passing
+              - paragraph [ref=e164]: 45%
+          - generic [ref=e165]:
+            - paragraph [ref=e166]: Next.js
+            - generic [ref=e167]:
+              - img "Next.js logo" [ref=e169]
+              - paragraph [ref=e171]: Next.js Core Web Vitals Passing
+              - paragraph [ref=e172]: 35%
+          - generic [ref=e173]:
+            - paragraph [ref=e174]: Nuxt
+            - generic [ref=e175]:
+              - img "Nuxt logo" [ref=e177]
+              - paragraph [ref=e179]: Nuxt Core Web Vitals Passing
+              - paragraph [ref=e180]: 28%
+        - paragraph [ref=e181]:
+          - link "View the full dataset" [ref=e182] [cursor=pointer]:
+            - /url: https://httparchive.org/reports/techreport/tech?client=mobile&tech=Astro,WordPress,Gatsby,Next.js,Nuxt.js&geo=ALL&rank=ALL&page=1
+          - text: · Based on real-world performance data from
+          - link "HTTP Archive" [ref=e183] [cursor=pointer]:
+            - /url: https://httparchive.org/
+          - text: and the
+          - link "Chrome UX Report" [ref=e184] [cursor=pointer]:
+            - /url: https://developer.chrome.com/docs/crux
+          - text: .
+    - generic [ref=e185]:
+      - generic [ref=e187]:
+        - text: Maximum Flexibility
+        - heading [level=2] [ref=e188]:
+          - strong [ref=e189]: Zero Lock-in
+        - paragraph [ref=e190]: Astro supports every major UI framework. Bring your existing components and take advantage of Astro's optimized client build performance.
+        - link "Integrate your favorite framework" [ref=e192] [cursor=pointer]:
+          - /url: https://docs.astro.build/en/guides/integrations-guide/#official-integrations
+      - tablist "Ecosystem Tabs" [ref=e194]:
+        - tab [selected] [ref=e195] [cursor=pointer]:
+          - img "React Logo" [ref=e199]
+          - paragraph [ref=e200]: React
+        - tab [ref=e201] [cursor=pointer]:
+          - img "Vue Logo" [ref=e205]
+          - paragraph [ref=e206]: Vue
+        - tab [ref=e207] [cursor=pointer]:
+          - img "Preact Logo" [ref=e211]
+          - paragraph [ref=e212]: Preact
+        - tab [ref=e213] [cursor=pointer]:
+          - img "Svelte Logo" [ref=e217]
+          - paragraph [ref=e218]: Svelte
+        - tab [ref=e219] [cursor=pointer]:
+          - img "Solid Logo" [ref=e223]
+          - paragraph [ref=e224]: Solid
+      - tabpanel "React Logo React" [ref=e227]:
+        - figure [ref=e232]:
+          - code [ref=e234]:
+            - generic [ref=e235]: "---"
+            - generic [ref=e237]: import BuyButton from '../components/BuyButton.jsx';
+            - generic [ref=e239]: "import { getProductDetails } from \"ecommerce-package\";"
+            - generic [ref=e241]: import ProductPageLayout from '../layouts/ProductPageLayout.astro';
+            - generic [ref=e245]: const product = await getProductDetails(Astro.params.slug);
+            - generic [ref=e247]: "---"
+            - generic [ref=e251]: <ProductPageLayout>
+            - generic [ref=e253]: "<img src={product.imageUrl} alt={product.imageAlt} />"
+            - generic [ref=e256]: "<h2>{product.name}</h2>"
+            - generic [ref=e259]: "<BuyButton id={product.id} client:load />"
+            - generic [ref=e262]: </ProductPageLayout>
+          - button "Copy to clipboard" [ref=e265] [cursor=pointer]
+        - generic [ref=e271]:
+          - generic [ref=e273]:
+            - heading [level=2] [ref=e274]: Snapback Cap
+            - paragraph [ref=e275]: $25.00
+          - button [disabled] [ref=e276]: Add to cart
+    - generic [ref=e277]:
+      - generic [ref=e278]:
+        - text: Everything you need
+        - heading [level=2] [ref=e279]:
+          - strong [ref=e280]: Fully Featured
+        - paragraph [ref=e281]: Astro comes with everything you need to build a modern website. Need more? Extend Astro with integrations.
+      - generic [ref=e282]:
+        - article [ref=e283]:
+          - generic [ref=e522]:
+            - heading [level=3] [ref=e523]:
+              - link "Content Collections" [ref=e524] [cursor=pointer]:
+                - /url: https://docs.astro.build/en/guides/content-collections/
+            - paragraph [ref=e525]: Organize your Markdown and MDX with built-in TypeScript type-safety and frontmatter validation.
+        - article [ref=e526]:
+          - paragraph [ref=e530]: "0"
+          - generic [ref=e531]:
+            - heading [level=3] [ref=e532]:
+              - link "Zero JavaScript, By Default" [ref=e533] [cursor=pointer]:
+                - /url: https://docs.astro.build/en/basics/astro-components/
+            - paragraph [ref=e534]: Astro only ships the JavaScript you need and automatically strips away the rest for a faster website.
+        - article [ref=e535]:
+          - generic [ref=e544]:
+            - heading [level=3] [ref=e545]:
+              - link "View Transitions" [ref=e546] [cursor=pointer]:
+                - /url: https://docs.astro.build/en/guides/view-transitions/
+            - paragraph [ref=e547]: Seamlessly morph, fade, and swipe across pages with built-in, browser-native View Transition APIs.
+        - article [ref=e548]:
+          - generic [aria-hidden] [ref=e549]:
+            - generic [ref=e552]: 800px • WEBP
+            - generic [ref=e563]: 3600px • PNG
+          - generic [ref=e571]:
+            - heading [level=3] [ref=e572]:
+              - link "Optimized Images" [ref=e573] [cursor=pointer]:
+                - /url: https://docs.astro.build/en/guides/images/#astro-components-for-images
+            - paragraph [ref=e574]: Eliminate layout shift and serve optimized, modern image formats with Astro’s built-in components and utilities.
+        - article [ref=e575]:
+          - generic [ref=e576]:
+            - heading [level=3] [ref=e577]:
+              - link "UI Integrations" [ref=e578] [cursor=pointer]:
+                - /url: https://docs.astro.build/en/guides/framework-components/
+            - paragraph [ref=e579]: Bring your favorite UI frameworks and component libraries with Astro's flexible island architecture.
+          - generic [ref=e580]:
+            - generic [ref=e583]: React
+            - generic [ref=e586]: Vue
+            - generic [ref=e589]: Svelte
+            - generic [ref=e592]: Angular
+            - generic [ref=e595]: Preact
+            - generic [ref=e598]: Solid
+            - generic [ref=e601]: Qwik
+        - article [ref=e602]:
+          - generic [ref=e603]:
+            - heading [level=3] [ref=e604]:
+              - link "File-Based Routing" [ref=e605] [cursor=pointer]:
+                - /url: https://docs.astro.build/en/guides/routing/
+            - paragraph [ref=e606]: Astro’s flexible routing system lets you understand your site’s structure at a glance.
+          - list [ref=e613]:
+            - listitem [ref=e614]:
+              - generic [ref=e615]: pages
+              - list [ref=e618]:
+                - listitem [ref=e619]:
+                  - generic [ref=e620]: api
+                  - list [ref=e623]:
+                    - listitem [ref=e624]: json.ts
+                - listitem [ref=e627]:
+                  - generic [ref=e628]: blog
+                  - list [ref=e631]:
+                    - listitem [ref=e632]: "[slug].astro"
+                - listitem [ref=e635]: 404.astro
+                - listitem [ref=e638]: about.astro
+                - listitem [ref=e641]: index.astro
+        - article [ref=e644]:
+          - generic [ref=e645]:
+            - heading [level=3] [ref=e646]:
+              - link "Middleware" [ref=e647] [cursor=pointer]:
+                - /url: https://docs.astro.build/en/guides/middleware/
+            - paragraph [ref=e648]: Wrap incoming requests with custom logic like authentication, logging, or data fetching.
+        - article [ref=e649]:
+          - generic [ref=e650]:
+            - heading [level=3] [ref=e651]:
+              - link "Actions" [ref=e652] [cursor=pointer]:
+                - /url: https://docs.astro.build/en/guides/actions/
+            - paragraph [ref=e653]: Write type-safe backend functions that you can call directly from your frontend JavaScript client code.
+        - article [ref=e654]:
+          - generic [ref=e655]:
+            - heading [level=3] [ref=e656]:
+              - link "Deployment Adapters" [ref=e657] [cursor=pointer]:
+                - /url: https://astro.build/integrations/?search=&categories%5B%5D=adapters
+            - paragraph [ref=e658]: One-line configuration for Netlify, Vercel, AWS, or your favorite hosting platform.
+          - generic [ref=e659]:
+            - generic [ref=e662]: Node.js
+            - generic [ref=e665]: Cloudflare
+            - generic [ref=e668]: Vercel
+            - generic [ref=e671]: Netlify
+            - generic [ref=e674]: SST
+            - generic [ref=e677]: Deno
+            - generic [ref=e680]: AWS
+        - article [ref=e681]:
+          - generic [ref=e682]:
+            - heading [level=3] [ref=e683]:
+              - link "Simple Templating" [ref=e684] [cursor=pointer]:
+                - /url: https://docs.astro.build/en/basics/astro-components/
+            - paragraph [ref=e685]: If you know HTML, you already know enough to write your first Astro component. Build powerful server components everyone on your team understands.
+          - generic [aria-hidden]:
+            - generic:
+              - generic: <Logo>
+              - generic: <NavLinks>
+              - generic: <Hero>
+              - generic: <Article>
+              - generic: <Video>
+        - article [ref=e686]:
+          - generic [ref=e687]:
+            - heading [level=3] [ref=e688]:
+              - link "Instant Page Loads" [ref=e689] [cursor=pointer]:
+                - /url: https://docs.astro.build/en/guides/prefetch/
+            - paragraph [ref=e690]: Optimize page loading with intelligent automatic prefetching. Pick from the built-in presets or tailor a strategy perfect for your site.
+        - article [ref=e691]:
+          - generic [ref=e692]:
+            - heading [level=3] [ref=e693]:
+              - link "AI-Ready" [ref=e694] [cursor=pointer]:
+                - /url: https://docs.astro.build/en/guides/build-with-ai/
+            - paragraph [ref=e695]: Integrate Astro’s official MCP server and context files with your favorite AI tools for a best-in-class development experience.
+        - article [ref=e696]:
+          - generic [ref=e697]:
+            - heading [level=3] [ref=e698]:
+              - link "Environment Variables" [ref=e699] [cursor=pointer]:
+                - /url: https://docs.astro.build/en/guides/environment-variables/
+            - paragraph [ref=e700]: Avoid common configuration mistakes with a built-in API to manage your environment variables.
+        - article [ref=e701]:
+          - generic [ref=e702]:
+            - heading [level=3] [ref=e703]:
+              - link "Dev Toolbar" [ref=e704] [cursor=pointer]:
+                - /url: https://docs.astro.build/en/guides/dev-toolbar/
+            - paragraph [ref=e705]: Extend your development environment with apps and integrations for the built-in development toolbar.
+    - generic [ref=e706]:
+      - generic [ref=e708]:
+        - text: Ecosystem
+        - heading [level=2] [ref=e709]:
+          - strong [ref=e710]: Themes
+        - paragraph [ref=e711]: Get started faster with a pre-built website theme for Astro. Customize it to make it your own.
+      - tablist "Ecosystem Tabs" [ref=e713]:
+        - tab [selected] [ref=e714] [cursor=pointer]:
+          - paragraph [ref=e715]: Trending
+        - tab [ref=e716] [cursor=pointer]:
+          - paragraph [ref=e717]: E-Commerce
+        - tab [ref=e718] [cursor=pointer]:
+          - paragraph [ref=e719]: Blogs
+        - tab [ref=e720] [cursor=pointer]:
+          - paragraph [ref=e721]: Docs
+        - tab [ref=e722] [cursor=pointer]:
+          - paragraph [ref=e723]: Portfolios
+        - tab [ref=e724] [cursor=pointer]:
+          - paragraph [ref=e725]: Landing Pages
+      - tabpanel "Trending" [ref=e730]:
+        - generic [ref=e731]:
+          - link "Starlight theme by Astro View Theme" [ref=e732] [cursor=pointer]:
+            - /url: /themes/details/starlight/
+            - img "Starlight theme by Astro" [ref=e733]
+            - generic [ref=e734]: View Theme
+          - link "AstroShip theme by Web3Templates View Theme" [ref=e739] [cursor=pointer]:
+            - /url: /themes/details/astroship/
+            - img "AstroShip theme by Web3Templates" [ref=e740]
+            - generic [ref=e741]: View Theme
+          - link "Upstart theme by GetAstroThemes View Theme" [ref=e746] [cursor=pointer]:
+            - /url: /themes/details/upstart-trendy-and-modern-theme-for-saas-startups/
+            - img "Upstart theme by GetAstroThemes" [ref=e747]
+            - generic [ref=e748]: View Theme
+          - link "Prima Persona theme by Lexington Themes View Theme" [ref=e753] [cursor=pointer]:
+            - /url: /themes/details/prima-persona/
+            - img "Prima Persona theme by Lexington Themes" [ref=e754]
+            - generic [ref=e755]: View Theme
+          - link "Darkrise Astro theme by Themefisher View Theme" [ref=e760] [cursor=pointer]:
+            - /url: /themes/details/darkrise-astro/
+            - img "Darkrise Astro theme by Themefisher" [ref=e761]
+            - generic [ref=e762]: View Theme
+          - link "Browse more themes" [ref=e769] [cursor=pointer]:
+            - /url: /themes
+    - generic [ref=e773]:
+      - generic [ref=e775]:
+        - text: Astro Partner Agencies
+        - heading [level=2] [ref=e776]:
+          - strong [ref=e777]: Get professional Astro support
+        - paragraph [ref=e778]: Find the right team for your project with an Astro Partner Agency. From landing pages to e-commerce, get the expert assistance you need.
+        - link "Explore partner agencies" [ref=e780] [cursor=pointer]:
+          - /url: /agencies/
+      - list [ref=e782]:
+        - listitem [ref=e783]:
+          - link "One Branding" [ref=e784] [cursor=pointer]:
+            - /url: /agencies/one-branding/
+        - listitem [ref=e786]:
+          - link "Bejamas" [ref=e787] [cursor=pointer]:
+            - /url: /agencies/bejamas/
+        - listitem [ref=e789]:
+          - link "Seibert Group GmbH" [ref=e790] [cursor=pointer]:
+            - /url: /agencies/seibert/
+        - listitem [ref=e792]:
+          - link "Bits&Letters" [ref=e793] [cursor=pointer]:
+            - /url: /agencies/bits-and-letters/
+        - listitem [ref=e795]:
+          - link "Makers’ Den" [ref=e796] [cursor=pointer]:
+            - /url: /agencies/makers-den/
+        - listitem [ref=e798]:
+          - link "Lucky Media" [ref=e799] [cursor=pointer]:
+            - /url: /agencies/lucky-media/
+    - generic [ref=e804]:
+      - heading "Start building with Astro today" [level=2] [ref=e805]
+      - generic [ref=e806]:
+        - link "Get Started" [ref=e807] [cursor=pointer]:
+          - /url: https://docs.astro.build/
+        - generic [ref=e810]:
+          - code [ref=e813]: npm create astro@latest
+          - generic [ref=e814]:
+            - button "Copy to clipboard" [ref=e815] [cursor=pointer]
+            - paragraph [aria-hidden] [ref=e818]: Copied!
+    - generic [ref=e819]:
+      - heading "Astro is free, open-source software made possible by these wonderful sponsors" [level=2] [ref=e820]
+      - generic [ref=e821]:
+        - generic [ref=e822]:
+          - link "Netlify" [ref=e823] [cursor=pointer]:
+            - /url: https://www.netlify.com/?utm_campaign=Astro-2024&utm_source=astro-referral
+          - link "Cloudflare" [ref=e827] [cursor=pointer]:
+            - /url: https://www.cloudflare.com/?utm_source=astro&utm_medium=astro&utm_campaign=astro
+        - generic [ref=e831]:
+          - link "Mux" [ref=e832] [cursor=pointer]:
+            - /url: https://www.mux.com?utm_campaign=21819274-Astro&utm_source=astro
+          - link "ImageKit" [ref=e836] [cursor=pointer]:
+            - /url: https://imagekit.io/?utm_source=astro&utm_medium=astro&utm_campaign=astro
+          - link "CloudCannon" [ref=e840] [cursor=pointer]:
+            - /url: https://cloudcannon.com?utm_campaign=57470090-astropartner&utm_source=astro
+        - generic [ref=e844]:
+          - link "Mintlify" [ref=e845] [cursor=pointer]:
+            - /url: https://www.mintlify.com/
+          - link "Cloudways" [ref=e849] [cursor=pointer]:
+            - /url: https://www.cloudways.com/en/velocity.php?id=1258368&data1=astro
+        - generic [ref=e853]:
+          - link "ArcJet" [ref=e854] [cursor=pointer]:
+            - /url: https://arcjet.com/?ref=astro.build
+          - link "Datadog" [ref=e858] [cursor=pointer]:
+            - /url: https://www.datadoghq.com/
+          - link "Databento" [ref=e862] [cursor=pointer]:
+            - /url: https://databento.com/?utm_source=astro&utm_medium=sponsor&utm_content=display
+          - link "N-iX" [ref=e866] [cursor=pointer]:
+            - /url: https://www.n-ix.com/
+          - link "DigiNeat" [ref=e870] [cursor=pointer]:
+            - /url: https://www.digineat.com/
+          - link "Choate Catalysts" [ref=e874] [cursor=pointer]:
+            - /url: https://choatecatalysts.com/
+          - link "Sponsor Astro" [ref=e878] [cursor=pointer]:
+            - /url: https://opencollective.com/astrodotbuild
+  - contentinfo [ref=e883]:
+    - generic [ref=e884]:
+      - navigation "Secondary" [ref=e885]:
+        - generic [ref=e886]:
+          - paragraph [ref=e887]: Let's keep in touch
+          - paragraph [ref=e888]: Enter your email to stay up to date with the latest updates from Astro.
+          - generic [ref=e889]:
+            - generic [ref=e890]: Email
+            - textbox "Email" [ref=e891]:
+              - /placeholder: your@email.com
+            - button "Subscribe to our newsletter" [ref=e892]
+        - generic [ref=e893]:
+          - generic [ref=e894]:
+            - heading "Resources" [level=2] [ref=e895]
+            - list "Resources" [ref=e896]:
+              - listitem [ref=e897]:
+                - link "Docs" [ref=e898] [cursor=pointer]:
+                  - /url: https://docs.astro.build/en/getting-started/
+              - listitem [ref=e899]:
+                - link "Themes" [ref=e900] [cursor=pointer]:
+                  - /url: /themes/
+              - listitem [ref=e901]:
+                - link "Integrations" [ref=e902] [cursor=pointer]:
+                  - /url: /integrations/
+              - listitem [ref=e903]:
+                - link "Playground" [ref=e904] [cursor=pointer]:
+                  - /url: https://play.astro.build/
+              - listitem [ref=e905]:
+                - link "Site showcase" [ref=e906] [cursor=pointer]:
+                  - /url: /showcase/
+              - listitem [ref=e907]:
+                - link "Starter templates" [ref=e908] [cursor=pointer]:
+                  - /url: https://astro.new/
+          - generic [ref=e909]:
+            - heading "About" [level=2] [ref=e910]
+            - list "About" [ref=e911]:
+              - listitem [ref=e912]:
+                - link "Blog" [ref=e913] [cursor=pointer]:
+                  - /url: /blog/
+              - listitem [ref=e914]:
+                - link "Case studies" [ref=e915] [cursor=pointer]:
+                  - /url: /case-studies/
+              - listitem [ref=e916]:
+                - link "Partner with us" [ref=e917] [cursor=pointer]:
+                  - /url: /partnerships/
+              - listitem [ref=e918]:
+                - link "Press" [ref=e919] [cursor=pointer]:
+                  - /url: /press/
+              - listitem [ref=e920]:
+                - link "Agencies" [ref=e921] [cursor=pointer]:
+                  - /url: /agencies/
+          - generic [ref=e922]:
+            - heading "Community" [level=2] [ref=e923]
+            - list "Community" [ref=e924]:
+              - listitem [ref=e925]:
+                - link "Contributing" [ref=e926] [cursor=pointer]:
+                  - /url: https://github.com/withastro/astro/blob/main/CONTRIBUTING.md
+              - listitem [ref=e927]:
+                - link "Sponsors" [ref=e928] [cursor=pointer]:
+                  - /url: https://opencollective.com/astrodotbuild
+              - listitem [ref=e929]:
+                - link "Wallpapers" [ref=e930] [cursor=pointer]:
+                  - /url: /wallpapers/
+              - listitem [ref=e931]:
+                - link "Swag Shop" [ref=e932] [cursor=pointer]:
+                  - /url: https://shop.astro.build
+          - generic [ref=e933]:
+            - heading "Legal" [level=2] [ref=e934]
+            - list "Legal" [ref=e935]:
+              - listitem [ref=e936]:
+                - link "Telemetry" [ref=e937] [cursor=pointer]:
+                  - /url: /telemetry/
+              - listitem [ref=e938]:
+                - link "Privacy Policy" [ref=e939] [cursor=pointer]:
+                  - /url: /privacy/
+              - listitem [ref=e940]:
+                - link "Terms of Service" [ref=e941] [cursor=pointer]:
+                  - /url: /terms/
+      - separator [ref=e942]
+      - navigation "Legal" [ref=e943]:
+        - generic [ref=e944]:
+          - link "MIT License © 2026" [ref=e947] [cursor=pointer]:
+            - /url: https://github.com/withastro/astro/blob/main/LICENSE
+          - link "Astro Contributors" [ref=e948] [cursor=pointer]:
+            - /url: https://github.com/withastro/astro/graphs/contributors
+        - generic [ref=e949]:
+          - link "Follow Astro on Bluesky" [ref=e950] [cursor=pointer]:
+            - /url: https://bsky.app/profile/astro.build
+          - link "Join the Astro community on Discord" [ref=e954] [cursor=pointer]:
+            - /url: /chat
+          - link "Go to Astro's GitHub repo" [ref=e958] [cursor=pointer]:
+            - /url: https://github.com/withastro/astro
+          - link "Follow Astro on LinkedIn" [ref=e962] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/withastro
+          - link "Follow Astro on Mastodon" [ref=e966] [cursor=pointer]:
+            - /url: https://m.webtoo.ls/@astro
+          - link "Join the official Astro community on Reddit" [ref=e970] [cursor=pointer]:
+            - /url: https://www.reddit.com/r/withastro/
+          - link "Follow Astro on x.com (formerly Twitter)" [ref=e974] [cursor=pointer]:
+            - /url: https://x.com/astrodotbuild
+          - link "Follow Astro on YouTube" [ref=e978] [cursor=pointer]:
+            - /url: https://www.youtube.com/@astrodotbuild

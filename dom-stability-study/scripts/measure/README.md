@@ -91,7 +91,7 @@ logs/measure-run.log      运行日志
 
 ### 3.1 反爬 / 验证码判定（命中即跳过，不绕过）
 HTTP 403 / 429 / 451；或 503 且有下列信号；或：标题匹配 `just a moment|attention required|checking your browser|verify(ing) you are human|ddos-guard|pardon our interruption|access denied|请稍候|安全验证|人机验证|are you a robot|captcha`；
-HTML 含 `cf-chl-|challenge-platform|_cf_chl_opt` 且正文 <800 字；可见（≥100×60）且非 `size=invisible` 的 Cloudflare Turnstile / hCaptcha / reCAPTCHA / DataDome iframe；
+HTML 含 `cf-chl-|challenge-platform|_cf_chl_opt` 且正文 <800 字；真正显示出来（≥100×60、`checkVisibility` 含 opacity/visibility 为真、且位于文档范围内）且非 `size=invisible` 的 Cloudflare Turnstile / hCaptcha / reCAPTCHA / DataDome iframe（invisible reCAPTCHA 预载的 `api2/bframe` 挑战框藏在 `visibility:hidden; top:-10000px` 容器里，不算拦截——正式运行中 esa.io 因此被误判，已修正并重测）；
 正文 <1500 字且含 `verify you are human|enable javascript and cookies to continue|请完成安全验证|访问验证|滑动验证`。原因写进 `status.reason`。
 
 ## 4. 技术栈检测（3.1）

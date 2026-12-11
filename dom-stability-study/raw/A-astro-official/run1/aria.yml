@@ -1,0 +1,380 @@
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - navigation "Primary":
+    - navigation:
+      - link "Astro Logo":
+        - /url: /
+      - link "Documentation":
+        - /url: https://docs.astro.build
+      - link "Blog":
+        - /url: /blog/
+      - group: Resources
+      - group: Community
+      - group: Enterprise
+      - link "Go to Astro's GitHub repo":
+        - /url: https://github.com/withastro/astro
+- main:
+  - link "Astro 7.5 Available now!":
+    - /url: /blog/astro-750/
+  - heading "The web framework for content-driven websites" [level=1]
+  - paragraph: Astro powers the world's fastest marketing sites, blogs, e-commerce websites, and more.
+  - link "Get Started":
+    - /url: https://docs.astro.build/
+  - code: npm create astro@latest
+  - button "Copy to clipboard":
+    - img
+  - paragraph: "Used by the largest companies around the world:"
+  - img "Google"
+  - img "Unilever"
+  - img "Visa"
+  - img "Microsoft"
+  - img "Porsche"
+  - img "OpenAI"
+  - img "Netlify"
+  - img "NordVPN"
+  - img "Cloudflare"
+  - img "NBC News"
+  - img "The Guardian"
+  - img "Michelin"
+  - img "Proton"
+  - img "Webflow"
+  - text: What is Astro?
+  - heading "Astro is a JavaScript web framework optimized for building fast, content-driven websites." [level=2]:
+    - strong: Astro
+    - text: is a JavaScript web framework optimized for building fast, content-driven websites.
+  - heading "Server-First" [level=2]
+  - paragraph: Astro improves website performance by rendering components on the server, sending lightweight HTML to the browser with zero unnecessary JavaScript overhead.
+  - heading "Content-Driven" [level=2]
+  - paragraph: Astro was designed to work with your content, no matter where it lives. Load data from your file system, external API, or your favorite CMS.
+  - heading "Customizable" [level=2]
+  - paragraph: Extend Astro with your favorite tools. Bring your own JavaScript UI components, CSS libraries, themes, integrations, and more.
+  - text: Best-In-Class Performance
+  - heading "Astro Islands" [level=2]:
+    - strong: Astro Islands
+  - paragraph: Islands optimize your website like no other web framework can. Leverage Astro's unique page load performance to improve conversion rates, Core Web Vitals, and SEO.
+  - paragraph: "% of real-world sites with good Core Web Vitals"
+  - paragraph: Astro
+  - img "Astro logo"
+  - paragraph: Astro Core Web Vitals Passing
+  - paragraph: 71%
+  - paragraph: WordPress
+  - img "WordPress logo"
+  - paragraph: WordPress Core Web Vitals Passing
+  - paragraph: 48%
+  - paragraph: Gatsby
+  - img "Gatsby logo"
+  - paragraph: Gatsby Core Web Vitals Passing
+  - paragraph: 45%
+  - paragraph: Next.js
+  - img "Next.js logo"
+  - paragraph: Next.js Core Web Vitals Passing
+  - paragraph: 35%
+  - paragraph: Nuxt
+  - img "Nuxt logo"
+  - paragraph: Nuxt Core Web Vitals Passing
+  - paragraph: 28%
+  - paragraph:
+    - link "View the full dataset":
+      - /url: https://httparchive.org/reports/techreport/tech?client=mobile&tech=Astro,WordPress,Gatsby,Next.js,Nuxt.js&geo=ALL&rank=ALL&page=1
+    - text: · Based on real-world performance data from
+    - link "HTTP Archive":
+      - /url: https://httparchive.org/
+    - text: and the
+    - link "Chrome UX Report":
+      - /url: https://developer.chrome.com/docs/crux
+    - text: .
+  - text: Maximum Flexibility
+  - heading "Zero Lock-in" [level=2]:
+    - strong: Zero Lock-in
+  - paragraph: Astro supports every major UI framework. Bring your existing components and take advantage of Astro's optimized client build performance.
+  - link "Integrate your favorite framework":
+    - /url: https://docs.astro.build/en/guides/integrations-guide/#official-integrations
+  - tablist "Ecosystem Tabs":
+    - tab "React Logo React" [selected]:
+      - img "React Logo"
+      - paragraph: React
+    - tab "Vue Logo Vue":
+      - img "Vue Logo"
+      - paragraph: Vue
+    - tab "Preact Logo Preact":
+      - img "Preact Logo"
+      - paragraph: Preact
+    - tab "Svelte Logo Svelte":
+      - img "Svelte Logo"
+      - paragraph: Svelte
+    - tab "Solid Logo Solid":
+      - img "Solid Logo"
+      - paragraph: Solid
+  - tabpanel "React Logo React":
+    - figure:
+      - code: "--- import BuyButton from '../components/BuyButton.jsx'; import { getProductDetails } from \"ecommerce-package\"; import ProductPageLayout from '../layouts/ProductPageLayout.astro'; const product = await getProductDetails(Astro.params.slug); --- <ProductPageLayout> <img src={product.imageUrl} alt={product.imageAlt} /> <h2>{product.name}</h2> <BuyButton id={product.id} client:load /> </ProductPageLayout>"
+      - button "Copy to clipboard"
+  - text: Everything you need
+  - heading "Fully Featured" [level=2]:
+    - strong: Fully Featured
+  - paragraph: Astro comes with everything you need to build a modern website. Need more? Extend Astro with integrations.
+  - article "Content Collections":
+    - heading "Content Collections" [level=3]:
+      - link "Content Collections":
+        - /url: https://docs.astro.build/en/guides/content-collections/
+    - paragraph: Organize your Markdown and MDX with built-in TypeScript type-safety and frontmatter validation.
+  - article "Zero JavaScript, By Default":
+    - heading "Zero JavaScript, By Default" [level=3]:
+      - link "Zero JavaScript, By Default":
+        - /url: https://docs.astro.build/en/basics/astro-components/
+    - paragraph: Astro only ships the JavaScript you need and automatically strips away the rest for a faster website.
+  - article "View Transitions":
+    - heading "View Transitions" [level=3]:
+      - link "View Transitions":
+        - /url: https://docs.astro.build/en/guides/view-transitions/
+    - paragraph: Seamlessly morph, fade, and swipe across pages with built-in, browser-native View Transition APIs.
+  - article "Optimized Images":
+    - heading "Optimized Images" [level=3]:
+      - link "Optimized Images":
+        - /url: https://docs.astro.build/en/guides/images/#astro-components-for-images
+    - paragraph: Eliminate layout shift and serve optimized, modern image formats with Astro’s built-in components and utilities.
+  - article "UI Integrations":
+    - heading "UI Integrations" [level=3]:
+      - link "UI Integrations":
+        - /url: https://docs.astro.build/en/guides/framework-components/
+    - paragraph: Bring your favorite UI frameworks and component libraries with Astro's flexible island architecture.
+    - text: React Vue Svelte Angular Preact Solid Qwik
+  - article "File-Based Routing":
+    - heading "File-Based Routing" [level=3]:
+      - link "File-Based Routing":
+        - /url: https://docs.astro.build/en/guides/routing/
+    - paragraph: Astro’s flexible routing system lets you understand your site’s structure at a glance.
+  - article "Middleware":
+    - heading "Middleware" [level=3]:
+      - link "Middleware":
+        - /url: https://docs.astro.build/en/guides/middleware/
+    - paragraph: Wrap incoming requests with custom logic like authentication, logging, or data fetching.
+  - article "Actions":
+    - heading "Actions" [level=3]:
+      - link "Actions":
+        - /url: https://docs.astro.build/en/guides/actions/
+    - paragraph: Write type-safe backend functions that you can call directly from your frontend JavaScript client code.
+  - article "Deployment Adapters":
+    - heading "Deployment Adapters" [level=3]:
+      - link "Deployment Adapters":
+        - /url: https://astro.build/integrations/?search=&categories%5B%5D=adapters
+    - paragraph: One-line configuration for Netlify, Vercel, AWS, or your favorite hosting platform.
+    - text: Node.js Cloudflare Vercel Netlify SST Deno AWS
+  - article "Simple Templating":
+    - heading "Simple Templating" [level=3]:
+      - link "Simple Templating":
+        - /url: https://docs.astro.build/en/basics/astro-components/
+    - paragraph: If you know HTML, you already know enough to write your first Astro component. Build powerful server components everyone on your team understands.
+  - article "Instant Page Loads":
+    - heading "Instant Page Loads" [level=3]:
+      - link "Instant Page Loads":
+        - /url: https://docs.astro.build/en/guides/prefetch/
+    - paragraph: Optimize page loading with intelligent automatic prefetching. Pick from the built-in presets or tailor a strategy perfect for your site.
+  - article "AI-Ready":
+    - heading "AI-Ready" [level=3]:
+      - link "AI-Ready":
+        - /url: https://docs.astro.build/en/guides/build-with-ai/
+    - paragraph: Integrate Astro’s official MCP server and context files with your favorite AI tools for a best-in-class development experience.
+  - article "Environment Variables":
+    - heading "Environment Variables" [level=3]:
+      - link "Environment Variables":
+        - /url: https://docs.astro.build/en/guides/environment-variables/
+    - paragraph: Avoid common configuration mistakes with a built-in API to manage your environment variables.
+  - article "Dev Toolbar":
+    - heading "Dev Toolbar" [level=3]:
+      - link "Dev Toolbar":
+        - /url: https://docs.astro.build/en/guides/dev-toolbar/
+    - paragraph: Extend your development environment with apps and integrations for the built-in development toolbar.
+  - text: Ecosystem
+  - heading "Themes" [level=2]:
+    - strong: Themes
+  - paragraph: Get started faster with a pre-built website theme for Astro. Customize it to make it your own.
+  - tablist "Ecosystem Tabs":
+    - tab "Trending" [selected]:
+      - paragraph: Trending
+    - tab "E-Commerce":
+      - paragraph: E-Commerce
+    - tab "Blogs":
+      - paragraph: Blogs
+    - tab "Docs":
+      - paragraph: Docs
+    - tab "Portfolios":
+      - paragraph: Portfolios
+    - tab "Landing Pages":
+      - paragraph: Landing Pages
+  - tabpanel "Trending":
+    - link "Starlight theme by Astro View Theme":
+      - /url: /themes/details/starlight/
+      - img "Starlight theme by Astro"
+      - text: View Theme
+    - link "AstroShip theme by Web3Templates View Theme":
+      - /url: /themes/details/astroship/
+      - img "AstroShip theme by Web3Templates"
+      - text: View Theme
+    - link "Upstart theme by GetAstroThemes View Theme":
+      - /url: /themes/details/upstart-trendy-and-modern-theme-for-saas-startups/
+      - img "Upstart theme by GetAstroThemes"
+      - text: View Theme
+    - link "Prima Persona theme by Lexington Themes View Theme":
+      - /url: /themes/details/prima-persona/
+      - img "Prima Persona theme by Lexington Themes"
+      - text: View Theme
+    - link "Darkrise Astro theme by Themefisher View Theme":
+      - /url: /themes/details/darkrise-astro/
+      - img "Darkrise Astro theme by Themefisher"
+      - text: View Theme
+    - link "Browse more themes":
+      - /url: /themes
+  - text: Astro Partner Agencies
+  - heading "Get professional Astro support" [level=2]:
+    - strong: Get professional Astro support
+  - paragraph: Find the right team for your project with an Astro Partner Agency. From landing pages to e-commerce, get the expert assistance you need.
+  - link "Explore partner agencies":
+    - /url: /agencies/
+  - list:
+    - listitem:
+      - link "One Branding":
+        - /url: /agencies/one-branding/
+    - listitem:
+      - link "Bejamas":
+        - /url: /agencies/bejamas/
+    - listitem:
+      - link "Seibert Group GmbH":
+        - /url: /agencies/seibert/
+    - listitem:
+      - link "Bits&Letters":
+        - /url: /agencies/bits-and-letters/
+    - listitem:
+      - link "Makers’ Den":
+        - /url: /agencies/makers-den/
+    - listitem:
+      - link "Lucky Media":
+        - /url: /agencies/lucky-media/
+  - heading "Start building with Astro today" [level=2]
+  - link "Get Started":
+    - /url: https://docs.astro.build/
+  - code: npm create astro@latest
+  - button "Copy to clipboard":
+    - img
+  - heading "Astro is free, open-source software made possible by these wonderful sponsors" [level=2]
+  - link "Netlify":
+    - /url: https://www.netlify.com/?utm_campaign=Astro-2024&utm_source=astro-referral
+  - link "Cloudflare":
+    - /url: https://www.cloudflare.com/?utm_source=astro&utm_medium=astro&utm_campaign=astro
+  - link "Mux":
+    - /url: https://www.mux.com?utm_campaign=21819274-Astro&utm_source=astro
+  - link "ImageKit":
+    - /url: https://imagekit.io/?utm_source=astro&utm_medium=astro&utm_campaign=astro
+  - link "CloudCannon":
+    - /url: https://cloudcannon.com?utm_campaign=57470090-astropartner&utm_source=astro
+  - link "Mintlify":
+    - /url: https://www.mintlify.com/
+  - link "Cloudways":
+    - /url: https://www.cloudways.com/en/velocity.php?id=1258368&data1=astro
+  - link "ArcJet":
+    - /url: https://arcjet.com/?ref=astro.build
+  - link "Datadog":
+    - /url: https://www.datadoghq.com/
+  - link "Databento":
+    - /url: https://databento.com/?utm_source=astro&utm_medium=sponsor&utm_content=display
+  - link "N-iX":
+    - /url: https://www.n-ix.com/
+  - link "DigiNeat":
+    - /url: https://www.digineat.com/
+  - link "Choate Catalysts":
+    - /url: https://choatecatalysts.com/
+  - link "Sponsor Astro":
+    - /url: https://opencollective.com/astrodotbuild
+- contentinfo:
+  - navigation "Secondary":
+    - paragraph: Let's keep in touch
+    - paragraph: Enter your email to stay up to date with the latest updates from Astro.
+    - text: Email
+    - textbox "Email":
+      - /placeholder: your@email.com
+    - button "Subscribe to our newsletter"
+    - heading "Resources" [level=2]
+    - list "Resources":
+      - listitem:
+        - link "Docs":
+          - /url: https://docs.astro.build/en/getting-started/
+      - listitem:
+        - link "Themes":
+          - /url: /themes/
+      - listitem:
+        - link "Integrations":
+          - /url: /integrations/
+      - listitem:
+        - link "Playground":
+          - /url: https://play.astro.build/
+      - listitem:
+        - link "Site showcase":
+          - /url: /showcase/
+      - listitem:
+        - link "Starter templates":
+          - /url: https://astro.new/
+    - heading "About" [level=2]
+    - list "About":
+      - listitem:
+        - link "Blog":
+          - /url: /blog/
+      - listitem:
+        - link "Case studies":
+          - /url: /case-studies/
+      - listitem:
+        - link "Partner with us":
+          - /url: /partnerships/
+      - listitem:
+        - link "Press":
+          - /url: /press/
+      - listitem:
+        - link "Agencies":
+          - /url: /agencies/
+    - heading "Community" [level=2]
+    - list "Community":
+      - listitem:
+        - link "Contributing":
+          - /url: https://github.com/withastro/astro/blob/main/CONTRIBUTING.md
+      - listitem:
+        - link "Sponsors":
+          - /url: https://opencollective.com/astrodotbuild
+      - listitem:
+        - link "Wallpapers":
+          - /url: /wallpapers/
+      - listitem:
+        - link "Swag Shop":
+          - /url: https://shop.astro.build
+    - heading "Legal" [level=2]
+    - list "Legal":
+      - listitem:
+        - link "Telemetry":
+          - /url: /telemetry/
+      - listitem:
+        - link "Privacy Policy":
+          - /url: /privacy/
+      - listitem:
+        - link "Terms of Service":
+          - /url: /terms/
+  - separator
+  - navigation "Legal":
+    - link "MIT License © 2026":
+      - /url: https://github.com/withastro/astro/blob/main/LICENSE
+    - link "Astro Contributors":
+      - /url: https://github.com/withastro/astro/graphs/contributors
+    - link "Follow Astro on Bluesky":
+      - /url: https://bsky.app/profile/astro.build
+    - link "Join the Astro community on Discord":
+      - /url: /chat
+    - link "Go to Astro's GitHub repo":
+      - /url: https://github.com/withastro/astro
+    - link "Follow Astro on LinkedIn":
+      - /url: https://www.linkedin.com/company/withastro
+    - link "Follow Astro on Mastodon":
+      - /url: https://m.webtoo.ls/@astro
+    - link "Join the official Astro community on Reddit":
+      - /url: https://www.reddit.com/r/withastro/
+    - link "Follow Astro on x.com (formerly Twitter)":
+      - /url: https://x.com/astrodotbuild
+    - link "Follow Astro on YouTube":
+      - /url: https://www.youtube.com/@astrodotbuild
