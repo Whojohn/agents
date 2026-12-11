@@ -28,7 +28,7 @@ const links = [
   gap: 24px;
   height: 56px;
   padding: 0 16px;
-  background-color: #111827;
+  background-color: #1f2937;
   color: #f9fafb;
 }
 .brand {
