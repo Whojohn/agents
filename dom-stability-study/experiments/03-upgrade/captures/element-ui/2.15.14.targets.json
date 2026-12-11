@@ -1,0 +1,821 @@
+{
+ "app": "element-ui-2.15.14",
+ "versions": {
+  "element-ui": "2.15.14",
+  "vue": "2.7.16"
+ },
+ "targets": {
+  "initial": {
+   "Home": {
+    "mark": {
+     "found": true,
+     "nCands": 1,
+     "nVisible": 1,
+     "tag": "li",
+     "viaFallback": false
+    },
+    "gen": {
+     "css": {
+      "sel": "ul.el-menu--horizontal.el-menu li.el-menu-item.is-active",
+      "idx": false,
+      "ok": true
+     },
+     "cssAll": {
+      "sel": "ul.el-menu--horizontal.el-menu li.el-menu-item.is-active",
+      "idx": false,
+      "ok": true
+     },
+     "xpath": "/html[1]/body[1]/div[1]/div[1]/ul[1]/li[1]",
+     "id": null,
+     "idUnique": false,
+     "dataAttr": null,
+     "tag": "li",
+     "classes": [
+      "el-menu-item",
+      "is-active"
+     ],
+     "attrs": {
+      "role": "menuitem",
+      "tabindex": "0"
+     },
+     "depth": 6,
+     "pathTags": "html>body>div>div>ul>li",
+     "inner": ""
+    },
+    "ax": {
+     "role": "menuitem",
+     "name": "Home",
+     "snap": "- menuitem \"Home\""
+    },
+    "cdpAx": {
+     "role": "menuitem",
+     "name": "Home",
+     "ignored": false
+    }
+   },
+   "Products": {
+    "mark": {
+     "found": true,
+     "nCands": 1,
+     "nVisible": 1,
+     "tag": "li",
+     "viaFallback": false
+    },
+    "gen": {
+     "css": {
+      "sel": "ul.el-menu--horizontal.el-menu li.el-submenu",
+      "idx": false,
+      "ok": true
+     },
+     "cssAll": {
+      "sel": "ul.el-menu--horizontal.el-menu li.el-submenu",
+      "idx": false,
+      "ok": true
+     },
+     "xpath": "/html[1]/body[1]/div[1]/div[1]/ul[1]/li[2]",
+     "id": null,
+     "idUnique": false,
+     "dataAttr": null,
+     "tag": "li",
+     "classes": [
+      "el-submenu"
+     ],
+     "attrs": {
+      "role": "menuitem",
+      "aria-haspopup": "true",
+      "tabindex": "0"
+     },
+     "depth": 6,
+     "pathTags": "html>body>div>div>ul>li",
+     "inner": "div"
+    },
+    "ax": {
+     "role": "menuitem",
+     "name": "Products ",
+     "snap": "- menuitem \"Products \""
+    },
+    "cdpAx": {
+     "role": "menuitem",
+     "name": "Products ",
+     "ignored": false
+    }
+   },
+   "Docs": {
+    "mark": {
+     "found": true,
+     "nCands": 1,
+     "nVisible": 1,
+     "tag": "li",
+     "viaFallback": false
+    },
+    "gen": {
+     "css": {
+      "sel": "ul.el-menu--horizontal.el-menu li.el-menu-item:nth-child(3)",
+      "idx": true,
+      "ok": true
+     },
+     "cssAll": {
+      "sel": "ul.el-menu--horizontal.el-menu li.el-menu-item:nth-child(3)",
+      "idx": true,
+      "ok": true
+     },
+     "xpath": "/html[1]/body[1]/div[1]/div[1]/ul[1]/li[3]",
+     "id": null,
+     "idUnique": false,
+     "dataAttr": null,
+     "tag": "li",
+     "classes": [
+      "el-menu-item"
+     ],
+     "attrs": {
+      "role": "menuitem",
+      "tabindex": "0",
+      "style": "border-bottom-color: transparent;"
+     },
+     "depth": 6,
+     "pathTags": "html>body>div>div>ul>li",
+     "inner": ""
+    },
+    "ax": {
+     "role": "menuitem",
+     "name": "Docs",
+     "snap": "- menuitem \"Docs\""
+    },
+    "cdpAx": {
+     "role": "menuitem",
+     "name": "Docs",
+     "ignored": false
+    }
+   },
+   "About": {
+    "mark": {
+     "found": true,
+     "nCands": 1,
+     "nVisible": 1,
+     "tag": "li",
+     "viaFallback": false
+    },
+    "gen": {
+     "css": {
+      "sel": "li.el-menu-item:nth-child(4)",
+      "idx": true,
+      "ok": true
+     },
+     "cssAll": {
+      "sel": "li.el-menu-item:nth-child(4)",
+      "idx": true,
+      "ok": true
+     },
+     "xpath": "/html[1]/body[1]/div[1]/div[1]/ul[1]/li[4]",
+     "id": null,
+     "idUnique": false,
+     "dataAttr": null,
+     "tag": "li",
+     "classes": [
+      "el-menu-item"
+     ],
+     "attrs": {
+      "role": "menuitem",
+      "tabindex": "0",
+      "style": "border-bottom-color: transparent;"
+     },
+     "depth": 6,
+     "pathTags": "html>body>div>div>ul>li",
+     "inner": ""
+    },
+    "ax": {
+     "role": "menuitem",
+     "name": "About",
+     "snap": "- menuitem \"About\""
+    },
+    "cdpAx": {
+     "role": "menuitem",
+     "name": "About",
+     "ignored": false
+    }
+   },
+   "Dashboard": {
+    "mark": {
+     "found": true,
+     "nCands": 1,
+     "nVisible": 1,
+     "tag": "li",
+     "viaFallback": false
+    },
+    "gen": {
+     "css": {
+      "sel": "div:nth-child(2) > ul.el-menu:nth-child(1) > li.el-menu-item.is-active:nth-child(1)",
+      "idx": true,
+      "ok": true,
+      "fullPath": true
+     },
+     "cssAll": {
+      "sel": "div:nth-child(2) > ul.el-menu:nth-child(1) > li.el-menu-item.is-active:nth-child(1)",
+      "idx": true,
+      "ok": true,
+      "fullPath": true
+     },
+     "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/ul[1]/li[1]",
+     "id": null,
+     "idUnique": false,
+     "dataAttr": null,
+     "tag": "li",
+     "classes": [
+      "el-menu-item",
+      "is-active"
+     ],
+     "attrs": {
+      "role": "menuitem",
+      "tabindex": "-1",
+      "style": "padding-left: 20px;"
+     },
+     "depth": 7,
+     "pathTags": "html>body>div>div>div>ul>li",
+     "inner": "span"
+    },
+    "ax": {
+     "role": "menuitem",
+     "name": " Dashboard",
+     "snap": "- menuitem \" Dashboard\""
+    },
+    "cdpAx": {
+     "role": "menuitem",
+     "name": " Dashboard",
+     "ignored": false
+    }
+   },
+   "Team": {
+    "mark": {
+     "found": true,
+     "nCands": 1,
+     "nVisible": 1,
+     "tag": "li",
+     "viaFallback": false
+    },
+    "gen": {
+     "css": {
+      "sel": "div:nth-child(2) > ul.el-menu:nth-child(1) > li.el-submenu:nth-child(2)",
+      "idx": true,
+      "ok": true,
+      "fullPath": true
+     },
+     "cssAll": {
+      "sel": "div:nth-child(2) > ul.el-menu:nth-child(1) > li.el-submenu:nth-child(2)",
+      "idx": true,
+      "ok": true,
+      "fullPath": true
+     },
+     "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/ul[1]/li[2]",
+     "id": null,
+     "idUnique": false,
+     "dataAttr": null,
+     "tag": "li",
+     "classes": [
+      "el-submenu"
+     ],
+     "attrs": {
+      "role": "menuitem",
+      "aria-haspopup": "true"
+     },
+     "depth": 7,
+     "pathTags": "html>body>div>div>div>ul>li",
+     "inner": "div>span"
+    },
+    "ax": {
+     "role": "menuitem",
+     "name": "Team ",
+     "snap": "- menuitem \"Team \""
+    },
+    "cdpAx": {
+     "role": "menuitem",
+     "name": "Team ",
+     "ignored": false
+    }
+   },
+   "Settings": {
+    "mark": {
+     "found": true,
+     "nCands": 1,
+     "nVisible": 1,
+     "tag": "li",
+     "viaFallback": false
+    },
+    "gen": {
+     "css": {
+      "sel": "div:nth-child(2) > ul.el-menu:nth-child(1) > li.el-menu-item:nth-child(3)",
+      "idx": true,
+      "ok": true,
+      "fullPath": true
+     },
+     "cssAll": {
+      "sel": "div:nth-child(2) > ul.el-menu:nth-child(1) > li.el-menu-item:nth-child(3)",
+      "idx": true,
+      "ok": true,
+      "fullPath": true
+     },
+     "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/ul[1]/li[3]",
+     "id": null,
+     "idUnique": false,
+     "dataAttr": null,
+     "tag": "li",
+     "classes": [
+      "el-menu-item"
+     ],
+     "attrs": {
+      "role": "menuitem",
+      "tabindex": "-1",
+      "style": "padding-left: 20px;"
+     },
+     "depth": 7,
+     "pathTags": "html>body>div>div>div>ul>li",
+     "inner": "span"
+    },
+    "ax": {
+     "role": "menuitem",
+     "name": "Settings",
+     "snap": "- menuitem \"Settings\""
+    },
+    "cdpAx": {
+     "role": "menuitem",
+     "name": "Settings",
+     "ignored": false
+    }
+   },
+   "Primary": {
+    "mark": {
+     "found": true,
+     "nCands": 1,
+     "nVisible": 1,
+     "tag": "button",
+     "viaFallback": false
+    },
+    "gen": {
+     "css": {
+      "sel": "button.el-button.el-button--primary",
+      "idx": false,
+      "ok": true
+     },
+     "cssAll": {
+      "sel": "button.el-button.el-button--primary",
+      "idx": false,
+      "ok": true
+     },
+     "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/button[1]",
+     "id": null,
+     "idUnique": false,
+     "dataAttr": null,
+     "tag": "button",
+     "classes": [
+      "el-button",
+      "el-button--primary"
+     ],
+     "attrs": {
+      "type": "button"
+     },
+     "depth": 8,
+     "pathTags": "html>body>div>div>div>div>div>button",
+     "inner": "span"
+    },
+    "ax": {
+     "role": "button",
+     "name": "Primary",
+     "snap": "- button \"Primary\""
+    },
+    "cdpAx": {
+     "role": "button",
+     "name": "Primary",
+     "ignored": false
+    }
+   },
+   "Default": {
+    "mark": {
+     "found": true,
+     "nCands": 1,
+     "nVisible": 1,
+     "tag": "button",
+     "viaFallback": false
+    },
+    "gen": {
+     "css": {
+      "sel": "button.el-button.el-button--default:nth-child(2)",
+      "idx": true,
+      "ok": true
+     },
+     "cssAll": {
+      "sel": "button.el-button.el-button--default:nth-child(2)",
+      "idx": true,
+      "ok": true
+     },
+     "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/button[2]",
+     "id": null,
+     "idUnique": false,
+     "dataAttr": null,
+     "tag": "button",
+     "classes": [
+      "el-button",
+      "el-button--default"
+     ],
+     "attrs": {
+      "type": "button"
+     },
+     "depth": 8,
+     "pathTags": "html>body>div>div>div>div>div>button",
+     "inner": "span"
+    },
+    "ax": {
+     "role": "button",
+     "name": "Default",
+     "snap": "- button \"Default\""
+    },
+    "cdpAx": {
+     "role": "button",
+     "name": "Default",
+     "ignored": false
+    }
+   },
+   "Search": {
+    "mark": {
+     "found": true,
+     "nCands": 1,
+     "nVisible": 1,
+     "tag": "button",
+     "viaFallback": false
+    },
+    "gen": {
+     "css": {
+      "sel": "button.el-button.el-button--default:nth-child(3)",
+      "idx": true,
+      "ok": true
+     },
+     "cssAll": {
+      "sel": "button.el-button.el-button--default:nth-child(3)",
+      "idx": true,
+      "ok": true
+     },
+     "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[1]/button[3]",
+     "id": null,
+     "idUnique": false,
+     "dataAttr": null,
+     "tag": "button",
+     "classes": [
+      "el-button",
+      "el-button--default"
+     ],
+     "attrs": {
+      "type": "button"
+     },
+     "depth": 8,
+     "pathTags": "html>body>div>div>div>div>div>button",
+     "inner": "span"
+    },
+    "ax": {
+     "role": "button",
+     "name": " Search",
+     "snap": "- button \" Search\""
+    },
+    "cdpAx": {
+     "role": "button",
+     "name": " Search",
+     "ignored": false
+    }
+   },
+   "Tab A": {
+    "mark": {
+     "found": true,
+     "nCands": 1,
+     "nVisible": 1,
+     "tag": "div",
+     "viaFallback": false
+    },
+    "gen": {
+     "css": {
+      "sel": "div.el-tabs__item.is-top.is-active",
+      "idx": false,
+      "ok": true
+     },
+     "cssAll": {
+      "sel": "div.el-tabs__item.is-top.is-active",
+      "idx": false,
+      "ok": true
+     },
+     "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[2]",
+     "id": "tab-a",
+     "idUnique": true,
+     "dataAttr": null,
+     "tag": "div",
+     "classes": [
+      "el-tabs__item",
+      "is-top",
+      "is-active"
+     ],
+     "attrs": {
+      "id": "tab-a",
+      "aria-controls": "pane-a",
+      "role": "tab",
+      "aria-selected": "true",
+      "tabindex": "0"
+     },
+     "depth": 12,
+     "pathTags": "html>body>div>div>div>div>div>div>div>div>div>div",
+     "inner": ""
+    },
+    "ax": {
+     "role": "tab",
+     "name": "Tab A",
+     "snap": "- tab \"Tab A\" [selected]"
+    },
+    "cdpAx": {
+     "role": "tab",
+     "name": "Tab A",
+     "ignored": false
+    }
+   },
+   "Tab B": {
+    "mark": {
+     "found": true,
+     "nCands": 1,
+     "nVisible": 1,
+     "tag": "div",
+     "viaFallback": false
+    },
+    "gen": {
+     "css": {
+      "sel": "div.el-tabs__item.is-top:nth-child(3)",
+      "idx": true,
+      "ok": true
+     },
+     "cssAll": {
+      "sel": "div.el-tabs__item.is-top:nth-child(3)",
+      "idx": true,
+      "ok": true
+     },
+     "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[3]",
+     "id": "tab-b",
+     "idUnique": true,
+     "dataAttr": null,
+     "tag": "div",
+     "classes": [
+      "el-tabs__item",
+      "is-top"
+     ],
+     "attrs": {
+      "id": "tab-b",
+      "aria-controls": "pane-b",
+      "role": "tab",
+      "tabindex": "-1"
+     },
+     "depth": 12,
+     "pathTags": "html>body>div>div>div>div>div>div>div>div>div>div",
+     "inner": ""
+    },
+    "ax": {
+     "role": "tab",
+     "name": "Tab B",
+     "snap": "- tab \"Tab B\""
+    },
+    "cdpAx": {
+     "role": "tab",
+     "name": "Tab B",
+     "ignored": false
+    }
+   },
+   "Tab C": {
+    "mark": {
+     "found": true,
+     "nCands": 1,
+     "nVisible": 1,
+     "tag": "div",
+     "viaFallback": false
+    },
+    "gen": {
+     "css": {
+      "sel": "div.el-tabs__item.is-top:nth-child(4)",
+      "idx": true,
+      "ok": true
+     },
+     "cssAll": {
+      "sel": "div.el-tabs__item.is-top:nth-child(4)",
+      "idx": true,
+      "ok": true
+     },
+     "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/div[1]/div[2]/div[1]/div[1]/div[1]/div[1]/div[4]",
+     "id": "tab-c",
+     "idUnique": true,
+     "dataAttr": null,
+     "tag": "div",
+     "classes": [
+      "el-tabs__item",
+      "is-top"
+     ],
+     "attrs": {
+      "id": "tab-c",
+      "aria-controls": "pane-c",
+      "role": "tab",
+      "tabindex": "-1"
+     },
+     "depth": 12,
+     "pathTags": "html>body>div>div>div>div>div>div>div>div>div>div",
+     "inner": ""
+    },
+    "ax": {
+     "role": "tab",
+     "name": "Tab C",
+     "snap": "- tab \"Tab C\""
+    },
+    "cdpAx": {
+     "role": "tab",
+     "name": "Tab C",
+     "ignored": false
+    }
+   }
+  },
+  "expanded": {
+   "Phones": {
+    "mark": {
+     "found": true,
+     "nCands": 1,
+     "nVisible": 1,
+     "tag": "li",
+     "viaFallback": false
+    },
+    "gen": {
+     "css": {
+      "sel": "ul.el-menu.el-menu--popup.el-menu--popup-bottom-start li.el-menu-item:nth-child(1)",
+      "idx": true,
+      "ok": true
+     },
+     "cssAll": {
+      "sel": "ul.el-menu.el-menu--popup.el-menu--popup-bottom-start li.el-menu-item:nth-child(1)",
+      "idx": true,
+      "ok": true
+     },
+     "xpath": "/html[1]/body[1]/div[2]/ul[1]/li[1]",
+     "id": null,
+     "idUnique": false,
+     "dataAttr": null,
+     "tag": "li",
+     "classes": [
+      "el-menu-item"
+     ],
+     "attrs": {
+      "role": "menuitem",
+      "tabindex": "-1"
+     },
+     "depth": 5,
+     "pathTags": "html>body>div>ul>li",
+     "inner": ""
+    },
+    "ax": {
+     "role": "menuitem",
+     "name": "Phones",
+     "snap": "- menuitem \"Phones\""
+    },
+    "cdpAx": {
+     "role": "menuitem",
+     "name": "Phones",
+     "ignored": false
+    }
+   },
+   "Laptops": {
+    "mark": {
+     "found": true,
+     "nCands": 1,
+     "nVisible": 1,
+     "tag": "li",
+     "viaFallback": false
+    },
+    "gen": {
+     "css": {
+      "sel": "ul.el-menu.el-menu--popup.el-menu--popup-bottom-start li.el-menu-item:nth-child(2)",
+      "idx": true,
+      "ok": true
+     },
+     "cssAll": {
+      "sel": "ul.el-menu.el-menu--popup.el-menu--popup-bottom-start li.el-menu-item:nth-child(2)",
+      "idx": true,
+      "ok": true
+     },
+     "xpath": "/html[1]/body[1]/div[2]/ul[1]/li[2]",
+     "id": null,
+     "idUnique": false,
+     "dataAttr": null,
+     "tag": "li",
+     "classes": [
+      "el-menu-item"
+     ],
+     "attrs": {
+      "role": "menuitem",
+      "tabindex": "-1"
+     },
+     "depth": 5,
+     "pathTags": "html>body>div>ul>li",
+     "inner": ""
+    },
+    "ax": {
+     "role": "menuitem",
+     "name": "Laptops",
+     "snap": "- menuitem \"Laptops\""
+    },
+    "cdpAx": {
+     "role": "menuitem",
+     "name": "Laptops",
+     "ignored": false
+    }
+   },
+   "Members": {
+    "mark": {
+     "found": true,
+     "nCands": 1,
+     "nVisible": 1,
+     "tag": "li",
+     "viaFallback": false
+    },
+    "gen": {
+     "css": {
+      "sel": "ul.el-menu.el-menu--inline li.el-menu-item:nth-child(1)",
+      "idx": true,
+      "ok": true
+     },
+     "cssAll": {
+      "sel": "ul.el-menu.el-menu--inline li.el-menu-item:nth-child(1)",
+      "idx": true,
+      "ok": true
+     },
+     "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/ul[1]/li[2]/ul[1]/li[1]",
+     "id": null,
+     "idUnique": false,
+     "dataAttr": null,
+     "tag": "li",
+     "classes": [
+      "el-menu-item"
+     ],
+     "attrs": {
+      "role": "menuitem",
+      "tabindex": "-1",
+      "style": "padding-left: 40px;"
+     },
+     "depth": 9,
+     "pathTags": "html>body>div>div>div>ul>li>ul>li",
+     "inner": ""
+    },
+    "ax": {
+     "role": "menuitem",
+     "name": "Members",
+     "snap": "- menuitem \"Members\""
+    },
+    "cdpAx": {
+     "role": "menuitem",
+     "name": "Members",
+     "ignored": false
+    }
+   },
+   "Roles": {
+    "mark": {
+     "found": true,
+     "nCands": 1,
+     "nVisible": 1,
+     "tag": "li",
+     "viaFallback": false
+    },
+    "gen": {
+     "css": {
+      "sel": "ul.el-menu.el-menu--inline li.el-menu-item:nth-child(2)",
+      "idx": true,
+      "ok": true
+     },
+     "cssAll": {
+      "sel": "ul.el-menu.el-menu--inline li.el-menu-item:nth-child(2)",
+      "idx": true,
+      "ok": true
+     },
+     "xpath": "/html[1]/body[1]/div[1]/div[1]/div[1]/ul[1]/li[2]/ul[1]/li[2]",
+     "id": null,
+     "idUnique": false,
+     "dataAttr": null,
+     "tag": "li",
+     "classes": [
+      "el-menu-item"
+     ],
+     "attrs": {
+      "role": "menuitem",
+      "tabindex": "-1",
+      "style": "padding-left: 40px;"
+     },
+     "depth": 9,
+     "pathTags": "html>body>div>div>div>ul>li>ul>li",
+     "inner": ""
+    },
+    "ax": {
+     "role": "menuitem",
+     "name": "Roles",
+     "snap": "- menuitem \"Roles\""
+    },
+    "cdpAx": {
+     "role": "menuitem",
+     "name": "Roles",
+     "ignored": false
+    }
+   }
+  }
+ }
+}

@@ -1,0 +1,918 @@
+{
+ "app": "antd-6.7.3",
+ "versions": {
+  "antd": "6.7.3",
+  "react": "18.3.1",
+  "react-dom": "18.3.1",
+  "@ant-design/icons": "6.3.4"
+ },
+ "targets": {
+  "initial": {
+   "Home": {
+    "mark": {
+     "found": true,
+     "nCands": 1,
+     "nVisible": 1,
+     "tag": "li",
+     "viaFallback": false
+    },
+    "gen": {
+     "css": {
+      "sel": "li.ant-menu-overflow-item.ant-menu-item.ant-menu-item-active.ant-menu-item-selected.ant-menu-item-only-child",
+      "idx": false,
+      "ok": true
+     },
+     "cssAll": {
+      "sel": "li.ant-menu-overflow-item.ant-menu-item.ant-menu-item-active.ant-menu-item-selected.ant-menu-item-only-child",
+      "idx": false,
+      "ok": true
+     },
+     "xpath": "/html[1]/body[1]/div[1]/div[1]/ul[1]/li[1]",
+     "id": null,
+     "idUnique": false,
+     "dataAttr": {
+      "name": "data-menu-id",
+      "value": "rc-menu-uuid-:r0:-home",
+      "sel": "[data-menu-id=\"rc-menu-uuid-:r0:-home\"]",
+      "uniqueInOld": true
+     },
+     "tag": "li",
+     "classes": [
+      "ant-menu-overflow-item",
+      "ant-menu-item",
+      "ant-menu-item-active",
+      "ant-menu-item-selected",
+      "ant-menu-item-only-child"
+     ],
+     "attrs": {
+      "role": "menuitem",
+      "tabindex": "-1",
+      "data-menu-id": "rc-menu-uuid-:r0:-home",
+      "style": "opacity: 1; order: 0;"
+     },
+     "depth": 6,
+     "pathTags": "html>body>div>div>ul>li",
+     "inner": "span"
+    },
+    "ax": {
+     "role": "menuitem",
+     "name": "Home",
+     "snap": "- menuitem \"Home\""
+    },
+    "cdpAx": {
+     "role": "menuitem",
+     "name": "Home",
+     "ignored": false
+    }
+   },
+   "Products": {
+    "mark": {
+     "found": true,
+     "nCands": 1,
+     "nVisible": 1,
+     "tag": "div",
+     "viaFallback": false
+    },
+    "gen": {
+     "css": {
+      "sel": "li.ant-menu-overflow-item.ant-menu-submenu.ant-menu-submenu-horizontal:nth-child(2) > div.ant-menu-submenu-title:nth-child(1)",
+      "idx": true,
+      "ok": true,
+      "fullPath": true
+     },
+     "cssAll": {
+      "sel": "li.ant-menu-overflow-item.ant-menu-submenu.ant-menu-submenu-horizontal:nth-child(2) > div.ant-menu-submenu-title:nth-child(1)",
+      "idx": true,
+      "ok": true,
+      "fullPath": true
+     },
+     "xpath": "/html[1]/body[1]/div[1]/div[1]/ul[1]/li[2]/div[1]",
+     "id": null,
+     "idUnique": false,
+     "dataAttr": {
+      "name": "data-menu-id",
+      "value": "rc-menu-uuid-:r0:-products",
+      "sel": "[data-menu-id=\"rc-menu-uuid-:r0:-products\"]",
+      "uniqueInOld": true
+     },
+     "tag": "div",
+     "classes": [
+      "ant-menu-submenu-title"
+     ],
+     "attrs": {
+      "role": "menuitem",
+      "tabindex": "-1",
+      "data-menu-id": "rc-menu-uuid-:r0:-products",
+      "aria-expanded": "false",
+      "aria-haspopup": "true",
+      "aria-controls": "rc-menu-uuid-:r0:-products-popup"
+     },
+     "depth": 7,
+     "pathTags": "html>body>div>div>ul>li>div",
+     "inner": "span"
+    },
+    "ax": {
+     "role": "menuitem",
+     "name": "Products",
+     "snap": "- menuitem \"Products\""
+    },
+    "cdpAx": {
+     "role": "menuitem",
+     "name": "Products",
+     "ignored": false
+    }
+   },
+   "Docs": {
+    "mark": {
+     "found": true,
+     "nCands": 1,
+     "nVisible": 1,
+     "tag": "li",
+     "viaFallback": false
+    },
+    "gen": {
+     "css": {
+      "sel": "li.ant-menu-overflow-item.ant-menu-item.ant-menu-item-only-child:nth-child(3)",
+      "idx": true,
+      "ok": true
+     },
+     "cssAll": {
+      "sel": "li.ant-menu-overflow-item.ant-menu-item.ant-menu-item-only-child:nth-child(3)",
+      "idx": true,
+      "ok": true
+     },
+     "xpath": "/html[1]/body[1]/div[1]/div[1]/ul[1]/li[3]",
+     "id": null,
+     "idUnique": false,
+     "dataAttr": {
+      "name": "data-menu-id",
+      "value": "rc-menu-uuid-:r0:-docs",
+      "sel": "[data-menu-id=\"rc-menu-uuid-:r0:-docs\"]",
+      "uniqueInOld": true
+     },
+     "tag": "li",
+     "classes": [
+      "ant-menu-overflow-item",
+      "ant-menu-item",
+      "ant-menu-item-only-child"
+     ],
+     "attrs": {
+      "role": "menuitem",
+      "tabindex": "-1",
+      "data-menu-id": "rc-menu-uuid-:r0:-docs",
+      "style": "opacity: 1; order: 2;"
+     },
+     "depth": 6,
+     "pathTags": "html>body>div>div>ul>li",
+     "inner": "span"
+    },
+    "ax": {
+     "role": "menuitem",
+     "name": "Docs",
+     "snap": "- menuitem \"Docs\""
+    },
+    "cdpAx": {
+     "role": "menuitem",
+     "name": "Docs",
+     "ignored": false
+    }
+   },
+   "About": {
+    "mark": {
+     "found": true,
+     "nCands": 1,
+     "nVisible": 1,
+     "tag": "li",
+     "viaFallback": false
+    },
+    "gen": {
+     "css": {
+      "sel": "li.ant-menu-overflow-item.ant-menu-item.ant-menu-item-only-child:nth-child(4)",
+      "idx": true,
+      "ok": true
+     },
+     "cssAll": {
+      "sel": "li.ant-menu-overflow-item.ant-menu-item.ant-menu-item-only-child:nth-child(4)",
+      "idx": true,
+      "ok": true
+     },
+     "xpath": "/html[1]/body[1]/div[1]/div[1]/ul[1]/li[4]",
+     "id": null,
+     "idUnique": false,
+     "dataAttr": {
+      "name": "data-menu-id",
+      "value": "rc-menu-uuid-:r0:-about",
+      "sel": "[data-menu-id=\"rc-menu-uuid-:r0:-about\"]",
+      "uniqueInOld": true
+     },
+     "tag": "li",
+     "classes": [
+      "ant-menu-overflow-item",
+      "ant-menu-item",
+      "ant-menu-item-only-child"
+     ],
+     "attrs": {
+      "role": "menuitem",
+      "tabindex": "-1",
+      "data-menu-id": "rc-menu-uuid-:r0:-about",
+      "style": "opacity: 1; order: 3;"
+     },
+     "depth": 6,
+     "pathTags": "html>body>div>div>ul>li",
+     "inner": "span"
+    },
+    "ax": {
+     "role": "menuitem",
+     "name": "About",
+     "snap": "- menuitem \"About\""
+    },
+    "cdpAx": {
+     "role": "menuitem",
+     "name": "About",
+     "ignored": false
+    }
+   },
+   "Dashboard": {
+    "mark": {
+     "found": true,
+     "nCands": 1,
+     "nVisible": 1,
+     "tag": "li",
+     "viaFallback": false
+    },
+    "gen": {
+     "css": {
+      "sel": "ul.ant-menu.ant-menu-root.ant-menu-inline.ant-menu-light.ant-menu-css-var li.ant-menu-item.ant-menu-item-selected",
+      "idx": false,
+      "ok": true
+     },
+     "cssAll": {
+      "sel": "ul.ant-menu.ant-menu-root.ant-menu-inline.ant-menu-light.css-1rwa7y7.css-var-root.ant-menu-css-var li.ant-menu-item.ant-menu-item-selected",
+      "idx": false,
+      "ok": true
+     },
+     "xpath": "/html[1]/body[1]/div[1]/div[1]/div[2]/ul[1]/li[1]",
+     "id": null,
+     "idUnique": false,
+     "dataAttr": {
+      "name": "data-menu-id",
+      "value": "rc-menu-uuid-:r8:-dashboard",
+      "sel": "[data-menu-id=\"rc-menu-uuid-:r8:-dashboard\"]",
+      "uniqueInOld": true
+     },
+     "tag": "li",
+     "classes": [
+      "ant-menu-item",
+      "ant-menu-item-selected"
+     ],
+     "attrs": {
+      "role": "menuitem",
+      "tabindex": "-1",
+      "data-menu-id": "rc-menu-uuid-:r8:-dashboard",
+      "style": "padding-left: 24px;"
+     },
+     "depth": 7,
+     "pathTags": "html>body>div>div>div>ul>li",
+     "inner": "span"
+    },
+    "ax": {
+     "role": "menuitem",
+     "name": "home Dashboard",
+     "snap": "- menuitem \"home Dashboard\":"
+    },
+    "cdpAx": {
+     "role": "menuitem",
+     "name": "home Dashboard",
+     "ignored": false
+    }
+   },
+   "Team": {
+    "mark": {
+     "found": true,
+     "nCands": 1,
+     "nVisible": 1,
+     "tag": "div",
+     "viaFallback": false
+    },
+    "gen": {
+     "css": {
+      "sel": "li.ant-menu-submenu.ant-menu-submenu-inline div.ant-menu-submenu-title",
+      "idx": false,
+      "ok": true
+     },
+     "cssAll": {
+      "sel": "li.ant-menu-submenu.ant-menu-submenu-inline div.ant-menu-submenu-title",
+      "idx": false,
+      "ok": true
+     },
+     "xpath": "/html[1]/body[1]/div[1]/div[1]/div[2]/ul[1]/li[2]/div[1]",
+     "id": null,
+     "idUnique": false,
+     "dataAttr": {
+      "name": "data-menu-id",
+      "value": "rc-menu-uuid-:r8:-team",
+      "sel": "[data-menu-id=\"rc-menu-uuid-:r8:-team\"]",
+      "uniqueInOld": true
+     },
+     "tag": "div",
+     "classes": [
+      "ant-menu-submenu-title"
+     ],
+     "attrs": {
+      "role": "menuitem",
+      "tabindex": "-1",
+      "data-menu-id": "rc-menu-uuid-:r8:-team",
+      "aria-expanded": "false",
+      "aria-haspopup": "true",
+      "aria-controls": "rc-menu-uuid-:r8:-team-popup",
+      "style": "padding-left: 24px;"
+     },
+     "depth": 8,
+     "pathTags": "html>body>div>div>div>ul>li>div",
+     "inner": "span"
+    },
+    "ax": {
+     "role": "menuitem",
+     "name": "Team",
+     "snap": "- menuitem \"Team\""
+    },
+    "cdpAx": {
+     "role": "menuitem",
+     "name": "Team",
+     "ignored": false
+    }
+   },
+   "Settings": {
+    "mark": {
+     "found": true,
+     "nCands": 1,
+     "nVisible": 1,
+     "tag": "li",
+     "viaFallback": false
+    },
+    "gen": {
+     "css": {
+      "sel": "ul.ant-menu.ant-menu-root.ant-menu-inline.ant-menu-light.ant-menu-css-var li.ant-menu-item.ant-menu-item-only-child",
+      "idx": false,
+      "ok": true
+     },
+     "cssAll": {
+      "sel": "ul.ant-menu.ant-menu-root.ant-menu-inline.ant-menu-light.css-1rwa7y7.css-var-root.ant-menu-css-var li.ant-menu-item.ant-menu-item-only-child",
+      "idx": false,
+      "ok": true
+     },
+     "xpath": "/html[1]/body[1]/div[1]/div[1]/div[2]/ul[1]/li[3]",
+     "id": null,
+     "idUnique": false,
+     "dataAttr": {
+      "name": "data-menu-id",
+      "value": "rc-menu-uuid-:r8:-settings",
+      "sel": "[data-menu-id=\"rc-menu-uuid-:r8:-settings\"]",
+      "uniqueInOld": true
+     },
+     "tag": "li",
+     "classes": [
+      "ant-menu-item",
+      "ant-menu-item-only-child"
+     ],
+     "attrs": {
+      "role": "menuitem",
+      "tabindex": "-1",
+      "data-menu-id": "rc-menu-uuid-:r8:-settings",
+      "style": "padding-left: 24px;"
+     },
+     "depth": 7,
+     "pathTags": "html>body>div>div>div>ul>li",
+     "inner": "span"
+    },
+    "ax": {
+     "role": "menuitem",
+     "name": "Settings",
+     "snap": "- menuitem \"Settings\""
+    },
+    "cdpAx": {
+     "role": "menuitem",
+     "name": "Settings",
+     "ignored": false
+    }
+   },
+   "Primary": {
+    "mark": {
+     "found": true,
+     "nCands": 1,
+     "nVisible": 1,
+     "tag": "button",
+     "viaFallback": false
+    },
+    "gen": {
+     "css": {
+      "sel": "button.ant-btn.ant-btn-primary.ant-btn-color-primary.ant-btn-variant-solid",
+      "idx": false,
+      "ok": true
+     },
+     "cssAll": {
+      "sel": "button.ant-btn.css-1rwa7y7.css-var-root.ant-btn-primary.ant-btn-color-primary.ant-btn-variant-solid",
+      "idx": false,
+      "ok": true
+     },
+     "xpath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[2]/div[1]/button[1]",
+     "id": null,
+     "idUnique": false,
+     "dataAttr": null,
+     "tag": "button",
+     "classes": [
+      "ant-btn",
+      "css-1rwa7y7",
+      "css-var-root",
+      "ant-btn-primary",
+      "ant-btn-color-primary",
+      "ant-btn-variant-solid"
+     ],
+     "attrs": {
+      "type": "button"
+     },
+     "depth": 8,
+     "pathTags": "html>body>div>div>div>div>div>button",
+     "inner": "span"
+    },
+    "ax": {
+     "role": "button",
+     "name": "Primary",
+     "snap": "- button \"Primary\""
+    },
+    "cdpAx": {
+     "role": "button",
+     "name": "Primary",
+     "ignored": false
+    }
+   },
+   "Default": {
+    "mark": {
+     "found": true,
+     "nCands": 1,
+     "nVisible": 1,
+     "tag": "button",
+     "viaFallback": false
+    },
+    "gen": {
+     "css": {
+      "sel": "button.ant-btn.ant-btn-default.ant-btn-color-default.ant-btn-variant-outlined:nth-child(2)",
+      "idx": true,
+      "ok": true
+     },
+     "cssAll": {
+      "sel": "button.ant-btn.css-1rwa7y7.css-var-root.ant-btn-default.ant-btn-color-default.ant-btn-variant-outlined:nth-child(2)",
+      "idx": true,
+      "ok": true
+     },
+     "xpath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[2]/div[1]/button[2]",
+     "id": null,
+     "idUnique": false,
+     "dataAttr": null,
+     "tag": "button",
+     "classes": [
+      "ant-btn",
+      "css-1rwa7y7",
+      "css-var-root",
+      "ant-btn-default",
+      "ant-btn-color-default",
+      "ant-btn-variant-outlined"
+     ],
+     "attrs": {
+      "type": "button"
+     },
+     "depth": 8,
+     "pathTags": "html>body>div>div>div>div>div>button",
+     "inner": "span"
+    },
+    "ax": {
+     "role": "button",
+     "name": "Default",
+     "snap": "- button \"Default\""
+    },
+    "cdpAx": {
+     "role": "button",
+     "name": "Default",
+     "ignored": false
+    }
+   },
+   "Search": {
+    "mark": {
+     "found": true,
+     "nCands": 1,
+     "nVisible": 1,
+     "tag": "button",
+     "viaFallback": false
+    },
+    "gen": {
+     "css": {
+      "sel": "button.ant-btn.ant-btn-default.ant-btn-color-default.ant-btn-variant-outlined:nth-child(3)",
+      "idx": true,
+      "ok": true
+     },
+     "cssAll": {
+      "sel": "button.ant-btn.css-1rwa7y7.css-var-root.ant-btn-default.ant-btn-color-default.ant-btn-variant-outlined:nth-child(3)",
+      "idx": true,
+      "ok": true
+     },
+     "xpath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[2]/div[1]/button[3]",
+     "id": null,
+     "idUnique": false,
+     "dataAttr": null,
+     "tag": "button",
+     "classes": [
+      "ant-btn",
+      "css-1rwa7y7",
+      "css-var-root",
+      "ant-btn-default",
+      "ant-btn-color-default",
+      "ant-btn-variant-outlined"
+     ],
+     "attrs": {
+      "type": "button"
+     },
+     "depth": 8,
+     "pathTags": "html>body>div>div>div>div>div>button",
+     "inner": "span"
+    },
+    "ax": {
+     "role": "button",
+     "name": "search Search",
+     "snap": "- button \"search Search\":"
+    },
+    "cdpAx": {
+     "role": "button",
+     "name": "search Search",
+     "ignored": false
+    }
+   },
+   "Tab A": {
+    "mark": {
+     "found": true,
+     "nCands": 1,
+     "nVisible": 1,
+     "tag": "div",
+     "viaFallback": false
+    },
+    "gen": {
+     "css": {
+      "sel": "div.ant-tabs-tab.ant-tabs-tab-active div.ant-tabs-tab-btn",
+      "idx": false,
+      "ok": true
+     },
+     "cssAll": {
+      "sel": "div.ant-tabs-tab.ant-tabs-tab-active div.ant-tabs-tab-btn",
+      "idx": false,
+      "ok": true
+     },
+     "xpath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[2]/div[2]/div[1]/div[1]/div[1]/div[1]/div[1]",
+     "id": "rc-tabs-0-tab-a",
+     "idUnique": true,
+     "dataAttr": null,
+     "tag": "div",
+     "classes": [
+      "ant-tabs-tab-btn"
+     ],
+     "attrs": {
+      "role": "tab",
+      "aria-selected": "true",
+      "tabindex": "0",
+      "id": "rc-tabs-0-tab-a",
+      "aria-controls": "rc-tabs-0-panel-a"
+     },
+     "depth": 12,
+     "pathTags": "html>body>div>div>div>div>div>div>div>div>div>div",
+     "inner": ""
+    },
+    "ax": {
+     "role": "tab",
+     "name": "Tab A",
+     "snap": "- tab \"Tab A\" [selected]"
+    },
+    "cdpAx": {
+     "role": "tab",
+     "name": "Tab A",
+     "ignored": false
+    }
+   },
+   "Tab B": {
+    "mark": {
+     "found": true,
+     "nCands": 1,
+     "nVisible": 1,
+     "tag": "div",
+     "viaFallback": false
+    },
+    "gen": {
+     "css": {
+      "sel": "div.ant-tabs-tab:nth-child(2) > div.ant-tabs-tab-btn:nth-child(1)",
+      "idx": true,
+      "ok": true,
+      "fullPath": true
+     },
+     "cssAll": {
+      "sel": "div.ant-tabs-tab:nth-child(2) > div.ant-tabs-tab-btn:nth-child(1)",
+      "idx": true,
+      "ok": true,
+      "fullPath": true
+     },
+     "xpath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[2]/div[2]/div[1]/div[1]/div[1]/div[2]/div[1]",
+     "id": "rc-tabs-0-tab-b",
+     "idUnique": true,
+     "dataAttr": null,
+     "tag": "div",
+     "classes": [
+      "ant-tabs-tab-btn"
+     ],
+     "attrs": {
+      "role": "tab",
+      "aria-selected": "false",
+      "tabindex": "-1",
+      "id": "rc-tabs-0-tab-b",
+      "aria-controls": "rc-tabs-0-panel-b"
+     },
+     "depth": 12,
+     "pathTags": "html>body>div>div>div>div>div>div>div>div>div>div",
+     "inner": ""
+    },
+    "ax": {
+     "role": "tab",
+     "name": "Tab B",
+     "snap": "- tab \"Tab B\""
+    },
+    "cdpAx": {
+     "role": "tab",
+     "name": "Tab B",
+     "ignored": false
+    }
+   },
+   "Tab C": {
+    "mark": {
+     "found": true,
+     "nCands": 1,
+     "nVisible": 1,
+     "tag": "div",
+     "viaFallback": false
+    },
+    "gen": {
+     "css": {
+      "sel": "div.ant-tabs-tab:nth-child(3) > div.ant-tabs-tab-btn:nth-child(1)",
+      "idx": true,
+      "ok": true,
+      "fullPath": true
+     },
+     "cssAll": {
+      "sel": "div.ant-tabs-tab:nth-child(3) > div.ant-tabs-tab-btn:nth-child(1)",
+      "idx": true,
+      "ok": true,
+      "fullPath": true
+     },
+     "xpath": "/html[1]/body[1]/div[1]/div[1]/div[2]/div[2]/div[2]/div[1]/div[1]/div[1]/div[3]/div[1]",
+     "id": "rc-tabs-0-tab-c",
+     "idUnique": true,
+     "dataAttr": null,
+     "tag": "div",
+     "classes": [
+      "ant-tabs-tab-btn"
+     ],
+     "attrs": {
+      "role": "tab",
+      "aria-selected": "false",
+      "tabindex": "-1",
+      "id": "rc-tabs-0-tab-c",
+      "aria-controls": "rc-tabs-0-panel-c"
+     },
+     "depth": 12,
+     "pathTags": "html>body>div>div>div>div>div>div>div>div>div>div",
+     "inner": ""
+    },
+    "ax": {
+     "role": "tab",
+     "name": "Tab C",
+     "snap": "- tab \"Tab C\""
+    },
+    "cdpAx": {
+     "role": "tab",
+     "name": "Tab C",
+     "ignored": false
+    }
+   }
+  },
+  "expanded": {
+   "Phones": {
+    "mark": {
+     "found": true,
+     "nCands": 1,
+     "nVisible": 1,
+     "tag": "li",
+     "viaFallback": false
+    },
+    "gen": {
+     "css": {
+      "sel": "ul.ant-menu.ant-menu-sub.ant-menu-vertical li.ant-menu-item.ant-menu-item-only-child:nth-child(1)",
+      "idx": true,
+      "ok": true
+     },
+     "cssAll": {
+      "sel": "ul.ant-menu.ant-menu-sub.ant-menu-vertical li.ant-menu-item.ant-menu-item-only-child:nth-child(1)",
+      "idx": true,
+      "ok": true
+     },
+     "xpath": "/html[1]/body[1]/div[2]/div[1]/ul[1]/li[1]",
+     "id": null,
+     "idUnique": false,
+     "dataAttr": {
+      "name": "data-menu-id",
+      "value": "rc-menu-uuid-:r0:-phones",
+      "sel": "[data-menu-id=\"rc-menu-uuid-:r0:-phones\"]",
+      "uniqueInOld": true
+     },
+     "tag": "li",
+     "classes": [
+      "ant-menu-item",
+      "ant-menu-item-only-child"
+     ],
+     "attrs": {
+      "role": "menuitem",
+      "tabindex": "-1",
+      "data-menu-id": "rc-menu-uuid-:r0:-phones"
+     },
+     "depth": 6,
+     "pathTags": "html>body>div>div>ul>li",
+     "inner": "span"
+    },
+    "ax": {
+     "role": "menuitem",
+     "name": "Phones",
+     "snap": "- menuitem \"Phones\""
+    },
+    "cdpAx": {
+     "role": "menuitem",
+     "name": "Phones",
+     "ignored": false
+    }
+   },
+   "Laptops": {
+    "mark": {
+     "found": true,
+     "nCands": 1,
+     "nVisible": 1,
+     "tag": "li",
+     "viaFallback": false
+    },
+    "gen": {
+     "css": {
+      "sel": "ul.ant-menu.ant-menu-sub.ant-menu-vertical li.ant-menu-item.ant-menu-item-only-child:nth-child(2)",
+      "idx": true,
+      "ok": true
+     },
+     "cssAll": {
+      "sel": "ul.ant-menu.ant-menu-sub.ant-menu-vertical li.ant-menu-item.ant-menu-item-only-child:nth-child(2)",
+      "idx": true,
+      "ok": true
+     },
+     "xpath": "/html[1]/body[1]/div[2]/div[1]/ul[1]/li[2]",
+     "id": null,
+     "idUnique": false,
+     "dataAttr": {
+      "name": "data-menu-id",
+      "value": "rc-menu-uuid-:r0:-laptops",
+      "sel": "[data-menu-id=\"rc-menu-uuid-:r0:-laptops\"]",
+      "uniqueInOld": true
+     },
+     "tag": "li",
+     "classes": [
+      "ant-menu-item",
+      "ant-menu-item-only-child"
+     ],
+     "attrs": {
+      "role": "menuitem",
+      "tabindex": "-1",
+      "data-menu-id": "rc-menu-uuid-:r0:-laptops"
+     },
+     "depth": 6,
+     "pathTags": "html>body>div>div>ul>li",
+     "inner": "span"
+    },
+    "ax": {
+     "role": "menuitem",
+     "name": "Laptops",
+     "snap": "- menuitem \"Laptops\""
+    },
+    "cdpAx": {
+     "role": "menuitem",
+     "name": "Laptops",
+     "ignored": false
+    }
+   },
+   "Members": {
+    "mark": {
+     "found": true,
+     "nCands": 1,
+     "nVisible": 1,
+     "tag": "li",
+     "viaFallback": false
+    },
+    "gen": {
+     "css": {
+      "sel": "ul.ant-menu.ant-menu-sub.ant-menu-inline li.ant-menu-item.ant-menu-item-only-child:nth-child(1)",
+      "idx": true,
+      "ok": true
+     },
+     "cssAll": {
+      "sel": "ul.ant-menu.ant-menu-sub.ant-menu-inline li.ant-menu-item.ant-menu-item-only-child:nth-child(1)",
+      "idx": true,
+      "ok": true
+     },
+     "xpath": "/html[1]/body[1]/div[1]/div[1]/div[2]/ul[1]/li[2]/ul[1]/li[1]",
+     "id": null,
+     "idUnique": false,
+     "dataAttr": {
+      "name": "data-menu-id",
+      "value": "rc-menu-uuid-:r8:-members",
+      "sel": "[data-menu-id=\"rc-menu-uuid-:r8:-members\"]",
+      "uniqueInOld": true
+     },
+     "tag": "li",
+     "classes": [
+      "ant-menu-item",
+      "ant-menu-item-only-child"
+     ],
+     "attrs": {
+      "role": "menuitem",
+      "tabindex": "-1",
+      "data-menu-id": "rc-menu-uuid-:r8:-members",
+      "style": "padding-left: 48px;"
+     },
+     "depth": 9,
+     "pathTags": "html>body>div>div>div>ul>li>ul>li",
+     "inner": "span"
+    },
+    "ax": {
+     "role": "menuitem",
+     "name": "Members",
+     "snap": "- menuitem \"Members\""
+    },
+    "cdpAx": {
+     "role": "menuitem",
+     "name": "Members",
+     "ignored": false
+    }
+   },
+   "Roles": {
+    "mark": {
+     "found": true,
+     "nCands": 1,
+     "nVisible": 1,
+     "tag": "li",
+     "viaFallback": false
+    },
+    "gen": {
+     "css": {
+      "sel": "ul.ant-menu.ant-menu-sub.ant-menu-inline li.ant-menu-item.ant-menu-item-only-child:nth-child(2)",
+      "idx": true,
+      "ok": true
+     },
+     "cssAll": {
+      "sel": "ul.ant-menu.ant-menu-sub.ant-menu-inline li.ant-menu-item.ant-menu-item-only-child:nth-child(2)",
+      "idx": true,
+      "ok": true
+     },
+     "xpath": "/html[1]/body[1]/div[1]/div[1]/div[2]/ul[1]/li[2]/ul[1]/li[2]",
+     "id": null,
+     "idUnique": false,
+     "dataAttr": {
+      "name": "data-menu-id",
+      "value": "rc-menu-uuid-:r8:-roles",
+      "sel": "[data-menu-id=\"rc-menu-uuid-:r8:-roles\"]",
+      "uniqueInOld": true
+     },
+     "tag": "li",
+     "classes": [
+      "ant-menu-item",
+      "ant-menu-item-only-child"
+     ],
+     "attrs": {
+      "role": "menuitem",
+      "tabindex": "-1",
+      "data-menu-id": "rc-menu-uuid-:r8:-roles",
+      "style": "padding-left: 48px;"
+     },
+     "depth": 9,
+     "pathTags": "html>body>div>div>div>ul>li>ul>li",
+     "inner": "span"
+    },
+    "ax": {
+     "role": "menuitem",
+     "name": "Roles",
+     "snap": "- menuitem \"Roles\""
+    },
+    "cdpAx": {
+     "role": "menuitem",
+     "name": "Roles",
+     "ignored": false
+    }
+   }
+  }
+ }
+}

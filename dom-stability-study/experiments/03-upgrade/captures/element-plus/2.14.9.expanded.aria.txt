@@ -1,0 +1,30 @@
+- menubar:
+  - menuitem "Home"
+  - menuitem "Products" [expanded]:
+    - text: Products
+    - img
+  - menuitem "Docs"
+  - menuitem "About"
+- menubar:
+  - menuitem "Dashboard":
+    - img
+    - text: Dashboard
+  - menuitem "Team" [expanded]:
+    - text: Team
+    - img
+    - menu:
+      - menuitem "Members"
+      - menuitem "Roles"
+  - menuitem "Settings"
+- button "Primary"
+- button "Default"
+- button "Search"
+- tablist:
+  - tab "Tab A" [selected]
+  - tab "Tab B"
+  - tab "Tab C"
+- tabpanel "Tab A": Content A
+- tooltip "Phones Laptops":
+  - list:
+    - menuitem "Phones"
+    - menuitem "Laptops"
