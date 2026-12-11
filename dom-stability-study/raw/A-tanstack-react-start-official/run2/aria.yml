@@ -1,0 +1,364 @@
+- link "Skip to content":
+  - /url: "#site-main-content"
+- group "Logo assets":
+  - link "TanStack home":
+    - /url: /
+    - img "TanStack"
+  - link "Start":
+    - /url: /start/latest
+  - button "Logo assets"
+- navigation "Primary navigation":
+  - button "Libraries"
+  - link "Blog":
+    - /url: /blog
+  - button "Community"
+  - button "Tools"
+  - link "Merch":
+    - /url: /shop
+  - button "Support"
+- button "Search TanStack":
+  - img
+  - text: Search
+- button "TanStack social channels"
+- 'button "Theme: Auto. Switch to light mode."'
+- button "Open AI panel": Ask AI
+- link "Log In":
+  - /url: /login
+  - text: Log In
+  - img
+- navigation "Documentation sections":
+  - link "Home":
+    - /url: /start/latest
+  - link "Get Started":
+    - /url: /start/latest/docs/framework/react/overview
+  - link "Tutorial":
+    - /url: /start/latest/docs/framework/react/tutorial/reading-writing-file
+  - link "Guides":
+    - /url: /start/latest/docs/framework/react/guide/routing
+  - link "Examples":
+    - /url: /start/latest/docs/framework/react/examples/start-basic
+- link "Built in public":
+  - /url: https://github.com/tanstack/router
+- link "Partner-backed":
+  - /url: /partners
+- link "Sponsor-supported":
+  - /url: /support
+- button "React React":
+  - img "React"
+  - text: React
+- button "v1 Latest":
+  - img
+  - text: v1 Latest
+- text: Menu
+- list:
+  - listitem:
+    - link "Home":
+      - /url: /start/latest
+  - listitem:
+    - link "Blog":
+      - /url: /start/latest/docs/blog
+  - listitem:
+    - link "Frameworks":
+      - /url: /start/latest/docs/framework
+  - listitem:
+    - link "Contributors":
+      - /url: /start/latest/docs/contributors
+  - listitem:
+    - link "NPM Stats":
+      - /url: /start/latest/docs/npm-stats
+  - listitem:
+    - link "GitHub":
+      - /url: https://github.com/tanstack/router
+  - listitem:
+    - link "Discord":
+      - /url: https://tlinz.com/discord
+- navigation "Breadcrumb":
+  - list:
+    - listitem:
+      - link "Libraries":
+        - /url: /libraries
+    - listitem: TanStack Start
+- main:
+  - img "TanStack"
+  - heading "Start" [level=1]
+  - paragraph: A full-stack framework for React and Solid.
+  - paragraph: Build with type-safe routing, server-side rendering, streaming, and server functions, powered by TanStack Router.
+  - navigation "Start guides":
+    - link "Compare with Next.js":
+      - /url: /start/latest/docs/framework/react/comparison
+    - link "Migrate from Next.js":
+      - /url: /start/latest/docs/framework/react/migrate-from-next-js
+  - link "Docs":
+    - /url: /start/latest/docs
+  - button "Copy Start prompt"
+  - text: route execution map
+  - group "SSR mode":
+    - 'button "Full SSR ssr: true" [pressed]'
+    - 'button "Data only ssr: ''data-only''"'
+    - 'button "Client only ssr: false"'
+  - paragraph: server
+  - list:
+    - listitem: 1 beforeLoad
+    - listitem: 2 loader
+    - listitem: 3 component
+    - listitem: 4 stream HTML
+  - paragraph: browser
+  - list:
+    - listitem: 1 hydrate HTML
+    - listitem: 2 client navigation
+  - paragraph: Full SSR
+  - paragraph: Data and markup arrive ready to hydrate.
+  - link "466.6M total downloads":
+    - /url: https://www.npmjs.com/org/tanstack
+  - link "18,388,466 weekly downloads":
+    - /url: https://www.npmjs.com/org/tanstack
+  - link "15,513 GitHub stars":
+    - /url: https://github.com/tanstack/router
+  - paragraph: Router at the core
+  - heading "The framework does not replace the application model." [level=2]
+  - paragraph: Routes, params, search schemas, loaders, links, pending states, and boundaries stay TanStack Router. Start adds the server and build layers around that same tree.
+  - heading "Start server layer" [level=3]
+  - paragraph: SSR · streaming · server functions · routes · middleware
+  - heading "TanStack Router" [level=3]
+  - paragraph: route tree · URL state · loaders · links · boundaries
+  - heading "Your application" [level=3]
+  - paragraph: components · data clients · product behavior
+  - paragraph: Explicit boundaries
+  - heading "Server work is visible in the code that calls it." [level=2]
+  - paragraph: Use server functions for type-safe app calls, server routes for outside callers, and composable middleware for authentication, context, logging, and policy.
+  - text: server boundary
+  - group "Server boundary type":
+    - button "Server function" [pressed]
+    - button "Server route"
+    - button "Middleware"
+  - heading "Typed work called from the app" [level=3]
+  - code: "const getProject = createServerFn({ method: 'GET' }) .validator(projectSchema) .handler(({ data }) => db.projects.find(data.id))"
+  - list:
+    - listitem: component or loader
+    - listitem: validated request
+    - listitem: server-only handler
+    - listitem: typed result
+  - paragraph: Portable application model
+  - heading "Keep the routes. Change the output." [level=2]
+  - paragraph: Start supports Vite and Rsbuild and is designed for different hosting providers and runtimes. Deployment configuration changes; route authoring and server boundaries do not.
+  - group "Deployment target":
+    - button "Railway" [pressed]
+    - button "Netlify"
+    - button "Vercel"
+    - button "Lovable"
+    - button "Cloudflare"
+    - button "Node.js"
+  - text: deployment output
+  - paragraph: selected target
+  - heading "Railway" [level=3]
+  - term: output
+  - definition: Node service
+  - term: deploy
+  - definition: railway up
+  - text: createFileRoute() createServerFn() middleware() route loaders
+  - paragraph: The authoring surface stays the same.
+  - heading "Gold Partners" [level=2]
+  - list:
+    - listitem:
+      - link "Netlify":
+        - /url: https://netlify.com?utm_source=tanstack
+        - img "Netlify"
+    - listitem:
+      - link "Cloudflare":
+        - /url: https://www.cloudflare.com?utm_source=tanstack
+        - img "Cloudflare"
+    - listitem:
+      - link "Lovable":
+        - /url: https://lovable.dev?utm_source=tanstack
+        - img "Lovable"
+    - listitem:
+      - link "Railway":
+        - /url: https://railway.com/?utm_medium=sponsor&utm_source=oss&utm_campaign=tanstack
+        - img "Railway"
+    - listitem:
+      - link "Vercel":
+        - /url: https://vercel.com?utm_source=tanstack&utm_medium=referral&utm_campaign=gold-launch
+        - img "Vercel"
+  - heading "Silver Partners" [level=2]
+  - list:
+    - listitem:
+      - link "WorkOS":
+        - /url: https://workos.com?utm_source=tanstack
+        - img "WorkOS"
+    - listitem:
+      - link "SerpApi":
+        - /url: https://serpapi.com?utm_source=tanstack
+        - img "SerpApi"
+    - listitem:
+      - link "OpenRouter":
+        - /url: https://openrouter.ai?utm_source=tanstack
+        - img "OpenRouter"
+    - listitem:
+      - link "Clerk":
+        - /url: https://go.clerk.com/wOwHtuJ
+        - img "Clerk"
+  - heading "Bronze Partners" [level=2]
+  - list:
+    - listitem:
+      - link "Sentry":
+        - /url: https://sentry.io?utm_source=tanstack
+        - img "Sentry"
+    - listitem:
+      - link "Prisma":
+        - /url: https://www.prisma.io/?utm_source=tanstack&via=tanstack
+        - img "Prisma"
+    - listitem:
+      - link "Unkey":
+        - /url: https://www.unkey.com/?utm_source=tanstack
+        - img "Unkey"
+    - listitem:
+      - link "Scarf":
+        - /url: https://about.scarf.sh/?utm_source=tanstack
+        - img "Scarf"
+    - listitem:
+      - link "Kody":
+        - /url: https://kody.codes/with/tanstack
+        - img "Kody"
+  - heading "OSS Sponsors" [level=2]
+  - paragraph:
+    - link "Learn more about partnerships.":
+      - /url: /partners
+  - link "Become a Sponsor":
+    - /url: https://github.com/sponsors/tannerlinsley
+    - text: Become a Sponsor
+    - img
+  - link "View Previous Partners":
+    - /url: /partners?status=inactive
+    - text: View Previous Partners
+    - img
+- contentinfo:
+  - link "TanStack home":
+    - /url: /
+  - paragraph: The open source application stack for the web.
+  - navigation "Libraries footer links":
+    - heading "Libraries" [level=2]
+    - list:
+      - listitem:
+        - link "Browse all":
+          - /url: /libraries
+      - listitem:
+        - link "Query":
+          - /url: /query/latest
+      - listitem:
+        - link "Router":
+          - /url: /router/latest
+      - listitem:
+        - link "Start":
+          - /url: /start/latest
+      - listitem:
+        - link "Table":
+          - /url: /table/latest
+      - listitem:
+        - link "Form":
+          - /url: /form/latest
+  - navigation "Blog footer links":
+    - heading "Blog" [level=2]
+    - list:
+      - listitem:
+        - link "Latest posts":
+          - /url: /blog
+      - listitem:
+        - link "Release notes":
+          - /url: /blog
+      - listitem:
+        - link "YouTube":
+          - /url: https://youtube.com/@tan_stack
+      - listitem:
+        - link "Workshops":
+          - /url: /workshops
+  - navigation "Community footer links":
+    - heading "Community" [level=2]
+    - list:
+      - listitem:
+        - link "Discord":
+          - /url: https://tlinz.com/discord
+      - listitem:
+        - link "GitHub":
+          - /url: https://github.com/TanStack
+      - listitem:
+        - link "Maintainers":
+          - /url: /maintainers
+      - listitem:
+        - link "Showcase":
+          - /url: /showcase
+      - listitem:
+        - link "Community projects":
+          - /url: /community-projects
+  - navigation "Tools footer links":
+    - heading "Tools" [level=2]
+    - list:
+      - listitem:
+        - link "Builder":
+          - /url: /builder
+      - listitem:
+        - link "Stats":
+          - /url: /stats/npm
+  - navigation "Merch footer links":
+    - heading "Merch" [level=2]
+    - list:
+      - listitem:
+        - link "Shop":
+          - /url: /shop
+      - listitem:
+        - link "Cart":
+          - /url: /shop/cart
+  - navigation "Support footer links":
+    - heading "Support" [level=2]
+    - list:
+      - listitem:
+        - link "Support overview":
+          - /url: /support
+      - listitem:
+        - link "Partners":
+          - /url: /partners
+      - listitem:
+        - link "OSS sponsors":
+          - /url: /#sponsors
+      - listitem:
+        - link "Enterprise support":
+          - /url: /paid-support
+      - listitem:
+        - link "Contact":
+          - /url: mailto:support@tanstack.com
+      - listitem:
+        - link "Ethos":
+          - /url: /ethos
+      - listitem:
+        - link "Tenets":
+          - /url: /tenets
+      - listitem:
+        - link "Design system":
+          - /url: /ds
+  - paragraph: © 2026 TanStack LLC
+  - navigation "Legal links":
+    - list:
+      - listitem:
+        - link "Privacy":
+          - /url: /privacy
+      - listitem:
+        - link "Terms":
+          - /url: /terms
+  - navigation "Social links":
+    - list:
+      - listitem:
+        - link "TanStack on X":
+          - /url: https://x.com/tan_stack
+      - listitem:
+        - link "TanStack on Bluesky":
+          - /url: https://bsky.app/profile/tanstack.com
+      - listitem:
+        - link "TanStack on GitHub":
+          - /url: https://github.com/tanstack
+      - listitem:
+        - link "TanStack on YouTube":
+          - /url: https://youtube.com/@tan_stack
+      - listitem:
+        - link "TanStack on LinkedIn":
+          - /url: https://www.linkedin.com/company/tanstack
+          - img
+- region "Notifications"
