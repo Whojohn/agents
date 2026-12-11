@@ -108,7 +108,7 @@ for (const d of siteDirs) {
   }
   rows.push(row);
 }
-const allCols = [...new Set(rows.flatMap(r => Object.keys(r)))].filter(c => c !== 'title');
+const allCols = [...[...new Set(rows.flatMap(r => Object.keys(r)))].filter(c => c !== 'title' && c !== 'errors'), 'errors'];
 fs.writeFileSync(path.join(outDir, 'site_metrics.csv'), toCSV(rows, allCols));
 console.log(`site_metrics.csv: ${rows.length} rows, ${allCols.length} columns`);
 

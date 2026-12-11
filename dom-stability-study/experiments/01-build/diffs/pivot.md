@@ -12,6 +12,7 @@ Cell = class-token change rate (changed/total B0 tokens); for Vue also `dv` = da
 | react-cssmodules-pattern (extra) | 0 | 0 | 0 | 0 | 0 | 0 |
 | react-cssmodules-lightningcss (extra) | 0 | 0 | 0 | 0 | 0 | 0 |
 | svelte-scoped (extra) | 0 | 0 | 0 | 0 | 0 | 0 |
+| vue-scoped-filepath (extra) | 0 / dv 0 | 0 / dv 0 | 0 / dv 0 | 0 / dv 0 | 0 / dv 0 | 0 / dv 0 |
 
 ### Table B — extra comparisons
 
@@ -25,6 +26,7 @@ Cell = class-token change rate (changed/total B0 tokens); for Vue also `dv` = da
 | react-cssmodules-pattern | 0 | 0 | 0 | 0 | 0 | **100.0%** (28/28) | 0 |
 | react-cssmodules-lightningcss | 0 | 0 | 0 | 0 | 0 | 0 | 0 |
 | svelte-scoped | 0 | 0 | 0 | 0 | 0 | **48.1%** (26/54) | 0 |
+| vue-scoped-filepath | 0 / dv 0 | 0 / dv 0 | n/a | n/a | 0 / dv 0 | 0 / dv 0 | 0 / dv 0 |
 
 ### Table C — determinism controls (prod dist byte-identity)
 
@@ -38,5 +40,6 @@ Cell = class-token change rate (changed/total B0 tokens); for Vue also `dv` = da
 | react-cssmodules-pattern | true | false | true | false | false | true |
 | react-cssmodules-lightningcss | true | true | true | false | false | true |
 | svelte-scoped | true | false | true | false | false | true |
+| vue-scoped-filepath | true | true | true | false | false | true |
 
-ariaSnapshot(body) differs in 0 of 104 comparisons.
+ariaSnapshot(body) differs in 0 of 115 comparisons.

@@ -16,10 +16,11 @@ export const ANALYSIS_VERSION = 1;
 
 function loadRun(dir) {
   if (!exists(path.join(dir, 'dom.json.gz'))) return null;
+  const meta = readJSON(path.join(dir, 'meta.json'), {});
+  if (meta.ok !== true) return null; // interrupted / failed capture: never analyse partial files
   const dom = readGzJSON(path.join(dir, 'dom.json.gz'));
   const ax = readGzJSON(path.join(dir, 'ax.json.gz'), null);
   const ev = readJSON(path.join(dir, 'evidence.json'), {});
-  const meta = readJSON(path.join(dir, 'meta.json'), {});
   const read = f => { try { return fs.readFileSync(path.join(dir, f), 'utf8'); } catch { return null; } };
   return { dom, ax, ev, meta, aria: read('aria.yml'), ai: read('aria_ai.yml'), aiBefore: read('aria_ai_before.yml') };
 }

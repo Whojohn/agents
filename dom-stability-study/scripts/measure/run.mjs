@@ -1,7 +1,7 @@
 #!/usr/bin/env node
 // Usage:
 //   node scripts/measure/run.mjs --sites data/sites.csv --concurrency 3 [--only id1,id2] [--resume] [--retry-failed]
-//        [--raw-dir raw] [--log logs/measure-run.log] [--site-timeout 300] [--no-analyze]
+//        [--raw-dir raw] [--log logs/measure-run.log] [--site-timeout 240] [--no-analyze]
 import path from 'node:path';
 import fs from 'node:fs';
 import { fileURLToPath } from 'node:url';
@@ -26,7 +26,7 @@ const sitesFile = path.resolve(ROOT, A.sites || 'data/sites.csv');
 const rawDir = path.resolve(ROOT, A['raw-dir'] || 'raw');
 const logFile = path.resolve(ROOT, A.log || 'logs/measure-run.log');
 const conc = Math.min(3, Math.max(1, parseInt(A.concurrency || '3', 10)));
-const siteTimeout = parseInt(A['site-timeout'] || '300', 10) * 1000;
+const siteTimeout = parseInt(A['site-timeout'] || '240', 10) * 1000;
 const only = A.only ? new Set(String(A.only).split(',').map(s => s.trim())) : null;
 const log = makeLogger(logFile);
 

@@ -28,7 +28,7 @@ const outDir = ensureDir(path.resolve(ROOT, oi >= 0 ? args[oi + 1] : 'raw/_pilot
 const urls = args.filter((a, i) => !a.startsWith('--') && (oi < 0 || i !== oi + 1));
 
 function mcpClient() {
-  const proc = spawn(process.execPath, [MCP_ENTRY, '--headless', '--isolated', '--executable-path', chromium.executablePath(), '--viewport-size', '1440x900'], { stdio: ['pipe', 'pipe', 'pipe'] });
+  const proc = spawn(process.execPath, [MCP_ENTRY, '--headless', '--isolated', '--no-sandbox', '--executable-path', chromium.executablePath(), '--viewport-size', '1440x900'], { stdio: ['pipe', 'pipe', 'pipe'] });
   let buf = ''; const pending = new Map(); let id = 0; let stderr = '';
   proc.stdout.on('data', d => {
     buf += d.toString();

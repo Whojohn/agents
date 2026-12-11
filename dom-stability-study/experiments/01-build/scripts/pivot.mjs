@@ -19,7 +19,7 @@ function cell(r) {
   return s;
 }
 const MAIN = ['react-cssmodules', 'react-styled', 'react-emotion', 'vue-scoped', 'react-tailwind'];
-const EXTRA = ['react-cssmodules-pattern', 'react-cssmodules-lightningcss', 'svelte-scoped'];
+const EXTRA = ['react-cssmodules-pattern', 'react-cssmodules-lightningcss', 'svelte-scoped', 'vue-scoped-filepath'];
 const md = [];
 md.push('### Table A — main matrix (nav region: TopNav + SideMenu, 26 elements)', '');
 md.push("Cell = class-token change rate (changed/total B0 tokens); for Vue also `dv` = data-v-* attribute change rate. `0` = nothing changed. id / other data-* / aria-* changes would be flagged explicitly (none occurred).", '');

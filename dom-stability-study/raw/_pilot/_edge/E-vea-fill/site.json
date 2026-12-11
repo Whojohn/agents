@@ -1,0 +1,25 @@
+{
+ "site_id": "E-vea-fill",
+ "url": "https://panjiachen.github.io/vue-element-admin/",
+ "group": "ADMIN",
+ "expected_tech": "vue+element-ui",
+ "role": "admin",
+ "source": "x",
+ "sampling": "official",
+ "candidate_pool_size": "",
+ "pre_steps": {
+  "type": "fill_and_click",
+  "fills": [
+   [
+    "input[name=username]",
+    "admin"
+   ],
+   [
+    "input[name=password]",
+    "111111"
+   ]
+  ],
+  "selector": "button.el-button--primary"
+ },
+ "notes": ""
+}
