@@ -19,11 +19,11 @@
 - 候选来源：mantine.dev 无 showcase 页；用 GitHub 搜索 topic:mantine 按 star 排序，取 homepage 为线上产品站的（排除库文档、模板、github.io）。
 - 候选池大小：21（data/candidates/mantine_core.csv，顺序文件 mantine_core.order.csv）
 - 按 draw 顺序检查：
-  - draw 1 https://retire.run: eligible=yes, status=200, text_len=181
+  - draw 1 https://retire.run: eligible=no, status=200, text_len=181, parked_domain（第3步测量后复核发现；check_site.cjs 误判 ok）
   - draw 2 https://arcada.nicoleta.cc: eligible=yes, status=200, text_len=137
-  - draw 3 https://stars.ensemble.moe: eligible=yes, status=200, text_len=1999, not_taken: checked in batch, 2 already selected
+  - draw 3 https://stars.ensemble.moe: eligible=yes, status=200, text_len=1999（替换 draw1；渲染文本人工复核为真实站点 MakoTools）
   - draw 4 https://progeny.odin-matthias.de: eligible=yes, status=200, text_len=1706, not_taken: checked in batch, 2 already selected
-- 选中：draw 1 https://retire.run、draw 2 https://arcada.nicoleta.cc
+- 选中：draw 2 https://arcada.nicoleta.cc、draw 3 https://stars.ensemble.moe（原 draw 1 retire.run 因停放域名替换）
 
 ## @headlessui/vue
 - 候选来源：headlessui.com 无 showcase；GitHub dependents 页 403；用 GitHub 搜索 topic:headlessui + vue/vue3/vuejs/nuxt 与 "@headlessui/vue" in:readme，取 homepage 为线上站的。池质量偏低（多为个人项目），照实记录。
