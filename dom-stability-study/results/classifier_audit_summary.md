@@ -1,4 +1,4 @@
-# 分类器核查结果（盲审）
+# 分类器核查结果（盲审 r1）
 
 方法：每个分类器类别用固定种子 20261211 从全部 108 个页面的 class token 中随机抽 50 个（scripts/measure/summarize.mjs --audit）。
 main agent 去掉了分类器标签、换了 id、用种子 `20261211|audit-blind` 打乱行序，生成 classifier_audit_blind.csv。
