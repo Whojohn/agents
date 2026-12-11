@@ -1,5 +1,5 @@
 {
- "analysis_version": 1,
+ "analysis_version": 2,
  "site_id": "A-next-prod-1",
  "url": "https://jobs.netflix.com",
  "group": "A",
@@ -17,21 +17,22 @@
      "hash_inst_ratio": 0.7994011976047904,
      "hash_uniq": 138,
      "hash_uniq_ratio": 0.6602870813397129,
-     "library_inst": 0,
-     "library_inst_ratio": 0,
-     "library_uniq": 0,
-     "library_uniq_ratio": 0,
+     "library_inst": 114,
+     "library_inst_ratio": 0.17065868263473055,
+     "library_uniq": 60,
+     "library_uniq_ratio": 0.28708133971291866,
      "atomic_inst": 4,
      "atomic_inst_ratio": 0.005988023952095809,
      "atomic_uniq": 2,
      "atomic_uniq_ratio": 0.009569377990430622,
-     "semantic_inst": 130,
-     "semantic_inst_ratio": 0.19461077844311378,
-     "semantic_uniq": 69,
-     "semantic_uniq_ratio": 0.33014354066985646,
+     "semantic_inst": 16,
+     "semantic_inst_ratio": 0.023952095808383235,
+     "semantic_uniq": 9,
+     "semantic_uniq_ratio": 0.0430622009569378,
      "subrules": {
       "hash:cssmod-turbopack": 533,
-      "semantic:other": 130,
+      "library:onetrust": 114,
+      "semantic:other": 16,
       "atomic:tw-keyword": 3,
       "atomic:tw-prefix-keyword": 1,
       "hash:random-looking": 1
@@ -209,21 +210,22 @@
      "hash_inst_ratio": 0.7994011976047904,
      "hash_uniq": 138,
      "hash_uniq_ratio": 0.6602870813397129,
-     "library_inst": 0,
-     "library_inst_ratio": 0,
-     "library_uniq": 0,
-     "library_uniq_ratio": 0,
+     "library_inst": 114,
+     "library_inst_ratio": 0.17065868263473055,
+     "library_uniq": 60,
+     "library_uniq_ratio": 0.28708133971291866,
      "atomic_inst": 4,
      "atomic_inst_ratio": 0.005988023952095809,
      "atomic_uniq": 2,
      "atomic_uniq_ratio": 0.009569377990430622,
-     "semantic_inst": 130,
-     "semantic_inst_ratio": 0.19461077844311378,
-     "semantic_uniq": 69,
-     "semantic_uniq_ratio": 0.33014354066985646,
+     "semantic_inst": 16,
+     "semantic_inst_ratio": 0.023952095808383235,
+     "semantic_uniq": 9,
+     "semantic_uniq_ratio": 0.0430622009569378,
      "subrules": {
       "hash:cssmod-turbopack": 533,
-      "semantic:other": 130,
+      "library:onetrust": 114,
+      "semantic:other": 16,
       "atomic:tw-keyword": 3,
       "atomic:tw-prefix-keyword": 1,
       "hash:random-looking": 1
@@ -436,12 +438,28 @@
    "unique": 209,
    "tailwindish": 4
   },
-  "signals": []
+  "signals": [],
+  "thirdParty": [
+   "onetrust|^(onetrust-[\\w-]+|optanon-[\\w-]+)$"
+  ],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "tech_run": "run1",
  "class_ctx": {
   "libs": [],
-  "atomicSite": false
+  "atomicSite": false,
+  "third_party": [
+   "onetrust|^(onetrust-[\\w-]+|optanon-[\\w-]+)$"
+  ],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "stability": {
   "r1_r2": {

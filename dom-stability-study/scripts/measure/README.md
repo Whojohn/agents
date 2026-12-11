@@ -13,8 +13,15 @@ node scripts/measure/run.mjs --sites data/sites.csv --concurrency 3 [--only id1,
 # 只重算指标（改了分类规则之后；不需要浏览器，几秒钟）
 node scripts/measure/analyze.mjs --all raw            # 或 analyze.mjs raw/<site_id> ...
 
-# 汇总 → results/（--reanalyze 先重算 analysis.json；--audit 生成分类器核查样本）
-node scripts/measure/summarize.mjs --raw-dir raw --out results --reanalyze --audit
+# 汇总 → results/（--reanalyze 先重算 analysis.json）
+node scripts/measure/summarize.mjs --raw-dir raw --out results --reanalyze
+# 加 --audit 另外生成分类器核查样本；输出文件已存在时直接报错退出、不写任何文件（第 1 轮样本已在 results/，不要再加裸 --audit）
+# 第 2 轮核查样本：新种子，排除第 1 轮已抽过的 token（§5.4）
+node scripts/measure/summarize.mjs --raw-dir raw --out results --audit --audit-seed "20261211|audit-round2" \
+  --audit-out classifier_audit_sample_r2.csv --audit-exclude results/classifier_audit_sample.csv
+
+# 框架词表（AdminLTE / Tabler / Nebular）从 npm 包重新生成 lib/vendor_vocab.mjs（命令见脚本头注释）
+python3 -I scripts/measure/build_vendor_vocab.py <解包目录> scripts/measure/lib/vendor_vocab.mjs
 
 # 把 lib/ 里的正则重新生成到本 README 第 6 节
 node scripts/measure/print_rules.mjs --update-readme
@@ -124,7 +131,7 @@ HTTP ≥400 记 `failed`（`reason=http_<码>`），一个例外：**404 但页�
 | goober | `style#_goober` 或 `go<32位无符号整数>` 类（`/^go\d{5,10}$/`）≥3；来源 goober `src/core/to-hash.js`、`get-sheet.js` |
 | vanilla-extract、Panda | 只做弱判定（标 `confidence: weak(推测)`）：VE debug 类名≥3；Panda 风格 `d_flex` 等≥10 |
 | Sass / Less / Stylus | **编译后运行时不可检测**，每站固定记 `css_preprocessor=undetectable`（tech 名 `sass/less/stylus`，不进 tech_detected/by_tech），不猜 |
-| UI 库 | 类名前缀注册表 + anchor（§6 R2），以及：Bootstrap（`window.bootstrap`、jQuery 插件 `Constructor.VERSION`、`--bs-*` 变量≥5、或类组合≥3组 / ≥2组且有 `--breakpoint-*` 变量或 bootstrap 资源）；Element 用 `--el-*` 变量或 Vue 3 判为 Element Plus，Vue 2 且无变量判为 Element UI；`ant-` 在 Vue 站点判 ant-design-vue、否则 antd，并用 cssinjs 证据给出 `≥5 / ≤4`；Prime 按框架分 PrimeReact/PrimeVue/PrimeNG；TDesign 需要 `--td-*` 变量（或 ≥3 个不同 anchor）；Naive 需要 `n-config-provider` 或内联 `--n-*` 变量≥3；Mantine/Chakra 也接受 `--mantine-*` / `--chakra-*` 变量≥5；Mantine v5/v6 自定义 `classNamesPrefix` 时，按 `<前缀>-<Mantine 组件名>-<部位>` 静态类（如 `mktl-Text-root`）在同一前缀下命中 ≥3 个不同 Mantine 组件名判定，并把该前缀的 `<前缀>-<大写开头>` 类归 library:mantine；HeroUI/NextUI：`--heroui-*`/`--nextui-*` 变量≥3 或 React displayName `HeroUI.*`；Radix：`data-radix-*` 或 `radix-` id；Headless UI：`data-headlessui-state` 或 `headlessui-` id；React Aria：`data-rac` 或 `react-aria` id；Reka UI：`data-reka-*` 属性或 `reka-`/`radix-vue-` id（reka-ui `shared/useId.js` 前缀 `reka`）；Base UI：`base-ui-` id（@base-ui/react `internals/useBaseUiId.js` 前缀）；Kobalte：`data-kb-*` 属性，或（仅 Solid 页面，弱判定）Kobalte 式 id `<组件名>-<Solid createUniqueId>[-部位]`（如 `contextmenu-1020…-trigger`，组件名表取自 @kobalte/core dist）；Nebular：`nb-*` 自定义元素标签≥3；Ark/Zag（弱）：`data-scope/data-part`≥4；shadcn/ui（弱推测）：Radix + Tailwind + `data-slot`≥3；React-Bootstrap：Bootstrap+React、无 `window.bootstrap`，且 fiber displayName 命中 React-Bootstrap 组件名；daisyUI（弱）：Tailwind + daisy 主题变量 + ≥3 个 daisy 组件类 |
+| UI 库 | 类名前缀注册表 + anchor（§6 R2），以及：Bootstrap（`window.bootstrap`、jQuery 插件 `Constructor.VERSION`、`--bs-*` 变量≥5、或类组合≥3组 / ≥2组且有 `--breakpoint-*` 变量或 bootstrap 资源）；Element 用 `--el-*` 变量或 Vue 3 判为 Element Plus，Vue 2 且无变量判为 Element UI；`ant-` 在 Vue 站点判 ant-design-vue、否则 antd，并用 cssinjs 证据给出 `≥5 / ≤4`；Prime 按框架分 PrimeReact/PrimeVue/PrimeNG；TDesign 需要 `--td-*` 变量（或 ≥3 个不同 anchor）；Naive 需要 `n-config-provider` 或内联 `--n-*` 变量≥3；Mantine/Chakra 也接受 `--mantine-*` / `--chakra-*` 变量≥5；Mantine v5/v6 自定义 `classNamesPrefix` 时，按 `<前缀>-<Mantine 组件名>-<部位>` 静态类（如 `mktl-Text-root`）在同一前缀下命中 ≥3 个不同 Mantine 组件名判定，并把该前缀的 `<前缀>-<大写开头>` 类归 library:mantine；HeroUI/NextUI：`--heroui-*`/`--nextui-*` 变量≥3 或 React displayName `HeroUI.*`；Radix：`data-radix-*` 或 `radix-` id；Headless UI：`data-headlessui-state` 或 `headlessui-` id；React Aria：`data-rac` 或 `react-aria` id；Reka UI：`data-reka-*` 属性或 `reka-`/`radix-vue-` id（reka-ui `shared/useId.js` 前缀 `reka`）；Base UI：`base-ui-` id（@base-ui/react `internals/useBaseUiId.js` 前缀）；Kobalte：`data-kb-*` 属性，或（仅 Solid 页面，弱判定）Kobalte 式 id `<组件名>-<Solid createUniqueId>[-部位]`（如 `contextmenu-1020…-trigger`，组件名表取自 @kobalte/core dist）；Nebular：`nb-*` 自定义元素标签≥3；Ark/Zag（弱）：`data-scope/data-part`≥4；shadcn/ui（弱推测）：Radix + Tailwind + `data-slot`≥3；React-Bootstrap：Bootstrap+React、无 `window.bootstrap`，且 fiber displayName 命中 React-Bootstrap 组件名；daisyUI（弱）：Tailwind + daisy 主题变量 + ≥3 个 daisy 组件类；（第 1 轮核查后新增，供 §6 R2b 与框架词表使用）AdminLTE：`--lte-*` 变量 ≥5 或 `data-lte-*` 属性；Tabler：`--tblr-*` 变量 ≥20；Filament：≥10 个 `fi-*` 类且 ≥2 个不同布局钩子类 |
 
 **Tailwind 阈值与依据。** “Tailwind 风格 token”= `isTailwindish()`（variant 前缀、任意值、Tailwind 数值/关键字语法，**排除** Bootstrap 专有工具类）。
 判定：tailwindish 实例数 ≥30 且（（`--tw-*` 计算样式变量 ≥5 或样式表 `--tw-` ≥20 次或 Tailwind CDN）且占比 ≥0.05，或无变量证据时占比 ≥0.30）。
@@ -142,15 +149,29 @@ HTTP ≥400 记 `failed`（`reason=http_<码>`），一个例外：**404 但页�
 分类是**站点上下文相关**的：library 规则只对本站检测到的库生效（同一个 `v-btn` 在 Vuetify 站是 library，在别处走后续规则）；
 WEAK_UTIL（如 `bg-primary`、`text-muted-foreground`）和歧义关键字（`container/hidden/border/...`）只在“原子类站点”（检测到 tailwind/unocss/bootstrap/vuetify/quasar/panda）算 atomic。
 
-**Bootstrap 这类无前缀库的规则：** 检测到 Bootstrap 时，Bootstrap 词表里的组件/栅格/状态类（`btn`、`btn-primary`、`navbar*`、`nav-link`、`card*`、`container`、`row`、`col-md-6`、`form-control`、`fade/show/collapse`、`bi bi-*` 等）归 **library:bootstrap**；
-Bootstrap 工具类（`d-flex`、`mb-3`、`justify-content-between`、`fw-bold`、`text-center`、`w-100`…）归 **atomic**（与 Tailwind 工具类同属“原子类”，子规则 `bs/vuetify/quasar-util` 或 `tw-value`）。
+**library 的含义**（第 1 轮核查后明确）：**UI 组件库 + 第三方组件/插件/小部件/图标库 + 被检测到的 CSS/后台框架自带的类**。即：不是本站开发者手写、而是由某个依赖（npm 包、CDN/厂商脚本、后台框架）定义或注入的类。
+具体包括 §6 R2 的组件库与图标库、R2b 的第三方前缀表（DocSearch、OneTrust、Swiper、ApexCharts、Leaflet、CodeMirror、highlight.js 等，每条注明核对来源）、元素级的 Nebular 宿主修饰类与 Prism token 类、以及 AdminLTE / Tabler 发布 CSS 里的无前缀类（词表由 npm 包生成）。
+复制进项目源码的后台模板（vue-element-admin、Gentelella）的类仍按 semantic；WordPress 核心类边界未定，暂按原规则（见 §11）。
+
+**Bootstrap 这类无前缀库的规则：** 检测到 Bootstrap 时，Bootstrap 词表里的组件/内容/状态类（`btn`、`btn-primary`、`navbar*`、`nav-link`、`card*`、`form-control`、`fade/show/collapse`、`h1`、`lead` 等）归 **library:bootstrap**；
+Bootstrap 栅格、helper 和工具类归 **atomic**：栅格的严格语法（`col-md-6`、`col-12`、`offset-md-1`、`row-cols-3`，子规则 `bs-grid`）在所有站点都算 atomic；`container`、`row`、`col`、`g-3`、`sr-only`、`visually-hidden`、`clearfix`、`vstack`、`ratio`、`sticky-top`、`pull-left`、`hidden-xs` 等（`bs-grid/helper`）只在检测到 Bootstrap 时算 atomic；
+工具类（`d-flex`、`mb-3`、`justify-content-between`、`fw-bold`、`text-center`、`w-100`、`d-print-none`…）子规则 `bs/vuetify/quasar-util` 或 `tw-value`。
 没检测到 Bootstrap 的站点，`btn`、`card`、`row` 等一律按 semantic。Vuetify / Quasar 的工具类（`ma-2`、`pa-md-6`、`text-h6`、`q-pa-md`）同样归 atomic；短前缀库（p-/t-/n-/v-/q-/k-）中符合严格原子语法的（`p-4`）归 atomic。
 Element 的 `is-*` 状态类只有同元素上有 `el-*` 类时才算 library:element。
+
+**站点级同形态短哈希族**（第 1 轮核查后新增）：有些生成器产出的短类名单看不出随机性（`oh19`、`Tj19`、`c0235`），但同一站点里会大量出现同一形态。
+analyze 先用其余规则分类 tech run，在本会归 semantic 的 token 里找两种族：共享 2–3 位数字后缀且词干不透明（React Spectrum style macro 给所有类加版本后缀 `19`），
+或同一字母前缀的连续计数器（JSS minify 的 `c<moduleId><jssId><counter>`）；找到的族存进 `analysis.json` 的 `tech.families`，三个 run 都按它判 hash。
+全量 108 站上这两条只在 C-react-aria-components-official（后缀 `19`）和 B-jss-official（`c`）触发，其他站点没有 ≥8 个共享数字后缀的短 token。
 
 ### 5.2 id 分类（3.3）
 auto（自动生成）vs semantic，规则见 §6 R5。React useId 的三种格式是从 react-dom 18.0.0 / 18.3.1 / 19.0.0 / 19.1.0 / 19.1.1 / 19.2.0 / 19.3.1 的 npm 包源码确认的
 （`":"+prefix+"r"+n.toString(32)+":"`、`"«"…"»"`、`"_"+prefix+"r_"+…+"_"`；服务端/水合为 `R`+treeId，可带 `H`+计数）。编写时 `experiments/02-auto-id/useid_formats.md` 尚不存在；其后该文件给出实测结果（18.2–19.3.1，CSR/SSR），与上述源码结论一致，并据它补上了库后缀形式（antd 6 Select 的 `_r_4__list`、MUI 的 `_r_0_-label`）。identifierPrefix（如 `:px-R1:`）未纳入，实际站点罕见。
 另外按源码确认：Vue 3.5 `useId()` = `v-0`、`v-0-1`…；Element Plus `el-id-<随机 0–10000>-<计数>`。库前缀规则（`radix-`、`headlessui-`、`react-aria-`、`base-ui-`、`reka-`）排在 React 格式之前，因为这些库把 useId 包在自己的前缀里（`radix-_r_1_`），前缀更能说明是谁生成的；Solid `createUniqueId()` 的客户端 id `cl-<n>`（Kobalte 用作后缀）记 `solid-uniqueid`。规则要求“含 4 位以上数字即 auto”，因此 `year-2024` 这类语义 id 会被误判（已知、按要求保留）。
+
+第 1 轮核查后补充两条随机 id 规则（§6 R5 末尾）：单段随机（某段 ≥8 个字母数字、含数字且 `looksRandom`，如 Livewire 的 `global-search-1dp1BKZqglHN7KgJQRKQ-input`、Filament 的 `fi-dropdown-trigger-lpnxp03k`、`uid_9t1igq0afll`）
+和站点级随机族（同一模板 ≥3 个 id 只在一个随机段上不同，如 `uid_lwarhv4mow`、`uid_7jlygakvcj8`）。不含数字的驼峰 id（`goToTSABtn`、`LblFirstName`）和只变 1 个字符的计数 id（`panel1a-header`）不受影响。
+另：class 里嵌入的 React useId（三种格式）现归 hash（R1 的 `styled-components-useid` 与 `react-useid-embedded`）。
 
 ### 5.3 交互元素（3.4）
 - **标准交互元素**：`a[href], button, input:not([type=hidden]), select, textarea, [role=button|link|menuitem|tab|checkbox], [tabindex]:not([tabindex="-1"])`（排除 `type=hidden` 是唯一偏离：它永远不可见）。
@@ -168,7 +189,9 @@ auto（自动生成）vs semantic，规则见 §6 R5。React useId 的三种格�
 
 ### 5.4 分类器核查样本
 `summarize.mjs --audit` → `classifier_audit_sample.csv`：总体 = 所有已分析站点主 run 中不同的 (site_id, token) 对，按类别分组；
-按 (site_id, token) 排序后用 mulberry32（种子串 `"20261211|<类别>"`，FNV-1a 哈希成 32 位）Fisher–Yates 洗牌取前 50；上下文实例用 `"20261211|<类别>|instance"` 的随机数选一个出现位置。
+按 (site_id, token) 排序后用 mulberry32（种子串 `"<种子>|<类别>"`，FNV-1a 哈希成 32 位）Fisher–Yates 洗牌取前 50；上下文实例用 `"<种子>|<类别>|instance"` 的随机数选一个出现位置。
+种子默认 `20261211`（第 1 轮）。参数：`--audit-seed` 换种子；`--audit-out` 换输出文件（裸文件名放在 `--out` 目录下）；`--audit-exclude a.csv[,b.csv]` 把这些文件 `token` 列里的 token 字符串从总体中整体剔除（不分站点），再抽样，并在写出前复查样本中没有被剔除的 token。
+输出文件已存在时直接报错退出，不覆盖。第 2 轮：`--audit-seed "20261211|audit-round2" --audit-out classifier_audit_sample_r2.csv --audit-exclude results/classifier_audit_sample.csv`（在第 1 轮核查后的全部规则修改完成、`--reanalyze` 之后抽）。
 列：sample_id, category, rule, token, site_id, population_size, tag, elem_id, other_classes_same_element, parent_tag, parent_classes, elem_text, in_skeleton, token_instances_on_site, **human_label（空，留给核查 agent）**。
 试点版在 `raw/_pilot/_results/`；正式版全量跑完后生成到 `results/`。
 
@@ -212,6 +235,7 @@ auto（自动生成）vs semantic，规则见 §6 R5。React useId 的三种格�
 | hex-hash-suffix | `/[-_]([0-9a-f]{8,})$/` | `m => (m[1].match(/\d/g) \|\| []).length >= 2 && /[a-f]/.test(m[1])` |
 | jss-dev | `/^[a-zA-Z][\w-]*-\d+-\d+-\d+$/` |  |
 | styled-components | `/(^\|-)sc-([A-Za-z0-9]{5,})(-\d+)?$/` | `m => /[A-Z0-9]/.test(m[2])` |
+| styled-components-useid | `/(^\|-)sc-(:(?:r[0-9a-v]+\|R[0-9a-v]*(?:H[0-9a-v]+)?):\|«(?:r[0-9a-v]+\|R[0-9a-v]*(?:H[0-9a-v]+)?)»\|_(?:r_[0-9a-v]+\|R_[0-9a-v]*(?:H[0-9a-v]+)?)_)(-[\w-]+)?$/` |  |
 | emotion/cssinjs | `/^css-(dev-only-do-not-override-)?[a-z0-9]{4,}(-[\w-]+)?$/` |  |
 | antd-cssvar | `/^css-var-[\w:«»-]+$/` |  |
 | antd-style | `/^acss-[a-z0-9]{4,}(-[\w-]+)?$/` |  |
@@ -220,12 +244,13 @@ auto（自动生成）vs semantic，规则见 §6 R5。React useId 的三种格�
 | styled-jsx | `/^jsx-\d+$/` |  |
 | goober | `/^go\d{5,10}$/` |  |
 | stitches | `/^c-[A-Za-z0-9]{5,6}(-[A-Za-z0-9]{5,6})?(-[\w-]+)?$/` | `m => /[A-Z0-9]/.test(m[0].slice(2))` |
-| mantine-hash | `/^m_[0-9a-f]{8}$/` |  |
+| mantine-hash | `/^m_[0-9a-f]{7,8}$/` |  |
 | emotion-keyed | `/^(mantine\|chakra\|mui\|emotion\|tss\|cx)-[a-z0-9]{5,8}$/` | `m => /\d/.test(m[0])` |
 | svelte | `/^svelte-[a-z0-9]{4,}$/` |  |
 | astro | `/^astro-[A-Za-z0-9]{8}$/` |  |
 | angular-anim | `/^ng-tns-c\d+-\d+$/` |  |
 | ember-view-id | `/^ember\d+$/` |  |
+| react-useid-embedded | `/(^\|[^\w:]):(?:r[0-9a-v]+\|R[0-9a-v]*(?:H[0-9a-v]+)?):(?![A-Za-z0-9:])\|«(?:r[0-9a-v]+\|R[0-9a-v]*(?:H[0-9a-v]+)?)»\|(^\|[-:«])_(?:r_[0-9a-v]+\|R_[0-9a-v]*(?:H[0-9a-v]+)?)_($\|[-:»_])/` |  |
 | griffel（仅 Fluent UI 被检测到时） | `/^[fr][a-z0-9]{5,8}$/` | 含数字 |
 
 `looksRandom(s)`（随机串判定，用于 R4 与库前缀尾段）：
@@ -291,10 +316,83 @@ export function looksRandom(s) {
 | icons:tabler | Tabler Icons | `/^(ti\|ti-[\w-]+\|tabler-icon\|tabler-icon-[\w-]+)$/` | `/^(ti\|tabler-icon)$/` | 2 | 1 |
 | icons:boxicons | Boxicons | `/^(bx\|bxs\|bxl\|bx-[\w-]+\|bxs-[\w-]+\|bxl-[\w-]+)$/` | `/^(bx\|bxs\|bxl)$/` | 2 | 1 |
 | icons:iconify | Iconify | `/^(iconify\|iconify--[\w-]+)$/` | `/^iconify$/` | 1 | 1 |
+| icons:octicons | GitHub Octicons (@primer/octicons index.js: `octicon octicon-${key}`) | `/^(octicon\|octicon-[\w-]+)$/` | `/^octicon$/` | 2 | 1 |
+| icons:eva | Eva Icons (eva-icons style/eva-icons.css: .eva, .eva-*) | `/^(eva\|eva-[\w-]+)$/` | `/^eva$/` | 3 | 1 |
 
-Bootstrap 词表（无前缀；仅当 Bootstrap 被检测到时归 library:bootstrap）：
+Bootstrap 词表（无前缀；仅当 Bootstrap 被检测到时归 library:bootstrap；只含组件/内容类，栅格和 helper 见 R3 的 BS_GRID / BS_HELPER）：
+
+`/^(btn\|btn-[\w-]+\|btn-group[\w-]*\|btn-toolbar\|navbar\|navbar-[\w-]+\|nav\|nav-(link\|item\|tabs\|pills\|fill\|justified\|underline\|scroller)\|dropdown\|dropdown-[\w-]+\|dropup\|dropend\|dropstart\|card\|card-[\w-]+\|form-[\w-]+\|input-group[\w-]*\|invalid-feedback\|valid-feedback\|invalid-tooltip\|valid-tooltip\|is-valid\|is-invalid\|was-validated\|modal\|modal-[\w-]+\|fade\|show\|collapse\|collapsing\|collapsed\|alert\|alert-[\w-]+\|badge\|badge-[\w-]+\|breadcrumb\|breadcrumb-[\w-]+\|list-group\|list-group-[\w-]+\|list-unstyled\|list-inline\|list-inline-item\|pagination\|pagination-[\w-]+\|page-item\|page-link\|progress\|progress-[\w-]+\|spinner-(border\|grow)(-sm)?\|toast\|toast-[\w-]+\|tooltip\|tooltip-[\w-]+\|popover\|popover-[\w-]+\|carousel\|carousel-[\w-]+\|accordion\|accordion-[\w-]+\|offcanvas\|offcanvas-[\w-]+\|placeholder\|placeholder-[\w-]+\|table\|table-[\w-]+\|img-fluid\|img-thumbnail\|figure\|figure-[\w-]+\|lead\|display-[1-6]\|h[1-6]\|small\|mark\|initialism\|blockquote\|blockquote-[\w-]+\|close\|btn-close[\w-]*\|jumbotron[\w-]*\|custom-[\w-]+\|form-group\|media\|media-body\|nav-justified\|tab-content\|tab-pane\|active-indicator\|navbar-toggler-icon)$/`
+
+Bootstrap **检测**仍用第 1 轮核查前的完整词表（组件 + 栅格 + helper），检测结果不受上面拆分影响：
 
 `/^(btn\|btn-[\w-]+\|btn-group[\w-]*\|btn-toolbar\|navbar\|navbar-[\w-]+\|nav\|nav-(link\|item\|tabs\|pills\|fill\|justified\|underline\|scroller)\|dropdown\|dropdown-[\w-]+\|dropup\|dropend\|dropstart\|card\|card-[\w-]+\|container\|container-(fluid\|sm\|md\|lg\|xl\|xxl)\|row\|row-cols-[\w-]+\|col\|col-[\w-]+\|g-[0-5]\|g[xy]-[0-5]\|g-(sm\|md\|lg\|xl\|xxl)-[0-5]\|offset-[\w-]+\|form-[\w-]+\|input-group[\w-]*\|invalid-feedback\|valid-feedback\|invalid-tooltip\|valid-tooltip\|is-valid\|is-invalid\|was-validated\|modal\|modal-[\w-]+\|fade\|show\|collapse\|collapsing\|collapsed\|alert\|alert-[\w-]+\|badge\|badge-[\w-]+\|breadcrumb\|breadcrumb-[\w-]+\|list-group\|list-group-[\w-]+\|list-unstyled\|list-inline\|list-inline-item\|pagination\|pagination-[\w-]+\|page-item\|page-link\|progress\|progress-[\w-]+\|spinner-(border\|grow)(-sm)?\|toast\|toast-[\w-]+\|tooltip\|tooltip-[\w-]+\|popover\|popover-[\w-]+\|carousel\|carousel-[\w-]+\|accordion\|accordion-[\w-]+\|offcanvas\|offcanvas-[\w-]+\|placeholder\|placeholder-[\w-]+\|table\|table-[\w-]+\|img-fluid\|img-thumbnail\|figure\|figure-[\w-]+\|lead\|display-[1-6]\|h[1-6]\|small\|mark\|initialism\|blockquote\|blockquote-[\w-]+\|close\|btn-close[\w-]*\|jumbotron[\w-]*\|custom-[\w-]+\|form-group\|media\|media-body\|embed-responsive[\w-]*\|ratio\|ratio-[\w-]+\|nav-justified\|tab-content\|tab-pane\|active-indicator\|navbar-toggler-icon\|stretched-link\|vstack\|hstack\|clearfix\|visually-hidden(-focusable)?\|sr-only(-focusable)?\|focus-ring\|icon-link[\w-]*)$/`
+
+### R2b. 第三方组件 / 插件 / 小部件（library；判定顺序在 R2 组件库之前，紧跟 R1 及 R4 前两条）
+
+library 的含义 = UI 组件库 + 第三方组件/插件/小部件/图标库 + 被检测到的 CSS/后台框架自带的类。门槛：无 = 前缀本身是品牌名，直接生效；anchor = 本站（tech run）必须至少有一个 token 匹配该正则；tech = 必须检测到该技术。命中 token 若整体或最后一段 `looksRandom` → hash:lib-prefixed-random。来源 = 核对过类名的 npm 包文件（npm pack，2026-12-11 的最新版）或实测 DOM（非 npm 的厂商脚本）。
+
+| id | 名称 | token 正则 | 门槛 | 来源 |
+|---|---|---|---|---|
+| docsearch | Algolia DocSearch | `/^DocSearch(-[\w-]+)?$/` | 无 | @docsearch/css@5.2.0 dist/style.* (.DocSearch-Button-Container) |
+| osano | Osano consent manager | `/^osano-cm-[\w-]+$/` | 无 | 实测 DOM：B-emotion-react-prod-1 body > div.osano-cm-window |
+| onetrust | OneTrust cookie consent | `/^(onetrust-[\w-]+\|optanon-[\w-]+)$/` | 无 | 实测 DOM：5 个站点的 OneTrust SDK（onetrust-pc-dark-filter 等） |
+| onetrust | OneTrust cookie consent (ot-*) | `/^ot-[\w-]+$/` | anchor `/^(onetrust-[\w-]+\|optanon-[\w-]+)$/` | 同上；ot- 太短，须本站同时有 onetrust-/optanon- 类 |
+| cookieyes | CookieYes | `/^cky-[\w-]+$/` | 无 | 实测 DOM：B-bootstrap-prod-1 body > div.cky-overlay / .cky-consent-container |
+| cookieconsent | Osano cookieconsent (open source) | `/^cc-[\w-]+$/` | anchor `/^cc-(window\|revoke\|banner)$/` | cookieconsent@3.1.1 src/cookieconsent.js (class="cc-window ...") |
+| iubenda | iubenda | `/^iubenda-[\w-]+$/` | 无 | 实测 DOM：B-less-prod-2 a.iubenda-cs-uspr-link（iubenda 约定的钩子类） |
+| hubspot | HubSpot forms / banner | `/^hbspt-[\w-]+$/` | 无 | 实测 DOM：B-styled-components-prod-1 div#first-news-free-signup-form.hbspt-form |
+| hubspot | HubSpot forms (hs-*) | `/^hs-[\w-]+$/` | anchor `/^(hbspt-[\w-]+\|hs-form)$/` | 同上；hs- 太短，须本站同时有 hbspt-*/hs-form |
+| marketo | Marketo Forms 2.0 | `/^mkto[A-Z][\w-]*$/` | 无 | 实测 DOM：C-mui-material-prod-1 form#mktoForm_1206.mktoForm |
+| recaptcha | Google reCAPTCHA | `/^(g-recaptcha[\w-]*\|grecaptcha-[\w-]+)$/` | 无 | 实测 DOM：A-vue-prod-2 div.g-recaptcha（reCAPTCHA v2 文档约定的容器类） |
+| carbon-ads | Carbon Ads | `/^carbon-[\w-]+$/` | anchor `/^carbon-poweredby$/` | 实测 DOM：B-bootstrap-official div#carbonads > … .carbon-poweredby（carbon- 也可能是手写词，须有 carbon-poweredby） |
+| atwho | At.js | `/^atwho-[\w-]+$/` | 无 | at.js@1.5.4 dist/js/jquery.atwho.js (<div class="atwho-container">) |
+| swiper | Swiper | `/^swiper(-[\w-]+)?$/` | 无 | swiper@14.5.0 swiper-bundle.css (.swiper-button-prev) |
+| slick | slick carousel | `/^slick-[\w-]+$/` | anchor `/^slick-(slider\|track\|list\|slide)$/` | slick-carousel@2.0.0 slick/slick.css (.slick-slide) |
+| owl | Owl Carousel | `/^owl-[\w-]+$/` | anchor `/^owl-(carousel\|stage\|stage-outer\|item)$/` | owl.carousel@2.3.4 dist/assets/owl.carousel.css (.owl-carousel) |
+| splide | Splide | `/^splide(__[\w-]+\|--[\w-]+)?$/` | 无 | @splidejs/splide@4.1.4 dist/css/splide.min.css (.splide__track) |
+| glide | Glide.js | `/^glide(__[\w-]+\|--[\w-]+)?$/` | anchor `/^glide__(track\|slides)$/` | @glidejs/glide@3.7.1 dist/css/glide.core.css (.glide__slides)；单横线的 glide-xxx 不是 Glide.js |
+| lightbox2 | Lightbox2 | `/^(lightbox\|lightboxOverlay\|lb-[\w-]+)$/` | anchor `/^lightboxOverlay$/` | lightbox2@2.12.0 dist/css/lightbox.css (.lightboxOverlay, .lb-*) |
+| plyr | Plyr | `/^plyr(__[\w-]+\|--[\w-]+)?$/` | 无 | plyr@3.8.5 src/sass (.plyr__controls) |
+| flowplayer | Flowplayer | `/^(flowplayer\|fp-[\w-]+)$/` | anchor `/^flowplayer$/` | flowplayer@7.2.7 dist/flowplayer.min.js (".fp-duration") |
+| aos | AOS (animate on scroll) | `/^aos-(init\|animate)$/` | 无 | aos@2.3.4 src/sass/_core.scss (.aos-animate) |
+| lazyload | lazysizes / lazyload 插件 | `/^(lazyload\|lazyloading\|lazyloaded)$/` | 无 | lazysizes@5.3.2 lazysizes.min.js (lazyClass:"lazyload", loadedClass:"lazyloaded") |
+| wpbakery | WPBakery Page Builder (js_composer) | `/^(vc_[\w-]+\|wpb_[\w-]+\|wpb-[\w-]+)$/` | anchor `/^(wpb_wrapper\|vc_row)$/` | 实测 DOM：B-styled-components-prod-1 div.vc_row > div.wpb_wrapper（非 npm 插件） |
+| apexcharts | ApexCharts | `/^apexcharts[\w-]*$/` | 无 | apexcharts@8.10.0 src/modules/tooltip (.apexcharts-tooltip-arrow) |
+| highcharts | Highcharts | `/^highcharts-[\w-]+$/` | 无 | highcharts@13.1.1 (highcharts-tooltip) |
+| mapbox-gl | Mapbox GL JS | `/^mapboxgl-[\w-]+$/` | 无 | mapbox-gl@3.37.0 dist/mapbox-gl.css (.mapboxgl-ctrl-top-left) |
+| maplibre-gl | MapLibre GL JS | `/^maplibregl-[\w-]+$/` | 无 | maplibre-gl@6.22.0 (.maplibregl-ctrl-top-left) |
+| leaflet | Leaflet | `/^leaflet-[\w-]+$/` | anchor `/^leaflet-(container\|pane\|control-container)$/` | leaflet@1.9.4 dist/leaflet.css (.leaflet-control-zoom) |
+| jsvectormap | jsVectorMap | `/^jvm-[\w-]+$/` | anchor `/^jvm-(container\|tooltip\|zoom-btn)$/` | jsvectormap@1.7.0 src/scss/jsvectormap.scss (.jvm-zoomin) |
+| select2 | Select2 | `/^select2(-[\w-]+)?$/` | 无 | select2@4.2.0 src/scss/core.scss (.select2-container) |
+| flatpickr | flatpickr | `/^flatpickr(-[\w-]+)?$/` | 无 | flatpickr@4.6.13 dist/flatpickr.css (.flatpickr-calendar) |
+| tippy | Tippy.js | `/^tippy-[\w-]+$/` | 无 | tippy.js@6.3.7 dist/*.css (.tippy-box) |
+| overlayscrollbars | OverlayScrollbars | `/^os-(scrollbar\|theme\|size-observer\|trinsic-observer\|viewport\|padding\|content\|environment\|host)([\w-]*)$/` | 无 | overlayscrollbars@2.17.1 styles/overlayscrollbars.css (.os-scrollbar-handle, .os-theme-light) |
+| pace | PACE progress bar | `/^pace(-[\w-]+)?$/` | anchor `/^pace-(progress\|activity)$/` | pace-js@1.3.1 pace-theme-default.css (.pace-progress) |
+| react-tabs | react-tabs | `/^react-tabs(__[\w-]+)?(--[\w-]+)?$/` | 无 | react-tabs@6.1.3 esm/components/TabPanel.js (DEFAULT_CLASS="react-tabs__tab-panel") |
+| rc-components | react-component (rc-*, antd 底层) | `/^rc-[a-z][\w-]*$/` | anchor `/^ant-[a-z][\w-]*$/` | rc-footer@0.6.8 assets/index.css (.rc-footer)；须本站有 ant- 类 |
+| codemirror | CodeMirror 6 | `/^cm-[\w-]+$/` | anchor `/^cm-(editor\|content\|line\|scroller\|gutters)$/` | @codemirror/view@6.44.3 dist/index.js (".cm-content") |
+| codemirror5 | CodeMirror 5 | `/^CodeMirror(-[\w-]+)?$/` | 无 | codemirror@5.65.21 src/display/Display.js ("CodeMirror-lines") |
+| monaco | Monaco editor | `/^monaco-[\w-]+$/` | 无 | 实测 DOM：C-react-aria-components-prod-1 body.monaco-enable-motion、.monaco-editor（monaco 其余无前缀类未收录） |
+| prosemirror | ProseMirror / Tiptap | `/^(ProseMirror(-[\w-]+)?\|tiptap)$/` | 无 | prosemirror-view@1.44.3 src/input.ts ("ProseMirror-focused")；@tiptap/core@3.35.2 src/Editor.ts (className = 'tiptap') |
+| sandpack | Sandpack (CodeSandbox) | `/^sp-[\w-]+$/` | anchor `/^sp-(wrapper\|layout\|stack\|code-editor\|cm\|preview-container)$/` | @codesandbox/sandpack-react@2.20.0 dist/index.mjs (THEME_PREFIX = "sp") |
+| highlight.js | highlight.js | `/^hljs(-[\w-]+)?$/` | 无 | highlight.js@11.12.0 styles/*.css (.hljs-keyword) |
+| shiki | Shiki | `/^shiki$/` | 无 | @shikijs/core@4.6.1 dist/index.mjs (class: `shiki ${themeName}`) |
+| prism | Prism line-numbers 插件 | `/^line-numbers-rows$/` | 无 | prismjs@1.30.0 plugins/line-numbers (.line-numbers-rows)；Prism 的 token 类见元素级规则 |
+| filament | Filament (CSS hook classes) | `/^fi-[\w-]+$/` | tech: filament | Filament 文档 packages/support/docs/05-style-customization.md: "All hook classes are prefixed with `fi-`" |
+| nebular | Nebular (nb- 前缀类) | `/^nb-[\w-]+$/` | tech: nebular | @nebular/theme@17.0.0 fesm2022/nebular-theme.mjs |
+
+未收录：ECharts（echarts@6.1.0 不给 DOM 加默认类，只有 `_echarts_instance_` 属性）；WordPress 核心类（wp-block-*、is-style-*、has-*-color；第 1 轮人工把 `is-style-post-grid-4`、`has-post-thumbnail` 标为 semantic，边界未定，暂不改）；图标库见 R2 表的 icons:*。
+
+**元素级规则**（`elementSig(同元素其他类, 标签)` 进入 annotate 的缓存键）：
+
+- Nebular 宿主：检测到 nebular，且元素标签以 nb- 开头或同元素有 ≥2 个 `/^(appearance\|status\|shape\|size)-[a-z]+$/` 类时，token 属于 @nebular/theme 的 host-binding 类表（124 个，@nebular/theme@17.0.0: fesm2022/nebular-theme.mjs "class.<name>" host bindings）→ library:nebular；
+- Prism：本站 `token` 类 ≥3 次（signal prism），且同元素有 `token` 时，`token` 与同元素的小写词 `/^[a-z][a-z-]*$/` → library:prism（prismjs@1.30.0 prism.js: `classes: ['token', o.type]`）。
+
+**框架词表**（在 R3 原子类之后判定，框架自带的工具类仍归 atomic）：检测到 adminlte / tabler 时，token 在该框架发布的 CSS 类表中 → library:adminlte / library:tabler。类表由 `scripts/measure/build_vendor_vocab.py` 从 npm 包生成到 `lib/vendor_vocab.mjs`：
+
+- adminlte: 436 个类，admin-lte@4.10.5: dist/css/adminlte.css minus bootstrap@5.3.9 dist/css/bootstrap.css
+- tabler: 2932 个类，@tabler/core@1.8.2: dist/css/tabler.css, dist/css/tabler-flags.css, dist/css/tabler-payments.css, dist/css/tabler-socials.css minus bootstrap@5.3.9 dist/css/bootstrap.css
+- nebular: 124 个类，@nebular/theme@17.0.0: fesm2022/nebular-theme.mjs "class.<name>" host bindings
 
 ### R3. 原子类（优先级 3）
 
@@ -309,12 +407,21 @@ Bootstrap 词表（无前缀；仅当 Bootstrap 被检测到时归 library:boots
 - **TW_PREFIX_KEYWORD** = `/^(items-(start\|end\|center\|baseline\|stretch)\|justify-(start\|end\|center\|between\|around\|evenly\|stretch\|normal)\|justify-items-\w+\|justify-self-\w+\|content-(start\|end\|center\|between\|around\|evenly\|stretch\|baseline\|normal\|none)\|self-(auto\|start\|end\|center\|stretch\|baseline)\|place-(content\|items\|self)-\w+\|text-(left\|center\|right\|justify\|start\|end\|ellipsis\|clip\|wrap\|nowrap\|balance\|pretty)\|font-(thin\|extralight\|light\|normal\|medium\|semibold\|bold\|extrabold\|black\|sans\|serif\|mono)\|overflow(-[xy])?-(auto\|hidden\|clip\|visible\|scroll)\|overscroll(-[xy])?-(auto\|contain\|none)\|cursor-(auto\|default\|pointer\|wait\|text\|move\|help\|not-allowed\|none\|grab\|grabbing\|col-resize\|row-resize\|zoom-in\|zoom-out)\|whitespace-(normal\|nowrap\|pre\|pre-line\|pre-wrap\|break-spaces)\|object-(contain\|cover\|fill\|none\|scale-down\|center\|top\|bottom\|left\|right)\|leading-(none\|tight\|snug\|normal\|relaxed\|loose)\|tracking-(tighter\|tight\|normal\|wide\|wider\|widest)\|shadow-(sm\|md\|lg\|xl\|2xl\|inner\|none\|xs)\|rounded(-[trblse]{1,2})?-(none\|sm\|md\|lg\|xl\|2xl\|3xl\|4xl\|full\|xs)\|transition-(all\|colors\|opacity\|shadow\|transform\|none)\|ease-(linear\|in\|out\|in-out)\|animate-(spin\|ping\|pulse\|bounce\|none)\|flex-(row\|col\|row-reverse\|col-reverse\|wrap\|nowrap\|wrap-reverse\|1\|auto\|initial\|none)\|list-(none\|disc\|decimal\|inside\|outside)\|select-(none\|text\|all\|auto)\|pointer-events-(none\|auto)\|align-(baseline\|top\|middle\|bottom\|text-top\|text-bottom\|sub\|super)\|table-(auto\|fixed)\|origin-(center\|top\|top-right\|right\|bottom-right\|bottom\|bottom-left\|left\|top-left)\|aspect-(square\|video\|auto)\|will-change-\w+\|touch-\w+\|snap-\w+\|mix-blend-\w+\|bg-(cover\|contain\|center\|no-repeat\|repeat\|fixed\|local\|scroll\|clip-\w+\|gradient-to-\w+\|linear-to-\w+\|none\|origin-\w+\|top\|bottom\|left\|right)\|decoration-(solid\|double\|dotted\|dashed\|wavy\|clone\|slice)\|box-(border\|content)\|float-(left\|right\|none\|start\|end)\|clear-(left\|right\|both\|none)\|break-(before\|after\|inside)-\w+\|sr-only\|outline-(dashed\|dotted\|double\|none\|hidden)\|ring-inset\|text-(xs\|sm\|base\|lg\|xl\|[2-9]xl))$/`
 - **TW_VARIANT** = `/^(?:[!@\w.\-[\]&>*~+=()'"#%,/]+:)+[^:]+$/`
 - **ARB_PROP** = `/^\[[a-z-]+:.+\]$/`
-- **BS_UTIL** = `/^(d(-(sm\|md\|lg\|xl\|xxl))?-(none\|inline\|inline-block\|block\|grid\|inline-grid\|table\|table-row\|table-cell\|flex\|inline-flex)\|[mp][trblxyse]?(-(sm\|md\|lg\|xl\|xxl))?-(n?[0-5]\|auto)\|[mp][atrblsexy]?(-(sm\|md\|lg\|xl\|xxl))?-(n?\d{1,2}\|auto)\|(justify-content\|align-items\|align-self\|align-content)(-(sm\|md\|lg\|xl\|xxl))?-(start\|end\|center\|between\|around\|evenly\|baseline\|stretch)\|flex(-(sm\|md\|lg\|xl\|xxl))?-(row\|column\|row-reverse\|column-reverse\|wrap\|nowrap\|wrap-reverse\|fill\|grow-[01]\|shrink-[01])\|fw-(bold\|bolder\|semibold\|medium\|normal\|light\|lighter)\|fs-[1-6]\|fst-(italic\|normal)\|lh-(1\|sm\|base\|lg)\|text-(start\|end\|center\|left\|right\|wrap\|nowrap\|truncate\|break\|lowercase\|uppercase\|capitalize\|decoration-[\w-]+\|opacity-\d+)\|text-(sm\|md\|lg\|xl\|xxl)-(start\|center\|end\|left\|right)\|[wh]-(25\|50\|75\|100\|auto)\|m[wh]-100\|v[wh]-100\|min-v[wh]-100\|gap-[0-5]\|row-gap-[0-5]\|column-gap-[0-5]\|rounded(-[0-5]\|-circle\|-pill\|-top\|-end\|-bottom\|-start)*\|shadow(-sm\|-lg\|-none)?\|position-(static\|relative\|absolute\|fixed\|sticky)\|(top\|bottom\|start\|end)-(0\|50\|100)\|translate-middle(-[xy])?\|overflow-(auto\|hidden\|visible\|scroll)\|overflow-[xy]-(auto\|hidden\|visible\|scroll)\|float(-(sm\|md\|lg\|xl\|xxl))?-(start\|end\|none\|left\|right)\|order(-(sm\|md\|lg\|xl\|xxl))?-([0-5]\|first\|last)\|opacity-(0\|25\|50\|75\|100)\|border(-(top\|end\|bottom\|start))?(-0)?\|border-[1-5]\|user-select-(all\|auto\|none)\|pe-(none\|auto)\|z-(0\|1\|2\|3\|n1)\|object-fit-[\w-]+\|align-(baseline\|top\|middle\|bottom\|text-bottom\|text-top)\|font-monospace\|text-bg-[\w-]+\|link-[\w-]+\|bg-gradient\|bg-opacity-\d+\|text-opacity-\d+\|text-truncate\|text-muted\|text-reset\|font-weight-(bold\|bolder\|normal\|light\|lighter)\|font-italic\|elevation-\d+\|text-(h[1-6]\|subtitle-[12]\|body-[12]\|button\|caption\|overline\|medium-emphasis\|high-emphasis\|disabled)\|justify-space-(between\|around\|evenly)\|align-center\|justify-center\|q-(pa\|pt\|pb\|pl\|pr\|px\|py\|ma\|mt\|mb\|ml\|mr\|mx\|my)-(none\|xs\|sm\|md\|lg\|xl\|auto)\|q-gutter-[\w-]+)$/`
+- **TW_ARB_ANY** = `/^-?[a-z][a-z0-9]*(?:-[a-z0-9]+)*-(?:\[\S+\]\|\(--[\w-]+\))(?:\/(?:\d+(?:\.\d+)?\|\[\S+\]\|\(--[\w-]+\)))?$/`
+- **TW_MODIFIER** = `/^(.+?)\/(\d+(?:\.\d+)?\|\[[^\]\s]+\]\|\(--[\w-]+\))$/`
+- **TW_GRADIENT_POS** = `/^(from\|via\|to)-\d+(\.\d+)?%$/`
+- **TW_NAMED_GROUP** = `/^((group\|peer)\/[\w-]+\|@container(\/[\w-]+)?)$/`
+- **BS_UTIL** = `/^(d(-(sm\|md\|lg\|xl\|xxl\|print))?-(none\|inline\|inline-block\|block\|grid\|inline-grid\|table\|table-row\|table-cell\|flex\|inline-flex)\|[mp][trblxyse]?(-(sm\|md\|lg\|xl\|xxl))?-(n?[0-5]\|auto)\|[mp][atrblsexy]?(-(sm\|md\|lg\|xl\|xxl))?-(n?\d{1,2}\|auto)\|(justify-content\|align-items\|align-self\|align-content)(-(sm\|md\|lg\|xl\|xxl))?-(start\|end\|center\|between\|around\|evenly\|baseline\|stretch)\|flex(-(sm\|md\|lg\|xl\|xxl))?-(row\|column\|row-reverse\|column-reverse\|wrap\|nowrap\|wrap-reverse\|fill\|grow-[01]\|shrink-[01])\|fw-(bold\|bolder\|semibold\|medium\|normal\|light\|lighter)\|fs-[1-6]\|fst-(italic\|normal)\|lh-(1\|sm\|base\|lg)\|text-(start\|end\|center\|left\|right\|wrap\|nowrap\|truncate\|break\|lowercase\|uppercase\|capitalize\|decoration-[\w-]+\|opacity-\d+)\|text-(sm\|md\|lg\|xl\|xxl)-(start\|center\|end\|left\|right)\|[wh]-(25\|50\|75\|100\|auto)\|m[wh]-100\|v[wh]-100\|min-v[wh]-100\|gap-[0-5]\|row-gap-[0-5]\|column-gap-[0-5]\|rounded(-[0-5]\|-circle\|-pill\|-top\|-end\|-bottom\|-start)*\|shadow(-sm\|-lg\|-none)?\|position-(static\|relative\|absolute\|fixed\|sticky)\|(top\|bottom\|start\|end)-(0\|50\|100)\|translate-middle(-[xy])?\|overflow-(auto\|hidden\|visible\|scroll)\|overflow-[xy]-(auto\|hidden\|visible\|scroll)\|float(-(sm\|md\|lg\|xl\|xxl))?-(start\|end\|none\|left\|right)\|order(-(sm\|md\|lg\|xl\|xxl))?-([0-5]\|first\|last)\|opacity-(0\|25\|50\|75\|100)\|border(-(top\|end\|bottom\|start))?(-0)?\|border-[1-5]\|user-select-(all\|auto\|none)\|pe-(none\|auto)\|z-(0\|1\|2\|3\|n1)\|object-fit-[\w-]+\|align-(baseline\|top\|middle\|bottom\|text-bottom\|text-top)\|font-monospace\|text-bg-[\w-]+\|link-[\w-]+\|bg-gradient\|bg-opacity-\d+\|text-opacity-\d+\|text-truncate\|text-muted\|text-reset\|font-weight-(bold\|bolder\|normal\|light\|lighter)\|font-italic\|elevation-\d+\|text-(h[1-6]\|subtitle-[12]\|body-[12]\|button\|caption\|overline\|medium-emphasis\|high-emphasis\|disabled)\|justify-space-(between\|around\|evenly)\|align-center\|justify-center\|q-(pa\|pt\|pb\|pl\|pr\|px\|py\|ma\|mt\|mb\|ml\|mr\|mx\|my)-(none\|xs\|sm\|md\|lg\|xl\|auto)\|q-gutter-[\w-]+)$/`
+- **BS_GRID** = `/^(col-(xs\|sm\|md\|lg\|xl\|xxl)(-(\d{1,2}\|auto))?\|col-(\d{1,2}\|auto)\|col-(xs\|sm\|md\|lg\|xl)-(offset\|push\|pull)-\d{1,2}\|offset-((xs\|sm\|md\|lg\|xl\|xxl)-)?\d{1,2}\|row-cols-((sm\|md\|lg\|xl\|xxl)-)?(\d\|auto))$/`
+- **BS_HELPER** = `/^(container\|container-(fluid\|sm\|md\|lg\|xl\|xxl)\|row\|col\|g-[0-5]\|g[xy]-[0-5]\|g[xy]?-(sm\|md\|lg\|xl\|xxl)-[0-5]\|clearfix\|visually-hidden(-focusable)?\|sr-only(-focusable)?\|stretched-link\|vstack\|hstack\|vr\|ratio\|ratio-[\w-]+\|embed-responsive[\w-]*\|focus-ring(-[\w-]+)?\|icon-link[\w-]*\|fixed-(top\|bottom)\|sticky-((sm\|md\|lg\|xl\|xxl)-)?(top\|bottom)\|hidden-(xs\|sm\|md\|lg\|print)\|visible-(xs\|sm\|md\|lg\|print)(-[\w-]+)?\|pull-(left\|right)\|center-block\|text-hide)$/`
+- **UNO_SHORT** = `/^-?[mp](a\|[xytrblse])?\d+(\.\d+)?$/`
 - **WEAK_UTIL** = `/^-?(bg\|text\|border\|ring\|ring-offset\|outline\|fill\|stroke\|from\|via\|to\|divide\|decoration\|accent\|caret\|placeholder\|shadow\|font\|rounded\|leading\|tracking\|z\|w\|h\|min-w\|max-w\|min-h\|max-h\|size\|gap\|p[xytrblse]?\|m[xytrblse]?\|inset\|top\|left\|right\|bottom\|animate\|duration\|ease\|delay\|opacity\|translate-[xy]\|rotate\|scale\|grid-cols\|col-span\|aspect\|columns\|line-clamp\|blur\|backdrop-blur\|drop-shadow\|order)-[a-z0-9][\w.\/-]*$/`
 - **PANDA** = `/^[a-z]+(_[a-z]+)?_[\w.%-]+$/`
+
+variant 判定（`isVariantToken`）：先试 TW_VARIANT；不中时在方括号/圆括号之外按 `:` 切分，≥2 段且每段非空、前缀段只含 `[!@\w.\-[\]&>*~+=()'"#%,/:^$|]` 也算 variant（如 `[&::-webkit-details-marker]:hidden`）。
 - **TW_KEYWORDS**（精确匹配；其中 container/group/peer/table/hidden/block/inline/collapse/border/rounded/shadow 这类歧义词只在“原子类站点”才算原子类）= `new Set(('flex inline-flex grid inline-grid block inline-block inline hidden contents flow-root table table-row table-cell list-item relative absolute fixed sticky static isolate truncate italic not-italic underline overline line-through no-underline uppercase lowercase capitalize normal-case visible invisible collapse grow shrink grow-0 shrink-0 sr-only not-sr-only antialiased subpixel-antialiased rounded border shadow outline ring transition transform filter blur backdrop-filter group peer prose ordinal slashed-zero tabular-nums lining-nums proportional-nums oldstyle-nums diagonal-fractions stacked-fractions break-words break-all break-keep break-normal resize resize-none appearance-none outline-none shadow-none ring-0 border-0 border-solid border-dashed border-dotted border-none container mx-auto').split(' '))`
 
-`atomicRule` 判定顺序：variant 前缀 → 任意属性 `[prop:value]` → TW_KEYWORDS → TW_STRONG → TW_PREFIX_KEYWORD → BS_UTIL（Bootstrap/Vuetify/Quasar 工具类）→ PANDA（仅 Panda 站点）→ WEAK_UTIL（仅原子类站点：检测到 tailwind/unocss/bootstrap/vuetify/quasar/panda）。
+`atomicRule` 判定顺序：variant 前缀 → 任意属性 `[prop:value]` → TW_KEYWORDS → TW_STRONG → TW_PREFIX_KEYWORD → TW_ARB_ANY → TW_GRADIENT_POS / TW_NAMED_GROUP → BS_UTIL（Bootstrap/Vuetify/Quasar 工具类）→ BS_GRID（所有站点）→ BS_HELPER（仅 Bootstrap 站点）→ UNO_SHORT（仅 UnoCSS 站点）→ PANDA（仅 Panda 站点）→ WEAK_UTIL（仅原子类站点：检测到 tailwind/unocss/bootstrap/vuetify/quasar/panda）→ TW_MODIFIER（去掉 `/修饰` 后本身是原子类）。
 
 ### R4. 其余
 
@@ -322,6 +429,7 @@ Bootstrap 词表（无前缀；仅当 Bootstrap 被检测到时归 library:boots
 - （紧跟 R1 之后判定）同一元素上有 styled-components componentId（`SC_COMPONENT` = `/(^|-)sc-(?=[A-Za-z0-9]*[A-Z0-9])[A-Za-z0-9]{5,}(-\d+)?$/`）时，4–8 个纯字母且首字母之后含大写的 token（styled-components `generateAlphabeticName` 生成名，如 `dwoKmg`）→ hash:styled-components-generated；同元素上碰巧是 `isActive` 这类驼峰语义类会被误判（已知）；
 - 整个 token `looksRandom` → hash:random-looking；按 `-`/`_` 切分后任一段（长度≥6）`looksRandom` → hash:random-segment；
 - 库前缀 token 的最后一段 `looksRandom` → hash:lib-prefixed-random（如 mantine-1x2y3z）；
+- 同形态短哈希族（站点级，用 tech run 中本会归 semantic 的 token 计算，结果存进 analysis.json 的 tech.families，三个 run 共用）：token 形态 `/^[-_A-Za-z0-9]{2,24}$/`；(1) 共享数字后缀族：≥20 个不同 token 以同一个 2–3 位数字串结尾，且 ≥50% 的词干不透明（≤3 字符，或首字符后有大写/数字，或以 _/- 开头）→ 该后缀且词干不透明的 token 归 hash:family-shared-suffix（来源：@react-spectrum/s2@1.9.0 style/style-macro.ts 给每个类追加 POSTFIX = version.replace(/[0.]/g,'') = '19'）；(2) 计数器族：≥10 个 `/^([A-Za-z]{1,3})(\d{2,})$/` 共享字母前缀且 ≥50% 的数 n 有 n+1 → hash:family-counter（来源：jss@10.10.0 src/utils/createGenerateId.js 的 minify 格式 `${prefix || 'c'}${moduleId}${jssId}${ruleCounter}`）；
 - 否则 → semantic。
 
 ### R5. id 分类（按顺序，命中即 auto）
@@ -350,7 +458,12 @@ Bootstrap 词表（无前缀；仅当 Bootstrap 被检测到时归 library:boots
 | long-hex | `/(^\|[^0-9a-f])[0-9a-f]{12,}($\|[^0-9a-f])/i` |
 | 4+digits | `/\d{4,}/` |
 
-未命中 → semantic（其中以 `-数字/_数字`（1–3 位）结尾的另标 `semantic:counter-suffix`，仍计为语义 id）。
+上表未命中时（第 1 轮核查后新增）：
+
+- random-segment(>=8)：按 `-` `_` `.` `:` 切分后有一段 ≥8 个字母数字、同时含字母和数字、且 `looksRandom`（字母间夹数字且 ≥2 个数字，或大小写翻转率 ≥0.4）→ auto（不含数字的驼峰 id 如 `goToTSABtn` 不受影响）；
+- random-family（站点级，存进 tech.families.idTemplates）：把 id 中最后一个 ≥6 字符、含字母和数字、且不是「单词+≤4 位数字」的段替换成 `*` 得到模板（模板除 `*` 外 ≥3 字符）；同一模板 ≥3 个不同 id，且这些段去掉公共前缀/后缀后平均可变长度 ≥4 → 该模板的 id 归 auto（如 `uid_*`；`panel1a-header`/`panel2a-header` 只变 1 个字符，不算）。
+
+仍未命中 → semantic（其中以 `-数字/_数字`（1–3 位）结尾的另标 `semantic:counter-suffix`，仍计为语义 id）。
 
 ### R6. 骨架识别（lib/skeleton.js，页面内与离线共用同一函数）
 
@@ -514,3 +627,37 @@ by_tech.csv / by_group.csv：对 site_metrics 中所有数值列，在每个分�
 - Sass/Less/Stylus 不可检测；vanilla-extract、Panda、shadcn/ui、daisyUI、Ark 为弱判定（推测）。
 - `looksRandom` 是启发式：全小写的随机串（如部分 styled-components 生成类）无法与单词区分，会落入 semantic；核查样本用于量化这类误差。
 - Tailwind 无变量时的 0.30 阈值、框架 minor 的 0.05 阈值、骨架 wrapper 的 60%/90% 阈值都是依据 10 个试点设定的，全量后应复核。
+
+## 11. 变更记录
+
+### 2026-12-11 第 1 轮核查 → 规则修改
+
+依据：`results/classifier_audit.csv`（盲审 200 个 token；与分类器一致的：hash 50/50、library 48/50、atomic 48/50、semantic 28/50；26 个不一致，见 `results/classifier_audit_summary.md`），
+以及报告 agent 指出的两处误判（随机 id 被判成语义 id；`sc-_r_0_-a` 被判 semantic）。按通用规则修改，不是只给这 26 个 token 打补丁；新增前缀和词表都核对过来源（§6 R2b 的「来源」列）。
+`ANALYSIS_VERSION` 1 → 2。修改前的正则原文都抄在下表「修改前」列。各类别 token 实例数和语义 id 数量在修改前后的变化见 `logs/measure-qa.md` §7。
+
+| # | 规则 | 修改前 | 修改后 | 触发的核查结果 |
+|---|---|---|---|---|
+| a1 | 第三方组件/插件/小部件前缀表（新增 `THIRD_PARTY`；判定顺序见 f） | 无（这些类落到 semantic） | 47 条，门槛分「无 / anchor / tech」三种，正则与来源见 §6 R2b | DocSearch-*、osano-cm-*、ot-*、mkto*、atwho-*、swiper-*、mapboxgl-*、apexcharts-*、fp-*（Flowplayer）、fi-*（Filament） |
+| a2 | 图标库（R2 `LIBS` 新增两条） | 无 | `icons:octicons` `/^(octicon\|octicon-[\w-]+)$/`（anchor `octicon`，≥2 个）；`icons:eva` `/^(eva\|eva-[\w-]+)$/`（anchor `eva`，≥3 个） | octicon-git-branch |
+| a3 | 后台/CSS 框架词表（新增，R3 之后判定） | 无 | 检测到 adminlte（`--lte-*` 变量 ≥5 或 `data-lte-*` 属性）/ tabler（`--tblr-*` 变量 ≥20）时，token 在 `lib/vendor_vocab.mjs` 的类表中 → library；类表由 `build_vendor_vocab.py` 从 admin-lte@4.10.5、@tabler/core@1.8.2 的 dist CSS 减去 bootstrap@5.3.9 的类生成 | sidebar-menu（AdminLTE）、flag-country-gb（Tabler flags） |
+| a4 | Nebular 宿主修饰类（新增，元素级） | 无 | 检测到 nebular，且元素是 nb-* 标签或同元素有 ≥2 个 `/^(appearance\|status\|shape\|size)-[a-z]+$/` 时，@nebular/theme@17.0.0 的 124 个 host-binding 类 → library:nebular | size-medium、icon-end |
+| a5 | Prism token（新增，元素级） | 无 | 本站 `token` ≥3 次，且同元素有 `token` 时，`token` 与同元素小写词 `/^[a-z][a-z-]*$/` → library:prism | 核查样本里没有；Prism 是生成代码高亮类的第三方插件，按 a 的通用规则一并处理 |
+| a6 | Filament 检测（新增） | 无 | ≥10 个 `fi-*` token 且 ≥2 个不同布局钩子类（`fi-body`、`fi-layout`、`fi-sidebar`…）→ tech `filament`；此时 `fi-*` → library:filament | fi-account-widget-main |
+| b1 | Mantine 哈希（R1） | `/^m_[0-9a-f]{8}$/` | `/^m_[0-9a-f]{7,8}$/`（@mantine/core@9.9.1 styles.css：8 位 437 个、7 位 34 个） | m_870c4af（7 位，曾被 PANDA 规则判 atomic） |
+| b2 | Panda 检测计数（tech.mjs） | `if (/^[a-z]+(_[a-z]+)?_[\w.%-]+$/.test(tok) && /^(d\|p[xytrbl]?\|m[xytrbl]?\|c\|bg\|w\|h\|gap\|fs\|fw\|ai\|jc\|flex\|pos\|z\|rounded\|bdr\|op\|ov\|ta\|lh)_/.test(tok)) st.panda++;` | `if (!hr && /^[a-z]+(_[a-z]+)?_[\w.%-]+$/.test(tok) && /^(d\|p[xytrbl]?\|m[xytrbl]?\|c\|bg\|w\|h\|gap\|fs\|fw\|ai\|jc\|flex\|pos\|z\|rounded\|bdr\|op\|ov\|ta\|lh)_/.test(tok)) st.panda++;`（命中 R1 哈希的 token 不算 Panda 形态） | B-jss-prod-1、C-mantine-core-official 的 panda-css 误检（来自 `m_<hex>`）随之消失 |
+| b3 | 同形态短哈希族（新增，站点级，semantic 之前最后一步） | 无 | 共享数字后缀族 → hash:family-shared-suffix；计数器族 → hash:family-counter（条件与来源见 §5.1、§6 R4；常量 `{ shape: /^[-_A-Za-z0-9]{2,24}$/, minSuffix: 20, minCounter: 10, counter: /^([A-Za-z]{1,3})(\d{2,})$/ }`） | oh19、Tj19、c0235 |
+| c1 | Tailwind 任意值（新增） | 只有 TW_STRONG 里固定前缀接受 TW_ARB `'\\[.+\\]\|\\(--[\\w-]+\\)'`；`will-change-\w+` 不接受逗号 | TW_ARB_ANY `/^-?[a-z][a-z0-9]*(?:-[a-z0-9]+)*-(?:\[\S+\]\|\(--[\w-]+\))(?:\/(?:\d+(?:\.\d+)?\|\[\S+\]\|\(--[\w-]+\)))?$/`（任意前缀 + `[...]`/`(--var)` + 可选 `/修饰`） | will-change-[transform,opacity] |
+| c2 | Tailwind 修饰与命名组（新增） | 无 | TW_MODIFIER `/^(.+?)\/(\d+(?:\.\d+)?\|\[[^\]\s]+\]\|\(--[\w-]+\))$/`（去掉修饰后本身是原子类）；TW_GRADIENT_POS `/^(from\|via\|to)-\d+(\.\d+)?%$/`；TW_NAMED_GROUP `/^((group\|peer)\/[\w-]+\|@container(\/[\w-]+)?)$/` | 同类：text-3xl/[1.1]、group/card、@container |
+| c3 | variant 判定 | 只用 TW_VARIANT `/^(?:[!@\w.\-[\]&>*~+=()'"#%,/]+:)+[^:]+$/` | TW_VARIANT 不中时按括号外的 `:` 切分（`isVariantToken`），支持 `[&::-webkit-details-marker]:hidden` | 同类 |
+| c4 | UnoCSS 无横线间距（新增，仅 UnoCSS 站点） | 无 | UNO_SHORT `/^-?[mp](a\|[xytrblse])?\d+(\.\d+)?$/`（@unocss/preset-mini@66.14.0 rules.mjs：`/^pa?()-?(.+)$/`、`/^ma?()-?(.+)$/` 等） | p2、m1（核查 low） |
+| d1 | Bootstrap 组件词表 BOOTSTRAP_LIB | `/^(btn\|btn-[\w-]+\|btn-group[\w-]*\|btn-toolbar\|navbar\|navbar-[\w-]+\|nav\|nav-(link\|item\|tabs\|pills\|fill\|justified\|underline\|scroller)\|dropdown\|dropdown-[\w-]+\|dropup\|dropend\|dropstart\|card\|card-[\w-]+\|container\|container-(fluid\|sm\|md\|lg\|xl\|xxl)\|row\|row-cols-[\w-]+\|col\|col-[\w-]+\|g-[0-5]\|g[xy]-[0-5]\|g-(sm\|md\|lg\|xl\|xxl)-[0-5]\|offset-[\w-]+\|form-[\w-]+\|input-group[\w-]*\|invalid-feedback\|valid-feedback\|invalid-tooltip\|valid-tooltip\|is-valid\|is-invalid\|was-validated\|modal\|modal-[\w-]+\|fade\|show\|collapse\|collapsing\|collapsed\|alert\|alert-[\w-]+\|badge\|badge-[\w-]+\|breadcrumb\|breadcrumb-[\w-]+\|list-group\|list-group-[\w-]+\|list-unstyled\|list-inline\|list-inline-item\|pagination\|pagination-[\w-]+\|page-item\|page-link\|progress\|progress-[\w-]+\|spinner-(border\|grow)(-sm)?\|toast\|toast-[\w-]+\|tooltip\|tooltip-[\w-]+\|popover\|popover-[\w-]+\|carousel\|carousel-[\w-]+\|accordion\|accordion-[\w-]+\|offcanvas\|offcanvas-[\w-]+\|placeholder\|placeholder-[\w-]+\|table\|table-[\w-]+\|img-fluid\|img-thumbnail\|figure\|figure-[\w-]+\|lead\|display-[1-6]\|h[1-6]\|small\|mark\|initialism\|blockquote\|blockquote-[\w-]+\|close\|btn-close[\w-]*\|jumbotron[\w-]*\|custom-[\w-]+\|form-group\|media\|media-body\|embed-responsive[\w-]*\|ratio\|ratio-[\w-]+\|nav-justified\|tab-content\|tab-pane\|active-indicator\|navbar-toggler-icon\|stretched-link\|vstack\|hstack\|clearfix\|visually-hidden(-focusable)?\|sr-only(-focusable)?\|focus-ring\|icon-link[\w-]*)$/` | `/^(btn\|btn-[\w-]+\|btn-group[\w-]*\|btn-toolbar\|navbar\|navbar-[\w-]+\|nav\|nav-(link\|item\|tabs\|pills\|fill\|justified\|underline\|scroller)\|dropdown\|dropdown-[\w-]+\|dropup\|dropend\|dropstart\|card\|card-[\w-]+\|form-[\w-]+\|input-group[\w-]*\|invalid-feedback\|valid-feedback\|invalid-tooltip\|valid-tooltip\|is-valid\|is-invalid\|was-validated\|modal\|modal-[\w-]+\|fade\|show\|collapse\|collapsing\|collapsed\|alert\|alert-[\w-]+\|badge\|badge-[\w-]+\|breadcrumb\|breadcrumb-[\w-]+\|list-group\|list-group-[\w-]+\|list-unstyled\|list-inline\|list-inline-item\|pagination\|pagination-[\w-]+\|page-item\|page-link\|progress\|progress-[\w-]+\|spinner-(border\|grow)(-sm)?\|toast\|toast-[\w-]+\|tooltip\|tooltip-[\w-]+\|popover\|popover-[\w-]+\|carousel\|carousel-[\w-]+\|accordion\|accordion-[\w-]+\|offcanvas\|offcanvas-[\w-]+\|placeholder\|placeholder-[\w-]+\|table\|table-[\w-]+\|img-fluid\|img-thumbnail\|figure\|figure-[\w-]+\|lead\|display-[1-6]\|h[1-6]\|small\|mark\|initialism\|blockquote\|blockquote-[\w-]+\|close\|btn-close[\w-]*\|jumbotron[\w-]*\|custom-[\w-]+\|form-group\|media\|media-body\|nav-justified\|tab-content\|tab-pane\|active-indicator\|navbar-toggler-icon)$/`（去掉栅格与 helper） | col-md-10、sr-only 曾归 library |
+| d2 | Bootstrap 栅格 / helper（新增，atomic） | 包含在 d1 旧词表里（library） | BS_GRID `/^(col-(xs\|sm\|md\|lg\|xl\|xxl)(-(\d{1,2}\|auto))?\|col-(\d{1,2}\|auto)\|col-(xs\|sm\|md\|lg\|xl)-(offset\|push\|pull)-\d{1,2}\|offset-((xs\|sm\|md\|lg\|xl\|xxl)-)?\d{1,2}\|row-cols-((sm\|md\|lg\|xl\|xxl)-)?(\d\|auto))$/`（所有站点）；BS_HELPER `/^(container\|container-(fluid\|sm\|md\|lg\|xl\|xxl)\|row\|col\|g-[0-5]\|g[xy]-[0-5]\|g[xy]?-(sm\|md\|lg\|xl\|xxl)-[0-5]\|clearfix\|visually-hidden(-focusable)?\|sr-only(-focusable)?\|stretched-link\|vstack\|hstack\|vr\|ratio\|ratio-[\w-]+\|embed-responsive[\w-]*\|focus-ring(-[\w-]+)?\|icon-link[\w-]*\|fixed-(top\|bottom)\|sticky-((sm\|md\|lg\|xl\|xxl)-)?(top\|bottom)\|hidden-(xs\|sm\|md\|lg\|print)\|visible-(xs\|sm\|md\|lg\|print)(-[\w-]+)?\|pull-(left\|right)\|center-block\|text-hide)$/`（仅 Bootstrap 站点） | 同上 |
+| d3 | Bootstrap 检测（tech.mjs） | 用 d1 旧词表计数 | 改用 `BOOTSTRAP_DETECT_VOCAB`（= d1 旧词表原文），检测结果不变 | —（只拆 d1 时实测有 4 个站点丢失 Bootstrap 检测，故保留） |
+| d4 | BS_UTIL 的 display 断点 | `/^(d(-(sm\|md\|lg\|xl\|xxl))?-(none\|inline\|inline-block\|block\|grid…` | `/^(d(-(sm\|md\|lg\|xl\|xxl\|print))?-(none\|inline\|inline-block\|block\|grid…`（加 `print`） | 同类：d-print-none |
+| e1 | class 中的 React useId（新增，R1） | styled-components 规则 `/(^\|-)sc-([A-Za-z0-9]{5,})(-\d+)?$/` 不接受 useId | `styled-components-useid` `new RegExp('(^\|-)sc-(${USEID_COLON}\|${USEID_GUILLEMET}\|${USEID_UNDERSCORE})(-[\\w-]+)?$')`；`react-useid-embedded` `new RegExp('(^\|[^\\w:])${USEID_COLON}(?![A-Za-z0-9:])\|${USEID_GUILLEMET}\|(^\|[-:«])${USEID_UNDERSCORE}($\|[-:»_])')`（片段常量 USEID_COLON `':(?:r[0-9a-v]+\|R[0-9a-v]*(?:H[0-9a-v]+)?):'`、USEID_GUILLEMET `'«(?:r[0-9a-v]+\|R[0-9a-v]*(?:H[0-9a-v]+)?)»'`、USEID_UNDERSCORE `'_(?:r_[0-9a-v]+\|R_[0-9a-v]*(?:H[0-9a-v]+)?)_'`） | 报告 agent：B-styled-components-official `sc-_r_0_-a`（run3）/ `sc-_R_1anrdb_-a`（run1/2） |
+| e2 | 随机 id（新增，R5 末尾） | ID_RULES 未命中即 semantic | `random-segment(>=8)`：某段 ≥8 个字母数字、含数字且 `looksRandom`；`random-family`：同模板 ≥3 个 id、随机段平均可变长度 ≥4（§6 R5） | 报告 agent：ADM-filament、A-lit-prod-2 的随机 id |
+| f | `classifyToken` 判定顺序 | R1 hash → sc 生成名 → emotion key → Mantine 前缀 → R2 组件库 → R3 atomic → random-looking → random-segment → semantic | R1 hash → sc 生成名 → emotion key → Mantine 前缀 → **R2b 第三方前缀表** → **Nebular 宿主 / Prism（元素级）** → R2 组件库 → R3 atomic → **AdminLTE/Tabler 词表** → random-looking → random-segment → **同形态族** → semantic | — |
+
+未改、待定：WordPress 核心类（第 1 轮人工把 `is-style-post-grid-4`、`has-post-thumbnail` 标为 semantic，`logs/classifier-audit.md` 第 5 点说边界未定）；Radix Themes 的 `sm:rt-r-px-7`（核查给 low library，现在仍按 variant 归 atomic）。
+与第 1 轮 low 置信标注相反的两处：Bootstrap `container`（核查标 library，按 README「栅格算 atomic」的约定现在归 atomic）；HubSpot `hs-form-field`、`hs-banner-optimization-animation`（核查标 semantic，现在归 library:hubspot）。

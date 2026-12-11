@@ -1,5 +1,5 @@
 {
- "analysis_version": 1,
+ "analysis_version": 2,
  "site_id": "A-astro-official",
  "url": "https://astro.build/",
  "group": "A",
@@ -21,22 +21,24 @@
      "library_inst_ratio": 0,
      "library_uniq": 0,
      "library_uniq_ratio": 0,
-     "atomic_inst": 5079,
-     "atomic_inst_ratio": 0.9417763767847209,
-     "atomic_uniq": 662,
-     "atomic_uniq_ratio": 0.9416785206258891,
-     "semantic_inst": 314,
-     "semantic_inst_ratio": 0.05822362321527907,
-     "semantic_uniq": 41,
-     "semantic_uniq_ratio": 0.05832147937411095,
+     "atomic_inst": 5111,
+     "atomic_inst_ratio": 0.9477099944372335,
+     "atomic_uniq": 666,
+     "atomic_uniq_ratio": 0.9473684210526315,
+     "semantic_inst": 282,
+     "semantic_inst_ratio": 0.05229000556276655,
+     "semantic_uniq": 37,
+     "semantic_uniq_ratio": 0.05263157894736842,
      "subrules": {
-      "atomic:tw-value": 2024,
+      "atomic:tw-value": 2054,
       "atomic:tw-prefix-keyword": 933,
       "atomic:variant": 878,
       "atomic:tw-keyword": 810,
       "atomic:weak-util": 433,
-      "semantic:other": 314,
-      "atomic:bs/vuetify/quasar-util": 1
+      "semantic:other": 282,
+      "atomic:tw-modifier": 1,
+      "atomic:bs/vuetify/quasar-util": 1,
+      "atomic:tw-arbitrary": 1
      }
     },
     "id": {
@@ -240,22 +242,24 @@
      "library_inst_ratio": 0,
      "library_uniq": 0,
      "library_uniq_ratio": 0,
-     "atomic_inst": 5079,
-     "atomic_inst_ratio": 0.9417763767847209,
-     "atomic_uniq": 662,
-     "atomic_uniq_ratio": 0.9416785206258891,
-     "semantic_inst": 314,
-     "semantic_inst_ratio": 0.05822362321527907,
-     "semantic_uniq": 41,
-     "semantic_uniq_ratio": 0.05832147937411095,
+     "atomic_inst": 5111,
+     "atomic_inst_ratio": 0.9477099944372335,
+     "atomic_uniq": 666,
+     "atomic_uniq_ratio": 0.9473684210526315,
+     "semantic_inst": 282,
+     "semantic_inst_ratio": 0.05229000556276655,
+     "semantic_uniq": 37,
+     "semantic_uniq_ratio": 0.05263157894736842,
      "subrules": {
-      "atomic:tw-value": 2024,
+      "atomic:tw-value": 2054,
       "atomic:tw-prefix-keyword": 933,
       "atomic:variant": 878,
       "atomic:tw-keyword": 810,
       "atomic:weak-util": 433,
-      "semantic:other": 314,
-      "atomic:bs/vuetify/quasar-util": 1
+      "semantic:other": 282,
+      "atomic:tw-modifier": 1,
+      "atomic:bs/vuetify/quasar-util": 1,
+      "atomic:tw-arbitrary": 1
      }
     },
     "id": {
@@ -508,14 +512,26 @@
   },
   "signals": [
    "webcomponents"
-  ]
+  ],
+  "thirdParty": [],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "tech_run": "run1",
  "class_ctx": {
   "libs": [
    "stencil"
   ],
-  "atomicSite": true
+  "atomicSite": true,
+  "third_party": [],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "stability": {
   "r1_r2": {

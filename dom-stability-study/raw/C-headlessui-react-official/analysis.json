@@ -1,5 +1,5 @@
 {
- "analysis_version": 1,
+ "analysis_version": 2,
  "site_id": "C-headlessui-react-official",
  "url": "https://headlessui.com",
  "group": "C",
@@ -21,21 +21,22 @@
      "library_inst_ratio": 0,
      "library_uniq": 0,
      "library_uniq_ratio": 0,
-     "atomic_inst": 1171,
-     "atomic_inst_ratio": 0.9865206402695872,
-     "atomic_uniq": 176,
-     "atomic_uniq_ratio": 0.9777777777777777,
-     "semantic_inst": 16,
-     "semantic_inst_ratio": 0.013479359730412805,
-     "semantic_uniq": 4,
-     "semantic_uniq_ratio": 0.022222222222222223,
+     "atomic_inst": 1186,
+     "atomic_inst_ratio": 0.9991575400168492,
+     "atomic_uniq": 179,
+     "atomic_uniq_ratio": 0.9944444444444445,
+     "semantic_inst": 1,
+     "semantic_inst_ratio": 0.0008424599831508003,
+     "semantic_uniq": 1,
+     "semantic_uniq_ratio": 0.005555555555555556,
      "subrules": {
       "atomic:tw-value": 547,
       "atomic:tw-keyword": 200,
       "atomic:weak-util": 149,
       "atomic:tw-prefix-keyword": 139,
       "atomic:variant": 136,
-      "semantic:other": 16
+      "atomic:tw-arbitrary": 15,
+      "semantic:other": 1
      }
     },
     "id": {
@@ -219,21 +220,22 @@
      "library_inst_ratio": 0,
      "library_uniq": 0,
      "library_uniq_ratio": 0,
-     "atomic_inst": 1171,
-     "atomic_inst_ratio": 0.9865206402695872,
-     "atomic_uniq": 176,
-     "atomic_uniq_ratio": 0.9777777777777777,
-     "semantic_inst": 16,
-     "semantic_inst_ratio": 0.013479359730412805,
-     "semantic_uniq": 4,
-     "semantic_uniq_ratio": 0.022222222222222223,
+     "atomic_inst": 1186,
+     "atomic_inst_ratio": 0.9991575400168492,
+     "atomic_uniq": 179,
+     "atomic_uniq_ratio": 0.9944444444444445,
+     "semantic_inst": 1,
+     "semantic_inst_ratio": 0.0008424599831508003,
+     "semantic_uniq": 1,
+     "semantic_uniq_ratio": 0.005555555555555556,
      "subrules": {
       "atomic:tw-value": 547,
       "atomic:tw-keyword": 200,
       "atomic:weak-util": 149,
       "atomic:tw-prefix-keyword": 139,
       "atomic:variant": 136,
-      "semantic:other": 16
+      "atomic:tw-arbitrary": 15,
+      "semantic:other": 1
      }
     },
     "id": {
@@ -459,12 +461,24 @@
    "unique": 180,
    "tailwindish": 864
   },
-  "signals": []
+  "signals": [],
+  "thirdParty": [],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "tech_run": "run1",
  "class_ctx": {
   "libs": [],
-  "atomicSite": true
+  "atomicSite": true,
+  "third_party": [],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "stability": {
   "r1_r2": {

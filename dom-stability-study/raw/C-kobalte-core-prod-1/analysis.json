@@ -1,5 +1,5 @@
 {
- "analysis_version": 1,
+ "analysis_version": 2,
  "site_id": "C-kobalte-core-prod-1",
  "url": "https://chat.ruina.team",
  "group": "C",
@@ -21,21 +21,22 @@
      "library_inst_ratio": 0,
      "library_uniq": 0,
      "library_uniq_ratio": 0,
-     "atomic_inst": 4065,
-     "atomic_inst_ratio": 0.9015302727877578,
-     "atomic_uniq": 205,
-     "atomic_uniq_ratio": 0.6721311475409836,
-     "semantic_inst": 444,
-     "semantic_inst_ratio": 0.09846972721224219,
-     "semantic_uniq": 100,
-     "semantic_uniq_ratio": 0.32786885245901637,
+     "atomic_inst": 4090,
+     "atomic_inst_ratio": 0.9070747394100688,
+     "atomic_uniq": 208,
+     "atomic_uniq_ratio": 0.6819672131147541,
+     "semantic_inst": 419,
+     "semantic_inst_ratio": 0.09292526058993125,
+     "semantic_uniq": 97,
+     "semantic_uniq_ratio": 0.3180327868852459,
      "subrules": {
       "atomic:tw-value": 1641,
       "atomic:tw-prefix-keyword": 743,
       "atomic:tw-keyword": 706,
-      "atomic:variant": 541,
-      "semantic:other": 444,
-      "atomic:weak-util": 434
+      "atomic:variant": 563,
+      "atomic:weak-util": 434,
+      "semantic:other": 419,
+      "atomic:tw-arbitrary": 3
      }
     },
     "id": {
@@ -228,21 +229,22 @@
      "library_inst_ratio": 0,
      "library_uniq": 0,
      "library_uniq_ratio": 0,
-     "atomic_inst": 4065,
-     "atomic_inst_ratio": 0.9015302727877578,
-     "atomic_uniq": 205,
-     "atomic_uniq_ratio": 0.6721311475409836,
-     "semantic_inst": 444,
-     "semantic_inst_ratio": 0.09846972721224219,
-     "semantic_uniq": 100,
-     "semantic_uniq_ratio": 0.32786885245901637,
+     "atomic_inst": 4090,
+     "atomic_inst_ratio": 0.9070747394100688,
+     "atomic_uniq": 208,
+     "atomic_uniq_ratio": 0.6819672131147541,
+     "semantic_inst": 419,
+     "semantic_inst_ratio": 0.09292526058993125,
+     "semantic_uniq": 97,
+     "semantic_uniq_ratio": 0.3180327868852459,
      "subrules": {
       "atomic:tw-value": 1641,
       "atomic:tw-prefix-keyword": 743,
       "atomic:tw-keyword": 706,
-      "atomic:variant": 541,
-      "semantic:other": 444,
-      "atomic:weak-util": 434
+      "atomic:variant": 563,
+      "atomic:weak-util": 434,
+      "semantic:other": 419,
+      "atomic:tw-arbitrary": 3
      }
     },
     "id": {
@@ -463,12 +465,24 @@
    "unique": 305,
    "tailwindish": 2989
   },
-  "signals": []
+  "signals": [],
+  "thirdParty": [],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "tech_run": "run1",
  "class_ctx": {
   "libs": [],
-  "atomicSite": true
+  "atomicSite": true,
+  "third_party": [],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "stability": {
   "r1_r2": {
@@ -571,9 +585,9 @@
     "class_library_token_change_rate": null,
     "class_library_token_pairs": 0,
     "class_atomic_token_change_rate": 0,
-    "class_atomic_token_pairs": 384,
+    "class_atomic_token_pairs": 396,
     "class_semantic_token_change_rate": 0,
-    "class_semantic_token_pairs": 54,
+    "class_semantic_token_pairs": 42,
     "id_auto_change_rate": 0,
     "id_auto_pairs": 20,
     "id_semantic_change_rate": 0,

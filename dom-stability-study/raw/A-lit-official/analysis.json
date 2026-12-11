@@ -1,5 +1,5 @@
 {
- "analysis_version": 1,
+ "analysis_version": 2,
  "site_id": "A-lit-official",
  "url": "https://lit.dev/",
  "group": "A",
@@ -17,20 +17,21 @@
      "hash_inst_ratio": 0,
      "hash_uniq": 0,
      "hash_uniq_ratio": 0,
-     "library_inst": 0,
-     "library_inst_ratio": 0,
-     "library_uniq": 0,
-     "library_uniq_ratio": 0,
+     "library_inst": 37,
+     "library_inst_ratio": 0.10818713450292397,
+     "library_uniq": 2,
+     "library_uniq_ratio": 0.0425531914893617,
      "atomic_inst": 6,
      "atomic_inst_ratio": 0.017543859649122806,
      "atomic_uniq": 1,
      "atomic_uniq_ratio": 0.02127659574468085,
-     "semantic_inst": 336,
-     "semantic_inst_ratio": 0.9824561403508771,
-     "semantic_uniq": 46,
-     "semantic_uniq_ratio": 0.9787234042553191,
+     "semantic_inst": 299,
+     "semantic_inst_ratio": 0.8742690058479532,
+     "semantic_uniq": 44,
+     "semantic_uniq_ratio": 0.9361702127659575,
      "subrules": {
-      "semantic:other": 336,
+      "semantic:other": 299,
+      "library:codemirror": 37,
       "atomic:tw-keyword": 6
      }
     },
@@ -208,20 +209,21 @@
      "hash_inst_ratio": 0,
      "hash_uniq": 0,
      "hash_uniq_ratio": 0,
-     "library_inst": 0,
-     "library_inst_ratio": 0,
-     "library_uniq": 0,
-     "library_uniq_ratio": 0,
+     "library_inst": 37,
+     "library_inst_ratio": 0.10818713450292397,
+     "library_uniq": 2,
+     "library_uniq_ratio": 0.0425531914893617,
      "atomic_inst": 6,
      "atomic_inst_ratio": 0.017543859649122806,
      "atomic_uniq": 1,
      "atomic_uniq_ratio": 0.02127659574468085,
-     "semantic_inst": 336,
-     "semantic_inst_ratio": 0.9824561403508771,
-     "semantic_uniq": 46,
-     "semantic_uniq_ratio": 0.9787234042553191,
+     "semantic_inst": 299,
+     "semantic_inst_ratio": 0.8742690058479532,
+     "semantic_uniq": 44,
+     "semantic_uniq_ratio": 0.9361702127659575,
      "subrules": {
-      "semantic:other": 336,
+      "semantic:other": 299,
+      "library:codemirror": 37,
       "atomic:tw-keyword": 6
      }
     },
@@ -429,14 +431,30 @@
   },
   "signals": [
    "webcomponents"
-  ]
+  ],
+  "thirdParty": [
+   "codemirror|^cm-(editor|content|line|scroller|gutters)$"
+  ],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "tech_run": "run1",
  "class_ctx": {
   "libs": [
    "stencil"
   ],
-  "atomicSite": false
+  "atomicSite": false,
+  "third_party": [
+   "codemirror|^cm-(editor|content|line|scroller|gutters)$"
+  ],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "stability": {
   "r1_r2": {

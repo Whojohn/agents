@@ -1,5 +1,5 @@
 {
- "analysis_version": 1,
+ "analysis_version": 2,
  "site_id": "C-antd-prod-1",
  "url": "https://www.fashop.cn",
  "group": "C",
@@ -17,20 +17,21 @@
      "hash_inst_ratio": 0,
      "hash_uniq": 0,
      "hash_uniq_ratio": 0,
-     "library_inst": 2,
-     "library_inst_ratio": 0.018867924528301886,
-     "library_uniq": 2,
-     "library_uniq_ratio": 0.041666666666666664,
+     "library_inst": 20,
+     "library_inst_ratio": 0.18867924528301888,
+     "library_uniq": 5,
+     "library_uniq_ratio": 0.10416666666666667,
      "atomic_inst": 0,
      "atomic_inst_ratio": 0,
      "atomic_uniq": 0,
      "atomic_uniq_ratio": 0,
-     "semantic_inst": 104,
-     "semantic_inst_ratio": 0.9811320754716981,
-     "semantic_uniq": 46,
-     "semantic_uniq_ratio": 0.9583333333333334,
+     "semantic_inst": 86,
+     "semantic_inst_ratio": 0.8113207547169812,
+     "semantic_uniq": 43,
+     "semantic_uniq_ratio": 0.8958333333333334,
      "subrules": {
-      "semantic:other": 104,
+      "semantic:other": 86,
+      "library:prism": 18,
       "library:vue-router": 2
      }
     },
@@ -225,20 +226,21 @@
      "hash_inst_ratio": 0,
      "hash_uniq": 0,
      "hash_uniq_ratio": 0,
-     "library_inst": 2,
-     "library_inst_ratio": 0.018867924528301886,
-     "library_uniq": 2,
-     "library_uniq_ratio": 0.041666666666666664,
+     "library_inst": 20,
+     "library_inst_ratio": 0.18867924528301888,
+     "library_uniq": 5,
+     "library_uniq_ratio": 0.10416666666666667,
      "atomic_inst": 0,
      "atomic_inst_ratio": 0,
      "atomic_uniq": 0,
      "atomic_uniq_ratio": 0,
-     "semantic_inst": 104,
-     "semantic_inst_ratio": 0.9811320754716981,
-     "semantic_uniq": 46,
-     "semantic_uniq_ratio": 0.9583333333333334,
+     "semantic_inst": 86,
+     "semantic_inst_ratio": 0.8113207547169812,
+     "semantic_uniq": 43,
+     "semantic_uniq_ratio": 0.8958333333333334,
      "subrules": {
-      "semantic:other": 104,
+      "semantic:other": 86,
+      "library:prism": 18,
       "library:vue-router": 2
      }
     },
@@ -433,20 +435,21 @@
      "hash_inst_ratio": 0,
      "hash_uniq": 0,
      "hash_uniq_ratio": 0,
-     "library_inst": 2,
-     "library_inst_ratio": 0.018867924528301886,
-     "library_uniq": 2,
-     "library_uniq_ratio": 0.041666666666666664,
+     "library_inst": 20,
+     "library_inst_ratio": 0.18867924528301888,
+     "library_uniq": 5,
+     "library_uniq_ratio": 0.10416666666666667,
      "atomic_inst": 0,
      "atomic_inst_ratio": 0,
      "atomic_uniq": 0,
      "atomic_uniq_ratio": 0,
-     "semantic_inst": 104,
-     "semantic_inst_ratio": 0.9811320754716981,
-     "semantic_uniq": 46,
-     "semantic_uniq_ratio": 0.9583333333333334,
+     "semantic_inst": 86,
+     "semantic_inst_ratio": 0.8113207547169812,
+     "semantic_uniq": 43,
+     "semantic_uniq_ratio": 0.8958333333333334,
      "subrules": {
-      "semantic:other": 104,
+      "semantic:other": 86,
+      "library:prism": 18,
       "library:vue-router": 2
      }
     },
@@ -656,15 +659,28 @@
    "tailwindish": 0
   },
   "signals": [
+   "prism",
    "vue-any"
-  ]
+  ],
+  "thirdParty": [],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "tech_run": "run1",
  "class_ctx": {
   "libs": [
    "vue-router"
   ],
-  "atomicSite": false
+  "atomicSite": false,
+  "third_party": [],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "stability": {
   "r1_r2": {

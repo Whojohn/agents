@@ -1,5 +1,5 @@
 {
- "analysis_version": 1,
+ "analysis_version": 2,
  "site_id": "B-jss-prod-1",
  "url": "https://urbanheat.app",
  "group": "B",
@@ -13,28 +13,28 @@
      "elements_with_class": 61,
      "tokens_inst": 111,
      "tokens_uniq": 94,
-     "hash_inst": 49,
-     "hash_inst_ratio": 0.44144144144144143,
-     "hash_uniq": 43,
-     "hash_uniq_ratio": 0.4574468085106383,
-     "library_inst": 32,
-     "library_inst_ratio": 0.2882882882882883,
-     "library_uniq": 28,
-     "library_uniq_ratio": 0.2978723404255319,
-     "atomic_inst": 6,
-     "atomic_inst_ratio": 0.05405405405405406,
-     "atomic_uniq": 3,
-     "atomic_uniq_ratio": 0.031914893617021274,
-     "semantic_inst": 24,
-     "semantic_inst_ratio": 0.21621621621621623,
-     "semantic_uniq": 20,
-     "semantic_uniq_ratio": 0.2127659574468085,
+     "hash_inst": 55,
+     "hash_inst_ratio": 0.4954954954954955,
+     "hash_uniq": 46,
+     "hash_uniq_ratio": 0.48936170212765956,
+     "library_inst": 56,
+     "library_inst_ratio": 0.5045045045045045,
+     "library_uniq": 48,
+     "library_uniq_ratio": 0.5106382978723404,
+     "atomic_inst": 0,
+     "atomic_inst_ratio": 0,
+     "atomic_uniq": 0,
+     "atomic_uniq_ratio": 0,
+     "semantic_inst": 0,
+     "semantic_inst_ratio": 0,
+     "semantic_uniq": 0,
+     "semantic_uniq_ratio": 0,
      "subrules": {
       "library:mantine": 32,
       "hash:jss-dev": 26,
-      "semantic:other": 24,
+      "library:maplibre-gl": 24,
       "hash:hex-hash-suffix": 23,
-      "atomic:panda": 6
+      "hash:mantine-hash": 6
      }
     },
     "id": {
@@ -71,7 +71,7 @@
      "id_ratio": 0.09090909090909091,
      "nonauto_id_ratio": 0,
      "nonhash_class_ratio": 0.5454545454545454,
-     "semantic_class_ratio": 0.36363636363636365,
+     "semantic_class_ratio": 0,
      "any_class_ratio": 0.7272727272727273,
      "links": 3,
      "link_href_ratio": 1,
@@ -194,28 +194,29 @@
      "elements_with_class": 53,
      "tokens_inst": 88,
      "tokens_uniq": 79,
-     "hash_inst": 38,
-     "hash_inst_ratio": 0.4318181818181818,
-     "hash_uniq": 34,
-     "hash_uniq_ratio": 0.43037974683544306,
-     "library_inst": 23,
-     "library_inst_ratio": 0.26136363636363635,
-     "library_uniq": 22,
-     "library_uniq_ratio": 0.27848101265822783,
-     "atomic_inst": 1,
-     "atomic_inst_ratio": 0.011363636363636364,
-     "atomic_uniq": 1,
-     "atomic_uniq_ratio": 0.012658227848101266,
-     "semantic_inst": 26,
-     "semantic_inst_ratio": 0.29545454545454547,
-     "semantic_uniq": 22,
-     "semantic_uniq_ratio": 0.27848101265822783,
+     "hash_inst": 39,
+     "hash_inst_ratio": 0.4431818181818182,
+     "hash_uniq": 35,
+     "hash_uniq_ratio": 0.4430379746835443,
+     "library_inst": 47,
+     "library_inst_ratio": 0.5340909090909091,
+     "library_uniq": 42,
+     "library_uniq_ratio": 0.5316455696202531,
+     "atomic_inst": 0,
+     "atomic_inst_ratio": 0,
+     "atomic_uniq": 0,
+     "atomic_uniq_ratio": 0,
+     "semantic_inst": 2,
+     "semantic_inst_ratio": 0.022727272727272728,
+     "semantic_uniq": 2,
+     "semantic_uniq_ratio": 0.02531645569620253,
      "subrules": {
-      "semantic:other": 26,
+      "library:maplibre-gl": 24,
       "library:mantine": 23,
       "hash:jss-dev": 22,
       "hash:hex-hash-suffix": 16,
-      "atomic:panda": 1
+      "semantic:other": 2,
+      "hash:mantine-hash": 1
      }
     },
     "id": {
@@ -252,7 +253,7 @@
      "id_ratio": 0.16666666666666666,
      "nonauto_id_ratio": 0,
      "nonhash_class_ratio": 0.5,
-     "semantic_class_ratio": 0.3333333333333333,
+     "semantic_class_ratio": 0,
      "any_class_ratio": 0.75,
      "links": 3,
      "link_href_ratio": 1,
@@ -392,14 +393,6 @@
     }
    },
    {
-    "id": "panda-css",
-    "category": "styling",
-    "evidence": {
-     "panda_tokens": 29
-    },
-    "confidence": "weak(推测)"
-   },
-   {
     "id": "sass/less/stylus",
     "category": "styling",
     "evidence": {},
@@ -429,14 +422,26 @@
    "unique": 94,
    "tailwindish": 0
   },
-  "signals": []
+  "signals": [],
+  "thirdParty": [],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "tech_run": "run1",
  "class_ctx": {
   "libs": [
    "mantine"
   ],
-  "atomicSite": true
+  "atomicSite": false,
+  "third_party": [],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "stability": {
   "r1_r2": {
@@ -536,12 +541,12 @@
     "name_pairs": 11,
     "class_hash_token_change_rate": 0.5714285714285714,
     "class_hash_token_pairs": 7,
-    "class_library_token_change_rate": 0.16666666666666666,
-    "class_library_token_pairs": 6,
+    "class_library_token_change_rate": 0.1,
+    "class_library_token_pairs": 10,
     "class_atomic_token_change_rate": null,
     "class_atomic_token_pairs": 0,
-    "class_semantic_token_change_rate": 0,
-    "class_semantic_token_pairs": 4,
+    "class_semantic_token_change_rate": null,
+    "class_semantic_token_pairs": 0,
     "id_auto_change_rate": 1,
     "id_auto_pairs": 2,
     "id_semantic_change_rate": null,

@@ -1,5 +1,5 @@
 {
- "analysis_version": 1,
+ "analysis_version": 2,
  "site_id": "A-react-official",
  "url": "https://react.dev",
  "group": "A",
@@ -17,25 +17,27 @@
      "hash_inst_ratio": 0,
      "hash_uniq": 0,
      "hash_uniq_ratio": 0,
-     "library_inst": 0,
-     "library_inst_ratio": 0,
-     "library_uniq": 0,
-     "library_uniq_ratio": 0,
+     "library_inst": 420,
+     "library_inst_ratio": 0.0668470475887315,
+     "library_uniq": 16,
+     "library_uniq_ratio": 0.03180914512922465,
      "atomic_inst": 5824,
      "atomic_inst_ratio": 0.9269457265637434,
      "atomic_uniq": 476,
      "atomic_uniq_ratio": 0.9463220675944334,
-     "semantic_inst": 459,
-     "semantic_inst_ratio": 0.07305427343625656,
-     "semantic_uniq": 27,
-     "semantic_uniq_ratio": 0.0536779324055666,
+     "semantic_inst": 39,
+     "semantic_inst_ratio": 0.006207225847525068,
+     "semantic_uniq": 11,
+     "semantic_uniq_ratio": 0.02186878727634195,
      "subrules": {
       "atomic:tw-value": 1843,
       "atomic:variant": 1323,
       "atomic:tw-prefix-keyword": 1264,
       "atomic:tw-keyword": 706,
       "atomic:weak-util": 670,
-      "semantic:other": 459,
+      "library:sandpack": 357,
+      "library:codemirror": 63,
+      "semantic:other": 39,
       "atomic:bs/vuetify/quasar-util": 18
      }
     },
@@ -220,25 +222,27 @@
      "hash_inst_ratio": 0,
      "hash_uniq": 0,
      "hash_uniq_ratio": 0,
-     "library_inst": 0,
-     "library_inst_ratio": 0,
-     "library_uniq": 0,
-     "library_uniq_ratio": 0,
+     "library_inst": 420,
+     "library_inst_ratio": 0.0668470475887315,
+     "library_uniq": 16,
+     "library_uniq_ratio": 0.03180914512922465,
      "atomic_inst": 5824,
      "atomic_inst_ratio": 0.9269457265637434,
      "atomic_uniq": 476,
      "atomic_uniq_ratio": 0.9463220675944334,
-     "semantic_inst": 459,
-     "semantic_inst_ratio": 0.07305427343625656,
-     "semantic_uniq": 27,
-     "semantic_uniq_ratio": 0.0536779324055666,
+     "semantic_inst": 39,
+     "semantic_inst_ratio": 0.006207225847525068,
+     "semantic_uniq": 11,
+     "semantic_uniq_ratio": 0.02186878727634195,
      "subrules": {
       "atomic:tw-value": 1843,
       "atomic:variant": 1323,
       "atomic:tw-prefix-keyword": 1264,
       "atomic:tw-keyword": 706,
       "atomic:weak-util": 670,
-      "semantic:other": 459,
+      "library:sandpack": 357,
+      "library:codemirror": 63,
+      "semantic:other": 39,
       "atomic:bs/vuetify/quasar-util": 18
      }
     },
@@ -423,25 +427,27 @@
      "hash_inst_ratio": 0,
      "hash_uniq": 0,
      "hash_uniq_ratio": 0,
-     "library_inst": 0,
-     "library_inst_ratio": 0,
-     "library_uniq": 0,
-     "library_uniq_ratio": 0,
+     "library_inst": 420,
+     "library_inst_ratio": 0.0668470475887315,
+     "library_uniq": 16,
+     "library_uniq_ratio": 0.03180914512922465,
      "atomic_inst": 5824,
      "atomic_inst_ratio": 0.9269457265637434,
      "atomic_uniq": 476,
      "atomic_uniq_ratio": 0.9463220675944334,
-     "semantic_inst": 459,
-     "semantic_inst_ratio": 0.07305427343625656,
-     "semantic_uniq": 27,
-     "semantic_uniq_ratio": 0.0536779324055666,
+     "semantic_inst": 39,
+     "semantic_inst_ratio": 0.006207225847525068,
+     "semantic_uniq": 11,
+     "semantic_uniq_ratio": 0.02186878727634195,
      "subrules": {
       "atomic:tw-value": 1843,
       "atomic:variant": 1323,
       "atomic:tw-prefix-keyword": 1264,
       "atomic:tw-keyword": 706,
       "atomic:weak-util": 670,
-      "semantic:other": 459,
+      "library:sandpack": 357,
+      "library:codemirror": 63,
+      "semantic:other": 39,
       "atomic:bs/vuetify/quasar-util": 18
      }
     },
@@ -666,12 +672,30 @@
    "unique": 503,
    "tailwindish": 4328
   },
-  "signals": []
+  "signals": [],
+  "thirdParty": [
+   "codemirror|^cm-(editor|content|line|scroller|gutters)$",
+   "sandpack|^sp-(wrapper|layout|stack|code-editor|cm|preview-container)$"
+  ],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "tech_run": "run1",
  "class_ctx": {
   "libs": [],
-  "atomicSite": true
+  "atomicSite": true,
+  "third_party": [
+   "codemirror|^cm-(editor|content|line|scroller|gutters)$",
+   "sandpack|^sp-(wrapper|layout|stack|code-editor|cm|preview-container)$"
+  ],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "stability": {
   "r1_r2": {

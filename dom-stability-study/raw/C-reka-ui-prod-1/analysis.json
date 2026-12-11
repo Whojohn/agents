@@ -1,5 +1,5 @@
 {
- "analysis_version": 1,
+ "analysis_version": 2,
  "site_id": "C-reka-ui-prod-1",
  "url": "https://javascriptquiz.com",
  "group": "C",
@@ -17,25 +17,26 @@
      "hash_inst_ratio": 0,
      "hash_uniq": 0,
      "hash_uniq_ratio": 0,
-     "library_inst": 0,
-     "library_inst_ratio": 0,
-     "library_uniq": 0,
-     "library_uniq_ratio": 0,
+     "library_inst": 1,
+     "library_inst_ratio": 0.00202020202020202,
+     "library_uniq": 1,
+     "library_uniq_ratio": 0.008620689655172414,
      "atomic_inst": 471,
      "atomic_inst_ratio": 0.9515151515151515,
      "atomic_uniq": 106,
      "atomic_uniq_ratio": 0.9137931034482759,
-     "semantic_inst": 24,
-     "semantic_inst_ratio": 0.048484848484848485,
-     "semantic_uniq": 10,
-     "semantic_uniq_ratio": 0.08620689655172414,
+     "semantic_inst": 23,
+     "semantic_inst_ratio": 0.046464646464646465,
+     "semantic_uniq": 9,
+     "semantic_uniq_ratio": 0.07758620689655173,
      "subrules": {
       "atomic:tw-value": 256,
       "atomic:tw-prefix-keyword": 87,
       "atomic:tw-keyword": 72,
       "atomic:variant": 55,
-      "semantic:other": 24,
-      "atomic:weak-util": 1
+      "semantic:other": 23,
+      "atomic:weak-util": 1,
+      "library:shiki": 1
      }
     },
     "id": {
@@ -216,25 +217,26 @@
      "hash_inst_ratio": 0,
      "hash_uniq": 0,
      "hash_uniq_ratio": 0,
-     "library_inst": 0,
-     "library_inst_ratio": 0,
-     "library_uniq": 0,
-     "library_uniq_ratio": 0,
+     "library_inst": 1,
+     "library_inst_ratio": 0.0020161290322580645,
+     "library_uniq": 1,
+     "library_uniq_ratio": 0.008620689655172414,
      "atomic_inst": 471,
      "atomic_inst_ratio": 0.9495967741935484,
      "atomic_uniq": 106,
      "atomic_uniq_ratio": 0.9137931034482759,
-     "semantic_inst": 25,
-     "semantic_inst_ratio": 0.05040322580645161,
-     "semantic_uniq": 10,
-     "semantic_uniq_ratio": 0.08620689655172414,
+     "semantic_inst": 24,
+     "semantic_inst_ratio": 0.04838709677419355,
+     "semantic_uniq": 9,
+     "semantic_uniq_ratio": 0.07758620689655173,
      "subrules": {
       "atomic:tw-value": 256,
       "atomic:tw-prefix-keyword": 87,
       "atomic:tw-keyword": 72,
       "atomic:variant": 55,
-      "semantic:other": 25,
-      "atomic:weak-util": 1
+      "semantic:other": 24,
+      "atomic:weak-util": 1,
+      "library:shiki": 1
      }
     },
     "id": {
@@ -451,14 +453,26 @@
   },
   "signals": [
    "vue-any"
-  ]
+  ],
+  "thirdParty": [],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "tech_run": "run1",
  "class_ctx": {
   "libs": [
    "vue-router"
   ],
-  "atomicSite": true
+  "atomicSite": true,
+  "third_party": [],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "stability": {
   "r1_r2": {

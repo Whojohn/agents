@@ -1,5 +1,5 @@
 {
- "analysis_version": 1,
+ "analysis_version": 2,
  "site_id": "C-react-aria-components-prod-2",
  "url": "https://pjborowiecki.com",
  "group": "C",
@@ -21,21 +21,23 @@
      "library_inst_ratio": 0,
      "library_uniq": 0,
      "library_uniq_ratio": 0,
-     "atomic_inst": 4769,
-     "atomic_inst_ratio": 0.9371192768716841,
-     "atomic_uniq": 733,
-     "atomic_uniq_ratio": 0.9325699745547074,
-     "semantic_inst": 320,
-     "semantic_inst_ratio": 0.06288072312831598,
-     "semantic_uniq": 53,
-     "semantic_uniq_ratio": 0.06743002544529263,
+     "atomic_inst": 4818,
+     "atomic_inst_ratio": 0.9467478876007074,
+     "atomic_uniq": 751,
+     "atomic_uniq_ratio": 0.955470737913486,
+     "semantic_inst": 271,
+     "semantic_inst_ratio": 0.05325211239929259,
+     "semantic_uniq": 35,
+     "semantic_uniq_ratio": 0.044529262086514,
      "subrules": {
-      "atomic:tw-value": 1652,
+      "atomic:tw-value": 1655,
       "atomic:variant": 1211,
       "atomic:tw-prefix-keyword": 908,
       "atomic:tw-keyword": 566,
       "atomic:weak-util": 432,
-      "semantic:other": 320
+      "semantic:other": 271,
+      "atomic:tw-arbitrary": 29,
+      "atomic:tw-named-group": 17
      }
     },
     "id": {
@@ -106,21 +108,23 @@
      "library_inst_ratio": 0,
      "library_uniq": 0,
      "library_uniq_ratio": 0,
-     "atomic_inst": 510,
-     "atomic_inst_ratio": 0.9058614564831261,
-     "atomic_uniq": 130,
-     "atomic_uniq_ratio": 0.896551724137931,
-     "semantic_inst": 53,
-     "semantic_inst_ratio": 0.0941385435168739,
-     "semantic_uniq": 15,
-     "semantic_uniq_ratio": 0.10344827586206896,
+     "atomic_inst": 532,
+     "atomic_inst_ratio": 0.9449378330373002,
+     "atomic_uniq": 137,
+     "atomic_uniq_ratio": 0.9448275862068966,
+     "semantic_inst": 31,
+     "semantic_inst_ratio": 0.055062166962699825,
+     "semantic_uniq": 8,
+     "semantic_uniq_ratio": 0.05517241379310345,
      "subrules": {
       "atomic:tw-value": 253,
       "atomic:tw-prefix-keyword": 110,
       "atomic:tw-keyword": 89,
-      "semantic:other": 53,
       "atomic:variant": 47,
-      "atomic:weak-util": 11
+      "semantic:other": 31,
+      "atomic:tw-arbitrary": 19,
+      "atomic:weak-util": 11,
+      "atomic:tw-named-group": 3
      }
     },
     "id": {
@@ -232,21 +236,23 @@
      "library_inst_ratio": 0,
      "library_uniq": 0,
      "library_uniq_ratio": 0,
-     "atomic_inst": 4769,
-     "atomic_inst_ratio": 0.9371192768716841,
-     "atomic_uniq": 733,
-     "atomic_uniq_ratio": 0.9325699745547074,
-     "semantic_inst": 320,
-     "semantic_inst_ratio": 0.06288072312831598,
-     "semantic_uniq": 53,
-     "semantic_uniq_ratio": 0.06743002544529263,
+     "atomic_inst": 4818,
+     "atomic_inst_ratio": 0.9467478876007074,
+     "atomic_uniq": 751,
+     "atomic_uniq_ratio": 0.955470737913486,
+     "semantic_inst": 271,
+     "semantic_inst_ratio": 0.05325211239929259,
+     "semantic_uniq": 35,
+     "semantic_uniq_ratio": 0.044529262086514,
      "subrules": {
-      "atomic:tw-value": 1652,
+      "atomic:tw-value": 1655,
       "atomic:variant": 1211,
       "atomic:tw-prefix-keyword": 908,
       "atomic:tw-keyword": 566,
       "atomic:weak-util": 432,
-      "semantic:other": 320
+      "semantic:other": 271,
+      "atomic:tw-arbitrary": 29,
+      "atomic:tw-named-group": 17
      }
     },
     "id": {
@@ -317,21 +323,23 @@
      "library_inst_ratio": 0,
      "library_uniq": 0,
      "library_uniq_ratio": 0,
-     "atomic_inst": 510,
-     "atomic_inst_ratio": 0.9058614564831261,
-     "atomic_uniq": 130,
-     "atomic_uniq_ratio": 0.896551724137931,
-     "semantic_inst": 53,
-     "semantic_inst_ratio": 0.0941385435168739,
-     "semantic_uniq": 15,
-     "semantic_uniq_ratio": 0.10344827586206896,
+     "atomic_inst": 532,
+     "atomic_inst_ratio": 0.9449378330373002,
+     "atomic_uniq": 137,
+     "atomic_uniq_ratio": 0.9448275862068966,
+     "semantic_inst": 31,
+     "semantic_inst_ratio": 0.055062166962699825,
+     "semantic_uniq": 8,
+     "semantic_uniq_ratio": 0.05517241379310345,
      "subrules": {
       "atomic:tw-value": 253,
       "atomic:tw-prefix-keyword": 110,
       "atomic:tw-keyword": 89,
-      "semantic:other": 53,
       "atomic:variant": 47,
-      "atomic:weak-util": 11
+      "semantic:other": 31,
+      "atomic:tw-arbitrary": 19,
+      "atomic:weak-util": 11,
+      "atomic:tw-named-group": 3
      }
     },
     "id": {
@@ -482,12 +490,24 @@
    "unique": 786,
    "tailwindish": 4001
   },
-  "signals": []
+  "signals": [],
+  "thirdParty": [],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "tech_run": "run1",
  "class_ctx": {
   "libs": [],
-  "atomicSite": true
+  "atomicSite": true,
+  "third_party": [],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "stability": {
   "r1_r2": {
@@ -518,9 +538,9 @@
     "class_library_token_change_rate": null,
     "class_library_token_pairs": 0,
     "class_atomic_token_change_rate": 0,
-    "class_atomic_token_pairs": 510,
+    "class_atomic_token_pairs": 532,
     "class_semantic_token_change_rate": 0,
-    "class_semantic_token_pairs": 53,
+    "class_semantic_token_pairs": 31,
     "id_auto_change_rate": 0,
     "id_auto_pairs": 2,
     "id_semantic_change_rate": 0,

@@ -2,3 +2,9 @@ node_modules/
 **/node_modules/
 .vite/
 *.log.tmp
+# The repo-root .gitignore (Python template) ignores lib/ and *.log; re-include this study's source libs and run logs.
+!scripts/measure/lib/
+!experiments/01-build/scripts/lib/
+!logs/*.log
+!experiments/01-build/run-logs/
+!experiments/01-build/run-logs/**

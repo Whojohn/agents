@@ -24,6 +24,9 @@ const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '../..')
 const A = {}; { const a = process.argv.slice(2); for (let i = 0; i < a.length; i++) if (a[i].startsWith('--')) { const k = a[i].slice(2); if (a[i + 1] && !a[i + 1].startsWith('--')) A[k] = a[++i]; else A[k] = true; } }
 const rawDir = path.resolve(ROOT, A['raw-dir'] || 'raw');
 const outDir = ensureDir(path.resolve(ROOT, A.out || 'results'));
+// audit output: decided up front so that an existing sample file stops the run before anything is written
+const auditOut = typeof A['audit-out'] === 'string' ? (A['audit-out'].includes('/') ? path.resolve(ROOT, A['audit-out']) : path.join(outDir, A['audit-out'])) : path.join(outDir, 'classifier_audit_sample.csv');
+if (A.audit && exists(auditOut)) { console.error(`audit: ${path.relative(ROOT, auditOut)} exists -- refusing to overwrite (pick another --audit-out)`); process.exit(2); }
 
 const siteDirs = fs.readdirSync(rawDir).filter(d => !d.startsWith('_') && exists(path.join(rawDir, d, 'status.json'))).sort().map(d => path.join(rawDir, d));
 if (A.reanalyze) for (const d of siteDirs) { try { analyzeSite(d); } catch (e) { console.error('analyze failed', d, e.message); } }
@@ -163,14 +166,13 @@ console.log(`by_tech.csv: ${byTech.length} rows; by_group.csv: ${byGroup.length}
 // round 2: seed "20261211|audit-round2" with --audit-exclude results/classifier_audit_sample.csv.
 if (A.audit) {
   const auditSeed = typeof A['audit-seed'] === 'string' ? A['audit-seed'] : String(SEED);
-  const auditOut = typeof A['audit-out'] === 'string' ? (A['audit-out'].includes('/') ? path.resolve(ROOT, A['audit-out']) : path.join(outDir, A['audit-out'])) : path.join(outDir, 'classifier_audit_sample.csv');
-  if (exists(auditOut)) { console.error(`audit: ${path.relative(ROOT, auditOut)} exists -- refusing to overwrite (pick another --audit-out)`); process.exit(2); }
   const excluded = new Set();
   if (typeof A['audit-exclude'] === 'string') for (const f of A['audit-exclude'].split(',')) {
     const rows = parseCSV(fs.readFileSync(path.resolve(ROOT, f), 'utf8'));
     if (!rows.length || !('token' in rows[0])) { console.error(`audit: ${f} has no token column`); process.exit(2); }
     rows.forEach(r => excluded.add(r.token));
   }
+  const loadCtx = d => {
     const an = readJSON(path.join(d, 'analysis.json'), null);
     if (!an || !an.tech || !exists(path.join(d, an.tech_run || 'run1', 'dom.json.gz'))) return null;
     const dom = readGzJSON(path.join(d, an.tech_run || 'run1', 'dom.json.gz'));

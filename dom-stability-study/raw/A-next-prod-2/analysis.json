@@ -1,5 +1,5 @@
 {
- "analysis_version": 1,
+ "analysis_version": 2,
  "site_id": "A-next-prod-2",
  "url": "https://www.magicleap.com",
  "group": "A",
@@ -17,20 +17,21 @@
      "hash_inst_ratio": 0.001610305958132045,
      "hash_uniq": 1,
      "hash_uniq_ratio": 0.005,
-     "library_inst": 0,
-     "library_inst_ratio": 0,
-     "library_uniq": 0,
-     "library_uniq_ratio": 0,
+     "library_inst": 108,
+     "library_inst_ratio": 0.17391304347826086,
+     "library_uniq": 58,
+     "library_uniq_ratio": 0.29,
      "atomic_inst": 27,
      "atomic_inst_ratio": 0.043478260869565216,
      "atomic_uniq": 9,
      "atomic_uniq_ratio": 0.045,
-     "semantic_inst": 593,
-     "semantic_inst_ratio": 0.9549114331723028,
-     "semantic_uniq": 190,
-     "semantic_uniq_ratio": 0.95,
+     "semantic_inst": 485,
+     "semantic_inst_ratio": 0.7809983896940419,
+     "semantic_uniq": 132,
+     "semantic_uniq_ratio": 0.66,
      "subrules": {
-      "semantic:other": 593,
+      "semantic:other": 485,
+      "library:onetrust": 108,
       "atomic:tw-value": 15,
       "atomic:tw-keyword": 7,
       "atomic:bs/vuetify/quasar-util": 3,
@@ -73,7 +74,7 @@
      "id_ratio": 0.19047619047619047,
      "nonauto_id_ratio": 0.19047619047619047,
      "nonhash_class_ratio": 0.9285714285714286,
-     "semantic_class_ratio": 0.9285714285714286,
+     "semantic_class_ratio": 0.9047619047619048,
      "any_class_ratio": 0.9285714285714286,
      "links": 29,
      "link_href_ratio": 1,
@@ -225,20 +226,21 @@
      "hash_inst_ratio": 0.001610305958132045,
      "hash_uniq": 1,
      "hash_uniq_ratio": 0.005,
-     "library_inst": 0,
-     "library_inst_ratio": 0,
-     "library_uniq": 0,
-     "library_uniq_ratio": 0,
+     "library_inst": 108,
+     "library_inst_ratio": 0.17391304347826086,
+     "library_uniq": 58,
+     "library_uniq_ratio": 0.29,
      "atomic_inst": 27,
      "atomic_inst_ratio": 0.043478260869565216,
      "atomic_uniq": 9,
      "atomic_uniq_ratio": 0.045,
-     "semantic_inst": 593,
-     "semantic_inst_ratio": 0.9549114331723028,
-     "semantic_uniq": 190,
-     "semantic_uniq_ratio": 0.95,
+     "semantic_inst": 485,
+     "semantic_inst_ratio": 0.7809983896940419,
+     "semantic_uniq": 132,
+     "semantic_uniq_ratio": 0.66,
      "subrules": {
-      "semantic:other": 593,
+      "semantic:other": 485,
+      "library:onetrust": 108,
       "atomic:tw-value": 15,
       "atomic:tw-keyword": 7,
       "atomic:bs/vuetify/quasar-util": 3,
@@ -281,7 +283,7 @@
      "id_ratio": 0.19047619047619047,
      "nonauto_id_ratio": 0.19047619047619047,
      "nonhash_class_ratio": 0.9285714285714286,
-     "semantic_class_ratio": 0.9285714285714286,
+     "semantic_class_ratio": 0.9047619047619048,
      "any_class_ratio": 0.9285714285714286,
      "links": 29,
      "link_href_ratio": 1,
@@ -445,12 +447,28 @@
    "unique": 200,
    "tailwindish": 21
   },
-  "signals": []
+  "signals": [],
+  "thirdParty": [
+   "onetrust|^(onetrust-[\\w-]+|optanon-[\\w-]+)$"
+  ],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "tech_run": "run1",
  "class_ctx": {
   "libs": [],
-  "atomicSite": false
+  "atomicSite": false,
+  "third_party": [
+   "onetrust|^(onetrust-[\\w-]+|optanon-[\\w-]+)$"
+  ],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "stability": {
   "r1_r2": {
@@ -550,12 +568,12 @@
     "name_pairs": 42,
     "class_hash_token_change_rate": null,
     "class_hash_token_pairs": 0,
-    "class_library_token_change_rate": null,
-    "class_library_token_pairs": 0,
+    "class_library_token_change_rate": 0,
+    "class_library_token_pairs": 4,
     "class_atomic_token_change_rate": 0,
     "class_atomic_token_pairs": 2,
     "class_semantic_token_change_rate": 0,
-    "class_semantic_token_pairs": 72,
+    "class_semantic_token_pairs": 68,
     "id_auto_change_rate": null,
     "id_auto_pairs": 0,
     "id_semantic_change_rate": 0,

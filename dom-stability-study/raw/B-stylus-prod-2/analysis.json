@@ -1,5 +1,5 @@
 {
- "analysis_version": 1,
+ "analysis_version": 2,
  "site_id": "B-stylus-prod-2",
  "url": "https://ambianic.ai",
  "group": "B",
@@ -17,23 +17,26 @@
      "hash_inst_ratio": 0,
      "hash_uniq": 0,
      "hash_uniq_ratio": 0,
-     "library_inst": 41,
-     "library_inst_ratio": 0.5394736842105263,
-     "library_uniq": 19,
-     "library_uniq_ratio": 0.38,
-     "atomic_inst": 7,
-     "atomic_inst_ratio": 0.09210526315789473,
-     "atomic_uniq": 5,
-     "atomic_uniq_ratio": 0.1,
+     "library_inst": 14,
+     "library_inst_ratio": 0.18421052631578946,
+     "library_uniq": 7,
+     "library_uniq_ratio": 0.14,
+     "atomic_inst": 34,
+     "atomic_inst_ratio": 0.4473684210526316,
+     "atomic_uniq": 17,
+     "atomic_uniq_ratio": 0.34,
      "semantic_inst": 28,
      "semantic_inst_ratio": 0.3684210526315789,
      "semantic_uniq": 26,
      "semantic_uniq_ratio": 0.52,
      "subrules": {
-      "library:bootstrap": 31,
       "semantic:other": 28,
+      "atomic:bs-grid": 19,
       "library:icons:fontawesome": 10,
       "atomic:bs/vuetify/quasar-util": 5,
+      "atomic:tw-keyword": 4,
+      "atomic:bs-grid/helper": 4,
+      "library:bootstrap": 4,
       "atomic:tw-prefix-keyword": 2
      }
     },
@@ -95,21 +98,23 @@
      "hash_inst_ratio": 0,
      "hash_uniq": 0,
      "hash_uniq_ratio": 0,
-     "library_inst": 8,
-     "library_inst_ratio": 0.6153846153846154,
-     "library_uniq": 8,
-     "library_uniq_ratio": 0.6153846153846154,
-     "atomic_inst": 0,
-     "atomic_inst_ratio": 0,
-     "atomic_uniq": 0,
-     "atomic_uniq_ratio": 0,
+     "library_inst": 0,
+     "library_inst_ratio": 0,
+     "library_uniq": 0,
+     "library_uniq_ratio": 0,
+     "atomic_inst": 8,
+     "atomic_inst_ratio": 0.6153846153846154,
+     "atomic_uniq": 8,
+     "atomic_uniq_ratio": 0.6153846153846154,
      "semantic_inst": 5,
      "semantic_inst_ratio": 0.38461538461538464,
      "semantic_uniq": 5,
      "semantic_uniq_ratio": 0.38461538461538464,
      "subrules": {
-      "library:bootstrap": 8,
-      "semantic:other": 5
+      "atomic:bs-grid": 6,
+      "semantic:other": 5,
+      "atomic:tw-keyword": 1,
+      "atomic:bs-grid/helper": 1
      }
     },
     "id": {
@@ -212,23 +217,26 @@
      "hash_inst_ratio": 0,
      "hash_uniq": 0,
      "hash_uniq_ratio": 0,
-     "library_inst": 41,
-     "library_inst_ratio": 0.5394736842105263,
-     "library_uniq": 19,
-     "library_uniq_ratio": 0.38,
-     "atomic_inst": 7,
-     "atomic_inst_ratio": 0.09210526315789473,
-     "atomic_uniq": 5,
-     "atomic_uniq_ratio": 0.1,
+     "library_inst": 14,
+     "library_inst_ratio": 0.18421052631578946,
+     "library_uniq": 7,
+     "library_uniq_ratio": 0.14,
+     "atomic_inst": 34,
+     "atomic_inst_ratio": 0.4473684210526316,
+     "atomic_uniq": 17,
+     "atomic_uniq_ratio": 0.34,
      "semantic_inst": 28,
      "semantic_inst_ratio": 0.3684210526315789,
      "semantic_uniq": 26,
      "semantic_uniq_ratio": 0.52,
      "subrules": {
-      "library:bootstrap": 31,
       "semantic:other": 28,
+      "atomic:bs-grid": 19,
       "library:icons:fontawesome": 10,
       "atomic:bs/vuetify/quasar-util": 5,
+      "atomic:tw-keyword": 4,
+      "atomic:bs-grid/helper": 4,
+      "library:bootstrap": 4,
       "atomic:tw-prefix-keyword": 2
      }
     },
@@ -290,21 +298,23 @@
      "hash_inst_ratio": 0,
      "hash_uniq": 0,
      "hash_uniq_ratio": 0,
-     "library_inst": 8,
-     "library_inst_ratio": 0.6153846153846154,
-     "library_uniq": 8,
-     "library_uniq_ratio": 0.6153846153846154,
-     "atomic_inst": 0,
-     "atomic_inst_ratio": 0,
-     "atomic_uniq": 0,
-     "atomic_uniq_ratio": 0,
+     "library_inst": 0,
+     "library_inst_ratio": 0,
+     "library_uniq": 0,
+     "library_uniq_ratio": 0,
+     "atomic_inst": 8,
+     "atomic_inst_ratio": 0.6153846153846154,
+     "atomic_uniq": 8,
+     "atomic_uniq_ratio": 0.6153846153846154,
      "semantic_inst": 5,
      "semantic_inst_ratio": 0.38461538461538464,
      "semantic_uniq": 5,
      "semantic_uniq_ratio": 0.38461538461538464,
      "subrules": {
-      "library:bootstrap": 8,
-      "semantic:other": 5
+      "atomic:bs-grid": 6,
+      "semantic:other": 5,
+      "atomic:tw-keyword": 1,
+      "atomic:bs-grid/helper": 1
      }
     },
     "id": {
@@ -442,7 +452,13 @@
    "unique": 50,
    "tailwindish": 0
   },
-  "signals": []
+  "signals": [],
+  "thirdParty": [],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "tech_run": "run1",
  "class_ctx": {
@@ -450,7 +466,13 @@
    "bootstrap",
    "icons:fontawesome"
   ],
-  "atomicSite": true
+  "atomicSite": true,
+  "third_party": [],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "stability": {
   "r1_r2": {
@@ -478,10 +500,10 @@
     "name_pairs": 10,
     "class_hash_token_change_rate": null,
     "class_hash_token_pairs": 0,
-    "class_library_token_change_rate": 0,
-    "class_library_token_pairs": 8,
-    "class_atomic_token_change_rate": null,
-    "class_atomic_token_pairs": 0,
+    "class_library_token_change_rate": null,
+    "class_library_token_pairs": 0,
+    "class_atomic_token_change_rate": 0,
+    "class_atomic_token_pairs": 8,
     "class_semantic_token_change_rate": 0,
     "class_semantic_token_pairs": 5,
     "id_auto_change_rate": null,

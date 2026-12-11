@@ -1,5 +1,5 @@
 {
- "analysis_version": 1,
+ "analysis_version": 2,
  "site_id": "B-emotion-react-prod-2",
  "url": "https://www.rookout.com",
  "group": "B",
@@ -17,20 +17,21 @@
      "hash_inst_ratio": 0.0009354536950420954,
      "hash_uniq": 1,
      "hash_uniq_ratio": 0.0045871559633027525,
-     "library_inst": 0,
-     "library_inst_ratio": 0,
-     "library_uniq": 0,
-     "library_uniq_ratio": 0,
+     "library_inst": 137,
+     "library_inst_ratio": 0.12815715622076707,
+     "library_uniq": 66,
+     "library_uniq_ratio": 0.30275229357798167,
      "atomic_inst": 1,
      "atomic_inst_ratio": 0.0009354536950420954,
      "atomic_uniq": 1,
      "atomic_uniq_ratio": 0.0045871559633027525,
-     "semantic_inst": 1067,
-     "semantic_inst_ratio": 0.9981290926099158,
-     "semantic_uniq": 216,
-     "semantic_uniq_ratio": 0.9908256880733946,
+     "semantic_inst": 930,
+     "semantic_inst_ratio": 0.8699719363891487,
+     "semantic_uniq": 150,
+     "semantic_uniq_ratio": 0.6880733944954128,
      "subrules": {
-      "semantic:other": 1067,
+      "semantic:other": 930,
+      "library:onetrust": 137,
       "atomic:bs/vuetify/quasar-util": 1,
       "hash:random-looking": 1
      }
@@ -208,20 +209,21 @@
      "hash_inst_ratio": 0.0009354536950420954,
      "hash_uniq": 1,
      "hash_uniq_ratio": 0.0045871559633027525,
-     "library_inst": 0,
-     "library_inst_ratio": 0,
-     "library_uniq": 0,
-     "library_uniq_ratio": 0,
+     "library_inst": 137,
+     "library_inst_ratio": 0.12815715622076707,
+     "library_uniq": 66,
+     "library_uniq_ratio": 0.30275229357798167,
      "atomic_inst": 1,
      "atomic_inst_ratio": 0.0009354536950420954,
      "atomic_uniq": 1,
      "atomic_uniq_ratio": 0.0045871559633027525,
-     "semantic_inst": 1067,
-     "semantic_inst_ratio": 0.9981290926099158,
-     "semantic_uniq": 216,
-     "semantic_uniq_ratio": 0.9908256880733946,
+     "semantic_inst": 930,
+     "semantic_inst_ratio": 0.8699719363891487,
+     "semantic_uniq": 150,
+     "semantic_uniq_ratio": 0.6880733944954128,
      "subrules": {
-      "semantic:other": 1067,
+      "semantic:other": 930,
+      "library:onetrust": 137,
       "atomic:bs/vuetify/quasar-util": 1,
       "hash:random-looking": 1
      }
@@ -424,14 +426,30 @@
   },
   "signals": [
    "vue-any"
-  ]
+  ],
+  "thirdParty": [
+   "onetrust|^(onetrust-[\\w-]+|optanon-[\\w-]+)$"
+  ],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "tech_run": "run1",
  "class_ctx": {
   "libs": [
    "vue-router"
   ],
-  "atomicSite": false
+  "atomicSite": false,
+  "third_party": [
+   "onetrust|^(onetrust-[\\w-]+|optanon-[\\w-]+)$"
+  ],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "stability": {
   "r1_r2": {

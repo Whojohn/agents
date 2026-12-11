@@ -1,5 +1,5 @@
 {
- "analysis_version": 1,
+ "analysis_version": 2,
  "site_id": "A-lit-prod-2",
  "url": "https://developer.mozilla.org",
  "group": "A",
@@ -35,12 +35,14 @@
     },
     "id": {
      "elements_with_id": 18,
-     "auto": 0,
-     "semantic": 18,
-     "auto_ratio": 0,
-     "semantic_ratio": 1,
+     "auto": 8,
+     "semantic": 10,
+     "auto_ratio": 0.4444444444444444,
+     "semantic_ratio": 0.5555555555555556,
      "subrules": {
-      "semantic:other": 18
+      "semantic:other": 10,
+      "auto:random-segment(>=8)": 5,
+      "auto:random-family": 3
      }
     },
     "inter": {
@@ -114,12 +116,14 @@
     },
     "id": {
      "elements_with_id": 17,
-     "auto": 0,
-     "semantic": 17,
-     "auto_ratio": 0,
-     "semantic_ratio": 1,
+     "auto": 8,
+     "semantic": 9,
+     "auto_ratio": 0.47058823529411764,
+     "semantic_ratio": 0.5294117647058824,
      "subrules": {
-      "semantic:other": 17
+      "semantic:other": 9,
+      "auto:random-segment(>=8)": 5,
+      "auto:random-family": 3
      }
     },
     "inter": {
@@ -254,12 +258,14 @@
     },
     "id": {
      "elements_with_id": 18,
-     "auto": 0,
-     "semantic": 18,
-     "auto_ratio": 0,
-     "semantic_ratio": 1,
+     "auto": 8,
+     "semantic": 10,
+     "auto_ratio": 0.4444444444444444,
+     "semantic_ratio": 0.5555555555555556,
      "subrules": {
-      "semantic:other": 18
+      "semantic:other": 10,
+      "auto:random-segment(>=8)": 7,
+      "auto:random-family": 1
      }
     },
     "inter": {
@@ -333,12 +339,14 @@
     },
     "id": {
      "elements_with_id": 17,
-     "auto": 0,
-     "semantic": 17,
-     "auto_ratio": 0,
-     "semantic_ratio": 1,
+     "auto": 8,
+     "semantic": 9,
+     "auto_ratio": 0.47058823529411764,
+     "semantic_ratio": 0.5294117647058824,
      "subrules": {
-      "semantic:other": 17
+      "semantic:other": 9,
+      "auto:random-segment(>=8)": 7,
+      "auto:random-family": 1
      }
     },
     "inter": {
@@ -485,14 +493,30 @@
   },
   "signals": [
    "webcomponents"
-  ]
+  ],
+  "thirdParty": [],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": [
+    "uid_*"
+   ]
+  }
  },
  "tech_run": "run1",
  "class_ctx": {
   "libs": [
    "stencil"
   ],
-  "atomicSite": false
+  "atomicSite": false,
+  "third_party": [],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": [
+    "uid_*"
+   ]
+  }
  },
  "stability": {
   "r1_r2": {
@@ -526,10 +550,10 @@
     "class_atomic_token_pairs": 0,
     "class_semantic_token_change_rate": 0,
     "class_semantic_token_pairs": 143,
-    "id_auto_change_rate": null,
-    "id_auto_pairs": 0,
-    "id_semantic_change_rate": 0.47058823529411764,
-    "id_semantic_pairs": 17,
+    "id_auto_change_rate": 1,
+    "id_auto_pairs": 8,
+    "id_semantic_change_rate": 0,
+    "id_semantic_pairs": 9,
     "examples": [
      {
       "k": "button|HTML|#0",

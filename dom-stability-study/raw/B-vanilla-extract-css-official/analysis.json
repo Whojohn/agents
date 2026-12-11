@@ -1,5 +1,5 @@
 {
- "analysis_version": 1,
+ "analysis_version": 2,
  "site_id": "B-vanilla-extract-css-official",
  "url": "https://vanilla-extract.style",
  "group": "B",
@@ -17,21 +17,22 @@
      "hash_inst_ratio": 0.9761698440207972,
      "hash_uniq": 166,
      "hash_uniq_ratio": 0.8783068783068783,
-     "library_inst": 0,
-     "library_inst_ratio": 0,
-     "library_uniq": 0,
-     "library_uniq_ratio": 0,
+     "library_inst": 9,
+     "library_inst_ratio": 0.00389948006932409,
+     "library_uniq": 8,
+     "library_uniq_ratio": 0.042328042328042326,
      "atomic_inst": 0,
      "atomic_inst_ratio": 0,
      "atomic_uniq": 0,
      "atomic_uniq_ratio": 0,
-     "semantic_inst": 55,
-     "semantic_inst_ratio": 0.023830155979202773,
-     "semantic_uniq": 23,
-     "semantic_uniq_ratio": 0.12169312169312169,
+     "semantic_inst": 46,
+     "semantic_inst_ratio": 0.01993067590987868,
+     "semantic_uniq": 15,
+     "semantic_uniq_ratio": 0.07936507936507936,
      "subrules": {
       "hash:random-looking": 2253,
-      "semantic:other": 55
+      "semantic:other": 46,
+      "library:docsearch": 9
      }
     },
     "id": {
@@ -63,7 +64,7 @@
      "id_ratio": 0,
      "nonauto_id_ratio": 0,
      "nonhash_class_ratio": 0.06779661016949153,
-     "semantic_class_ratio": 0.06779661016949153,
+     "semantic_class_ratio": 0.05084745762711865,
      "any_class_ratio": 1,
      "links": 57,
      "link_href_ratio": 1,
@@ -189,21 +190,22 @@
      "hash_inst_ratio": 0.9761698440207972,
      "hash_uniq": 166,
      "hash_uniq_ratio": 0.8783068783068783,
-     "library_inst": 0,
-     "library_inst_ratio": 0,
-     "library_uniq": 0,
-     "library_uniq_ratio": 0,
+     "library_inst": 9,
+     "library_inst_ratio": 0.00389948006932409,
+     "library_uniq": 8,
+     "library_uniq_ratio": 0.042328042328042326,
      "atomic_inst": 0,
      "atomic_inst_ratio": 0,
      "atomic_uniq": 0,
      "atomic_uniq_ratio": 0,
-     "semantic_inst": 55,
-     "semantic_inst_ratio": 0.023830155979202773,
-     "semantic_uniq": 23,
-     "semantic_uniq_ratio": 0.12169312169312169,
+     "semantic_inst": 46,
+     "semantic_inst_ratio": 0.01993067590987868,
+     "semantic_uniq": 15,
+     "semantic_uniq_ratio": 0.07936507936507936,
      "subrules": {
       "hash:random-looking": 2253,
-      "semantic:other": 55
+      "semantic:other": 46,
+      "library:docsearch": 9
      }
     },
     "id": {
@@ -235,7 +237,7 @@
      "id_ratio": 0,
      "nonauto_id_ratio": 0,
      "nonhash_class_ratio": 0.06779661016949153,
-     "semantic_class_ratio": 0.06779661016949153,
+     "semantic_class_ratio": 0.05084745762711865,
      "any_class_ratio": 1,
      "links": 57,
      "link_href_ratio": 1,
@@ -398,14 +400,26 @@
   },
   "signals": [
    "webcomponents"
-  ]
+  ],
+  "thirdParty": [],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "tech_run": "run1",
  "class_ctx": {
   "libs": [
    "stencil"
   ],
-  "atomicSite": false
+  "atomicSite": false,
+  "third_party": [],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "stability": {
   "r1_r2": {
@@ -505,12 +519,12 @@
     "name_pairs": 59,
     "class_hash_token_change_rate": 0,
     "class_hash_token_pairs": 513,
-    "class_library_token_change_rate": null,
-    "class_library_token_pairs": 0,
+    "class_library_token_change_rate": 0,
+    "class_library_token_pairs": 2,
     "class_atomic_token_change_rate": null,
     "class_atomic_token_pairs": 0,
     "class_semantic_token_change_rate": 0,
-    "class_semantic_token_pairs": 7,
+    "class_semantic_token_pairs": 5,
     "id_auto_change_rate": null,
     "id_auto_pairs": 0,
     "id_semantic_change_rate": null,

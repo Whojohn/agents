@@ -1,0 +1,458 @@
+[2026-12-11T03:35:34.970Z] START sites=108 concurrency=3 raw=raw file=data/sites.csv
+[2026-12-11T03:35:35.035Z] A-react-official run1 start
+[2026-12-11T03:35:35.050Z] A-react-prod-1 run1 start
+[2026-12-11T03:35:35.074Z] A-react-prod-2 run1 start
+[2026-12-11T03:35:44.566Z] A-react-official run2 start
+[2026-12-11T03:35:45.142Z] A-react-prod-2 run2 start
+[2026-12-11T03:35:45.175Z] A-react-prod-1 run2 start
+[2026-12-11T03:35:53.177Z] A-react-official run3 start
+[2026-12-11T03:35:54.240Z] A-react-prod-1 run3 start
+[2026-12-11T03:35:54.623Z] A-react-prod-2 run3 start
+[2026-12-11T03:36:00.951Z] A-react-prod-2 DONE status=ok run3=not_spa 26s 
+[2026-12-11T03:36:01.035Z] A-next-official run1 start
+[2026-12-11T03:36:03.075Z] A-react-official DONE status=ok run3=ok 28s 
+[2026-12-11T03:36:03.180Z] A-next-prod-1 run1 start
+[2026-12-11T03:36:04.864Z] A-react-prod-1 DONE status=ok run3=ok 30s 
+[2026-12-11T03:36:04.926Z] A-next-prod-2 run1 start
+[2026-12-11T03:36:11.181Z] A-next-official run2 start
+[2026-12-11T03:36:12.531Z] A-next-prod-1 run2 start
+[2026-12-11T03:36:14.061Z] A-next-prod-2 run2 start
+[2026-12-11T03:36:20.569Z] A-next-official run3 start
+[2026-12-11T03:36:21.529Z] A-next-prod-1 run3 start
+[2026-12-11T03:36:22.985Z] A-next-prod-2 run3 start
+[2026-12-11T03:36:25.491Z] A-next-prod-1 DONE status=ok run3=no_nav_link 22s 
+[2026-12-11T03:36:25.553Z] A-preact-official run1 start
+[2026-12-11T03:36:31.324Z] A-next-official DONE status=ok run3=ok 30s 
+[2026-12-11T03:36:31.420Z] A-preact-prod-1 run1 start
+[2026-12-11T03:36:34.003Z] A-preact-official run2 start
+[2026-12-11T03:36:43.206Z] A-preact-official run3 start
+[2026-12-11T03:36:52.703Z] A-preact-official DONE status=ok run3=ok 27s 
+[2026-12-11T03:36:52.864Z] A-preact-prod-2 run1 start
+[2026-12-11T03:36:56.677Z] A-next-prod-2 DONE status=ok run3=nav_click_failed 52s 
+[2026-12-11T03:36:56.765Z] A-vue-official run1 start
+[2026-12-11T03:37:02.035Z] A-preact-prod-2 run2 start
+[2026-12-11T03:37:06.156Z] A-vue-official run2 start
+[2026-12-11T03:37:11.081Z] A-preact-prod-2 run3 start
+[2026-12-11T03:37:11.189Z] A-preact-prod-1 run2 start
+[2026-12-11T03:37:15.075Z] A-vue-official run3 start
+[2026-12-11T03:37:19.188Z] A-vue-official DONE status=ok run3=no_nav_link 22s 
+[2026-12-11T03:37:19.263Z] A-vue-prod-1 run1 start
+[2026-12-11T03:37:30.136Z] A-vue-prod-1 run2 start
+[2026-12-11T03:37:32.124Z] A-preact-prod-2 DONE status=ok run3=not_spa 39s 
+[2026-12-11T03:37:32.227Z] A-vue-prod-2 run1 start
+[2026-12-11T03:37:38.988Z] A-vue-prod-2 DONE status=blocked run3=- 7s reason=captcha_iframe:https://www.recaptcha.net/recaptcha/api2/bframe?hl=en&v=iIMlVqyIGPIhVKfa-y7tyNNN
+[2026-12-11T03:37:39.034Z] A-jquery-official run1 start
+[2026-12-11T03:37:41.072Z] A-vue-prod-1 run3 start
+[2026-12-11T03:37:47.484Z] A-jquery-official run2 start
+[2026-12-11T03:37:50.867Z] A-preact-prod-1 run3 start
+[2026-12-11T03:37:55.739Z] A-jquery-official run3 start
+[2026-12-11T03:38:01.666Z] A-jquery-official DONE status=ok run3=not_spa 23s 
+[2026-12-11T03:38:01.716Z] A-jquery-prod-1 run1 start
+[2026-12-11T03:38:04.402Z] A-vue-prod-1 DONE status=ok run3=not_spa 45s 
+[2026-12-11T03:38:04.480Z] A-jquery-prod-2 run1 start
+[2026-12-11T03:38:10.777Z] A-jquery-prod-1 run2 start
+[2026-12-11T03:38:13.439Z] A-jquery-prod-2 run2 start
+[2026-12-11T03:38:19.341Z] A-jquery-prod-1 run3 start
+[2026-12-11T03:38:22.214Z] A-jquery-prod-2 run3 start
+[2026-12-11T03:38:25.246Z] A-jquery-prod-1 DONE status=ok run3=not_spa 24s 
+[2026-12-11T03:38:25.317Z] A-tanstack-react-start-official run1 start
+[2026-12-11T03:38:25.916Z] A-jquery-prod-2 DONE status=ok run3=no_nav_link 22s 
+[2026-12-11T03:38:25.994Z] A-tanstack-react-start-prod-1 run1 start
+[2026-12-11T03:38:35.858Z] A-tanstack-react-start-official run2 start
+[2026-12-11T03:38:36.948Z] A-tanstack-react-start-prod-1 run2 start
+[2026-12-11T03:38:47.004Z] A-tanstack-react-start-official run3 start
+[2026-12-11T03:38:47.444Z] A-tanstack-react-start-prod-1 run3 start
+[2026-12-11T03:38:58.715Z] A-tanstack-react-start-prod-1 DONE status=ok run3=ok 33s 
+[2026-12-11T03:38:58.865Z] A-tanstack-react-start-prod-2 run1 start
+[2026-12-11T03:39:00.135Z] A-preact-prod-1 DONE status=ok run3=ok 149s 
+[2026-12-11T03:39:00.274Z] A-solid-js-official run1 start
+[2026-12-11T03:39:02.216Z] A-tanstack-react-start-official DONE status=ok run3=ok 37s 
+[2026-12-11T03:39:02.301Z] A-solid-js-prod-1 run1 start
+[2026-12-11T03:39:09.531Z] A-solid-js-official run2 start
+[2026-12-11T03:39:18.362Z] A-tanstack-react-start-prod-2 run2 start
+[2026-12-11T03:39:18.937Z] A-solid-js-official run3 start
+[2026-12-11T03:39:28.267Z] A-solid-js-official DONE status=ok run3=ok 28s 
+[2026-12-11T03:39:28.365Z] A-solid-js-prod-2 run1 start
+[2026-12-11T03:39:36.358Z] A-tanstack-react-start-prod-2 run3 start
+[2026-12-11T03:39:36.843Z] A-solid-js-prod-2 run2 start
+[2026-12-11T03:39:43.158Z] A-solid-js-prod-1 run2 start
+[2026-12-11T03:39:45.400Z] A-solid-js-prod-2 run3 start
+[2026-12-11T03:39:48.488Z] A-solid-js-prod-2 DONE status=ok run3=no_nav_link 20s 
+[2026-12-11T03:39:48.582Z] A-astro-official run1 start
+[2026-12-11T03:39:57.666Z] A-astro-official run2 start
+[2026-12-11T03:40:06.338Z] A-astro-official run3 start
+[2026-12-11T03:40:12.921Z] A-astro-official DONE status=ok run3=not_spa 24s 
+[2026-12-11T03:40:13.049Z] A-astro-prod-1 run1 start
+[2026-12-11T03:40:19.147Z] A-tanstack-react-start-prod-2 DONE status=ok run3=nav_click_failed 80s 
+[2026-12-11T03:40:19.209Z] A-astro-prod-2 run1 start
+[2026-12-11T03:40:23.966Z] A-solid-js-prod-1 run3 start
+[2026-12-11T03:40:25.407Z] A-astro-prod-1 run2 start
+[2026-12-11T03:40:28.703Z] A-astro-prod-2 run2 start
+[2026-12-11T03:40:36.844Z] A-astro-prod-1 run3 start
+[2026-12-11T03:40:38.406Z] A-astro-prod-2 run3 start
+[2026-12-11T03:40:59.749Z] A-astro-prod-2 DONE status=ok run3=not_spa 41s 
+[2026-12-11T03:40:59.863Z] A-svelte-official run1 start
+[2026-12-11T03:41:12.902Z] A-astro-prod-1 DONE status=ok run3=nav_click_failed 60s 
+[2026-12-11T03:41:12.961Z] A-svelte-prod-1 run1 start
+[2026-12-11T03:41:22.173Z] A-svelte-prod-1 run2 start
+[2026-12-11T03:41:31.305Z] A-svelte-prod-1 run3 start
+[2026-12-11T03:41:32.989Z] A-solid-js-prod-1 DONE status=ok run3=ok 151s 
+[2026-12-11T03:41:33.029Z] A-svelte-prod-2 run1 start
+[2026-12-11T03:41:37.974Z] A-svelte-official run2 start
+[2026-12-11T03:41:41.063Z] A-svelte-prod-1 DONE status=ok run3=ok 28s 
+[2026-12-11T03:41:41.111Z] A-lit-official run1 start
+[2026-12-11T03:41:43.047Z] A-svelte-prod-2 run2 start
+[2026-12-11T03:41:49.717Z] A-lit-official run2 start
+[2026-12-11T03:41:52.677Z] A-svelte-prod-2 run3 start
+[2026-12-11T03:41:58.158Z] A-lit-official run3 start
+[2026-12-11T03:42:06.565Z] A-lit-official DONE status=ok run3=not_spa 25s 
+[2026-12-11T03:42:06.622Z] A-lit-prod-1 run1 start
+[2026-12-11T03:42:14.911Z] A-lit-prod-1 run2 start
+[2026-12-11T03:42:15.945Z] A-svelte-official run3 start
+[2026-12-11T03:42:18.654Z] A-svelte-prod-2 DONE status=ok run3=ok 46s 
+[2026-12-11T03:42:18.722Z] A-lit-prod-2 run1 start
+[2026-12-11T03:42:22.929Z] A-lit-prod-1 run3 start
+[2026-12-11T03:42:28.227Z] A-lit-prod-2 run2 start
+[2026-12-11T03:42:37.571Z] A-lit-prod-2 run3 start
+[2026-12-11T03:42:43.380Z] A-lit-prod-1 DONE status=ok run3=not_spa 37s 
+[2026-12-11T03:42:43.442Z] A-angular-core-official run1 start
+[2026-12-11T03:42:45.674Z] A-lit-prod-2 DONE status=ok run3=not_spa 27s 
+[2026-12-11T03:42:45.738Z] A-angular-core-prod-1 run1 start
+[2026-12-11T03:42:55.400Z] A-angular-core-prod-1 run2 start
+[2026-12-11T03:43:04.820Z] A-angular-core-prod-1 run3 start
+[2026-12-11T03:43:08.574Z] A-angular-core-prod-1 DONE status=ok run3=no_nav_link 23s 
+[2026-12-11T03:43:08.666Z] A-angular-core-prod-2 run1 start
+[2026-12-11T03:43:08.865Z] A-svelte-official DONE status=ok run3=ok 129s 
+[2026-12-11T03:43:08.942Z] B-tailwindcss-official run1 start
+[2026-12-11T03:43:19.539Z] B-tailwindcss-official run2 start
+[2026-12-11T03:43:20.476Z] A-angular-core-prod-2 run2 start
+[2026-12-11T03:43:23.742Z] A-angular-core-official run2 start
+[2026-12-11T03:43:29.343Z] B-tailwindcss-official run3 start
+[2026-12-11T03:43:31.802Z] A-angular-core-prod-2 run3 start
+[2026-12-11T03:43:33.634Z] A-angular-core-official run3 start
+[2026-12-11T03:43:36.611Z] A-angular-core-prod-2 DONE status=ok run3=no_nav_link 28s 
+[2026-12-11T03:43:36.693Z] B-tailwindcss-prod-1 run1 start
+[2026-12-11T03:43:41.827Z] B-tailwindcss-official DONE status=ok run3=ok 33s 
+[2026-12-11T03:43:41.926Z] B-tailwindcss-prod-2 run1 start
+[2026-12-11T03:43:44.567Z] A-angular-core-official DONE status=ok run3=ok 61s 
+[2026-12-11T03:43:44.628Z] B-styled-jsx-official run1 start
+[2026-12-11T03:43:49.130Z] B-tailwindcss-prod-1 run2 start
+[2026-12-11T03:43:56.669Z] B-styled-jsx-official run2 start
+[2026-12-11T03:44:01.322Z] B-tailwindcss-prod-1 run3 start
+[2026-12-11T03:44:07.463Z] B-styled-jsx-official run3 start
+[2026-12-11T03:44:11.983Z] B-tailwindcss-prod-2 run2 start
+[2026-12-11T03:44:18.871Z] B-styled-jsx-official DONE status=ok run3=not_spa 34s 
+[2026-12-11T03:44:19.006Z] B-styled-jsx-prod-1 run1 start
+[2026-12-11T03:44:25.100Z] B-tailwindcss-prod-1 DONE status=ok run3=not_spa 48s 
+[2026-12-11T03:44:25.252Z] B-styled-jsx-prod-2 run1 start
+[2026-12-11T03:44:31.323Z] B-styled-jsx-prod-1 run2 start
+[2026-12-11T03:44:35.402Z] B-tailwindcss-prod-2 run3 start
+[2026-12-11T03:44:37.628Z] B-styled-jsx-prod-2 run2 start
+[2026-12-11T03:44:41.397Z] B-styled-jsx-prod-1 run3 start
+[2026-12-11T03:44:49.729Z] B-styled-jsx-prod-2 run3 start
+[2026-12-11T03:44:51.610Z] B-styled-jsx-prod-1 DONE status=ok run3=ok 33s 
+[2026-12-11T03:44:51.675Z] B-sass-official run1 start
+[2026-12-11T03:45:00.572Z] B-sass-official run2 start
+[2026-12-11T03:45:09.303Z] B-sass-official run3 start
+[2026-12-11T03:45:15.837Z] B-sass-official DONE status=ok run3=not_spa 24s 
+[2026-12-11T03:45:15.905Z] B-sass-prod-1 run1 start
+[2026-12-11T03:45:26.636Z] B-styled-jsx-prod-2 DONE status=ok run3=nav_click_failed 61s 
+[2026-12-11T03:45:26.689Z] B-sass-prod-2 run1 start
+[2026-12-11T03:45:27.830Z] B-tailwindcss-prod-2 DONE status=ok run3=ok 106s 
+[2026-12-11T03:45:27.940Z] B-emotion-react-official run1 start
+[2026-12-11T03:45:37.280Z] B-sass-prod-2 run2 start
+[2026-12-11T03:45:37.685Z] B-emotion-react-official run2 start
+[2026-12-11T03:45:40.126Z] B-sass-prod-1 run2 start
+[2026-12-11T03:45:46.584Z] B-emotion-react-official run3 start
+[2026-12-11T03:45:47.619Z] B-sass-prod-2 run3 start
+[2026-12-11T03:45:54.901Z] B-sass-prod-2 DONE status=ok run3=not_spa 28s 
+[2026-12-11T03:45:54.935Z] B-emotion-react-prod-1 run1 start
+[2026-12-11T03:46:00.768Z] B-emotion-react-official DONE status=ok run3=not_spa 33s 
+[2026-12-11T03:46:00.816Z] B-emotion-react-prod-2 run1 start
+[2026-12-11T03:46:03.632Z] B-sass-prod-1 run3 start
+[2026-12-11T03:46:05.664Z] B-emotion-react-prod-1 run2 start
+[2026-12-11T03:46:15.562Z] B-emotion-react-prod-2 run2 start
+[2026-12-11T03:46:16.536Z] B-emotion-react-prod-1 run3 start
+[2026-12-11T03:46:22.128Z] B-sass-prod-1 DONE status=ok run3=no_nav_link 66s 
+[2026-12-11T03:46:22.194Z] B-goober-official run1 start
+[2026-12-11T03:46:29.865Z] B-emotion-react-prod-2 run3 start
+[2026-12-11T03:46:30.525Z] B-goober-official run2 start
+[2026-12-11T03:46:39.113Z] B-goober-official run3 start
+[2026-12-11T03:46:42.122Z] B-goober-official DONE status=ok run3=no_nav_link 20s 
+[2026-12-11T03:46:42.189Z] B-goober-prod-1 run1 start
+[2026-12-11T03:46:55.497Z] B-emotion-react-prod-2 DONE status=ok run3=not_spa 55s 
+[2026-12-11T03:46:55.570Z] B-goober-prod-2 run1 start
+[2026-12-11T03:47:01.382Z] B-goober-prod-1 run2 start
+[2026-12-11T03:47:01.641Z] B-emotion-react-prod-1 DONE status=ok run3=ok 67s 
+[2026-12-11T03:47:01.755Z] B-styled-components-official run1 start
+[2026-12-11T03:47:07.044Z] B-goober-prod-2 run2 start
+[2026-12-11T03:47:11.331Z] B-styled-components-official run2 start
+[2026-12-11T03:47:13.171Z] B-goober-prod-1 run3 start
+[2026-12-11T03:47:16.377Z] B-goober-prod-2 run3 start
+[2026-12-11T03:47:19.877Z] B-goober-prod-1 DONE status=ok run3=not_spa 38s 
+[2026-12-11T03:47:19.922Z] B-styled-components-prod-1 run1 start
+[2026-12-11T03:47:20.179Z] B-goober-prod-2 DONE status=ok run3=no_nav_link 25s 
+[2026-12-11T03:47:20.221Z] B-styled-components-prod-2 run1 start
+[2026-12-11T03:47:20.820Z] B-styled-components-official run3 start
+[2026-12-11T03:47:32.103Z] B-styled-components-official DONE status=ok run3=ok 30s 
+[2026-12-11T03:47:32.183Z] B-bootstrap-official run1 start
+[2026-12-11T03:47:33.248Z] B-styled-components-prod-1 run2 start
+[2026-12-11T03:47:36.681Z] B-styled-components-prod-2 run2 start
+[2026-12-11T03:47:41.840Z] B-bootstrap-official run2 start
+[2026-12-11T03:47:46.908Z] B-styled-components-prod-1 run3 start
+[2026-12-11T03:47:50.870Z] B-bootstrap-official run3 start
+[2026-12-11T03:47:50.970Z] B-styled-components-prod-2 run3 start
+[2026-12-11T03:47:57.758Z] B-bootstrap-official DONE status=ok run3=not_spa 26s 
+[2026-12-11T03:47:57.800Z] B-bootstrap-prod-1 run1 start
+[2026-12-11T03:48:03.137Z] B-styled-components-prod-1 DONE status=ok run3=nav_click_failed 43s 
+[2026-12-11T03:48:03.219Z] B-bootstrap-prod-2 run1 start
+[2026-12-11T03:48:13.150Z] B-styled-components-prod-2 DONE status=ok run3=not_spa 53s 
+[2026-12-11T03:48:13.164Z] B-bootstrap-prod-2 run2 start
+[2026-12-11T03:48:13.196Z] B-less-official run1 start
+[2026-12-11T03:48:17.692Z] B-bootstrap-prod-1 run2 start
+[2026-12-11T03:48:22.227Z] B-bootstrap-prod-2 run3 start
+[2026-12-11T03:48:22.289Z] B-less-official run2 start
+[2026-12-11T03:48:31.737Z] B-less-official run3 start
+[2026-12-11T03:48:38.709Z] B-less-official DONE status=ok run3=not_spa 26s 
+[2026-12-11T03:48:38.766Z] B-less-prod-1 run1 start
+[2026-12-11T03:48:40.866Z] B-bootstrap-prod-1 run3 start
+[2026-12-11T03:48:44.708Z] B-bootstrap-prod-2 DONE status=ok run3=not_spa 42s 
+[2026-12-11T03:48:44.770Z] B-less-prod-2 run1 start
+[2026-12-11T03:48:48.192Z] B-less-prod-1 run2 start
+[2026-12-11T03:48:57.533Z] B-less-prod-1 run3 start
+[2026-12-11T03:48:58.708Z] B-less-prod-2 run2 start
+[2026-12-11T03:49:04.214Z] B-less-prod-1 DONE status=ok run3=not_spa 25s 
+[2026-12-11T03:49:04.278Z] B-stylus-official run1 start
+[2026-12-11T03:49:08.500Z] B-bootstrap-prod-1 DONE status=ok run3=not_spa 71s 
+[2026-12-11T03:49:08.557Z] B-stylus-prod-1 run1 start
+[2026-12-11T03:49:13.248Z] B-less-prod-2 run3 start
+[2026-12-11T03:49:13.321Z] B-stylus-official run2 start
+[2026-12-11T03:49:17.836Z] B-stylus-prod-1 run2 start
+[2026-12-11T03:49:21.968Z] B-stylus-official run3 start
+[2026-12-11T03:49:27.349Z] B-stylus-prod-1 run3 start
+[2026-12-11T03:49:30.960Z] B-stylus-official DONE status=ok run3=ok 27s 
+[2026-12-11T03:49:31.021Z] B-stylus-prod-2 run1 start
+[2026-12-11T03:49:37.037Z] B-stylus-prod-1 DONE status=ok run3=ok 29s 
+[2026-12-11T03:49:37.097Z] B-vanilla-extract-css-official run1 start
+[2026-12-11T03:49:40.026Z] B-stylus-prod-2 run2 start
+[2026-12-11T03:49:40.749Z] B-less-prod-2 DONE status=ok run3=not_spa 56s 
+[2026-12-11T03:49:40.799Z] B-vanilla-extract-css-prod-1 run1 start
+[2026-12-11T03:49:46.698Z] B-vanilla-extract-css-official run2 start
+[2026-12-11T03:49:48.827Z] B-stylus-prod-2 run3 start
+[2026-12-11T03:49:55.306Z] B-stylus-prod-2 DONE status=ok run3=not_spa 24s 
+[2026-12-11T03:49:55.341Z] B-vanilla-extract-css-prod-2 run1 start
+[2026-12-11T03:49:55.958Z] B-vanilla-extract-css-official run3 start
+[2026-12-11T03:49:58.414Z] B-vanilla-extract-css-prod-1 run2 start
+[2026-12-11T03:49:59.481Z] B-vanilla-extract-css-official DONE status=ok run3=no_nav_link 22s 
+[2026-12-11T03:49:59.552Z] B-jss-official run1 start
+[2026-12-11T03:50:04.569Z] B-vanilla-extract-css-prod-2 run2 start
+[2026-12-11T03:50:08.834Z] B-jss-official run2 start
+[2026-12-11T03:50:12.977Z] B-vanilla-extract-css-prod-2 run3 start
+[2026-12-11T03:50:16.045Z] B-vanilla-extract-css-prod-2 DONE status=ok run3=no_nav_link 21s 
+[2026-12-11T03:50:16.087Z] B-jss-prod-1 run1 start
+[2026-12-11T03:50:16.115Z] B-vanilla-extract-css-prod-1 run3 start
+[2026-12-11T03:50:17.526Z] B-jss-official run3 start
+[2026-12-11T03:50:26.215Z] B-jss-official DONE status=ok run3=ok 27s 
+[2026-12-11T03:50:26.262Z] B-jss-prod-2 run1 start
+[2026-12-11T03:50:26.478Z] B-jss-prod-1 run2 start
+[2026-12-11T03:50:35.658Z] B-jss-prod-2 run2 start
+[2026-12-11T03:50:40.028Z] B-vanilla-extract-css-prod-1 DONE status=ok run3=ok 59s 
+[2026-12-11T03:50:40.137Z] C-radix-ui-react-dialog-official run1 start
+[2026-12-11T03:50:44.237Z] B-jss-prod-1 run3 start
+[2026-12-11T03:50:44.745Z] B-jss-prod-2 run3 start
+[2026-12-11T03:50:48.841Z] B-jss-prod-1 DONE status=ok run3=no_nav_link 33s 
+[2026-12-11T03:50:48.892Z] C-radix-ui-react-dialog-prod-1 run1 start
+[2026-12-11T03:50:52.318Z] C-radix-ui-react-dialog-official run2 start
+[2026-12-11T03:50:57.284Z] B-jss-prod-2 DONE status=ok run3=ok 31s 
+[2026-12-11T03:50:57.323Z] C-radix-ui-react-dialog-prod-2 run1 start
+[2026-12-11T03:50:58.591Z] C-radix-ui-react-dialog-prod-1 run2 start
+[2026-12-11T03:51:04.224Z] C-radix-ui-react-dialog-official run3 start
+[2026-12-11T03:51:08.229Z] C-radix-ui-react-dialog-prod-1 run3 start
+[2026-12-11T03:51:09.010Z] C-radix-ui-react-dialog-prod-2 run2 start
+[2026-12-11T03:51:10.159Z] C-radix-ui-react-dialog-official DONE status=ok run3=no_nav_link 30s 
+[2026-12-11T03:51:10.229Z] C-base-ui-react-official run1 start
+[2026-12-11T03:51:12.361Z] C-radix-ui-react-dialog-prod-1 DONE status=ok run3=no_nav_link 24s 
+[2026-12-11T03:51:12.426Z] C-base-ui-react-prod-1 run1 start
+[2026-12-11T03:51:19.312Z] C-base-ui-react-official run2 start
+[2026-12-11T03:51:20.123Z] C-radix-ui-react-dialog-prod-2 run3 start
+[2026-12-11T03:51:27.759Z] C-base-ui-react-official run3 start
+[2026-12-11T03:51:31.829Z] C-radix-ui-react-dialog-prod-2 DONE status=ok run3=ok 35s 
+[2026-12-11T03:51:31.969Z] C-base-ui-react-prod-2 run1 start
+[2026-12-11T03:51:40.471Z] C-base-ui-react-prod-2 run2 start
+[2026-12-11T03:51:41.224Z] C-base-ui-react-official DONE status=ok run3=not_spa 31s 
+[2026-12-11T03:51:41.269Z] C-mui-material-official run1 start
+[2026-12-11T03:51:48.668Z] C-base-ui-react-prod-2 run3 start
+[2026-12-11T03:51:50.845Z] C-mui-material-official run2 start
+[2026-12-11T03:51:51.570Z] C-base-ui-react-prod-2 DONE status=ok run3=no_nav_link 20s 
+[2026-12-11T03:51:51.636Z] C-mui-material-prod-1 run1 start
+[2026-12-11T03:51:52.445Z] C-base-ui-react-prod-1 run2 start
+[2026-12-11T03:52:00.523Z] C-mui-material-official run3 start
+[2026-12-11T03:52:03.167Z] C-mui-material-prod-1 run2 start
+[2026-12-11T03:52:09.225Z] C-mui-material-official DONE status=ok run3=ok 28s 
+[2026-12-11T03:52:09.298Z] C-mui-material-prod-2 run1 start
+[2026-12-11T03:52:13.299Z] C-mui-material-prod-1 run3 start
+[2026-12-11T03:52:20.903Z] C-mui-material-prod-2 run2 start
+[2026-12-11T03:52:31.825Z] C-mui-material-prod-2 run3 start
+[2026-12-11T03:52:32.184Z] C-base-ui-react-prod-1 run3 start
+[2026-12-11T03:52:35.895Z] C-mui-material-prod-1 DONE status=ok run3=not_spa 44s 
+[2026-12-11T03:52:35.974Z] C-headlessui-react-official run1 start
+[2026-12-11T03:52:40.318Z] C-mui-material-prod-2 DONE status=ok run3=not_spa 31s 
+[2026-12-11T03:52:40.357Z] C-headlessui-react-prod-1 run1 start
+[2026-12-11T03:52:44.652Z] C-headlessui-react-official run2 start
+[2026-12-11T03:52:48.779Z] C-headlessui-react-prod-1 run2 start
+[2026-12-11T03:52:53.111Z] C-headlessui-react-official run3 start
+[2026-12-11T03:52:56.429Z] C-headlessui-react-official DONE status=ok run3=no_nav_link 21s 
+[2026-12-11T03:52:56.485Z] C-headlessui-react-prod-2 run1 start
+[2026-12-11T03:52:57.214Z] C-headlessui-react-prod-1 run3 start
+[2026-12-11T03:53:00.614Z] C-headlessui-react-prod-1 DONE status=ok run3=no_nav_link 20s 
+[2026-12-11T03:53:00.669Z] C-react-aria-components-official run1 start
+[2026-12-11T03:53:05.667Z] C-base-ui-react-prod-1 DONE status=ok run3=no_nav_link 113s 
+[2026-12-11T03:53:05.734Z] C-react-aria-components-prod-1 run1 start
+[2026-12-11T03:53:06.538Z] C-headlessui-react-prod-2 run2 start
+[2026-12-11T03:53:10.918Z] C-react-aria-components-official run2 start
+[2026-12-11T03:53:14.927Z] C-react-aria-components-prod-1 run2 start
+[2026-12-11T03:53:16.298Z] C-headlessui-react-prod-2 run3 start
+[2026-12-11T03:53:20.472Z] C-react-aria-components-official run3 start
+[2026-12-11T03:53:23.664Z] C-react-aria-components-prod-1 run3 start
+[2026-12-11T03:53:27.195Z] C-react-aria-components-prod-1 DONE status=ok run3=no_nav_link 22s 
+[2026-12-11T03:53:27.257Z] C-react-aria-components-prod-2 run1 start
+[2026-12-11T03:53:30.395Z] C-headlessui-react-prod-2 DONE status=ok run3=ok 34s 
+[2026-12-11T03:53:30.608Z] C-kobalte-core-official run1 start
+[2026-12-11T03:53:30.928Z] C-react-aria-components-official DONE status=ok run3=ok 30s 
+[2026-12-11T03:53:31.071Z] C-kobalte-core-prod-1 run1 start
+[2026-12-11T03:53:37.305Z] C-react-aria-components-prod-2 run2 start
+[2026-12-11T03:53:39.799Z] C-kobalte-core-official run2 start
+[2026-12-11T03:53:43.199Z] C-kobalte-core-prod-1 run2 start
+[2026-12-11T03:53:47.004Z] C-react-aria-components-prod-2 run3 start
+[2026-12-11T03:53:48.198Z] C-kobalte-core-official run3 start
+[2026-12-11T03:53:51.874Z] C-react-aria-components-prod-2 DONE status=ok run3=no_nav_link 25s 
+[2026-12-11T03:53:51.938Z] C-kobalte-core-prod-2 run1 start
+[2026-12-11T03:53:54.515Z] C-kobalte-core-prod-1 run3 start
+[2026-12-11T03:53:56.615Z] C-kobalte-core-official DONE status=ok run3=ok 26s 
+[2026-12-11T03:53:56.665Z] C-antd-official run1 start
+[2026-12-11T03:54:00.344Z] C-kobalte-core-prod-2 run2 start
+[2026-12-11T03:54:02.615Z] C-kobalte-core-prod-1 DONE status=ok run3=no_nav_link 32s 
+[2026-12-11T03:54:02.686Z] C-antd-prod-1 run1 start
+[2026-12-11T03:54:08.903Z] C-kobalte-core-prod-2 run3 start
+[2026-12-11T03:54:08.912Z] C-antd-official run2 start
+[2026-12-11T03:54:12.256Z] C-kobalte-core-prod-2 DONE status=ok run3=no_nav_link 20s 
+[2026-12-11T03:54:12.292Z] C-antd-prod-2 run1 start
+[2026-12-11T03:54:19.762Z] C-antd-prod-1 run2 start
+[2026-12-11T03:54:20.317Z] C-antd-official run3 start
+[2026-12-11T03:54:32.221Z] C-antd-prod-2 run2 start
+[2026-12-11T03:54:32.798Z] C-antd-official DONE status=ok run3=ok 36s 
+[2026-12-11T03:54:32.866Z] C-mantine-core-official run1 start
+[2026-12-11T03:54:35.923Z] C-antd-prod-1 run3 start
+[2026-12-11T03:54:42.800Z] C-mantine-core-official run2 start
+[2026-12-11T03:54:49.032Z] C-antd-prod-1 DONE status=ok run3=ok 46s 
+[2026-12-11T03:54:49.071Z] C-mantine-core-prod-1 run1 start
+[2026-12-11T03:54:49.829Z] C-antd-prod-2 run3 start
+[2026-12-11T03:54:52.398Z] C-mantine-core-official run3 start
+[2026-12-11T03:54:57.484Z] C-mantine-core-prod-1 run2 start
+[2026-12-11T03:55:01.657Z] C-mantine-core-official DONE status=ok run3=ok 29s 
+[2026-12-11T03:55:01.751Z] C-mantine-core-prod-2 run1 start
+[2026-12-11T03:55:06.020Z] C-mantine-core-prod-1 run3 start
+[2026-12-11T03:55:08.849Z] C-antd-prod-2 DONE status=ok run3=ok 57s 
+[2026-12-11T03:55:08.893Z] C-headlessui-vue-prod-1 run1 start
+[2026-12-11T03:55:09.242Z] C-mantine-core-prod-1 DONE status=ok run3=no_nav_link 20s 
+[2026-12-11T03:55:09.273Z] C-headlessui-vue-prod-2 run1 start
+[2026-12-11T03:55:11.898Z] C-mantine-core-prod-2 run2 start
+[2026-12-11T03:55:18.499Z] C-headlessui-vue-prod-1 run2 start
+[2026-12-11T03:55:21.248Z] C-headlessui-vue-prod-2 run2 start
+[2026-12-11T03:55:21.344Z] C-mantine-core-prod-2 run3 start
+[2026-12-11T03:55:25.097Z] C-mantine-core-prod-2 DONE status=ok run3=no_nav_link 23s 
+[2026-12-11T03:55:25.132Z] C-reka-ui-official run1 start
+[2026-12-11T03:55:27.168Z] C-headlessui-vue-prod-1 run3 start
+[2026-12-11T03:55:30.001Z] C-headlessui-vue-prod-2 run3 start
+[2026-12-11T03:55:30.215Z] C-headlessui-vue-prod-1 DONE status=ok run3=no_nav_link 21s 
+[2026-12-11T03:55:30.268Z] C-reka-ui-prod-1 run1 start
+[2026-12-11T03:55:33.707Z] C-headlessui-vue-prod-2 DONE status=ok run3=no_nav_link 24s 
+[2026-12-11T03:55:33.754Z] C-reka-ui-prod-2 run1 start
+[2026-12-11T03:55:34.200Z] C-reka-ui-official run2 start
+[2026-12-11T03:55:39.253Z] C-reka-ui-prod-1 run2 start
+[2026-12-11T03:55:42.415Z] C-reka-ui-prod-2 run2 start
+[2026-12-11T03:55:42.938Z] C-reka-ui-official run3 start
+[2026-12-11T03:55:47.574Z] C-reka-ui-prod-1 run3 start
+[2026-12-11T03:55:50.745Z] C-reka-ui-prod-2 run3 start
+[2026-12-11T03:55:53.076Z] C-reka-ui-official DONE status=ok run3=ok 28s 
+[2026-12-11T03:55:53.153Z] C-angular-material-official run1 start
+[2026-12-11T03:55:53.277Z] C-reka-ui-prod-1 DONE status=ok run3=not_spa 23s 
+[2026-12-11T03:55:53.327Z] C-angular-material-prod-1 run1 start
+[2026-12-11T03:55:56.609Z] C-reka-ui-prod-2 DONE status=ok run3=not_spa 23s 
+[2026-12-11T03:55:56.674Z] C-angular-material-prod-2 run1 start
+[2026-12-11T03:56:02.048Z] C-angular-material-official run2 start
+[2026-12-11T03:56:02.242Z] C-angular-material-prod-1 run2 start
+[2026-12-11T03:56:10.921Z] C-angular-material-prod-1 run3 start
+[2026-12-11T03:56:10.925Z] C-angular-material-official run3 start
+[2026-12-11T03:56:11.018Z] C-angular-material-prod-2 run2 start
+[2026-12-11T03:56:19.392Z] C-angular-material-prod-1 DONE status=ok run3=ok 26s 
+[2026-12-11T03:56:19.444Z] ADM-vue-element-admin run1 start
+[2026-12-11T03:56:20.019Z] C-angular-material-official DONE status=ok run3=ok 27s 
+[2026-12-11T03:56:20.075Z] ADM-adminlte run1 start
+[2026-12-11T03:56:20.898Z] C-angular-material-prod-2 run3 start
+[2026-12-11T03:56:25.040Z] C-angular-material-prod-2 DONE status=ok run3=no_nav_link 28s 
+[2026-12-11T03:56:25.193Z] ADM-tabler run1 start
+[2026-12-11T03:56:29.145Z] ADM-adminlte run2 start
+[2026-12-11T03:56:32.235Z] ADM-vue-element-admin run2 start
+[2026-12-11T03:56:38.371Z] ADM-adminlte run3 start
+[2026-12-11T03:56:38.935Z] ADM-tabler run2 start
+[2026-12-11T03:56:44.557Z] ADM-vue-element-admin run3 start
+[2026-12-11T03:56:44.965Z] ADM-adminlte DONE status=ok run3=not_spa 25s 
+[2026-12-11T03:56:45.029Z] ADM-ant-design-pro run1 start
+[2026-12-11T03:56:49.353Z] ADM-tabler run3 start
+[2026-12-11T03:56:56.645Z] ADM-ant-design-pro run2 start
+[2026-12-11T03:56:57.229Z] ADM-tabler DONE status=ok run3=not_spa 32s 
+[2026-12-11T03:56:57.325Z] ADM-refine run1 start
+[2026-12-11T03:56:58.673Z] ADM-vue-element-admin DONE status=ok run3=ok 39s 
+[2026-12-11T03:56:58.741Z] ADM-filament run1 start
+[2026-12-11T03:57:02.684Z] ADM-filament DONE status=blocked run3=- 4s reason=cloudflare_challenge
+[2026-12-11T03:57:02.728Z] ADM-react-admin run1 start
+[2026-12-11T03:57:06.676Z] ADM-ant-design-pro run3 start
+[2026-12-11T03:57:09.845Z] ADM-refine run2 start
+[2026-12-11T03:57:14.248Z] ADM-react-admin run2 start
+[2026-12-11T03:57:18.055Z] ADM-ant-design-pro DONE status=ok run3=ok 33s 
+[2026-12-11T03:57:18.117Z] ADM-ngx-admin run1 start
+[2026-12-11T03:57:21.958Z] ADM-refine run3 start
+[2026-12-11T03:57:25.622Z] ADM-react-admin run3 start
+[2026-12-11T03:57:26.599Z] ADM-ngx-admin DONE status=failed run3=- 9s reason=http_404
+[2026-12-11T03:57:26.630Z] ADM-gentelella run1 start
+[2026-12-11T03:57:32.887Z] ADM-refine DONE status=ok run3=ok 36s 
+[2026-12-11T03:57:32.947Z] ADM-vue-admin-template run1 start
+[2026-12-11T03:57:35.856Z] ADM-react-admin DONE status=ok run3=ok 33s 
+[2026-12-11T03:57:44.608Z] ADM-vue-admin-template run2 start
+[2026-12-11T03:57:56.304Z] ADM-vue-admin-template run3 start
+[2026-12-11T03:58:04.817Z] ADM-gentelella run2 start
+[2026-12-11T03:58:09.931Z] ADM-vue-admin-template DONE status=ok run3=ok 37s 
+[2026-12-11T03:58:43.022Z] ADM-gentelella run3 start
+[2026-12-11T03:59:33.532Z] ADM-gentelella DONE status=ok run3=not_spa 127s 
+[2026-12-11T03:59:33.546Z] END
+[2026-12-11T03:59:42.807Z] START sites=3 concurrency=3 raw=raw file=data/sites.csv
+[2026-12-11T03:59:42.886Z] A-vue-prod-2 run1 start
+[2026-12-11T03:59:42.895Z] ADM-ngx-admin run1 start
+[2026-12-11T03:59:42.898Z] ADM-filament run1 start
+[2026-12-11T03:59:51.316Z] ADM-ngx-admin DONE status=failed run3=- 8s reason=http_404
+[2026-12-11T03:59:54.189Z] A-vue-prod-2 run2 start
+[2026-12-11T03:59:55.949Z] ADM-filament run2 start
+[2026-12-11T04:00:05.513Z] A-vue-prod-2 run3 start
+[2026-12-11T04:00:08.440Z] ADM-filament run3 start
+[2026-12-11T04:00:17.971Z] A-vue-prod-2 DONE status=ok run3=not_spa 35s 
+[2026-12-11T04:00:30.475Z] ADM-filament DONE status=ok run3=ok 48s 
+[2026-12-11T04:00:30.527Z] END
+[2026-12-11T04:00:44.894Z] START sites=1 concurrency=1 raw=raw file=data/sites.csv
+[2026-12-11T04:00:44.944Z] ADM-ngx-admin run1 start
+[2026-12-11T04:00:58.037Z] ADM-ngx-admin run2 start
+[2026-12-11T04:01:10.773Z] ADM-ngx-admin run3 start
+[2026-12-11T04:01:22.697Z] ADM-ngx-admin DONE status=ok run3=ok 38s 
+[2026-12-11T04:01:22.764Z] END
+[2026-12-11T04:01:31.579Z] START sites=0 concurrency=3 raw=raw file=data/sites.csv
+[2026-12-11T04:01:31.580Z] END
+[2026-12-11T04:10:37.158Z] START sites=2 concurrency=2 raw=raw file=data/sites.csv
+[2026-12-11T04:10:37.223Z] C-kobalte-core-prod-2 run1 start
+[2026-12-11T04:10:37.238Z] C-mantine-core-prod-1 run1 start
+[2026-12-11T04:10:52.344Z] C-mantine-core-prod-1 run2 start
+[2026-12-11T04:10:55.335Z] C-kobalte-core-prod-2 run2 start
+[2026-12-11T04:11:06.536Z] C-mantine-core-prod-1 run3 start
+[2026-12-11T04:11:15.498Z] C-kobalte-core-prod-2 run3 start
+[2026-12-11T04:11:32.472Z] C-mantine-core-prod-1 DONE status=ok run3=ok 55s 
+[2026-12-11T04:11:40.673Z] C-kobalte-core-prod-2 DONE status=ok run3=ok 64s 
+[2026-12-11T04:11:40.724Z] END

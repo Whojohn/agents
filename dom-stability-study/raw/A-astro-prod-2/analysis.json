@@ -1,5 +1,5 @@
 {
- "analysis_version": 1,
+ "analysis_version": 2,
  "site_id": "A-astro-prod-2",
  "url": "https://developers.cloudflare.com",
  "group": "A",
@@ -17,25 +17,28 @@
      "hash_inst_ratio": 0,
      "hash_uniq": 0,
      "hash_uniq_ratio": 0,
-     "library_inst": 0,
-     "library_inst_ratio": 0,
-     "library_uniq": 0,
-     "library_uniq_ratio": 0,
-     "atomic_inst": 5019,
-     "atomic_inst_ratio": 0.9666795069337443,
-     "atomic_uniq": 429,
-     "atomic_uniq_ratio": 0.8597194388777555,
-     "semantic_inst": 173,
-     "semantic_inst_ratio": 0.03332049306625578,
-     "semantic_uniq": 70,
-     "semantic_uniq_ratio": 0.1402805611222445,
+     "library_inst": 15,
+     "library_inst_ratio": 0.002889060092449923,
+     "library_uniq": 14,
+     "library_uniq_ratio": 0.028056112224448898,
+     "atomic_inst": 5063,
+     "atomic_inst_ratio": 0.9751540832049307,
+     "atomic_uniq": 434,
+     "atomic_uniq_ratio": 0.8697394789579158,
+     "semantic_inst": 114,
+     "semantic_inst_ratio": 0.021956856702619414,
+     "semantic_uniq": 51,
+     "semantic_uniq_ratio": 0.10220440881763528,
      "subrules": {
       "atomic:tw-value": 1658,
       "atomic:tw-prefix-keyword": 1094,
       "atomic:tw-keyword": 932,
       "atomic:variant": 766,
       "atomic:weak-util": 569,
-      "semantic:other": 173
+      "semantic:other": 114,
+      "atomic:tw-named-group": 30,
+      "library:onetrust": 15,
+      "atomic:tw-arbitrary": 14
      }
     },
     "id": {
@@ -72,7 +75,7 @@
      "id_ratio": 0.04405286343612335,
      "nonauto_id_ratio": 0.04405286343612335,
      "nonhash_class_ratio": 0.5110132158590308,
-     "semantic_class_ratio": 0.16299559471365638,
+     "semantic_class_ratio": 0.030837004405286344,
      "any_class_ratio": 0.5110132158590308,
      "links": 196,
      "link_href_ratio": 1,
@@ -229,25 +232,28 @@
      "hash_inst_ratio": 0,
      "hash_uniq": 0,
      "hash_uniq_ratio": 0,
-     "library_inst": 0,
-     "library_inst_ratio": 0,
-     "library_uniq": 0,
-     "library_uniq_ratio": 0,
-     "atomic_inst": 5019,
-     "atomic_inst_ratio": 0.9666795069337443,
-     "atomic_uniq": 429,
-     "atomic_uniq_ratio": 0.8597194388777555,
-     "semantic_inst": 173,
-     "semantic_inst_ratio": 0.03332049306625578,
-     "semantic_uniq": 70,
-     "semantic_uniq_ratio": 0.1402805611222445,
+     "library_inst": 15,
+     "library_inst_ratio": 0.002889060092449923,
+     "library_uniq": 14,
+     "library_uniq_ratio": 0.028056112224448898,
+     "atomic_inst": 5063,
+     "atomic_inst_ratio": 0.9751540832049307,
+     "atomic_uniq": 434,
+     "atomic_uniq_ratio": 0.8697394789579158,
+     "semantic_inst": 114,
+     "semantic_inst_ratio": 0.021956856702619414,
+     "semantic_uniq": 51,
+     "semantic_uniq_ratio": 0.10220440881763528,
      "subrules": {
       "atomic:tw-value": 1658,
       "atomic:tw-prefix-keyword": 1094,
       "atomic:tw-keyword": 932,
       "atomic:variant": 766,
       "atomic:weak-util": 569,
-      "semantic:other": 173
+      "semantic:other": 114,
+      "atomic:tw-named-group": 30,
+      "library:onetrust": 15,
+      "atomic:tw-arbitrary": 14
      }
     },
     "id": {
@@ -284,7 +290,7 @@
      "id_ratio": 0.04405286343612335,
      "nonauto_id_ratio": 0.04405286343612335,
      "nonhash_class_ratio": 0.5110132158590308,
-     "semantic_class_ratio": 0.16299559471365638,
+     "semantic_class_ratio": 0.030837004405286344,
      "any_class_ratio": 0.5110132158590308,
      "links": 196,
      "link_href_ratio": 1,
@@ -472,12 +478,28 @@
    "unique": 499,
    "tailwindish": 3473
   },
-  "signals": []
+  "signals": [],
+  "thirdParty": [
+   "onetrust|^(onetrust-[\\w-]+|optanon-[\\w-]+)$"
+  ],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "tech_run": "run1",
  "class_ctx": {
   "libs": [],
-  "atomicSite": true
+  "atomicSite": true,
+  "third_party": [
+   "onetrust|^(onetrust-[\\w-]+|optanon-[\\w-]+)$"
+  ],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "stability": {
   "r1_r2": {
@@ -577,12 +599,12 @@
     "name_pairs": 227,
     "class_hash_token_change_rate": null,
     "class_hash_token_pairs": 0,
-    "class_library_token_change_rate": null,
-    "class_library_token_pairs": 0,
+    "class_library_token_change_rate": 0,
+    "class_library_token_pairs": 6,
     "class_atomic_token_change_rate": 0,
-    "class_atomic_token_pairs": 1286,
+    "class_atomic_token_pairs": 1316,
     "class_semantic_token_change_rate": 0,
-    "class_semantic_token_pairs": 47,
+    "class_semantic_token_pairs": 11,
     "id_auto_change_rate": null,
     "id_auto_pairs": 0,
     "id_semantic_change_rate": 0,

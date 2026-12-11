@@ -1,5 +1,5 @@
 {
- "analysis_version": 1,
+ "analysis_version": 2,
  "site_id": "C-antd-official",
  "url": "https://ant.design",
  "group": "C",
@@ -17,24 +17,25 @@
      "hash_inst_ratio": 0.3029978586723769,
      "hash_uniq": 92,
      "hash_uniq_ratio": 0.1936842105263158,
-     "library_inst": 1196,
-     "library_inst_ratio": 0.6402569593147751,
-     "library_uniq": 365,
-     "library_uniq_ratio": 0.7684210526315789,
+     "library_inst": 1295,
+     "library_inst_ratio": 0.693254817987152,
+     "library_uniq": 377,
+     "library_uniq_ratio": 0.7936842105263158,
      "atomic_inst": 0,
      "atomic_inst_ratio": 0,
      "atomic_uniq": 0,
      "atomic_uniq_ratio": 0,
-     "semantic_inst": 106,
-     "semantic_inst_ratio": 0.056745182012847964,
-     "semantic_uniq": 18,
-     "semantic_uniq_ratio": 0.037894736842105266,
+     "semantic_inst": 7,
+     "semantic_inst_ratio": 0.003747323340471092,
+     "semantic_uniq": 6,
+     "semantic_uniq_ratio": 0.01263157894736842,
      "subrules": {
       "library:antd": 1196,
       "hash:emotion/cssinjs": 211,
       "hash:antd-cssvar": 204,
       "hash:antd-style": 151,
-      "semantic:other": 106
+      "library:rc-components": 99,
+      "semantic:other": 7
      }
     },
     "id": {
@@ -227,24 +228,25 @@
      "hash_inst_ratio": 0.3029978586723769,
      "hash_uniq": 92,
      "hash_uniq_ratio": 0.1936842105263158,
-     "library_inst": 1196,
-     "library_inst_ratio": 0.6402569593147751,
-     "library_uniq": 365,
-     "library_uniq_ratio": 0.7684210526315789,
+     "library_inst": 1295,
+     "library_inst_ratio": 0.693254817987152,
+     "library_uniq": 377,
+     "library_uniq_ratio": 0.7936842105263158,
      "atomic_inst": 0,
      "atomic_inst_ratio": 0,
      "atomic_uniq": 0,
      "atomic_uniq_ratio": 0,
-     "semantic_inst": 106,
-     "semantic_inst_ratio": 0.056745182012847964,
-     "semantic_uniq": 18,
-     "semantic_uniq_ratio": 0.037894736842105266,
+     "semantic_inst": 7,
+     "semantic_inst_ratio": 0.003747323340471092,
+     "semantic_uniq": 6,
+     "semantic_uniq_ratio": 0.01263157894736842,
      "subrules": {
       "library:antd": 1196,
       "hash:emotion/cssinjs": 211,
       "hash:antd-cssvar": 204,
       "hash:antd-style": 151,
-      "semantic:other": 106
+      "library:rc-components": 99,
+      "semantic:other": 7
      }
     },
     "id": {
@@ -437,24 +439,25 @@
      "hash_inst_ratio": 0.3029978586723769,
      "hash_uniq": 92,
      "hash_uniq_ratio": 0.1936842105263158,
-     "library_inst": 1196,
-     "library_inst_ratio": 0.6402569593147751,
-     "library_uniq": 365,
-     "library_uniq_ratio": 0.7684210526315789,
+     "library_inst": 1295,
+     "library_inst_ratio": 0.693254817987152,
+     "library_uniq": 377,
+     "library_uniq_ratio": 0.7936842105263158,
      "atomic_inst": 0,
      "atomic_inst_ratio": 0,
      "atomic_uniq": 0,
      "atomic_uniq_ratio": 0,
-     "semantic_inst": 106,
-     "semantic_inst_ratio": 0.056745182012847964,
-     "semantic_uniq": 18,
-     "semantic_uniq_ratio": 0.037894736842105266,
+     "semantic_inst": 7,
+     "semantic_inst_ratio": 0.003747323340471092,
+     "semantic_uniq": 6,
+     "semantic_uniq_ratio": 0.01263157894736842,
      "subrules": {
       "library:antd": 1196,
       "hash:emotion/cssinjs": 211,
       "hash:antd-cssvar": 204,
       "hash:antd-style": 151,
-      "semantic:other": 106
+      "library:rc-components": 99,
+      "semantic:other": 7
      }
     },
     "id": {
@@ -705,14 +708,30 @@
    "unique": 475,
    "tailwindish": 0
   },
-  "signals": []
+  "signals": [],
+  "thirdParty": [
+   "rc-components|^ant-[a-z][\\w-]*$"
+  ],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "tech_run": "run1",
  "class_ctx": {
   "libs": [
    "antd"
   ],
-  "atomicSite": false
+  "atomicSite": false,
+  "third_party": [
+   "rc-components|^ant-[a-z][\\w-]*$"
+  ],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "stability": {
   "r1_r2": {

@@ -1,5 +1,5 @@
 {
- "analysis_version": 1,
+ "analysis_version": 2,
  "site_id": "ADM-ant-design-pro",
  "url": "https://preview.pro.ant.design/",
  "group": "ADMIN",
@@ -780,14 +780,30 @@
    "unique": 273,
    "tailwindish": 0
   },
-  "signals": []
+  "signals": [],
+  "thirdParty": [
+   "rc-components|^ant-[a-z][\\w-]*$"
+  ],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "tech_run": "run1",
  "class_ctx": {
   "libs": [
    "antd"
   ],
-  "atomicSite": false
+  "atomicSite": false,
+  "third_party": [
+   "rc-components|^ant-[a-z][\\w-]*$"
+  ],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "stability": {
   "r1_r2": {

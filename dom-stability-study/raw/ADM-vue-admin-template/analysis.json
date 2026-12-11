@@ -1,5 +1,5 @@
 {
- "analysis_version": 1,
+ "analysis_version": 2,
  "site_id": "ADM-vue-admin-template",
  "url": "https://panjiachen.github.io/vue-admin-template/",
  "group": "ADMIN",
@@ -17,21 +17,22 @@
      "hash_inst_ratio": 0,
      "hash_uniq": 0,
      "hash_uniq_ratio": 0,
-     "library_inst": 65,
-     "library_inst_ratio": 0.5855855855855856,
-     "library_uniq": 30,
-     "library_uniq_ratio": 0.5084745762711864,
+     "library_inst": 70,
+     "library_inst_ratio": 0.6306306306306306,
+     "library_uniq": 35,
+     "library_uniq_ratio": 0.5932203389830508,
      "atomic_inst": 0,
      "atomic_inst_ratio": 0,
      "atomic_uniq": 0,
      "atomic_uniq_ratio": 0,
-     "semantic_inst": 46,
-     "semantic_inst_ratio": 0.4144144144144144,
-     "semantic_uniq": 29,
-     "semantic_uniq_ratio": 0.4915254237288136,
+     "semantic_inst": 41,
+     "semantic_inst_ratio": 0.36936936936936937,
+     "semantic_uniq": 24,
+     "semantic_uniq_ratio": 0.4067796610169492,
      "subrules": {
       "library:element": 62,
-      "semantic:other": 46,
+      "semantic:other": 41,
+      "library:carbon-ads": 5,
       "library:vue-router": 3
      }
     },
@@ -67,7 +68,7 @@
      "id_ratio": 0,
      "nonauto_id_ratio": 0,
      "nonhash_class_ratio": 0.8125,
-     "semantic_class_ratio": 0.5625,
+     "semantic_class_ratio": 0.375,
      "any_class_ratio": 0.8125,
      "links": 8,
      "link_href_ratio": 0.875,
@@ -224,21 +225,22 @@
      "hash_inst_ratio": 0,
      "hash_uniq": 0,
      "hash_uniq_ratio": 0,
-     "library_inst": 65,
-     "library_inst_ratio": 0.5855855855855856,
-     "library_uniq": 30,
-     "library_uniq_ratio": 0.5084745762711864,
+     "library_inst": 70,
+     "library_inst_ratio": 0.6306306306306306,
+     "library_uniq": 35,
+     "library_uniq_ratio": 0.5932203389830508,
      "atomic_inst": 0,
      "atomic_inst_ratio": 0,
      "atomic_uniq": 0,
      "atomic_uniq_ratio": 0,
-     "semantic_inst": 46,
-     "semantic_inst_ratio": 0.4144144144144144,
-     "semantic_uniq": 29,
-     "semantic_uniq_ratio": 0.4915254237288136,
+     "semantic_inst": 41,
+     "semantic_inst_ratio": 0.36936936936936937,
+     "semantic_uniq": 24,
+     "semantic_uniq_ratio": 0.4067796610169492,
      "subrules": {
       "library:element": 62,
-      "semantic:other": 46,
+      "semantic:other": 41,
+      "library:carbon-ads": 5,
       "library:vue-router": 3
      }
     },
@@ -274,7 +276,7 @@
      "id_ratio": 0,
      "nonauto_id_ratio": 0,
      "nonhash_class_ratio": 0.8125,
-     "semantic_class_ratio": 0.5625,
+     "semantic_class_ratio": 0.375,
      "any_class_ratio": 0.8125,
      "links": 8,
      "link_href_ratio": 0.875,
@@ -431,21 +433,22 @@
      "hash_inst_ratio": 0,
      "hash_uniq": 0,
      "hash_uniq_ratio": 0,
-     "library_inst": 65,
-     "library_inst_ratio": 0.5855855855855856,
-     "library_uniq": 30,
-     "library_uniq_ratio": 0.5084745762711864,
+     "library_inst": 70,
+     "library_inst_ratio": 0.6306306306306306,
+     "library_uniq": 35,
+     "library_uniq_ratio": 0.5932203389830508,
      "atomic_inst": 0,
      "atomic_inst_ratio": 0,
      "atomic_uniq": 0,
      "atomic_uniq_ratio": 0,
-     "semantic_inst": 46,
-     "semantic_inst_ratio": 0.4144144144144144,
-     "semantic_uniq": 29,
-     "semantic_uniq_ratio": 0.4915254237288136,
+     "semantic_inst": 41,
+     "semantic_inst_ratio": 0.36936936936936937,
+     "semantic_uniq": 24,
+     "semantic_uniq_ratio": 0.4067796610169492,
      "subrules": {
       "library:element": 62,
-      "semantic:other": 46,
+      "semantic:other": 41,
+      "library:carbon-ads": 5,
       "library:vue-router": 3
      }
     },
@@ -481,7 +484,7 @@
      "id_ratio": 0,
      "nonauto_id_ratio": 0,
      "nonhash_class_ratio": 0.8125,
-     "semantic_class_ratio": 0.5625,
+     "semantic_class_ratio": 0.375,
      "any_class_ratio": 0.8125,
      "links": 8,
      "link_href_ratio": 0.875,
@@ -672,7 +675,15 @@
   },
   "signals": [
    "vue-any"
-  ]
+  ],
+  "thirdParty": [
+   "carbon-ads|^carbon-poweredby$"
+  ],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "tech_run": "run1",
  "class_ctx": {
@@ -680,7 +691,15 @@
    "element",
    "vue-router"
   ],
-  "atomicSite": false
+  "atomicSite": false,
+  "third_party": [
+   "carbon-ads|^carbon-poweredby$"
+  ],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "stability": {
   "r1_r2": {
@@ -813,11 +832,11 @@
     "class_hash_token_change_rate": null,
     "class_hash_token_pairs": 0,
     "class_library_token_change_rate": 0,
-    "class_library_token_pairs": 11,
+    "class_library_token_pairs": 12,
     "class_atomic_token_change_rate": null,
     "class_atomic_token_pairs": 0,
     "class_semantic_token_change_rate": 0,
-    "class_semantic_token_pairs": 7,
+    "class_semantic_token_pairs": 6,
     "id_auto_change_rate": null,
     "id_auto_pairs": 0,
     "id_semantic_change_rate": null,
@@ -987,11 +1006,11 @@
     "class_hash_token_change_rate": null,
     "class_hash_token_pairs": 0,
     "class_library_token_change_rate": 0,
-    "class_library_token_pairs": 11,
+    "class_library_token_pairs": 12,
     "class_atomic_token_change_rate": null,
     "class_atomic_token_pairs": 0,
     "class_semantic_token_change_rate": 0,
-    "class_semantic_token_pairs": 7,
+    "class_semantic_token_pairs": 6,
     "id_auto_change_rate": null,
     "id_auto_pairs": 0,
     "id_semantic_change_rate": null,

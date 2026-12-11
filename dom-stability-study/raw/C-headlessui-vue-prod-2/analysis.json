@@ -1,5 +1,5 @@
 {
- "analysis_version": 1,
+ "analysis_version": 2,
  "site_id": "C-headlessui-vue-prod-2",
  "url": "https://theheavyshop.vercel.app",
  "group": "C",
@@ -17,25 +17,26 @@
      "hash_inst_ratio": 0,
      "hash_uniq": 0,
      "hash_uniq_ratio": 0,
-     "library_inst": 2,
-     "library_inst_ratio": 0.0010582010582010583,
-     "library_uniq": 2,
-     "library_uniq_ratio": 0.006944444444444444,
+     "library_inst": 28,
+     "library_inst_ratio": 0.014814814814814815,
+     "library_uniq": 16,
+     "library_uniq_ratio": 0.05555555555555555,
      "atomic_inst": 1852,
      "atomic_inst_ratio": 0.9798941798941799,
      "atomic_uniq": 270,
      "atomic_uniq_ratio": 0.9375,
-     "semantic_inst": 36,
-     "semantic_inst_ratio": 0.01904761904761905,
-     "semantic_uniq": 16,
-     "semantic_uniq_ratio": 0.05555555555555555,
+     "semantic_inst": 10,
+     "semantic_inst_ratio": 0.005291005291005291,
+     "semantic_uniq": 2,
+     "semantic_uniq_ratio": 0.006944444444444444,
      "subrules": {
       "atomic:tw-value": 829,
       "atomic:variant": 345,
       "atomic:tw-prefix-keyword": 285,
       "atomic:tw-keyword": 258,
       "atomic:weak-util": 134,
-      "semantic:other": 36,
+      "library:swiper": 26,
+      "semantic:other": 10,
       "library:vue-router": 2,
       "atomic:bs/vuetify/quasar-util": 1
      }
@@ -221,25 +222,26 @@
      "hash_inst_ratio": 0,
      "hash_uniq": 0,
      "hash_uniq_ratio": 0,
-     "library_inst": 2,
-     "library_inst_ratio": 0.0010582010582010583,
-     "library_uniq": 2,
-     "library_uniq_ratio": 0.006944444444444444,
+     "library_inst": 28,
+     "library_inst_ratio": 0.014814814814814815,
+     "library_uniq": 16,
+     "library_uniq_ratio": 0.05555555555555555,
      "atomic_inst": 1852,
      "atomic_inst_ratio": 0.9798941798941799,
      "atomic_uniq": 270,
      "atomic_uniq_ratio": 0.9375,
-     "semantic_inst": 36,
-     "semantic_inst_ratio": 0.01904761904761905,
-     "semantic_uniq": 16,
-     "semantic_uniq_ratio": 0.05555555555555555,
+     "semantic_inst": 10,
+     "semantic_inst_ratio": 0.005291005291005291,
+     "semantic_uniq": 2,
+     "semantic_uniq_ratio": 0.006944444444444444,
      "subrules": {
       "atomic:tw-value": 829,
       "atomic:variant": 345,
       "atomic:tw-prefix-keyword": 285,
       "atomic:tw-keyword": 258,
       "atomic:weak-util": 134,
-      "semantic:other": 36,
+      "library:swiper": 26,
+      "semantic:other": 10,
       "library:vue-router": 2,
       "atomic:bs/vuetify/quasar-util": 1
      }
@@ -469,14 +471,26 @@
   },
   "signals": [
    "vue-any"
-  ]
+  ],
+  "thirdParty": [],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "tech_run": "run1",
  "class_ctx": {
   "libs": [
    "vue-router"
   ],
-  "atomicSite": true
+  "atomicSite": true,
+  "third_party": [],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "stability": {
   "r1_r2": {

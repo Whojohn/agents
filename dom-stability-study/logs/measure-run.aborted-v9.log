@@ -1,0 +1,44 @@
+[2026-12-11T03:31:29.596Z] START sites=91 concurrency=3 raw=raw file=data/sites.csv
+[2026-12-11T03:31:29.683Z] A-react-official run1 start
+[2026-12-11T03:31:29.717Z] A-react-prod-2 run1 start
+[2026-12-11T03:31:29.726Z] A-react-prod-1 run1 start
+[2026-12-11T03:31:38.824Z] A-react-official run2 start
+[2026-12-11T03:31:40.101Z] A-react-prod-1 run2 start
+[2026-12-11T03:31:40.636Z] A-react-prod-2 run2 start
+[2026-12-11T03:31:47.503Z] A-react-official run3 start
+[2026-12-11T03:31:49.116Z] A-react-prod-1 run3 start
+[2026-12-11T03:31:49.764Z] A-react-prod-2 run3 start
+[2026-12-11T03:31:57.778Z] A-react-official DONE status=ok run3=ok 28s 
+[2026-12-11T03:31:57.895Z] A-next-official run1 start
+[2026-12-11T03:31:59.688Z] A-react-prod-1 DONE status=ok run3=ok 30s 
+[2026-12-11T03:31:59.747Z] A-next-prod-1 run1 start
+[2026-12-11T03:32:07.363Z] A-next-official run2 start
+[2026-12-11T03:32:09.024Z] A-next-prod-1 run2 start
+[2026-12-11T03:32:11.051Z] A-react-prod-2 DONE status=ok run3=not_spa 41s 
+[2026-12-11T03:32:11.124Z] A-next-prod-2 run1 start
+[2026-12-11T03:32:16.683Z] A-next-official run3 start
+[2026-12-11T03:32:18.051Z] A-next-prod-1 run3 start
+[2026-12-11T03:32:20.266Z] A-next-prod-2 run2 start
+[2026-12-11T03:32:21.810Z] A-next-prod-1 DONE status=ok run3=no_nav_link 22s 
+[2026-12-11T03:32:21.867Z] A-preact-official run1 start
+[2026-12-11T03:32:27.401Z] A-next-official DONE status=ok run3=ok 30s 
+[2026-12-11T03:32:27.478Z] A-preact-prod-1 run1 start
+[2026-12-11T03:32:29.471Z] A-next-prod-2 run3 start
+[2026-12-11T03:32:30.811Z] A-preact-official run2 start
+[2026-12-11T03:32:39.617Z] A-preact-official run3 start
+[2026-12-11T03:32:49.125Z] A-preact-official DONE status=ok run3=ok 27s 
+[2026-12-11T03:32:49.209Z] A-preact-prod-2 run1 start
+[2026-12-11T03:32:58.384Z] A-preact-prod-2 run2 start
+[2026-12-11T03:33:03.544Z] A-next-prod-2 DONE status=ok run3=nav_click_failed 52s 
+[2026-12-11T03:33:03.597Z] A-vue-official run1 start
+[2026-12-11T03:33:06.908Z] A-vue-official DONE status=failed run3=- 3s reason=page.evaluate: Target page, context or browser has been closed
+[2026-12-11T03:33:06.942Z] A-vue-prod-1 run1 start
+[2026-12-11T03:33:07.177Z] A-preact-prod-1 run2 start
+[2026-12-11T03:33:07.232Z] A-preact-prod-2 run3 start
+[2026-12-11T03:33:07.233Z] A-preact-prod-2 DONE status=ok run3=error 18s 
+[2026-12-11T03:33:07.287Z] A-vue-prod-2 run1 start
+[2026-12-11T03:33:12.132Z] A-vue-prod-1 DONE status=failed run3=- 5s reason=page.evaluate: Target page, context or browser has been closed
+[2026-12-11T03:33:12.173Z] A-jquery-official run1 start
+[2026-12-11T03:33:12.177Z] A-preact-prod-1 run3 start
+[2026-12-11T03:33:12.178Z] A-preact-prod-1 DONE status=partial run3=error 45s 
+[2026-12-11T03:33:12.294Z] A-jquery-prod-1 run1 start

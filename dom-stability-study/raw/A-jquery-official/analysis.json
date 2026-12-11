@@ -1,5 +1,5 @@
 {
- "analysis_version": 1,
+ "analysis_version": 2,
  "site_id": "A-jquery-official",
  "url": "https://jquery.com",
  "group": "A",
@@ -17,20 +17,21 @@
      "hash_inst_ratio": 0,
      "hash_uniq": 0,
      "hash_uniq_ratio": 0,
-     "library_inst": 0,
-     "library_inst_ratio": 0,
-     "library_uniq": 0,
-     "library_uniq_ratio": 0,
+     "library_inst": 21,
+     "library_inst_ratio": 0.10096153846153846,
+     "library_uniq": 6,
+     "library_uniq_ratio": 0.06451612903225806,
      "atomic_inst": 0,
      "atomic_inst_ratio": 0,
      "atomic_uniq": 0,
      "atomic_uniq_ratio": 0,
-     "semantic_inst": 208,
-     "semantic_inst_ratio": 1,
-     "semantic_uniq": 93,
-     "semantic_uniq_ratio": 1,
+     "semantic_inst": 187,
+     "semantic_inst_ratio": 0.8990384615384616,
+     "semantic_uniq": 87,
+     "semantic_uniq_ratio": 0.9354838709677419,
      "subrules": {
-      "semantic:other": 208
+      "semantic:other": 187,
+      "library:highlight.js": 21
      }
     },
     "id": {
@@ -220,20 +221,21 @@
      "hash_inst_ratio": 0,
      "hash_uniq": 0,
      "hash_uniq_ratio": 0,
-     "library_inst": 0,
-     "library_inst_ratio": 0,
-     "library_uniq": 0,
-     "library_uniq_ratio": 0,
+     "library_inst": 21,
+     "library_inst_ratio": 0.10096153846153846,
+     "library_uniq": 6,
+     "library_uniq_ratio": 0.06451612903225806,
      "atomic_inst": 0,
      "atomic_inst_ratio": 0,
      "atomic_uniq": 0,
      "atomic_uniq_ratio": 0,
-     "semantic_inst": 208,
-     "semantic_inst_ratio": 1,
-     "semantic_uniq": 93,
-     "semantic_uniq_ratio": 1,
+     "semantic_inst": 187,
+     "semantic_inst_ratio": 0.8990384615384616,
+     "semantic_uniq": 87,
+     "semantic_uniq_ratio": 0.9354838709677419,
      "subrules": {
-      "semantic:other": 208
+      "semantic:other": 187,
+      "library:highlight.js": 21
      }
     },
     "id": {
@@ -442,12 +444,24 @@
    "unique": 93,
    "tailwindish": 0
   },
-  "signals": []
+  "signals": [],
+  "thirdParty": [],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "tech_run": "run1",
  "class_ctx": {
   "libs": [],
-  "atomicSite": false
+  "atomicSite": false,
+  "third_party": [],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "stability": {
   "r1_r2": {

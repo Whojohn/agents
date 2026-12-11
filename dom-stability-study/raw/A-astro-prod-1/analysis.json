@@ -1,5 +1,5 @@
 {
- "analysis_version": 1,
+ "analysis_version": 2,
  "site_id": "A-astro-prod-1",
  "url": "https://www.porsche.com",
  "group": "A",
@@ -17,38 +17,40 @@
      "hash_inst_ratio": 0.26843413421706713,
      "hash_uniq": 136,
      "hash_uniq_ratio": 0.4459016393442623,
-     "library_inst": 199,
-     "library_inst_ratio": 0.16487158243579123,
-     "library_uniq": 1,
-     "library_uniq_ratio": 0.003278688524590164,
+     "library_inst": 211,
+     "library_inst_ratio": 0.1748135874067937,
+     "library_uniq": 13,
+     "library_uniq_ratio": 0.04262295081967213,
      "atomic_inst": 207,
      "atomic_inst_ratio": 0.17149958574979288,
      "atomic_uniq": 78,
      "atomic_uniq_ratio": 0.25573770491803277,
-     "semantic_inst": 477,
-     "semantic_inst_ratio": 0.3951946975973488,
-     "semantic_uniq": 90,
-     "semantic_uniq_ratio": 0.29508196721311475,
+     "semantic_inst": 465,
+     "semantic_inst_ratio": 0.3852526926263463,
+     "semantic_uniq": 78,
+     "semantic_uniq_ratio": 0.25573770491803277,
      "subrules": {
-      "semantic:other": 477,
+      "semantic:other": 465,
       "hash:cssmod-webpack": 324,
       "library:stencil": 199,
       "atomic:tw-value": 65,
       "atomic:tw-keyword": 61,
       "atomic:tw-prefix-keyword": 45,
       "atomic:variant": 27,
+      "library:plyr": 12,
       "atomic:bs/vuetify/quasar-util": 9
      }
     },
     "id": {
      "elements_with_id": 24,
-     "auto": 0,
-     "semantic": 24,
-     "auto_ratio": 0,
-     "semantic_ratio": 1,
+     "auto": 4,
+     "semantic": 20,
+     "auto_ratio": 0.16666666666666666,
+     "semantic_ratio": 0.8333333333333334,
      "subrules": {
-      "semantic:other": 20,
-      "semantic:counter-suffix": 4
+      "semantic:other": 16,
+      "semantic:counter-suffix": 4,
+      "auto:random-segment(>=8)": 4
      }
     },
     "inter": {
@@ -258,38 +260,40 @@
      "hash_inst_ratio": 0.26843413421706713,
      "hash_uniq": 136,
      "hash_uniq_ratio": 0.4459016393442623,
-     "library_inst": 199,
-     "library_inst_ratio": 0.16487158243579123,
-     "library_uniq": 1,
-     "library_uniq_ratio": 0.003278688524590164,
+     "library_inst": 211,
+     "library_inst_ratio": 0.1748135874067937,
+     "library_uniq": 13,
+     "library_uniq_ratio": 0.04262295081967213,
      "atomic_inst": 207,
      "atomic_inst_ratio": 0.17149958574979288,
      "atomic_uniq": 78,
      "atomic_uniq_ratio": 0.25573770491803277,
-     "semantic_inst": 477,
-     "semantic_inst_ratio": 0.3951946975973488,
-     "semantic_uniq": 90,
-     "semantic_uniq_ratio": 0.29508196721311475,
+     "semantic_inst": 465,
+     "semantic_inst_ratio": 0.3852526926263463,
+     "semantic_uniq": 78,
+     "semantic_uniq_ratio": 0.25573770491803277,
      "subrules": {
-      "semantic:other": 477,
+      "semantic:other": 465,
       "hash:cssmod-webpack": 324,
       "library:stencil": 199,
       "atomic:tw-value": 65,
       "atomic:tw-keyword": 61,
       "atomic:tw-prefix-keyword": 45,
       "atomic:variant": 27,
+      "library:plyr": 12,
       "atomic:bs/vuetify/quasar-util": 9
      }
     },
     "id": {
      "elements_with_id": 24,
-     "auto": 0,
-     "semantic": 24,
-     "auto_ratio": 0,
-     "semantic_ratio": 1,
+     "auto": 4,
+     "semantic": 20,
+     "auto_ratio": 0.16666666666666666,
+     "semantic_ratio": 0.8333333333333334,
      "subrules": {
-      "semantic:other": 20,
-      "semantic:counter-suffix": 4
+      "semantic:other": 16,
+      "semantic:counter-suffix": 4,
+      "auto:random-segment(>=8)": 4
      }
     },
     "inter": {
@@ -583,7 +587,13 @@
   "signals": [
    "vue-any",
    "webcomponents"
-  ]
+  ],
+  "thirdParty": [],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "tech_run": "run1",
  "class_ctx": {
@@ -591,7 +601,13 @@
    "stencil",
    "vue-router"
   ],
-  "atomicSite": false
+  "atomicSite": false,
+  "third_party": [],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "stability": {
   "r1_r2": {

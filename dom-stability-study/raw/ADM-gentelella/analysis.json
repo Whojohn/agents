@@ -1,5 +1,5 @@
 {
- "analysis_version": 1,
+ "analysis_version": 2,
  "site_id": "ADM-gentelella",
  "url": "https://preview.colorlib.com/theme/gentelella/production/index.html",
  "group": "ADMIN",
@@ -17,21 +17,23 @@
      "hash_inst_ratio": 0,
      "hash_uniq": 0,
      "hash_uniq_ratio": 0,
-     "library_inst": 115,
-     "library_inst_ratio": 0.1936026936026936,
-     "library_uniq": 24,
-     "library_uniq_ratio": 0.16216216216216217,
-     "atomic_inst": 1,
-     "atomic_inst_ratio": 0.0016835016835016834,
-     "atomic_uniq": 1,
-     "atomic_uniq_ratio": 0.006756756756756757,
-     "semantic_inst": 478,
-     "semantic_inst_ratio": 0.8047138047138047,
-     "semantic_uniq": 123,
-     "semantic_uniq_ratio": 0.831081081081081,
+     "library_inst": 105,
+     "library_inst_ratio": 0.17676767676767677,
+     "library_uniq": 21,
+     "library_uniq_ratio": 0.14189189189189189,
+     "atomic_inst": 9,
+     "atomic_inst_ratio": 0.015151515151515152,
+     "atomic_uniq": 3,
+     "atomic_uniq_ratio": 0.02027027027027027,
+     "semantic_inst": 480,
+     "semantic_inst_ratio": 0.8080808080808081,
+     "semantic_uniq": 124,
+     "semantic_uniq_ratio": 0.8378378378378378,
      "subrules": {
-      "semantic:other": 478,
-      "library:bootstrap": 115,
+      "semantic:other": 480,
+      "library:bootstrap": 105,
+      "atomic:bs-grid/helper": 5,
+      "atomic:bs-grid": 3,
       "atomic:tw-value": 1
      }
     },
@@ -218,21 +220,23 @@
      "hash_inst_ratio": 0,
      "hash_uniq": 0,
      "hash_uniq_ratio": 0,
-     "library_inst": 115,
-     "library_inst_ratio": 0.1936026936026936,
-     "library_uniq": 24,
-     "library_uniq_ratio": 0.16216216216216217,
-     "atomic_inst": 1,
-     "atomic_inst_ratio": 0.0016835016835016834,
-     "atomic_uniq": 1,
-     "atomic_uniq_ratio": 0.006756756756756757,
-     "semantic_inst": 478,
-     "semantic_inst_ratio": 0.8047138047138047,
-     "semantic_uniq": 123,
-     "semantic_uniq_ratio": 0.831081081081081,
+     "library_inst": 105,
+     "library_inst_ratio": 0.17676767676767677,
+     "library_uniq": 21,
+     "library_uniq_ratio": 0.14189189189189189,
+     "atomic_inst": 9,
+     "atomic_inst_ratio": 0.015151515151515152,
+     "atomic_uniq": 3,
+     "atomic_uniq_ratio": 0.02027027027027027,
+     "semantic_inst": 480,
+     "semantic_inst_ratio": 0.8080808080808081,
+     "semantic_uniq": 124,
+     "semantic_uniq_ratio": 0.8378378378378378,
      "subrules": {
-      "semantic:other": 478,
-      "library:bootstrap": 115,
+      "semantic:other": 480,
+      "library:bootstrap": 105,
+      "atomic:bs-grid/helper": 5,
+      "atomic:bs-grid": 3,
       "atomic:tw-value": 1
      }
     },
@@ -435,14 +439,26 @@
    "unique": 148,
    "tailwindish": 0
   },
-  "signals": []
+  "signals": [],
+  "thirdParty": [],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "tech_run": "run1",
  "class_ctx": {
   "libs": [
    "bootstrap"
   ],
-  "atomicSite": true
+  "atomicSite": true,
+  "third_party": [],
+  "families": {
+   "suffixes": [],
+   "counters": [],
+   "idTemplates": []
+  }
  },
  "stability": {
   "r1_r2": {

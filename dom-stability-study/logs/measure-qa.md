@@ -32,6 +32,8 @@
     2. Kobalte 只有少数组件带 `data-kb-*`：新增 Solid 页面上 Kobalte 式 id（`contextmenu-<Solid id>-trigger` 等）的弱判定。重算后 C-kobalte-core-prod-1（chat.ruina.team，39 个此类 id）也从“缺 kobalte”变为一致。A-solid-js-official 也检出 kobalte（有 4 个 `data-kb-*`，属强证据）。
   - 结果：检测与预期不一致从 27 项降为 24 项；减少的 3 项是两个替换站和 C-kobalte-core-prod-1。
 
+- **分类器第 1 轮盲审之后的规则修改**（12-11 下午）：按核查结果和报告 agent 指出的两处误判改了 class/id 分类规则（详见 `scripts/measure/README.md` §11 变更记录），`analyze.mjs --all raw` 与 `summarize.mjs --reanalyze` 对 108 站重算（只重算，没有重新采集）。第 1、2、3、4、5 节已按重算后的数据刷新；前后对比见第 7 节。第 1 轮样本 `results/classifier_audit_sample.csv` 未改动（sha256 前后相同 `77ba3483…4288`），第 2 轮样本另存为 `results/classifier_audit_sample_r2.csv`。
+
 ## 1. status 分布
 
 | status | 站点数 |
@@ -70,7 +72,7 @@ nav_click_failed: A-astro-prod-1, A-next-prod-2, A-tanstack-react-start-prod-2, 
 | A-jquery-prod-1 | production | https://minhaj-313.github.io/minhajfoods.github.io | jquery | bootstrap;icons:fontawesome;icons:bootstrap-icons | 缺 jquery |
 | A-tanstack-react-start-prod-2 | production | https://ventraip.com.au/website-builder | @tanstack/react-start | react;web-components;nextjs;styled-jsx;icons:tabler | 缺 tanstack-router |
 | A-lit-prod-1 | production | https://www.grampsweb.org | lit | svelte;web-components;astro;generator:astro | 缺 lit |
-| B-styled-jsx-official | official | https://github.com/vercel/styled-jsx | styled-jsx | react;web-components;hotwire/stimulus;css-modules | 缺 styled-jsx |
+| B-styled-jsx-official | official | https://github.com/vercel/styled-jsx | styled-jsx | react;web-components;hotwire/stimulus;css-modules;icons:octicons | 缺 styled-jsx |
 | B-styled-jsx-prod-1 | production | https://legacy.youchu.io | styled-jsx | react;styled-components;emotion;mui | 缺 styled-jsx |
 | B-styled-jsx-prod-2 | production | https://jessereo.com | styled-jsx | react;nextjs;css-modules;styled-components | 缺 styled-jsx |
 | B-emotion-react-prod-1 | production | https://render.com | @emotion/react | react;nextjs;tailwind | 缺 emotion |
@@ -92,7 +94,7 @@ nav_click_failed: A-astro-prod-1, A-next-prod-2, A-tanstack-react-start-prod-2, 
 
 - A-jquery-prod-2 (A, jquery) elements=89 pg_it_visible=4
 - B-goober-prod-2 (B, preact;goober) elements=17 pg_it_visible=5
-- B-jss-prod-1 (B, react;jss;panda-css;mantine) elements=74 pg_it_visible=11
+- B-jss-prod-1 (B, react;jss;mantine) elements=74 pg_it_visible=11
 - B-sass-prod-1 (B, react;emotion) elements=62 pg_it_visible=9
 - B-vanilla-extract-css-official (B, web-components;astro) elements=979 pg_it_visible=59
 - B-vanilla-extract-css-prod-2 (B, solid) elements=80 pg_it_visible=8
@@ -119,7 +121,7 @@ nav_click_failed: A-astro-prod-1, A-next-prod-2, A-tanstack-react-start-prod-2, 
 | aria_ai `[ref=]` 数 | 229 | analysis r1_r2.ai_refs.refs_a 229 | |
 | 截图 | 1440×900 | mode=fullpage docH=900 | fullpage 时高应≈docH |
 | 技术 | evidence: react_fiber=1209 vue3_app=None | tech_detected=react;nextjs;styled-components | |
-| 指标 | | pg_cls hash/lib/atomic/sem inst ratio = 0.1444/0/0/0.8556; named=1; sk_rules=class:layout;landmark:nav | |
+| 指标 | | pg_cls hash/lib/atomic/sem inst ratio = 0.1463/0.8143/0/0.0394; named=1; sk_rules=class:layout;landmark:nav | |
 
 ### A-react-official  (https://react.dev)
 
@@ -132,7 +134,7 @@ nav_click_failed: A-astro-prod-1, A-next-prod-2, A-tanstack-react-start-prod-2, 
 | aria_ai `[ref=]` 数 | 444 | analysis r1_r2.ai_refs.refs_a 444 | |
 | 截图 | 1440×900 | mode=viewport(doc_h>8000) docH=8883 | fullpage 时高应≈docH |
 | 技术 | evidence: react_fiber=1275 vue3_app=None | tech_detected=react;nextjs;tailwind | |
-| 指标 | | pg_cls hash/lib/atomic/sem inst ratio = 0/0/0.9269/0.0731; named=0.8092; sk_rules=landmark:nav | |
+| 指标 | | pg_cls hash/lib/atomic/sem inst ratio = 0/0.0668/0.9269/0.0062; named=0.8092; sk_rules=landmark:nav | |
 
 ### A-next-prod-1  (https://jobs.netflix.com)
 
@@ -145,7 +147,7 @@ nav_click_failed: A-astro-prod-1, A-next-prod-2, A-tanstack-react-start-prod-2, 
 | aria_ai `[ref=]` 数 | 81 | analysis r1_r2.ai_refs.refs_a 81 | |
 | 截图 | 1440×900 | mode=viewport(doc_h>8000) docH=22215 | fullpage 时高应≈docH |
 | 技术 | evidence: react_fiber=528 vue3_app=None | tech_detected=react;nextjs;css-modules | |
-| 指标 | | pg_cls hash/lib/atomic/sem inst ratio = 0.7994/0/0.006/0.1946; named=1; sk_rules=fallback:fixed-top-bar | |
+| 指标 | | pg_cls hash/lib/atomic/sem inst ratio = 0.7994/0.1707/0.006/0.024; named=1; sk_rules=fallback:fixed-top-bar | |
 
 ### ADM-ngx-admin  (https://demo.akveo.com/ngx-admin/themes)
 
@@ -157,8 +159,8 @@ nav_click_failed: A-astro-prod-1, A-next-prod-2, A-tanstack-react-start-prod-2, 
 | a[href] / button | html 71 / 14 | dom 光 DOM 71 / 14 | |
 | aria_ai `[ref=]` 数 | 603 | analysis r1_r2.ai_refs.refs_a 603 | |
 | 截图 | 1440×900 | mode=fullpage docH=900 | fullpage 时高应≈docH |
-| 技术 | evidence: react_fiber=None vue3_app=None | tech_detected=angular;angular-material;nebular | |
-| 指标 | | pg_cls hash/lib/atomic/sem inst ratio = 0.1743/0.175/0.0037/0.647; named=0.908; sk_rules=class:menu;landmark:nav | |
+| 技术 | evidence: react_fiber=None vue3_app=None | tech_detected=angular;angular-material;icons:eva;nebular | |
+| 指标 | | pg_cls hash/lib/atomic/sem inst ratio = 0.1743/0.373/0.0103/0.4424; named=0.908; sk_rules=class:menu;landmark:nav | |
 
 aria.yml 行级 diff 抽查：上面 4 个站的 run1/run2 `aria.yml`，用 Python 精确 LCS 重算 changed_line_ratio。ngx-admin 为 0.094488（381/381 行，LCS 345，72 处编辑），与 analysis.json 中 Myers diff 的 0.0944882 一致；其余 3 站均为 0，也一致。
 以上 4 站在“元素数 / 带 id 元素 / class token 实例 / a[href] / button / ref 数”上，光 DOM 部分与 page.html 独立解析结果完全相等。dom 记录比 html 多出的 1 个元素和 1 个 id 来自开放 shadow DOM，page.html 不含 shadow DOM。
@@ -193,3 +195,98 @@ aria.yml 行级 diff 抽查：上面 4 个站的 run1/run2 `aria.yml`，用 Pyth
   - 检测器能力所限：vanilla-extract 生产环境类名只是短哈希，无运行时标记（3 项）；Reka UI 只有部分组件带 `data-reka-*` 或 `reka-` id（2 项）。
   - 其余是运行时证据显示站点（至少该页面）并未使用该技术。例如 video.vice.com 为 WordPress + Preact，www.comet.com/site 为 WordPress，fashop.cn 是 Vue 2 而非 antd。站点可能已改版。
 - classifier_audit_sample.csv 粗看仍有个别误分，例如 `menu__item2` 这类 BEM 带数字的 token 会被 `cssmod-local__hash` 判成 hash，`lbbxqymp` 这类无数字随机串仍落在 semantic。准确率以人工标注为准。
+
+## 7. 第 1 轮核查后的规则修改：修改前后对比
+
+修改前 = 改规则之前保存的 `results/site_metrics.csv`（04:13 版）；修改后 = 现在的 `results/site_metrics.csv`。同样 108 站、同样的原始数据，只重算。全页面（pg，run1）token 实例总数 251,328、骨架（sk）39,592，前后相同。表中是各站实例数直接相加（不是各站比例的中位数）。规则修改清单见 `scripts/measure/README.md` §11。
+
+### 7.1 class token 实例数
+
+全局（108 站）：
+
+| 类别 | pg 修改前 | 占比 | pg 修改后 | 占比 | 变化 | sk 修改前 | 占比 | sk 修改后 | 占比 | 变化 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| hash | 19,569 | 7.8% | 20,192 | 8.0% | +623 | 3,856 | 9.7% | 4,378 | 11.1% | +522 |
+| library | 28,874 | 11.5% | 43,354 | 17.2% | +14,480 | 4,475 | 11.3% | 6,220 | 15.7% | +1,745 |
+| atomic | 148,673 | 59.2% | 151,649 | 60.3% | +2,976 | 19,634 | 49.6% | 20,070 | 50.7% | +436 |
+| semantic | 54,212 | 21.6% | 36,133 | 14.4% | −18,079 | 11,627 | 29.4% | 8,924 | 22.5% | −2,703 |
+
+ADMIN 组（10 站；pg 总数 20,219，sk 总数 5,482）：
+
+| 类别 | pg 修改前 | 占比 | pg 修改后 | 占比 | 变化 | sk 修改前 | 占比 | sk 修改后 | 占比 | 变化 |
+|---|---|---|---|---|---|---|---|---|---|---|
+| hash | 2,314 | 11.4% | 2,314 | 11.4% | 0 | 444 | 8.1% | 444 | 8.1% | 0 |
+| library | 8,094 | 40.0% | 9,420 | 46.6% | +1,326 | 2,495 | 45.5% | 3,060 | 55.8% | +565 |
+| atomic | 6,429 | 31.8% | 6,894 | 34.1% | +465 | 1,133 | 20.7% | 1,251 | 22.8% | +118 |
+| semantic | 3,382 | 16.7% | 1,591 | 7.9% | −1,791 | 1,410 | 25.7% | 727 | 13.3% | −683 |
+
+### 7.2 变化来自哪些规则（pg，run1）
+
+按 (站点, token) 汇总前后分类后统计。和 7.1 最多差 2 个实例，原因是元素级规则会让同一个 token 在不同元素上分到不同类，这里按 token 只记一种。
+
+| 修改项 | 从 | 到 | 全局实例数 | 其中 ADMIN |
+|---|---|---|---|---|
+| a5 Prism token（元素级） | semantic | library | 10518 | 0 |
+| a1 第三方前缀表（不含 Nebular） | semantic | library | 3471 | 917 |
+| c1–c3 Tailwind 任意值/修饰/命名组/variant | semantic | atomic | 1949 | 0 |
+| d1/d2 Bootstrap 栅格/helper → atomic | library | atomic | 968 | 449 |
+| a2 图标库 Octicons/Eva | semantic | library | 696 | 94 |
+| a3 AdminLTE/Tabler 词表 | semantic | library | 638 | 638 |
+| b3 同形态短哈希族 | semantic | hash | 565 | 0 |
+| a1/a4 Nebular（nb- 前缀 + 宿主修饰类） | semantic | library | 125 | 125 |
+| d1/d2 Bootstrap 栅格/helper → atomic | semantic | atomic | 56 | 15 |
+| c4 UnoCSS 无横线间距 | semantic | atomic | 52 | 0 |
+| b1 Mantine 哈希 7 位 | atomic | hash | 50 | 0 |
+| e1 class 内嵌 React useId | hash | hash | 20 | 0 |
+| e1 class 内嵌 React useId | semantic | hash | 8 | 0 |
+| a1/a4 Nebular（nb- 前缀 + 宿主修饰类） | atomic | library | 5 | 5 |
+| d4 d-print-* | semantic | atomic | 4 | 4 |
+| d1 非 Bootstrap 的 col-*（离开旧词表） | library | semantic | 3 | 2 |
+| 其他 hash->hash:lib-prefixed-random | hash | hash | 1 | 1 |
+
+- **Prism 一项占了 semantic 减少量的 58%（10,518 / 18,079）**，全部来自 8 个带代码示例的文档站：B-styled-components-official 3,442、C-radix-ui-react-dialog-official 1,838、C-mui-material-official 1,653、A-preact-official 1,190、B-emotion-react-official 1,101、C-mui-material-prod-1 800、B-jss-official 476、C-antd-prod-1 18。按 a 条「第三方插件生成的类归 library」，它们归 library（`<span class="token keyword">` 由 Prism 运行时生成）。如果不同意这样归，去掉 a5 后全局 pg 为 library 13.1%、semantic 18.6%（其余不变）。这一项不影响 ADMIN 组。
+- ADMIN 组的变化来自 a1（Filament `fi-*`、ApexCharts、OverlayScrollbars、jsVectorMap、Leaflet、PACE、Carbon Ads 等，917）、a3 AdminLTE/Tabler 词表（638）、a4 Nebular（130）、a2 Eva 图标（94），以及 d Bootstrap 栅格转 atomic（449）。
+- 只出现一次的 3 个 `col-*`（`col-s-12`、`col-8-4`）不在 Bootstrap 的 CSS 里，离开旧的 `col-[\w-]+` 词表后归 semantic。
+
+### 7.3 id 分类
+
+| 范围 | 带 id 元素 | 语义 id 修改前 | 修改后 | 变化 |
+|---|---|---|---|---|
+| 全局 pg | 3,601 | 1,913 | 1,880 | −33 |
+| 全局 sk | 733 | 372 | 356 | −16 |
+| ADMIN pg | 128 | 102 | 93 | −9 |
+| ADMIN sk | 34 | 28 | 20 | −8 |
+
+（语义 id = `{pg,sk}_id_with_id − {pg,sk}_id_auto`。）
+
+- 变化的 5 个站（pg 语义 id 数，修改前 → 修改后）：
+  - ADM-filament 16 → 8（sk 13 → 5）：Livewire 随机串 `global-search-1dp1BKZqglHN7KgJQRKQ-*`、md5 前 8 位 `fi-sidebar-group-items-hr-fd4c638d`、base36 `fi-dropdown-trigger-lpnxp03k`；
+  - A-lit-prod-2 18 → 10（sk 17 → 9）：`uid_9t1igq0afll` 等 8 个，其中 3 个只有 1 个数字（`uid_lwarhv4mow`），由站点级 `uid_*` 族规则判出；
+  - B-less-prod-2 54 → 42：react-tabs 的 `panel:R3mma6nl6:0` / `tab:R3mma6nl6:1`（内嵌 React 18 useId，但后面跟了序号，原 useId 正则不匹配）；
+  - A-astro-prod-1 24 → 20：`4ZqVWQ8vDWWCBwbgiO52Hc` 等 22 位随机 id；
+  - ADM-tabler 51 → 50：ApexCharts 图表 id `apexchartss7hj6lvy`。
+- 报告 agent 提到的稳定性列：ADM-filament 的 `st12_pgi_id_semantic_change_rate` 原为 1，现在可见交互元素的成对 id 全是 auto，该列为空，`st12_pgi_id_auto_change_rate` 为 1；`st12_sk_id_semantic_change_rate` 0.3846 → 0；A-lit-prod-2 的 `st12_sk_id_semantic_change_rate` 0.4706 → 0。也就是说，这两站原来「语义 id 不稳定」全部来自被误判的随机 id。
+- 遗漏检查：对修改后所有站点仍判为语义的 id，筛出含 ≥6 位「字母+数字」段，或含 ≥12 位且有大写的段的 id，逐个看过。剩下的都是驼峰单词（`goToTSABtn`、`ckyPreferenceCenter`）、单词加序号（`slick-slide00`、`popFaqHeading0`、`panel1a-header`、`footerHeading3`）或 `universal_pixel_35b8xeh`（随机段只有 7 位，run1/run2 相同，是像素配置 id，不是每次加载变化的）。没有发现同类漏网。
+- class 侧：B-styled-components-official 的 `sc-_R_1anrdb_-a` / `-ext` / `sc-_R_1finrdb_-div` / `-button`（run1/run2）和 `sc-_r_0_-a`、`sc-_r_1_-div`（run3）现在都归 hash:styled-components-useid；`:r0:`、`«r0»`、`_r_0_` 三种格式都已用样例测过。C-mantine-core-official 的 `__m__-_R_19nl7m_` 等 19 个原来已是 hash（random-segment），现在记为 react-useid-embedded。
+
+### 7.4 技术检测的变化
+
+| 站点 | 修改前 | 修改后 |
+|---|---|---|
+| ADM-adminlte | bootstrap;icons:bootstrap-icons | +adminlte |
+| ADM-tabler | bootstrap | +tabler |
+| ADM-filament | alpine;livewire;tailwind | +filament |
+| ADM-ngx-admin | angular;angular-material;nebular | +icons:eva |
+| B-styled-jsx-official | react;web-components;hotwire/stimulus;css-modules | +icons:octicons |
+| B-jss-prod-1 | react;jss;panda-css;mantine | −panda-css（误检，来自 Mantine `m_<hex>`） |
+| C-mantine-core-official | react;nextjs;css-modules;emotion;panda-css;mantine | −panda-css（同上） |
+
+只拆 Bootstrap 词表时，实测有 4 个站（ADM-gentelella、B-less-official、B-less-prod-1、B-stylus-prod-2）会丢失 Bootstrap 检测，所以检测仍用旧词表（README §11 d3）；最终没有站点丢失 Bootstrap。检测与预期不一致仍是 24/100 项（第 3 节）。
+
+### 7.5 核查样本
+
+- 第 1 轮 `results/classifier_audit_sample.csv` 没有覆盖：sha256 前后都是 `77ba348342a52b9d43a3eb790d1f8e134ba1d9ce7fc0328f4c0e45f48eab4288`。summarize 现在遇到已存在的输出文件会直接退出（不带 `--audit-out` 跑 `--audit` 时实测退出码 2，并且没有写任何文件）。
+- 第 2 轮 `results/classifier_audit_sample_r2.csv` 在全部修改（含 id 与 `sc-` useId 两项）和重算完成之后才抽取：种子 `20261211|audit-round2`，每类 50 个，共 200 行，列与第 1 轮完全相同，human_label 为空。
+  - 抽样前从总体中剔除了第 1 轮的全部 token 字符串（第 1 轮 200 行里 `block` 出现两次，所以是 199 个，不分站点），剔除后的总体：hash 3,574、library 4,239、atomic 13,310、semantic 6,191 个 (site, token) 对。
+  - 复查：两轮的 token 交集为 0，(site, token) 交集为 0。样本来自 76 个站点。
+- 新规则在第 1 轮 200 行上的一致数为 174 → 196。但这些规则就是看着这 200 行改的，所以**这个数不能当准确率**，准确率以第 2 轮为准。新规则反而与第 1 轮标注不一致的有 3 个，都是 low 置信：`container`（标 library，按「栅格算 atomic」现归 atomic）、`hs-form-field` 和 `hs-banner-optimization-animation`（标 semantic，现归 library:hubspot）。

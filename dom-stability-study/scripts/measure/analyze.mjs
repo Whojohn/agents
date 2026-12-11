@@ -8,7 +8,7 @@ import { createRequire } from 'node:module';
 import { fileURLToPath } from 'node:url';
 import { readJSON, readGzJSON, writeJSON, exists } from './lib/util.mjs';
 import { detectTech, classCtx } from './lib/tech.mjs';
-import { siteFamilies } from './lib/classify.mjs';
+import { siteFamilies, siteIdFamilies } from './lib/classify.mjs';
 import { annotate, runMetrics, compareRuns, axMap, lineDiff, refConsistency, ariaFallback } from './lib/metrics.mjs';
 
 const require = createRequire(import.meta.url);
@@ -41,7 +41,7 @@ export function analyzeSite(siteDir) {
   out.tech_run = R.run1 ? 'run1' : 'run2';
   const ctx = classCtx(det);
   // same-shape short-hash families, from the tech run; stored on det so that every classCtx(analysis.tech) consumer gets them
-  det.families = ctx.families = siteFamilies(base.dom.recs, ctx);
+  det.families = ctx.families = { ...siteFamilies(base.dom.recs, ctx), idTemplates: siteIdFamilies(base.dom.recs) };
   out.class_ctx = { libs: [...ctx.libs], atomicSite: ctx.atomicSite, third_party: [...ctx.thirdParty], families: ctx.families };
   for (const rn of ['run1', 'run2', 'run3']) {
     const r = R[rn]; if (!r) continue;
