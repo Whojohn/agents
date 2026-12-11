@@ -452,6 +452,15 @@ for scope in ('pg', 'sk'):
         cls_table(f't3_cls_tech_{scope}_{kind}', tech_rows, scope, kind, f'运行时检测技术（≥{MIN_TECH} 站）')
         cls_table(f't3_cls_techall_{scope}_{kind}', tech_rows_all, scope, kind, '运行时检测技术（全部）')
 N['n_tech_groups_ge3'] = len(tech_rows)
+# per-technology class shares (pg, token instances) for the prose: clst_<tech>_<cat>_{med,pool,n}
+for t, sids in TS.items():
+    if len(sids) < MIN_TECH:
+        continue
+    for c in CATS:
+        m, pool, n = cls_cell(sids, 'pg', 'inst', c)
+        N[f'clst_{t}_{c}_med'] = pct(m)
+        N[f'clst_{t}_{c}_pool'] = pct(pool)
+    N[f'clst_{t}_n'] = n
 N['n_tech_groups_all'] = len(tech_rows_all)
 
 # headline class numbers
@@ -469,7 +478,74 @@ N['n_sk_cls_sites'] = cls_cell(GS['ALL'], 'sk', 'inst', 'hash')[2]
 N['n_sites_hash_gt0'] = sum(1 for s in SMD if (fnum(SMD[s]['pg_cls_hash_inst']) or 0) > 0)
 N['n_sites_hash_gt50'] = sum(1 for s in SMD if (fnum(SMD[s]['pg_cls_hash_inst_ratio']) or 0) > 0.5)
 N['n_sites_atomic_gt50'] = sum(1 for s in SMD if (fnum(SMD[s]['pg_cls_atomic_inst_ratio']) or 0) > 0.5)
+N['n_sites_atomic_gt50_tw'] = sum(1 for s in SMD if (fnum(SMD[s]['pg_cls_atomic_inst_ratio']) or 0) > 0.5 and s in set(TS.get('tailwind', [])))
 N['n_sites_library_gt0'] = sum(1 for s in SMD if (fnum(SMD[s]['pg_cls_library_inst']) or 0) > 0)
+
+# robustness of the class shares: Prism (library:prism, element-level rule a5 in scripts/measure/README.md §11)
+# counted as semantic instead of library, and how much the largest single site moves the pooled share
+def run1_subrules(sid, scope):
+    return ((((AN.get(sid) or {}).get('runs') or {}).get('run1') or {}).get(scope) or {}).get('cls', {}).get('subrules', {}) or {}
+
+
+for scope, ascope in (('pg', 'page'), ('sk', 'skel')):
+    prism = {s: run1_subrules(s, ascope).get('library:prism', 0) for s in SMD}
+    prism = {s: v for s, v in prism.items() if v}
+    N[f'prism_{scope}_sites'] = len(prism)
+    N[f'prism_{scope}_inst'] = fmt_int(sum(prism.values()))
+    N[f'prism_{scope}_site_list'] = '、'.join(f'{s} {fmt_int(v)}' for s, v in sorted(prism.items(), key=lambda x: -x[1]))
+    for gl, sids in (('ALL', GS['ALL']), ('ADMIN', GS['ADMIN'])):
+        sfx = '' if gl == 'ALL' else '_ADMIN'
+        for c in ('library', 'semantic'):
+            vals, num, den = [], 0, 0
+            for s in sids:
+                t = fnum(SMD[s].get(f'{scope}_cls_tokens_inst'))
+                v = fnum(SMD[s].get(f'{scope}_cls_{c}_inst'))
+                if not t or v is None:
+                    continue
+                p = prism.get(s, 0)
+                v = v - p if c == 'library' else v + p
+                vals.append(v / t)
+                num += v
+                den += t
+            N[f'cls_{scope}_inst_{c}_med_noprism{sfx}'] = pct(med(vals))
+            N[f'cls_{scope}_inst_{c}_pool_noprism{sfx}'] = pct(num / den if den else None)
+    if scope == 'pg':
+        prism_pg = prism
+
+rows = []
+tot_all = sum(fnum(SMD[s]['pg_cls_tokens_inst']) or 0 for s in SMD)
+for c in CATS:
+    m, pool, n = cls_cell(GS['ALL'], 'pg', 'inst', c)
+    cnum = {s: fnum(SMD[s][f'pg_cls_{c}_inst']) or 0 for s in SMD}
+    ctot = sum(cnum.values())
+    top = max(cnum, key=lambda s: cnum[s])
+    # leave-one-out: the single site whose removal moves the pooled share the most
+    loo = []
+    for s in SMD:
+        den = tot_all - (fnum(SMD[s]['pg_cls_tokens_inst']) or 0)
+        loo.append((abs((ctot - cnum[s]) / den - pool), s, (ctot - cnum[s]) / den))
+    _, loo_s, loo_v = max(loo)
+    alt_m = N.get(f'cls_pg_inst_{c}_med_noprism', pct(m))
+    alt_p = N.get(f'cls_pg_inst_{c}_pool_noprism', pct(pool))
+    rows.append([CAT_ZH[c], n, pct(m), pct(pool), alt_m, alt_p, f'{top} {fmt_int(cnum[top])}（{pct(cnum[top] / ctot if ctot else None)}）',
+                 f'去掉 {loo_s} → {pct(loo_v)}'])
+    N[f'cls_pg_inst_{c}_top_site'] = top
+    N[f'cls_pg_inst_{c}_top_share'] = pct(cnum[top] / ctot if ctot else None)
+    N[f'cls_pg_inst_{c}_loo_site'] = loo_s
+    N[f'cls_pg_inst_{c}_loo_pool'] = pct(loo_v)
+# share of all class-token instances that sit on Tailwind-detected sites (who drives the pooled atomic share)
+tw = set(TS.get('tailwind', []))
+tw_tok = sum(fnum(SMD[s]['pg_cls_tokens_inst']) or 0 for s in tw)
+tw_atom = sum(fnum(SMD[s]['pg_cls_atomic_inst']) or 0 for s in tw)
+all_atom = sum(fnum(SMD[s]['pg_cls_atomic_inst']) or 0 for s in SMD)
+N['cls_tw_sites'] = len(tw)
+N['cls_tw_token_share'] = pct(tw_tok / tot_all if tot_all else None)
+N['cls_tw_atomic_share'] = pct(tw_atom / all_atom if all_atom else None)
+write_table('t3_cls_robustness', ['类别（全页，token 实例）', 'n 站', '站点中位数', '合计', '中位数（Prism 算语义）', '合计（Prism 算语义）',
+                                  '分子最大的站（占该类全部实例）', '去掉 1 个站对合计影响最大'], rows,
+            note=f'Prism 语法高亮类（`token keyword` 等，规则 a5，归 library:prism）出现在 {len(prism_pg)} 个站，共 {fmt_int(sum(prism_pg.values()))} 个实例：'
+                 + '、'.join(f'{s} {fmt_int(v)}' for s, v in sorted(prism_pg.items(), key=lambda x: -x[1]))
+                 + '。「Prism 算语义」= 把这些实例从 library 挪回 semantic（规则修改前的归法），hash、atomic 不受影响。来源：raw/<site>/analysis.json → runs.run1.page.cls.subrules、results/site_metrics.csv。')
 
 # hash sub-rules (analysis.json page.cls.subrules, top 40 per site)
 sub_inst, sub_sites = Counter(), Counter()
@@ -511,6 +587,14 @@ for scope in ('pg', 'sk'):
     hdr = ['分组', '站点数', '带 id 元素占全部元素 中位数（合计）', '有 id 的站', '自动 id 占带 id 元素 中位数（合计）', '有自动 id 的站', '带 id 元素合计', '自动 id 合计']
     write_table(f't3_id_group_{scope}', hdr, [id_row(l, s, scope) for l, s in group_rows + role_rows])
     write_table(f't3_id_tech_{scope}', hdr, [id_row(l, s, scope) for l, s in tech_rows])
+for g in ('A', 'B', 'C', 'ADMIN'):
+    r = id_row(g, GS[g], 'pg')
+    N[f'id_auto_medpool_{g}'] = r[4]
+for t, sids in TS.items():
+    if len(sids) >= MIN_TECH:
+        r = id_row(t, sids, 'pg')
+        N[f'id_auto_medpool_tech_{t}'] = r[4]
+        N[f'id_auto_n_tech_{t}'] = len(sids)
 r = id_row('ALL', GS['ALL'], 'pg')
 N['id_has_med'], N['id_sites_any'], N['id_auto_med_pool'], N['id_sites_auto'] = r[2], r[3], r[4], r[5]
 N['id_total'], N['id_auto_total'] = r[6], r[7]
@@ -525,6 +609,10 @@ for s in SMD:
         auto_ids[k] += int(v)
         auto_sites[k] += 1
 rows = [[k, auto_sites[k], fmt_int(v)] for k, v in auto_ids.most_common()]
+for k, v in auto_ids.items():
+    kk = re.sub(r'[^A-Za-z0-9]+', '_', k).strip('_')
+    N[f'idrule_{kk}_sites'] = auto_sites[k]
+    N[f'idrule_{kk}_n'] = fmt_int(v)
 write_table('t3_id_auto_rules', ['自动 id 子规则（scripts/measure/README.md R5）', '出现站点数', 'id 数（全页 run1）'], rows)
 N['useid_colon_sites'] = auto_sites.get('react-useid-colon(18-19.0)', 0)
 N['useid_guillemet_sites'] = auto_sites.get('react-useid-guillemet(19.1)', 0)
@@ -670,6 +758,12 @@ for label, sub, nf, df, mode, poslabel, kid in SNAP[1:3]:
         N[key + '_frac'] = f"{fmt_int(a['num'])}/{fmt_int(a['den'])}"
         N[key + '_pos'] = f"{a['pos']}/{a['n']}"
 write_table('t4_snapshot_refs', ['比较', '指标', '分组', 'n', '中位数', '合计', '站点'], rows)
+# per-site refresh alignment of visible interactive elements in the ADMIN group (which sites pull the group rate down)
+for s in GS['ADMIN']:
+    pi = (((AN.get(s) or {}).get('stability') or {}).get('r1_r2') or {}).get('page_inter') or {}
+    ad = (((AN.get(s) or {}).get('stability') or {}).get('r1_r2') or {}).get('aria_diff') or {}
+    N[f'align12_pgi_{s}'] = f"{pi.get('matched')}/{pi.get('n_a')}"
+    N[f'ariadiff12_{s}'] = f"{fmt_int(ad.get('edits') or 0)}/{fmt_int((ad.get('lines_a') or 0) + (ad.get('lines_b') or 0))}"
 
 # run3 status by group
 rows = []
@@ -926,6 +1020,7 @@ for cmp, ctag in (('r1_r2', 'st12'), ('r1_r3', 'st13')):
 # (round 1: results/classifier_audit.csv; later rounds are picked up by file name, e.g. classifier_audit_r2.csv)
 audit_files = [f for f in sorted(glob.glob(P('results', 'classifier_audit*.csv'))) if not re.search(r'_(sample|blind|key)[^/]*\.csv$', f)]
 audit_rows = []
+audit_sets = {}
 n_audit_rounds = 0
 for f in audit_files:
     rr = rcsv(f)
@@ -942,6 +1037,11 @@ for f in audit_files:
     by = defaultdict(Counter)
     for r in rr:
         by[r[catcol]][(r[labcol] or '').strip().lower()] += 1
+    has_conf = 'audit_confidence' in keys
+
+    def is_low(r):
+        return has_conf and (r['audit_confidence'] or '').strip().lower() == 'low'
+
     tot_all = ok_all = 0
     for cat in CATS:
         c = by.get(cat, Counter())
@@ -949,20 +1049,37 @@ for f in audit_files:
         ok = c.get(cat, 0)
         tot_all += tot
         ok_all += ok
-        audit_rows.append([rid, os.path.relpath(f, ROOT), cat, tot, ok, pct(ok / tot if tot else None), '；'.join(f'{k or "(空)"} {v}' for k, v in c.most_common())])
+        hi = [r for r in rr if r[catcol] == cat and not is_low(r)]
+        ok_hi = sum(1 for r in hi if (r[labcol] or '').strip().lower() == cat)
+        audit_rows.append([rid, os.path.relpath(f, ROOT), cat, tot, ok, pct(ok / tot if tot else None),
+                           f'{ok_hi}/{len(hi)}（{pct(ok_hi / len(hi) if hi else None)}）' if has_conf else '',
+                           '；'.join(f'{k or "(空)"} {v}' for k, v in c.most_common())])
         N[f'audit_{rid}_{cat}_acc'] = pct(ok / tot if tot else None)
         N[f'audit_{rid}_{cat}_frac'] = f'{ok}/{tot}'
-    audit_rows.append([rid, os.path.relpath(f, ROOT), '合计', tot_all, ok_all, pct(ok_all / tot_all if tot_all else None), ''])
+        if has_conf:
+            N[f'audit_{rid}_{cat}_hi_frac'] = f'{ok_hi}/{len(hi)}'
+            N[f'audit_{rid}_{cat}_hi_acc'] = pct(ok_hi / len(hi) if hi else None)
+    hi = [r for r in rr if not is_low(r)]
+    ok_hi = sum(1 for r in hi if (r[labcol] or '').strip().lower() == r[catcol])
+    audit_rows.append([rid, os.path.relpath(f, ROOT), '合计', tot_all, ok_all, pct(ok_all / tot_all if tot_all else None),
+                       f'{ok_hi}/{len(hi)}（{pct(ok_hi / len(hi) if hi else None)}）' if has_conf else '', ''])
+    sitecol = 'site_id' if 'site_id' in keys else None
+    if sitecol:
+        N[f'audit_{rid}_n_sites'] = len({r[sitecol] for r in rr})
+        audit_sets[rid] = ({r['token'] for r in rr}, {(r[sitecol], r['token']) for r in rr})
+    N[f'audit_{rid}_n_low'] = sum(1 for r in rr if is_low(r))
     N[f'audit_{rid}_all_acc'] = pct(ok_all / tot_all if tot_all else None)
     N[f'audit_{rid}_all_frac'] = f'{ok_all}/{tot_all}'
-    if 'audit_confidence' in keys:  # excluding the auditor's low-confidence labels
-        hi = [r for r in rr if (r['audit_confidence'] or '').strip().lower() != 'low']
-        ok_hi = sum(1 for r in hi if (r[labcol] or '').strip().lower() == r[catcol])
+    if has_conf:  # excluding the auditor's low-confidence labels
         N[f'audit_{rid}_hi_frac'] = f'{ok_hi}/{len(hi)}'
         N[f'audit_{rid}_hi_acc'] = pct(ok_hi / len(hi) if hi else None)
 N['audit_rounds'] = n_audit_rounds
+if 'r1' in audit_sets and 'r2' in audit_sets:  # the round-2 sample must not reuse round-1 tokens
+    N['audit_r1_r2_token_overlap'] = len(audit_sets['r1'][0] & audit_sets['r2'][0])
+    N['audit_r1_r2_pair_overlap'] = len(audit_sets['r1'][1] & audit_sets['r2'][1])
 if audit_rows:
-    write_table('t8_classifier_audit', ['轮次', '文件', '分类器类别', '核查样本', '核查标签与分类器一致', '一致率（≈该类精确率）', '核查标签分布'], audit_rows)
+    write_table('t8_classifier_audit', ['轮次', '文件', '分类器类别', '核查样本', '核查标签与分类器一致', '一致率（≈该类精确率）', '排除核查员 low 置信度后', '核查标签分布'], audit_rows,
+                note='按分类器类别分层抽样（每类 50 个 (站点, token)），所以一致率是该类的精确率，不是召回率；样本按不同的 (站点, token) 抽，没有按出现次数加权。核查员是独立的 AI agent，不是人类。')
 else:
     write_table('t8_classifier_audit', ['状态'], [['分类器核查尚未完成（results/ 下没有带标注的 classifier_audit*.csv）']])
 

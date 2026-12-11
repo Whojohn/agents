@@ -2,7 +2,7 @@
 
 日期：2026-12-11。本文件由 `bash scripts/report/run_all.sh` 从 `scripts/report/report_template.md.in` 生成，不要手改 report.md；数字的出处见文末「数据溯源」。
 
-状态：**草稿**。线上测量数据已定稿（提交 b8b908b）。class 分类器在修，第 2 轮盲审还没做完，所以凡是依赖 class 类别（哈希 / 组件库前缀 / 原子 / 语义）的数字都标了 `<!-- DRAFT: 待最终数据 -->`，分类器定稿后会重跑。id、交互元素、刷新稳定性、AI 快照 ref、实验、排名、方法不依赖 class 分类，是最终数字。
+状态：**定稿**。线上测量数据 2026-12-11 采集（提交 b8b908b）；第 1 轮分类器核查后，class / id 分类规则按通用规则修改，全部 108 页用同一份原始数据重算（提交 8552fac）；第 2 轮核查在新抽的样本上完成（提交 a9bde0f）。本文全部数字来自重算后的数据。依赖 class 类别（哈希 / 组件库前缀 / 原子 / 语义）的数字受分类器精度影响，精度见 1.7。
 
 读法：
 - 每条结论后面标「实测」或「推测」。实测后面的 n 是这条结论的分母（元素数、定位器数、站点数或实验对象数）。
@@ -24,9 +24,9 @@
 8. **AI 快照的 ref 只能在同一份快照里用。** 刷新后对齐节点的 ref 有 {{snap_r1_r2_ref_same_ALL_pool}} 相同（{{snap_r1_r2_ref_same_ALL_frac}}，{{snap_r1_r2_ref_same_ALL_pos}} 站完全相同）；SPA 往返后只剩 {{snap_r1_r3_ref_same_ALL_pool}}（{{snap_r1_r3_ref_same_ALL_frac}}，站点中位数 {{snap_r1_r3_ref_same_ALL_med}}，完全相同的站 {{snap_r1_r3_ref_same_ALL_pos}}）；同一会话里先快照、跳转再回来、再快照，相同的也只有 {{snap_rt_ref_same_ALL_pool}}（实测，n=44 站）。
 9. **大部分交互元素有可访问名称，但约三成没有语义级的唯一定位。** {{loc_pg_named_ALL_pool}} 的可见交互元素有名称（{{loc_pg_named_ALL_frac}}，站点中位数 {{loc_pg_named_ALL_med}}）；role+name 在页面内唯一的占 {{loc_pg_role_name_unique_ALL_pool}}（{{loc_pg_role_name_unique_ALL_frac}}）；role+name、testid、语义 id 都不唯一的占 {{loc_pg_no_unique_semantic_but_class_or_path_ALL_pool}}，其中连文字和 href 也不唯一、只能靠 class 组合或结构路径的占 {{loc_pg_only_class_or_path_ALL_pool}}（{{loc_pg_only_class_or_path_ALL_frac}}，{{loc_pg_only_class_or_path_ALL_pos}} 站有这种元素）（实测，n={{n_visible_inter_total}} 个元素 / 108 站）。
 10. **后台系统（ADMIN 组 10 个开源模板 demo）：role+name 覆盖更好，假按钮更多，没有 testid。** role+name 唯一 {{loc_pg_role_name_unique_ADMIN_pool}}（{{loc_pg_role_name_unique_ADMIN_frac}}），全部样本为 {{loc_pg_role_name_unique_ALL_pool}}；假按钮（div/span + `cursor:pointer`）{{loc_pg_fake_ADMIN_pool}}（{{loc_pg_fake_ADMIN_frac}}，{{loc_pg_fake_ADMIN_pos}} 站），全部样本为 {{loc_pg_fake_ALL_pool}}；testid {{loc_pg_testid_any_ADMIN_frac}}；刷新后 role+name 定位器 {{sv_st12_pgi_role_name_ADMIN_frac}} 存活、SPA 往返后 {{sv_st13_pgi_role_name_ADMIN_frac}}（实测，n=10 站，样本小）。
-11. <!-- DRAFT: 待最终数据 --> **后台页面的 class 以组件库前缀类为主。** 后台组组件库前缀类 token 占全部 class token 实例的 {{cls_pg_inst_library_pool_ADMIN}}（站点中位数 {{cls_pg_inst_library_med_ADMIN}}），全部样本只有 {{cls_pg_inst_library_pool}}（中位数 {{cls_pg_inst_library_med}}）（实测，n=10 / 108 站；分类器第 1 轮盲审 library 类精确率 {{audit_r1_library_acc}}）。
-12. **id 本来就少，合计近一半是自动生成的。** 带 id 的元素占全部元素：站点中位数（合计）{{id_has_med}}；带 id 的元素里自动 id 占 {{id_auto_med_pool}}，即典型站点不多、但组件库页面集中出现，组件库组（C）的合计为 83.2%（实测，n={{id_total}} 个带 id 元素 / 108 站）。
-13. **服务端渲染的 React 页面，SPA 跳转回来后 useId 会从服务端格式变成客户端格式。** SPA 往返后自动 id 变化 {{st13_pgi_id_auto_frac}}（变化 / 配对），其中 {{tr_r1_r3_id_auto_react_useid_ssr_to_client}} 个是 `_R_lblinpf7apflb_` → `_r_8_` 这种格式切换，分布在 {{tr_r1_r3_id_auto_react_useid_ssr_to_client_sites}} 个站；antd 的 `css-var-_R_…_` 类和 styled-components 的 `sc-_R_…_-a` 类也跟着变（实测，n=44 站）。
+11. **class 长什么样取决于技术栈；后台页面以组件库前缀类为主。** 后台组组件库前缀类 token 占全部 class token 实例的站点中位数 {{cls_pg_inst_library_med_ADMIN}}（合计 {{cls_pg_inst_library_pool_ADMIN}}），全部样本只有 {{cls_pg_inst_library_med}}（合计 {{cls_pg_inst_library_pool}}）（实测，n=10 / 108 站）。全部样本的原子类合计 {{cls_pg_inst_atomic_pool}}，站点中位数却只有 {{cls_pg_inst_atomic_med}}：{{n_sites_atomic_gt50}} 个站原子类过半（其中 {{n_sites_atomic_gt50_tw}} 个检测到 Tailwind），一半的站不超过 {{cls_pg_inst_atomic_med}}（实测，n=108 站）。分类器第 2 轮盲审精确率 library {{audit_r2_library_acc}}、atomic {{audit_r2_atomic_acc}}、hash {{audit_r2_hash_acc}}、semantic {{audit_r2_semantic_acc}}（各 n=50），语义类的占比应看作上限（1.7、3.1）。
+12. **id 本来就少，合计近一半是自动生成的。** 带 id 的元素占全部元素：站点中位数（合计）{{id_has_med}}；带 id 的元素里自动 id 占 {{id_auto_med_pool}}，即典型站点不多、但组件库页面集中出现，组件库组（C）为 {{id_auto_medpool_C}}（实测，n={{id_total}} 个带 id 元素 / 108 站）。
+13. **服务端渲染的 React 页面，SPA 跳转回来后 useId 会从服务端格式变成客户端格式。** SPA 往返后自动 id 变化 {{st13_pgi_id_auto_frac}}（变化 / 配对），其中 {{tr_r1_r3_id_auto_react_useid_ssr_to_client}} 个是 `_R_lblinpf7apflb_` → `_r_8_` 这种格式切换，分布在 {{tr_r1_r3_id_auto_react_useid_ssr_to_client_sites}} 个站；antd 的 `css-var-_R_…_` 类和 styled-components 的 `sc-_R_…_-a` 类也跟着变（{{tr_r1_r3_class_token_hash_contains_react_useid}} 个 class token / {{tr_r1_r3_class_token_hash_contains_react_useid_sites}} 站）（实测，n=44 站）。
 14. **构建本身是确定的，变化来自源码改动。** 9 个样式方案在源码不变时重复构建，产物逐字节一致；改无关组件（只改 Footer 背景色）9 方案 × prod/dev 共 18 格 0 变化；改导航组件自身一个颜色，CSS Modules 默认配置 14/28 个 class token 变，Vue scoped 在 prod 下 13/28 个 `data-v-*` 变（实测，单页 26 个元素）。
 15. **建议的定位优先级（推测，依据上面各条实测）：** role+name → 团队自己加的 data-testid → 文字 / 手写 id / href → 组件库前缀类（避开变体、状态类）→ 结构路径；不要用自动 id、引用 id 的 aria-*、哈希类名和 AI 快照 ref 做跨会话定位。理由和逐项数字见第 7 节。
 
@@ -61,21 +61,23 @@
 3. **run3**：再开一个新上下文，打开首页并先存一份 AI 快照；在「骨架」（导航栏、侧栏）里找一个同源导航链接点击，若 URL 变了而文档没有重新加载（页面上的标记变量还在，即 SPA 路由），再点骨架里指回首页的链接（没有则浏览器后退）回到首页，再采集一次。run1↔run3 = 「SPA 跳转往返」。只有 run3_status=ok 的站进入 r1↔r3：{{run3_dist}}（ok 的站：A {{n_run3_ok_A}}、B {{n_run3_ok_B}}、C {{n_run3_ok_C}}、ADMIN {{n_run3_ok_ADMIN}}）。not_spa 是点链接后整页刷新；no_nav_link 是骨架里没有合格链接（其中 {{n_no_skeleton}} 站识别不出骨架）；nav_click_failed 是候选链接点击都超时。
 4. **骨架区域**：地标（`nav`、`header`、`aside`、对应 role）或类名词（以 menu/nav 开头或结尾、含 sidebar/layout、等于 sider）命中、可见、含交互元素的最外层容器；面积 ≥60% 的外壳容器跳过；都找不到时用 fixed/sticky 顶栏或侧栏兜底（{{n_skeleton_fallback}} 站）。{{n_no_skeleton}} 站识别不出骨架：{{no_skeleton_sites}}。
 
-### 1.4 分类规则（摘要；全文与正则见 `scripts/measure/README.md` §5–§6）
+### 1.4 分类规则（摘要；全文与正则见 `scripts/measure/README.md` §5–§6，修改记录见 §11）
 
-**class token** 按优先级归入四类，且与站点上下文有关（库前缀规则只对本站检测到的库生效）：
-1. **hash（哈希/生成类）**：CSS Modules 各种构建产物（如 webpack `^[A-Za-z][\w-]*_[\w-]+__([\w-]{5})$`、Vite `^_[A-Za-z][\w-]*_[a-z0-9]{5}_\d+$`）、styled-components `(^|-)sc-([A-Za-z0-9]{5,})(-\d+)?$` 及同元素上的 4–8 位驼峰生成名、emotion / antd cssinjs `^css-(dev-only-do-not-override-)?[a-z0-9]{4,}(-[\w-]+)?$`、JSS `name-0-2-19`、8 位以上 hex 后缀（WordPress `wp-container-…`）、整个 token 或其中 ≥6 字符的一段「看起来随机」（启发式 `looksRandom`）。
-2. **library（组件库前缀类）**：本站检测到的库的前缀或词表，如 `ant-`、`Mui`、`el-`、`mantine-`、`mat-mdc-`；Bootstrap 这类无前缀库用词表（`btn`、`navbar*`、`card*`、`col-md-6`、`form-control` 等）。
-3. **atomic（原子类）**：Tailwind 语法（变体前缀 `md:`、任意值 `[…]`、`p-4`、`text-sm`、`items-center` 等）、Bootstrap/Vuetify/Quasar 工具类（`d-flex`、`mb-3`、`ma-2`）、Panda 语法（仅 Panda 站）。`bg-primary` 这类弱工具类和 `container/hidden/border` 这类歧义词只在检测到原子类框架的站点算 atomic。
-4. **semantic（语义/其他）**：其余全部。
+下面是第 1 轮核查后修改过的规则（`ANALYSIS_VERSION` 2），本文所有数字都按它计算。
 
-**id** 命中以下任一规则即为自动 id（auto），否则为语义 id：库前缀 `^radix-`、`^headlessui-`、`^react-aria\d*-`、`^base-ui-`、`^(reka|radix-vue)-`；React useId 三种格式 `:r0:`（18–19.0）、`«r0»`（19.1）、`_r_0_`（19.2+），服务端/水合为大写 `R`；`^mui-.*\d`、`^mantine-…`、`^rc[_-].*\d`、`^el-id-\d+-\d+`、Vue 3.5 `v-0`、Angular `^(mat|cdk|mat-mdc)-[\w-]*\d+$`、Solid `cl-<n>`、UUID、12 位以上 hex、**含 4 位以上数字**（`/\d{4,}/`，所以 `year-2024` 会被误判为自动 id，按要求保留）。
+**class token** 按下面的顺序判定，先命中的类别生效；结果与站点上下文有关（库前缀规则只对本站检测到的库生效）：
+1. **hash（哈希/生成类）**：CSS Modules 各种构建产物（如 webpack `^[A-Za-z][\w-]*_[\w-]+__([\w-]{5})$`、Vite `^_[A-Za-z][\w-]*_[a-z0-9]{5}_\d+$`）、styled-components `(^|-)sc-([A-Za-z0-9]{5,})(-\d+)?$` 及同元素上的 4–8 位驼峰生成名、emotion / antd cssinjs `^css-(dev-only-do-not-override-)?[a-z0-9]{4,}(-[\w-]+)?$`、JSS `name-0-2-19`、Mantine `^m_[0-9a-f]{7,8}$`、8 位以上 hex 后缀（WordPress `wp-container-…`）、**class 里嵌着 React useId**（`sc-_r_0_-a`、`css-var-_R_…_`）、整个 token 或其中 ≥6 字符的一段「看起来随机」（启发式 `looksRandom`），以及站点内**同形态的短哈希族**（共享数字后缀如 `oh19`/`Tj19`，或计数器如 `c0235`，≥20 / ≥10 个才算）。
+2. **library（组件库 / 第三方前缀类）**：本站检测到的库的前缀或词表，如 `ant-`、`Mui`、`el-`、`mantine-`、`mat-mdc-`；Bootstrap 这类无前缀库用组件词表（`btn`、`navbar*`、`card*`、`form-control` 等）；**第三方组件 / 插件 / 小部件前缀表 47 条**（Algolia `DocSearch-*`、Osano、OneTrust、Swiper、ApexCharts、mapboxgl、Filament `fi-*` 等）；图标库 Octicons、Eva；Prism 代码高亮生成的 `token keyword` 这类类（元素级规则）；Nebular 宿主修饰类；检测到 AdminLTE / Tabler 时它们 dist CSS 里的类（减去 Bootstrap 自带的类）。
+3. **atomic（原子类）**：Tailwind 语法（变体前缀 `md:`、任意前缀加任意值 `will-change-[transform,opacity]`、修饰 `text-3xl/[1.1]`、命名组 `group/card`、`p-4`、`text-sm` 等）、Bootstrap 栅格与 helper（`col-md-6`、`row`、`container`、`sr-only`，第 1 轮后从 library 移到 atomic）、Bootstrap/Vuetify/Quasar 工具类（`d-flex`、`mb-3`、`ma-2`）、UnoCSS 无横线间距（`p2`，仅 UnoCSS 站）、Panda 语法（仅 Panda 站）。`bg-primary` 这类弱工具类和 `container/hidden/border` 这类歧义词只在检测到原子类框架的站点算 atomic。
+4. **semantic（语义/其他）**：其余全部。它是「剩下的」，所以别的类别漏判的 token 都会落进来（见 1.7）。
+
+**id** 命中以下任一规则即为自动 id（auto），否则为语义 id：库前缀 `^radix-`、`^headlessui-`、`^react-aria\d*-`、`^base-ui-`、`^(reka|radix-vue)-`；React useId 三种格式 `:r0:`（18–19.0）、`«r0»`（19.1）、`_r_0_`（19.2+），服务端/水合为大写 `R`，也认嵌在 id 中间的（react-tabs 的 `panel:R3mma6nl6:0`）；`^mui-.*\d`、`^mantine-…`、`^rc[_-].*\d`、`^el-id-\d+-\d+`、Vue 3.5 `v-0`、Angular `^(mat|cdk|mat-mdc)-[\w-]*\d+$`、Solid `cl-<n>`、UUID、12 位以上 hex、**含 4 位以上数字**（`/\d{4,}/`，所以 `year-2024` 会被误判为自动 id，按要求保留）；第 1 轮后新增两条通用规则：某一段 ≥8 个字母数字、含数字且看起来随机（`random-segment`，如 Filament 的 `global-search-1dp1BKZqglHN7KgJQRKQ-input`），同一模板 ≥3 个 id 且可变部分像随机串（`random-family`，如 Lit 的 `uid_lwarhv4mow`）。
 
 **交互元素**：`a[href], button, input:not([type=hidden]), select, textarea, [role=button|link|menuitem|tab|checkbox], [tabindex]:not([tabindex="-1"])`，只统计可见的（包围盒宽高 >0 且 `checkVisibility` 为真）。**假按钮** = 可见的 div/span，自身 `cursor:pointer` 而父元素不是，不在任何标准交互元素内，自身没有交互 role。**testid** = `data-testid|data-test|data-cy|data-qa`。**可访问名称**取 CDP AX 树（查询前临时覆盖 `content-visibility`，否则屏幕外子树没有名称）。
 
 ### 1.5 对齐与指标口径
 
-- **对齐**：两次 run 的元素按「标签 | 文本前 60 字 | 解析后的 href」对齐，重复的按文档顺序加序号。只在对齐上的元素对上比较属性；对不上的不进分母。全页可见交互元素刷新时对齐 {{snap_r1_r2_inter_align_ALL_pool}}（{{snap_r1_r2_inter_align_ALL_frac}}），SPA 往返 {{snap_r1_r3_inter_align_ALL_pool}}（{{snap_r1_r3_inter_align_ALL_frac}}）。后台组刷新时只对齐 {{snap_r1_r2_inter_align_ADMIN_pool}}（{{snap_r1_r2_inter_align_ADMIN_frac}}），主要因为 react-admin 的 demo 每次加载生成不同的假数据（推测，见 `logs/measure-qa.md`）。
+- **对齐**：两次 run 的元素按「标签 | 文本前 60 字 | 解析后的 href」对齐，重复的按文档顺序加序号。只在对齐上的元素对上比较属性；对不上的不进分母。全页可见交互元素刷新时对齐 {{snap_r1_r2_inter_align_ALL_pool}}（{{snap_r1_r2_inter_align_ALL_frac}}），SPA 往返 {{snap_r1_r3_inter_align_ALL_pool}}（{{snap_r1_r3_inter_align_ALL_frac}}）。后台组刷新时只对齐 {{snap_r1_r2_inter_align_ADMIN_pool}}（{{snap_r1_r2_inter_align_ADMIN_frac}}），对不上的主要来自 ADM-react-admin（{{align12_pgi_ADM-react-admin}}）和 ADM-ant-design-pro（{{align12_pgi_ADM-ant-design-pro}}），其余 8 站几乎全部对齐（实测）。react-admin 的 demo 每次加载显示的数据不同：run1 首页卡片是 `Monthly Revenue $8,713`、`New Orders 42`，run2 是 `$5,652`、`28`，最新订单的客户名和订单号也不同（实测，`raw/ADM-react-admin/run{1,2}/aria.yml`）；这些数据是 demo 在前端生成的假数据（推测）。文字或数字变了的元素对不上，不进属性比较的分母。
 - **因为文本和 href 是对齐键，「文本变化率」「href 变化率」在本方法下测不出来**（对齐上的元素文本必然相同）。凡是文字、href 的线上存活率都只说明「文字没变的元素，文字定位器还能用」，不能和其他方式直接比。
 - **变化率**：某属性族在两边任一边出现的元素对中，值不同或只在一边出现的比例。class 另算 token 级：对称差 token 数 / 并集 token 数。
 - **定位器存活**（`scripts/report/extract.mjs`，按 DOM 记录离线重算）：在 run1 上为每个可见交互元素生成各类定位器，只保留 run1 上**唯一**命中该元素的；拿到另一次 run 上执行，结果分「唯一命中对齐的同一元素」「0 命中」「命中别的元素」「多命中」。role+name 用 CDP AX 的 role 与名称近似 Playwright `getByRole(role,{name,exact:true})`（只在 role 不是 generic/none 且有名称的交互元素中比较）；class 组合 = 元素全部 class token 的 `.a.b.c`；结构路径 = 从根到元素每一级的「标签 + 在父元素子元素中的序号」（近似 XPath / `:nth-child` 路径）。
@@ -87,17 +89,30 @@
 
 ### 1.7 分类器核查（两轮盲审）
 
-class 分类会直接影响第 3 节和第 6 节的若干数字，所以做了盲审。**核查员是独立的 AI agent，不是人类。**
+class 分类会直接影响第 3 节和第 6 节的若干数字，所以做了两轮盲审。**两轮的核查员都是独立的 AI agent，不是人类**，彼此独立，也不是写分类器的 agent。
 
-**第 1 轮**（`results/classifier_audit_summary.md`、`logs/classifier-audit.md`）：每个分类器类别用种子 `20261211|<类别>` 从全部 108 页的 (站点, token) 中随机抽 50 个，共 200 个；去掉分类器标签、换 id、打乱顺序后交给核查员，核查员看不到分类器规则和结果。因为按分类器类别分层抽样，下表的一致率相当于该类别的**精确率**，测不出召回率。
+**抽样与盲法（两轮相同）**：每个分类器类别从全部 108 页的不同 (站点, token) 中随机抽 50 个，共 200 个（`scripts/measure/summarize.mjs --audit`）；去掉分类器标签和规则、换编号、打乱行序（`scripts/audit_blind.py`）后交给核查员，核查员只看到 token、同元素其他 class、父元素 class、文字和站点 id，看不到分类器规则和结果；回收后按编号还原、计分（`scripts/audit_score.py`）。因为按分类器类别分层抽样，「一致率」相当于该类别的**精确率**（分到这一类的 token 里核查员同意的比例），**测不出召回率**；样本按不同的 (站点, token) 抽，没有按出现次数加权，所以不能直接换算成实例占比的误差。
 
 {{table:t8_classifier_audit}}
 
-- 合计 {{audit_r1_all_frac}}（{{audit_r1_all_acc}}）；去掉核查员自己标 low 置信度的行后 {{audit_r1_hi_frac}}（{{audit_r1_hi_acc}}）（实测，n=200）。
-- 发现的问题：semantic 类精确率只有 {{audit_r1_semantic_acc}}（{{audit_r1_semantic_frac}}）。被分进 semantic、核查员认为是 library 的 16 个，多数是第三方小组件或插件的类（Algolia DocSearch、Osano、OneTrust、Marketo、Swiper、ApexCharts、mapboxgl、At.js）、图标类（octicon、Tabler flags）和没有前缀的模板框架类（Filament `fi-*`、Nebular、AdminLTE `sidebar-menu`）；另有 3 个短随机串（`oh19`、`Tj19`、JSS 计数器 `c0235`）应为 hash。library 和 atomic 各错 2 个（Bootstrap `col-md-10`、`sr-only` 的归属，Panda 规则误收 `m_870c4af`）。
-- 第 1 轮问题对结论的影响：semantic 被高估、library 被低估；hash 精确率 {{audit_r1_hash_acc}}，被误分进 semantic 的 hash 只有 3/50，所以「非哈希 class」这一合并口径受影响较小（推测）。
-- <!-- DRAFT: 待最终数据 --> **改了什么**：测量 agent 正在给分类器加通用规则（第三方组件 / 图标 / 模板框架类、短哈希），改完后对全部 108 页重算。具体改动待补。
-- <!-- DRAFT: 待最终数据 --> **第 2 轮**：修完后用新种子重新抽样，由另一个独立 agent 盲审。结果：合计 {{audit_r2_all_frac|（第 2 轮待完成）}}（{{audit_r2_all_acc|–}}），semantic {{audit_r2_semantic_frac|–}}（{{audit_r2_semantic_acc|–}}），library {{audit_r2_library_frac|–}}，atomic {{audit_r2_atomic_frac|–}}，hash {{audit_r2_hash_frac|–}}。
+**第 1 轮**（规则修改前；种子键 `20261211|<类别>`；`results/classifier_audit.csv`、`results/classifier_audit_summary.md`、`logs/classifier-audit.md`）：
+- 结果：合计 {{audit_r1_all_frac}}（{{audit_r1_all_acc}}）；去掉核查员自己标 low 置信度的 {{audit_r1_n_low}} 行后 {{audit_r1_hi_frac}}（{{audit_r1_hi_acc}}）；样本来自 {{audit_r1_n_sites}} 个站（实测，n=200）。
+- 发现的问题：semantic 类精确率只有 {{audit_r1_semantic_acc}}（{{audit_r1_semantic_frac}}）。被分进 semantic、核查员认为是 library 的 16 个，多数是第三方小组件或插件的类（Algolia DocSearch、Osano、OneTrust、Marketo、Swiper、ApexCharts、mapboxgl、At.js）、图标类（octicon、Tabler flags）和没有前缀的模板框架类（Filament `fi-*`、Nebular、AdminLTE `sidebar-menu`）；另有 3 个短随机串（`oh19`、`Tj19`、JSS 计数器 `c0235`）应为 hash，3 个 Tailwind 任意值 / UnoCSS 间距应为 atomic。library 和 atomic 各错 2 个：Bootstrap 的 `col-md-10`、`sr-only` 被归 library，核查员认为是 atomic；atomic 里 Panda 规则误收了 Mantine 哈希 `m_870c4af`，另有 Radix Themes 的 `sm:rt-r-px-7`（核查员认为是 library，low 置信）。
+- 报告撰写时另外发现两处 id / class 误分：ADM-filament 的 `global-search-<20 位随机串>-input`、A-lit-prod-2 的 `uid_<随机串>` 被判为语义 id，导致「语义 id 刷新会变」的假象；styled-components 基于 useId 的 `sc-_r_0_-a` 被判为 semantic。
+
+**改了什么**（测量 agent 修改，`scripts/measure/README.md` §11 逐条列出修改前后的正则；改的是通用规则，不是只给这 26 个 token 打补丁；`ANALYSIS_VERSION` 1 → 2，108 页用同一份原始数据全量重算）：
+- 归 library：第三方组件 / 插件 / 小部件前缀表 47 条；图标库 Octicons、Eva；AdminLTE / Tabler 词表（从它们 dist CSS 的类减去 Bootstrap 的类生成）；Nebular 宿主修饰类；Filament 检测与 `fi-*`；Prism 代码高亮类（元素级，核查样本里没有，按「第三方插件生成的类归 library」一并处理）。
+- 归 hash：Mantine 7 位哈希；class 里嵌着 React useId 的（`sc-_r_0_-a` 等）；站点内同形态的短哈希族。
+- 归 atomic：任意前缀的 Tailwind 任意值、修饰、命名组和括号外的 variant；Bootstrap 栅格与 helper（从 library 移出）；UnoCSS 无横线间距。
+- id：新增 `random-segment`、`random-family` 两条随机 id 规则；useId 冒号格式允许后面跟序号。
+- 效果（全页 run1，108 站 token 实例合计，修改前 → 修改后；修改前的数字来自 `logs/measure-qa.md` §7.1，本文用 `git show b8b908b:dom-stability-study/results/site_metrics.csv` 复算一致）：semantic 21.6% → {{cls_pg_inst_semantic_pool}}，library 11.5% → {{cls_pg_inst_library_pool}}，atomic 59.2% → {{cls_pg_inst_atomic_pool}}，hash 7.8% → {{cls_pg_inst_hash_pool}}；后台组 library 40.0% → {{cls_pg_inst_library_pool_ADMIN}}、semantic 16.7% → {{cls_pg_inst_semantic_pool_ADMIN}}；语义 id 1,913 → 1,880 个（实测）。semantic 减少的部分有 58%（10,518 / 18,079）来自 Prism 一条规则（`logs/measure-qa.md` §7.2），对它的处理见 3.1。
+- 新规则在第 1 轮的 200 个样本上一致数从 174 升到 196，但这些规则就是对着这 200 行改的，**这个数不能当准确率**；准确率以第 2 轮为准。
+
+**第 2 轮**（规则修改、全量重算之后；种子键 `20261211|audit-round2`；`results/classifier_audit_r2.csv`、`results/classifier_audit_summary_r2.md`、`logs/classifier-audit-r2.md`）：
+- 抽样前从总体里剔除了第 1 轮抽到的全部 token 字符串；复核两轮样本的 token 交集为 {{audit_r1_r2_token_overlap}}、(站点, token) 交集为 {{audit_r1_r2_pair_overlap}}；样本来自 {{audit_r2_n_sites}} 个站（实测）。核查员是另一个独立的 AI agent。
+- 结果：合计 {{audit_r2_all_frac}}（{{audit_r2_all_acc}}）；去掉 low 置信度的 {{audit_r2_n_low}} 行后 {{audit_r2_hi_frac}}（{{audit_r2_hi_acc}}）。hash {{audit_r2_hash_frac}}、library {{audit_r2_library_frac}}、atomic {{audit_r2_atomic_frac}}、semantic {{audit_r2_semantic_frac}}（{{audit_r2_semantic_acc}}；去掉 low 后 {{audit_r2_semantic_hi_frac}}）（实测，各 n=50）。
+- semantic 里核查员不同意的 15 个：7 个认为是第三方库类（WordPress 区块 `wp-block-*`、Monaco 编辑器内部类 `overlayWidgets`、Bootstrap 3 `thumbnail` 等），6 个认为是原子类（站点自定义工具类 `padding-top-20`、Primer `fgColor-default`、Tailwind `transform-gpu`、`container-xl` 等），1 个哈希（`lbxbdq7j`），1 个无法判断（字面量 `undefined`）。library 里不同意的 1 个是 gentelella 模板的 `card-options`（low 置信）。
+- **怎么用这个结果**：hash、library、atomic 三类精确率 98%–100%，可以直接用；semantic 约三成其实是第三方库类或站点自定义工具类，所以**本文给出的语义类占比都应看作上限**，组件库类、原子类相应被低估（推测，幅度无法从精确率换算）。还没定的边界：WordPress 核心类、Radix Themes 的 `sm:rt-r-px-7`（`scripts/measure/README.md` §11「未改、待定」）。
 
 ### 1.8 局限（照实写）
 
@@ -106,7 +121,7 @@ class 分类会直接影响第 3 节和第 6 节的若干数字，所以做了�
 3. **headless 默认 UA。** 没有伪装 UA，最终样本里没有被拦的站，但资格检查阶段可能已经把会拦 headless 的站筛掉了（推测）。
 4. **只测首页。** 每站一个 URL；深层页面、表单页、弹窗打开后的状态都没测。SPA 往返只覆盖 44 站。
 5. **后台组是开源模板的公开 demo，不是真实企业后台**；{{n_pre_steps}} 个 demo 用公开账号或点击进入；有验证码、扫码的模板被排除，样本偏向登录简单的模板；只有 10 站，分母小。
-6. **分类器核查由 AI agent 完成，不是人工**；只测了精确率，没测召回率。已知误分：Filament 的随机 id `global-search-<20 位随机串>`、Lit 的 `uid_<随机串>` 被判为语义 id（规则只认识列出的格式）；styled-components 基于 useId 的 `sc-_r_0_-a` 被判为 semantic（见第 4 节）。
+6. **分类器核查由 AI agent 完成，不是人工**；两轮都只测了精确率，没测召回率，样本也没有按出现次数加权。第 2 轮 semantic 精确率只有 {{audit_r2_semantic_acc}}，语义类占比是上限（1.7）。Prism 代码高亮类归 library 还是 semantic 是口径选择，两种结果都在 3.1 给出。已知残留误分：B-styled-components-official 上与 `sc-_R_…_-a` 同元素的生成名（`jbdkOe`、`SAYwM`）仍被判为语义类，是全页交互元素在 SPA 往返中「语义类 token 变化」的唯一来源（4.2）。随机 id 规则是启发式，修改后人工筛查过可疑的语义 id，没有发现同类漏网（`logs/measure-qa.md` §7.3），但不能保证没有。
 7. **没有把 Playwright MCP 当工具运行。** npm 上的 `@playwright/mcp` 最新版 0.0.87 依赖 playwright-core 1.66 alpha，按约束没有另装；本研究用 Playwright 1.63 的 `page.ariaSnapshot({mode:'ai'})`，它就是 1.63 自带 MCP 服务器 `browser_snapshot` 的实现（同源 API）。试点用 1.63 自带的 MCP 服务器对照了 2 个页面：react.dev 两边快照文本完全相同（442 个 ref 全一致）；element-plus 结构完全相同、979 个节点全对齐，但只有 24% 的 ref 相同，因为 MCP 的 `browser_navigate` 返回时已经取过一次快照，ref 编号受会话历史影响（`raw/_pilot/_mcp_verify/mcp_verify.json`，实测，n=2 页）。
 8. **本地实验分母小、版本不统一。** 实验 1 单页 26 个元素，实验 2 每库 3–14 个 id，实验 3 共 17 个交互目标；实验 1、2 用 React 19.3.1（Vite 8.4.2），实验 3 用 React 18.3.1（Vite 5.4.11）；都是自建的小页面，没覆盖 webpack、Next.js、Nuxt、SSR 等工具链。
 9. **对齐方法有盲区。** 文本或 href 变了的元素对不上，不进分母，所以其他属性的变化率是「文本没变的元素」上的条件变化率；文本、href 本身的线上变化率测不出来（1.5）。
@@ -148,42 +163,44 @@ class 分类会直接影响第 3 节和第 6 节的若干数字，所以做了�
 
 ### 3.1 class token 的四类占比
 
-<!-- DRAFT: 待最终数据 --> 本节全部数字依赖 class 分类器，第 2 轮核查后会变。
+本节数字依赖 class 分类器（规则见 1.4，精度见 1.7）。每格给两个数：**站点中位数**（每站权重相同，作主口径）和括号里的**样本内合计**（大页面权重大）。语义类的数字都是上限（第 2 轮 semantic 精确率 {{audit_r2_semantic_acc}}）。
 
 **按选站分组，全页，token 实例口径**（每格 = 站点中位数（样本内合计）；分母 = 该范围全部 class token 实例）：
 
-<!-- DRAFT: 待最终数据 -->
 {{table:t3_cls_group_pg_inst}}
 
 **去重口径**（分母 = 该范围内不同 token 数）：
 
-<!-- DRAFT: 待最终数据 -->
 {{table:t3_cls_group_pg_uniq}}
 
 **骨架区域，token 实例口径**（有骨架的 {{n_sk_cls_sites}} 站）：
 
-<!-- DRAFT: 待最终数据 -->
 {{table:t3_cls_group_sk_inst}}
 
 骨架的去重口径见 `results/report_tables/t3_cls_group_sk_uniq.md`。
 
 **按运行时检测到的技术（≥3 站的技术；一个站可属多个技术）**，全页，token 实例口径：
 
-<!-- DRAFT: 待最终数据 -->
 {{table:t3_cls_tech_pg_inst}}
 
-全部技术（含 1–2 站的）见 `t3_cls_techall_*`；去重口径、骨架口径见 `t3_cls_tech_{pg,sk}_{inst,uniq}`。
+全部技术（含 1–2 站的）见 `t3_cls_techall_*`；去重口径、骨架口径见 `t3_cls_tech_{pg,sk}_{inst,uniq}`。各技术 3–45 站，多数只有 3–7 站，按技术的数字只能看方向。
+
+**口径敏感性**（全部 108 站，全页，token 实例）：
+
+{{table:t3_cls_robustness}}
 
 读表要点：
-- <!-- DRAFT: 待最终数据 --> **中位数和合计差得很远，而且四类的中位数加起来远不到 100%。** 例如全部样本原子类中位数 {{cls_pg_inst_atomic_med}}、合计 {{cls_pg_inst_atomic_pool}}。原因是分布两极：{{n_sites_atomic_gt50}} 个站原子类超过一半，多数站点几乎没有；用 Tailwind 的大页面 token 多，主导了合计（实测，n=108 站）。所以「典型站点」看中位数，「随机抽一个元素」看合计。
-- <!-- DRAFT: 待最终数据 --> 哈希类出现在 {{n_sites_hash_gt0}}/108 个站，超过一半的只有 {{n_sites_hash_gt50}} 站；组件库前缀类出现在 {{n_sites_library_gt0}}/108 站（实测）。
-- <!-- DRAFT: 待最终数据 --> **后台组的组件库前缀类最多**：合计 {{cls_pg_inst_library_pool_ADMIN}}、中位数 {{cls_pg_inst_library_med_ADMIN}}，骨架内中位数 {{cls_sk_inst_library_med_ADMIN}}（实测，n=10 站）。
-- <!-- DRAFT: 待最终数据 --> **全页 vs 骨架**：骨架内语义类合计 {{cls_sk_inst_semantic_pool}}（全页 {{cls_pg_inst_semantic_pool}}），原子类 {{cls_sk_inst_atomic_pool}}（全页 {{cls_pg_inst_atomic_pool}}）（实测，n=101 / 108 站）。
-- <!-- DRAFT: 待最终数据 --> **实例 vs 去重**：去重后哈希类合计从 {{cls_pg_inst_hash_pool}} 升到 {{cls_pg_uniq_hash_pool}}，原子类从 {{cls_pg_inst_atomic_pool}} 降到 {{cls_pg_uniq_atomic_pool}}：原子类是少数 token 大量重复，哈希类是很多 token 各用几次（实测）。
+- **中位数和合计差得很远，而且四类的中位数加起来远不到 100%。** 全部样本原子类中位数 {{cls_pg_inst_atomic_med}}、合计 {{cls_pg_inst_atomic_pool}}。原因是分布两极：{{n_sites_atomic_gt50}} 个站原子类超过一半（其中 {{n_sites_atomic_gt50_tw}} 个检测到 Tailwind），一半的站不超过 {{cls_pg_inst_atomic_med}}；运行时检测到 Tailwind 的 {{cls_tw_sites}} 个站占了全部 class token 实例的 {{cls_tw_token_share}}、原子类实例的 {{cls_tw_atomic_share}}（实测，n=108 站）。合计不是被单个站拉高的：去掉原子类实例最多的 {{cls_pg_inst_atomic_top_site}}，合计只降到 {{cls_pg_inst_atomic_loo_pool}}（实测）。所以「典型站点」看中位数，「随机抽一个 class token」看合计。
+- **Prism 代码高亮类的归属会明显改变组件库类和语义类的数字。** 带代码示例的文档站上，Prism（或基于它的 prism-react-renderer 等）给代码里的每个词法单元生成 `<span class="token keyword">` 这类元素：{{prism_pg_sites}} 个站共 {{prism_pg_inst}} 个实例（{{prism_pg_site_list}}）（实测）。现在按「第三方插件生成的类」归 library；如果改算语义类，组件库类合计 {{cls_pg_inst_library_pool}} → {{cls_pg_inst_library_pool_noprism}}、中位数 {{cls_pg_inst_library_med}} → {{cls_pg_inst_library_med_noprism}}，语义类合计 {{cls_pg_inst_semantic_pool}} → {{cls_pg_inst_semantic_pool_noprism}}、中位数 {{cls_pg_inst_semantic_med}} → {{cls_pg_inst_semantic_med_noprism}}（实测）。语义类中位数变化这么大，是因为各站语义类占比在中位数附近分布稀疏，挪动 8 个站就能让中位数跨过一段空档：**语义类的中位数本身也不稳**，只能读作「典型站点有一到两成多的 class 是手写语义类或无法归类的」（推测）。后台组没有 Prism，不受影响。
+- **单站影响**：哈希类实例有 {{cls_pg_inst_hash_top_share}} 来自 {{cls_pg_inst_hash_top_site}}（去掉后合计 {{cls_pg_inst_hash_pool}} → {{cls_pg_inst_hash_loo_pool}}）；组件库类有 {{cls_pg_inst_library_top_share}} 来自 {{cls_pg_inst_library_top_site}}（去掉后 {{cls_pg_inst_library_loo_pool}}）（实测）。
+- 哈希类出现在 {{n_sites_hash_gt0}}/108 个站，超过一半的只有 {{n_sites_hash_gt50}} 站；组件库 / 第三方前缀类出现在 {{n_sites_library_gt0}}/108 站（实测）。
+- **按技术**：检测到 Tailwind 的站原子类中位数 {{clst_tailwind_atomic_med}}（n={{clst_tailwind_n}}）；emotion 站哈希类 {{clst_emotion_hash_med}}、组件库类 {{clst_emotion_library_med}}（n={{clst_emotion_n}}）；MUI、antd、Mantine 站哈希类中位数 {{clst_mui_hash_med}}、{{clst_antd_hash_med}}、{{clst_mantine_hash_med}}（各 n=4）；Bootstrap 站组件库类 {{clst_bootstrap_library_med}}、原子类 {{clst_bootstrap_atomic_med}}（n={{clst_bootstrap_n}}）；检测不到框架的站语义类 {{clst_no-framework-detected_semantic_med}}（n={{clst_no-framework-detected_n}}）（均为站点中位数，实测）。也就是说，用 CSS-in-JS 组件库的页面上，相当一部分 class 是哈希类。
+- **后台组的组件库前缀类最多**：中位数 {{cls_pg_inst_library_med_ADMIN}}（合计 {{cls_pg_inst_library_pool_ADMIN}}），骨架内中位数 {{cls_sk_inst_library_med_ADMIN}}；语义类中位数只有 {{cls_pg_inst_semantic_med_ADMIN}}（实测，n=10 站）。规则修改前后台组 library 合计是 40.0%，新增的 AdminLTE / Tabler 词表、Filament、Nebular 等规则把它提到了 {{cls_pg_inst_library_pool_ADMIN}}（1.7）。
+- **全页 vs 骨架**：骨架内语义类合计 {{cls_sk_inst_semantic_pool}}（全页 {{cls_pg_inst_semantic_pool}}），原子类 {{cls_sk_inst_atomic_pool}}（全页 {{cls_pg_inst_atomic_pool}}）；中位数口径下语义类 {{cls_sk_inst_semantic_med}}（全页 {{cls_pg_inst_semantic_med}}）（实测，n=101 / 108 站）。骨架里 Prism 只出现在 1 个站（{{prism_sk_site_list}}）。
+- **实例 vs 去重**：去重后哈希类合计从 {{cls_pg_inst_hash_pool}} 升到 {{cls_pg_uniq_hash_pool}}，原子类从 {{cls_pg_inst_atomic_pool}} 降到 {{cls_pg_uniq_atomic_pool}}：原子类是少数 token 大量重复，哈希类是很多 token 各用几次（实测）。
 
 哈希类按子规则（全页 run1，token 实例）：
 
-<!-- DRAFT: 待最终数据 -->
 {{table:t3_hash_subrules}}
 
 ### 3.2 id
@@ -205,9 +222,9 @@ class 分类会直接影响第 3 节和第 6 节的若干数字，所以做了�
 {{table:t3_id_auto_rules}}
 
 - id 很少：带 id 的元素站点中位数（合计）{{id_has_med}}，{{id_sites_any}} 站至少有一个（实测，n=108 站）。
-- 自动 id 占带 id 元素的 {{id_auto_med_pool}}（中位数（合计）），{{id_sites_auto}} 站有自动 id（实测，n={{id_total}} 个带 id 元素）。按组：组件库组 C 合计 83.2%，后台组 20.3%（实测，n=32 / 10 站）。按技术：react-aria 站合计 94.6%、Angular Material 站 94.6%、Mantine 站 94.2%（实测，各 4–6 站，样本小）。
+- 自动 id 占带 id 元素的 {{id_auto_med_pool}}（中位数（合计）），{{id_sites_auto}} 站有自动 id（实测，n={{id_total}} 个带 id 元素）。按组（中位数（合计））：组件库组 C {{id_auto_medpool_C}}，后台组 {{id_auto_medpool_ADMIN}}，A 框架组 {{id_auto_medpool_A}}，B CSS 方案组 {{id_auto_medpool_B}}（实测，n=32 / 10 / 33 / 33 站）。按技术：react-aria 站 {{id_auto_medpool_tech_react-aria}}、Angular Material 站 {{id_auto_medpool_tech_angular-material}}、Mantine 站 {{id_auto_medpool_tech_mantine}}（实测，各 {{id_auto_n_tech_mantine}}–{{id_auto_n_tech_angular-material}} 站，样本小）。
 - React useId 格式（可推断 React 版本）：下划线格式 `_r_0_`（19.2+）{{useid_underscore_sites}} 站，冒号格式 `:r0:`（18–19.0）{{useid_colon_sites}} 站，书名号格式 `«r0»`（19.1）{{useid_guillemet_sites}} 站；检测到 React 的 {{n_react_sites}} 站中，版本推断分布为 {{react_version_hints}}（实测）。
-- 「4 位以上数字」这一条规则在 13 站命中 213 个 id，其中包括 Angular 的 `ng-tab-a43124-0`、Element UI 的 `dropdown-menu-1247` 这类随机数（见第 4 节），也可能误收 `year-2024` 这类语义 id（推测，没有逐个核查）。
+- 「4 位以上数字」这一条规则在 {{idrule_4_digits_sites}} 站命中 {{idrule_4_digits_n}} 个 id，其中包括 Angular 的 `ng-tab-a43124-0`、Element UI 的 `dropdown-menu-1247` 这类随机数（见第 4 节），也可能误收 `year-2024` 这类语义 id（推测，没有逐个核查）。第 1 轮核查后新增的随机 id 规则命中：`random-segment` {{idrule_random_segment_8_sites}} 站 {{idrule_random_segment_8_n}} 个、`random-family` {{idrule_random_family_sites}} 站 {{idrule_random_family_n}} 个（实测）；修改后全部样本的语义 id 从 1,913 个减到 1,880 个（`logs/measure-qa.md` §7.3）。
 
 ---
 
@@ -219,16 +236,16 @@ class 分类会直接影响第 3 节和第 6 节的若干数字，所以做了�
 
 {{table:t4_st12_pgi}}
 
-<!-- DRAFT: 待最终数据 --> 上表中「哈希/生成类」「组件库前缀类」「原子类」「语义类」四行依赖 class 分类；「class token（全部）」「class 元素级」不依赖。
+上表中「哈希/生成类」「组件库前缀类」「原子类」「语义类」四行依赖 class 分类（1.4、1.7）；「class token（全部）」「class 元素级」不依赖。刷新时四类 token 的变化都接近 0：哈希类 {{st12_pgi_class_hash_token_frac}}（{{st12_pgi_class_hash_token_pos}} 站）、组件库类 {{st12_pgi_class_library_token_frac}}、原子类 {{st12_pgi_class_atomic_token_frac}}、语义类 {{st12_pgi_class_semantic_token_frac}}（实测，n=108 站）。
 
 **按属性族**（全页可见交互元素；第 2 列刷新，第 3 列 SPA 往返，第 4 列只看后台组刷新）：
 
 {{table:t4_attr_families_pgi}}
 
-<!-- DRAFT: 待最终数据 --> 上表 4 个 class 行依赖分类器。
+上表 4 个 class 行依赖分类器；元素级口径（该类 token 有任何变化的元素 / 带该类 token 的元素）。
 
 - **刷新时几乎不变的**：aria-label {{fam_st12_pgi_aria_label_frac}}（{{fam_st12_pgi_aria_label_sites}} 站）、role 属性 {{fam_st12_pgi_role_frac}}、data-testid 等 {{fam_st12_pgi_data_testid_frac}}（{{fam_st12_pgi_data_testid_sites}} 站）、title {{fam_st12_pgi_title_frac}}、`data-v-*` {{st12_pgi_datav_elem_frac}}、可访问名称 {{st12_pgi_name_frac}}（{{st12_pgi_name_pos}} 站有变化）、class token {{st12_pgi_class_token_frac}}（{{st12_pgi_class_token_pos}} 站）（实测，n=108 站）。class token 唯一有变化的站 B-jss-prod-1（urbanheat.app，城市热岛地图）两次采集时处在不同的加载状态：同一个按钮 run1 名为 `Contouring...`，run2 为 `København, DK`，JSS 计数类 `icon-0-1-17` → `icon-0-1-13`（实测，见 4.4）。
-- **刷新时会变的**：id {{st12_pgi_id_pool}}（{{st12_pgi_id_frac}}，{{st12_pgi_id_pos}} 站），其中自动 id {{st12_pgi_id_auto_pool}}（{{st12_pgi_id_auto_frac}}，{{st12_pgi_id_auto_pos}} 站），语义 id {{st12_pgi_id_semantic_frac}}（{{st12_pgi_id_semantic_pos}} 站，就是 ADM-filament 被误判为语义 id 的随机 id）；引用 id 的 aria-* {{fam_st12_pgi_aria_idref_rate}}（{{fam_st12_pgi_aria_idref_frac}}）；aria-* 元素级 {{st12_pgi_aria_elem_frac}}（{{st12_pgi_aria_elem_pos}} 站）；data-* 元素级 {{st12_pgi_data_elem_frac}}（{{st12_pgi_data_elem_pos}} 站：ADM-refine 与 C-antd-prod-2 的 `data-menu-id`（`rc-menu-uuid-<随机数>-…`）、C-react-aria-components-official 的 `data-collection`、B-jss-prod-1 的一个状态属性；骨架和非交互元素里另有 Carbon 广告的 `data-statview`、轮播文字的 `data-stream-word`）（实测）。
+- **刷新时会变的**：id {{st12_pgi_id_pool}}（{{st12_pgi_id_frac}}，{{st12_pgi_id_pos}} 站），其中自动 id {{st12_pgi_id_auto_pool}}（{{st12_pgi_id_auto_frac}}，{{st12_pgi_id_auto_pos}} 站），语义 id {{st12_pgi_id_semantic_frac}}（{{st12_pgi_id_semantic_pos}} 站；第 1 版规则下这里有 2 个变化，就是 ADM-filament 被误判为语义 id 的随机 id，规则修正后归入自动 id）；引用 id 的 aria-* {{fam_st12_pgi_aria_idref_rate}}（{{fam_st12_pgi_aria_idref_frac}}）；aria-* 元素级 {{st12_pgi_aria_elem_frac}}（{{st12_pgi_aria_elem_pos}} 站）；data-* 元素级 {{st12_pgi_data_elem_frac}}（{{st12_pgi_data_elem_pos}} 站：ADM-refine 与 C-antd-prod-2 的 `data-menu-id`（`rc-menu-uuid-<随机数>-…`）、C-react-aria-components-official 的 `data-collection`、B-jss-prod-1 的一个状态属性；骨架和非交互元素里另有 Carbon 广告的 `data-statview`、轮播文字的 `data-stream-word`）（实测）。
 - **自动 id 的刷新变化集中在少数站**：站点中位数为 {{st12_pgi_id_auto_med}}；{{st12_pgi_id_auto_frac}} 中有 {{tr_r1_r2_id_auto_random_prefix_useid_unchanged}} 个变化来自 2 个 react-aria 站（`react-aria709457783-_r_1_` → `react-aria4892077020-_r_1_`，前缀里的随机数每次加载都变，useId 部分不变）（实测，n=38 个有自动 id 的站）。按生成规则拆开（下表）：react-aria、Mantine（`mantine-<随机串>`）刷新几乎全变；Radix 0/30、Headless UI 0/7、Angular Material 0/9 不变（实测，各 1–5 站，样本小）。
 
 {{table:t4_id_rules_pgi}}
@@ -238,12 +255,12 @@ class 分类会直接影响第 3 节和第 6 节的若干数字，所以做了�
 {{table:t4_st13_pgi}}
 
 - 自动 id 变化 {{st13_pgi_id_auto_pool}}（{{st13_pgi_id_auto_frac}}，{{st13_pgi_id_auto_pos}} 站有变化，站点中位数 {{st13_pgi_id_auto_med}}）；引用 id 的 aria-* {{fam_st13_pgi_aria_idref_rate}}（{{fam_st13_pgi_aria_idref_frac}}，{{fam_st13_pgi_aria_idref_sites}} 站）（实测，n=44 站）。比刷新高得多：刷新时整页从头渲染，计数器从同一起点开始；SPA 跳转往返时，计数器在跳转期间继续增长，回来后的组件拿到新序号（推测，与实验 2「卸载再挂载 100% 变」一致）。
-- class token 变化 {{st13_pgi_class_token_frac}}（{{st13_pgi_class_token_pos}} 站）；可访问名称 {{st13_pgi_name_frac}}（{{st13_pgi_name_pos}} 站：B-tailwindcss-prod-2 首页的聊天演示动画在两次采集时处在不同步骤，按钮的 aria-label 从 `Stop generation` 变为 `Send message`，见 `_extract/change_examples.csv`）（实测）。
+- class token 变化 {{st13_pgi_class_token_frac}}（{{st13_pgi_class_token_pos}} 站）。按类别：哈希类 {{st13_pgi_class_hash_token_frac}}（{{st13_pgi_class_hash_token_pos}} 站，主要是下面说的 class 内嵌 useId）；原子类 {{st13_pgi_class_atomic_token_frac}}（{{st13_pgi_class_atomic_token_pos}} 站，B-tailwindcss-prod-2 的聊天演示在两次采集时处在不同步骤，同一按钮的 Tailwind 类整组不同）；组件库类 {{st13_pgi_class_library_token_frac}}（{{st13_pgi_class_library_token_pos}} 站，ADM-ant-design-pro 的菜单项多了状态类 `ant-menu-item-active`）；语义类 {{st13_pgi_class_semantic_token_frac}}（{{st13_pgi_class_semantic_token_pos}} 站，B-styled-components-official 上与 `sc-_R_1anrdb_-a` 同元素的生成名 `jbdkOe` → `SAYwM`，这是分类器残留的误分，实为哈希类）（实测，n=44 站）。可访问名称 {{st13_pgi_name_frac}}（{{st13_pgi_name_pos}} 站：B-tailwindcss-prod-2 首页的聊天演示动画在两次采集时处在不同步骤，按钮的 aria-label 从 `Stop generation` 变为 `Send message`，见 `_extract/change_examples.csv`）（实测）。
 - 自动 id 是怎么变的（全页可见交互元素）：
 
 {{table:t4_id_transitions}}
 
-SSR 页面首屏的 React useId 是服务端格式（大写 R，如 `radix-_R_lblinpf7apflb_-trigger-aeo-content`），SPA 跳回首页后由客户端重新渲染，变成客户端格式（`radix-_r_8_-trigger-aeo-content`）（实测，{{tr_r1_r3_id_auto_react_useid_ssr_to_client}} 个 id / {{tr_r1_r3_id_auto_react_useid_ssr_to_client_sites}} 站）。同样的机制也改了 class：C-antd-official 的 `css-var-_R_2l7aj…_` → `css-var-_r_49_`、B-styled-components-official 的 `sc-_R_1anrdb_-a` → `sc-_r_0_-a`（实测，各 1 站）。
+SSR 页面首屏的 React useId 是服务端格式（大写 R，如 `radix-_R_lblinpf7apflb_-trigger-aeo-content`），SPA 跳回首页后由客户端重新渲染，变成客户端格式（`radix-_r_8_-trigger-aeo-content`）（实测，{{tr_r1_r3_id_auto_react_useid_ssr_to_client}} 个 id / {{tr_r1_r3_id_auto_react_useid_ssr_to_client_sites}} 站）。同样的机制也改了 class：C-antd-official 的 `css-var-_R_2l7aj…_` → `css-var-_r_49_`、B-styled-components-official 的 `sc-_R_1anrdb_-a` → `sc-_r_0_-a`，共 {{tr_r1_r3_class_token_hash_contains_react_useid}} 个 class token / {{tr_r1_r3_class_token_hash_contains_react_useid_sites}} 站（实测）。第 1 轮核查后，这类内嵌 useId 的 class 都归入哈希类（1.4）。
 
 ### 4.3 骨架区域
 
@@ -257,7 +274,7 @@ SSR 页面首屏的 React useId 是服务端格式（大写 R，如 `radix-_R_lb
 
 {{table:t4_snapshot_refs}}
 
-- **ariaSnapshot 文本**：刷新时行级变化合计 {{snap_r1_r2_aria_diff_ALL_pool}}（{{snap_r1_r2_aria_diff_ALL_frac}}），{{snap_r1_r2_aria_diff_ALL_pos}} 站有变化，站点中位数 {{snap_r1_r2_aria_diff_ALL_med}}（实测）。后台组合计 {{snap_r1_r2_aria_diff_ADMIN_pool}}（{{snap_r1_r2_aria_diff_ADMIN_frac}}），{{snap_r1_r2_aria_diff_ADMIN_pos}} 站有变化，主要是 react-admin demo 每次加载生成不同的假数据（数字为实测；原因为推测）。
+- **ariaSnapshot 文本**：刷新时行级变化合计 {{snap_r1_r2_aria_diff_ALL_pool}}（{{snap_r1_r2_aria_diff_ALL_frac}}），{{snap_r1_r2_aria_diff_ALL_pos}} 站有变化，站点中位数 {{snap_r1_r2_aria_diff_ALL_med}}（实测）。后台组合计 {{snap_r1_r2_aria_diff_ADMIN_pool}}（{{snap_r1_r2_aria_diff_ADMIN_frac}}），{{snap_r1_r2_aria_diff_ADMIN_pos}} 站有变化，其中 ADM-react-admin 一站的编辑行数 / 总行数为 {{ariadiff12_ADM-react-admin}}，就是 1.5 说的每次加载数据不同（实测）。
 - **AI 快照 ref（`page.ariaSnapshot({mode:'ai'})`，即 Playwright MCP `browser_snapshot` 的同源实现）**：刷新后，按 role|name|url 对齐上的节点里 ref 相同 {{snap_r1_r2_ref_same_ALL_pool}}（{{snap_r1_r2_ref_same_ALL_frac}}），{{snap_r1_r2_ref_same_ALL_pos}} 站完全相同；只看交互角色 {{snap_r1_r2_ref_same_inter_ALL_pool}}（{{snap_r1_r2_ref_same_inter_ALL_frac}}）（实测，n=108 站）。ref 按出现顺序编号，页面前部多出一个节点，后面全部平移：B-tailwindcss-prod-2 刷新时轮播文字多插入 2 个节点，ref 一致率只有 0.08（`logs/measure-qa.md`，实测）。
 - SPA 往返后（新会话的 run1 vs run3）ref 相同只有 {{snap_r1_r3_ref_same_ALL_pool}}（{{snap_r1_r3_ref_same_ALL_frac}}，中位数 {{snap_r1_r3_ref_same_ALL_med}}，{{snap_r1_r3_ref_same_ALL_pos}} 站完全相同），交互角色 {{snap_r1_r3_ref_same_inter_ALL_pool}}；**同一会话**里跳转前后两份快照（最接近 agent 拿着旧 ref 继续操作的情形）相同 {{snap_rt_ref_same_ALL_pool}}（{{snap_rt_ref_same_ALL_frac}}，中位数 {{snap_rt_ref_same_ALL_med}}），交互角色 {{snap_rt_ref_same_inter_ALL_pool}}（实测，n=44 站）。而同样的节点按 role|name|url 对齐率是 {{snap_r1_r3_ref_align_ALL_pool}}：页面内容基本没变，变的是编号。
 
@@ -329,7 +346,7 @@ SSR 页面首屏的 React useId 是服务端格式（大写 R，如 `radix-_R_lb
 
 {{table:t6_locatability_pg}}
 
-<!-- DRAFT: 待最终数据 --> 「有非哈希 class」「非哈希 class 组合唯一」两行依赖分类器。
+「有非哈希 class」「非哈希 class 组合唯一」两行依赖分类器，但只依赖「是不是哈希类」这一个判断：哈希类两轮精确率都是 100%，第 2 轮 semantic 样本里有 1/50 被核查员认为是哈希类（1.7），影响很小（推测）。
 
 - **可访问名称**：{{loc_pg_named_ALL_pool}} 的可见交互元素有名称（{{loc_pg_named_ALL_frac}}，站点中位数 {{loc_pg_named_ALL_med}}，108/108 站至少有一个）；组件库组 C 最低，合计 {{loc_pg_named_C_pool}}（实测）。
 - **role+name 唯一**：合计 {{loc_pg_role_name_unique_ALL_pool}}（{{loc_pg_role_name_unique_ALL_frac}}），站点中位数 {{loc_pg_role_name_unique_ALL_med}}；C 组 {{loc_pg_role_name_unique_C_pool}}、后台组 {{loc_pg_role_name_unique_ADMIN_pool}}（实测）。
@@ -348,7 +365,7 @@ SSR 页面首屏的 React useId 是服务端格式（大写 R，如 `radix-_R_lb
 - testid {{loc_pg_testid_any_ADMIN_frac}}（{{loc_pg_testid_any_ADMIN_pos}} 站）（实测）。
 - 假按钮 {{loc_pg_fake_ADMIN_frac}}（{{loc_pg_fake_ADMIN_pool}}，{{loc_pg_fake_ADMIN_pos}} 站，站点中位数 {{loc_pg_fake_ADMIN_med}}），集中在 ADM-ant-design-pro（24/91）和 ADM-vue-element-admin（16/68）（实测）。
 - 无名 button/link {{loc_pg_btnlink_nameless_ADMIN_frac}}（{{loc_pg_btnlink_nameless_ADMIN_pos}} 站）（实测）。
-- <!-- DRAFT: 待最终数据 --> 有非哈希 class 的交互元素 {{loc_pg_class_nonhash_any_ADMIN_pool}}，但非哈希 class 组合唯一的只有 {{loc_pg_class_nonhash_unique_ADMIN_pool}}：后台页面大量元素共用同一组组件类（实测）。
+- 有非哈希 class 的交互元素 {{loc_pg_class_nonhash_any_ADMIN_pool}}，但非哈希 class 组合唯一的只有 {{loc_pg_class_nonhash_unique_ADMIN_pool}}：后台页面大量元素共用同一组组件类（实测）。
 
 ### 6.3 骨架区域
 
@@ -368,22 +385,22 @@ SSR 页面首屏的 React useId 是服务端格式（大写 R，如 `radix-_R_lb
 
 {{table:t7_survival_st13_pgi}}
 
-<!-- DRAFT: 待最终数据 --> 两表的「非哈希 class 组合」行依赖分类器。
+两表的「非哈希 class 组合」行只依赖「是不是哈希类」的判断（见 6.1 表下说明）。
 
 **优先级（排序本身是推测，依据是下面的实测数字）：**
 
 1. **role + 可访问名称（`getByRole(role, {name, exact: true})`）。** 覆盖：页面内唯一 {{loc_pg_role_name_unique_ALL_pool}}（{{loc_pg_role_name_unique_ALL_frac}}），后台组 {{loc_pg_role_name_unique_ADMIN_pool}}（实测）。稳定：刷新 {{sv_st12_pgi_role_name_ALL_rate}}（{{sv_st12_pgi_role_name_ALL_frac}}，失败站 {{sv_st12_pgi_role_name_ALL_failsites}}），SPA 往返 {{sv_st13_pgi_role_name_ALL_rate}}（{{sv_st13_pgi_role_name_ALL_frac}}；失败的 4 个 0 命中和 {{sv_st13_pgi_role_name_ALL_wrong}} 个误命中全部来自 B-tailwindcss-prod-2 的聊天演示动画），构建 115/115 组 ariaSnapshot 相同，升级 antd 17/17、MUI 15/15、Element UI→Plus 13/17（实测）。注意：名称会随文案、语言、图标字体变；动态内容（轮播、聊天状态）会让同名元素换位置。
 2. **data-testid（由团队自己加）。** 覆盖：线上只有 {{loc_pg_testid_any_ALL_pool}}（{{loc_pg_testid_any_ALL_pos}} 站），后台组 0（实测）。稳定：刷新 {{sv_st12_pgi_testid_ALL_frac}}（实测，n=29，小样本）；构建实验 0 变化（实测，人工添加的）；升级实验没测（库自己不生成）。能控制前端代码时值得加；不能控制时基本用不上（推测）。
 3. **文字（`getByText` 精确匹配）。** 覆盖：交互元素中文字唯一 {{loc_pg_text_unique_ALL_pool}}（实测）。稳定：升级实验所有版本对 17/17（实测）；线上存活率因为文字是对齐键而**测不出来**（{{sv_st12_pgi_text_ALL_frac}} 只说明对齐上的元素文字没变）。多语言、A/B 文案会让它失效（推测）。
-4. **手写的语义 id。** 覆盖：{{loc_pg_id_semantic_unique_ALL_frac}} 唯一（{{loc_pg_id_semantic_any_ALL_pos}} 站有语义 id）（实测）。稳定：刷新 {{sv_st12_pgi_id_semantic_ALL_frac}}、SPA 往返 {{sv_st13_pgi_id_semantic_ALL_frac}}，失败的都是 ADM-filament 被误判的随机 id（实测）；升级实验 id 全部 3/3（实测）。用之前要先确认它不是随机生成的（见第 8 节第 4 条）。
+4. **手写的语义 id。** 覆盖：{{loc_pg_id_semantic_unique_ALL_frac}} 唯一（{{loc_pg_id_semantic_any_ALL_pos}} 站有语义 id）（实测）。稳定：刷新 {{sv_st12_pgi_id_semantic_ALL_frac}}、SPA 往返 {{sv_st13_pgi_id_semantic_ALL_frac}}，全部存活（实测）；第 1 版规则下曾各有 2 个失败，都是 ADM-filament 被误判为语义 id 的随机 id，规则修正后归入自动 id（1.7）；升级实验 id 全部 3/3（实测）。用之前要先确认它不是随机生成的（见第 8 节第 4 条）。
 5. **链接 href（`a[href="…"]`）。** 覆盖：带 href 的元素中唯一 {{loc_pg_href_unique_ALL_pool}}（实测）。稳定：线上和文字一样**测不出来**（href 是对齐键）；实验没有专门测。路由改版会让它失效（推测）。
-6. **组件库前缀类（`ant-menu-item`、`MuiButton-root`、`el-button`）。** <!-- DRAFT: 待最终数据 --> 覆盖：有非哈希 class 的交互元素 {{loc_pg_class_nonhash_any_ALL_pool}}，但非哈希 class 组合唯一的只有 {{loc_pg_class_nonhash_unique_ALL_pool}}（{{loc_pg_class_nonhash_unique_ALL_frac}}），通常要和文字或位置组合（实测）。稳定：刷新 {{sv_st12_pgi_class_nonhash_ALL_frac}}（实测）；升级 antd 17/17，MUI 7→9 10/17、Element 13/17，失效的都是写进了变体类或状态类的（实测）。只用 `-root` / 基础组件类、不用 `-containedPrimary`、`-selected` 之类（推测）。
+6. **组件库前缀类（`ant-menu-item`、`MuiButton-root`、`el-button`）。** 覆盖：有非哈希 class 的交互元素 {{loc_pg_class_nonhash_any_ALL_pool}}，但非哈希 class 组合唯一的只有 {{loc_pg_class_nonhash_unique_ALL_pool}}（{{loc_pg_class_nonhash_unique_ALL_frac}}），通常要和文字或位置组合（实测）。稳定：非哈希 class 组合刷新 {{sv_st12_pgi_class_nonhash_ALL_frac}}，SPA 往返 {{sv_st13_pgi_class_nonhash_ALL_frac}}（失败的 2 个：B-styled-components-official 上被误判为语义类的生成名变了，B-tailwindcss-prod-2 的演示动画状态不同）（实测）；升级 antd 17/17，MUI 7→9 10/17、Element 13/17，失效的都是写进了变体类或状态类的（实测）。只用 `-root` / 基础组件类、不用 `-containedPrimary`、`-selected` 之类（推测）。
 7. **结构路径（XPath / nth-child）。** 覆盖：总能写出来。稳定：刷新 {{sv_st12_pgi_path_ALL_rate}}（{{sv_st12_pgi_path_ALL_frac}}，**{{sv_st12_pgi_path_ALL_wrong}} 个命中了别的元素**），SPA 往返 {{sv_st13_pgi_path_ALL_rate}}（{{sv_st13_pgi_path_ALL_wrong}} 个误命中）；升级时 portal 弹层 15/17（实测）。失效时常常是「命中别的元素」而不是报错，只适合作最后的兜底（推测）。
 8. **不要用：哈希类名。** 刷新稳定（含哈希的 class 组合 {{sv_st12_pgi_class_all_ALL_frac}}，SPA 往返 {{sv_st13_pgi_class_all_ALL_frac}}），但构建和升级会整体换掉：styled-components 前插 52/52、CSS Modules 自身样式改动 14/28、MUI 跨大版本 0/17，并有误命中（实测）。今天录的脚本，下次发版就可能坏（推测）。
 9. **不要用：自动 id 以及引用它的 aria-controls / aria-labelledby、antd `data-menu-id`。** 刷新 `#id` 存活 {{sv_st12_pgi_id_auto_ALL_rate}}（{{sv_st12_pgi_id_auto_ALL_frac}}），SPA 往返 {{sv_st13_pgi_id_auto_ALL_rate}}（{{sv_st13_pgi_id_auto_ALL_frac}}）；实验中前插组件、卸载重挂全部变化（实测）。
 10. **AI 快照 ref 只在本次快照内有效。** 刷新后 ref 相同 {{snap_r1_r2_ref_same_ALL_pool}}，但 SPA 往返后 {{snap_r1_r3_ref_same_ALL_pool}}、同会话往返后 {{snap_rt_ref_same_ALL_pool}}（实测）。agent 每次操作前应重新取快照，跨步骤保存的应是 role+name，不是 ref（推测）。
 
-**后台系统的特别建议（推测，依据 6.2 节和 5.3 节）：** 后台组 role+name 唯一率 {{loc_pg_role_name_unique_ADMIN_pool}} 高于全部样本，刷新和 SPA 往返存活都是 100%（{{sv_st12_pgi_role_name_ADMIN_frac}}、{{sv_st13_pgi_role_name_ADMIN_frac}}），可以作为主定位方式；Element UI 系后台（vue-element-admin 等）的图标字体会进入可访问名称，名称匹配应去掉私有区字符或用非 exact 匹配（依据实验 3 Element 13/17）；{{loc_pg_fake_ADMIN_pool}} 的交互元素是假按钮，`getByRole` 找不到，只能退回文字或组件类；后台的自动 id（Element UI `dropdown-menu-<随机数>`、antd `rc-menu-uuid-<随机数>`）刷新即变。
+**后台系统的特别建议（推测，依据 6.2 节和 5.3 节）：** 后台组 role+name 唯一率 {{loc_pg_role_name_unique_ADMIN_pool}} 高于全部样本，刷新和 SPA 往返存活都是 100%（{{sv_st12_pgi_role_name_ADMIN_frac}}、{{sv_st13_pgi_role_name_ADMIN_frac}}），可以作为主定位方式；Element UI 系后台（vue-element-admin 等）的图标字体会进入可访问名称，名称匹配应去掉私有区字符或用非 exact 匹配（依据实验 3 Element 13/17）；{{loc_pg_fake_ADMIN_pool}} 的交互元素是假按钮，`getByRole` 找不到，只能退回文字或组件类；后台的自动 id（Element UI `dropdown-menu-<随机数>`、antd `rc-menu-uuid-<随机数>`、Filament `global-search-<随机串>`）刷新即变；后台页面的 class 以组件库前缀类为主（站点中位数 {{cls_pg_inst_library_med_ADMIN}}），但非哈希 class 组合唯一的只有 {{loc_pg_class_nonhash_unique_ADMIN_pool}}，只适合和文字一起用；列表、订单和统计数字每次加载可能不同（react-admin demo 刷新后可见交互元素只对齐上 {{align12_pgi_ADM-react-admin}}），表格行应按业务键定位，不要按行号或单元格文字（8.13）。
 
 ---
 
@@ -391,16 +408,18 @@ SSR 页面首屏的 React useId 是服务端格式（大写 R，如 `radix-_R_lb
 
 1. **「哈希类名每次加载都变」不成立；它们随构建和版本变。** 线上刷新 class token 只变 {{st12_pgi_class_token_frac}}（实测，n=108 站），实验中同版本重载 17/17；但构建改动和大版本升级会整体换掉（5.1、5.3，实测）。所以「刷新几次都能跑」不能证明哈希类选择器可靠。
 2. **自动 id 多数站刷新时并不变，真正的风险是 SPA 跳转和组件重挂。** 刷新时自动 id 变化的站只有 {{st12_pgi_id_auto_pos}}，站点中位数 {{st12_pgi_id_auto_med}}，{{st12_pgi_id_auto_frac}} 中的 {{tr_r1_r2_id_auto_random_prefix_useid_unchanged}} 个变化来自 2 个 react-aria 站；SPA 往返后变化的站 {{st13_pgi_id_auto_pos}}，站点中位数 {{st13_pgi_id_auto_med}}（实测）。只在刷新时验证过的 id 选择器，到了多步流程里会坏（推测）。
-3. **SSR 的 React 页面，同一个元素的 useId 在首屏和 SPA 回来后格式不同**（`_R_…_` → `_r_…_`，{{tr_r1_r3_id_auto_react_useid_ssr_to_client}} 个 id / {{tr_r1_r3_id_auto_react_useid_ssr_to_client_sites}} 站），而且 antd 6 的 `css-var-*`、styled-components 的 `sc-_R_…_-a` 这类 **class 名里也嵌着 useId**（实测，各 1 站）。看起来是「类名」，其实和自动 id 一样不稳；分类器把后者判成了 semantic（已知误分）。
-4. **很多「随机 id」不是框架 useId，而是库自己的随机前缀，刷新即变**：react-aria SSR 的 `react-aria<随机数>-`、Mantine `mantine-<随机串>`、Element UI `dropdown-menu-<随机 4 位>`、Angular `ng-tab-a<随机数>-0`、Lit `uid_<随机串>`、antd 4/5 与 refine 的 `rc-menu-uuid-<随机数>`、Filament `global-search-<20 位随机串>`（实测，见 4.4 实例）。其中 Filament、Lit 的格式没有被自动 id 规则识别，被算成了语义 id，说明「看 id 长得像不像随机」本身就不可靠。
+3. **SSR 的 React 页面，同一个元素的 useId 在首屏和 SPA 回来后格式不同**（`_R_…_` → `_r_…_`，{{tr_r1_r3_id_auto_react_useid_ssr_to_client}} 个 id / {{tr_r1_r3_id_auto_react_useid_ssr_to_client_sites}} 站），而且 antd 6 的 `css-var-*`、styled-components 的 `sc-_R_…_-a` 这类 **class 名里也嵌着 useId**（实测，各 1 站）。看起来是「类名」，其实和自动 id 一样不稳。第 1 版分类器把 `sc-_R_…_-a` 判成了语义类，第 1 轮核查后才加规则归入哈希类；同元素上的生成名 `jbdkOe` 至今仍被判为语义类（残留误分，1.8 第 6 条）。
+4. **很多「随机 id」不是框架 useId，而是库自己的随机前缀，刷新即变**：react-aria SSR 的 `react-aria<随机数>-`、Mantine `mantine-<随机串>`、Element UI `dropdown-menu-<随机 4 位>`、Angular `ng-tab-a<随机数>-0`、Lit `uid_<随机串>`、antd 4/5 与 refine 的 `rc-menu-uuid-<随机数>`、Filament `global-search-<20 位随机串>`（实测，见 4.4 实例）。其中 Filament、Lit 的格式起初没有被自动 id 规则识别，被算成了语义 id，造成「语义 id 刷新也会变」的假象；第 1 轮核查后加了「随机段」「同模板族」两条启发式规则才归入自动 id（1.4、1.7）。按名单列格式的规则总会漏掉新库，「看 id 长得像不像随机」只能靠启发式，本身就可能漏（推测）。
 5. **aria-* 的变化几乎全部是引用 id 的属性。** 刷新时 aria-* 有变化的元素 {{st12_pgi_aria_elem_frac}}；按属性族，引用 id 的属性 {{fam_st12_pgi_aria_idref_frac}} 个元素对变化，aria-label {{fam_st12_pgi_aria_label_frac}}，aria 状态属性 {{fam_st12_pgi_aria_state_frac}}（实测）。「aria 属性稳定」对 aria-label 成立，对 aria-controls/labelledby 不成立。
 6. **data-testid 在真实站点里几乎为 0，后台模板也是 0。** {{loc_pg_testid_any_ALL_frac}}，{{loc_pg_testid_any_ALL_pos}} 站；后台组 {{loc_pg_testid_any_ADMIN_frac}}（实测）。「优先用 data-testid」对自己能改的代码成立，对第三方页面基本无用。
 7. **交互元素上的自动 id 比语义 id 多**：{{loc_pg_id_auto_any_ALL_frac}} vs {{loc_pg_id_semantic_any_ALL_frac}}（实测）。「有 id 就用 id」在现代组件库页面上多半会选到自动 id。
 8. **AI 快照 ref 刷新后大多相同，只是因为节点顺序没变**：ref 按出现顺序编号，B-tailwindcss-prod-2 前部多了 2 个轮播节点，ref 一致率就降到 0.08；SPA 往返后合计只剩 {{snap_r1_r3_ref_same_ALL_pool}}，而节点按 role|name|url 仍能对齐 {{snap_r1_r3_ref_align_ALL_pool}}（实测）。
-9. **中位数和合计可以讲出相反的故事。** 自动 id 占比中位数（合计）为 {{id_auto_med_pool}}（实测）；<!-- DRAFT: 待最终数据 --> 原子类占比中位数 {{cls_pg_inst_atomic_med}}、合计 {{cls_pg_inst_atomic_pool}}（实测）。只报一个平均数会误导。
+9. **中位数和合计可以讲出相反的故事。** 自动 id 占比中位数（合计）为 {{id_auto_med_pool}}（实测）；原子类占比中位数 {{cls_pg_inst_atomic_med}}、合计 {{cls_pg_inst_atomic_pool}}（实测）。只报一个平均数会误导。
 10. **showcase 列表不可靠。** 生产站中 {{n_expect_mismatch_prod}}/{{n_expect_judged_prod}} 运行时检测不到预期技术（例如 video.vice.com 是 WordPress + Preact，fashop.cn 是 Vue 2 而非 antd）（检测结果为实测；原因多为改版，推测）。
 11. **tanstack.com 用 React 的 API 写，但运行时不是 react-dom。** 页面上没有任何 fiber，DevTools hook 0 次 inject；它用的是 `@tanstack/redact`（npm 0.3.1，「An alternative runtime for React apps」）（实测，`logs/measure-qa.md`）。按 fiber 检测「是不是 React 站」会漏掉这类站；其他站是否也用 Redact，现有数据判断不了。
 12. **后台模板的假按钮约是全体的两倍**：{{loc_pg_fake_ADMIN_pool}} vs {{loc_pg_fake_ALL_pool}}，ant-design-pro 91 个交互元素中 24 个（实测，n=10 站）。后台常被认为「结构规范、好自动化」，但对 `getByRole` 而言并不更友好。
+13. **后台 demo 的数据每次加载都可能不同。** ADM-react-admin 刷新后可见交互元素按「标签 | 文字 | href」只对齐上 {{align12_pgi_ADM-react-admin}}，ariaSnapshot 行级编辑数 / 两边总行数为 {{ariadiff12_ADM-react-admin}}（实测）。真实后台的列表、订单、统计数字同样随数据变化：按行文字、序号或「第 n 行」定位表格行，在数据变了之后会选错行，应按稳定的业务键（订单号、用户名）或表头 + 筛选来定位（推测）。
+14. **class 的四类占比很依赖分类口径。** 只把 8 个文档站上的 Prism 代码高亮类（{{prism_pg_inst}} 个实例）从组件库类改算成语义类，语义类站点中位数就从 {{cls_pg_inst_semantic_med}} 变成 {{cls_pg_inst_semantic_med_noprism}}，合计从 {{cls_pg_inst_semantic_pool}} 变成 {{cls_pg_inst_semantic_pool_noprism}}（实测，3.1）。「某某站点有百分之几的 class 是语义类」这类数字，没有写明分类规则和核查精度时不能直接比较（推测）。
 
 ---
 
@@ -424,24 +443,33 @@ SSR 页面首屏的 React useId 是服务端格式（大写 R，如 `radix-_R_lb
 
 ## 数据溯源
 
-一条命令重建全部表格和本文：`bash scripts/report/run_all.sh`（无网络、无浏览器，约 10 秒）。步骤：`node scripts/report/extract.mjs` → `python3 -I scripts/report/tables.py` → `python3 -I scripts/report/render.py`。正文里的数字都来自 `results/report_tables/numbers.json`，表格来自同目录的 `<表名>.md`（另有同名 .csv）；第 5 节的实验数字原文引用 `results/experiments.md`。
+一条命令重建全部表格和本文：`bash scripts/report/run_all.sh`（无网络、无浏览器，约 3 秒；加 `--strict` 时缺数、残留 DRAFT 标记或自查不一致都会以非 0 退出）。步骤：`node scripts/report/extract.mjs` → `python3 -I scripts/report/tables.py` → `python3 -I scripts/report/selfcheck.py` → `python3 -I scripts/report/render.py`。正文里的数字都来自 `results/report_tables/numbers.json`，表格来自同目录的 `<表名>.md`（另有同名 .csv）；第 5 节的实验数字原文引用 `results/experiments.md`。
 
 | 本文位置 | 表 / 数字 | 脚本 | 输入 |
 |---|---|---|---|
 | 1.1–1.3、附录 A | t2_sample_list，n_*、capture_*、run3_* | tables.py | data/sites.csv、data/sites_dedup_map.csv、results/site_metrics.csv、raw/<站>/status.json、raw/<站>/analysis.json |
 | 1.2、附录 B | t2_pools、rejected_* | tables.py（来源类别按 logs/sites-*.md 人工映射，写在脚本的 POOL_SOURCE 里） | data/candidates/*.order.csv |
 | 1.6、附录 D | t2_expect_mismatch、n_expect_* | tables.py（读 scripts/measure/qa.py 的 MAP，不执行） | results/site_metrics.csv |
-| 1.7 | t8_classifier_audit、audit_* | tables.py | results/classifier_audit*.csv（第 2 轮的 classifier_audit_r2.csv 出现后自动加入） |
+| 1.7 | t8_classifier_audit、audit_*（含两轮样本交集） | tables.py | results/classifier_audit.csv（第 1 轮）、results/classifier_audit_r2.csv（第 2 轮）；规则修改记录 scripts/measure/README.md §11；修改前的占比 logs/measure-qa.md §7（用 `git show b8b908b:dom-stability-study/results/site_metrics.csv` 复算过） |
 | 1.8 第 7 条 | MCP 对照 | scripts/measure/mcp_verify.mjs（试点） | raw/_pilot/_mcp_verify/mcp_verify.json |
 | 2、附录 C | t1_rankings、t1b_user_candidates | tables.py | data/rankings.csv、data/rankings_all.csv、scripts/rankings/candidates.py（用户候选，ast 解析） |
 | 2.2 | 下载量偏差 | — | logs/rankings.md 第 6 节 |
-| 3.1 | t3_cls_*、t3_hash_subrules、cls_* | tables.py | results/site_metrics.csv（pg_/sk_cls_*）、raw/<站>/analysis.json（tech、cls.subrules） |
-| 3.2 | t3_id_*、id_*、useid_* | tables.py | results/site_metrics.csv（pg_/sk_id_*）、raw/<站>/analysis.json |
+| 3.1 | t3_cls_*、t3_cls_robustness、t3_hash_subrules、cls_*、clst_*、prism_* | tables.py | results/site_metrics.csv（pg_/sk_cls_*、tech_*）、raw/<站>/analysis.json（runs.run1.{page,skel}.cls.subrules，含 library:prism） |
+| 3.2 | t3_id_*、id_*、idrule_*、useid_* | tables.py | results/site_metrics.csv（pg_/sk_id_*、pg_id_auto_rules）、raw/<站>/analysis.json |
 | 4.1–4.3 | t4_st12_*、t4_st13_*、st12_*、st13_* | tables.py | results/site_metrics.csv（st12_/st13_* 列，由 scripts/measure 计算） |
 | 4.1–4.4 | t4_attr_families_*、t4_id_rules_*、t4_id_transitions、t4_refresh_examples、fam_*、tr_*、trsk_* | extract.mjs → tables.py | raw/<站>/run{1,2,3}/dom.json.gz、ax.json.gz、analysis.json → _extract/attr_changes.csv、id_changes_by_rule.csv、id_transitions.csv、change_examples.csv |
-| 4.5 | t4_snapshot_refs、snap_* | tables.py | raw/<站>/analysis.json（stability.*.aria_diff / ai_refs、r3_roundtrip_refs） |
+| 1.5、4.5 | t4_snapshot_refs、snap_*、align12_*、ariadiff12_* | tables.py | raw/<站>/analysis.json（stability.*.page_inter、aria_diff / ai_refs、r3_roundtrip_refs）；react-admin 的数据差异直接看 raw/ADM-react-admin/run{1,2}/aria.yml |
 | 5 | 实验数字 | — | results/experiments.md（原文引用，节号见正文）；原始数据在 experiments/01-build、02-auto-id、03-upgrade |
 | 6 | t6_locatability_*、t6_admin_sites、loc_* | extract.mjs → tables.py | raw/<站>/run1/dom.json.gz、ax.json.gz → _extract/locators_run1.csv |
 | 7 | t7_survival_*、sv_* | extract.mjs → tables.py | raw/<站>/run{1,2,3}/dom.json.gz、ax.json.gz → _extract/locator_survival.csv |
+| 数据溯源·自查记录 | t9_selfcheck | selfcheck.py | 见表中「复算方法」列 |
+
+### 自查记录（随机抽 10 个数字回到原始数据复算）
+
+2026-12-11 报告定稿时，用种子 `20261211|selfcheck` 从模板引用的数字型键里随机抽 10 个（抽中的键固定写在 `scripts/report/selfcheck.py`），每个都用独立写的代码（不调用 `tables.py`）从 `results/site_metrics.csv`、`raw/<站>/analysis.json`、`raw/<站>/status.json`、`data/candidates/*.order.csv` 或 `extract.mjs` 的输出重新算一遍，再与正文打印的值比较。每次运行 `run_all.sh` 都会重做。
+
+{{table:t9_selfcheck}}
+
+局限：这 10 个数字里有 3 个（`cls_*`、`idrule_*`）依赖测量脚本的分类结果，复算只能核对「汇总有没有算错」，不能核对分类本身对不对（分类的对错见 1.7 的盲审）；`loc_*` 来自 `extract.mjs` 的逐元素输出，复算只核对了从它到正文的汇总。
 
 自检（每次运行都做）：extract.mjs 的对齐结果与 analysis.json 中 scripts/measure 的对齐逐站比对（`_extract/align_check.csv`，当前 456 行全部一致）；tables.py 遇到同名数字被不同值覆盖时报错退出；render.py 遇到模板引用了不存在的数字或表时退出码非 0，并在文中留下「〔缺数：…〕」。

@@ -9,7 +9,8 @@ Draft markers `<!-- DRAFT: 待最终数据 -->` are copied through unchanged; th
 will change once the classifier is final.
 
 Usage: python3 -I scripts/report/render.py [--strict] [--out report.md]
-  --strict  fail if any key is missing (fallbacks still allowed) or any DRAFT marker remains
+  --strict  fail if any key is missing (fallbacks still allowed), any DRAFT marker remains,
+            or the self-check table (selfcheck.py) has a mismatch
 """
 import json
 import os
@@ -56,15 +57,16 @@ def sub(m):
 
 text = re.sub(r'\{\{(.+?)\}\}', sub, src)
 n_draft = text.count(DRAFT)
+n_selfcheck_bad = text.count('**不一致**')  # rows of the self-check table (selfcheck.py) that did not reproduce
 with open(out, 'w', encoding='utf-8') as f:
     f.write(text)
 print(f'wrote {os.path.relpath(out, ROOT)}: {len(text.splitlines())} lines; tables {len(set(tables_used))}; '
-      f'DRAFT markers {n_draft}; fallbacks used {len(fallbacks)}; missing {len(missing)}')
+      f'DRAFT markers {n_draft}; fallbacks used {len(fallbacks)}; missing {len(missing)}; self-check mismatches {n_selfcheck_bad}')
 if fallbacks:
     print('  fallbacks (key not yet in numbers.json):', ', '.join(sorted(set(fallbacks))))
 if missing:
     print('  MISSING:', ', '.join(sorted(set(missing))))
-if strict and (missing or n_draft):
+if strict and (missing or n_draft or n_selfcheck_bad):
     sys.exit(1)
 if missing:
     sys.exit(2)
