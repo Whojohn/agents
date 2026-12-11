@@ -1,0 +1,142 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - link "About JavaScript Quiz" [ref=e3] [cursor=pointer]:
+      - /url: /about/
+    - button "Toggle dark mode" [ref=e7] [cursor=pointer]
+  - generic [ref=e11]:
+    - link "Your product could be here, in front of thousands of JavaScript developers. Sponsor this spot →" [ref=e15] [cursor=pointer]:
+      - /url: /sponsorship/
+    - button "Dismiss" [ref=e16] [cursor=pointer]
+  - banner [ref=e20]:
+    - heading "JavaScript Quiz" [level=1] [ref=e21]
+  - main [ref=e22]:
+    - paragraph [ref=e23]: 10 random questions. Pick an answer, then read why it's correct.
+    - generic [ref=e28]:
+      - generic [ref=e29]:
+        - button "Previous question" [disabled] [ref=e30]
+        - generic [ref=e33]: 1/10
+        - button "Next question" [disabled] [ref=e34]
+      - generic [ref=e37]: Do you know what will be the output of this code?
+      - generic [ref=e38]:
+        - generic [ref=e39]: JavaScript
+        - code [ref=e46]:
+          - generic [ref=e47]: var y = 1;
+          - generic [ref=e48]: "if (true) {"
+          - generic [ref=e49]: var y = 2;
+          - generic [ref=e50]: "}"
+          - generic [ref=e51]: console.log(y);
+      - generic [ref=e52]:
+        - button "1" [ref=e53] [cursor=pointer]
+        - button "2" [ref=e54] [cursor=pointer]
+        - button "undefined" [ref=e55] [cursor=pointer]
+        - button "SyntaxError" [ref=e56] [cursor=pointer]
+    - generic [ref=e57]:
+      - heading "Quiz by topic" [level=2] [ref=e58]
+      - list [ref=e59]:
+        - listitem [ref=e60]:
+          - link "Basics 19 questions" [ref=e61] [cursor=pointer]:
+            - /url: /topics/basics/
+            - generic [ref=e62]: Basics
+            - generic [ref=e63]: 19 questions
+        - listitem [ref=e64]:
+          - link "Type Coercion 12 questions" [ref=e65] [cursor=pointer]:
+            - /url: /topics/type-coercion/
+            - generic [ref=e66]: Type Coercion
+            - generic [ref=e67]: 12 questions
+        - listitem [ref=e68]:
+          - link "Closures 7 questions" [ref=e69] [cursor=pointer]:
+            - /url: /topics/closures/
+            - generic [ref=e70]: Closures
+            - generic [ref=e71]: 7 questions
+        - listitem [ref=e72]:
+          - link "Scope & Hoisting 15 questions" [ref=e73] [cursor=pointer]:
+            - /url: /topics/scope-and-hoisting/
+            - generic [ref=e74]: Scope & Hoisting
+            - generic [ref=e75]: 15 questions
+        - listitem [ref=e76]:
+          - link "this 7 questions" [ref=e77] [cursor=pointer]:
+            - /url: /topics/this-keyword/
+            - generic [ref=e78]: this
+            - generic [ref=e79]: 7 questions
+        - listitem [ref=e80]:
+          - link "Promises & Async 12 questions" [ref=e81] [cursor=pointer]:
+            - /url: /topics/promises-and-async/
+            - generic [ref=e82]: Promises & Async
+            - generic [ref=e83]: 12 questions
+        - listitem [ref=e84]:
+          - link "Objects 12 questions" [ref=e85] [cursor=pointer]:
+            - /url: /topics/objects/
+            - generic [ref=e86]: Objects
+            - generic [ref=e87]: 12 questions
+        - listitem [ref=e88]:
+          - link "Arrays 11 questions" [ref=e89] [cursor=pointer]:
+            - /url: /topics/arrays/
+            - generic [ref=e90]: Arrays
+            - generic [ref=e91]: 11 questions
+        - listitem [ref=e92]:
+          - link "Functions 13 questions" [ref=e93] [cursor=pointer]:
+            - /url: /topics/functions/
+            - generic [ref=e94]: Functions
+            - generic [ref=e95]: 13 questions
+        - listitem [ref=e96]:
+          - link "Classes & Prototypes 8 questions" [ref=e97] [cursor=pointer]:
+            - /url: /topics/classes-and-prototypes/
+            - generic [ref=e98]: Classes & Prototypes
+            - generic [ref=e99]: 8 questions
+        - listitem [ref=e100]:
+          - link "ES6+ 10 questions" [ref=e101] [cursor=pointer]:
+            - /url: /topics/es6/
+            - generic [ref=e102]: ES6+
+            - generic [ref=e103]: 10 questions
+        - listitem [ref=e104]:
+          - link "Strings 7 questions" [ref=e105] [cursor=pointer]:
+            - /url: /topics/strings/
+            - generic [ref=e106]: Strings
+            - generic [ref=e107]: 7 questions
+        - listitem [ref=e108]:
+          - link "Numbers 7 questions" [ref=e109] [cursor=pointer]:
+            - /url: /topics/numbers/
+            - generic [ref=e110]: Numbers
+            - generic [ref=e111]: 7 questions
+        - listitem [ref=e112]:
+          - link "Types & typeof 7 questions" [ref=e113] [cursor=pointer]:
+            - /url: /topics/types/
+            - generic [ref=e114]: Types & typeof
+            - generic [ref=e115]: 7 questions
+    - generic [ref=e116]:
+      - heading "Preparing for an interview?" [level=2] [ref=e117]
+      - paragraph [ref=e118]:
+        - text: "See all 100 questions with answers on one page:"
+        - link "JavaScript interview questions and answers" [ref=e119] [cursor=pointer]:
+          - /url: /javascript-interview-questions/
+        - text: .
+  - contentinfo [ref=e120]:
+    - img [ref=e122]:
+      - generic [ref=e125]:
+        - generic [ref=e127]: PRODUCT HUNT
+        - generic [ref=e128]: "#2 Product of the Day"
+    - generic [ref=e138]:
+      - text: Made by
+      - link "Marko" [ref=e139] [cursor=pointer]:
+        - /url: https://markodenic.com
+      - text: "& Oliver"
+    - navigation "More from the authors" [ref=e140]:
+      - link "Modern HTML & CSS" [ref=e141] [cursor=pointer]:
+        - /url: https://markodenic.tech/modern-html-css/
+      - link "Free Code Tools" [ref=e142] [cursor=pointer]:
+        - /url: https://freecodetools.org
+      - link "Tech Blogs" [ref=e143] [cursor=pointer]:
+        - /url: https://tech-blogs.dev
+      - link "Web Development Resources" [ref=e144] [cursor=pointer]:
+        - /url: https://web-dev-resources.com
+      - link "CSS Button Generator" [ref=e145] [cursor=pointer]:
+        - /url: https://markodenic.com/tools/buttons-generator/
+    - navigation "Site" [ref=e146]:
+      - link "Quiz" [ref=e147] [cursor=pointer]:
+        - /url: /
+      - link "Interview Questions" [ref=e148] [cursor=pointer]:
+        - /url: /javascript-interview-questions/
+      - link "About" [ref=e149] [cursor=pointer]:
+        - /url: /about/
+      - link "Sponsor JavaScript Quiz" [ref=e150] [cursor=pointer]:
+        - /url: /sponsorship/

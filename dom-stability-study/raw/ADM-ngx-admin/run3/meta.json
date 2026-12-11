@@ -1,0 +1,90 @@
+{
+ "run": "run3",
+ "url_requested": "https://demo.akveo.com/ngx-admin/themes",
+ "started_at": "2026-12-11T04:01:10.775Z",
+ "errors": [],
+ "http_status": 404,
+ "goto_ms": 737,
+ "networkidle_reached": true,
+ "networkidle_wait_ms": 991,
+ "url_final": "https://demo.akveo.com/ngx-admin/themes",
+ "pre_steps": [
+  {
+   "type": "click",
+   "selector": "nb-card:nth-of-type(3)",
+   "ok": true,
+   "url_after": "https://demo.akveo.com/ngx-admin/pages/dashboard?theme=default",
+   "url_changed": true,
+   "quiet": true
+  }
+ ],
+ "pre_steps_ok": true,
+ "orig_url": "https://demo.akveo.com/ngx-admin/pages/dashboard?theme=default",
+ "nav_attempts": [
+  {
+   "link": {
+    "href": "https://demo.akveo.com/ngx-admin/pages/dashboard",
+    "text": "E-commerce",
+    "normHref": "https://demo.akveo.com/ngx-admin/pages/dashboard"
+   },
+   "url_after": "https://demo.akveo.com/ngx-admin/pages/dashboard",
+   "quiet": true,
+   "marker_alive": true,
+   "result": "navigated"
+  }
+ ],
+ "nav_candidates": {
+  "eligible": 39,
+  "total": 64,
+  "skip_reasons": {
+   "empty_href": 15,
+   "scheme": 1,
+   "bad_word": 3,
+   "target": 6
+  },
+  "skeleton_roots": 3
+ },
+ "nav_link": {
+  "href": "https://demo.akveo.com/ngx-admin/pages/dashboard",
+  "text": "E-commerce",
+  "normHref": "https://demo.akveo.com/ngx-admin/pages/dashboard"
+ },
+ "after_nav_url": "https://demo.akveo.com/ngx-admin/pages/dashboard",
+ "after_nav_quiet": true,
+ "marker_after_nav": true,
+ "back_method": "goBack",
+ "after_back_url": "https://demo.akveo.com/ngx-admin/pages/dashboard?theme=default",
+ "after_back_quiet": true,
+ "marker_after_back": true,
+ "back_url_match": true,
+ "run3_status": "ok",
+ "block_check": {
+  "blocked": false,
+  "reasons": [],
+  "title": "Ngx-admin e-commerce dashboard on Angular 15+ and Nebular.",
+  "textLen": 1957
+ },
+ "aria_lines": 381,
+ "ai_lines": 710,
+ "collect_ms": 106,
+ "title": "Ngx-admin e-commerce dashboard on Angular 15+ and Nebular.",
+ "doc_w": 1440,
+ "doc_h": 900,
+ "counts": {
+  "elements": 900,
+  "shadowRoots": 0,
+  "iframes": 1,
+  "svgInternalSkipped": 478,
+  "truncated": false,
+  "closedShadowHint": 0
+ },
+ "url_at_capture": "https://demo.akveo.com/ngx-admin/pages/dashboard?theme=default",
+ "ax_method": "cdp",
+ "ax_missing": 0,
+ "ax_partial_used": 1,
+ "ax_cv_override": true,
+ "screenshot_mode": "fullpage",
+ "capture_ms": 501,
+ "ok": true,
+ "ended_at": "2026-12-11T04:01:22.658Z"
+}

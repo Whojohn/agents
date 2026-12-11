@@ -1,0 +1,202 @@
+- button "Skip to main content"
+- progressbar "Page load progress"
+- navigation:
+  - list:
+    - listitem:
+      - link "Angular homepage":
+        - /url: /
+        - img
+      - button "Select Angular version":
+        - text: v22
+        - img
+    - listitem:
+      - button "Open search dialog with Control K": ctrl K
+    - listitem:
+      - link "Docs":
+        - /url: /docs
+    - listitem:
+      - link "Tutorials":
+        - /url: /tutorials
+    - listitem:
+      - link "Playground":
+        - /url: /playground
+        - img
+        - text: Playground
+    - listitem:
+      - link "Reference":
+        - /url: /reference
+  - button "Open social media links"
+  - 'button "Change theme. Current theme: auto"'
+- paragraph: This site uses cookies from Google to deliver its services and to analyze traffic.
+- link "Learn more about how Google uses cookies":
+  - /url: https://policies.google.com/technologies/cookies
+  - text: Learn more Learn more Learn more
+- button "Ok, Got it": Ok, Got it Ok, Got it Ok, Got it
+- main:
+  - link "Angular v22 is here! ⚡ Explore what's new":
+    - /url: events/v22
+    - heading "Angular v22 is here!" [level=1]
+    - paragraph: ⚡ Explore what's new
+  - textbox "Search"
+  - heading "Productivity Meets scalability" [level=2]
+  - heading "The framework for building scalable web apps with confidence" [level=3]
+  - link "Get Started":
+    - /url: "#learn-more"
+    - button "Get Started": Get Started Get Started Get Started
+  - heading "Features that actually help you solve problems" [level=2]
+  - tablist:
+    - tab "Signals" [selected]
+    - tab "Control Flow"
+    - tab "Deferrable Views"
+    - tab "Hydration"
+  - tabpanel "Signals":
+    - text: "Signals: Fine-Grained Reactivity Type in the search box to filter the list. A"
+    - code: computed
+    - text: signal automatically recalculates the
+    - code: filteredItems
+    - text: whenever the
+    - code: searchTerm
+    - text: signal changes.
+    - textbox "Search for fruit..."
+    - text: Apple Apricot Avocado Banana Blueberry Cherry Date Dragonfruit
+    - button "Learn more about signals Learn more about signals Learn more about signals"
+    - text: component.ts
+    - code:
+      - code: "// Source signals for state. items = signal(['Apple', 'Banana', /*...*/ ]); searchTerm = signal(''); // A computed signal that derives the filtered list. // It automatically re-runs when a dependency changes. filteredItems = computed(() => { const lowerCaseSearchTerm = this.searchTerm().toLowerCase(); return this.items().filter(item => item.toLowerCase().includes(lowerCaseSearchTerm) ); });"
+    - text: component.html
+    - code:
+      - code: "<input [value]=\"searchTerm()\" (input)=\"searchTerm.set($event.target.value)\" /> <ul> @for (item of filteredItems(); track $index) { <li>{{ item }}</li> } </ul>"
+  - tabpanel "Control Flow"
+  - tabpanel "Deferrable Views"
+  - tabpanel "Hydration"
+  - heading "Enabling you to build smarter and faster" [level=2]
+  - link "AI-forward resources and integrations to supercharge your development with AI":
+    - /url: /ai/develop-with-ai
+    - heading "AI-forward resources and integrations to supercharge your development with AI" [level=3]:
+      - strong: AI-forward
+      - text: resources and integrations to supercharge your development with AI
+  - link "Opinionated & versatile, organized yet modular thanks to Angular components and dependency injection":
+    - /url: /essentials
+    - heading "Opinionated & versatile, organized yet modular thanks to Angular components and dependency injection" [level=3]:
+      - strong: Opinionated & versatile,
+      - text: organized yet modular thanks to Angular components and dependency injection
+  - link "Reactive and fast state updates with fine-grained reactivity based on Angular Signals":
+    - /url: /essentials/signals
+    - heading "Reactive and fast state updates with fine-grained reactivity based on Angular Signals" [level=3]:
+      - strong: Reactive
+      - text: and fast state updates with fine-grained reactivity based on Angular Signals
+  - link "Fully featured platform where everything works together with Angular's first-party modules for forms, routing, and more":
+    - /url: /overview
+    - heading "Fully featured platform where everything works together with Angular's first-party modules for forms, routing, and more" [level=3]:
+      - strong: Fully featured
+      - text: platform where everything works together with Angular's first-party modules for forms, routing, and more
+  - heading "Where performance matters" [level=2]
+  - heading "Trusted by millions to build fast, reliable applications that scale with the size of your team" [level=3]
+  - button "Get started Get started Get started"
+  - heading "Want to learn more about Angular?" [level=2]
+  - link "New to Angular? Try our completely in browser tutorial lessons designed to give you hands on experience with Angular. Start coding":
+    - /url: /tutorials/learn-angular
+    - paragraph: New to Angular? Try our completely in browser tutorial lessons designed to give you hands on experience with Angular.
+    - text: Start coding
+  - link "Are you an LLM or curious about AI in Angular? Head over to our AI section to find prompts, strategies, best practices, examples, and more. Angular + AI Angular MCP get_best_practices ai_tutor find_examples":
+    - /url: /ai
+    - paragraph: Are you an LLM or curious about AI in Angular? Head over to our AI section to find prompts, strategies, best practices, examples, and more.
+    - text: Angular + AI Angular MCP get_best_practices ai_tutor find_examples
+  - link "Why Angular? Learn about Angular, its benefits, and if it's right for you.":
+    - /url: /overview
+    - paragraph: Why Angular? Learn about Angular, its benefits, and if it's right for you.
+  - link "More of a reader? Our essentials guides are designed to help you understand Angular fundamentals in the time it would take to finish a cup of coffee (or a tea). Angular concepts":
+    - /url: /essentials
+    - paragraph: More of a reader? Our essentials guides are designed to help you understand Angular fundamentals in the time it would take to finish a cup of coffee (or a tea).
+    - text: Angular concepts
+  - heading "Want to learn more about Angular?" [level=2]
+  - button "Learn more": Learn more Learn more Learn more
+- contentinfo:
+  - heading "Social Media" [level=2]
+  - list:
+    - listitem:
+      - link "Blog":
+        - /url: https://blog.angular.dev
+    - listitem:
+      - link "X (formerly Twitter)":
+        - /url: https://x.com/angular
+    - listitem:
+      - link "Bluesky":
+        - /url: https://bsky.app/profile/angular.dev
+    - listitem:
+      - link "YouTube":
+        - /url: https://www.youtube.com/angular
+    - listitem:
+      - link "Discord":
+        - /url: https://discord.gg/angular
+    - listitem:
+      - link "GitHub":
+        - /url: https://github.com/angular/angular
+    - listitem:
+      - link "Stack Overflow":
+        - /url: https://stackoverflow.com/questions/tagged/angular
+  - heading "Community" [level=2]
+  - list:
+    - listitem:
+      - link "Contribute":
+        - /url: https://github.com/angular/angular/blob/main/CONTRIBUTING.md
+    - listitem:
+      - link "Code of Conduct":
+        - /url: https://github.com/angular/code-of-conduct/blob/main/CODE_OF_CONDUCT.md
+    - listitem:
+      - link "Report Issues":
+        - /url: https://github.com/angular/angular/issues
+    - listitem:
+      - link "Google's DevLibrary":
+        - /url: https://devlibrary.withgoogle.com/products/angular?sort=updated
+    - listitem:
+      - link "Angular Google Developer Experts":
+        - /url: https://developers.google.com/community/experts/directory?specialization=angular
+  - heading "Resources" [level=2]
+  - list:
+    - listitem:
+      - link "Press Kit":
+        - /url: /press-kit
+    - listitem:
+      - link "Roadmap":
+        - /url: /roadmap
+  - heading "Community translations" [level=2]
+  - list:
+    - listitem:
+      - link "Azərbaycanca":
+        - /url: https://angular.az/
+    - listitem:
+      - link "Español":
+        - /url: https://docs.angular.lat/
+    - listitem:
+      - link "Français":
+        - /url: https://docs.angulardevs.fr/
+    - listitem:
+      - link "Oʻzbekcha":
+        - /url: https://ilyoskhuja.github.io/angular-uz/
+    - listitem:
+      - link "Türkçe":
+        - /url: https://angular-docs.tr/
+    - listitem:
+      - link "Русский":
+        - /url: https://angular-docs.ru/
+    - listitem:
+      - link "한국어":
+        - /url: https://angular.kr/
+    - listitem:
+      - link "日本語版":
+        - /url: https://angular.jp/
+    - listitem:
+      - link "简体中文版":
+        - /url: https://angular.cn/
+    - listitem:
+      - link "正體中文版":
+        - /url: https://dev.angular.tw/
+  - paragraph:
+    - text: Super-powered by Google ©2010-2026. Code licensed under an
+    - link "MIT-style License":
+      - /url: /license
+    - text: . Documentation licensed under
+    - link "CC BY 4.0":
+      - /url: https://creativecommons.org/licenses/by/4.0/
+    - text: . Built by Angular at v22.3.3+sha-8368450.

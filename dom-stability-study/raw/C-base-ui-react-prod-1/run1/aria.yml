@@ -1,0 +1,54 @@
+- main:
+  - tablist "打开的文件":
+    - tab "功能特性 ，按 F2 重命名，按 Delete 关闭" [selected]
+    - button "关闭 功能特性"
+  - button "新建文件"
+  - tabpanel "功能特性 ，按 F2 重命名，按 Delete 关闭":
+    - textbox "Markdown 编辑器"
+  - separator
+  - iframe
+  - img
+  - button "切换主题" [pressed]
+  - separator
+  - button "移动端视图" [pressed]
+  - button "桌面端视图"
+  - button "预览区切换到深色模式" [pressed]
+  - link "MCP 配置":
+    - /url: /docs/mcp
+    - img
+  - link "Skill 技能":
+    - /url: /docs/skill
+    - img
+  - separator
+  - link "API 文档":
+    - /url: /docs
+  - link "Twitter":
+    - /url: https://404.li/x
+  - link "GitHub":
+    - /url: https://github.com/miantiao-me/bm.md
+  - link "请喝咖啡":
+    - /url: https://404.li/coffee
+- contentinfo:
+  - button "导入文件"
+  - button "导出 Markdown"
+  - separator
+  - button "格式化内容"
+  - button "命令面板"
+  - button "编辑器设置"
+  - heading "关于 bm.md" [level=1]:
+    - link "关于 bm.md":
+      - /url: /about
+      - text: bm . md
+  - button "复制为微信格式":
+    - img
+  - button "复制 HTML"
+  - button "导出"
+  - separator
+  - button "排版样式"
+  - button "代码主题"
+  - button "图表主题"
+  - button "信息图设置"
+  - button "自定义 CSS"
+- heading "命令面板" [level=2]
+- paragraph: 搜索命令…
+- region "Notifications alt+T"

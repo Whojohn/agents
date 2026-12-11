@@ -1,0 +1,12 @@
+{
+ "site_id": "B-stylus-prod-2",
+ "url": "https://ambianic.ai",
+ "group": "B",
+ "expected_tech": "stylus",
+ "role": "production",
+ "source": "https://github.com/ambianic/ambianic-ui/blob/b0e969a112701f99fa7482cb6b226bc77ac89f2e/package.json",
+ "sampling": "seeded-random(seed=20261211,key=stylus,draw=12)",
+ "candidate_pool_size": "19",
+ "pre_steps": null,
+ "notes": "候选来源：GitHub 代码搜索(package.json 声明依赖)+仓库 homepage 字段，非官方 showcase；非按 star 排序（repos API 不可用）。 预处理器，运行时基本看不出该技术。 候选名=ambianic/ambianic-ui。"
+}

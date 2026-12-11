@@ -1,0 +1,245 @@
+- banner:
+  - link "Reetesh":
+    - /url: /
+  - navigation:
+    - link "Home":
+      - /url: /
+    - link "Work":
+      - /url: /work
+    - link "Lextrix":
+      - /url: /lextrix
+    - link "Blog":
+      - /url: /blog
+    - link "Games":
+      - /url: /games
+    - link "Stack":
+      - /url: /stack
+    - link "About":
+      - /url: /me
+  - link "GitHub — rishureetesh":
+    - /url: https://github.com/rishureetesh
+    - img
+  - link "LinkedIn — Reetesh Kumar":
+    - /url: https://www.linkedin.com/in/iamreeteshkumar
+    - img
+  - button "Switch to light mode"
+- main:
+  - navigation "Breadcrumb":
+    - list:
+      - listitem:
+        - link "Home":
+          - /url: /
+      - listitem: Lextrix
+  - paragraph: Open source · TypeScript · MIT
+  - heading "Lextrix — Document engine and rich-text editor" [level=1]
+  - paragraph: Lextrix 3.0.0 is a programmable document engine with a rich-text browser editor as one projection. ChangeSets, Documents, Versions, collaboration, and persistence ports sit under the editor — the editor was not removed.
+  - link "View on GitHub":
+    - /url: https://github.com/rishureetesh/lextrix
+    - button "View on GitHub"
+  - link "npm package":
+    - /url: https://www.npmjs.com/package/lextrix
+    - button "npm package"
+  - link "@lextrix/react":
+    - /url: https://www.npmjs.com/package/@lextrix/react
+    - button "@lextrix/react"
+  - link "Documentation":
+    - /url: /docs
+    - button "Documentation"
+  - link "Try live demo":
+    - /url: "#playground"
+    - button "Try live demo"
+  - text: npm install lextrix· v3.0.0 npm install lextrix @lextrix/react· React @0.3.0
+  - region "Live playground":
+    - heading "Live playground" [level=2]
+    - paragraph: Try Lextrix in your browser — switch themes, use the toolbar, and see Markdown, HTML, and JSON export as you edit.
+    - paragraph: Interactive Lextrix editor with themes, full toolbar, and Markdown / HTML export preview.
+    - button "Open live demo"
+  - region "What you get in 3.0.0":
+    - heading "What you get in 3.0.0" [level=2]
+    - list:
+      - listitem: Browser editor — Snow, Bubble, Slate, Dawn themes and built-in modules
+      - listitem: Document engine — Document, DocumentHandle, Versions, Anchors, Ranges, Proposals
+      - listitem: ChangeSet OT — compose, diff, transform, invert, rebase
+      - listitem: Authoritative collaboration — lextrix-collab sessions (not CRDT)
+      - listitem: Persistence — CAS, changeId idempotency, owner_epoch; PostgreSQL reference host
+      - listitem: Intelligence — proposal producers with explicit accept
+      - listitem: Serialization — HTML, Markdown, MDX, JSON via importContent / exportContent
+      - listitem: React — @lextrix/react 0.3.0 LextrixEditor with Next.js support
+  - region "Why Lextrix exists":
+    - heading "Why Lextrix exists" [level=2]
+    - paragraph: Lextrix 3.0.0 keeps the browser rich-text editor and adds the document infrastructure underneath — Versions, OT collaboration, persistence ports, and proposal-based intelligence.
+    - heading "Editor still ships" [level=3]
+    - paragraph: Mount themes, formats, and modules as before. The browser editor is the projection layer — not a discarded prototype.
+    - heading "Document engine underneath" [level=3]
+    - paragraph: Document, DocumentHandle, Versions, Anchors, Ranges, and ChangeProposals live in lextrix-change for history, sync, and review.
+    - heading "Official React bindings" [level=3]
+    - paragraph: "@lextrix/react 0.3.0 ships LextrixEditor — controlled Markdown/HTML/MDX, destroy on unmount, peer lextrix ^3.0.0."
+    - heading "OT collaboration" [level=3]
+    - paragraph: ChangeSet transform/rebase with an authoritative server — not CRDT. Clients submit ChangeSets; the server owns Version identity.
+    - heading "Durable persistence ports" [level=3]
+    - paragraph: compareAndAppend CAS, changeId idempotency, and owner_epoch fencing — with a PostgreSQL + WebSocket reference host.
+    - heading "AI as proposals only" [level=3]
+    - paragraph: lextrix-intelligence produces ChangeProposals. Explicit accept — never privileged Document or Editor mutation.
+  - region "Ecosystem packages":
+    - heading "Ecosystem packages" [level=2]
+    - paragraph:
+      - text: Install the published editor bundle, or compose document-engine and editor packages from the monorepo. Root publish scripts ship
+      - code: lextrix
+      - text: and
+      - code: "@lextrix/react"
+      - text: ; other packages follow the workspace DAG.
+    - heading "lextrix" [level=3]
+    - text: Published editor bundle
+    - paragraph: Full editor ESM + UMD + CSS — npm install lextrix@3.0.0
+    - heading "@lextrix/react" [level=3]
+    - text: React bindings
+    - paragraph: LextrixEditor component — peer depends on lextrix ^3.0.0
+    - heading "lextrix-change" [level=3]
+    - text: Document engine
+    - paragraph: ChangeSet OT, Document runtime, wire, persistence/collab ports
+    - heading "lextrix-collab" [level=3]
+    - text: Collaboration protocol
+    - paragraph: Authoritative sessions, envelopes, reconnect, presence protocol
+    - heading "lextrix-server" [level=3]
+    - text: Reference host
+    - paragraph: PostgreSQL persistence + WebSocket collab server
+    - heading "lextrix-intelligence" [level=3]
+    - text: Proposal producers
+    - paragraph: Deterministic / OpenAI providers — proposals only
+    - heading "lextrix-dom" [level=3]
+    - text: DOM model
+    - paragraph: Blots, attributors, registry, and DOM sync
+    - heading "lextrix-core" [level=3]
+    - text: Editor shell
+    - paragraph: Selection, PluginHost, and EditorDocumentBridge
+    - heading "lextrix-formats" [level=3]
+    - text: Built-in formats
+    - paragraph: Bold, lists, headers, links, code blocks, tables, embeds
+    - heading "lextrix-modules" [level=3]
+    - text: Editor modules
+    - paragraph: Clipboard, keyboard, toolbar, syntax, image resize, tables
+    - heading "lextrix-serialize" [level=3]
+    - text: Serialization
+    - paragraph: Headless Markdown, MDX, JSON ↔ ChangeSet import/export
+    - heading "lextrix-ui" [level=3]
+    - text: Toolbar UI
+    - paragraph: Toolbar widgets and icons for Lextrix UI integrations
+    - heading "lextrix-themes" [level=3]
+    - text: Themes
+    - paragraph: Snow, Bubble, Slate, and Dawn theme styles
+  - region "Roadmap":
+    - heading "Roadmap" [level=2]
+    - list:
+      - listitem: Presence UI on top of the existing protocol
+      - listitem: Stronger published typings for the Document bridge
+      - listitem: More collab examples beyond the in-memory demo
+  - region "Documentation":
+    - heading "Documentation" [level=2]
+    - paragraph: Start with the 3.0.0 overview, then editor guides or document-engine architecture. ADRs and deep monorepo notes remain on GitHub.
+    - link "3.0.0 overview":
+      - /url: /docs/overview
+      - button "3.0.0 overview"
+    - link "Getting started":
+      - /url: /docs/getting-started
+      - button "Getting started"
+    - link "Architecture":
+      - /url: /docs/architecture
+      - button "Architecture"
+    - link "Migration":
+      - /url: /docs/migration
+      - button "Migration"
+    - link "Collaboration":
+      - /url: /docs/collaboration
+      - button "Collaboration"
+    - link "API reference":
+      - /url: /docs/commands
+      - button "API reference"
+    - link "GitHub docs":
+      - /url: https://github.com/rishureetesh/lextrix/tree/main/docs
+      - button "GitHub docs"
+  - region "Related reading":
+    - heading "Related reading" [level=2]
+    - paragraph: Articles that connect to how Lextrix was designed and built.
+    - heading "Why I Started Building Lextrix" [level=3]
+    - paragraph: The origin story — wrong monoliths, package splits, and why the editor exists. Historical relative to 3.0.0.
+    - link "Read article":
+      - /url: /blog/why-i-started-building-lextrix
+      - button "Read article"
+    - heading "What Reading Quill's Source Code Taught Me About Editors" [level=3]
+    - paragraph: Deltas, blots, clipboard, and the mental model that led to Lextrix.
+    - link "Read article":
+      - /url: /blog/reading-quill-source
+      - button "Read article"
+    - heading "Lessons Learned Building a TypeScript Library" [level=3]
+    - paragraph: npm publishing lessons from lextrix and sudoku-engine.
+    - link "Read article":
+      - /url: /blog/lessons-learned-building-typescript-library
+      - button "Read article"
+- contentinfo:
+  - heading "Reetesh Kumar" [level=2]
+  - paragraph: Backend engineering, generative AI, and open-source developer tools.
+  - link "GitHub — rishureetesh":
+    - /url: https://github.com/rishureetesh
+    - img
+  - link "LinkedIn — Reetesh Kumar":
+    - /url: https://www.linkedin.com/in/iamreeteshkumar
+    - img
+  - link "Instagram — Reetesh Kumar":
+    - /url: https://www.instagram.com/iamrishureetesh
+    - img
+  - link "X — Reetesh Kumar":
+    - /url: https://x.com/rishureetesh
+    - img
+  - link "npm — Reetesh Kumar":
+    - /url: https://www.npmjs.com/~reetesh
+    - img
+  - heading "Navigate" [level=3]
+  - list:
+    - listitem:
+      - link "Home":
+        - /url: /
+    - listitem:
+      - link "Work":
+        - /url: /work
+    - listitem:
+      - link "Lextrix":
+        - /url: /lextrix
+    - listitem:
+      - link "Blog":
+        - /url: /blog
+    - listitem:
+      - link "Games":
+        - /url: /games
+    - listitem:
+      - link "Stack":
+        - /url: /stack
+    - listitem:
+      - link "About":
+        - /url: /me
+  - heading "Connect" [level=3]
+  - list:
+    - listitem:
+      - link "GitHub — rishureetesh":
+        - /url: https://github.com/rishureetesh
+        - text: GitHub
+    - listitem:
+      - link "LinkedIn — Reetesh Kumar":
+        - /url: https://www.linkedin.com/in/iamreeteshkumar
+        - text: LinkedIn
+    - listitem:
+      - link "Instagram — Reetesh Kumar":
+        - /url: https://www.instagram.com/iamrishureetesh
+        - text: Instagram
+    - listitem:
+      - link "X — Reetesh Kumar":
+        - /url: https://x.com/rishureetesh
+        - text: X
+  - heading "About" [level=3]
+  - paragraph: Background and contact links.
+  - link "About":
+    - /url: /me
+    - button "About"
+  - paragraph: © 2026 Reetesh Kumar
+  - link "↑ Back to top":
+    - /url: "#"
+- alert

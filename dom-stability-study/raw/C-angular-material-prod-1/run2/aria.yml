@@ -1,0 +1,31 @@
+- article:
+  - navigation:
+    - text: 
+    - paragraph: CurrencyExchange
+    - list:
+      - listitem:
+        - link "Currency Converter":
+          - /url: /converter
+          - text: CURRENCY EXCHANGE
+      - listitem:
+        - link "View Conversion History":
+          - /url: /history
+          - text: VIEW EXCHANGE HISTORY
+  - link "View source on GitHub":
+    - /url: https://github.com/ofcyln/currency-exchange/
+- article:
+  - main:
+    - article:
+      - heading "I want to convert" [level=1]
+    - spinbutton "Amount"
+    - text: Amount
+    - combobox "From"
+    - text: From
+    - button ""
+    - combobox "To"
+    - text: To
+    - button "CONVERT" [disabled]
+    - article:
+      - button "EN"
+      - button "NL"
+      - button "TR"

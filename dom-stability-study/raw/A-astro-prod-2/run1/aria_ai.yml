@@ -1,0 +1,868 @@
+- generic [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - generic [ref=e5]:
+        - generic [ref=e6]:
+          - link "Cloudflare Docs" [ref=e7] [cursor=pointer]:
+            - /url: /
+            - img "Cloudflare" [ref=e8]
+            - generic [ref=e19]: Docs
+          - navigation "Sections" [ref=e20]:
+            - link "Directory" [ref=e21] [cursor=pointer]:
+              - /url: /directory/
+            - link "API" [ref=e22] [cursor=pointer]:
+              - /url: /api/
+            - link "SDKs" [ref=e23] [cursor=pointer]:
+              - /url: /fundamentals/api/reference/sdks/
+            - link "Changelog" [ref=e24] [cursor=pointer]:
+              - /url: /changelog/
+        - generic [ref=e25]:
+          - button "Search" [ref=e27] [cursor=pointer]:
+            - generic [ref=e31]:
+              - generic [ref=e32]: Ctrl
+              - generic [ref=e33]: K
+          - link "GitHub" [ref=e34] [cursor=pointer]:
+            - /url: https://github.com/cloudflare/cloudflare-docs
+          - 'button "Theme: system. Activate to switch to light." [ref=e37]'
+          - separator [ref=e40]
+          - link "Log in" [ref=e41] [cursor=pointer]:
+            - /url: https://dash.cloudflare.com/
+    - generic [ref=e43]:
+      - generic [ref=e44]:
+        - complementary [ref=e46]:
+          - navigation "Documentation" [ref=e47]:
+            - generic [ref=e48]:
+              - searchbox "Filter navigation" [ref=e49]
+              - generic [aria-hidden]: /
+            - generic [ref=e50]:
+              - generic [ref=e51]:
+                - paragraph [ref=e52]: Get started
+                - list [ref=e53]:
+                  - listitem [ref=e54]:
+                    - link "Overview" [ref=e55] [cursor=pointer]:
+                      - /url: /
+                  - listitem [ref=e57]:
+                    - link "API" [ref=e58] [cursor=pointer]:
+                      - /url: /api/
+                  - listitem [ref=e60]:
+                    - link "Agent Setup" [ref=e61] [cursor=pointer]:
+                      - /url: /agent-setup/
+                  - listitem [ref=e63]:
+                    - link "Directory" [ref=e64] [cursor=pointer]:
+                      - /url: /directory/
+                  - listitem [ref=e66]:
+                    - link "Changelog" [ref=e67] [cursor=pointer]:
+                      - /url: /changelog/
+                  - listitem [ref=e69]:
+                    - generic [ref=e70]:
+                      - button "Resources" [ref=e71] [cursor=pointer]
+                      - list [ref=e75]:
+                        - listitem [ref=e76]:
+                          - link "Learning paths" [ref=e77] [cursor=pointer]:
+                            - /url: /resources/?filter-pcx_content_type=learning-path
+                        - listitem [ref=e79]:
+                          - link "Use cases" [ref=e80] [cursor=pointer]:
+                            - /url: /use-cases/
+                        - listitem [ref=e82]:
+                          - link "Reference architecture" [ref=e83] [cursor=pointer]:
+                            - /url: /reference-architecture/
+                  - listitem [ref=e85]:
+                    - generic [ref=e86]:
+                      - button "API & IaC" [ref=e87] [cursor=pointer]
+                      - list [ref=e91]:
+                        - listitem [ref=e92]:
+                          - link "API reference" [ref=e93] [cursor=pointer]:
+                            - /url: /api/
+                        - listitem [ref=e95]:
+                          - link "Terraform" [ref=e96] [cursor=pointer]:
+                            - /url: /terraform/
+                        - listitem [ref=e98]:
+                          - link "Pulumi" [ref=e99] [cursor=pointer]:
+                            - /url: /pulumi/
+                        - listitem [ref=e101]:
+                          - link "SDKs" [ref=e102] [cursor=pointer]:
+                            - /url: /fundamentals/api/reference/sdks/
+                  - listitem [ref=e104]:
+                    - link "Support" [ref=e105] [cursor=pointer]:
+                      - /url: /support/
+              - generic [ref=e107]:
+                - paragraph [ref=e108]: Developer Tools
+                - list [ref=e109]:
+                  - listitem [ref=e110]:
+                    - link "Cloudflare CLI" [ref=e111] [cursor=pointer]:
+                      - /url: /cf/
+              - generic [ref=e115]:
+                - paragraph [ref=e116]: Build
+                - list [ref=e117]:
+                  - listitem [ref=e118]:
+                    - generic [ref=e119]:
+                      - button "Compute" [ref=e120] [cursor=pointer]
+                      - list [ref=e128]:
+                        - listitem [ref=e129]:
+                          - link "Workers" [ref=e130] [cursor=pointer]:
+                            - /url: /workers/
+                        - listitem [ref=e132]:
+                          - link "Containers" [ref=e133] [cursor=pointer]:
+                            - /url: /containers/
+                        - listitem [ref=e135]:
+                          - link "Durable Objects" [ref=e136] [cursor=pointer]:
+                            - /url: /durable-objects/
+                        - listitem [ref=e138]:
+                          - link "Queues" [ref=e139] [cursor=pointer]:
+                            - /url: /queues/
+                        - listitem [ref=e141]:
+                          - link "Workflows" [ref=e142] [cursor=pointer]:
+                            - /url: /workflows/
+                        - listitem [ref=e144]:
+                          - link "Flagship" [ref=e145] [cursor=pointer]:
+                            - /url: /flagship/
+                        - listitem [ref=e147]:
+                          - link "Browser Run" [ref=e148] [cursor=pointer]:
+                            - /url: /browser-run/
+                        - listitem [ref=e150]:
+                          - link "Workers VPC" [ref=e151] [cursor=pointer]:
+                            - /url: /workers-vpc/
+                        - listitem [ref=e153]:
+                          - link "Cloudflare for Platforms" [ref=e154] [cursor=pointer]:
+                            - /url: /cloudflare-for-platforms/
+                        - listitem [ref=e156]:
+                          - link "Email Service" [ref=e157] [cursor=pointer]:
+                            - /url: /email-service/
+                  - listitem [ref=e159]:
+                    - generic [ref=e160]:
+                      - button "AI" [ref=e161] [cursor=pointer]
+                      - list [ref=e167]:
+                        - listitem [ref=e168]:
+                          - link "Models" [ref=e169] [cursor=pointer]:
+                            - /url: /ai/models/
+                        - listitem [ref=e171]:
+                          - link "Workers AI" [ref=e172] [cursor=pointer]:
+                            - /url: /workers-ai/
+                        - listitem [ref=e174]:
+                          - link "AI Gateway" [ref=e175] [cursor=pointer]:
+                            - /url: /ai-gateway/
+                        - listitem [ref=e177]:
+                          - link "Agents" [ref=e178] [cursor=pointer]:
+                            - /url: /agents/
+                        - listitem [ref=e180]:
+                          - link "Agent Memory" [ref=e181] [cursor=pointer]:
+                            - /url: /agent-memory/
+                        - listitem [ref=e183]:
+                          - link "Wallets" [ref=e184] [cursor=pointer]:
+                            - /url: /wallets/
+                        - listitem [ref=e186]:
+                          - link "Sandboxes" [ref=e187] [cursor=pointer]:
+                            - /url: /sandbox/
+                        - listitem [ref=e189]:
+                          - link "Vectorize" [ref=e190] [cursor=pointer]:
+                            - /url: /vectorize/
+                        - listitem [ref=e192]:
+                          - link "AI Search" [ref=e193] [cursor=pointer]:
+                            - /url: /ai-search/
+                        - listitem [ref=e195]:
+                          - link "Web Search API" [ref=e196] [cursor=pointer]:
+                            - /url: /web-search/
+                        - listitem [ref=e198]:
+                          - link "AI Crawl Control" [ref=e199] [cursor=pointer]:
+                            - /url: /ai-crawl-control/
+                  - listitem [ref=e201]:
+                    - generic [ref=e202]:
+                      - button "Storage & Database" [ref=e203] [cursor=pointer]
+                      - list [ref=e211]:
+                        - listitem [ref=e212]:
+                          - link "R2" [ref=e213] [cursor=pointer]:
+                            - /url: /r2/
+                        - listitem [ref=e215]:
+                          - generic [ref=e216]:
+                            - button "Basin" [ref=e217] [cursor=pointer]
+                            - list [ref=e221]:
+                              - listitem [ref=e222]:
+                                - link "Overview" [ref=e223] [cursor=pointer]:
+                                  - /url: /basin/
+                              - listitem [ref=e225]:
+                                - link "Basin Pipelines" [ref=e226] [cursor=pointer]:
+                                  - /url: /basin-pipelines/
+                              - listitem [ref=e228]:
+                                - link "Basin Catalog" [ref=e229] [cursor=pointer]:
+                                  - /url: /basin-catalog/
+                              - listitem [ref=e231]:
+                                - link "Basin SQL" [ref=e232] [cursor=pointer]:
+                                  - /url: /basin-sql/
+                        - listitem [ref=e234]:
+                          - link "K2" [ref=e235] [cursor=pointer]:
+                            - /url: /k2/
+                        - listitem [ref=e237]:
+                          - link "D1" [ref=e238] [cursor=pointer]:
+                            - /url: /d1/
+                        - listitem [ref=e240]:
+                          - link "KV" [ref=e241] [cursor=pointer]:
+                            - /url: /kv/
+                        - listitem [ref=e243]:
+                          - link "Hyperdrive" [ref=e244] [cursor=pointer]:
+                            - /url: /hyperdrive/
+                        - listitem [ref=e246]:
+                          - link "Artifacts" [ref=e247] [cursor=pointer]:
+                            - /url: /artifacts/
+                  - listitem [ref=e249]:
+                    - generic [ref=e250]:
+                      - button "Media" [ref=e251] [cursor=pointer]
+                      - list [ref=e257]:
+                        - listitem [ref=e258]:
+                          - link "Images" [ref=e259] [cursor=pointer]:
+                            - /url: /images/
+                        - listitem [ref=e261]:
+                          - link "Stream" [ref=e262] [cursor=pointer]:
+                            - /url: /stream/
+                        - listitem [ref=e264]:
+                          - link "Realtime" [ref=e265] [cursor=pointer]:
+                            - /url: /realtime/
+              - generic [ref=e267]:
+                - paragraph [ref=e268]: Protect & Connect
+                - list [ref=e269]:
+                  - listitem [ref=e270]:
+                    - generic [ref=e271]:
+                      - button "Application Security" [ref=e272] [cursor=pointer]
+                      - list [ref=e278]:
+                        - listitem [ref=e279]:
+                          - link "WAF" [ref=e280] [cursor=pointer]:
+                            - /url: /waf/
+                        - listitem [ref=e282]:
+                          - link "DDoS Protection" [ref=e283] [cursor=pointer]:
+                            - /url: /ddos-protection/
+                        - listitem [ref=e285]:
+                          - link "SSL/TLS" [ref=e286] [cursor=pointer]:
+                            - /url: /ssl/
+                        - listitem [ref=e288]:
+                          - link "Bots" [ref=e289] [cursor=pointer]:
+                            - /url: /bots/
+                        - listitem [ref=e291]:
+                          - link "API Shield" [ref=e292] [cursor=pointer]:
+                            - /url: /api-shield/
+                        - listitem [ref=e294]:
+                          - link "Page Shield" [ref=e295] [cursor=pointer]:
+                            - /url: /page-shield/
+                        - listitem [ref=e297]:
+                          - link "Turnstile" [ref=e298] [cursor=pointer]:
+                            - /url: /turnstile/
+                        - listitem [ref=e300]:
+                          - link "Security Center" [ref=e301] [cursor=pointer]:
+                            - /url: /security-center/
+                  - listitem [ref=e303]:
+                    - generic [ref=e304]:
+                      - button "Cloudflare One" [ref=e305] [cursor=pointer]
+                      - list [ref=e312]:
+                        - listitem [ref=e313]:
+                          - link "Overview" [ref=e314] [cursor=pointer]:
+                            - /url: /cloudflare-one/
+                        - listitem [ref=e316]:
+                          - link "Insights & Logs" [ref=e317] [cursor=pointer]:
+                            - /url: /cloudflare-one/insights/
+                        - listitem [ref=e319]:
+                          - link "Team & Resources" [ref=e320] [cursor=pointer]:
+                            - /url: /cloudflare-one/team-and-resources/
+                        - listitem [ref=e322]:
+                          - link "Networks" [ref=e323] [cursor=pointer]:
+                            - /url: /cloudflare-one/networks/
+                        - listitem [ref=e325]:
+                          - link "Access controls" [ref=e326] [cursor=pointer]:
+                            - /url: /cloudflare-one/access-controls/
+                        - listitem [ref=e328]:
+                          - link "Traffic controls" [ref=e329] [cursor=pointer]:
+                            - /url: /cloudflare-one/traffic-controls/
+                        - listitem [ref=e331]:
+                          - link "Cloud & SaaS findings" [ref=e332] [cursor=pointer]:
+                            - /url: /cloudflare-one/cloud-and-saas-findings/
+                        - listitem [ref=e334]:
+                          - link "Email security" [ref=e335] [cursor=pointer]:
+                            - /url: /cloudflare-one/email-security/
+                        - listitem [ref=e337]:
+                          - link "Cloud Workload Security Beta" [ref=e338] [cursor=pointer]:
+                            - /url: /cloudflare-one/cloud-workload-security/
+                            - generic [ref=e339]: Cloud Workload Security
+                            - generic [ref=e340]: Beta
+                        - listitem [ref=e341]:
+                          - link "Data loss prevention" [ref=e342] [cursor=pointer]:
+                            - /url: /cloudflare-one/data-loss-prevention/
+                        - listitem [ref=e344]:
+                          - link "Browser isolation" [ref=e345] [cursor=pointer]:
+                            - /url: /cloudflare-one/remote-browser-isolation/
+                        - listitem [ref=e347]:
+                          - link "Reusable components" [ref=e348] [cursor=pointer]:
+                            - /url: /cloudflare-one/reusable-components/
+                        - listitem [ref=e350]:
+                          - link "Integrations" [ref=e351] [cursor=pointer]:
+                            - /url: /cloudflare-one/integrations/
+                  - listitem [ref=e353]:
+                    - generic [ref=e354]:
+                      - button "Domains & DNS" [ref=e355] [cursor=pointer]
+                      - list [ref=e361]:
+                        - listitem [ref=e362]:
+                          - link "DNS" [ref=e363] [cursor=pointer]:
+                            - /url: /dns/
+                        - listitem [ref=e365]:
+                          - link "1.1.1.1" [ref=e366] [cursor=pointer]:
+                            - /url: /1.1.1.1/
+                        - listitem [ref=e368]:
+                          - link "Registrar" [ref=e369] [cursor=pointer]:
+                            - /url: /registrar/
+                        - listitem [ref=e371]:
+                          - link "Email Routing" [ref=e372] [cursor=pointer]:
+                            - /url: /email-service/
+                        - listitem [ref=e374]:
+                          - link "DMARC Management" [ref=e375] [cursor=pointer]:
+                            - /url: /dmarc-management/
+                  - listitem [ref=e377]:
+                    - generic [ref=e378]:
+                      - button "Networking" [ref=e379] [cursor=pointer]
+                      - list [ref=e385]:
+                        - listitem [ref=e386]:
+                          - link "Tunnel" [ref=e387] [cursor=pointer]:
+                            - /url: /tunnel/
+                        - listitem [ref=e389]:
+                          - link "Mesh" [ref=e390] [cursor=pointer]:
+                            - /url: /mesh/
+                        - listitem [ref=e392]:
+                          - link "Magic Transit" [ref=e393] [cursor=pointer]:
+                            - /url: /magic-transit/
+                        - listitem [ref=e395]:
+                          - link "Magic WAN" [ref=e396] [cursor=pointer]:
+                            - /url: /cloudflare-wan/
+                        - listitem [ref=e398]:
+                          - link "Network Interconnect" [ref=e399] [cursor=pointer]:
+                            - /url: /network-interconnect/
+                        - listitem [ref=e401]:
+                          - link "Spectrum" [ref=e402] [cursor=pointer]:
+                            - /url: /spectrum/
+                        - listitem [ref=e404]:
+                          - link "BYOIP" [ref=e405] [cursor=pointer]:
+                            - /url: /byoip/
+                  - listitem [ref=e407]:
+                    - generic [ref=e408]:
+                      - button "Monetize" [ref=e409] [cursor=pointer]
+                      - list [ref=e415]:
+                        - listitem [ref=e416]:
+                          - link "Monetization Gateway" [ref=e417] [cursor=pointer]:
+                            - /url: /monetization-gateway/
+                  - listitem [ref=e419]:
+                    - generic [ref=e420]:
+                      - button "Delivery & Performance" [ref=e421] [cursor=pointer]
+                      - list [ref=e427]:
+                        - listitem [ref=e428]:
+                          - link "Cache" [ref=e429] [cursor=pointer]:
+                            - /url: /cache/
+                        - listitem [ref=e431]:
+                          - link "Speed" [ref=e432] [cursor=pointer]:
+                            - /url: /speed/
+                        - listitem [ref=e434]:
+                          - link "Load Balancing" [ref=e435] [cursor=pointer]:
+                            - /url: /load-balancing/
+                        - listitem [ref=e437]:
+                          - link "Waiting Room" [ref=e438] [cursor=pointer]:
+                            - /url: /waiting-room/
+                        - listitem [ref=e440]:
+                          - link "Argo Smart Routing" [ref=e441] [cursor=pointer]:
+                            - /url: /argo-smart-routing/
+                        - listitem [ref=e443]:
+                          - link "Zaraz" [ref=e444] [cursor=pointer]:
+                            - /url: /zaraz/
+              - generic [ref=e446]:
+                - paragraph [ref=e447]: Manage & Observe
+                - list [ref=e448]:
+                  - listitem [ref=e449]:
+                    - generic [ref=e450]:
+                      - button "Observe" [ref=e451] [cursor=pointer]
+                      - list [ref=e458]:
+                        - listitem [ref=e459]:
+                          - link "Observability" [ref=e460] [cursor=pointer]:
+                            - /url: /observability/
+                        - listitem [ref=e462]:
+                          - link "Analytics" [ref=e463] [cursor=pointer]:
+                            - /url: /analytics/
+                        - listitem [ref=e465]:
+                          - link "Web Analytics" [ref=e466] [cursor=pointer]:
+                            - /url: /web-analytics/
+                        - listitem [ref=e468]:
+                          - link "Logs" [ref=e469] [cursor=pointer]:
+                            - /url: /logs/
+                        - listitem [ref=e471]:
+                          - link "Log Explorer" [ref=e472] [cursor=pointer]:
+                            - /url: /observability/logs/log-explorer/
+                        - listitem [ref=e474]:
+                          - link "Health Checks" [ref=e475] [cursor=pointer]:
+                            - /url: /health-checks/
+        - main [ref=e477]:
+          - generic [ref=e479]:
+            - generic [ref=e480]:
+              - heading "Cloudflare Developer Docs" [level=1] [ref=e481]
+              - paragraph [ref=e482]: Explore guides and tutorials to start building on Cloudflare's platform
+              - generic [ref=e483]:
+                - link "Get started" [ref=e484] [cursor=pointer]:
+                  - /url: /fundamentals/get-started/
+                - link "Get started with cf CLI" [ref=e485] [cursor=pointer]:
+                  - /url: /cf/get-started/
+                - button "Copy prompt" [ref=e488]
+            - region [ref=e492]:
+              - heading "Powerful primitives, seamlessly integrated" [level=2] [ref=e493]
+              - generic [ref=e494]:
+                - tablist "Build primitives" [ref=e495]:
+                  - tab "Compute" [selected] [ref=e496] [cursor=pointer]
+                  - tab "AI" [ref=e498] [cursor=pointer]
+                  - tab "Storage & Databases" [ref=e500] [cursor=pointer]
+                  - tab "Media" [ref=e502] [cursor=pointer]
+                - tabpanel "Compute" [ref=e504]:
+                  - generic [ref=e505]:
+                    - heading "Deploy with one command" [level=3] [ref=e512]
+                    - paragraph [ref=e513]: Build and deploy serverless functions and full-stack apps on Cloudflare's global network. No servers to manage. No cold starts or region complexity.
+                    - generic [ref=e514]:
+                      - code [ref=e515]: npx cf init my-app
+                      - button "Copy to clipboard" [ref=e516] [cursor=pointer]
+                    - generic [ref=e519]:
+                      - link "Create your first Worker" [ref=e520] [cursor=pointer]:
+                        - /url: /cf/get-started/first-worker/
+                      - paragraph [ref=e523]:
+                        - generic [ref=e524]:
+                          - link "Workers" [ref=e525] [cursor=pointer]:
+                            - /url: /workers/
+                          - generic [aria-hidden] [ref=e526]: ·
+                        - generic [ref=e527]:
+                          - link "Containers" [ref=e528] [cursor=pointer]:
+                            - /url: /containers/
+                          - generic [aria-hidden] [ref=e529]: ·
+                        - generic [ref=e530]:
+                          - link "Durable Objects" [ref=e531] [cursor=pointer]:
+                            - /url: /durable-objects/
+                          - generic [aria-hidden] [ref=e532]: ·
+                        - generic [ref=e533]:
+                          - link "Queues" [ref=e534] [cursor=pointer]:
+                            - /url: /queues/
+                          - generic [aria-hidden] [ref=e535]: ·
+                        - link "Flagship" [ref=e537] [cursor=pointer]:
+                          - /url: /flagship/
+            - region [ref=e538]:
+              - generic [ref=e540]:
+                - generic [ref=e541]:
+                  - heading "Build with your favorite AI agent" [level=2] [ref=e542]
+                  - paragraph [ref=e543]: "Paste into any AI coding agent to install Cloudflare agent tooling:"
+                  - button "Copy prompt" [ref=e544]
+                - generic [ref=e548]:
+                  - heading "Browse all agent setup guides" [level=3] [ref=e550]
+                  - link "All agents" [ref=e551] [cursor=pointer]:
+                    - /url: /agent-setup/
+            - region [ref=e552]:
+              - generic [ref=e554]:
+                - generic [ref=e555]:
+                  - generic [ref=e556]:
+                    - generic [ref=e557]: Cloudflare CLI
+                    - heading "One CLI for all of Cloudflare" [level=2] [ref=e560]
+                    - paragraph [ref=e561]: Install the cf CLI to manage zones, DNS, storage, and security settings, and to create, develop, and deploy Workers from one command-line interface.
+                  - generic [ref=e562]:
+                    - generic [ref=e563]:
+                      - generic [aria-hidden] [ref=e564]: $
+                      - code [ref=e565]: npm install -g cf
+                      - button "Copy to clipboard" [ref=e566] [cursor=pointer]
+                    - generic [ref=e569]:
+                      - link "Get started" [ref=e570] [cursor=pointer]:
+                        - /url: /cf/get-started/
+                      - link "Explore cf docs" [ref=e573] [cursor=pointer]:
+                        - /url: /cf/
+                - generic [ref=e574]:
+                  - link "cf init · cf dev · cf deploy Build and deploy Workers Create a Workers project with typed configuration, run locally, and deploy." [ref=e575] [cursor=pointer]:
+                    - /url: /cf/get-started/first-worker/
+                    - generic [ref=e576]: cf init · cf dev · cf deploy
+                    - heading "Build and deploy Workers" [level=3] [ref=e580]
+                    - paragraph [ref=e581]: Create a Workers project with typed configuration, run locally, and deploy.
+                  - link "cf cli search Manage the Cloudflare API Find and run commands across zones, DNS, storage, AI, and security." [ref=e582] [cursor=pointer]:
+                    - /url: /cf/get-started/resources/
+                    - generic [ref=e583]: cf cli search
+                    - heading "Manage the Cloudflare API" [level=3] [ref=e587]
+                    - paragraph [ref=e588]: Find and run commands across zones, DNS, storage, AI, and security.
+                  - link "cf migrate Coming from Wrangler Run cf alongside existing Wrangler projects, or convert with cf migrate." [ref=e589] [cursor=pointer]:
+                    - /url: /cf/wrangler/
+                    - generic [ref=e590]: cf migrate
+                    - heading "Coming from Wrangler" [level=3] [ref=e594]
+                    - paragraph [ref=e595]: Run cf alongside existing Wrangler projects, or convert with cf migrate.
+            - region [ref=e596]:
+              - generic [ref=e597]:
+                - generic [ref=e598]:
+                  - heading "Guides" [level=2] [ref=e599]
+                  - paragraph [ref=e600]: Start from what you want to do. Each guide walks through the Cloudflare settings that get you there.
+                - link "View all guides" [ref=e601] [cursor=pointer]:
+                  - /url: /use-cases/solutions/
+              - generic [ref=e604]:
+                - link "E-commerce Get your storefront ready for AI shopping agents Find out which AI agents shop your store, let the right ones in, publish product facts agents can read, and test a full purchase with an agent. Read the guide" [ref=e605] [cursor=pointer]:
+                  - /url: /use-cases/solutions/prepare-storefront-for-ai-agents/
+                  - generic [ref=e606]: E-commerce
+                  - generic [ref=e607]:
+                    - heading "Get your storefront ready for AI shopping agents" [level=3] [ref=e608]
+                    - paragraph [ref=e609]: Find out which AI agents shop your store, let the right ones in, publish product facts agents can read, and test a full purchase with an agent.
+                  - generic [ref=e610]: Read the guide
+                - link "Security Stop malicious bots while allowing legitimate traffic Block malicious bots while allowing legitimate traffic using Bot Fight Mode, Turnstile, custom rules, and rate limiting on Free, Pro, and Business plans. Read the guide" [ref=e613] [cursor=pointer]:
+                  - /url: /use-cases/solutions/stop-malicious-bots/
+                  - generic [ref=e614]: Security
+                  - generic [ref=e615]:
+                    - heading "Stop malicious bots while allowing legitimate traffic" [level=3] [ref=e616]
+                    - paragraph [ref=e617]: Block malicious bots while allowing legitimate traffic using Bot Fight Mode, Turnstile, custom rules, and rate limiting on Free, Pro, and Business plans.
+                  - generic [ref=e618]: Read the guide
+                - link "Security Stop account takeover attacks Block credential stuffing and brute force attacks on login endpoints using a layered defense. Read the guide" [ref=e621] [cursor=pointer]:
+                  - /url: /use-cases/solutions/stop-account-takeover-attacks/
+                  - generic [ref=e622]: Security
+                  - generic [ref=e623]:
+                    - heading "Stop account takeover attacks" [level=3] [ref=e624]
+                    - paragraph [ref=e625]: Block credential stuffing and brute force attacks on login endpoints using a layered defense.
+                  - generic [ref=e626]: Read the guide
+                - link "Security Protect your forms from spam and abuse Block spam submissions, fake account creation, and card testing on your web forms using a layered defense. Read the guide" [ref=e629] [cursor=pointer]:
+                  - /url: /use-cases/solutions/protect-sensitive-forms-fraud-abuse/
+                  - generic [ref=e630]: Security
+                  - generic [ref=e631]:
+                    - heading "Protect your forms from spam and abuse" [level=3] [ref=e632]
+                    - paragraph [ref=e633]: Block spam submissions, fake account creation, and card testing on your web forms using a layered defense.
+                  - generic [ref=e634]: Read the guide
+                - link "Websites Enforce HTTPS and encrypt all traffic Configure SSL/TLS encryption from edge to origin, redirect HTTP to HTTPS, and harden your HTTPS setup with HSTS and minimum TLS versions. Read the guide" [ref=e637] [cursor=pointer]:
+                  - /url: /use-cases/solutions/encrypt-all-keep-site-secure/
+                  - generic [ref=e638]: Websites
+                  - generic [ref=e639]:
+                    - heading "Enforce HTTPS and encrypt all traffic" [level=3] [ref=e640]
+                    - paragraph [ref=e641]: Configure SSL/TLS encryption from edge to origin, redirect HTTP to HTTPS, and harden your HTTPS setup with HSTS and minimum TLS versions.
+                  - generic [ref=e642]: Read the guide
+            - region [ref=e645]:
+              - generic [ref=e646]:
+                - generic [ref=e647]:
+                  - heading "What's new" [level=2] [ref=e648]
+                  - paragraph [ref=e649]: The latest features and improvements shipping across Cloudflare.
+                - link "View Changelog" [ref=e650] [cursor=pointer]:
+                  - /url: /changelog/
+              - generic [ref=e653]:
+                - link "Dec 11, 2026 Stream Faster, higher-quality previews for new Stream uploads Use the new preview-first encoding mode to get a faster, higher-quality preview while Stream encodes a new video. Read update" [ref=e654] [cursor=pointer]:
+                  - /url: /changelog/post/2026-12-11-fast-preview/
+                  - generic [ref=e655]:
+                    - time [ref=e661]: Dec 11, 2026
+                    - generic [ref=e662]: Stream
+                  - generic [ref=e663]:
+                    - heading "Faster, higher-quality previews for new Stream uploads" [level=3] [ref=e664]
+                    - paragraph [ref=e665]: Use the new preview-first encoding mode to get a faster, higher-quality preview while Stream encodes a new video.
+                  - generic [ref=e666]: Read update
+                - link "Dec 11 Stream One generated caption per Stream video Requests to generate another caption in a different language now return a 409 Conflict response. Read more" [ref=e669] [cursor=pointer]:
+                  - /url: /changelog/post/2026-12-11-one-generated-caption-per-video/
+                  - generic [ref=e670]:
+                    - time [ref=e671]: Dec 11
+                    - generic [ref=e672]: Stream
+                  - generic [ref=e673]:
+                    - heading "One generated caption per Stream video" [level=3] [ref=e674]
+                    - paragraph [ref=e675]: Requests to generate another caption in a different language now return a 409 Conflict response.
+                  - generic [ref=e676]: Read more
+                - link "Dec 10 AI Gateway Receive spend alerts for AI Gateway policies Set percentage thresholds on an AI Gateway policy's spend cap and receive email or webhook notifications. Read more" [ref=e679] [cursor=pointer]:
+                  - /url: /changelog/post/2026-12-10-policy-spend-alerts/
+                  - generic [ref=e680]:
+                    - time [ref=e681]: Dec 10
+                    - generic [ref=e682]: AI Gateway
+                  - generic [ref=e683]:
+                    - heading "Receive spend alerts for AI Gateway policies" [level=3] [ref=e684]
+                    - paragraph [ref=e685]: Set percentage thresholds on an AI Gateway policy's spend cap and receive email or webhook notifications.
+                  - generic [ref=e686]: Read more
+                - link "Dec 10 Artifacts Artifacts is now generally available and on the Workers Free tier Cloudflare Artifacts is now generally available to all Cloudflare customers, including on the Workers Free plan, with full local event support and shallow fork. Read more" [ref=e689] [cursor=pointer]:
+                  - /url: /changelog/post/2026-12-10-artifacts-ga/
+                  - generic [ref=e690]:
+                    - time [ref=e691]: Dec 10
+                    - generic [ref=e692]: Artifacts
+                  - generic [ref=e693]:
+                    - heading "Artifacts is now generally available and on the Workers Free tier" [level=3] [ref=e694]
+                    - paragraph [ref=e695]: Cloudflare Artifacts is now generally available to all Cloudflare customers, including on the Workers Free plan, with full local event support and shallow fork.
+                  - generic [ref=e696]: Read more
+                - link "Dec 10 Cloud Workload Security CWS proxy 0.3.0 Cloud Workload Security proxy 0.3.0 adds AWS SigV4A support, proxy-generated request headers, and more detailed request logs. Read more" [ref=e699] [cursor=pointer]:
+                  - /url: /changelog/post/2026-12-10-cws-proxy-0-3-0/
+                  - generic [ref=e700]:
+                    - time [ref=e701]: Dec 10
+                    - generic [ref=e702]: Cloud Workload Security
+                  - generic [ref=e703]:
+                    - heading "CWS proxy 0.3.0" [level=3] [ref=e704]
+                    - paragraph [ref=e705]: Cloud Workload Security proxy 0.3.0 adds AWS SigV4A support, proxy-generated request headers, and more detailed request logs.
+                  - generic [ref=e706]: Read more
+                - link "Dec 10 Radar CVE insights and Zero Wire APIs on Cloudflare Radar The Zero Wire CVEs page on Cloudflare Radar now shows how many CVEs are published and which publishers, weaknesses, and vendors lead them, CVE pages chart each CVE's exploitation probability over time, and the Radar API now serves CVE data and Zero Wire briefings. Read more" [ref=e709] [cursor=pointer]:
+                  - /url: /changelog/post/2026-12-10-radar-zero-wire-cve-insights/
+                  - generic [ref=e710]:
+                    - time [ref=e711]: Dec 10
+                    - generic [ref=e712]: Radar
+                  - generic [ref=e713]:
+                    - heading "CVE insights and Zero Wire APIs on Cloudflare Radar" [level=3] [ref=e714]
+                    - paragraph [ref=e715]: The Zero Wire CVEs page on Cloudflare Radar now shows how many CVEs are published and which publishers, weaknesses, and vendors lead them, CVE pages chart each CVE's exploitation probability over time, and the Radar API now serves CVE data and Zero Wire briefings.
+                  - generic [ref=e716]: Read more
+                - link "Dec 09 Access Make paths public without a standalone Access Bypass app Instead of creating a separate app with a Bypass policy, add public path overrides directly to your existing self-hosted Access app. Read more" [ref=e719] [cursor=pointer]:
+                  - /url: /changelog/post/2026-12-09-access-public-path-overrides/
+                  - generic [ref=e720]:
+                    - time [ref=e721]: Dec 09
+                    - generic [ref=e722]: Access
+                  - generic [ref=e723]:
+                    - heading "Make paths public without a standalone Access Bypass app" [level=3] [ref=e724]
+                    - paragraph [ref=e725]: Instead of creating a separate app with a Bypass policy, add public path overrides directly to your existing self-hosted Access app.
+                  - generic [ref=e726]: Read more
+                - link "Dec 09 Agents createAI answers Clef decisions with ai.decision() Agents SDK v0.35.1 adds ai.decision() to createAI, so you can ask Clef and Clef-flash typed questions and read back probabilities. Read more" [ref=e729] [cursor=pointer]:
+                  - /url: /changelog/post/2026-12-09-createai-clef-decisions/
+                  - generic [ref=e730]:
+                    - time [ref=e731]: Dec 09
+                    - generic [ref=e732]: Agents
+                  - generic [ref=e733]:
+                    - heading "createAI answers Clef decisions with ai.decision()" [level=3] [ref=e734]
+                    - paragraph [ref=e735]: Agents SDK v0.35.1 adds ai.decision() to createAI, so you can ask Clef and Clef-flash typed questions and read back probabilities.
+                  - generic [ref=e736]: Read more
+            - region [ref=e739]:
+              - heading "Security that scales" [level=2] [ref=e740]
+              - paragraph [ref=e741]: Everything you need to secure applications, APIs, and infrastructure.
+              - generic [ref=e742]:
+                - generic [ref=e743]:
+                  - heading "Public websites & apps" [level=3] [ref=e744]
+                  - generic [ref=e745]:
+                    - link "WAF Protect your applications without sacrificing performance Identify and block malicious payloads before they can compromise your application. Harden your app with WAF" [ref=e746] [cursor=pointer]:
+                      - /url: /waf/
+                      - generic [ref=e747]: WAF
+                      - heading "Protect your applications without sacrificing performance" [level=4] [ref=e752]
+                      - paragraph [ref=e753]: Identify and block malicious payloads before they can compromise your application.
+                      - generic [ref=e754]: Harden your app with WAF
+                    - link "SSL/TLS Encrypt your site in minutes Streamline TLS Certificate Management. Set up SSL/TLS" [ref=e757] [cursor=pointer]:
+                      - /url: /ssl/
+                      - generic [ref=e758]: SSL/TLS
+                      - heading "Encrypt your site in minutes" [level=4] [ref=e764]
+                      - paragraph [ref=e765]: Streamline TLS Certificate Management.
+                      - generic [ref=e766]: Set up SSL/TLS
+                    - link "Turnstile Verify visitors without CAPTCHA Confirm web visitors are real and block unwanted bots without slowing down web experiences for real users. Add Turnstile protection" [ref=e769] [cursor=pointer]:
+                      - /url: /turnstile/
+                      - generic [ref=e770]: Turnstile
+                      - heading "Verify visitors without CAPTCHA" [level=4] [ref=e776]
+                      - paragraph [ref=e777]: Confirm web visitors are real and block unwanted bots without slowing down web experiences for real users.
+                      - generic [ref=e778]: Add Turnstile protection
+                - generic [ref=e781]:
+                  - heading "Corporate and home networks" [level=3] [ref=e782]
+                  - generic [ref=e783]:
+                    - link "Tunnel Securely connect origins with post-quantum encrypted tunnels Outbound-only encrypted tunnels, no open ports. Create a secure Tunnel" [ref=e784] [cursor=pointer]:
+                      - /url: /cloudflare-one/networks/connectors/cloudflare-tunnel/
+                      - generic [ref=e785]: Tunnel
+                      - heading "Securely connect origins with post-quantum encrypted tunnels" [level=4] [ref=e790]
+                      - paragraph [ref=e791]: Outbound-only encrypted tunnels, no open ports.
+                      - generic [ref=e792]: Create a secure Tunnel
+                    - link "Access Secure internal applications with Cloudflare Access Identity-first, quantum-safe access to private applications and infrastructure. Set up Cloudflare Access" [ref=e795] [cursor=pointer]:
+                      - /url: /cloudflare-one/access-controls/
+                      - generic [ref=e796]: Access
+                      - heading "Secure internal applications with Cloudflare Access" [level=4] [ref=e802]
+                      - paragraph [ref=e803]: Identity-first, quantum-safe access to private applications and infrastructure.
+                      - generic [ref=e804]: Set up Cloudflare Access
+                    - link "Gateway Secure Internet browsing without disruptions Cloud-native Secure Web Gateway (SWG) that inspects browser traffic without disruption. Create Gateway policies" [ref=e807] [cursor=pointer]:
+                      - /url: /cloudflare-one/traffic-controls/
+                      - generic [ref=e808]: Gateway
+                      - heading "Secure Internet browsing without disruptions" [level=4] [ref=e814]
+                      - paragraph [ref=e815]: Cloud-native Secure Web Gateway (SWG) that inspects browser traffic without disruption.
+                      - generic [ref=e816]: Create Gateway policies
+            - region [ref=e819]:
+              - generic [ref=e820]:
+                - generic [ref=e821]:
+                  - heading "Faster web performance" [level=2] [ref=e822]
+                  - paragraph [ref=e823]: Accelerate websites and applications with Cloudflare CDN caching, image optimization, smart routing, load balancing, and web analytics.
+                - link "Explore Directory" [ref=e824] [cursor=pointer]:
+                  - /url: /directory/?product-group=Application+performance
+              - generic [ref=e828]:
+                - 'link "DNS Fast, reliable and resilient DNS queries World''s fastest authoritative DNS, consistently ranked #1 by DNSPerf; free, fully API-managed, DNSSEC supported. Set up Authoritative DNS" [ref=e829] [cursor=pointer]':
+                  - /url: /dns/
+                  - generic [ref=e830]: DNS
+                  - heading "Fast, reliable and resilient DNS queries" [level=3] [ref=e835]
+                  - paragraph [ref=e836]: "World's fastest authoritative DNS, consistently ranked #1 by DNSPerf; free, fully API-managed, DNSSEC supported."
+                  - generic [ref=e837]: Set up Authoritative DNS
+                - link "Smart Shield Minimize origin load and accelerate dynamic content Intelligently manage traffic, optimize content delivery, and safeguard origin infrastructure. Enable Smart Shield" [ref=e840] [cursor=pointer]:
+                  - /url: /smart-shield/
+                  - generic [ref=e841]: Smart Shield
+                  - heading "Minimize origin load and accelerate dynamic content" [level=3] [ref=e846]
+                  - paragraph [ref=e847]: Intelligently manage traffic, optimize content delivery, and safeguard origin infrastructure.
+                  - generic [ref=e848]: Enable Smart Shield
+                - link "CDN Default caching for static assets, with cache rules for full control Caches content in 330+ cities worldwide, with instant purging and granular Cache Rules. Set up Cache Rules" [ref=e851] [cursor=pointer]:
+                  - /url: /cache/get-started/
+                  - generic [ref=e852]: CDN
+                  - heading "Default caching for static assets, with cache rules for full control" [level=3] [ref=e860]
+                  - paragraph [ref=e861]: Caches content in 330+ cities worldwide, with instant purging and granular Cache Rules.
+                  - generic [ref=e862]: Set up Cache Rules
+                - link "Speed Assess your site speed and apply recommended optimizations Application delivery optimizations including minification, Brotli compression, Early Hints, and HTTP/3. Improve your site speed" [ref=e865] [cursor=pointer]:
+                  - /url: /speed/
+                  - generic [ref=e866]: Speed
+                  - heading "Assess your site speed and apply recommended optimizations" [level=3] [ref=e871]
+                  - paragraph [ref=e872]: Application delivery optimizations including minification, Brotli compression, Early Hints, and HTTP/3.
+                  - generic [ref=e873]: Improve your site speed
+                - link "Images Transform, optimize, and deliver images worldwide Cloudflare Images handles format conversion, responsive sizing, and intelligent caching. Optimize image delivery" [ref=e876] [cursor=pointer]:
+                  - /url: /images/
+                  - generic [ref=e877]: Images
+                  - heading "Transform, optimize, and deliver images worldwide" [level=3] [ref=e882]
+                  - paragraph [ref=e883]: Cloudflare Images handles format conversion, responsive sizing, and intelligent caching.
+                  - generic [ref=e884]: Optimize image delivery
+                - link "Web Analytics Understand the performance of your web pages Cloudflare Web Analytics collects Core Web Vitals and performance data from 100% of page views without cookies or sampling. Track real user metrics" [ref=e887] [cursor=pointer]:
+                  - /url: /web-analytics/
+                  - generic [ref=e888]: Web Analytics
+                  - heading "Understand the performance of your web pages" [level=3] [ref=e894]
+                  - paragraph [ref=e895]: Cloudflare Web Analytics collects Core Web Vitals and performance data from 100% of page views without cookies or sampling.
+                  - generic [ref=e896]: Track real user metrics
+            - region [ref=e899]:
+              - generic [ref=e900]:
+                - heading "Connect with Cloudflare" [level=2] [ref=e901]
+                - paragraph [ref=e902]: Find community, read the blog, and explore open source projects.
+              - generic [ref=e903]:
+                - generic [ref=e904]:
+                  - generic [ref=e905]: Community
+                  - heading "Join the conversation" [level=3] [ref=e906]
+                  - paragraph [ref=e907]: Share ideas, answers, and code with the Cloudflare community.
+                  - generic [ref=e908]:
+                    - link "Discord" [ref=e909] [cursor=pointer]:
+                      - /url: https://discord.cloudflare.com/
+                    - link "X" [ref=e910] [cursor=pointer]:
+                      - /url: https://x.com/cloudflare
+                    - link "Forum" [ref=e911] [cursor=pointer]:
+                      - /url: https://community.cloudflare.com/
+                - generic [ref=e912]:
+                  - generic [ref=e913]: Open Source
+                  - heading "View the source" [level=3] [ref=e914]
+                  - paragraph [ref=e915]: "Cloudflare contributes to the open-source ecosystem in a variety of ways, including:"
+                  - generic [ref=e916]:
+                    - link "GitHub" [ref=e917] [cursor=pointer]:
+                      - /url: https://github.com/cloudflare
+                    - link "Sponsors" [ref=e918] [cursor=pointer]:
+                      - /url: https://github.com/sponsors/cloudflare
+                    - link "Style guide" [ref=e919] [cursor=pointer]:
+                      - /url: /style-guide/
+                - generic [ref=e920]:
+                  - generic [ref=e921]: Blog
+                  - heading "Read the latest" [level=3] [ref=e922]
+                  - paragraph [ref=e923]: Get the latest news on Cloudflare products, technologies, and culture.
+                  - link "blog.cloudflare.com" [ref=e925] [cursor=pointer]:
+                    - /url: https://blog.cloudflare.com/
+      - contentinfo [ref=e927]:
+        - generic [ref=e929]:
+          - generic:
+            - generic:
+              - generic:
+                - img "Cloudflare wordmark"
+            - generic:
+              - generic:
+                - generic:
+                  - generic: Getting started
+                  - link "Plans" [ref=e930] [cursor=pointer]:
+                    - /url: https://www.cloudflare.com/plans/
+                  - link "Contact sales" [ref=e931] [cursor=pointer]:
+                    - /url: https://www.cloudflare.com/resource/contact-enterprise-sales/
+                  - link "Partners" [ref=e932] [cursor=pointer]:
+                    - /url: https://www.cloudflare.com/partners/
+                  - link "Find a partner" [ref=e933] [cursor=pointer]:
+                    - /url: https://partnerlocator.cloudflare.com/dashboard
+                  - link "Startups" [ref=e934] [cursor=pointer]:
+                    - /url: https://www.cloudflare.com/startups/
+                  - link "Under attack?" [ref=e935] [cursor=pointer]:
+                    - /url: https://www.cloudflare.com/under-attack-hotline/
+                  - link "Domain name search" [ref=e936] [cursor=pointer]:
+                    - /url: https://domains.cloudflare.com/
+                - generic:
+                  - generic: Company
+                  - link "About" [ref=e937] [cursor=pointer]:
+                    - /url: https://www.cloudflare.com/about/
+                  - link "Careers" [ref=e938] [cursor=pointer]:
+                    - /url: https://www.cloudflare.com/careers/
+                  - link "Investors" [ref=e939] [cursor=pointer]:
+                    - /url: https://cloudflare.net/
+                  - link "Press" [ref=e940] [cursor=pointer]:
+                    - /url: https://www.cloudflare.com/press/
+                  - link "Press kit" [ref=e941] [cursor=pointer]:
+                    - /url: https://www.cloudflare.com/press/press-kit/
+                  - link "Global network" [ref=e942] [cursor=pointer]:
+                    - /url: https://www.cloudflare.com/network/
+              - generic:
+                - generic:
+                  - generic: Public interest
+                  - link "Project Galileo" [ref=e943] [cursor=pointer]:
+                    - /url: https://www.cloudflare.com/galileo/
+                  - link "Athenian Project" [ref=e944] [cursor=pointer]:
+                    - /url: https://www.cloudflare.com/athenian/
+                  - link "Cloudflare for Campaigns" [ref=e945] [cursor=pointer]:
+                    - /url: https://www.cloudflare.com/campaigns/
+                  - link "Project Fairshot" [ref=e946] [cursor=pointer]:
+                    - /url: https://www.cloudflare.com/fair-shot/
+                  - link "Impact/ESG" [ref=e947] [cursor=pointer]:
+                    - /url: https://www.cloudflare.com/impact/
+                - generic:
+                  - generic: Compliance
+                  - link "Compliance resources" [ref=e948] [cursor=pointer]:
+                    - /url: https://www.cloudflare.com/trust-hub/compliance-resources/
+                  - link "Trust Hub" [ref=e949] [cursor=pointer]:
+                    - /url: https://www.cloudflare.com/trust-hub/
+                  - link "Data Protection" [ref=e950] [cursor=pointer]:
+                    - /url: https://www.cloudflare.com/trust-hub/gdpr/
+                  - link "Responsible AI" [ref=e951] [cursor=pointer]:
+                    - /url: https://www.cloudflare.com/trust-hub/responsible-ai/
+                  - link "Transparency report" [ref=e952] [cursor=pointer]:
+                    - /url: https://www.cloudflare.com/transparency/
+                  - link "Report abuse" [ref=e953] [cursor=pointer]:
+                    - /url: https://www.cloudflare.com/trust-hub/abuse-approach/
+              - generic:
+                - generic:
+                  - generic: Resources
+                  - link "App innovation report" [ref=e954] [cursor=pointer]:
+                    - /url: https://www.cloudflare.com/resource/app-innovation-report/
+                  - link "Cloudflare Radar" [ref=e955] [cursor=pointer]:
+                    - /url: https://radar.cloudflare.com/
+                  - link "Case studies" [ref=e956] [cursor=pointer]:
+                    - /url: https://www.cloudflare.com/case-studies/
+                  - link "Status" [ref=e957] [cursor=pointer]:
+                    - /url: https://www.cloudflarestatus.com/
+                  - link "Support" [ref=e958] [cursor=pointer]:
+                    - /url: https://support.cloudflare.com/
+                  - link "Events" [ref=e959] [cursor=pointer]:
+                    - /url: https://www.cloudflare.com/events/
+                  - link "Blog" [ref=e960] [cursor=pointer]:
+                    - /url: https://blog.cloudflare.com/
+                - generic:
+                  - generic: Developers
+                  - link "Documentation" [ref=e961] [cursor=pointer]:
+                    - /url: https://developers.cloudflare.com/
+                  - link "Learning center" [ref=e962] [cursor=pointer]:
+                    - /url: https://www.cloudflare.com/learning/
+                  - link "Community" [ref=e963] [cursor=pointer]:
+                    - /url: https://community.cloudflare.com/
+              - generic:
+                - generic:
+                  - generic: Solutions
+                  - link "SSE and SASE platform" [ref=e964] [cursor=pointer]:
+                    - /url: https://www.cloudflare.com/sase/
+                  - link "Cloudflare AI Cloud" [ref=e965] [cursor=pointer]:
+                    - /url: https://www.cloudflare.com/solutions/ai/
+                  - link "AI Security" [ref=e966] [cursor=pointer]:
+                    - /url: https://www.cloudflare.com/solutions/ai-security/
+                  - link "Frontend Development Platform" [ref=e967] [cursor=pointer]:
+                    - /url: https://www.cloudflare.com/solutions/frontends/
+                  - link "Multi-Tenant Platform Development" [ref=e968] [cursor=pointer]:
+                    - /url: https://www.cloudflare.com/solutions/platforms/
+                  - link "Web Security Platform" [ref=e969] [cursor=pointer]:
+                    - /url: https://www.cloudflare.com/solutions/security/
+          - generic [ref=e972]:
+            - generic [ref=e973]: © 2026 Cloudflare, Inc.
+            - generic [ref=e974]:
+              - generic [ref=e975]:
+                - link "Privacy policy" [ref=e976] [cursor=pointer]:
+                  - /url: https://www.cloudflare.com/policies/privacy/
+                - text: "|"
+                - link "Report security issues" [ref=e977] [cursor=pointer]:
+                  - /url: https://www.cloudflare.com/disclosure/
+                - text: "|"
+                - link "Terms of use" [ref=e978] [cursor=pointer]:
+                  - /url: https://www.cloudflare.com/policies/terms/
+                - text: "|"
+                - link "Trademark" [ref=e979] [cursor=pointer]:
+                  - /url: https://www.cloudflare.com/trademark/
+              - generic [aria-hidden] [ref=e980]: "|"
+              - generic [ref=e981]:
+                - img "privacy options" [ref=e982]
+                - button "Your Privacy Choices" [ref=e983] [cursor=pointer]
+  - region "Cookie banner" [active] [ref=e984]:
+    - dialog "Privacy" [ref=e985]:
+      - generic [ref=e987]:
+        - generic [ref=e990]:
+          - text: This website uses cookies and other tracking technologies to enhance user experience and to analyze performance and traffic on our website. We also share information about your use of our site with our social media, advertising and analytics partners. If we have detected an opt-out preference signal then it will be honored. Further information is available in our
+          - link "Cloudflare's Cookie Policy, opens in a new tab" [ref=e991] [cursor=pointer]:
+            - /url: https://cookiepedia.co.uk/giving-consent-to-cookies
+            - text: Cookie Policy
+        - generic [ref=e993]:
+          - button "Your Privacy Choices" [ref=e994] [cursor=pointer]
+          - button "Reject All" [ref=e995] [cursor=pointer]
+          - button "Accept Cookies" [ref=e996] [cursor=pointer]
+      - button "Close" [ref=e998] [cursor=pointer]

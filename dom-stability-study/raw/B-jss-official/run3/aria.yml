@@ -1,0 +1,199 @@
+- complementary:
+  - link:
+    - /url: /
+    - img
+  - link "7,039 GitHub":
+    - /url: //github.com/cssinjs/jss
+    - img
+    - text: 7,039
+    - img
+    - text: GitHub
+  - navigation:
+    - link "Introduction":
+      - /url: /
+    - link "From Sass to CSS-in-JS":
+      - /url: /from-sass-to-cssinjs
+    - link "Features":
+      - /url: /features
+    - link "Setup":
+      - /url: /setup
+    - link "CDN Links":
+      - /url: /cdn
+    - link "Try it out":
+      - /url: /repl
+    - link "Who is using":
+      - /url: /who-is-using
+    - link "Contributing":
+      - /url: /contributing
+    - link "FAQ":
+      - /url: /faq
+    - link "Community":
+      - /url: /sponsors
+    - link "Sponsors":
+      - /url: /sponsors
+    - link "Projects":
+      - /url: /community-projects
+    - link "Articles":
+      - /url: /articles
+    - link "Discussions":
+      - /url: https://github.com/cssinjs/jss/discussions
+    - link "Advanced Guides":
+      - /url: /server-side-rendering
+    - link "Server-side rendering":
+      - /url: /server-side-rendering
+    - link "Content Security Policy":
+      - /url: /csp
+    - link "Performance":
+      - /url: /performance
+    - link "CLI Tool":
+      - /url: /cli
+    - link "Migrations":
+      - /url: /migrations
+    - link "Packages":
+      - /url: /jss-api
+    - link "JSS Core":
+      - /url: /jss-api
+    - link "API":
+      - /url: /jss-api
+    - link "Styles Syntax":
+      - /url: /jss-syntax
+    - link "React-JSS":
+      - /url: /react-jss
+    - link "Styled-JSS":
+      - /url: /styled-jss
+    - link "Default Preset":
+      - /url: /jss-preset-default
+    - link "Official Plugins":
+      - /url: /plugins
+    - link "jss-plugin-rule-value-function":
+      - /url: /jss-plugin-rule-value-function
+    - link "jss-plugin-rule-value-observable":
+      - /url: /jss-plugin-rule-value-observable
+    - link "jss-plugin-template":
+      - /url: /jss-plugin-template
+    - link "jss-plugin-cache":
+      - /url: /jss-plugin-cache
+    - link "jss-plugin-global":
+      - /url: /jss-plugin-global
+    - link "jss-plugin-extend":
+      - /url: /jss-plugin-extend
+    - link "jss-plugin-nested":
+      - /url: /jss-plugin-nested
+    - link "jss-plugin-compose":
+      - /url: /jss-plugin-compose
+    - link "jss-plugin-camel-case":
+      - /url: /jss-plugin-camel-case
+    - link "jss-plugin-default-unit":
+      - /url: /jss-plugin-default-unit
+    - link "jss-plugin-expand":
+      - /url: /jss-plugin-expand
+    - link "jss-plugin-vendor-prefixer":
+      - /url: /jss-plugin-vendor-prefixer
+    - link "jss-plugin-props-sort":
+      - /url: /jss-plugin-props-sort
+    - link "jss-plugin-isolate":
+      - /url: /jss-plugin-isolate
+    - link "Examples":
+      - /url: /examples
+    - link "React TodoMVC":
+      - /url: /react-todo-mvc
+    - link "Calendar":
+      - /url: /calendar-example
+    - link "Perdido Grid System":
+      - /url: /perdido-example
+    - link "Function values":
+      - /url: /function-values
+    - link "Observable values":
+      - /url: /observables
+    - link "Swinging cat":
+      - /url: /swinging-cat-rx
+- link "Edit this page":
+  - /url: https://github.com/cssinjs/jss/blob/master/docs/intro.md
+  - img
+  - text: Edit this page
+- combobox:
+  - option "Version" [disabled]
+  - option "v10.10.1" [selected]
+  - option "v9.8.7"
+  - option "v8.1.0"
+  - option "v7.1.7"
+  - option "v6.5.0"
+  - option "master"
+- heading "Status" [level=1]:
+  - link:
+    - /url: "#status"
+    - img
+  - text: Status
+- paragraph:
+  - text: This project is no longer maintained.
+  - link "I am":
+    - /url: https://github.com/kof
+  - text: working on a new tool called
+  - link "Webstudio":
+    - /url: https://github.com/webstudio-is/webstudio
+  - text: . It allows you to visually build and generate optimized CSS and React components along with a
+  - link "Remix":
+    - /url: https://remix.run/
+  - text: app. Similar to Webflow, but open-source and goes beyond marketing sites.
+- paragraph:
+  - link:
+    - /url: https://github.com/webstudio-is/webstudio
+    - img
+- heading "Introduction" [level=1]:
+  - link:
+    - /url: "#introduction"
+    - img
+  - text: Introduction
+- paragraph: JSS is an authoring tool for CSS which allows you to use JavaScript to describe styles in a declarative, conflict-free and reusable way. It can compile in the browser, server-side or at build time in Node.
+- paragraph: "JSS is framework agnostic. It consists of multiple packages: the core, plugins, framework integrations and others."
+- heading "Online Playgrounds" [level=2]:
+  - link:
+    - /url: "#online-playgrounds"
+    - img
+  - text: Online Playgrounds
+- paragraph: If you’re interested in playing around with JSS, you can use an online code playground. Try a Hello World example on CodeSandbox.
+- list:
+  - listitem:
+    - link "JSS":
+      - /url: https://codesandbox.io/s/z21lpmvv33
+  - listitem:
+    - link "React-JSS":
+      - /url: https://codesandbox.io/s/j3l06yyqpw
+- heading "Online Compiler" [level=2]:
+  - link:
+    - /url: "#online-compiler"
+    - img
+  - text: Online Compiler
+- paragraph:
+  - link "https://cssinjs.org/repl":
+    - /url: https://cssinjs.org/repl
+- heading "Third-party API adapters" [level=2]:
+  - link:
+    - /url: "#third-party-api-adapters"
+    - img
+  - text: Third-party API adapters
+- list:
+  - listitem:
+    - link "Styled-JSS":
+      - /url: /styled-jss
+    - text: "- styled-components like API."
+  - listitem:
+    - link "Glamor-JSS":
+      - /url: https://github.com/dan-lee/glamor-jss/
+    - text: "- glamor flavored CSS with JSS under the hood."
+  - listitem:
+    - link "Aphrodite-JSS":
+      - /url: https://github.com/cssinjs/aphrodite-jss/
+    - text: "- aphrodite like API."
+- heading "JSS Example" [level=2]:
+  - link:
+    - /url: "#jss-example"
+    - img
+  - text: JSS Example
+- code: "import jss from 'jss' import preset from 'jss-preset-default' import color from 'color' // One time setup with default plugins and settings. jss.setup(preset()) const styles = { '@global': { body: { color: 'green' }, a: { textDecoration: 'underline' } }, withTemplates: ` border-radius: 3px; background-color: green; color: red; margin: 20px 40px; padding: 10px; `, button: { fontSize: 12, '&:hover': { background: 'blue' } }, ctaButton: { extend: 'button', '&:hover': { background: color('blue').darken(0.3).hex() } }, '@media (min-width: 1024px)': { button: { width: 200 } } } const {classes} = jss.createStyleSheet(styles).attach() document.body.innerHTML = ` <button class=\"${classes.button}\">Button</button> <button class=\"${classes.ctaButton}\">CTA Button</button> `"
+- heading "React-JSS Example" [level=2]:
+  - link:
+    - /url: "#react-jss-example"
+    - img
+  - text: React-JSS Example
+- code: "import React from 'react' import {render} from 'react-dom' import {createUseStyles} from 'react-jss' // Create your Styles. Remember, since React-JSS uses the default preset, // most plugins are available without further configuration needed. const useStyles = createUseStyles({ myButton: { color: 'green', margin: { // jss-expand gives more readable syntax top: 5, // jss-default-unit makes this 5px right: 0, bottom: 0, left: '1rem' }, '& span': { // jss-nested applies this to a child span fontWeight: 'bold' // jss-camel-case turns this into 'font-weight' } }, myLabel: { fontStyle: 'italic' } }) const Button = ({children}) => { const classes = useStyles() return ( <button className={classes.myButton}> <span className={classes.myLabel}>{children}</span> </button> ) } const App = () => <Button>Submit</Button> render(<App />, document.getElementById('root'))"

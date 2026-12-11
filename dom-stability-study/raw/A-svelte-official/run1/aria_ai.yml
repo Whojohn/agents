@@ -1,0 +1,324 @@
+- generic [ref=e2]:
+  - link "Skip to main content" [ref=e3] [cursor=pointer]:
+    - /url: "#main"
+  - navigation "Primary" [ref=e4]:
+    - link "Svelte" [ref=e5] [cursor=pointer]:
+      - /url: /
+    - generic [ref=e6]:
+      - generic [ref=e7]:
+        - generic [ref=e8]:
+          - link "Docs" [ref=e9] [cursor=pointer]:
+            - /url: /docs
+          - navigation:
+            - generic:
+              - link "Svelte":
+                - /url: /docs/svelte
+              - link "SvelteKit":
+                - /url: /docs/kit
+              - link "CLI":
+                - /url: /docs/cli
+              - link "AI":
+                - /url: /docs/ai
+        - generic [ref=e12]:
+          - link "Playground" [ref=e13] [cursor=pointer]:
+            - /url: /playground
+          - navigation:
+            - generic:
+              - link "Create new app":
+                - /url: /playground
+              - link "Your saved apps":
+                - /url: /apps
+        - link "Tutorial" [ref=e16] [cursor=pointer]:
+          - /url: /tutorial
+        - link "Packages" [ref=e17] [cursor=pointer]:
+          - /url: /packages
+        - link "Blog" [ref=e18] [cursor=pointer]:
+          - /url: /blog
+      - generic [ref=e19]:
+        - generic [ref=e20]:
+          - searchbox "Search" [ref=e21]
+          - generic: Ctrl K
+        - generic [ref=e22]:
+          - link "Discord Chat" [ref=e23] [cursor=pointer]:
+            - /url: /chat
+          - link "Svelte on Bluesky" [ref=e25] [cursor=pointer]:
+            - /url: https://bsky.app/profile/svelte.dev
+          - link "GitHub Organization" [ref=e27] [cursor=pointer]:
+            - /url: https://github.com/sveltejs
+        - button "Toggle font" [ref=e29]
+        - button "Toggle dark mode" [ref=e31]
+  - main [ref=e33]:
+    - generic [ref=e34]:
+      - heading "Svelte" [level=1] [ref=e35]
+      - generic [ref=e36]:
+        - generic [ref=e37]:
+          - heading "web development for the rest of us" [level=1] [ref=e38]
+          - link "get started" [ref=e39] [cursor=pointer]:
+            - /url: /docs
+        - generic:
+          - img "The Svelte compiler packaging up your component code"
+      - generic [ref=e42]:
+        - paragraph [ref=e43]:
+          - img "Svelte pronunciation guide" [ref=e44]
+          - generic [ref=e45]:
+            - generic [ref=e46]: adjective
+            - text: attractively thin, graceful and stylish
+        - generic [ref=e47]:
+          - paragraph [ref=e48]:
+            - text: Svelte is a UI framework that uses a compiler to let you write breathtakingly concise components that do minimal work in the browser, using languages you already know — HTML, CSS and JavaScript.
+            - strong [ref=e49]: It’s a love letter to web development.
+          - paragraph [ref=e50]: But don’t take our word for it. Developers consistently rank Svelte as the framework they’re most excited about using.
+        - generic [ref=e51]:
+          - link [ref=e52] [cursor=pointer]:
+            - /url: https://survey.stackoverflow.co/2024/technology#2-web-frameworks-and-technologies
+            - img "Stack Overflow 2024 Developer Survey" [ref=e56]
+          - link [ref=e57] [cursor=pointer]:
+            - /url: https://2025.stateofjs.com/en-US/libraries/front-end-frameworks/
+            - img "State of JavaScript 2025" [ref=e61]
+      - generic [ref=e62]:
+        - generic [ref=e64]:
+          - img "Mullvad logo" [ref=e65]
+          - img "Stack Overflow logo" [ref=e66]
+          - img "Yelp logo" [ref=e67]
+          - img "Square logo" [ref=e68]
+          - img "Apple logo" [ref=e69]
+        - heading "used by companies you’ve heard of" [level=2] [ref=e70]
+        - generic [ref=e72]:
+          - img "Spotify logo" [ref=e73]
+          - img "New York Times logo" [ref=e74]
+          - img "Ikea logo" [ref=e75]
+          - img "Decathlon logo" [ref=e76]
+          - img "1password logo" [ref=e77]
+      - figure [ref=e80]:
+        - generic [ref=e81]:
+          - generic [ref=e84]:
+            - generic [ref=e85]:
+              - checkbox "hide subtitles" [checked] [ref=e86]
+              - img "hide subtitles" [ref=e87]
+            - generic [ref=e88]:
+              - checkbox "unmute" [checked] [ref=e89]
+              - img "unmute" [ref=e90]
+          - generic [ref=e91]:
+            - checkbox "pause" [ref=e92]
+            - img "pause" [ref=e93]
+        - link "Watch the full Svelte Origins documentary" [ref=e95] [cursor=pointer]:
+          - /url: https://www.offerzen.com/community/svelte-origins-documentary
+      - generic [ref=e98]:
+        - heading "join our friendly community" [level=2] [ref=e99]
+        - paragraph [ref=e100]:
+          - text: Our sister organisation,
+          - link "Svelte Society" [ref=e101] [cursor=pointer]:
+            - /url: https://www.sveltesociety.dev/
+          - text: ", organises events around the globe. Find your chapter and join us in"
+          - link "our Discord server" [ref=e102] [cursor=pointer]:
+            - /url: /chat
+          - text: .
+        - figure [ref=e103]:
+          - img "Photos by Marcel Cutts from the 2022 Svelte Summit in Stockholm" [ref=e105]
+          - generic [ref=e106]:
+            - text: Photos by
+            - link "Marcel Cutts" [ref=e107] [cursor=pointer]:
+              - /url: https://marcel.gg/
+      - paragraph [ref=e108]:
+        - text: Backed by
+        - link "Vercel" [ref=e109] [cursor=pointer]:
+          - /url: https://vercel.com
+        - text: and countless donors, developed by full-time and part-time maintainers, Svelte is here to stay.
+      - generic [ref=e112]:
+        - link "Rich-Harris" [ref=e113] [cursor=pointer]:
+          - /url: https://github.com/Rich-Harris
+        - link "benmccann" [ref=e114] [cursor=pointer]:
+          - /url: https://github.com/benmccann
+        - link "jycouet" [ref=e115] [cursor=pointer]:
+          - /url: https://github.com/jycouet
+        - link "bluwy" [ref=e116] [cursor=pointer]:
+          - /url: https://github.com/bluwy
+        - link "dummdidumm" [ref=e117] [cursor=pointer]:
+          - /url: https://github.com/dummdidumm
+        - link "paoloricciuti" [ref=e118] [cursor=pointer]:
+          - /url: https://github.com/paoloricciuti
+        - link "Conduitry" [ref=e119] [cursor=pointer]:
+          - /url: https://github.com/Conduitry
+        - link "teemingc" [ref=e120] [cursor=pointer]:
+          - /url: https://github.com/teemingc
+        - link "manuel3108" [ref=e121] [cursor=pointer]:
+          - /url: https://github.com/manuel3108
+        - link "Nic-Polumeyv" [ref=e122] [cursor=pointer]:
+          - /url: https://github.com/Nic-Polumeyv
+        - link "jasonlyu123" [ref=e123] [cursor=pointer]:
+          - /url: https://github.com/jasonlyu123
+        - link "khromov" [ref=e124] [cursor=pointer]:
+          - /url: https://github.com/khromov
+        - link "trueadm" [ref=e125] [cursor=pointer]:
+          - /url: https://github.com/trueadm
+        - link "elliott-with-the-longest-name-on-github" [ref=e126] [cursor=pointer]:
+          - /url: https://github.com/elliott-with-the-longest-name-on-github
+        - link "sacrosanctic" [ref=e127] [cursor=pointer]:
+          - /url: https://github.com/sacrosanctic
+        - link "fehnomenal" [ref=e128] [cursor=pointer]:
+          - /url: https://github.com/fehnomenal
+        - link "jamesbirtles" [ref=e129] [cursor=pointer]:
+          - /url: https://github.com/jamesbirtles
+        - link "baseballyama" [ref=e130] [cursor=pointer]:
+          - /url: https://github.com/baseballyama
+        - link "tanhauhau" [ref=e131] [cursor=pointer]:
+          - /url: https://github.com/tanhauhau
+        - link "ignatiusmb" [ref=e132] [cursor=pointer]:
+          - /url: https://github.com/ignatiusmb
+        - link "AdrianGonz97" [ref=e133] [cursor=pointer]:
+          - /url: https://github.com/AdrianGonz97
+        - link "maxlath" [ref=e134] [cursor=pointer]:
+          - /url: https://github.com/maxlath
+        - link "orta" [ref=e135] [cursor=pointer]:
+          - /url: https://github.com/orta
+        - link "43081j" [ref=e136] [cursor=pointer]:
+          - /url: https://github.com/43081j
+        - link "PuruVJ" [ref=e137] [cursor=pointer]:
+          - /url: https://github.com/PuruVJ
+        - link "gtm-nayan" [ref=e138] [cursor=pointer]:
+          - /url: https://github.com/gtm-nayan
+        - link "hyunbinseo" [ref=e139] [cursor=pointer]:
+          - /url: https://github.com/hyunbinseo
+        - link "rixo" [ref=e140] [cursor=pointer]:
+          - /url: https://github.com/rixo
+        - link "halfnelson" [ref=e141] [cursor=pointer]:
+          - /url: https://github.com/halfnelson
+        - link "ghostdevv" [ref=e142] [cursor=pointer]:
+          - /url: https://github.com/ghostdevv
+        - link "Ocean-OS" [ref=e143] [cursor=pointer]:
+          - /url: https://github.com/Ocean-OS
+        - link "ehrencrona" [ref=e144] [cursor=pointer]:
+          - /url: https://github.com/ehrencrona
+        - link "GrygrFlzr" [ref=e145] [cursor=pointer]:
+          - /url: https://github.com/GrygrFlzr
+        - link "akiomik" [ref=e146] [cursor=pointer]:
+          - /url: https://github.com/akiomik
+        - link "pushkine" [ref=e147] [cursor=pointer]:
+          - /url: https://github.com/pushkine
+        - link "Kiwow" [ref=e148] [cursor=pointer]:
+          - /url: https://github.com/Kiwow
+        - link "7nik" [ref=e149] [cursor=pointer]:
+          - /url: https://github.com/7nik
+        - link "antony" [ref=e150] [cursor=pointer]:
+          - /url: https://github.com/antony
+        - link "jonasgeiler" [ref=e151] [cursor=pointer]:
+          - /url: https://github.com/jonasgeiler
+        - link "antfu" [ref=e152] [cursor=pointer]:
+          - /url: https://github.com/antfu
+        - link "Monkatraz" [ref=e153] [cursor=pointer]:
+          - /url: https://github.com/Monkatraz
+        - link "theetherGit" [ref=e154] [cursor=pointer]:
+          - /url: https://github.com/theetherGit
+        - link "Swatinem" [ref=e155] [cursor=pointer]:
+          - /url: https://github.com/Swatinem
+        - link "pngwn" [ref=e156] [cursor=pointer]:
+          - /url: https://github.com/pngwn
+        - link "asheerrizvi" [ref=e157] [cursor=pointer]:
+          - /url: https://github.com/asheerrizvi
+        - link "MathiasWP" [ref=e158] [cursor=pointer]:
+          - /url: https://github.com/MathiasWP
+        - link "RaphaelFakhri" [ref=e159] [cursor=pointer]:
+          - /url: https://github.com/RaphaelFakhri
+        - link "jacwright" [ref=e160] [cursor=pointer]:
+          - /url: https://github.com/jacwright
+        - link "Drips" [ref=e161] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "Datawrapper" [ref=e162] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "Vercel" [ref=e163] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "GitHub Sponsors" [ref=e164] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "Cohere" [ref=e165] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "Dabble" [ref=e166] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "Monogram" [ref=e167] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "Frontend Masters" [ref=e168] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "Hugging Face" [ref=e169] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "Threema Open Source Fund" [ref=e170] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "xyflow - React Flow | Svelte Flow" [ref=e171] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "Pintura" [ref=e172] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "Codesmith" [ref=e173] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "Raster" [ref=e174] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "WonderTax Labs" [ref=e175] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "Avast" [ref=e176] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "Jeff Moe" [ref=e177] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "INVISR" [ref=e178] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "Matt" [ref=e179] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "Sanity" [ref=e180] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "Metafy" [ref=e181] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "Changelog" [ref=e182] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "Kohei Yoshino" [ref=e183] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "Clancy Digital" [ref=e184] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "Kenoxa GmbH" [ref=e185] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "Level Up Tutorials" [ref=e186] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "The Pudding" [ref=e187] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "n8n.io - n8n GmbH" [ref=e188] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "Jason Hetherington" [ref=e189] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "Hyunbin" [ref=e190] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "Zev Averbach" [ref=e191] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "Donovan Dikaio" [ref=e192] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "Bun" [ref=e193] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "Evidence" [ref=e194] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "Sourcegraph" [ref=e195] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "brunnerh" [ref=e196] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "Scott Spence" [ref=e197] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "David Stevens" [ref=e198] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "Handsontable - JavaScript Data Grid" [ref=e199] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "Cain Voong" [ref=e200] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "Nicky Hajal" [ref=e201] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "Dean Papastrat" [ref=e202] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "Dong-won Jeffrey Lee" [ref=e203] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "Robert Balfre" [ref=e204] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "Sentry" [ref=e205] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "Cliff Johnson" [ref=e206] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "Emma Agering" [ref=e207] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+        - link "Tigris Data" [ref=e208] [cursor=pointer]:
+          - /url: https://opencollective.com/svelte
+      - paragraph [ref=e211]:
+        - text: © 2026 Svelte contributors. Svelte is
+        - link "free and open source software" [ref=e212] [cursor=pointer]:
+          - /url: https://github.com/sveltejs/svelte
+        - text: released under the MIT license.

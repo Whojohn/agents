@@ -1,0 +1,49 @@
+{
+ "run": "run3",
+ "url_requested": "https://jessereo.com",
+ "started_at": "2026-12-11T03:44:49.729Z",
+ "errors": [],
+ "http_status": 200,
+ "goto_ms": 252,
+ "networkidle_reached": true,
+ "networkidle_wait_ms": 4502,
+ "url_final": "https://jessereo.com/",
+ "orig_url": "https://jessereo.com/",
+ "nav_attempts": [
+  {
+   "link": {
+    "href": "https://jessereo.com/bio",
+    "text": "",
+    "normHref": "https://jessereo.com/bio"
+   },
+   "result": "click_failed:elementHandle.click: Timeout 10000ms exceeded."
+  },
+  {
+   "link": {
+    "href": "https://jessereo.com/videos",
+    "text": "",
+    "normHref": "https://jessereo.com/videos"
+   },
+   "result": "click_failed:elementHandle.click: Timeout 10000ms exceeded."
+  },
+  {
+   "link": {
+    "href": "https://jessereo.com/dj",
+    "text": "",
+    "normHref": "https://jessereo.com/dj"
+   },
+   "result": "click_failed:elementHandle.click: Timeout 10000ms exceeded."
+  }
+ ],
+ "nav_candidates": {
+  "eligible": 4,
+  "total": 7,
+  "skip_reasons": {
+   "current_page": 2,
+   "target": 1
+  },
+  "skeleton_roots": 4
+ },
+ "run3_status": "nav_click_failed",
+ "ended_at": "2026-12-11T03:45:26.590Z"
+}

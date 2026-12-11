@@ -1,0 +1,14 @@
+- main:
+  - heading "This is Cicumikuji!" [level=1]
+  - paragraph: Press the button below to enable the shake gesture.
+  - button "Enable"
+  - button "Disable"
+  - text: "Language:"
+  - combobox "Language:":
+    - option "English" [selected]
+    - option "Italiano"
+    - option "日本語"
+  - text: Follow me!
+  - link "@nikkanchikuchiku":
+    - /url: https://www.instagram.com/nikkanchikuchiku/
+  - button "Reload!"

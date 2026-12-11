@@ -1,0 +1,230 @@
+- generic [ref=e2]:
+  - generic [ref=e5]:
+    - generic [ref=e6]:
+      - button "Search" [ref=e9] [cursor=pointer]:
+        - generic [ref=e14]: K
+      - button "☀️" [ref=e20] [cursor=pointer]
+    - generic [ref=e22]:
+      - generic [ref=e25]:
+        - heading "Zero-runtime Stylesheets in TypeScript." [level=1] [ref=e62]: Zero-runtimeStylesheets inTypeScript.
+        - generic [ref=e63]: Use TypeScript as your preprocessor. Write type‑safe, locally scoped classes, variables and themes, then generate static CSS files at build time.
+        - code [ref=e69]:
+          - generic [ref=e70]: $
+          - generic [ref=e72]: npm install @vanilla-extract/css
+        - generic [ref=e75]:
+          - link "Get started" [ref=e77] [cursor=pointer]:
+            - /url: /documentation/getting-started
+          - link "10.5k" [ref=e81] [cursor=pointer]:
+            - /url: https://github.com/vanilla-extract-css/vanilla-extract
+      - generic [ref=e92]:
+        - generic [ref=e93]: styles.css.ts
+        - code [ref=e106]: "import { createTheme, style } from '@vanilla-extract/css'; export const [themeClass, vars] = createTheme({ color: { brand: 'blue', white: '#fff' }, space: { small: '4px', medium: '8px', } }); export const hero = style({ backgroundColor: vars.color.brandd, color: vars.color.white, padding: vars.space.large });"
+  - generic [ref=e107]:
+    - generic [ref=e111]:
+      - generic [ref=e113]:
+        - generic [ref=e118]:
+          - heading "Type-safe static CSS" [level=2] [ref=e120]
+          - generic [ref=e122]:
+            - text: All styles generated at build time — just like
+            - link "Sass" [ref=e123] [cursor=pointer]:
+              - /url: https://sass-lang.com
+            - text: ","
+            - link "LESS" [ref=e124] [cursor=pointer]:
+              - /url: https://lesscss.org
+            - text: ", etc, but with the power of TypeScript."
+        - generic [ref=e129]:
+          - heading "First-class theming" [level=2] [ref=e131]
+          - generic [ref=e132]: Create a single global theme or create multiple themes, all with type-safe token contracts.
+      - generic [ref=e135]:
+        - generic [ref=e140]:
+          - heading "Framework agnostic" [level=2] [ref=e142]
+          - generic [ref=e143]: Official integrations are provided for webpack, esbuild, Vite and Next.js.
+        - generic [ref=e149]:
+          - heading "Built for extension" [level=2] [ref=e151]
+          - generic [ref=e153]:
+            - text: Use libraries like
+            - link "Sprinkles" [ref=e154] [cursor=pointer]:
+              - /url: /documentation/packages/sprinkles
+            - text: ","
+            - link "Recipes" [ref=e155] [cursor=pointer]:
+              - /url: /documentation/packages/recipes
+            - text: and
+            - link "Dessert Box" [ref=e156] [cursor=pointer]:
+              - /url: https://github.com/TheMightyPenguin/dessert-box
+            - text: — or create your own!
+    - generic [ref=e160]:
+      - heading "Leverage the full power of CSS & TypeScript" [level=3] [ref=e162]
+      - generic [ref=e164]: Write maintainable CSS at scale without sacrificing platform features. Variables, selectors, pseudo‑classes, media/feature/container queries, keyframes, font‑face and global styles are all supported.
+      - generic [ref=e170]:
+        - generic [ref=e171]: styles.css.ts
+        - code [ref=e184]: "import { style } from '@vanilla-extract/css'; export const className = style({ display: 'flex', flexDirection: 'column', selectors: { '&:nth-child(2n)': { background: 'aliceblue' } }, '@media': { 'screen and (min-width: 768px)': { flexDirection: 'row' } } });"
+    - generic [ref=e186]:
+      - generic [ref=e190]:
+        - generic [ref=e192]:
+          - heading "Type-safe theming" [level=3] [ref=e194]
+          - generic [ref=e195]: Define themes with deeply nested token contracts, then let TypeScript do the heavy lifting. Never mess up a variable again.
+        - generic [ref=e199]:
+          - generic [ref=e200]: styles.css.ts
+          - code [ref=e213]: "import { createTheme, style } from '@vanilla-extract/css'; export const [themeClass, vars] = createTheme({ color: { brand: 'aquamarine', accent: 'honeydew', }, }); export const brandedSection = style({ backgroundColor: vars.color.brandd, });"
+      - generic [ref=e216]:
+        - generic [ref=e218]:
+          - heading "Variables, the way they were intended" [level=3] [ref=e220]
+          - generic [ref=e221]: Define and consume variables without abstraction. All of your favourite CSS variable patterns can be translated to vanilla-extract.
+        - generic [ref=e225]:
+          - generic [ref=e226]: styles.css.ts
+          - code [ref=e239]: "import { style, createVar } from '@vanilla-extract/css'; const shadowColor = createVar(); export const shadow = style({ boxShadow: `0 0 10px ${shadowColor}`, selectors: { '.light &': { vars: { [shadowColor]: 'black' } }, '.dark &': { vars: { [shadowColor]: 'white' } }, }, });"
+      - generic [ref=e242]:
+        - generic [ref=e244]:
+          - heading "Organise your styles with ease" [level=3] [ref=e246]
+          - generic [ref=e247]: Group style variants into separate collections, then look them up by name. No awkward naming conventions required.
+        - generic [ref=e251]:
+          - generic [ref=e252]: styles.css.ts
+          - code [ref=e265]: "import { styleVariants } from '@vanilla-extract/css'; export const background = styleVariants({ primary: { background: 'navy' }, secondary: { background: 'blue' }, tertiary: { background: 'aqua' }, }); export const color = styleVariants({ neutral: { color: 'black' }, secondary: { color: 'gray' }, link: { color: 'blue' }, });"
+      - generic [ref=e268]:
+        - generic [ref=e270]:
+          - heading "Generate real stylesheets" [level=3] [ref=e272]
+          - generic [ref=e273]: Best-in-class developer experience without the runtime cost. Don’t ship a dynamic CSS engine to your users — ship regular CSS.
+        - generic [ref=e277]:
+          - generic [ref=e278]: output.css
+          - code [ref=e291]: ":root { --space-none__ya5b7b0: 0; --space-small__ya5b7b1: 4px; --space-medium__ya5b7b2: 8px; --space-large__ya5b7b3: 12px; } .Hero_container__1ldw6lo0 { padding: var(--space-medium__ya5b7b2); }"
+    - generic [ref=e296]:
+      - generic [ref=e298]:
+        - link "John Resig @jeresig vanilla-extract is super exciting - it’s scratching an itch that we have at @khanacademy, as we look to move off of Aphrodite to something that has better perf characteristics. We were thinking CSS Modules but this is even more ideal!" [ref=e300] [cursor=pointer]:
+          - /url: https://twitter.com/jeresig/status/1375609805373575175
+          - generic [ref=e302]:
+            - generic [ref=e306]:
+              - generic [ref=e307]: John Resig
+              - generic [ref=e309]: "@jeresig"
+            - generic [ref=e311]: vanilla-extract is super exciting - it’s scratching an itch that we have at @khanacademy, as we look to move off of Aphrodite to something that has better perf characteristics. We were thinking CSS Modules but this is even more ideal!
+        - link "Andrey Okonetchnikov @okonetchnikov I really don’t want to rework my whole workshop but this is looking so good I almost have to 😅🤔" [ref=e314] [cursor=pointer]:
+          - /url: https://twitter.com/okonetchnikov/status/1389450586257514505
+          - generic [ref=e316]:
+            - generic [ref=e320]:
+              - generic [ref=e321]: Andrey Okonetchnikov
+              - generic [ref=e323]: "@okonetchnikov"
+            - generic [ref=e325]: I really don’t want to rework my whole workshop but this is looking so good I almost have to 😅🤔
+      - generic [ref=e328]:
+        - link "Jack Lo Russo @lorvsso I love this ✨ The first time I made a decision at work about CSS architecture, years ago now, CSS Modules was what I ended up recommending and implementing. This is CSS Modules for the new decade ❤️😍" [ref=e330] [cursor=pointer]:
+          - /url: https://twitter.com/lorvsso/status/1375592486182084613
+          - generic [ref=e332]:
+            - generic [ref=e336]:
+              - generic [ref=e337]: Jack Lo Russo
+              - generic [ref=e339]: "@lorvsso"
+            - generic [ref=e341]: I love this ✨ The first time I made a decision at work about CSS architecture, years ago now, CSS Modules was what I ended up recommending and implementing. This is CSS Modules for the new decade ❤️😍
+        - link "Sasha Koss @kossnocorp vanilla-extract is the first CSS-in-JS library that excites me and convinces me to ditch CSS modules in favor of it. TypeScript support is superb 👌 Looking forward to rewriting my design system using it!" [ref=e344] [cursor=pointer]:
+          - /url: https://twitter.com/kossnocorp/status/1390214753352658946
+          - generic [ref=e346]:
+            - generic [ref=e350]:
+              - generic [ref=e351]: Sasha Koss
+              - generic [ref=e353]: "@kossnocorp"
+            - generic [ref=e355]: vanilla-extract is the first CSS-in-JS library that excites me and convinces me to ditch CSS modules in favor of it. TypeScript support is superb 👌Looking forward to rewriting my design system using it!
+    - generic [ref=e360]:
+      - text: Like the monospace font in our code blocks?Check out
+      - link "monolisa.dev" [ref=e361] [cursor=pointer]:
+        - /url: https://monolisa.dev/
+    - contentinfo [ref=e364]:
+      - generic [ref=e401]:
+        - generic [ref=e403]:
+          - heading "Overview" [level=4] [ref=e405]
+          - link "Getting Started" [ref=e407] [cursor=pointer]:
+            - /url: /documentation/getting-started/
+          - link "Styling" [ref=e409] [cursor=pointer]:
+            - /url: /documentation/styling/
+          - link "Theming" [ref=e411] [cursor=pointer]:
+            - /url: /documentation/theming/
+          - link "Composition" [ref=e413] [cursor=pointer]:
+            - /url: /documentation/style-composition/
+          - link "Test Environments" [ref=e415] [cursor=pointer]:
+            - /url: /documentation/test-environments/
+        - generic [ref=e417]:
+          - heading "API" [level=4] [ref=e419]
+          - link "style" [ref=e421] [cursor=pointer]:
+            - /url: /documentation/api/style/
+          - link "styleVariants" [ref=e423] [cursor=pointer]:
+            - /url: /documentation/api/style-variants/
+          - link "createVar" [ref=e425] [cursor=pointer]:
+            - /url: /documentation/api/create-var/
+          - link "fallbackVar" [ref=e427] [cursor=pointer]:
+            - /url: /documentation/api/fallback-var/
+          - link "createTheme" [ref=e429] [cursor=pointer]:
+            - /url: /documentation/api/create-theme/
+          - link "createThemeContract" [ref=e431] [cursor=pointer]:
+            - /url: /documentation/api/create-theme-contract/
+          - link "assignVars" [ref=e433] [cursor=pointer]:
+            - /url: /documentation/api/assign-vars/
+          - link "fontFace" [ref=e435] [cursor=pointer]:
+            - /url: /documentation/api/font-face/
+          - link "keyframes" [ref=e437] [cursor=pointer]:
+            - /url: /documentation/api/keyframes/
+          - link "createContainer" [ref=e439] [cursor=pointer]:
+            - /url: /documentation/api/create-container/
+          - link "layer" [ref=e441] [cursor=pointer]:
+            - /url: /documentation/api/layer/
+          - link "createViewTransition" [ref=e443] [cursor=pointer]:
+            - /url: /documentation/api/create-view-transition/
+          - link "addFunctionSerializer" [ref=e445] [cursor=pointer]:
+            - /url: /documentation/api/add-function-serializer/
+        - generic [ref=e447]:
+          - heading "Global API" [level=4] [ref=e449]
+          - link "globalStyle" [ref=e451] [cursor=pointer]:
+            - /url: /documentation/global-api/global-style/
+          - link "createGlobalTheme" [ref=e453] [cursor=pointer]:
+            - /url: /documentation/global-api/create-global-theme/
+          - link "createGlobalThemeContract" [ref=e455] [cursor=pointer]:
+            - /url: /documentation/global-api/create-global-theme-contract/
+          - link "globalFontFace" [ref=e457] [cursor=pointer]:
+            - /url: /documentation/global-api/global-font-face/
+          - link "createGlobalVar" [ref=e459] [cursor=pointer]:
+            - /url: /documentation/global-api/create-global-var/
+          - link "globalKeyframes" [ref=e461] [cursor=pointer]:
+            - /url: /documentation/global-api/global-keyframes/
+          - link "globalLayer" [ref=e463] [cursor=pointer]:
+            - /url: /documentation/global-api/global-layer/
+        - generic [ref=e465]:
+          - heading "Packages" [level=4] [ref=e467]
+          - link "Sprinkles" [ref=e469] [cursor=pointer]:
+            - /url: /documentation/packages/sprinkles/
+          - link "Recipes" [ref=e471] [cursor=pointer]:
+            - /url: /documentation/packages/recipes/
+          - link "Dynamic" [ref=e473] [cursor=pointer]:
+            - /url: /documentation/packages/dynamic/
+          - link "CSS Utils" [ref=e475] [cursor=pointer]:
+            - /url: /documentation/packages/css-utils/
+        - generic [ref=e477]:
+          - heading "Integrations" [level=4] [ref=e479]
+          - link "Astro" [ref=e481] [cursor=pointer]:
+            - /url: /documentation/integrations/astro/
+          - link "esbuild" [ref=e483] [cursor=pointer]:
+            - /url: /documentation/integrations/esbuild/
+          - link "Gatsby" [ref=e485] [cursor=pointer]:
+            - /url: /documentation/integrations/gatsby/
+          - link "Next.js" [ref=e487] [cursor=pointer]:
+            - /url: /documentation/integrations/next/
+          - link "Parcel" [ref=e489] [cursor=pointer]:
+            - /url: /documentation/integrations/parcel/
+          - link "Remix" [ref=e491] [cursor=pointer]:
+            - /url: /documentation/integrations/remix/
+          - link "Rollup" [ref=e493] [cursor=pointer]:
+            - /url: /documentation/integrations/rollup/
+          - link "Vite" [ref=e495] [cursor=pointer]:
+            - /url: /documentation/integrations/vite/
+          - link "Webpack" [ref=e497] [cursor=pointer]:
+            - /url: /documentation/integrations/webpack/
+        - generic [ref=e499]:
+          - heading "Community" [level=4] [ref=e501]
+          - link "GitHub" [ref=e503] [cursor=pointer]:
+            - /url: https://github.com/vanilla-extract-css/vanilla-extract
+          - link "Discussions" [ref=e505] [cursor=pointer]:
+            - /url: https://github.com/vanilla-extract-css/vanilla-extract/discussions
+          - link "Discord" [ref=e507] [cursor=pointer]:
+            - /url: https://discord.gg/6nCfPwwz6w
+        - generic [ref=e509]:
+          - heading "Related work" [level=4] [ref=e511]
+          - link "Braid Design System" [ref=e513] [cursor=pointer]:
+            - /url: https://seek-oss.github.io/braid-design-system/
+          - link "Capsize" [ref=e515] [cursor=pointer]:
+            - /url: https://seek-oss.github.io/capsize/
+          - link "Playroom" [ref=e517] [cursor=pointer]:
+            - /url: https://github.com/seek-oss/playroom
+          - link "Treat" [ref=e519] [cursor=pointer]:
+            - /url: https://seek-oss.github.io/treat/

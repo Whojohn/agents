@@ -1,0 +1,41 @@
+- generic [ref=e3]:
+  - article [ref=e4]:
+    - generic [ref=e6]:
+      - navigation [ref=e7]:
+        - generic [ref=e8]:
+          - generic [ref=e9]: 
+          - paragraph [ref=e10]: CurrencyExchange
+        - list [ref=e12]:
+          - listitem [ref=e13]:
+            - link "Currency Converter" [active] [ref=e14] [cursor=pointer]:
+              - /url: /converter
+              - text: CURRENCY EXCHANGE
+          - listitem [ref=e15]:
+            - link "View Conversion History" [ref=e16] [cursor=pointer]:
+              - /url: /history
+              - text: VIEW EXCHANGE HISTORY
+      - link "View source on GitHub":
+        - /url: https://github.com/ofcyln/currency-exchange/
+        - img [aria-hidden] [ref=e17] [cursor=pointer]
+  - article [ref=e21]:
+    - main [ref=e22]:
+      - generic [ref=e53]:
+        - article [ref=e54]:
+          - heading "I want to convert" [level=1] [ref=e55]
+        - generic [ref=e56]:
+          - generic [ref=e60]:
+            - spinbutton "Amount" [ref=e61]
+            - generic: Amount *
+          - generic [ref=e65]:
+            - combobox "From" [ref=e66]
+            - generic: From *
+          - button "" [ref=e67] [cursor=pointer]
+          - generic [ref=e71]:
+            - combobox "To" [ref=e72]
+            - generic: To *
+          - button "CONVERT" [disabled] [ref=e73]
+      - article [ref=e45]:
+        - generic [ref=e46]:
+          - button "EN" [ref=e47] [cursor=pointer]
+          - button "NL" [ref=e49] [cursor=pointer]
+          - button "TR" [ref=e51] [cursor=pointer]

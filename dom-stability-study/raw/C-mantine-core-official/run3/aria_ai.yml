@@ -1,0 +1,969 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e3]:
+      - generic [ref=e4]:
+        - text: Mantine 10.0 alpha is now available!
+        - link "Read the release notes →" [ref=e5] [cursor=pointer]:
+          - /url: https://alpha.mantine.dev/changelog/10-0-0/
+      - button "Close banner" [ref=e6] [cursor=pointer]
+    - generic [ref=e1497]:
+      - banner [ref=e1498]:
+        - generic [ref=e1500]:
+          - generic [ref=e1502]:
+            - link "Mantine home page" [ref=e1503] [cursor=pointer]:
+              - /url: /
+            - generic [ref=e1511]:
+              - link "Mantine UI" [ref=e1512] [cursor=pointer]:
+                - /url: https://ui.mantine.dev
+              - link "FAQ" [ref=e1513] [cursor=pointer]:
+                - /url: https://help.mantine.dev
+              - link "Colors generator" [ref=e1514] [cursor=pointer]:
+                - /url: /colors-generator/
+          - generic [ref=e1515]:
+            - button "v9.9.1" [ref=e1516]
+            - generic [ref=e1520]:
+              - button [ref=e1521]:
+                - generic [ref=e1522]:
+                  - paragraph [ref=e1525]: Search
+                  - paragraph [ref=e1526]: Ctrl + K
+              - link "Discord" [ref=e1527]:
+                - /url: https://discord.gg/wbH82zuWMN
+              - link "Sponsor" [ref=e1530]:
+                - /url: https://opencollective.com/mantinedev
+              - link "Source code" [ref=e1533]:
+                - /url: https://github.com/mantinedev/mantine
+              - button "RTL direction" [ref=e1536]
+              - button "Toggle color scheme" [ref=e1537]
+      - main [ref=e1540]:
+        - generic [ref=e1541]:
+          - generic [ref=e1546]:
+            - heading "A fully featured React components library" [level=1] [ref=e1547]
+            - paragraph [ref=e1548]: Build fully functional accessible web applications faster than ever – Mantine includes more than 120 customizable components and 70 hooks to cover you in any situation
+            - generic [ref=e1549]:
+              - link "Get Started" [ref=e1550]:
+                - /url: /getting-started/
+              - link "GitHub" [ref=e1556]:
+                - /url: https://github.com/mantinedev/mantine
+          - generic [ref=e1562]:
+            - paragraph [ref=e1563]: Sponsored by
+            - generic [ref=e1564]:
+              - link "Mantine is sponsored by Metabase 💋" [ref=e1565] [cursor=pointer]:
+                - /url: https://www.metabase.com/?utm_campaign=opencollective
+                - img "Metabase" [ref=e1566]
+                - generic [ref=e1567]: Metabase
+              - link "Mantine is sponsored by PropelAuth 💋" [ref=e1568] [cursor=pointer]:
+                - /url: https://www.propelauth.com
+                - img "PropelAuth" [ref=e1569]
+                - generic [ref=e1570]: PropelAuth
+              - link "Mantine is sponsored by Medplum 💋" [ref=e1571] [cursor=pointer]:
+                - /url: https://www.medplum.com/
+                - img "Medplum" [ref=e1572]
+                - generic [ref=e1573]: Medplum
+              - link "Mantine is sponsored by N-iX Ltd 💋" [ref=e1574] [cursor=pointer]:
+                - /url: https://www.n-ix.com/
+                - img "N-iX Ltd" [ref=e1575]
+                - generic [ref=e1576]: N-iX Ltd
+              - link "Mantine is sponsored by Followerhit 💋" [ref=e1577] [cursor=pointer]:
+                - /url: https://followerhit.de/
+                - img "Followerhit" [ref=e1578]
+                - generic [ref=e1579]: Followerhit
+              - link "You? Sponsor Mantine" [ref=e1580] [cursor=pointer]:
+                - /url: https://opencollective.com/mantinedev
+                - generic [ref=e1581]: You? ❤️
+                - generic [ref=e1582]: Sponsor Mantine to get featured here and support the project.
+          - generic [ref=e1585]:
+            - generic [ref=e1587]:
+              - heading "Built for the AI-assisted workflow" [level=2] [ref=e1588]
+              - paragraph [ref=e1589]: LLM-optimized docs, agent skills for complex tasks, and an MCP server for direct API access — Mantine is designed to work with Cursor, Claude Code, Windsurf, and every AI coding tool you already use.
+              - link "Learn more about LLM integrations" [ref=e1590]:
+                - /url: /guides/llms/
+              - generic [ref=e1594]:
+                - generic [ref=e1599]:
+                  - heading "LLM documentation" [level=3] [ref=e1600]
+                  - paragraph [ref=e1601]: llms.txt and llms-full.txt files follow the LLMs.txt standard – use them with Cursor, Windsurf, ChatGPT, Claude, and other AI tools
+                - generic [ref=e1606]:
+                  - heading "Skills for AI agents" [level=3] [ref=e1607]
+                  - paragraph [ref=e1608]: Install Mantine skills for complex tasks like building forms, custom components, and combobox-based inputs
+                - generic [ref=e1613]:
+                  - heading "MCP server" [level=3] [ref=e1614]
+                  - paragraph [ref=e1615]: Use @mantine/mcp-server to give AI agents direct access to component docs, props, and search across the entire library
+                - generic [ref=e1620]:
+                  - heading "Always up to date" [level=3] [ref=e1621]
+                  - paragraph [ref=e1622]: LLM documentation is regenerated with every release – AI tools always have access to the latest API and examples
+            - generic [ref=e1624]:
+              - generic [ref=e1625]:
+                - button "Documentation" [ref=e1626]
+                - button "Skills" [ref=e1627]
+                - button "MCP server" [ref=e1628]
+                - generic [ref=e1629] [cursor=pointer]
+              - generic [ref=e1631]:
+                - button "Copy code" [ref=e1633]
+                - code [ref=e1644]:
+                  - generic [ref=e1645]: "# Reference Mantine docs in Cursor"
+                  - generic [ref=e1646]: "@Docs https://mantine.dev/llms.txt"
+                  - generic [ref=e1647]: "# Or download full documentation"
+                  - generic [ref=e1648]: curl -o mantine-docs.txt https://mantine.dev/llms-full.txt
+                  - generic [ref=e1649]: "# Use with ChatGPT/Claude"
+                  - generic [ref=e1650]: "\"Using Mantine, how do I create a dark mode toggle?"
+                  - generic [ref=e1651]: "Reference: https://mantine.dev/llms.txt\""
+          - generic [ref=e1653]:
+            - heading "120+ components" [level=2] [ref=e1654]
+            - paragraph [ref=e1655]: "Build your next app faster with high-quality, well-tested components. Mantine includes everything you need to create complex web applications with ease: custom select, date pickers, notifications, modals, and more."
+            - generic [ref=e1656]:
+              - generic [ref=e1657]:
+                - button "Inputs" [ref=e1658]
+                - button "Overlays" [ref=e1659]
+                - button "Navigation" [ref=e1660]
+                - generic [ref=e1661] [cursor=pointer]
+              - generic [ref=e1664]:
+                - generic [ref=e1665]:
+                  - generic [ref=e1666]: Text input
+                  - textbox "Text input" [ref=e1668]
+                - generic [ref=e1669]:
+                  - generic [ref=e1670]: Number input
+                  - generic [ref=e1671]:
+                    - textbox "Number input" [ref=e1672]: $ 30,712
+                    - generic [ref=e1674]:
+                      - button [aria-hidden] [ref=e1675]
+                      - button [aria-hidden] [ref=e1678]
+                - generic [ref=e1681]:
+                  - generic [ref=e1682]: Date range picker
+                  - button "Date range picker" [ref=e1684]: Your last vacation
+                - generic [ref=e1685]:
+                  - generic [ref=e1686]: Color input
+                  - generic [ref=e1687]:
+                    - textbox "Color input" [ref=e1688]:
+                      - /placeholder: What other library has color input?
+                      - text: "#129ce0"
+                    - button [ref=e1690]
+                - generic [ref=e1695]:
+                  - generic [ref=e1696]: Tree select
+                  - textbox "Tree select" [ref=e1698]:
+                    - /placeholder: Pick from the tree
+                    - text: React
+                - generic [ref=e1699]:
+                  - generic [ref=e1700]: File input
+                  - button "File input" [ref=e1702]: Upload file
+                - generic [ref=e1703]:
+                  - generic [ref=e1704]: Select
+                  - combobox "Select" [ref=e1706]: 🇫🇷 France
+                - generic [ref=e1707]:
+                  - generic [ref=e1708]: Multiselect
+                  - generic [ref=e1711]:
+                    - generic [ref=e1712]:
+                      - generic [ref=e1713]: React
+                      - button [aria-hidden] [ref=e1714]
+                    - generic [ref=e1715]:
+                      - generic [ref=e1716]: Vue
+                      - button [aria-hidden] [ref=e1717]
+                    - combobox "Multiselect" [ref=e1718]
+                - generic [ref=e1719]:
+                  - generic [ref=e1720]: Pin input
+                  - group [ref=e1721]:
+                    - textbox "PinInput" [ref=e1723]:
+                      - /placeholder: ○
+                    - textbox "PinInput" [ref=e1725]:
+                      - /placeholder: ○
+                    - textbox "PinInput" [ref=e1727]:
+                      - /placeholder: ○
+                    - textbox "PinInput" [ref=e1729]:
+                      - /placeholder: ○
+          - generic [ref=e1731]:
+            - heading "Hooks library" [level=2] [ref=e1732]
+            - paragraph [ref=e1733]: 70+ hooks for handling tricky and common parts of your application
+            - link "Browse all hooks" [ref=e1734]:
+              - /url: /hooks/package/
+            - generic [ref=e1738]:
+              - generic [ref=e1739]:
+                - generic [ref=e1740]:
+                  - heading [level=3] [ref=e1741]:
+                    - link "use-move" [ref=e1742] [cursor=pointer]:
+                      - /url: /hooks/use-move/
+                  - paragraph [ref=e1743]: use-move hook handles move behavior over given element, can be used to build custom sliders
+                - generic [ref=e1744]:
+                  - generic [ref=e1748]:
+                    - generic [ref=e1749]: "30"
+                    - generic [ref=e1751]: "70"
+                  - generic [ref=e1756]:
+                    - generic [ref=e1760]:
+                      - button "Demo.tsx" [ref=e1761] [cursor=pointer]
+                      - button "Demo.module.css" [ref=e1767] [cursor=pointer]
+                    - generic [ref=e1773]:
+                      - generic [ref=e1774]:
+                        - button "Expand code" [ref=e1775]
+                        - button "Copy code" [ref=e1780]
+                      - code [ref=e1791]:
+                        - generic [ref=e1792]: "import { useState } from 'react';"
+                        - generic [ref=e1793]: "import { DotsSixVerticalIcon } from '@phosphor-icons/react';"
+                        - generic [ref=e1794]: "import { clamp, useMove } from '@mantine/hooks';"
+                        - generic [ref=e1795]: import classes from './Demo.module.css';
+                        - generic [ref=e1796]: "function Demo() {"
+                        - generic [ref=e1797]: const [value, setValue] = useState(0.3);
+                        - generic [ref=e1798]: "const { ref } = useMove(({ x }) => setValue(clamp(x, 0.1, 0.9)));"
+                        - generic [ref=e1799]: const labelFloating = value < 0.2 || value > 0.8;
+                        - generic [ref=e1800]: return (
+                        - generic [ref=e1801]: "<div className={classes.root}>"
+                        - generic [ref=e1802]: "<div className={classes.track} ref={ref}>"
+                        - generic [ref=e1803]: <div
+                        - generic [ref=e1804]: "className={classes.filled}"
+                        - generic [ref=e1805]: "style={{"
+                        - generic [ref=e1806]: "width: `calc(${value * 100}% - var(--thumb-width) / 2 - var(--thumb-offset) / 2)`,"
+                        - generic [ref=e1807]: "}}"
+                        - generic [ref=e1808]: ">"
+                        - generic [ref=e1809]: "<span className={classes.label} data-floating={labelFloating || undefined} data-filled>"
+                        - generic [ref=e1810]: "{(value * 100).toFixed(0)}"
+                        - generic [ref=e1811]: </span>
+                        - generic [ref=e1812]: </div>
+                        - generic [ref=e1813]: <div
+                        - generic [ref=e1814]: "className={classes.empty}"
+                        - generic [ref=e1815]: "style={{"
+                        - generic [ref=e1816]: "width: `calc(${(1 - value) * 100}% - var(--thumb-width) / 2 - var(--thumb-offset) / 2)`,"
+                        - generic [ref=e1817]: "}}"
+                        - generic [ref=e1818]: ">"
+                        - generic [ref=e1819]: "<span className={classes.label} data-floating={labelFloating || undefined}>"
+                        - generic [ref=e1820]: "{((1 - value) * 100).toFixed(0)}"
+                        - generic [ref=e1821]: </span>
+                        - generic [ref=e1822]: </div>
+                        - generic [ref=e1823]: <div
+                        - generic [ref=e1824]: "className={classes.thumb}"
+                        - generic [ref=e1825]: "style={{ left: `calc(${value * 100}% - var(--thumb-width) / 2)` }}"
+                        - generic [ref=e1826]: ">"
+                        - generic [ref=e1827]: <DotsSixVerticalIcon />
+                        - generic [ref=e1828]: </div>
+                        - generic [ref=e1829]: </div>
+                        - generic [ref=e1830]: </div>
+                        - generic [ref=e1831]: );
+                        - generic [ref=e1832]: "}"
+                      - button "Expand code" [ref=e1833]
+              - generic [ref=e1834]:
+                - generic [ref=e1835]:
+                  - heading [level=3] [ref=e1836]:
+                    - link "use-resize-observer" [ref=e1837] [cursor=pointer]:
+                      - /url: /hooks/use-resize-observer/
+                  - paragraph [ref=e1838]: use-resize-observer hook tracks element size and position changes
+                - generic [ref=e1839]:
+                  - generic [ref=e1842]:
+                    - generic [ref=e1843]: Resize me!
+                    - table [ref=e1845]:
+                      - caption [ref=e1846]: Resize element by dragging its right bottom corner
+                      - rowgroup [ref=e1847]:
+                        - row [ref=e1848]:
+                          - columnheader "Property" [ref=e1849]
+                          - columnheader "Value" [ref=e1850]
+                      - rowgroup [ref=e1851]:
+                        - row [ref=e1852]:
+                          - cell "width" [ref=e1853]
+                          - cell "400" [ref=e1854]
+                        - row [ref=e1855]:
+                          - cell "height" [ref=e1856]
+                          - cell "200" [ref=e1857]
+                  - generic [ref=e1858]:
+                    - generic [ref=e1862]:
+                      - button "Demo.tsx" [ref=e1863] [cursor=pointer]
+                      - button "Demo.module.css" [ref=e1869] [cursor=pointer]
+                    - generic [ref=e1875]:
+                      - generic [ref=e1876]:
+                        - button "Expand code" [ref=e1877]
+                        - button "Copy code" [ref=e1882]
+                      - code [ref=e1893]:
+                        - generic [ref=e1894]: "import { Group, Table } from '@mantine/core';"
+                        - generic [ref=e1895]: "import { useResizeObserver } from '@mantine/hooks';"
+                        - generic [ref=e1896]: "function Demo() {"
+                        - generic [ref=e1897]: const [ref, rect] = useResizeObserver();
+                        - generic [ref=e1898]: return (
+                        - generic [ref=e1899]: "<div className={classes.root}>"
+                        - generic [ref=e1900]: <Group justify="center">
+                        - generic [ref=e1901]: "<div ref={ref} className={classes.demo}>"
+                        - generic [ref=e1902]: Resize me!
+                        - generic [ref=e1903]: </div>
+                        - generic [ref=e1904]: </Group>
+                        - generic [ref=e1905]: <Table
+                        - generic [ref=e1906]: captionSide="top"
+                        - generic [ref=e1907]: "data={{"
+                        - generic [ref=e1908]: "caption: 'Resize element by dragging its right bottom corner',"
+                        - generic [ref=e1909]: "head: ['Property', 'Value'],"
+                        - generic [ref=e1910]: "body: ["
+                        - generic [ref=e1911]: "['width', rect.width],"
+                        - generic [ref=e1912]: "['height', rect.height],"
+                        - generic [ref=e1913]: "],"
+                        - generic [ref=e1914]: "}}"
+                        - generic [ref=e1915]: />
+                        - generic [ref=e1916]: </div>
+                        - generic [ref=e1917]: );
+                        - generic [ref=e1918]: "}"
+                      - button "Expand code" [ref=e1919]
+              - generic [ref=e1920]:
+                - generic [ref=e1921]:
+                  - heading [level=3] [ref=e1922]:
+                    - link "use-hotkeys" [ref=e1923] [cursor=pointer]:
+                      - /url: /hooks/use-hotkeys/
+                  - paragraph [ref=e1924]: use-hotkeys hook allows binding keyboard shortcuts to actions
+                - generic [ref=e1925]:
+                  - generic [ref=e1927]:
+                    - generic [ref=e1928]:
+                      - generic [ref=e1929]: Ctrl
+                      - generic [ref=e1930]: +
+                      - generic [ref=e1931]: K
+                      - generic [ref=e1932]: – Open search
+                    - generic [ref=e1933]:
+                      - generic [ref=e1934]: Ctrl
+                      - generic [ref=e1935]: +
+                      - generic [ref=e1936]: J
+                      - generic [ref=e1937]: – Toggle color scheme
+                  - generic [ref=e1938]:
+                    - generic [ref=e1942]:
+                      - button "Demo.tsx" [ref=e1943] [cursor=pointer]
+                      - button "Shortcut.tsx" [ref=e1949] [cursor=pointer]
+                    - generic [ref=e1955]:
+                      - generic [ref=e1956]:
+                        - button "Expand code" [ref=e1957]
+                        - button "Copy code" [ref=e1962]
+                      - code [ref=e1973]:
+                        - generic [ref=e1974]: "import { useHotkeys } from '@mantine/hooks';"
+                        - generic [ref=e1975]: "import { spotlight } from '@mantine/spotlight';"
+                        - generic [ref=e1976]: "import { useMantineColorScheme } from '@mantine/core';"
+                        - generic [ref=e1977]: "import { Shortcut } from './Shortcut';"
+                        - generic [ref=e1978]: "function Demo() {"
+                        - generic [ref=e1979]: "const { toggleColorScheme } = useMantineColorScheme();"
+                        - generic [ref=e1980]: useHotkeys([
+                        - generic [ref=e1981]: "['mod + K', () => spotlight.open()],"
+                        - generic [ref=e1982]: "['mod + J', () => toggleColorScheme()],"
+                        - generic [ref=e1983]: "['mod + shift + alt + X', () => secret()],"
+                        - generic [ref=e1984]: "]);"
+                        - generic [ref=e1985]: return (
+                        - generic [ref=e1986]: <>
+                        - generic [ref=e1987]: <Shortcut symbol="K" description="Open search" />
+                        - generic [ref=e1988]: <Shortcut symbol="J" description="Toggle color scheme" />
+                        - generic [ref=e1989]: </>
+                        - generic [ref=e1990]: );
+                        - generic [ref=e1991]: "}"
+                      - button "Expand code" [ref=e1992]
+              - generic [ref=e1993]:
+                - generic [ref=e1994]:
+                  - heading [level=3] [ref=e1995]:
+                    - link "use-eye-dropper" [ref=e1996] [cursor=pointer]:
+                      - /url: /hooks/use-eye-dropper/
+                  - paragraph [ref=e1997]: use-eye-dropper hook allows picking colors from anywhere on the screen
+                - generic [ref=e1998]:
+                  - generic [ref=e2001]:
+                    - button [ref=e2002]
+                    - paragraph [ref=e2006]: Click the button to pick color
+                  - generic [ref=e2007]:
+                    - button "Demo.tsx" [ref=e2012]
+                    - generic [ref=e2018]:
+                      - generic [ref=e2019]:
+                        - button "Expand code" [ref=e2020]
+                        - button "Copy code" [ref=e2025]
+                      - code [ref=e2036]:
+                        - generic [ref=e2037]: "import { useState } from 'react';"
+                        - generic [ref=e2038]: "import { ActionIcon, Group, ColorSwatch, Text } from '@mantine/core';"
+                        - generic [ref=e2039]: "import { CrosshairIcon } from '@phosphor-icons/react';"
+                        - generic [ref=e2040]: "import { useEyeDropper } from '@mantine/hooks';"
+                        - generic [ref=e2041]: "function Demo() {"
+                        - generic [ref=e2042]: const [color, setColor] = useState('');
+                        - generic [ref=e2043]: const [error, setError] = useState<Error | null>(null);
+                        - generic [ref=e2044]: "const { supported, open } = useEyeDropper();"
+                        - generic [ref=e2045]: "const pickColor = async () => {"
+                        - generic [ref=e2046]: "try {"
+                        - generic [ref=e2047]: "const { sRGBHex } = (await open())!;"
+                        - generic [ref=e2048]: setColor(sRGBHex);
+                        - generic [ref=e2049]: "} catch (e) {"
+                        - generic [ref=e2050]: setError(e as Error);
+                        - generic [ref=e2051]: "}"
+                        - generic [ref=e2052]: "};"
+                        - generic [ref=e2053]: "if (!supported) {"
+                        - generic [ref=e2054]: return <Text ta="center">EyeDropper API is not supported in your browser</Text>;
+                        - generic [ref=e2055]: "}"
+                        - generic [ref=e2056]: return (
+                        - generic [ref=e2057]: <Group>
+                        - generic [ref=e2058]: "<ActionIcon variant=\"default\" onClick={pickColor} size=\"xl\">"
+                        - generic [ref=e2059]: "<CrosshairIcon size={28} />"
+                        - generic [ref=e2060]: </ActionIcon>
+                        - generic [ref=e2061]: "{color ? ("
+                        - generic [ref=e2062]: <Group gap="xs">
+                        - generic [ref=e2063]: "<ColorSwatch color={color} />"
+                        - generic [ref=e2064]: "<Text>Picked color: {color}</Text>"
+                        - generic [ref=e2065]: </Group>
+                        - generic [ref=e2066]: ") : ("
+                        - generic [ref=e2067]: <Text>Click the button to pick color</Text>
+                        - generic [ref=e2068]: ")}"
+                        - generic [ref=e2069]: "{error && <Text c=\"red\">Error: {error?.message}</Text>}"
+                        - generic [ref=e2070]: </Group>
+                        - generic [ref=e2071]: );
+                        - generic [ref=e2072]: "}"
+                      - button "Expand code" [ref=e2073]
+          - generic [ref=e2076]:
+            - generic [ref=e2078]:
+              - heading "Flexible styling" [level=2] [ref=e2079]
+              - paragraph [ref=e2080]: Mantine components are built with native CSS – styles are performant and easy to override
+              - link "Learn more about styles" [ref=e2081]:
+                - /url: /styles/styles-overview/
+              - generic [ref=e2085]:
+                - generic [ref=e2090]:
+                  - heading "Built with CSS" [level=3] [ref=e2091]
+                  - paragraph [ref=e2092]: Mantine styles are exposed as .css files – styles are performant and do not have any runtime overhead
+                - generic [ref=e2097]:
+                  - heading "Override anything" [level=3] [ref=e2098]
+                  - paragraph [ref=e2099]: All Mantine components support Styles API which allows to override any part of component styles with inline styles of classes
+                - generic [ref=e2104]:
+                  - heading "PostCSS preset" [level=3] [ref=e2105]
+                  - paragraph [ref=e2106]: postcss-preset-mantine includes mixins and functions to apply dark/light, rtl and responsive styles
+                - generic [ref=e2111]:
+                  - heading "Compatible with any styling solution" [level=3] [ref=e2112]
+                  - paragraph [ref=e2113]: You can bring your own library to style Mantine components (Emotion, Vanilla Extract, Sass, etc.) – you are not limited to any specific tool
+            - generic [ref=e2115]:
+              - generic [ref=e2118]:
+                - button "12 Send files" [ref=e2119]:
+                  - generic [ref=e2120]:
+                    - generic [ref=e2121]: "12"
+                    - generic [ref=e2122]: Send files
+                - button "3 Send files" [disabled] [ref=e2126]:
+                  - generic [ref=e2127]:
+                    - generic [ref=e2128]: "3"
+                    - generic [ref=e2129]: Send files
+              - generic [ref=e2133]:
+                - generic [ref=e2137]:
+                  - button "Demo.module.css" [ref=e2138] [cursor=pointer]
+                  - button "Demo.tsx" [ref=e2144] [cursor=pointer]
+                - generic [ref=e2150]:
+                  - generic [ref=e2151]:
+                    - button "Collapse code" [ref=e2152]
+                    - button "Copy code" [ref=e2157]
+                  - code [ref=e2168]:
+                    - generic [ref=e2169]: ".root {"
+                    - generic [ref=e2170]: "border-top-left-radius: var(--mantine-radius-xl);"
+                    - generic [ref=e2171]: "border-bottom-left-radius: var(--mantine-radius-xl);"
+                    - generic [ref=e2172]: "padding-left: 4px;"
+                    - generic [ref=e2173]: /* The following styles will be applied only when button is disabled */
+                    - generic [ref=e2174]: "&[data-disabled] {"
+                    - generic [ref=e2175]: /* You can use Mantine PostCSS mixins inside data attributes */
+                    - generic [ref=e2176]: "@mixin light {"
+                    - generic [ref=e2177]: "border: 1px solid var(--mantine-color-gray-2);"
+                    - generic [ref=e2178]: "}"
+                    - generic [ref=e2179]: "@mixin dark {"
+                    - generic [ref=e2180]: "border: 1px solid var(--mantine-color-dark-4);"
+                    - generic [ref=e2181]: "}"
+                    - generic [ref=e2182]: /* You can target child elements that are inside .root[data-disabled] */
+                    - generic [ref=e2183]: "& .section[data-position='left'] {"
+                    - generic [ref=e2184]: "opacity: 0.6;"
+                    - generic [ref=e2185]: "}"
+                    - generic [ref=e2186]: "}"
+                    - generic [ref=e2187]: "}"
+                    - generic [ref=e2188]: ".section {"
+                    - generic [ref=e2189]: /* Apply styles only to left section */
+                    - generic [ref=e2190]: "&[data-position='left'] {"
+                    - generic [ref=e2191]: "--section-size: calc(var(--button-height) - 8px);"
+                    - generic [ref=e2192]: "background-color: var(--mantine-color-body);"
+                    - generic [ref=e2193]: "color: var(--mantine-color-text);"
+                    - generic [ref=e2194]: "height: var(--section-size);"
+                    - generic [ref=e2195]: "width: var(--section-size);"
+                    - generic [ref=e2196]: "display: flex;"
+                    - generic [ref=e2197]: "align-items: center;"
+                    - generic [ref=e2198]: "justify-content: center;"
+                    - generic [ref=e2199]: "border-radius: var(--mantine-radius-xl);"
+                    - generic [ref=e2200]: "}"
+                    - generic [ref=e2201]: "&[data-position='right'] {"
+                    - generic [ref=e2202]: "@mixin rtl {"
+                    - generic [ref=e2203]: "transform: rotate(180deg);"
+                    - generic [ref=e2204]: "}"
+                    - generic [ref=e2205]: "}"
+                    - generic [ref=e2206]: "}"
+          - generic [ref=e2208]:
+            - heading "Dark color scheme" [level=2] [ref=e2209]
+            - generic [ref=e2212]:
+              - paragraph [ref=e2213]: Add dark theme to your application with just a few lines of code – Mantine exports global styles both for light and dark theme, all components support dark theme out of the box.
+              - generic [ref=e2214]:
+                - button "Copy code" [ref=e2216]
+                - code [ref=e2227]:
+                  - generic [ref=e2228]: "import { MantineProvider } from '@mantine/core';"
+                  - generic [ref=e2229]: "function Demo() {"
+                  - generic [ref=e2230]: return (
+                  - generic [ref=e2231]: <MantineProvider defaultColorScheme="dark">
+                  - generic [ref=e2232]: <App />
+                  - generic [ref=e2233]: </MantineProvider>
+                  - generic [ref=e2234]: );
+                  - generic [ref=e2235]: "}"
+              - button "Toggle color scheme" [ref=e2237]
+          - generic [ref=e2244]:
+            - heading "Combobox component" [level=2] [ref=e2245]
+            - paragraph [ref=e2246]: Combobox is a composable component which can be used to create custom select, multiselect, autocomplete, tags input and other similar components. It provides a lot of flexibility and gives you full control over the UI and behavior while keeping your codebase clean and simple.
+            - link "Explore all 50+ Combobox examples" [ref=e2247]:
+              - /url: /combobox/?e=BasicSelect
+            - generic [ref=e2251]:
+              - generic [ref=e2252]:
+                - generic [ref=e2253]:
+                  - heading "Autocomplete with search highlight" [level=3] [ref=e2254]
+                  - link "View example code" [ref=e2255]:
+                    - /url: /combobox/?e=AutocompleteHighlight
+                - generic [ref=e2260]:
+                  - generic [ref=e2261]: Pick value or type anything
+                  - textbox "Pick value or type anything" [ref=e2263]
+              - generic [ref=e2264]:
+                - generic [ref=e2265]:
+                  - heading "Multiselect with selected items limit" [level=3] [ref=e2266]
+                  - link "View example code" [ref=e2267]:
+                    - /url: /combobox/?e=MaxSelectedItems
+                - generic [ref=e2275]:
+                  - generic [ref=e2276]: Pick one or more values
+                  - textbox
+              - generic [ref=e2277]:
+                - generic [ref=e2278]:
+                  - heading "Creatable Multiselect" [level=3] [ref=e2279]
+                  - link "View example code" [ref=e2280]:
+                    - /url: /combobox/?e=MultiSelectCreatable
+                - textbox "Search values" [ref=e2289]
+              - generic [ref=e2290]:
+                - generic [ref=e2291]:
+                  - heading "Select with search in dropdown" [level=3] [ref=e2292]
+                  - link "View example code" [ref=e2293]:
+                    - /url: /combobox/?e=SelectDropdownSearch
+                - button "Pick value" [ref=e2300]
+              - generic [ref=e2301]:
+                - generic [ref=e2302]:
+                  - heading "Select with custom option component" [level=3] [ref=e2303]
+                  - link "View example code" [ref=e2304]:
+                    - /url: /combobox/?e=SelectOptionComponent
+                - button "Pick value" [ref=e2311]
+              - generic [ref=e2312]:
+                - generic [ref=e2313]:
+                  - heading "Transfer list with inline options list" [level=3] [ref=e2314]
+                  - link "View example code" [ref=e2315]:
+                    - /url: /combobox/?e=TransferList
+                - generic [ref=e2320]:
+                  - generic [ref=e2321]:
+                    - generic [ref=e2322]:
+                      - textbox "Search groceries" [ref=e2325]
+                      - button "Transfer selected items right" [ref=e2326]
+                    - listbox [ref=e2331]:
+                      - option "🍎 Apples" [ref=e2332]:
+                        - generic [ref=e2333]:
+                          - generic:
+                            - generic:
+                              - generic:
+                                - checkbox [aria-hidden]
+                          - generic [ref=e2334]: 🍎 Apples
+                      - option "🍌 Bananas" [ref=e2335]:
+                        - generic [ref=e2336]:
+                          - generic:
+                            - generic:
+                              - generic:
+                                - checkbox [aria-hidden]
+                          - generic [ref=e2337]: 🍌 Bananas
+                      - option "🍓 Strawberries" [ref=e2338]:
+                        - generic [ref=e2339]:
+                          - generic:
+                            - generic:
+                              - generic:
+                                - checkbox [aria-hidden]
+                          - generic [ref=e2340]: 🍓 Strawberries
+                  - generic [ref=e2341]:
+                    - generic [ref=e2342]:
+                      - textbox "Search groceries" [ref=e2345]
+                      - button "Transfer selected items left" [ref=e2346]
+                    - listbox [ref=e2351]:
+                      - option "🥦 Broccoli" [ref=e2352]:
+                        - generic [ref=e2353]:
+                          - generic:
+                            - generic:
+                              - generic:
+                                - checkbox [aria-hidden]
+                          - generic [ref=e2354]: 🥦 Broccoli
+                      - option "🥕 Carrots" [ref=e2355]:
+                        - generic [ref=e2356]:
+                          - generic:
+                            - generic:
+                              - generic:
+                                - checkbox [aria-hidden]
+                          - generic [ref=e2357]: 🥕 Carrots
+                      - option "🥬 Lettuce" [ref=e2358]:
+                        - generic [ref=e2359]:
+                          - generic:
+                            - generic:
+                              - generic:
+                                - checkbox [aria-hidden]
+                          - generic [ref=e2360]: 🥬 Lettuce
+          - generic [ref=e2362]:
+            - heading "Extensions" [level=2] [ref=e2363]
+            - paragraph [ref=e2364]: Extensions are additional packages that provide extra functionality to Mantine, such as rich text editor, notifications system, charts, modals manager and more. They are built to be easily integrated into your application and provide a seamless experience.
+            - link "Browse all extensions" [ref=e2365]:
+              - /url: /x/extensions/
+            - generic [ref=e2369]:
+              - generic [ref=e2370]:
+                - generic [ref=e2371]:
+                  - heading "Rich text editor" [level=3] [ref=e2372]
+                  - paragraph [ref=e2373]: TipTap based rich text editor
+                - generic [ref=e2375]:
+                  - generic [ref=e2376]:
+                    - generic [ref=e2377]:
+                      - button "Bold" [ref=e2378] [cursor=pointer]
+                      - button "Italic" [ref=e2383] [cursor=pointer]
+                      - button "Underline" [ref=e2387] [cursor=pointer]
+                      - button "Strikethrough" [ref=e2391] [cursor=pointer]
+                      - button "Clear formatting" [ref=e2395] [cursor=pointer]
+                      - button "Highlight text" [ref=e2401] [cursor=pointer]
+                      - button "Code" [ref=e2408] [cursor=pointer]
+                    - generic [ref=e2414]:
+                      - button "Heading 1" [ref=e2415] [cursor=pointer]
+                      - button "Heading 2" [pressed] [ref=e2419] [cursor=pointer]
+                      - button "Heading 3" [ref=e2423] [cursor=pointer]
+                      - button "Heading 4" [ref=e2428] [cursor=pointer]
+                    - generic [ref=e2432]:
+                      - button "Blockquote" [ref=e2433] [cursor=pointer]
+                      - button "Horizontal line" [ref=e2438] [cursor=pointer]
+                      - button "Bullet list" [ref=e2441] [cursor=pointer]
+                      - button "Ordered list" [ref=e2444] [cursor=pointer]
+                      - button "Subscript" [ref=e2449] [cursor=pointer]
+                      - button "Superscript" [ref=e2454] [cursor=pointer]
+                    - generic [ref=e2459]:
+                      - button "Link" [ref=e2460] [cursor=pointer]
+                      - button "Remove link" [ref=e2466] [cursor=pointer]
+                    - generic [ref=e2472]:
+                      - 'button "Align text: left" [ref=e2473] [cursor=pointer]'
+                      - 'button "Align text: center" [pressed] [ref=e2476] [cursor=pointer]'
+                      - 'button "Align text: justify" [ref=e2479] [cursor=pointer]'
+                      - 'button "Align text: right" [ref=e2482] [cursor=pointer]'
+                    - generic [ref=e2485]:
+                      - button "Undo" [disabled] [ref=e2486]
+                      - button "Redo" [disabled] [ref=e2491]
+                  - textbox [ref=e2498]:
+                    - heading "Welcome to Mantine rich text editor" [level=2] [ref=e2499]
+                    - paragraph [ref=e2500]:
+                      - code [ref=e2501]: RichTextEditor
+                      - text: component focuses on usability and is designed to be as simple as possible to bring a familiar editing experience to regular users.
+                      - code [ref=e2502]: RichTextEditor
+                      - text: is based on
+                      - link "Tiptap.dev" [ref=e2503]:
+                        - /url: https://tiptap.dev/
+                      - text: "and supports all of its features:"
+                    - list [ref=e2504]:
+                      - listitem [ref=e2505]:
+                        - paragraph [ref=e2506]:
+                          - text: "General text formatting:"
+                          - strong [ref=e2507]: bold
+                          - text: ","
+                          - emphasis [ref=e2508]: italic
+                          - text: ", underline, strike-through"
+                      - listitem [ref=e2509]:
+                        - paragraph [ref=e2510]: Headings (h1-h6)
+                      - listitem [ref=e2511]:
+                        - paragraph [ref=e2512]:
+                          - text: Sub and super scripts (
+                          - superscript [ref=e2513]: <sup />
+                          - text: and
+                          - subscript [ref=e2514]: <sub />
+                          - text: tags)
+                      - listitem [ref=e2515]:
+                        - paragraph [ref=e2516]: Ordered and bullet lists
+                      - listitem [ref=e2517]:
+                        - paragraph [ref=e2518]: Text align
+                      - listitem [ref=e2519]:
+                        - paragraph [ref=e2520]:
+                          - text: And all
+                          - link "other extensions" [ref=e2521]:
+                            - /url: https://tiptap.dev/extensions
+              - generic [ref=e2523]:
+                - generic [ref=e2524]:
+                  - generic [ref=e2525]:
+                    - heading "Notifications system" [level=3] [ref=e2526]
+                    - paragraph [ref=e2527]: Show/update/hide notifications at any part of your application
+                  - button "Show notification" [ref=e2530]
+                - generic [ref=e2533]:
+                  - generic [ref=e2534]:
+                    - heading "Spotlight" [level=3] [ref=e2535]
+                    - paragraph [ref=e2536]: Ctrl + K command palette, can be used for search or common actions
+                  - button "Open search spotlight" [ref=e2539]
+                - generic [ref=e2545]:
+                  - generic [ref=e2546]:
+                    - heading "Carousel" [level=3] [ref=e2547]
+                    - paragraph [ref=e2548]: Embla based carousel component
+                  - region [ref=e2550]:
+                    - status [ref=e2551]: Slide 1 of 5
+                    - generic:
+                      - button "Previous slide" [ref=e2552]
+                      - button "Next slide" [ref=e2555]
+                    - generic [ref=e2559]:
+                      - group "Carousel slide" [ref=e2560]
+                      - group "Carousel slide" [ref=e2561]
+                      - group "Carousel slide" [ref=e2562]
+                      - group "Carousel slide" [ref=e2563]
+                      - group "Carousel slide" [ref=e2564]
+                    - tablist "Slides":
+                      - tab "Go to slide 1" [selected] [ref=e2565]
+                      - tab "Go to slide 2" [ref=e2566]
+                      - tab "Go to slide 3" [ref=e2567]
+                      - tab "Go to slide 4" [ref=e2568]
+                      - tab "Go to slide 5" [ref=e2569]
+          - generic [ref=e2572]:
+            - generic [ref=e2574]:
+              - heading "Form library" [level=2] [ref=e2575]
+              - paragraph [ref=e2576]: "@mantine/form – performant form library designed for Mantine components. Works out of the box with all Mantine inputs."
+              - link "Explore all form features" [ref=e2577]:
+                - /url: /form/package/
+              - generic [ref=e2581]:
+                - generic [ref=e2586]:
+                  - heading "Seamless integration" [level=3] [ref=e2587]
+                  - paragraph [ref=e2588]: useForm hook works out of the box with all Mantine inputs
+                - generic [ref=e2593]:
+                  - heading "Excellent performance" [level=3] [ref=e2594]
+                  - paragraph [ref=e2595]: useForm rerenders only for validation and status changes, usually only 2-3 times per form lifecycle
+                - generic [ref=e2600]:
+                  - heading "Lightweight" [level=3] [ref=e2601]
+                  - paragraph [ref=e2602]: 6.3kb minified + gzipped, no dependencies except React
+                - generic [ref=e2607]:
+                  - heading "Fully featured" [level=3] [ref=e2608]
+                  - paragraph [ref=e2609]: useForm supports lists and nested objects, multiple validation approaches (including schema based with zod) and an easy way to manage subscriptions to values updates
+            - generic [ref=e2611]:
+              - generic [ref=e2614]:
+                - generic [ref=e2615]:
+                  - generic [ref=e2616]: Email *
+                  - textbox "Email" [ref=e2618]:
+                    - /placeholder: your@email.com
+                - generic [ref=e2620]:
+                  - checkbox "I agree to sell my privacy" [ref=e2622]
+                  - generic [ref=e2623]: I agree to sell my privacy
+                - button "Submit" [ref=e2626]
+              - generic [ref=e2629]:
+                - button "Demo.tsx" [ref=e2634]
+                - generic [ref=e2640]:
+                  - generic [ref=e2641]:
+                    - button "Collapse code" [ref=e2642]
+                    - button "Copy code" [ref=e2647]
+                  - code [ref=e2658]:
+                    - generic [ref=e2659]: "import { Button, Checkbox, Group, TextInput } from '@mantine/core';"
+                    - generic [ref=e2660]: "import { useForm } from '@mantine/form';"
+                    - generic [ref=e2661]: "function Demo() {"
+                    - generic [ref=e2662]: "const form = useForm({"
+                    - generic [ref=e2663]: "mode: 'uncontrolled',"
+                    - generic [ref=e2664]: "initialValues: {"
+                    - generic [ref=e2665]: "email: '',"
+                    - generic [ref=e2666]: "termsOfService: false,"
+                    - generic [ref=e2667]: "},"
+                    - generic [ref=e2668]: "validate: {"
+                    - generic [ref=e2669]: "email: (value) => (/^\\S+@\\S+$/.test(value) ? null : 'Invalid email'),"
+                    - generic [ref=e2670]: "},"
+                    - generic [ref=e2671]: "});"
+                    - generic [ref=e2672]: return (
+                    - generic [ref=e2673]: "<form onSubmit={form.onSubmit((values) => console.log(values))}>"
+                    - generic [ref=e2674]: <TextInput
+                    - generic [ref=e2675]: withAsterisk
+                    - generic [ref=e2676]: label="Email"
+                    - generic [ref=e2677]: placeholder="your@email.com"
+                    - generic [ref=e2678]: "key={form.key('email')}"
+                    - generic [ref=e2679]: "{...form.getInputProps('email')}"
+                    - generic [ref=e2680]: />
+                    - generic [ref=e2681]: <Checkbox
+                    - generic [ref=e2682]: mt="md"
+                    - generic [ref=e2683]: label="I agree to sell my privacy"
+                    - generic [ref=e2684]: "key={form.key('termsOfService')}"
+                    - generic [ref=e2685]: "{...form.getInputProps('termsOfService', { type: 'checkbox' })}"
+                    - generic [ref=e2686]: />
+                    - generic [ref=e2687]: <Group justify="flex-end" mt="md">
+                    - generic [ref=e2688]: <Button type="submit">Submit</Button>
+                    - generic [ref=e2689]: </Group>
+                    - generic [ref=e2690]: </form>
+                    - generic [ref=e2691]: );
+                    - generic [ref=e2692]: "}"
+          - generic [ref=e2697]:
+            - paragraph [ref=e2698]: Build even faster with Mantine UI
+            - heading "120+ responsive components built with Mantine" [level=1] [ref=e2699]
+            - paragraph [ref=e2700]: Build your next website even faster with premade responsive components designed and built by Mantine maintainers and community. All components are free forever for everyone.
+            - link "Explore components" [ref=e2702]:
+              - /url: https://ui.mantine.dev/
+          - generic [ref=e2710]:
+            - generic [ref=e2712]:
+              - heading "Trusted by thousands of developers" [level=2] [ref=e2713]
+              - paragraph [ref=e2714]: 30,000+ GitHub stars, 5M+ monthly downloads, 500+ contributors. Mantine is built in the open and shaped by the developers who use it every day.
+              - link "View all reviews from the community" [ref=e2715]:
+                - /url: https://github.com/orgs/mantinedev/discussions/categories/kind-words
+              - generic [ref=e2719]:
+                - link [ref=e2720] [cursor=pointer]:
+                  - /url: https://github.com/mantinedev/mantine
+                  - paragraph [ref=e2721]: 30,000+
+                  - paragraph [ref=e2722]: Stars on GitHub
+                - link [ref=e2723] [cursor=pointer]:
+                  - /url: https://www.npmjs.com/package/@mantine/hooks
+                  - paragraph [ref=e2724]: 5M+
+                  - paragraph [ref=e2725]: Monthly downloads
+                - link [ref=e2726] [cursor=pointer]:
+                  - /url: https://discord.gg/wbH82zuWMN
+                  - paragraph [ref=e2727]: 12,000+
+                  - paragraph [ref=e2728]: Discord members
+            - generic [ref=e2729]:
+              - article [ref=e2730]:
+                - generic [ref=e2731]:
+                  - generic [ref=e2732]:
+                    - img "smsuraj100" [ref=e2734]
+                    - link "@smsuraj100" [ref=e2735] [cursor=pointer]:
+                      - /url: https://github.com/smsuraj100
+                  - link "Open on GitHub" [ref=e2736]:
+                    - /url: https://github.com/orgs/mantinedev/discussions/5783
+                - link "One of the best UI libraries I've come across." [ref=e2740] [cursor=pointer]:
+                  - /url: https://github.com/orgs/mantinedev/discussions/5783
+                - generic [ref=e2741]:
+                  - paragraph [ref=e2742]: I am a senior Frontend Developer and wanted to use something new instead of Material UI and came across this, it has been well thought of all the different scenarios you and come across, and the hooks are just pure love :)
+                  - paragraph [ref=e2743]: Thank you so much for this.
+              - article [ref=e2744]:
+                - generic [ref=e2745]:
+                  - generic [ref=e2746]:
+                    - img "sideral" [ref=e2748]
+                    - link "@sideral" [ref=e2749] [cursor=pointer]:
+                      - /url: https://github.com/sideral
+                  - link "Open on GitHub" [ref=e2750]:
+                    - /url: https://github.com/orgs/mantinedev/discussions/6150
+                - link "You nailed it!" [ref=e2754] [cursor=pointer]:
+                  - /url: https://github.com/orgs/mantinedev/discussions/6150
+                - paragraph [ref=e2756]:
+                  - text: Man, I've been doing Front-End for 20 years. This is, hands-down, the best component library I've ever used. What's more, the parts that I didn't like (Styling from JS Objects, slow with big forms) have been addressed in v7. Please keep it up, this library deserves more exposure, it just works and works well and beautifully. Many thanks to
+                  - link "@rtivital" [ref=e2757] [cursor=pointer]:
+                    - /url: https://github.com/rtivital
+                  - text: and the contributors!
+              - article [ref=e2758]:
+                - generic [ref=e2759]:
+                  - generic [ref=e2760]:
+                    - img "leighton-carr" [ref=e2762]
+                    - link "@leighton-carr" [ref=e2763] [cursor=pointer]:
+                      - /url: https://github.com/leighton-carr
+                  - link "Open on GitHub" [ref=e2764]:
+                    - /url: https://github.com/orgs/mantinedev/discussions/5504
+                - link "Absurdly good" [ref=e2768] [cursor=pointer]:
+                  - /url: https://github.com/orgs/mantinedev/discussions/5504
+                - generic [ref=e2769]:
+                  - paragraph [ref=e2770]: Hope this kind of post is ok - just wanted to say thank you.
+                  - paragraph [ref=e2771]: I've been writing software professionally for 25 years, with the last 15 in web (mostly internal projects in my company). This is easily the best component library I've ever used.
+                  - paragraph [ref=e2772]: In every other instance I've run into the boundaries of what the library does and have to spend a lot of time and energy customizing or extending it. Not only does Mantine provide easy access to everything under the hood, but 99% the things you need are provided as default options. I've started to lose count of the "guess I'd better build my standard xyz... oh wait, they have that too" moments. Also the docs are perfect.
+                  - paragraph [ref=e2773]: Bravo, thank you.
+              - article [ref=e2774]:
+                - generic [ref=e2775]:
+                  - generic [ref=e2776]:
+                    - img "Gitgud6969" [ref=e2778]
+                    - link "@Gitgud6969" [ref=e2779] [cursor=pointer]:
+                      - /url: https://github.com/Gitgud6969
+                  - link "Open on GitHub" [ref=e2780]:
+                    - /url: https://github.com/orgs/mantinedev/discussions/3741
+                - link "Thank you mantine 💘" [ref=e2784] [cursor=pointer]:
+                  - /url: https://github.com/orgs/mantinedev/discussions/3741
+                - paragraph [ref=e2786]: Dear Mantine Team, thank you for putting this library together. I have started to use and love Mantine in my free time, and bringing this great library to good use in our company now. All the developers are very pleased with the development experience, the time savings for any bigger project is insane. The amount of flexibility we have with our designers and developers will result in great products. All thanks to every contributor. Continue the good work!
+              - article [ref=e2787]:
+                - generic [ref=e2788]:
+                  - generic [ref=e2789]:
+                    - img "SeeSharpCode" [ref=e2791]
+                    - link "@SeeSharpCode" [ref=e2792] [cursor=pointer]:
+                      - /url: https://github.com/SeeSharpCode
+                  - link "Open on GitHub" [ref=e2793]:
+                    - /url: https://github.com/orgs/mantinedev/discussions/5456
+                - link "A solution for every problem" [ref=e2797] [cursor=pointer]:
+                  - /url: https://github.com/orgs/mantinedev/discussions/5456
+                - paragraph [ref=e2799]: Mantine has a solution for every problem I’ve needed to solve in my web app. Components and props are named clearly, design choices promote simplicity, and it looks beautiful out of the box. Thank you for jump starting my application in a big way!
+              - article [ref=e2800]:
+                - generic [ref=e2801]:
+                  - generic [ref=e2802]:
+                    - img "OmkoBass" [ref=e2804]
+                    - link "@OmkoBass" [ref=e2805] [cursor=pointer]:
+                      - /url: https://github.com/OmkoBass
+                  - link "Open on GitHub" [ref=e2806]:
+                    - /url: https://github.com/orgs/mantinedev/discussions/259
+                - link "Thank you Mantine!" [ref=e2810] [cursor=pointer]:
+                  - /url: https://github.com/orgs/mantinedev/discussions/259
+                - paragraph [ref=e2812]: Out of all react component libraries that I have ever seen this one is the most straight forward, easy to use, well documented and really beautiful. I plan on switching and using this full time. Just wanted to say huge thanks to the people that made this.
+          - generic [ref=e2814]:
+            - heading "Join the community" [level=2] [ref=e2815]
+            - paragraph [ref=e2816]: Mantine is an open-source project with a growing community of developers and contributors. Join us on GitHub, Discord, Twitter and other platforms to stay updated and get help with your projects.
+            - generic [ref=e2818]:
+              - link "Chat on Discord Join a community of 10,000+ developers to ask questions, share feedback and explore upcoming features" [ref=e2819] [cursor=pointer]:
+                - /url: https://discord.gg/wbH82zuWMN
+                - generic [ref=e2824]:
+                  - generic [ref=e2825]: Chat on Discord
+                  - generic [ref=e2826]: Join a community of 10,000+ developers to ask questions, share feedback and explore upcoming features
+              - generic [ref=e2827]:
+                - link "Start a discussion Request new features, ask questions and provide feedback with GitHub discussions" [ref=e2828] [cursor=pointer]:
+                  - /url: https://github.com/mantinedev/mantine/discussions
+                  - generic [ref=e2833]:
+                    - generic [ref=e2834]: Start a discussion
+                    - generic [ref=e2835]: Request new features, ask questions and provide feedback with GitHub discussions
+                - link "Follow on X Get notified about new minor and major releases" [ref=e2836] [cursor=pointer]:
+                  - /url: https://x.com/mantinedev
+                  - generic [ref=e2841]:
+                    - generic [ref=e2842]: Follow on X
+                    - generic [ref=e2843]: Get notified about new minor and major releases
+          - generic [ref=e2845]:
+            - heading "Ready to get started?" [level=2] [ref=e2846]
+            - paragraph [ref=e2847]: "Mantine can be used with any modern React framework or build tool: get started with Next.js, Vite, React Router and other tools in minutes by following the installation guide or using one of the available templates."
+            - link "Get started without a framework" [ref=e2848]:
+              - /url: /
+            - generic [ref=e2852]:
+              - generic [ref=e2854]:
+                - link "Recommended Vite Best choice for a single page application (SPA)" [ref=e2855] [cursor=pointer]:
+                  - /url: /guides/vite/
+                  - generic [ref=e2858]: Recommended
+                  - generic [ref=e2897]:
+                    - paragraph [ref=e2898]: Vite
+                    - paragraph [ref=e2899]: Best choice for a single page application (SPA)
+                - link "Recommended Next.js Best choice for an application with SSR" [ref=e2900] [cursor=pointer]:
+                  - /url: /guides/next/
+                  - generic [ref=e2903]: Recommended
+                  - generic [ref=e2910]:
+                    - paragraph [ref=e2911]: Next.js
+                    - paragraph [ref=e2912]: Best choice for an application with SSR
+              - generic [ref=e2914]:
+                - link [ref=e2915] [cursor=pointer]:
+                  - /url: /guides/react-router/
+                  - generic [ref=e2920]:
+                    - paragraph [ref=e2921]: React Router
+                    - paragraph [ref=e2922]: Get started with React Router
+                - link [ref=e2923] [cursor=pointer]:
+                  - /url: /guides/tanstack-start/
+                  - generic [ref=e2927]:
+                    - paragraph [ref=e2928]: TanStack Start
+                    - paragraph [ref=e2929]: Get started with TanStack Start
+        - generic [ref=e2934]:
+          - generic [ref=e2935]:
+            - generic [ref=e2936]:
+              - link "Mantine" [ref=e2937] [cursor=pointer]:
+                - /url: /
+                - generic [ref=e2938]: Welcome to Mantine, React components library that you always wished for
+              - paragraph [ref=e2946]: Build fully functional accessible web applications faster than ever
+            - generic [ref=e2947]:
+              - generic [ref=e2948]:
+                - paragraph [ref=e2949]: About
+                - link "OpenCollective" [ref=e2950] [cursor=pointer]:
+                  - /url: https://opencollective.com/mantinedev
+                - link "Contribute" [ref=e2951] [cursor=pointer]:
+                  - /url: /contribute/
+                - link "Changelog" [ref=e2952] [cursor=pointer]:
+                  - /url: /changelog/previous-versions/
+                - link "GitHub Releases" [ref=e2953] [cursor=pointer]:
+                  - /url: https://github.com/mantinedev/mantine/releases
+              - generic [ref=e2954]:
+                - paragraph [ref=e2955]: Community
+                - link "Chat on Discord" [ref=e2956] [cursor=pointer]:
+                  - /url: https://discord.gg/wbH82zuWMN
+                - link "Follow on X" [ref=e2957] [cursor=pointer]:
+                  - /url: https://x.com/mantinedev
+                - link "Follow on Github" [ref=e2958] [cursor=pointer]:
+                  - /url: https://github.com/rtivital
+                - link "GitHub discussions" [ref=e2959] [cursor=pointer]:
+                  - /url: https://github.com/mantinedev/mantine/discussions
+              - generic [ref=e2960]:
+                - paragraph [ref=e2961]: Project
+                - link "Mantine UI" [ref=e2962] [cursor=pointer]:
+                  - /url: https://ui.mantine.dev/
+                - link "Help Center" [ref=e2963] [cursor=pointer]:
+                  - /url: https://help.mantine.dev
+                - link "Github organization" [ref=e2964] [cursor=pointer]:
+                  - /url: https://github.com/mantinedev
+                - link "npm organization" [ref=e2965] [cursor=pointer]:
+                  - /url: https://www.npmjs.com/org/mantine
+          - generic [ref=e2967]:
+            - paragraph [ref=e2968]:
+              - text: Built by
+              - link "Vitaly Rtishchev" [ref=e2969] [cursor=pointer]:
+                - /url: https://github.com/rtivital
+              - text: and
+              - link "these awesome people" [ref=e2970] [cursor=pointer]:
+                - /url: https://github.com/mantinedev/mantine/graphs/contributors
+            - generic [ref=e2971]:
+              - link "Join Discord community" [ref=e2972]:
+                - /url: https://discord.gg/wbH82zuWMN
+              - link "Follow Mantine on X" [ref=e2978]:
+                - /url: https://x.com/mantinedev
+  - alert [ref=e1496]: Mantine

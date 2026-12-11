@@ -1,0 +1,639 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - generic [ref=e5]:
+      - generic [ref=e7]:
+        - link "Radix Homepage" [ref=e8] [cursor=pointer]:
+          - /url: /
+        - link "Made by WorkOS" [ref=e17] [cursor=pointer]:
+          - /url: https://workos.com
+      - generic [ref=e23]:
+        - link "Themes" [ref=e24] [cursor=pointer]:
+          - /url: /
+        - link "Primitives" [ref=e26] [cursor=pointer]:
+          - /url: /primitives
+        - link "Icons" [ref=e28] [cursor=pointer]:
+          - /url: /icons
+        - link "Colors" [ref=e30] [cursor=pointer]:
+          - /url: /colors
+      - generic [ref=e32]:
+        - link "Documentation" [ref=e33] [cursor=pointer]:
+          - /url: /primitives/docs
+        - link "Case studies" [ref=e34] [cursor=pointer]:
+          - /url: /primitives/case-studies
+        - link "Blog" [ref=e35] [cursor=pointer]:
+          - /url: /blog
+        - link "View GitHub" [ref=e36] [cursor=pointer]:
+          - /url: https://github.com/radix-ui/primitives
+        - button "Toggle theme" [ref=e39]
+    - generic [ref=e45]:
+      - generic [ref=e48]:
+        - generic [ref=e49]:
+          - heading "Core building blocks for your design system" [level=1] [ref=e50]
+          - paragraph [ref=e51]: Unstyled, accessible, open source React primitives for high-quality web apps and design systems.
+        - link "Get started" [ref=e52] [cursor=pointer]:
+          - /url: /primitives/docs/overview/introduction
+      - generic [ref=e56]:
+        - generic [ref=e57]:
+          - generic [ref=e59]:
+            - generic "Dialog component demo" [ref=e60]:
+              - generic [aria-hidden] [ref=e61]:
+                - button [expanded] [ref=e62]: Edit Profile
+                - dialog [ref=e63]:
+                  - generic [ref=e64]: Edit Profile
+                  - generic [ref=e66]:
+                    - generic [ref=e67]: Name
+                    - textbox [ref=e69]: Pedro Duarte
+                  - generic [ref=e71]:
+                    - generic [ref=e72]: Username
+                    - textbox [ref=e74]: "@peduarte"
+                  - button [ref=e76]: Save
+                  - button [ref=e78]
+            - generic [ref=e81]:
+              - heading "Dialog" [level=3] [ref=e82]
+              - paragraph [ref=e83]: With modal and non-modal modes, fine-grained focus control, accessible to screen readers.
+          - generic [ref=e85]:
+            - generic "Dropdown menu component demo" [ref=e86]:
+              - generic [aria-hidden] [ref=e87]:
+                - button [expanded] [ref=e89]: Options
+                - menu [ref=e93]:
+                  - menuitem [ref=e97]: New Tab
+                  - menuitem [ref=e98]: New Window
+                  - separator [ref=e99]
+                  - menuitem [ref=e100]: Favorites
+                  - menuitem [ref=e103]: Downloads
+                  - separator [ref=e104]
+                  - menuitemcheckbox [checked] [ref=e105]: Show Toolbar
+                  - menuitemcheckbox [ref=e108]: Show Full URLs
+            - generic [ref=e109]:
+              - heading "Dropdown Menu" [level=3] [ref=e110]
+              - paragraph [ref=e111]: With submenus, checkable items, collision handling, arrow key navigation, and typeahead support.
+          - generic [ref=e113]:
+            - generic "Popover component demo" [ref=e114]:
+              - generic [aria-hidden] [ref=e115]:
+                - button [expanded] [ref=e117]: Dimensions
+                - dialog [ref=e119]:
+                  - generic [ref=e123]: Dimensions
+                  - generic [ref=e124]:
+                    - generic [ref=e125]: Width
+                    - textbox [ref=e127]: 100%
+                    - generic [ref=e128]: Height
+                    - textbox [ref=e130]: 20vh
+                    - generic [ref=e131]: Margin
+                    - textbox [ref=e133]: "0"
+                    - generic [ref=e134]: Padding
+                    - textbox [ref=e136]: 10%
+                  - button [ref=e138]
+            - generic [ref=e141]:
+              - heading "Popover" [level=3] [ref=e142]
+              - paragraph [ref=e143]: With fine-grained focus control, collision handling, origin-aware and collision-aware animations.
+          - generic [ref=e145]:
+            - generic "Slider component demo" [ref=e146]:
+              - slider [ref=e152]
+            - generic [ref=e153]:
+              - heading "Slider" [level=3] [ref=e154]
+              - paragraph [ref=e155]: Supports keyboard and touch input, step interval, multiple thumbs for value ranges, and RTL direction.
+          - generic [ref=e157]:
+            - generic "Scroll area component demo" [ref=e158]:
+              - generic [ref=e163]:
+                - generic [ref=e164]: Tags
+                - generic [ref=e165]: v1.2.0-beta.50
+                - generic [ref=e166]: v1.2.0-beta.49
+                - generic [ref=e167]: v1.2.0-beta.48
+                - generic [ref=e168]: v1.2.0-beta.47
+                - generic [ref=e169]: v1.2.0-beta.46
+                - generic [ref=e170]: v1.2.0-beta.45
+                - generic [ref=e171]: v1.2.0-beta.44
+                - generic [ref=e172]: v1.2.0-beta.43
+                - generic [ref=e173]: v1.2.0-beta.42
+                - generic [ref=e174]: v1.2.0-beta.41
+                - generic [ref=e175]: v1.2.0-beta.40
+                - generic [ref=e176]: v1.2.0-beta.39
+                - generic [ref=e177]: v1.2.0-beta.38
+                - generic [ref=e178]: v1.2.0-beta.37
+                - generic [ref=e179]: v1.2.0-beta.36
+                - generic [ref=e180]: v1.2.0-beta.35
+                - generic [ref=e181]: v1.2.0-beta.34
+                - generic [ref=e182]: v1.2.0-beta.33
+                - generic [ref=e183]: v1.2.0-beta.32
+                - generic [ref=e184]: v1.2.0-beta.31
+                - generic [ref=e185]: v1.2.0-beta.30
+                - generic [ref=e186]: v1.2.0-beta.29
+                - generic [ref=e187]: v1.2.0-beta.28
+                - generic [ref=e188]: v1.2.0-beta.27
+                - generic [ref=e189]: v1.2.0-beta.26
+                - generic [ref=e190]: v1.2.0-beta.25
+                - generic [ref=e191]: v1.2.0-beta.24
+                - generic [ref=e192]: v1.2.0-beta.23
+                - generic [ref=e193]: v1.2.0-beta.22
+                - generic [ref=e194]: v1.2.0-beta.21
+                - generic [ref=e195]: v1.2.0-beta.20
+                - generic [ref=e196]: v1.2.0-beta.19
+                - generic [ref=e197]: v1.2.0-beta.18
+                - generic [ref=e198]: v1.2.0-beta.17
+                - generic [ref=e199]: v1.2.0-beta.16
+                - generic [ref=e200]: v1.2.0-beta.15
+                - generic [ref=e201]: v1.2.0-beta.14
+                - generic [ref=e202]: v1.2.0-beta.13
+                - generic [ref=e203]: v1.2.0-beta.12
+                - generic [ref=e204]: v1.2.0-beta.11
+                - generic [ref=e205]: v1.2.0-beta.10
+                - generic [ref=e206]: v1.2.0-beta.9
+                - generic [ref=e207]: v1.2.0-beta.8
+                - generic [ref=e208]: v1.2.0-beta.7
+                - generic [ref=e209]: v1.2.0-beta.6
+                - generic [ref=e210]: v1.2.0-beta.5
+                - generic [ref=e211]: v1.2.0-beta.4
+                - generic [ref=e212]: v1.2.0-beta.3
+                - generic [ref=e213]: v1.2.0-beta.2
+                - generic [ref=e214]: v1.2.0-beta.1
+            - generic [ref=e217]:
+              - heading "Scroll Area" [level=3] [ref=e218]
+              - paragraph [ref=e219]: Supports custom cross-browser styling while maintaining the browser's native scroll behavior.
+          - generic [ref=e221]:
+            - generic "Tabs component demo" [ref=e222]:
+              - generic [ref=e224]:
+                - tablist [ref=e225]:
+                  - tab [selected] [ref=e226]:
+                    - generic [ref=e227]: Account
+                  - tab [ref=e228]:
+                    - generic [ref=e229]: Password
+                - tabpanel [ref=e230]:
+                  - group [ref=e231]:
+                    - generic [ref=e232]:
+                      - generic [ref=e233]: Name
+                      - textbox [ref=e235]: Pedro Duarte
+                  - group [ref=e236]:
+                    - generic [ref=e237]:
+                      - generic [ref=e238]: Username
+                      - textbox [ref=e240]: "@peduarte"
+                  - button [ref=e242]: Save
+            - generic [ref=e243]:
+              - heading "Tabs" [level=3] [ref=e244]
+              - paragraph [ref=e245]: Supports arrow key navigation, horizontal/vertical orientation, controlled or uncontrolled.
+          - generic [ref=e247]:
+            - generic "Accordion component demo" [ref=e248]:
+              - generic [ref=e250]:
+                - generic [ref=e251]:
+                  - heading [level=3] [ref=e252]:
+                    - button [expanded] [ref=e253]: Is it accessible?
+                  - region [ref=e256]:
+                    - generic [ref=e257]: Yes. The Accordion adheres to the WAI‑ARIA design pattern.
+                - heading [level=3] [ref=e259]:
+                  - button [ref=e260]: Is it unstyled?
+                - heading [level=3] [ref=e264]:
+                  - button [ref=e265]: Can it be animated?
+            - generic [ref=e268]:
+              - heading "Accordion" [level=3] [ref=e269]
+              - paragraph [ref=e270]: Supports one or multiple items open at the same time, keyboard navigation, collapse and expand animation.
+          - generic [ref=e272]:
+            - generic "Radio group component demo" [ref=e273]:
+              - radiogroup [ref=e275]:
+                - radio [checked] [ref=e276]:
+                  - generic [ref=e279]: Indigo Blue
+                - radio [ref=e280]:
+                  - generic [ref=e282]: Taupe Brown
+                - radio [ref=e283]:
+                  - generic [ref=e285]: Slate Gray
+            - generic [ref=e286]:
+              - heading "Radio Group" [level=3] [ref=e287]
+              - paragraph [ref=e288]: With arrow key navigation, horizontal/vertical orientation support, controlled or uncontrolled.
+          - generic [ref=e290]:
+            - generic "Toggle group component demo" [ref=e291]:
+              - group [ref=e293]:
+                - radio [ref=e294]
+                - radio [checked] [ref=e297]
+                - radio [ref=e300]
+            - generic [ref=e303]:
+              - heading "Toggle Group" [level=3] [ref=e304]
+              - paragraph [ref=e305]: A set of two-state buttons that can be toggled on or off. Supports single and multiple pressed buttons.
+          - generic [ref=e307]:
+            - generic "Switch component demo" [ref=e308]:
+              - switch [checked] [ref=e310]
+            - generic [ref=e312]:
+              - heading "Switch" [level=3] [ref=e313]
+              - paragraph [ref=e314]: Allows the user to toggle between checked and not checked.
+          - generic [ref=e319]:
+            - generic [ref=e320]: See more components in the docs
+            - link "View docs" [ref=e321] [cursor=pointer]:
+              - /url: /primitives/docs/overview/getting-started
+        - button "Show previous demo" [disabled] [ref=e325]
+        - button "Show next demo" [ref=e329]
+    - generic [ref=e334]:
+      - generic [ref=e335]:
+        - generic [ref=e336]: Case studies
+        - heading "World-class teams use Radix Primitives to power their products" [level=2] [ref=e337]
+      - generic [ref=e338]:
+        - link "Node.js case study “Radix Primitives are crucial for the Node.js website and are a significant part of Node’s Web Design System. It allows our engineers to focus on what matters and create delightful experiences for the community.” Claudio Wunder, Node.js Core Collaborator" [ref=e339] [cursor=pointer]:
+          - /url: /primitives/case-studies/nodejs
+          - generic [ref=e340]: Node.js case study
+          - paragraph [ref=e350]: “Radix Primitives are crucial for the Node.js website and are a significant part of Node’s Web Design System. It allows our engineers to focus on what matters and create delightful experiences for the community.”
+          - generic [ref=e351]:
+            - img "Claudio Wunder, Node.js Core Collaborator" [ref=e353]
+            - generic [ref=e354]: Claudio Wunder, Node.js Core Collaborator
+        - link "Vercel case study “We’ve been able to focus on building solid user experiences on top of Radix Primitives. With UI components, there are just too many angles and rabbit holes to cover for product teams that wish to move quickly.” Rauno Freiberg, UI Engineer at Vercel" [ref=e355] [cursor=pointer]:
+          - /url: /primitives/case-studies/vercel
+          - generic [ref=e356]: Vercel case study
+          - paragraph [ref=e360]: “We’ve been able to focus on building solid user experiences on top of Radix Primitives. With UI components, there are just too many angles and rabbit holes to cover for product teams that wish to move quickly.”
+          - generic [ref=e361]:
+            - img "Rauno Freiberg, UI Engineer at Vercel" [ref=e363]
+            - generic [ref=e364]: Rauno Freiberg, UI Engineer at Vercel
+      - link "And dozens more companies" [ref=e365] [cursor=pointer]:
+        - /url: /primitives/case-studies
+      - generic [ref=e369]:
+        - link "Basedash case study" [ref=e370] [cursor=pointer]:
+          - /url: /primitives/case-studies/basedash
+        - link "basement.studio case study" [ref=e376] [cursor=pointer]:
+          - /url: /primitives/case-studies/basement-studio
+        - link "CodeSandbox case study" [ref=e388] [cursor=pointer]:
+          - /url: /primitives/case-studies/codesandbox
+        - link "Linear case study" [ref=e403] [cursor=pointer]:
+          - /url: /primitives/case-studies/linear
+        - link "Liveblocks case study" [ref=e411] [cursor=pointer]:
+          - /url: /primitives/case-studies/liveblocks
+        - link "Supabase case study" [ref=e416] [cursor=pointer]:
+          - /url: /primitives/case-studies/supabase
+        - link "University of Amsterdam case study" [ref=e429] [cursor=pointer]:
+          - /url: /primitives/case-studies/university-of-amsterdam
+    - generic [ref=e458]:
+      - generic [ref=e461]:
+        - generic [ref=e462]:
+          - generic [ref=e463]: Why Radix Primitives
+          - heading "Spend less time on undifferentiated work" [level=2] [ref=e464]: Spend less time onundifferentiated work
+        - generic [ref=e465]:
+          - generic [ref=e466]:
+            - heading "Save time. Ship faster." [level=3] [ref=e467]
+            - paragraph [ref=e468]:
+              - text: It takes
+              - emphasis [ref=e469]: a lot
+              - text: of time to develop and maintain a robust set of UI components, and it's mostly undifferentiated work. Building on top of Radix components will save you time and money, so you can ship a better product faster.
+          - generic [ref=e470]:
+            - heading "Focus on your product" [level=3] [ref=e471]
+            - paragraph [ref=e472]: It’s no secret that robust UI components are tricky to build. Nailing accessibility details and complex logic sucks time away from product feature development. With Radix, you can focus on your unique engineering challenges instead.
+      - generic [ref=e476]:
+        - generic [ref=e477]:
+          - generic [ref=e478]:
+            - text: 130M
+            - generic [ref=e479]: +
+          - generic [ref=e480]: Monthly downloads
+        - generic [ref=e482]:
+          - generic [ref=e483]:
+            - text: "5500"
+            - generic [ref=e484]: +
+          - generic [ref=e485]: Discord members
+        - generic [ref=e487]:
+          - generic [ref=e488]:
+            - text: 13K
+            - generic [ref=e489]: +
+          - generic [ref=e490]: GitHub stars
+    - generic [ref=e493]:
+      - generic [ref=e494]:
+        - generic [ref=e495]: Case in point
+        - heading "So, you think you can build a dropdown?" [level=2] [ref=e496]
+        - paragraph [ref=e497]: We agonise over API design, performance, and accessibility so you don't need to.
+      - generic [ref=e498]:
+        - generic:
+          - generic:
+            - img "A dropdown menu example with a checked item and a submenu"
+        - generic:
+          - generic:
+            - generic [ref=e499]:
+              - heading "Full keyboard navigation" [level=3] [ref=e503]
+              - paragraph [ref=e504]: Navigate the menu using arrow keys, Escape, and Enter hotkeys, or even via typeahead.
+            - generic [ref=e505]:
+              - heading "Modal and non-modal modes" [level=3] [ref=e509]
+              - paragraph [ref=e510]: Configure whether the dropdown menu allows or blocks outside interactions.
+            - generic [ref=e511]:
+              - heading "Supports submenus" [level=3] [ref=e515]
+              - paragraph [ref=e516]: Nest another level of fully functional submenus inside the dropdown menu.
+            - generic [ref=e517]:
+              - heading "Supports assistive technology" [level=3] [ref=e521]
+              - paragraph [ref=e522]: Implements correct semantics and behaviors, so it's accessible to people using assistive technology.
+            - generic [ref=e523]:
+              - heading "Collision and origin-aware animations" [level=3] [ref=e527]
+              - paragraph [ref=e528]: Create open and close animations that take the dropdown menu’s actual position into account.
+            - generic [ref=e529]:
+              - heading "Control alignment and collisions" [level=3] [ref=e533]
+              - paragraph [ref=e534]: Position the menu anywhere relative to the trigger, taking collisions with the screen into account.
+            - generic [ref=e535]:
+              - heading "Fully managed focus" [level=3] [ref=e539]
+              - paragraph [ref=e540]: Granularly control focus behavior when user closes the dropdown menu or focuses an outside element.
+            - generic [ref=e541]:
+              - heading "Supports checkable items" [level=3] [ref=e545]
+              - paragraph [ref=e546]: Items can be used to perform actions, as well as act as checkbox or radiobutton controls.
+    - generic [ref=e555]:
+      - generic [ref=e556]:
+        - generic [ref=e557]: Supports assistive technology
+        - heading "Accessibility out of the box" [level=2] [ref=e558]
+      - generic [ref=e560]:
+        - generic [ref=e562]:
+          - button "Screen reader support" [ref=e563]
+          - button "Typeahead support" [ref=e564]
+          - button "Keyboard navigation" [ref=e565]
+          - button "RTL support" [ref=e566]
+        - generic [ref=e567]:
+          - generic [ref=e568]: Screen reader
+          - generic [ref=e572]: Show Minimap,ticked, menu item
+        - generic [ref=e583]:
+          - generic [ref=e584]: Radix component
+          - generic [ref=e589]:
+            - generic [ref=e590]: Navigation
+            - generic [ref=e593]:
+              - generic [ref=e594]: Show Minimap
+              - generic [ref=e599]: Go to Symbol
+              - generic [ref=e600]: Go to Definition
+              - generic [ref=e601]: Go to References
+      - generic [ref=e602]:
+        - generic [ref=e603]:
+          - heading "WAI-ARIA compliant" [level=3] [ref=e607]
+          - paragraph [ref=e608]: Radix Primitives follow the WAI-ARIA guidelines, implementing correct semantics and behaviors for our components.
+        - generic [ref=e609]:
+          - heading "Keyboard navigation" [level=3] [ref=e613]
+          - paragraph [ref=e614]: Primitives provide full keyboard support for components where users expect to use a keyboard or other input devices.
+        - generic [ref=e615]:
+          - heading "Focus management" [level=3] [ref=e619]
+          - paragraph [ref=e620]: Out of the box, Primitives provide sensible focus management defaults, which can be further customized in your code.
+        - generic [ref=e621]:
+          - heading "Screen reader tested" [level=3] [ref=e625]
+          - paragraph [ref=e626]: We test Primitives with common assistive technologies, looking out for practical issues that people may experience.
+    - generic [ref=e630]:
+      - generic [ref=e631]:
+        - generic [ref=e632]: Developer experience to love
+        - heading "Develop with an open, thought‑out API" [level=2] [ref=e633]
+        - paragraph [ref=e634]: One of our main goals is to provide the best possible developer experience. Radix Primitives provides a fully-typed API. All components share a similar API, creating a consistent and predictable experience.
+        - generic [ref=e635]:
+          - button [ref=e636]:
+            - heading "Unstyled" [level=3] [ref=e637]
+            - paragraph [ref=e638]: No need to override styles, no specificity wars.
+          - button [ref=e639]:
+            - heading "Composable" [level=3] [ref=e640]
+            - paragraph [ref=e641]: Granular access to each component part.
+          - button [ref=e642]:
+            - heading "Customizable" [level=3] [ref=e643]
+            - paragraph [ref=e644]: Configure behavior, control focus, add event listeners.
+          - button [ref=e645]:
+            - heading "Consistent" [level=3] [ref=e646]
+            - paragraph [ref=e647]: Components with similar functionality share similar API.
+      - generic [ref=e649]:
+        - generic [ref=e652]: MyComponent.jsx
+        - code [ref=e657]:
+          - generic [ref=e658]: // Add styles with your preferred CSS technology
+          - generic [ref=e659]: "const TooltipContent = styled(Tooltip.Content, {"
+          - generic [ref=e660]: "backgroundColor: \"black\","
+          - generic [ref=e661]: "borderRadius: \"3px\","
+          - generic [ref=e662]: "padding: \"5px\""
+          - generic [ref=e663]: "});"
+          - generic [ref=e665]: "const PopoverContent = styled(Popover.Content, {"
+          - generic [ref=e666]: "backgroundColor: \"white\","
+          - generic [ref=e667]: "boxShadow: \"0 2px 10px -3px rgb(0 0 0 / 20%)\","
+          - generic [ref=e668]: "borderRadius: \"3px\","
+          - generic [ref=e669]: "});"
+          - generic [ref=e671]: "const DialogContent = styled(Dialog.Content, {"
+          - generic [ref=e672]: "backgroundColor: \"white\","
+          - generic [ref=e673]: "boxShadow: \"0 3px 15px -4px rgb(0 0 0 / 30%)\","
+          - generic [ref=e674]: "borderRadius: \"5px\","
+          - generic [ref=e675]: "});"
+          - generic [ref=e677]: // Compose a custom Tooltip component
+          - generic [ref=e678]:
+            - text: export const StatusTooltip = (
+            - generic [ref=e679]: "{ state, label }"
+            - text: ") => {"
+          - generic [ref=e680]: return (
+          - generic [ref=e682]:
+            - generic [ref=e683]: <Tooltip.Root
+            - text: ">"
+          - generic [ref=e685]:
+            - generic [ref=e686]: <Tooltip.Trigger
+            - text: asChild>
+          - generic [ref=e688]:
+            - generic [ref=e689]: <Text
+            - text: ">"
+          - generic [ref=e691]:
+            - generic [ref=e692]: <Status
+            - text: variant
+            - generic [ref=e693]: "={state}"
+            - text: />
+          - generic [ref=e695]:
+            - generic [ref=e696]: </Text
+            - text: ">"
+          - generic [ref=e698]:
+            - generic [ref=e699]: </Tooltip.Trigger
+            - text: ">"
+          - generic [ref=e701]:
+            - generic [ref=e702]: <Tooltip.Portal
+            - text: ">"
+          - generic [ref=e704]:
+            - generic [ref=e705]: <TooltipContent
+            - text: ">"
+          - generic [ref=e707]:
+            - generic [ref=e708]: <Tooltip.Arrow
+            - text: />
+          - generic [ref=e709]: "{label}"
+          - generic [ref=e711]:
+            - generic [ref=e712]: </TooltipContent
+            - text: ">"
+          - generic [ref=e714]:
+            - generic [ref=e715]: </Tooltip.Portal
+            - text: ">"
+          - generic [ref=e717]:
+            - generic [ref=e718]: </Tooltip.Root
+            - text: ">"
+          - generic [ref=e719]: );
+          - generic [ref=e720]: "}; // Compose a Popover with custom focus and positioning"
+          - generic [ref=e721]:
+            - text: export const StatusPopover = (
+            - generic [ref=e722]: "{ children }"
+            - text: ") => {"
+          - generic [ref=e723]: const popoverCloseButton = React.useRef(null);
+          - generic [ref=e724]: return (
+          - generic [ref=e726]:
+            - generic [ref=e727]: <Popover.Root
+            - text: ">"
+          - generic [ref=e728]:
+            - generic [ref=e729]:
+              - generic [ref=e730]: <Popover.Trigger
+              - text: ">"
+            - text: View status
+            - generic [ref=e731]:
+              - generic [ref=e732]: </Popover.Trigger
+              - text: ">"
+          - generic [ref=e734]:
+            - generic [ref=e735]: <Popover.Portal
+            - text: ">"
+          - generic [ref=e737]:
+            - generic [ref=e738]: <PopoverContent
+            - text: align
+            - generic [ref=e739]: ="start"
+            - text: collisionPadding
+            - generic [ref=e740]: "={10}"
+            - text: onOpenAutoFocus
+            - generic [ref=e741]: "={(event) => { // Focus the close button when popover opens popoverCloseButton.current?.focus(); event.preventDefault(); }}"
+            - text: ">"
+          - generic [ref=e742]: "{children}"
+          - generic [ref=e744]:
+            - generic [ref=e745]: <Popover.Close
+            - text: ref
+            - generic [ref=e746]: "={popoverCloseButton}"
+            - text: ">"
+          - generic [ref=e747]: Close
+          - generic [ref=e749]:
+            - generic [ref=e750]: </Popover.Close
+            - text: ">"
+          - generic [ref=e752]:
+            - generic [ref=e753]: </PopoverContent
+            - text: ">"
+          - generic [ref=e755]:
+            - generic [ref=e756]: </Popover.Portal
+            - text: ">"
+          - generic [ref=e758]:
+            - generic [ref=e759]: </Popover.Root
+            - text: ">"
+          - generic [ref=e760]: );
+          - generic [ref=e761]: "}; // Compose a Dialog with custom focus management"
+          - generic [ref=e762]:
+            - text: export const InfoDialog = (
+            - generic [ref=e763]: "{ children }"
+            - text: ") => {"
+          - generic [ref=e764]: const dialogCloseButton = React.useRef(null);
+          - generic [ref=e765]: return (
+          - generic [ref=e767]:
+            - generic [ref=e768]: <Dialog.Root
+            - text: ">"
+          - generic [ref=e769]:
+            - generic [ref=e770]:
+              - generic [ref=e771]: <Dialog.Trigger
+              - text: ">"
+            - text: View details
+            - generic [ref=e772]:
+              - generic [ref=e773]: </Dialog.Trigger
+              - text: ">"
+          - generic [ref=e775]:
+            - generic [ref=e776]: <Dialog.Overlay
+            - text: />
+          - generic [ref=e778]:
+            - generic [ref=e779]: <Dialog.Portal
+            - text: ">"
+          - generic [ref=e781]:
+            - generic [ref=e782]: <DialogContent
+            - text: onOpenAutoFocus
+            - generic [ref=e783]: "={(event) => { // Focus the close button when dialog opens dialogCloseButton.current?.focus(); event.preventDefault(); }}"
+            - text: ">"
+          - generic [ref=e784]: "{children}"
+          - generic [ref=e786]:
+            - generic [ref=e787]: <Dialog.Close
+            - text: ref
+            - generic [ref=e788]: "={dialogCloseButton}"
+            - text: ">"
+          - generic [ref=e789]: Close
+          - generic [ref=e791]:
+            - generic [ref=e792]: </Dialog.Close
+            - text: ">"
+          - generic [ref=e794]:
+            - generic [ref=e795]: </DialogContent
+            - text: ">"
+          - generic [ref=e797]:
+            - generic [ref=e798]: </Dialog.Portal
+            - text: ">"
+          - generic [ref=e800]:
+            - generic [ref=e801]: </Dialog.Root
+            - text: ">"
+          - generic [ref=e802]: );
+          - generic [ref=e803]: "};"
+    - generic [ref=e806]:
+      - generic [ref=e807]:
+        - generic [ref=e808]: Transition to Radix Primitives
+        - heading "Adoption made easy" [level=2] [ref=e809]
+        - link "Go to docs" [ref=e810] [cursor=pointer]:
+          - /url: /primitives/docs/overview/introduction
+      - generic [ref=e813]:
+        - generic [ref=e814]:
+          - heading "Incremental adoption" [level=3] [ref=e815]
+          - paragraph [ref=e816]: Each component is its own independently versioned package, so new components can be added alongside your existing code. No need to disrupt feature work with a huge rewrite⁠—you can start small and add more components one by one.
+        - generic [ref=e817]:
+          - heading "Detailed docs and TypeScript support" [level=3] [ref=e818]
+          - paragraph [ref=e819]: Radix documentation contains real-world examples, extensive API references, accessibility details, and full TypeScript support. All components share a similar API, creating a consistent developer experience. You will love working with Radix Primitives.
+    - generic [ref=e825]:
+      - generic [ref=e826]:
+        - generic [ref=e827]:
+          - generic [ref=e828]: An active and friendly community
+          - generic [ref=e829]: 👋
+        - heading "Join our fast-growing community" [level=2] [ref=e830]
+      - generic [ref=e831]:
+        - link [ref=e832] [cursor=pointer]:
+          - /url: https://bsky.app/profile/radix-ui.com
+          - heading "Bluesky" [level=3] [ref=e836]
+          - paragraph [ref=e837]: For announcements, updates, and general Radix tips.
+        - link [ref=e838] [cursor=pointer]:
+          - /url: https://discord.com/invite/7Xb99uG
+          - heading "Discord" [level=3] [ref=e842]
+          - paragraph [ref=e843]: To get involved in the community, ask questions, and share tips.
+        - link [ref=e844] [cursor=pointer]:
+          - /url: https://github.com/radix-ui
+          - heading "GitHub" [level=3] [ref=e848]
+          - paragraph [ref=e849]: To file issues, request features, and contribute, check out our GitHub.
+    - generic [ref=e854]:
+      - generic [ref=e855]:
+        - link "Radix Homepage" [ref=e856] [cursor=pointer]:
+          - /url: /
+        - heading [level=6] [ref=e865]:
+          - text: A project by
+          - link "WorkOS" [ref=e866] [cursor=pointer]:
+            - /url: https://workos.com
+          - text: .
+      - generic [ref=e867]:
+        - heading "Products" [level=6] [ref=e868]
+        - list [ref=e869]:
+          - listitem [ref=e870]:
+            - paragraph [ref=e871]:
+              - link "Themes" [ref=e872] [cursor=pointer]:
+                - /url: /
+          - listitem [ref=e873]:
+            - paragraph [ref=e874]:
+              - link "Primitives" [ref=e875] [cursor=pointer]:
+                - /url: /primitives
+          - listitem [ref=e876]:
+            - paragraph [ref=e877]:
+              - link "Colors" [ref=e878] [cursor=pointer]:
+                - /url: /colors
+          - listitem [ref=e879]:
+            - paragraph [ref=e880]:
+              - link "Icons" [ref=e881] [cursor=pointer]:
+                - /url: /icons
+      - generic [ref=e882]:
+        - heading "Docs" [level=6] [ref=e883]
+        - list [ref=e884]:
+          - listitem [ref=e885]:
+            - paragraph [ref=e886]:
+              - link "Introduction" [ref=e887] [cursor=pointer]:
+                - /url: /primitives/docs/overview/introduction
+          - listitem [ref=e888]:
+            - paragraph [ref=e889]:
+              - link "Styling" [ref=e890] [cursor=pointer]:
+                - /url: /primitives/docs/guides/styling
+          - listitem [ref=e891]:
+            - paragraph [ref=e892]:
+              - link "Accessibility" [ref=e893] [cursor=pointer]:
+                - /url: /primitives/docs/overview/accessibility
+          - listitem [ref=e894]:
+            - paragraph [ref=e895]:
+              - link "Releases" [ref=e896] [cursor=pointer]:
+                - /url: /primitives/docs/overview/releases
+      - generic [ref=e897]:
+        - heading "Community" [level=6] [ref=e898]
+        - list [ref=e899]:
+          - listitem [ref=e900]:
+            - paragraph [ref=e901]:
+              - link "GitHub" [ref=e902] [cursor=pointer]:
+                - /url: https://github.com/radix-ui
+          - listitem [ref=e905]:
+            - paragraph [ref=e906]:
+              - link "Bluesky" [ref=e907] [cursor=pointer]:
+                - /url: https://bsky.app/profile/radix-ui.com
+          - listitem [ref=e910]:
+            - paragraph [ref=e911]:
+              - link "Twitter" [ref=e912] [cursor=pointer]:
+                - /url: https://twitter.com/radix_ui
+          - listitem [ref=e915]:
+            - paragraph [ref=e916]:
+              - link "Discord" [ref=e917] [cursor=pointer]:
+                - /url: https://discord.com/invite/7Xb99uG
+  - alert [ref=e920]

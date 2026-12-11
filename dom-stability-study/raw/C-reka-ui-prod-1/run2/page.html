@@ -1,0 +1,268 @@
+<!DOCTYPE html><html lang="en"><head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width,initial-scale=1.0">
+    <link rel="preload" href="/fonts/pt-sans-latin.woff2" as="font" type="font/woff2" crossorigin="">
+    <style>
+        @font-face {
+            font-family: "PT Sans";
+            font-style: normal;
+            font-weight: 400;
+            font-display: optional;
+            src: url(/fonts/pt-sans-latin.woff2) format("woff2");
+            unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+        }
+    </style>
+    <script>
+        if (localStorage.getItem('darkMode') === 'true') {
+            document.documentElement.classList.add('dark')
+        }
+    </script>
+    <title>JavaScript Quiz: Free Online JS Test with Explanations</title>
+
+    <meta name="google-site-verification" content="TEwMy0ZxzZwM3MTo6AG9CqvBjBGz2kUw5eky0m484W4">
+    <meta name="description" content="Free online JavaScript quiz and test. 10 random JS questions with answers and a detailed explanation for each, including tricky interview questions.">
+    <meta name="author" content="Marko Denic">
+    <link rel="canonical" href="https://javascriptquiz.com/">
+    <meta property="og:title" content="JavaScript Quiz: Free Online JS Test with Explanations">
+    <meta property="og:description" content="Free online JavaScript quiz and test. 10 random JS questions with answers and a detailed explanation for each, including tricky interview questions.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="https://javascriptquiz.com/">
+    <meta property="og:image" content="https://javascriptquiz.com/og-image.png">
+    <meta property="og:site_name" content="JavaScript Quiz">
+    <meta name="twitter:card" content="summary_large_image">
+    <meta name="twitter:creator" content="@denicmarko">
+    <meta name="twitter:title" content="JavaScript Quiz: Free Online JS Test with Explanations">
+    <meta name="twitter:description" content="Free online JavaScript quiz and test. 10 random JS questions with answers and a detailed explanation for each, including tricky interview questions.">
+    <meta name="twitter:image" content="https://javascriptquiz.com/og-image.png">
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/favicon/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon/favicon-16x16.png">
+    <link rel="manifest" href="/favicon/site.webmanifest">
+
+    <script type="application/ld+json">{"@context":"https://schema.org","@graph":[{"@type":"WebSite","@id":"https://javascriptquiz.com/#website","url":"https://javascriptquiz.com/","name":"JavaScript Quiz"},{"@type":"WebPage","@id":"https://javascriptquiz.com/#webpage","url":"https://javascriptquiz.com/","inLanguage":"en","name":"JavaScript Quiz","isPartOf":{"@id":"https://javascriptquiz.com/#website"},"datePublished":"2020-08-23T20:12:54+00:00","description":"Free online JavaScript quiz and test. 10 random JS questions with answers and a detailed explanation for each, including tricky interview questions."}]}</script><link rel="stylesheet" href="/_astro/Layout.yXjjTtvm.css"><script defer="" data-domain="javascriptquiz.com" src="https://plausible.io/js/script.outbound-links.js"></script></head>
+<body>
+<noscript>
+    <div style="font-family:sans-serif;max-width:600px;margin:4rem auto;padding:2rem;text-align:center;line-height:1.7">
+        <h2 style="margin:0 0 1rem">JavaScript is disabled.</h2>
+        <p>Bit ironic for a JavaScript quiz, right? Enable JS in your browser settings and refresh the page to get started.</p>
+    </div>
+</noscript>
+
+<div class="flex justify-end items-center gap-3 px-[10px] pt-[10px]">
+    <a href="/about/" class="flex items-center" aria-label="About JavaScript Quiz">
+        <svg xmlns="http://www.w3.org/2000/svg" width="26" height="26" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="9"></circle>
+            <line x1="12" y1="8" x2="12.01" y2="8"></line>
+            <polyline points="11 12 12 12 12 16 13 16"></polyline>
+        </svg>
+    </a>
+    <button id="theme-toggle" class="flex bg-transparent border-none p-0 cursor-pointer text-inherit" aria-label="Toggle dark mode">
+        <svg class="dark:hidden" xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 3c0.132 0 .263 0 .393 0a7.5 7.5 0 0 0 7.92 12.446a9 9 0 1 1 -8.313 -12.454z"></path>
+        </svg>
+        <svg class="hidden dark:block" xmlns="http://www.w3.org/2000/svg" width="28" height="28" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" fill="none" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <circle cx="12" cy="12" r="4"></circle>
+            <path d="M3 12h1m8 -9v1m8 8h1m-9 8v1m-6.4 -15.4l.7 .7m12.1 -.7l-.7 .7m0 11.4l.7 .7m-12.1 -.7l-.7 .7"></path>
+        </svg>
+    </button>
+</div>
+
+<script type="module">var e=()=>{let e=document.documentElement.classList.toggle(`dark`);localStorage.setItem(`darkMode`,String(e))};document.getElementById(`theme-toggle`).addEventListener(`click`,e),document.addEventListener(`keydown`,t=>{t.key===`d`&&!t.target.matches(`input, textarea, [contenteditable]`)&&e()});</script>
+<div id="ad-banner" class="flex justify-center px-4">
+    <div class="flex items-center gap-3 bg-[var(--card)] border border-[var(--border)] rounded-lg shadow-sm px-4 py-3 max-w-[650px] w-full text-sm">
+        <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4 shrink-0 text-[var(--primary)]" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="m3 11 18-5v12L3 14v-3z"></path>
+            <path d="M11.6 16.8a3 3 0 1 1-5.8-1.6"></path>
+        </svg>
+
+        <a href="/sponsorship/" class="flex-1 hover:opacity-80 transition-opacity">
+            Your product could be here, in front of thousands of JavaScript developers.
+            <span class="font-semibold underline underline-offset-2">Sponsor this spot →</span>
+        </a>
+
+        <button onclick="document.getElementById('ad-banner').remove()" class="shrink-0 bg-transparent border-none p-0 cursor-pointer text-[var(--muted-text)] hover:text-[var(--text)] transition-colors" aria-label="Dismiss">
+            <svg xmlns="http://www.w3.org/2000/svg" class="w-4 h-4" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+                <line x1="18" y1="6" x2="6" y2="18"></line>
+                <line x1="6" y1="6" x2="18" y2="18"></line>
+            </svg>
+        </button>
+    </div>
+</div>
+
+<header class="tac pt-6">
+    <h1>JavaScript Quiz</h1>
+</header>
+
+<main class="w-full max-w-[650px] mx-auto px-[1em]">
+    
+    <p class="text-center text-[var(--muted-text)] -mt-6 mb-8 leading-relaxed">
+        10 random questions. Pick an answer, then read why it's correct.
+    </p>
+
+    <div class="quiz-slot">
+        <style>astro-island,astro-slot,astro-static-slot{display:contents}</style><script>(function(){let e=async e=>{await(await e())()};(self.Astro||(self.Astro={})).only=e,window.dispatchEvent(new Event(`astro:only`))})();</script><script>(function(){function e(t){"@babel/helpers - typeof";return e=typeof Symbol==`function`&&typeof Symbol.iterator==`symbol`?function(e){return typeof e}:function(e){return e&&typeof Symbol==`function`&&e.constructor===Symbol&&e!==Symbol.prototype?`symbol`:typeof e},e(t)}function t(t,n){if(e(t)!=`object`||!t)return t;var r=t[Symbol.toPrimitive];if(r!==void 0){var i=r.call(t,n||`default`);if(e(i)!=`object`)return i;throw TypeError(`@@toPrimitive must return a primitive value.`)}return(n===`string`?String:Number)(t)}function n(n){var r=t(n,`string`);return e(r)==`symbol`?r:r+``}function r(e,t,r){return(t=n(t))in e?Object.defineProperty(e,t,{value:r,enumerable:!0,configurable:!0,writable:!0}):e[t]=r,e}let i=/* @__PURE__ */ new Set([`__proto__`,`constructor`,`prototype`]);{let e={0:e=>a(e),1:e=>n(e),2:e=>new RegExp(e),3:e=>new Date(e),4:e=>new Map(n(e)),5:e=>new Set(n(e)),6:e=>BigInt(e),7:e=>new URL(e),8:e=>new Uint8Array(e),9:e=>new Uint16Array(e),10:e=>new Uint32Array(e),11:e=>1/0*e},t=t=>{let[n,r]=t;return n in e?e[n](r):void 0},n=e=>e.map(t),a=e=>typeof e!=`object`||!e?e:Object.fromEntries(Object.entries(e).map(([e,n])=>[e,t(n)]));class o extends HTMLElement{constructor(...e){super(...e),r(this,`Component`,void 0),r(this,`hydrator`,void 0),r(this,`hydrate`,async()=>{var e;if(!this.hydrator||!this.isConnected)return;let t=(e=this.parentElement)==null?void 0:e.closest(`astro-island[ssr]`);if(t){t.addEventListener(`astro:hydrate`,this.hydrate,{once:!0});return}let n=this.querySelectorAll(`astro-slot`),r={},i=this.querySelectorAll(`template[data-astro-template]`);for(let e of i){let t=e.closest(this.tagName);t!=null&&t.isSameNode(this)&&(r[e.getAttribute(`data-astro-template`)||`default`]=e.innerHTML,e.remove())}for(let e of n){let t=e.closest(this.tagName);t!=null&&t.isSameNode(this)&&(r[e.getAttribute(`name`)||`default`]=e.innerHTML)}let o;try{o=this.hasAttribute(`props`)?a(JSON.parse(this.getAttribute(`props`))):{}}catch(e){let t=this.getAttribute(`component-url`)||`<unknown>`,n=this.getAttribute(`component-export`);throw n&&(t+=` (export ${n})`),console.error(`[hydrate] Error parsing props for component ${t}`,this.getAttribute(`props`),e),e}await this.hydrator(this)(this.Component,o,r,{client:this.getAttribute(`client`)}),this.removeAttribute(`ssr`),this.dispatchEvent(new CustomEvent(`astro:hydrate`))}),r(this,`unmount`,()=>{this.isConnected||this.dispatchEvent(new CustomEvent(`astro:unmount`))})}disconnectedCallback(){document.removeEventListener(`astro:after-swap`,this.unmount),document.addEventListener(`astro:after-swap`,this.unmount,{once:!0})}connectedCallback(){if(!this.hasAttribute(`await-children`)||document.readyState===`interactive`||document.readyState===`complete`)this.childrenConnectedCallback();else{let e=()=>{document.removeEventListener(`DOMContentLoaded`,e),t.disconnect(),this.childrenConnectedCallback()},t=new MutationObserver(()=>{var t;((t=this.lastChild)==null?void 0:t.nodeType)===Node.COMMENT_NODE&&this.lastChild.nodeValue===`astro:end`&&(this.lastChild.remove(),e())});t.observe(this,{childList:!0}),document.addEventListener(`DOMContentLoaded`,e)}}async childrenConnectedCallback(){let e=this.getAttribute(`before-hydration-url`);e&&await import(e),this.start()}getRetryImportUrl(e){let t=new URL(e,document.baseURI);return t.searchParams.set(`astro-retry`,Date.now().toString()),t.toString()}async importWithRetry(e){try{return await import(e)}catch(t){return await new Promise(e=>setTimeout(e,1e3)),import(this.getRetryImportUrl(e))}}handleHydrationError(e){let t=this.getAttribute(`component-url`),n=new CustomEvent(`astro:hydration-error`,{cancelable:!0,bubbles:!0,composed:!0,detail:{error:e,componentUrl:t}});this.dispatchEvent(n)&&console.error(`[astro-island] Error hydrating ${t}`,e)}async start(){let e=JSON.parse(this.getAttribute(`opts`)),t=this.getAttribute(`client`);if(Astro[t]===void 0)window.addEventListener(`astro:${t}`,()=>this.start(),{once:!0});else try{await Astro[t](async()=>{let e=this.getAttribute(`renderer-url`);try{let[t,{default:n}]=await Promise.all([this.importWithRetry(this.getAttribute(`component-url`)),e?this.importWithRetry(e):Promise.resolve({default:()=>()=>{}})]),r=this.getAttribute(`component-export`)||`default`;if(r.includes(`.`)){this.Component=t;for(let e of r.split(`.`)){if(i.has(e)||!this.Component||typeof this.Component!=`object`&&typeof this.Component!=`function`||!Object.hasOwn(this.Component,e))throw Error(`Invalid component export path: ${r}`);this.Component=this.Component[e]}}else{if(i.has(r))throw Error(`Invalid component export path: ${r}`);this.Component=t[r]}return this.hydrator=n,this.hydrate}catch(e){return this.handleHydrationError(e),()=>{}}},e,this)}catch(e){this.handleHydrationError(e)}}attributeChangedCallback(){this.hydrate()}}r(o,`observedAttributes`,[`props`]),customElements.get(`astro-island`)||customElements.define(`astro-island`,o)}})();</script><astro-island uid="Z1GvmWy" component-url="/_astro/Quiz.CNrtd_Kr.js" component-export="default" renderer-url="/_astro/client.0QFROk2K.js" props="{&quot;src&quot;:[0,&quot;/quiz/all.json&quot;]}" client="only" opts="{&quot;name&quot;:&quot;Quiz&quot;,&quot;value&quot;:&quot;vue&quot;}" data-v-app=""><div class="max-w-[650px] mx-auto flex-1 shrink-0"><div><div class="rounded-xl border border-[var(--border)] bg-[var(--card)] shadow-sm mb-2 overflow-hidden"><div class="px-4 py-2.5 border-b border-[var(--border)] flex items-center gap-2"><button class="inline-flex items-center justify-center w-7 h-7 rounded-md text-[var(--primary)] transition-colors hover:bg-[var(--muted)] disabled:opacity-30 disabled:cursor-not-allowed" disabled="" aria-label="Previous question"><svg viewBox="0 0 20 20" fill="currentColor" class="w-4 h-4"><path fill-rule="evenodd" d="M9.707 16.707a1 1 0 01-1.414 0l-6-6a1 1 0 010-1.414l6-6a1 1 0 011.414 1.414L5.414 9H17a1 1 0 110 2H5.414l4.293 4.293a1 1 0 010 1.414z" clip-rule="evenodd"></path></svg></button><span class="text-sm font-medium text-[var(--muted-text)] tabular-nums">1/10</span><button class="inline-flex items-center justify-center w-7 h-7 rounded-md text-[var(--primary)] transition-colors hover:bg-[var(--muted)] disabled:opacity-30 disabled:cursor-not-allowed" disabled="" aria-label="Next question"><svg viewBox="0 0 20 20" fill="currentColor" class="w-4 h-4"><path fill-rule="evenodd" d="M10.293 3.293a1 1 0 011.414 0l6 6a1 1 0 010 1.414l-6 6a1 1 0 01-1.414-1.414L14.586 11H3a1 1 0 110-2h11.586l-4.293-4.293a1 1 0 010-1.414z" clip-rule="evenodd"></path></svg></button><!----></div><div class="px-5 py-4 text-base font-medium leading-relaxed">Do you know what will be the output of this code?</div><div class="mx-4 mb-3 rounded-lg overflow-hidden ring-1 ring-[#3a3a3a]"><div class="flex items-center gap-1.5 px-4 py-2.5 bg-[#323232]"><div class="w-3 h-3 rounded-full bg-[#FF5F56]"></div><div class="w-3 h-3 rounded-full bg-[#FFBD2E]"></div><div class="w-3 h-3 rounded-full bg-[#27C93F]"></div><span class="ml-auto text-[11px] text-[#b4b4bb] font-mono tracking-wide select-none">JavaScript</span></div><div class="code-sample bg-[#272822]"><pre class="shiki monokai" style="background-color:#272822;color:#F8F8F2" tabindex="0"><code><span class="line"><span style="color:#66D9EF;font-style:italic">Promise</span><span style="color:#F8F8F2">.</span><span style="color:#A6E22E">resolve</span><span style="color:#F8F8F2">(</span><span style="color:#AE81FF">1</span><span style="color:#F8F8F2">)</span></span>
+<span class="line"><span style="color:#F8F8F2">  .</span><span style="color:#A6E22E">then</span><span style="color:#F8F8F2">((</span><span style="color:#FD971F;font-style:italic">x</span><span style="color:#F8F8F2">) </span><span style="color:#66D9EF;font-style:italic">=&gt;</span><span style="color:#F8F8F2"> x </span><span style="color:#F92672">+</span><span style="color:#AE81FF"> 1</span><span style="color:#F8F8F2">)</span></span>
+<span class="line"><span style="color:#F8F8F2">  .</span><span style="color:#A6E22E">then</span><span style="color:#F8F8F2">((</span><span style="color:#FD971F;font-style:italic">x</span><span style="color:#F8F8F2">) </span><span style="color:#66D9EF;font-style:italic">=&gt;</span><span style="color:#F8F8F2"> {</span></span>
+<span class="line"><span style="color:#F8F8F2">    x </span><span style="color:#F92672">*</span><span style="color:#AE81FF"> 2</span><span style="color:#F8F8F2">;</span></span>
+<span class="line"><span style="color:#F8F8F2">  })</span></span>
+<span class="line"><span style="color:#F8F8F2">  .</span><span style="color:#A6E22E">then</span><span style="color:#F8F8F2">((</span><span style="color:#FD971F;font-style:italic">x</span><span style="color:#F8F8F2">) </span><span style="color:#66D9EF;font-style:italic">=&gt;</span><span style="color:#F8F8F2"> console.</span><span style="color:#A6E22E">log</span><span style="color:#F8F8F2">(x));</span></span></code></pre></div></div><div class="p-3 flex flex-col gap-2"><button class="w-full px-4 py-2.5 text-base text-center rounded-lg border transition duration-150 enabled:active:scale-[0.98] disabled:cursor-not-allowed bg-[var(--card)] text-[var(--text)] border-[var(--border)] hover:border-[var(--primary)] hover:bg-[var(--muted)] cursor-pointer">4</button><button class="w-full px-4 py-2.5 text-base text-center rounded-lg border transition duration-150 enabled:active:scale-[0.98] disabled:cursor-not-allowed bg-[var(--card)] text-[var(--text)] border-[var(--border)] hover:border-[var(--primary)] hover:bg-[var(--muted)] cursor-pointer">2</button><button class="w-full px-4 py-2.5 text-base text-center rounded-lg border transition duration-150 enabled:active:scale-[0.98] disabled:cursor-not-allowed bg-[var(--card)] text-[var(--text)] border-[var(--border)] hover:border-[var(--primary)] hover:bg-[var(--muted)] cursor-pointer">undefined</button><button class="w-full px-4 py-2.5 text-base text-center rounded-lg border transition duration-150 enabled:active:scale-[0.98] disabled:cursor-not-allowed bg-[var(--card)] text-[var(--text)] border-[var(--border)] hover:border-[var(--primary)] hover:bg-[var(--muted)] cursor-pointer">NaN</button></div></div></div><!----><!----><!----><!----><!----><!----><!----><!----><!----><!----></div></astro-island>
+    </div>
+
+    <section class="mt-12">
+        <h2 class="text-xl font-semibold mb-3">Quiz by topic</h2>
+        <ul class="list-none p-0 m-0 grid grid-cols-1 sm:grid-cols-2 gap-2">
+    <li>
+            <a href="/topics/basics/" class="flex flex-col h-full rounded-xl border border-[var(--border)] bg-[var(--card)] px-4 py-3 transition-colors hover:border-[var(--primary)] hover:bg-[var(--muted)]">
+                <span class="font-semibold">Basics</span>
+                <span class="text-sm text-[var(--muted-text)]">
+                    19 questions
+                </span>
+            </a>
+        </li><li>
+            <a href="/topics/type-coercion/" class="flex flex-col h-full rounded-xl border border-[var(--border)] bg-[var(--card)] px-4 py-3 transition-colors hover:border-[var(--primary)] hover:bg-[var(--muted)]">
+                <span class="font-semibold">Type Coercion</span>
+                <span class="text-sm text-[var(--muted-text)]">
+                    12 questions
+                </span>
+            </a>
+        </li><li>
+            <a href="/topics/closures/" class="flex flex-col h-full rounded-xl border border-[var(--border)] bg-[var(--card)] px-4 py-3 transition-colors hover:border-[var(--primary)] hover:bg-[var(--muted)]">
+                <span class="font-semibold">Closures</span>
+                <span class="text-sm text-[var(--muted-text)]">
+                    7 questions
+                </span>
+            </a>
+        </li><li>
+            <a href="/topics/scope-and-hoisting/" class="flex flex-col h-full rounded-xl border border-[var(--border)] bg-[var(--card)] px-4 py-3 transition-colors hover:border-[var(--primary)] hover:bg-[var(--muted)]">
+                <span class="font-semibold">Scope &amp; Hoisting</span>
+                <span class="text-sm text-[var(--muted-text)]">
+                    15 questions
+                </span>
+            </a>
+        </li><li>
+            <a href="/topics/this-keyword/" class="flex flex-col h-full rounded-xl border border-[var(--border)] bg-[var(--card)] px-4 py-3 transition-colors hover:border-[var(--primary)] hover:bg-[var(--muted)]">
+                <span class="font-semibold">this</span>
+                <span class="text-sm text-[var(--muted-text)]">
+                    7 questions
+                </span>
+            </a>
+        </li><li>
+            <a href="/topics/promises-and-async/" class="flex flex-col h-full rounded-xl border border-[var(--border)] bg-[var(--card)] px-4 py-3 transition-colors hover:border-[var(--primary)] hover:bg-[var(--muted)]">
+                <span class="font-semibold">Promises &amp; Async</span>
+                <span class="text-sm text-[var(--muted-text)]">
+                    12 questions
+                </span>
+            </a>
+        </li><li>
+            <a href="/topics/objects/" class="flex flex-col h-full rounded-xl border border-[var(--border)] bg-[var(--card)] px-4 py-3 transition-colors hover:border-[var(--primary)] hover:bg-[var(--muted)]">
+                <span class="font-semibold">Objects</span>
+                <span class="text-sm text-[var(--muted-text)]">
+                    12 questions
+                </span>
+            </a>
+        </li><li>
+            <a href="/topics/arrays/" class="flex flex-col h-full rounded-xl border border-[var(--border)] bg-[var(--card)] px-4 py-3 transition-colors hover:border-[var(--primary)] hover:bg-[var(--muted)]">
+                <span class="font-semibold">Arrays</span>
+                <span class="text-sm text-[var(--muted-text)]">
+                    11 questions
+                </span>
+            </a>
+        </li><li>
+            <a href="/topics/functions/" class="flex flex-col h-full rounded-xl border border-[var(--border)] bg-[var(--card)] px-4 py-3 transition-colors hover:border-[var(--primary)] hover:bg-[var(--muted)]">
+                <span class="font-semibold">Functions</span>
+                <span class="text-sm text-[var(--muted-text)]">
+                    13 questions
+                </span>
+            </a>
+        </li><li>
+            <a href="/topics/classes-and-prototypes/" class="flex flex-col h-full rounded-xl border border-[var(--border)] bg-[var(--card)] px-4 py-3 transition-colors hover:border-[var(--primary)] hover:bg-[var(--muted)]">
+                <span class="font-semibold">Classes &amp; Prototypes</span>
+                <span class="text-sm text-[var(--muted-text)]">
+                    8 questions
+                </span>
+            </a>
+        </li><li>
+            <a href="/topics/es6/" class="flex flex-col h-full rounded-xl border border-[var(--border)] bg-[var(--card)] px-4 py-3 transition-colors hover:border-[var(--primary)] hover:bg-[var(--muted)]">
+                <span class="font-semibold">ES6+</span>
+                <span class="text-sm text-[var(--muted-text)]">
+                    10 questions
+                </span>
+            </a>
+        </li><li>
+            <a href="/topics/strings/" class="flex flex-col h-full rounded-xl border border-[var(--border)] bg-[var(--card)] px-4 py-3 transition-colors hover:border-[var(--primary)] hover:bg-[var(--muted)]">
+                <span class="font-semibold">Strings</span>
+                <span class="text-sm text-[var(--muted-text)]">
+                    7 questions
+                </span>
+            </a>
+        </li><li>
+            <a href="/topics/numbers/" class="flex flex-col h-full rounded-xl border border-[var(--border)] bg-[var(--card)] px-4 py-3 transition-colors hover:border-[var(--primary)] hover:bg-[var(--muted)]">
+                <span class="font-semibold">Numbers</span>
+                <span class="text-sm text-[var(--muted-text)]">
+                    7 questions
+                </span>
+            </a>
+        </li><li>
+            <a href="/topics/types/" class="flex flex-col h-full rounded-xl border border-[var(--border)] bg-[var(--card)] px-4 py-3 transition-colors hover:border-[var(--primary)] hover:bg-[var(--muted)]">
+                <span class="font-semibold">Types &amp; typeof</span>
+                <span class="text-sm text-[var(--muted-text)]">
+                    7 questions
+                </span>
+            </a>
+        </li>
+</ul>
+    </section>
+
+    <section class="mt-12 mb-8">
+        <h2 class="text-xl font-semibold mb-3">Preparing for an interview?</h2>
+        <p class="leading-relaxed">
+            See all 100 questions with answers on one page:
+            <a href="/javascript-interview-questions/" class="underlined">JavaScript interview questions and answers</a>.
+        </p>
+    </section>
+
+</main>
+
+<footer class="footer">
+    <div class="pb-1">
+        <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" width="250" height="54" viewBox="0 0 250 54" version="1.1" class="mx-auto">
+            <g stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+                <g transform="translate(-130.000000, -73.000000)">
+                    <g transform="translate(130.000000, 73.000000)">
+                        <rect stroke="#FF6154" stroke-width="1" fill="#FFFFFF" x="0.5" y="0.5" width="249" height="53" rx="10"></rect>
+                        <text font-family="Helvetica-Bold, Helvetica" font-size="9" font-weight="bold" fill="#FF6154">
+                            <tspan x="53" y="20">PRODUCT HUNT</tspan>
+                        </text>
+                        <text font-family="Helvetica-Bold, Helvetica" font-size="16" font-weight="bold" fill="#FF6154">
+                            <tspan x="52" y="40">#2 Product of the Day</tspan>
+                        </text>
+
+                        <g transform="translate(17.000000, 13.000000)"><path d="M4.33,16.364 L0.328,24.9 C0.202,25.158 0.335,25.32 0.755,25.24 L4.013,24.532 C4.07755234,24.5094173 4.14861896,24.5149617 4.20888789,24.5472826 C4.26915683,24.5796035 4.31309537,24.6357337 4.33,24.702 L5.797,27.709 C5.937,28.033 6.099,28.099 6.225,27.842 L10.485,18.908 L4.33,16.364 Z M16.67,16.364 L20.672,24.9 C20.805,25.158 20.665,25.32 20.245,25.24 L16.987,24.532 C16.9224353,24.5100506 16.8516562,24.5158869 16.7915589,24.5481157 C16.7314616,24.5803445 16.687439,24.6360738 16.67,24.702 L15.203,27.709 C15.063,28.033 14.908,28.099 14.775,27.842 L10.515,18.908 L16.67,16.364 Z" fill="#DE7818" fill-rule="nonzero"></path><path d="M9.298,21.392 C9.298,21.399 9.284,21.392 9.269,21.392 C7.03578049,21.1442528 4.94208026,20.1826237 3.299,18.65 C3.291,18.642 3.269,18.635 3.276,18.627 L3.46,18.237 C3.468,18.222 3.482,18.259 3.49,18.267 C5.067,19.733 7.257,20.655 9.497,20.927 C9.505,20.927 9.52,20.927 9.52,20.935 L9.298,21.392 Z" fill="#B35454"></path><circle fill="#9B9B9B" cx="10.5" cy="10.489" r="10.489"></circle><circle fill="#949494" cx="10.5" cy="10.489" r="9.045"></circle><circle fill="#B6B6B6" cx="10.75" cy="10.75" r="8.75"></circle><path d="M7.19,9.018 L7.19,9.054 L9.159,9.054 L9.159,9.013 C9.159,8.315 9.663,7.823 10.389,7.823 C11.086,7.823 11.544,8.239 11.544,8.86 C11.544,9.358 11.227,9.786 9.984,10.934 L7.314,13.448 L7.314,14.884 L13.741,14.884 L13.741,13.208 L10.178,13.208 L10.178,13.097 L11.573,11.813 C13.073,10.477 13.623,9.645 13.623,8.708 C13.623,7.214 12.358,6.2 10.465,6.2 C8.503,6.2 7.19,7.337 7.19,9.018 Z" fill="#EFEFEF"></path><path d="M12.97,3.089 C16.3260745,3.89113363 18.7213186,6.85251327 18.8041673,10.3021205 C18.8870161,13.7517278 16.6366978,16.8246793 13.323,17.787 C15.358,16.232 16.707,13.578 16.707,10.563 C16.707,7.379 15.203,4.6 12.969,3.089 L12.97,3.089 Z" fill-opacity="0.2" fill="#FFFFFF"></path><path d="M11.702,21.392 C11.709,21.399 11.724,21.392 11.731,21.392 C14.024,21.104 16.131,20.182 17.717,18.664 C17.724,18.657 17.746,18.65 17.739,18.642 L17.554,18.252 C17.547,18.237 17.532,18.274 17.524,18.281 C15.947,19.748 13.751,20.655 11.503,20.927 C11.495,20.927 11.48,20.927 11.48,20.935 L11.702,21.392 Z" fill="#B35454"></path></g>
+                    </g>
+                </g>
+            </g>
+        </svg>
+    </div>
+
+    <div class="pb-1">
+        Made by <a class="decoration relative" href="https://markodenic.com" target="_blank">Marko</a> &amp; Oliver
+    </div>
+
+    <nav class="pb-1 footer-links" aria-label="More from the authors">
+        <a class="decoration relative" href="https://markodenic.tech/modern-html-css/">Modern HTML &amp; CSS</a>
+        <a class="decoration relative" href="https://freecodetools.org">Free Code Tools</a>
+        <a class="decoration relative" href="https://tech-blogs.dev">Tech Blogs</a>
+        <a class="decoration relative" href="https://web-dev-resources.com">Web Development Resources</a>
+        <a class="decoration relative" href="https://markodenic.com/tools/buttons-generator/">CSS Button Generator</a>
+    </nav>
+
+    <nav class="pb-1 footer-links" aria-label="Site">
+        <a class="decoration relative" href="/">Quiz</a>
+        <a class="decoration relative" href="/javascript-interview-questions/">Interview Questions</a>
+        <a class="decoration relative" href="/about/">About</a>
+        <a class="decoration relative" href="/sponsorship/">Sponsor JavaScript Quiz</a>
+    </nav>
+</footer>
+
+<!----><div class="fixed inset-0 z-[99] flex items-start justify-center pt-[12vh] px-4 pointer-events-none overflow-y-auto"><!----></div></body></html>

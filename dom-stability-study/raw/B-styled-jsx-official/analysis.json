@@ -1,0 +1,998 @@
+{
+ "analysis_version": 1,
+ "site_id": "B-styled-jsx-official",
+ "url": "https://github.com/vercel/styled-jsx",
+ "group": "B",
+ "status": "ok",
+ "run3_status": "not_spa",
+ "runs": {
+  "run1": {
+   "page": {
+    "cls": {
+     "elements": 4241,
+     "elements_with_class": 3462,
+     "tokens_inst": 5174,
+     "tokens_uniq": 471,
+     "hash_inst": 850,
+     "hash_inst_ratio": 0.16428295322767686,
+     "hash_uniq": 204,
+     "hash_uniq_ratio": 0.43312101910828027,
+     "library_inst": 0,
+     "library_inst_ratio": 0,
+     "library_uniq": 0,
+     "library_uniq_ratio": 0,
+     "atomic_inst": 524,
+     "atomic_inst_ratio": 0.10127560881329725,
+     "atomic_uniq": 43,
+     "atomic_uniq_ratio": 0.09129511677282377,
+     "semantic_inst": 3800,
+     "semantic_inst_ratio": 0.734441437959026,
+     "semantic_uniq": 224,
+     "semantic_uniq_ratio": 0.47558386411889597,
+     "subrules": {
+      "semantic:other": 3800,
+      "hash:cssmod-local__hash": 472,
+      "hash:hash5-suffix": 228,
+      "atomic:bs/vuetify/quasar-util": 207,
+      "atomic:tw-value": 176,
+      "hash:cssmod-webpack": 122,
+      "atomic:tw-prefix-keyword": 115,
+      "atomic:tw-keyword": 26,
+      "hash:cssmod-lightningcss": 22,
+      "hash:cssmod-triple-underscore": 6
+     }
+    },
+    "id": {
+     "elements_with_id": 131,
+     "auto": 36,
+     "semantic": 95,
+     "auto_ratio": 0.2748091603053435,
+     "semantic_ratio": 0.7251908396946565,
+     "subrules": {
+      "semantic:other": 66,
+      "auto:react-useid-underscore(19.2+)": 34,
+      "auto:uuid": 2,
+      "semantic:counter-suffix": 29
+     }
+    },
+    "inter": {
+     "visible": 382,
+     "invisible": 109,
+     "standard": 382,
+     "fake_buttons": 0,
+     "ax_known": 382,
+     "ax_ignored": 0,
+     "ax_ignored_reasons": {},
+     "fake_ratio": 0,
+     "testid_ratio": 0.01832460732984293,
+     "testid_ext_ratio": 0.01832460732984293,
+     "named_ratio": 0.9947643979057592,
+     "btnlink": 379,
+     "btnlink_nameless": 0,
+     "btnlink_nameless_ratio": 0,
+     "nameless_btnlink_of_interactive": 0,
+     "fake_generic": 0,
+     "fake_generic_ratio": 0,
+     "id_ratio": 0.14136125654450263,
+     "nonauto_id_ratio": 0.13612565445026178,
+     "nonhash_class_ratio": 0.6858638743455497,
+     "semantic_class_ratio": 0.6858638743455497,
+     "any_class_ratio": 0.7879581151832461,
+     "links": 314,
+     "link_href_ratio": 1,
+     "shadow_ratio": 0,
+     "namesrc_aria-label": 0.37105263157894736,
+     "namesrc_aria-labelledby": 0.007894736842105263,
+     "namesrc_contents": 0.6210526315789474,
+     "namesrc_title": 0,
+     "namesrc_alt": 0,
+     "namesrc_label": 0,
+     "namesrc_placeholder": 0,
+     "namesrc_value/implicit": 0,
+     "namesrc_other": 0,
+     "namesrc_raw": {
+      "contents": 236,
+      "aria-label": 141,
+      "aria-labelledby": 3
+     }
+    }
+   },
+   "skel": {
+    "cls": {
+     "elements": 834,
+     "elements_with_class": 700,
+     "tokens_inst": 1078,
+     "tokens_uniq": 256,
+     "hash_inst": 726,
+     "hash_inst_ratio": 0.673469387755102,
+     "hash_uniq": 149,
+     "hash_uniq_ratio": 0.58203125,
+     "library_inst": 0,
+     "library_inst_ratio": 0,
+     "library_uniq": 0,
+     "library_uniq_ratio": 0,
+     "atomic_inst": 92,
+     "atomic_inst_ratio": 0.08534322820037106,
+     "atomic_uniq": 20,
+     "atomic_uniq_ratio": 0.078125,
+     "semantic_inst": 260,
+     "semantic_inst_ratio": 0.24118738404452691,
+     "semantic_uniq": 87,
+     "semantic_uniq_ratio": 0.33984375,
+     "subrules": {
+      "hash:cssmod-local__hash": 435,
+      "semantic:other": 260,
+      "hash:hash5-suffix": 164,
+      "hash:cssmod-webpack": 121,
+      "atomic:tw-value": 58,
+      "atomic:tw-keyword": 19,
+      "atomic:bs/vuetify/quasar-util": 11,
+      "hash:cssmod-triple-underscore": 6,
+      "atomic:tw-prefix-keyword": 4
+     }
+    },
+    "id": {
+     "elements_with_id": 27,
+     "auto": 25,
+     "semantic": 2,
+     "auto_ratio": 0.9259259259259259,
+     "semantic_ratio": 0.07407407407407407,
+     "subrules": {
+      "auto:react-useid-underscore(19.2+)": 25,
+      "semantic:other": 2
+     }
+    },
+    "inter": {
+     "visible": 71,
+     "invisible": 67,
+     "standard": 71,
+     "fake_buttons": 0,
+     "ax_known": 71,
+     "ax_ignored": 0,
+     "ax_ignored_reasons": {},
+     "fake_ratio": 0,
+     "testid_ratio": 0.056338028169014086,
+     "testid_ext_ratio": 0.056338028169014086,
+     "named_ratio": 1,
+     "btnlink": 71,
+     "btnlink_nameless": 0,
+     "btnlink_nameless_ratio": 0,
+     "nameless_btnlink_of_interactive": 0,
+     "fake_generic": 0,
+     "fake_generic_ratio": 0,
+     "id_ratio": 0.014084507042253521,
+     "nonauto_id_ratio": 0,
+     "nonhash_class_ratio": 0.5070422535211268,
+     "semantic_class_ratio": 0.5070422535211268,
+     "any_class_ratio": 1,
+     "links": 62,
+     "link_href_ratio": 1,
+     "shadow_ratio": 0,
+     "namesrc_aria-label": 0.07042253521126761,
+     "namesrc_aria-labelledby": 0.014084507042253521,
+     "namesrc_contents": 0.9154929577464789,
+     "namesrc_title": 0,
+     "namesrc_alt": 0,
+     "namesrc_label": 0,
+     "namesrc_placeholder": 0,
+     "namesrc_value/implicit": 0,
+     "namesrc_other": 0,
+     "namesrc_raw": {
+      "aria-label": 5,
+      "contents": 65,
+      "aria-labelledby": 1
+     }
+    }
+   },
+   "ax_method": "cdp",
+   "skeleton": {
+    "roots": [
+     {
+      "rule": "landmark:header",
+      "tag": "header",
+      "c": "root__q6pgdo HeaderMktg header-logged-out fullWidth__R5BAbe",
+      "ic": 10
+     },
+     {
+      "rule": "class:nav",
+      "tag": "header",
+      "c": "GlobalNav appHeader__6OmbvL prc-Stack-Stack-UQ9k6",
+      "ic": 8
+     },
+     {
+      "rule": "class:layout",
+      "tag": "header",
+      "c": "prc-PageLayout-Header-0of-R tmp-px-3 tmp-px-lg-5",
+      "ic": 4
+     },
+     {
+      "rule": "landmark:nav",
+      "tag": "nav",
+      "c": "prc-components-UnderlineWrapper-eT-Yj prc-UnderlineNav-UnderlineWrapper-GWONT Un",
+      "ic": 3
+     },
+     {
+      "rule": "class:menu",
+      "tag": "button",
+      "c": "prc-Button-ButtonBase-9n-Xk ActionMenu_Button__Q94vxS",
+      "ic": 1
+     },
+     {
+      "rule": "class:layout",
+      "tag": "div",
+      "c": "prc-PageLayout-PaneWrapper-pHPop pr-2",
+      "ic": 36
+     },
+     {
+      "rule": "landmark:nav",
+      "tag": "nav",
+      "c": "",
+      "ic": 9
+     }
+    ],
+    "guards": [
+     {
+      "rule": "class:layout",
+      "reason": "area=0.99",
+      "tag": "div",
+      "c": "prc-PageLayout-PageLayoutRoot--KH-d"
+     },
+     {
+      "rule": "class:layout",
+      "reason": "area=0.99",
+      "tag": "div",
+      "c": "prc-PageLayout-PageLayoutWrapper-2BhU2"
+     },
+     {
+      "rule": "class:layout",
+      "reason": "area=0.99",
+      "tag": "div",
+      "c": "prc-PageLayout-PageLayoutContent-BneH9"
+     },
+     {
+      "rule": "class:layout",
+      "reason": "area=0.99",
+      "tag": "div",
+      "c": "prc-PageLayout-ContentWrapper-gR9eG"
+     },
+     {
+      "rule": "class:layout",
+      "reason": "area=0.99",
+      "tag": "div",
+      "c": "prc-PageLayout-Content-xWL-A"
+     },
+     {
+      "rule": "class:layout",
+      "reason": "area=0.88",
+      "tag": "div",
+      "c": "prc-PageLayout-PageLayoutRoot--KH-d container-xl"
+     },
+     {
+      "rule": "class:layout",
+      "reason": "area=0.88",
+      "tag": "div",
+      "c": "prc-PageLayout-PageLayoutWrapper-2BhU2"
+     },
+     {
+      "rule": "class:layout",
+      "reason": "area=0.87",
+      "tag": "div",
+      "c": "prc-PageLayout-PageLayoutContent-BneH9"
+     },
+     {
+      "rule": "class:layout",
+      "reason": "area=0.65",
+      "tag": "div",
+      "c": "prc-PageLayout-ContentWrapper-gR9eG"
+     },
+     {
+      "rule": "class:layout",
+      "reason": "area=0.65",
+      "tag": "div",
+      "c": "prc-PageLayout-Content-xWL-A"
+     }
+    ],
+    "rules": [
+     "class:layout",
+     "class:menu",
+     "class:nav",
+     "landmark:header",
+     "landmark:nav"
+    ],
+    "interactive_share": 0.18586387434554974,
+    "elements": 834
+   },
+   "counts": {
+    "elements": 4241,
+    "shadowRoots": 32,
+    "iframes": 0,
+    "svgInternalSkipped": 363,
+    "truncated": false,
+    "closedShadowHint": 1
+   },
+   "doc_h": 24586,
+   "meta": {
+    "networkidle_reached": true,
+    "http_status": 200,
+    "screenshot_mode": "viewport(doc_h>8000)",
+    "url_final": "https://github.com/vercel/styled-jsx",
+    "ax_missing": 0
+   }
+  },
+  "run2": {
+   "page": {
+    "cls": {
+     "elements": 4241,
+     "elements_with_class": 3462,
+     "tokens_inst": 5174,
+     "tokens_uniq": 471,
+     "hash_inst": 850,
+     "hash_inst_ratio": 0.16428295322767686,
+     "hash_uniq": 204,
+     "hash_uniq_ratio": 0.43312101910828027,
+     "library_inst": 0,
+     "library_inst_ratio": 0,
+     "library_uniq": 0,
+     "library_uniq_ratio": 0,
+     "atomic_inst": 524,
+     "atomic_inst_ratio": 0.10127560881329725,
+     "atomic_uniq": 43,
+     "atomic_uniq_ratio": 0.09129511677282377,
+     "semantic_inst": 3800,
+     "semantic_inst_ratio": 0.734441437959026,
+     "semantic_uniq": 224,
+     "semantic_uniq_ratio": 0.47558386411889597,
+     "subrules": {
+      "semantic:other": 3800,
+      "hash:cssmod-local__hash": 472,
+      "hash:hash5-suffix": 228,
+      "atomic:bs/vuetify/quasar-util": 207,
+      "atomic:tw-value": 176,
+      "hash:cssmod-webpack": 122,
+      "atomic:tw-prefix-keyword": 115,
+      "atomic:tw-keyword": 26,
+      "hash:cssmod-lightningcss": 22,
+      "hash:cssmod-triple-underscore": 6
+     }
+    },
+    "id": {
+     "elements_with_id": 131,
+     "auto": 36,
+     "semantic": 95,
+     "auto_ratio": 0.2748091603053435,
+     "semantic_ratio": 0.7251908396946565,
+     "subrules": {
+      "semantic:other": 66,
+      "auto:react-useid-underscore(19.2+)": 34,
+      "auto:uuid": 2,
+      "semantic:counter-suffix": 29
+     }
+    },
+    "inter": {
+     "visible": 382,
+     "invisible": 109,
+     "standard": 382,
+     "fake_buttons": 0,
+     "ax_known": 382,
+     "ax_ignored": 0,
+     "ax_ignored_reasons": {},
+     "fake_ratio": 0,
+     "testid_ratio": 0.01832460732984293,
+     "testid_ext_ratio": 0.01832460732984293,
+     "named_ratio": 0.9947643979057592,
+     "btnlink": 379,
+     "btnlink_nameless": 0,
+     "btnlink_nameless_ratio": 0,
+     "nameless_btnlink_of_interactive": 0,
+     "fake_generic": 0,
+     "fake_generic_ratio": 0,
+     "id_ratio": 0.14136125654450263,
+     "nonauto_id_ratio": 0.13612565445026178,
+     "nonhash_class_ratio": 0.6858638743455497,
+     "semantic_class_ratio": 0.6858638743455497,
+     "any_class_ratio": 0.7879581151832461,
+     "links": 314,
+     "link_href_ratio": 1,
+     "shadow_ratio": 0,
+     "namesrc_aria-label": 0.37105263157894736,
+     "namesrc_aria-labelledby": 0.007894736842105263,
+     "namesrc_contents": 0.6210526315789474,
+     "namesrc_title": 0,
+     "namesrc_alt": 0,
+     "namesrc_label": 0,
+     "namesrc_placeholder": 0,
+     "namesrc_value/implicit": 0,
+     "namesrc_other": 0,
+     "namesrc_raw": {
+      "contents": 236,
+      "aria-label": 141,
+      "aria-labelledby": 3
+     }
+    }
+   },
+   "skel": {
+    "cls": {
+     "elements": 834,
+     "elements_with_class": 700,
+     "tokens_inst": 1078,
+     "tokens_uniq": 256,
+     "hash_inst": 726,
+     "hash_inst_ratio": 0.673469387755102,
+     "hash_uniq": 149,
+     "hash_uniq_ratio": 0.58203125,
+     "library_inst": 0,
+     "library_inst_ratio": 0,
+     "library_uniq": 0,
+     "library_uniq_ratio": 0,
+     "atomic_inst": 92,
+     "atomic_inst_ratio": 0.08534322820037106,
+     "atomic_uniq": 20,
+     "atomic_uniq_ratio": 0.078125,
+     "semantic_inst": 260,
+     "semantic_inst_ratio": 0.24118738404452691,
+     "semantic_uniq": 87,
+     "semantic_uniq_ratio": 0.33984375,
+     "subrules": {
+      "hash:cssmod-local__hash": 435,
+      "semantic:other": 260,
+      "hash:hash5-suffix": 164,
+      "hash:cssmod-webpack": 121,
+      "atomic:tw-value": 58,
+      "atomic:tw-keyword": 19,
+      "atomic:bs/vuetify/quasar-util": 11,
+      "hash:cssmod-triple-underscore": 6,
+      "atomic:tw-prefix-keyword": 4
+     }
+    },
+    "id": {
+     "elements_with_id": 27,
+     "auto": 25,
+     "semantic": 2,
+     "auto_ratio": 0.9259259259259259,
+     "semantic_ratio": 0.07407407407407407,
+     "subrules": {
+      "auto:react-useid-underscore(19.2+)": 25,
+      "semantic:other": 2
+     }
+    },
+    "inter": {
+     "visible": 71,
+     "invisible": 67,
+     "standard": 71,
+     "fake_buttons": 0,
+     "ax_known": 71,
+     "ax_ignored": 0,
+     "ax_ignored_reasons": {},
+     "fake_ratio": 0,
+     "testid_ratio": 0.056338028169014086,
+     "testid_ext_ratio": 0.056338028169014086,
+     "named_ratio": 1,
+     "btnlink": 71,
+     "btnlink_nameless": 0,
+     "btnlink_nameless_ratio": 0,
+     "nameless_btnlink_of_interactive": 0,
+     "fake_generic": 0,
+     "fake_generic_ratio": 0,
+     "id_ratio": 0.014084507042253521,
+     "nonauto_id_ratio": 0,
+     "nonhash_class_ratio": 0.5070422535211268,
+     "semantic_class_ratio": 0.5070422535211268,
+     "any_class_ratio": 1,
+     "links": 62,
+     "link_href_ratio": 1,
+     "shadow_ratio": 0,
+     "namesrc_aria-label": 0.07042253521126761,
+     "namesrc_aria-labelledby": 0.014084507042253521,
+     "namesrc_contents": 0.9154929577464789,
+     "namesrc_title": 0,
+     "namesrc_alt": 0,
+     "namesrc_label": 0,
+     "namesrc_placeholder": 0,
+     "namesrc_value/implicit": 0,
+     "namesrc_other": 0,
+     "namesrc_raw": {
+      "aria-label": 5,
+      "contents": 65,
+      "aria-labelledby": 1
+     }
+    }
+   },
+   "ax_method": "cdp",
+   "skeleton": {
+    "roots": [
+     {
+      "rule": "landmark:header",
+      "tag": "header",
+      "c": "root__q6pgdo HeaderMktg header-logged-out fullWidth__R5BAbe",
+      "ic": 10
+     },
+     {
+      "rule": "class:nav",
+      "tag": "header",
+      "c": "GlobalNav appHeader__6OmbvL prc-Stack-Stack-UQ9k6",
+      "ic": 8
+     },
+     {
+      "rule": "class:layout",
+      "tag": "header",
+      "c": "prc-PageLayout-Header-0of-R tmp-px-3 tmp-px-lg-5",
+      "ic": 4
+     },
+     {
+      "rule": "landmark:nav",
+      "tag": "nav",
+      "c": "prc-components-UnderlineWrapper-eT-Yj prc-UnderlineNav-UnderlineWrapper-GWONT Un",
+      "ic": 3
+     },
+     {
+      "rule": "class:menu",
+      "tag": "button",
+      "c": "prc-Button-ButtonBase-9n-Xk ActionMenu_Button__Q94vxS",
+      "ic": 1
+     },
+     {
+      "rule": "class:layout",
+      "tag": "div",
+      "c": "prc-PageLayout-PaneWrapper-pHPop pr-2",
+      "ic": 36
+     },
+     {
+      "rule": "landmark:nav",
+      "tag": "nav",
+      "c": "",
+      "ic": 9
+     }
+    ],
+    "guards": [
+     {
+      "rule": "class:layout",
+      "reason": "area=0.99",
+      "tag": "div",
+      "c": "prc-PageLayout-PageLayoutRoot--KH-d"
+     },
+     {
+      "rule": "class:layout",
+      "reason": "area=0.99",
+      "tag": "div",
+      "c": "prc-PageLayout-PageLayoutWrapper-2BhU2"
+     },
+     {
+      "rule": "class:layout",
+      "reason": "area=0.99",
+      "tag": "div",
+      "c": "prc-PageLayout-PageLayoutContent-BneH9"
+     },
+     {
+      "rule": "class:layout",
+      "reason": "area=0.99",
+      "tag": "div",
+      "c": "prc-PageLayout-ContentWrapper-gR9eG"
+     },
+     {
+      "rule": "class:layout",
+      "reason": "area=0.99",
+      "tag": "div",
+      "c": "prc-PageLayout-Content-xWL-A"
+     },
+     {
+      "rule": "class:layout",
+      "reason": "area=0.88",
+      "tag": "div",
+      "c": "prc-PageLayout-PageLayoutRoot--KH-d container-xl"
+     },
+     {
+      "rule": "class:layout",
+      "reason": "area=0.88",
+      "tag": "div",
+      "c": "prc-PageLayout-PageLayoutWrapper-2BhU2"
+     },
+     {
+      "rule": "class:layout",
+      "reason": "area=0.87",
+      "tag": "div",
+      "c": "prc-PageLayout-PageLayoutContent-BneH9"
+     },
+     {
+      "rule": "class:layout",
+      "reason": "area=0.65",
+      "tag": "div",
+      "c": "prc-PageLayout-ContentWrapper-gR9eG"
+     },
+     {
+      "rule": "class:layout",
+      "reason": "area=0.65",
+      "tag": "div",
+      "c": "prc-PageLayout-Content-xWL-A"
+     }
+    ],
+    "rules": [
+     "class:layout",
+     "class:menu",
+     "class:nav",
+     "landmark:header",
+     "landmark:nav"
+    ],
+    "interactive_share": 0.18586387434554974,
+    "elements": 834
+   },
+   "counts": {
+    "elements": 4241,
+    "shadowRoots": 32,
+    "iframes": 0,
+    "svgInternalSkipped": 363,
+    "truncated": false,
+    "closedShadowHint": 1
+   },
+   "doc_h": 24586,
+   "meta": {
+    "networkidle_reached": true,
+    "http_status": 200,
+    "screenshot_mode": "viewport(doc_h>8000)",
+    "url_final": "https://github.com/vercel/styled-jsx",
+    "ax_missing": 0
+   }
+  }
+ },
+ "tech": {
+  "techs": [
+   {
+    "id": "react",
+    "category": "framework",
+    "evidence": {
+     "fiber_nodes": 1556,
+     "container_roots": 5,
+     "legacy_instance_nodes": 0,
+     "useid_formats": [
+      "react-useid-underscore(19.2+)=34"
+     ]
+    },
+    "version_hint": ">=19.2",
+    "coverage": 0.367
+   },
+   {
+    "id": "lit",
+    "category": "framework",
+    "evidence": {
+     "litElementVersions": null,
+     "litHtmlVersions": [
+      "1.3.0"
+     ],
+     "reactiveElementVersions": null
+    },
+    "coverage": 0.008,
+    "minor": true
+   },
+   {
+    "id": "web-components",
+    "category": "framework",
+    "evidence": {
+     "defined_custom_elements": 94,
+     "open_shadow_roots": 32
+    }
+   },
+   {
+    "id": "hotwire/stimulus",
+    "category": "framework",
+    "evidence": {
+     "global": true,
+     "data_controller": 0
+    }
+   },
+   {
+    "id": "css-modules",
+    "category": "styling",
+    "evidence": {
+     "cssmod-local__hash": 472,
+     "cssmod-webpack": 122,
+     "cssmod-triple-underscore": 6,
+     "cssmod-lightningcss": 22
+    }
+   },
+   {
+    "id": "sass/less/stylus",
+    "category": "styling",
+    "evidence": {},
+    "status": "undetectable"
+   }
+  ],
+  "tokenTotals": {
+   "total": 5174,
+   "unique": 471,
+   "tailwindish": 24
+  },
+  "signals": [
+   "webcomponents"
+  ]
+ },
+ "tech_run": "run1",
+ "class_ctx": {
+  "libs": [
+   "stencil"
+  ],
+  "atomicSite": false
+ },
+ "stability": {
+  "r1_r2": {
+   "skel_all": {
+    "n_a": 834,
+    "n_b": 834,
+    "matched": 834,
+    "align_ratio": 1,
+    "align_ratio_b": 1,
+    "ambiguous_ratio": 0.6031175059952039,
+    "id_change_rate": 0.14814814814814814,
+    "id_pairs": 27,
+    "class_elem_change_rate": 0,
+    "class_token_change_rate": 0,
+    "class_pairs": 700,
+    "aria_elem_change_rate": 0.014184397163120567,
+    "aria_attr_change_rate": 0.012738853503184714,
+    "aria_pairs": 141,
+    "data_elem_change_rate": 0,
+    "data_attr_change_rate": 0,
+    "data_pairs": 323,
+    "datav_elem_change_rate": null,
+    "datav_pairs": 0,
+    "name_change_rate": 0,
+    "name_pairs": 138,
+    "class_hash_token_change_rate": 0,
+    "class_hash_token_pairs": 726,
+    "class_library_token_change_rate": null,
+    "class_library_token_pairs": 0,
+    "class_atomic_token_change_rate": 0,
+    "class_atomic_token_pairs": 92,
+    "class_semantic_token_change_rate": 0,
+    "class_semantic_token_pairs": 260,
+    "id_auto_change_rate": 0.16,
+    "id_auto_pairs": 25,
+    "id_semantic_change_rate": 0,
+    "id_semantic_pairs": 2,
+    "examples": [
+     {
+      "k": "button||#3",
+      "what": "id",
+      "a": "_r_1b_",
+      "b": "_R_hkdahlik5_"
+     },
+     {
+      "k": "button|More items|#1",
+      "what": "id",
+      "a": "_r_17_",
+      "b": "_R_1a5kdahlik5_"
+     },
+     {
+      "k": "a|Notifications|https://github.com/login?return_to=%2Fvercel%2Fstyled-jsx#0",
+      "what": "aria",
+      "a": {
+       "aria-label": "You must be signed in to change notification settings",
+       "aria-describedby": "_r_0_"
+      },
+      "b": {
+       "aria-label": "You must be signed in to change notification settings",
+       "aria-describedby": "_R_7abahlik5_"
+      }
+     },
+     {
+      "k": "span|You must be signed in to change notification settings|#0",
+      "what": "id",
+      "a": "_r_0_",
+      "b": "_R_7abahlik5_"
+     },
+     {
+      "k": "a|Star 7.8k ( 7.8k )|https://github.com/login?return_to=%2Fvercel%2Fstyled-jsx#0",
+      "what": "aria",
+      "a": {
+       "aria-describedby": "_r_3_"
+      },
+      "b": {
+       "aria-describedby": "_R_babahlik5_"
+      }
+     },
+     {
+      "k": "span|You must be signed in to star a repository|#0",
+      "what": "id",
+      "a": "_r_3_",
+      "b": "_R_babahlik5_"
+     }
+    ]
+   },
+   "skel_inter": {
+    "n_a": 71,
+    "n_b": 71,
+    "matched": 71,
+    "align_ratio": 1,
+    "align_ratio_b": 1,
+    "ambiguous_ratio": 0.056338028169014086,
+    "id_change_rate": 1,
+    "id_pairs": 1,
+    "class_elem_change_rate": 0,
+    "class_token_change_rate": 0,
+    "class_pairs": 71,
+    "aria_elem_change_rate": 0.07407407407407407,
+    "aria_attr_change_rate": 0.05405405405405406,
+    "aria_pairs": 27,
+    "data_elem_change_rate": 0,
+    "data_attr_change_rate": 0,
+    "data_pairs": 71,
+    "datav_elem_change_rate": null,
+    "datav_pairs": 0,
+    "name_change_rate": 0,
+    "name_pairs": 71,
+    "class_hash_token_change_rate": 0,
+    "class_hash_token_pairs": 63,
+    "class_library_token_change_rate": null,
+    "class_library_token_pairs": 0,
+    "class_atomic_token_change_rate": 0,
+    "class_atomic_token_pairs": 5,
+    "class_semantic_token_change_rate": 0,
+    "class_semantic_token_pairs": 47,
+    "id_auto_change_rate": 1,
+    "id_auto_pairs": 1,
+    "id_semantic_change_rate": null,
+    "id_semantic_pairs": 0,
+    "examples": [
+     {
+      "k": "button||#1",
+      "what": "id",
+      "a": "_r_1b_",
+      "b": "_R_hkdahlik5_"
+     },
+     {
+      "k": "a|Notifications|https://github.com/login?return_to=%2Fvercel%2Fstyled-jsx#0",
+      "what": "aria",
+      "a": {
+       "aria-label": "You must be signed in to change notification settings",
+       "aria-describedby": "_r_0_"
+      },
+      "b": {
+       "aria-label": "You must be signed in to change notification settings",
+       "aria-describedby": "_R_7abahlik5_"
+      }
+     },
+     {
+      "k": "a|Star 7.8k ( 7.8k )|https://github.com/login?return_to=%2Fvercel%2Fstyled-jsx#0",
+      "what": "aria",
+      "a": {
+       "aria-describedby": "_r_3_"
+      },
+      "b": {
+       "aria-describedby": "_R_babahlik5_"
+      }
+     }
+    ]
+   },
+   "page_inter": {
+    "n_a": 382,
+    "n_b": 382,
+    "matched": 382,
+    "align_ratio": 1,
+    "align_ratio_b": 1,
+    "ambiguous_ratio": 0.2879581151832461,
+    "id_change_rate": 0.037037037037037035,
+    "id_pairs": 54,
+    "class_elem_change_rate": 0,
+    "class_token_change_rate": 0,
+    "class_pairs": 301,
+    "aria_elem_change_rate": 0.025252525252525252,
+    "aria_attr_change_rate": 0.022727272727272728,
+    "aria_pairs": 198,
+    "data_elem_change_rate": 0,
+    "data_attr_change_rate": 0,
+    "data_pairs": 252,
+    "datav_elem_change_rate": null,
+    "datav_pairs": 0,
+    "name_change_rate": 0,
+    "name_pairs": 382,
+    "class_hash_token_change_rate": 0,
+    "class_hash_token_pairs": 77,
+    "class_library_token_change_rate": null,
+    "class_library_token_pairs": 0,
+    "class_atomic_token_change_rate": 0,
+    "class_atomic_token_pairs": 165,
+    "class_semantic_token_change_rate": 0,
+    "class_semantic_token_pairs": 571,
+    "id_auto_change_rate": 1,
+    "id_auto_pairs": 2,
+    "id_semantic_change_rate": 0,
+    "id_semantic_pairs": 52,
+    "examples": [
+     {
+      "k": "button||#1",
+      "what": "aria",
+      "a": {
+       "aria-pressed": "false",
+       "aria-expanded": "false",
+       "aria-labelledby": "_r_1g_"
+      },
+      "b": {
+       "aria-pressed": "false",
+       "aria-expanded": "false",
+       "aria-labelledby": "_r_1_"
+      }
+     },
+     {
+      "k": "button||#2",
+      "what": "aria",
+      "a": {
+       "aria-labelledby": "_r_1i_"
+      },
+      "b": {
+       "aria-labelledby": "_r_3_"
+      }
+     },
+     {
+      "k": "button||#3",
+      "what": "id",
+      "a": "_r_1b_",
+      "b": "_R_hkdahlik5_"
+     },
+     {
+      "k": "a|Notifications|https://github.com/login?return_to=%2Fvercel%2Fstyled-jsx#0",
+      "what": "aria",
+      "a": {
+       "aria-label": "You must be signed in to change notification settings",
+       "aria-describedby": "_r_0_"
+      },
+      "b": {
+       "aria-label": "You must be signed in to change notification settings",
+       "aria-describedby": "_R_7abahlik5_"
+      }
+     },
+     {
+      "k": "a|Star 7.8k ( 7.8k )|https://github.com/login?return_to=%2Fvercel%2Fstyled-jsx#0",
+      "what": "aria",
+      "a": {
+       "aria-describedby": "_r_3_"
+      },
+      "b": {
+       "aria-describedby": "_R_babahlik5_"
+      }
+     },
+     {
+      "k": "input||#0",
+      "what": "aria",
+      "a": {
+       "aria-label": "Go to file",
+       "aria-controls": "file-results-list",
+       "aria-expanded": "false",
+       "aria-haspopup": "dialog",
+       "aria-describedby": "_r_g_ _r_h_"
+      },
+      "b": {
+       "aria-label": "Go to file",
+       "aria-controls": "file-results-list",
+       "aria-expanded": "false",
+       "aria-haspopup": "dialog",
+       "aria-describedby": "_R_2hidahlik5_ _R_2hidahlik5H1_"
+      }
+     },
+     {
+      "k": "button|Code|#0",
+      "what": "id",
+      "a": "_r_o_",
+      "b": "_R_3idahlik5_"
+     }
+    ]
+   },
+   "aria_diff": {
+    "lines_a": 1708,
+    "lines_b": 1708,
+    "edits": 0,
+    "changed_line_ratio": 0
+   },
+   "ai_refs": {
+    "refs_a": 1341,
+    "refs_b": 1341,
+    "matched": 1341,
+    "align_ratio": 1,
+    "same_ref_ratio": 1,
+    "interactive_refs_a": 380,
+    "interactive_matched": 380,
+    "interactive_align_ratio": 1,
+    "interactive_same_ref_ratio": 1,
+    "max_ref_a": 2061,
+    "max_ref_b": 2061
+   }
+  }
+ }
+}

@@ -1,0 +1,16 @@
+{
+ "site_id": "ADM-ngx-admin",
+ "url": "https://demo.akveo.com/ngx-admin/themes",
+ "group": "ADMIN",
+ "expected_tech": "angular15+nebular",
+ "role": "admin",
+ "source": "https://github.com/akveo/ngx-admin",
+ "sampling": "top-stars(rank=10)",
+ "candidate_pool_size": "100",
+ "pre_steps": {
+  "type": "click",
+  "selector": "nb-card:nth-of-type(3)",
+  "note": "主题选择页，点 Light 主题进入 dashboard，无账号"
+ },
+ "notes": "stars=25658; 点击后落地 /pages/dashboard?theme=default; demo 不需账号，但入口是主题选择页(直链 /pages/dashboard 服务器返回404再被SPA重定向到 /themes)；pre_steps 点击 Light 主题卡片进入 /pages/dashboard?theme=default"
+}

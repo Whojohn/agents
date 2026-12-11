@@ -1,0 +1,91 @@
+{
+ "run": "run3",
+ "url_requested": "https://demo.filamentphp.com/login",
+ "started_at": "2026-12-11T04:00:08.440Z",
+ "errors": [],
+ "http_status": 200,
+ "goto_ms": 598,
+ "networkidle_reached": true,
+ "networkidle_wait_ms": 789,
+ "url_final": "https://demo.filamentphp.com/login",
+ "pre_steps": [
+  {
+   "type": "click",
+   "selector": "button[type=submit]",
+   "ok": true,
+   "url_after": "https://demo.filamentphp.com/",
+   "url_changed": true,
+   "quiet": true
+  }
+ ],
+ "pre_steps_ok": true,
+ "orig_url": "https://demo.filamentphp.com/",
+ "nav_attempts": [
+  {
+   "link": {
+    "href": "https://demo.filamentphp.com/shop",
+    "text": "Shop Dashboard",
+    "normHref": "https://demo.filamentphp.com/shop"
+   },
+   "url_after": "https://demo.filamentphp.com/shop",
+   "quiet": true,
+   "marker_alive": true,
+   "result": "navigated"
+  }
+ ],
+ "nav_candidates": {
+  "eligible": 17,
+  "total": 19,
+  "skip_reasons": {
+   "current_page": 2
+  },
+  "skeleton_roots": 2
+ },
+ "nav_link": {
+  "href": "https://demo.filamentphp.com/shop",
+  "text": "Shop Dashboard",
+  "normHref": "https://demo.filamentphp.com/shop"
+ },
+ "after_nav_url": "https://demo.filamentphp.com/shop",
+ "after_nav_quiet": true,
+ "marker_after_nav": true,
+ "back_method": "click_link",
+ "back_link": {
+  "href": "https://demo.filamentphp.com/",
+  "text": ""
+ },
+ "after_back_url": "https://demo.filamentphp.com/",
+ "after_back_quiet": true,
+ "marker_after_back": true,
+ "back_url_match": true,
+ "run3_status": "ok",
+ "block_check": {
+  "blocked": false,
+  "reasons": [],
+  "title": "Welcome - Filament Demo",
+  "textLen": 3000
+ },
+ "aria_lines": 430,
+ "ai_lines": 607,
+ "collect_ms": 44,
+ "title": "Welcome - Filament Demo",
+ "doc_w": 1440,
+ "doc_h": 2412,
+ "counts": {
+  "elements": 897,
+  "shadowRoots": 0,
+  "iframes": 0,
+  "svgInternalSkipped": 125,
+  "truncated": false,
+  "closedShadowHint": 0
+ },
+ "url_at_capture": "https://demo.filamentphp.com/",
+ "ax_method": "cdp",
+ "ax_missing": 0,
+ "ax_partial_used": 14,
+ "ax_cv_override": true,
+ "screenshot_mode": "fullpage",
+ "capture_ms": 515,
+ "ok": true,
+ "ended_at": "2026-12-11T04:00:30.439Z"
+}

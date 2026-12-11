@@ -19,6 +19,9 @@ node scripts/measure/summarize.mjs --raw-dir raw --out results --reanalyze --aud
 # 把 lib/ 里的正则重新生成到本 README 第 6 节
 node scripts/measure/print_rules.mjs --update-readme
 
+# 数据健全性检查（status / 文件齐全 / 检测 vs expected_tech / 骨架 / 原始文件抽查），markdown 输出
+python3 -I scripts/measure/qa.py . > /tmp/qa.md      # 可在末尾列出要抽查的 site_id；默认按种子 20261211 随机抽 4 个
+
 # Playwright MCP 对照（见 §8）
 node scripts/measure/mcp_verify.mjs https://react.dev https://element-plus.org/zh-CN/component/button.html
 ```
@@ -91,8 +94,10 @@ logs/measure-run.log      运行日志
 
 ### 3.1 反爬 / 验证码判定（命中即跳过，不绕过）
 HTTP 403 / 429 / 451；或 503 且有下列信号；或：标题匹配 `just a moment|attention required|checking your browser|verify(ing) you are human|ddos-guard|pardon our interruption|access denied|请稍候|安全验证|人机验证|are you a robot|captcha`；
-HTML 含 `cf-chl-|challenge-platform|_cf_chl_opt` 且正文 <800 字；真正显示出来（≥100×60、`checkVisibility` 含 opacity/visibility 为真、且位于文档范围内）且非 `size=invisible` 的 Cloudflare Turnstile / hCaptcha / reCAPTCHA / DataDome iframe（invisible reCAPTCHA 预载的 `api2/bframe` 挑战框藏在 `visibility:hidden; top:-10000px` 容器里，不算拦截——正式运行中 esa.io 因此被误判，已修正并重测）；
+HTML 含挑战页标记 `cf-chl-|_cf_chl_opt|cf_chl_|challenge-platform/h/` 且正文 <800 字（Cloudflare 往普通页面注入的被动脚本 `/cdn-cgi/challenge-platform/scripts/jsd/main.js` 不算——正式运行中 demo.filamentphp.com 登录页因此被误判，已修正并重测）；真正显示出来（≥100×60、`checkVisibility` 含 opacity/visibility 为真、且位于文档范围内）且非 `size=invisible` 的 Cloudflare Turnstile / hCaptcha / reCAPTCHA / DataDome iframe（invisible reCAPTCHA 预载的 `api2/bframe` 挑战框藏在 `visibility:hidden; top:-10000px` 容器里，不算拦截——正式运行中 esa.io 因此被误判，已修正并重测）；
 正文 <1500 字且含 `verify you are human|enable javascript and cookies to continue|请完成安全验证|访问验证|滑动验证`。原因写进 `status.reason`。
+
+HTTP ≥400 记 `failed`（`reason=http_<码>`），一个例外：**404 但页面是完整渲染的 SPA**（按执行 pre_steps 后采集时的页面判断：正文 ≥500 字、标题不含 404/not found/找不到/不存在；GitHub Pages 式 404.html 回退）照常测量，`run*.spa_fallback_404=true`，`http_status` 列仍记 404。正式运行中 demo.akveo.com/ngx-admin/themes 属此类，已按此规则重测。
 
 ## 4. 技术栈检测（3.1）
 
@@ -126,7 +131,7 @@ HTML 含 `cf-chl-|challenge-platform|_cf_chl_opt` 且正文 <800 字；真正显
 试点实测：Tailwind 站 react.dev 占比 0.696（`--tw-` 变量 49 个）、tailwindcss.com 0.781（75 个）；非 Tailwind 站 0.000–0.098（element-plus.org 用 UnoCSS 为 0.098、getbootstrap.com 0.080；mui.com 有 13 个 `--tw-` 变量但占比 0.000，正确不判）。
 阈值以变量证据为主、占比为辅；0.30 的无变量阈值留给 Tailwind CDN/预编译后剥离了变量的情况，试点没有这类样本，**是推测值，全量后需复核**。
 
-**覆盖率 / minor。** 对 React（fiber 节点数 / 元素数）、Preact、Vue 2/3、Angular（根容器后代数 / body 全部元素数）计算 `coverage`；<0.05 记 `minor`（例如 element-plus.org 上 coverage=0.002 的 Preact 根——推测是 DocSearch 搜索框小部件），minor 技术不进 `tech_detected` 和 by_tech 分组，单列在 `tech_minor`。
+**覆盖率 / minor。** 对 React（`__reactFiber$` 节点数＋React ≤16 的 `__reactInternalInstance$` 节点数 / 元素数）、Preact、Vue 2/3、Angular（根容器后代数 / body 全部元素数）、Lit（开放 shadow root 内元素数 / 元素数——Lit 由全局版本数组检出，只说明库已加载；Lit 组件默认渲染进 shadow root，故以此作覆盖率代理，可能混入其他 Web Components 库，属推测性口径）计算 `coverage`；<0.05 记 `minor`（例如 element-plus.org 上 coverage=0.002 的 Preact 根——推测是 DocSearch 搜索框小部件），minor 技术不进 `tech_detected` 和 by_tech 分组，单列在 `tech_minor`。
 
 ## 5. 指标口径
 
@@ -201,7 +206,12 @@ auto（自动生成）vs semantic，规则见 §6 R5。React useId 的三种格�
 | cssmod-local_hash4 | `/^[a-z][a-zA-Z0-9]*_([\w-]{4})$/` | `m => /[A-Z0-9]/.test(m[1])` |
 | cssmod-lightningcss | `/^([A-Za-z0-9_-]{6})_[\w-]+$/` | `m => /\d/.test(m[1]) && /[a-z]/i.test(m[1]) \|\| /^[A-Za-z][a-z]*[A-Z]/.test(m[1]) && /[A-Z].*[A-Z]/.test(m[1].slice(1))` |
 | vanilla-extract-debug | `/^[\w-]+__[a-z0-9]{6,9}\d$/` |  |
-| styled-components | `/(^\|-)sc-[A-Za-z0-9]{5,}(-\d+)?$/` |  |
+| cssmod-triple-underscore | `/^[\w-]+___[A-Za-z0-9_-]{5}$/` |  |
+| hash5-suffix | `/^[A-Za-z][\w-]*-([A-Za-z0-9]{5})$/` | `m => /[a-z]/.test(m[1]) && ((m[1].match(/[A-Z]/g) \|\| []).length >= 2 \|\| (/\d/.test(m[1]) && /[A-Z]/.test(m[1])))` |
+| cssmod-local__hash | `/^[A-Za-z][\w-]*__([A-Za-z0-9_-]{5,6})$/` | `m => /[A-Za-z]/.test(m[1]) && (/\d/.test(m[1]) \|\| /[A-Z].*[A-Z]/.test(m[1]) && /[a-z]/.test(m[1]))` |
+| hex-hash-suffix | `/[-_]([0-9a-f]{8,})$/` | `m => (m[1].match(/\d/g) \|\| []).length >= 2 && /[a-f]/.test(m[1])` |
+| jss-dev | `/^[a-zA-Z][\w-]*-\d+-\d+-\d+$/` |  |
+| styled-components | `/(^\|-)sc-([A-Za-z0-9]{5,})(-\d+)?$/` | `m => /[A-Z0-9]/.test(m[2])` |
 | emotion/cssinjs | `/^css-(dev-only-do-not-override-)?[a-z0-9]{4,}(-[\w-]+)?$/` |  |
 | antd-cssvar | `/^css-var-[\w:«»-]+$/` |  |
 | antd-style | `/^acss-[a-z0-9]{4,}(-[\w-]+)?$/` |  |
@@ -308,6 +318,7 @@ Bootstrap 词表（无前缀；仅当 Bootstrap 被检测到时归 library:boots
 
 ### R4. 其余
 
+- （紧跟 R1 之后判定）同一元素上有 styled-components componentId（`SC_COMPONENT` = `/(^|-)sc-(?=[A-Za-z0-9]*[A-Z0-9])[A-Za-z0-9]{5,}(-\d+)?$/`）时，4–8 个纯字母且首字母之后含大写的 token（styled-components `generateAlphabeticName` 生成名，如 `dwoKmg`）→ hash:styled-components-generated；同元素上碰巧是 `isActive` 这类驼峰语义类会被误判（已知）；
 - 整个 token `looksRandom` → hash:random-looking；按 `-`/`_` 切分后任一段（长度≥6）`looksRandom` → hash:random-segment；
 - 库前缀 token 的最后一段 `looksRandom` → hash:lib-prefixed-random（如 mantine-1x2y3z）；
 - 否则 → semantic。
@@ -447,6 +458,8 @@ function skeletonCore(recs, docW, docH) {
 
 10 个试点站、并发 3：墙钟 2 分 04 秒；单站 25–40 s，平均 31.8 s（含两次 5 s 间隔）。每站原始数据平均约 2.2 MB（最大 3.7 MB）。
 按此估算 100 站约 18–25 分钟、约 250 MB（推测：大站/慢站会更长，单站上限 240 s）。
+
+正式运行实测（2026-12-11）：108 站、并发 3，墙钟 24 分钟（03:35:34–03:59:33）；`duration_s` 均值 39.0 s，范围 20–151 s（networkidle 30 s 内没达到的站会更慢）；`raw/`（不含 `_pilot`）共 141 MB。
 
 ## 8. Playwright MCP ref 一致性
 

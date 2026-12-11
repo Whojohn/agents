@@ -1,0 +1,280 @@
+- generic [ref=e2]:
+  - button "Skip to main content" [ref=e3] [cursor=pointer]
+  - generic:
+    - progressbar "Page load progress"
+  - navigation [ref=e4]:
+    - list [ref=e5]:
+      - listitem [ref=e6]:
+        - link "Angular homepage" [ref=e7] [cursor=pointer]:
+          - /url: /
+        - button "Select Angular version" [ref=e13] [cursor=pointer]: v22
+      - listitem [ref=e16]:
+        - button "Open search dialog with Control K" [ref=e17] [cursor=pointer]:
+          - generic [ref=e20]:
+            - generic [ref=e21]: ctrl
+            - generic [ref=e22]: K
+      - listitem [ref=e23]:
+        - link "Docs" [ref=e24] [cursor=pointer]:
+          - /url: /docs
+      - listitem [ref=e28]:
+        - link "Tutorials" [ref=e29] [cursor=pointer]:
+          - /url: /tutorials
+      - listitem [ref=e33]:
+        - link "Playground" [ref=e34] [cursor=pointer]:
+          - /url: /playground
+      - listitem [ref=e38]:
+        - link "Reference" [ref=e39] [cursor=pointer]:
+          - /url: /reference
+    - generic [ref=e43]:
+      - button "Open social media links" [ref=e45] [cursor=pointer]:
+        - generic [aria-hidden] [ref=e46]: more_horiz
+      - 'button "Change theme. Current theme: auto" [ref=e48] [cursor=pointer]':
+        - generic [aria-hidden] [ref=e49]: routine
+  - generic [ref=e50]:
+    - generic [ref=e52]:
+      - paragraph [ref=e55]: This site uses cookies from Google to deliver its services and to analyze traffic.
+      - generic [ref=e56]:
+        - link "Learn more about how Google uses cookies" [ref=e57] [cursor=pointer]:
+          - /url: https://policies.google.com/technologies/cookies
+          - text: Learn more Learn more Learn more
+        - button "Ok, Got it" [ref=e58] [cursor=pointer]: Ok, Got it Ok, Got it Ok, Got it
+    - main [ref=e61]:
+      - generic [ref=e63]:
+        - generic [ref=e64]:
+          - link [ref=e65] [cursor=pointer]:
+            - /url: events/v22
+            - heading "Angular v22 is here!" [level=1] [ref=e66]
+            - paragraph [ref=e67]: ⚡ Explore what's new
+          - generic [ref=e69]:
+            - generic [aria-hidden] [ref=e70]: search
+            - textbox "Search" [ref=e71]
+        - generic [ref=e72]:
+          - heading "Productivity Meets scalability" [level=2] [ref=e73]: ProductivityMeets scalability
+          - heading "The framework for building scalable web apps with confidence" [level=3] [ref=e74]
+        - link [ref=e76] [cursor=pointer]:
+          - /url: "#learn-more"
+          - button "Get Started" [ref=e77]: Get Started Get Started Get Started
+      - generic [ref=e78]:
+        - heading "Features that actually help you solve problems" [level=2] [ref=e79]
+        - generic [ref=e80]:
+          - tablist [ref=e81]:
+            - tab "Signals" [selected] [ref=e83] [cursor=pointer]
+            - tab "Control Flow" [ref=e84] [cursor=pointer]
+            - tab "Deferrable Views" [ref=e85] [cursor=pointer]
+            - tab "Hydration" [ref=e86] [cursor=pointer]
+          - generic [ref=e87]:
+            - tabpanel "Signals" [ref=e88]:
+              - generic [ref=e90]:
+                - generic [ref=e91]:
+                  - generic [ref=e92]: "Signals: Fine-Grained Reactivity"
+                  - generic [ref=e93]:
+                    - text: Type in the search box to filter the list. A
+                    - code [ref=e94]: computed
+                    - text: signal automatically recalculates the
+                    - code [ref=e95]: filteredItems
+                    - text: whenever the
+                    - code [ref=e96]: searchTerm
+                    - text: signal changes.
+                  - generic [ref=e97]:
+                    - textbox "Search for fruit..." [ref=e98]
+                    - generic [ref=e99]:
+                      - generic [ref=e100]: Apple
+                      - generic [ref=e101]: Apricot
+                      - generic [ref=e102]: Avocado
+                      - generic [ref=e103]: Banana
+                      - generic [ref=e104]: Blueberry
+                      - generic [ref=e105]: Cherry
+                      - generic [ref=e106]: Date
+                      - generic [ref=e107]: Dragonfruit
+                  - button "Learn more about signals Learn more about signals Learn more about signals" [ref=e108] [cursor=pointer]
+                - generic [ref=e109]:
+                  - generic [ref=e110]:
+                    - generic [ref=e111]: component.ts
+                    - code [ref=e115]:
+                      - code [ref=e117]:
+                        - generic [ref=e118]: // Source signals for state.
+                        - generic [ref=e119]: items = signal(['Apple', 'Banana', /*...*/ ]);
+                        - generic [ref=e120]: searchTerm = signal('');
+                        - generic [ref=e121]: // A computed signal that derives the filtered list.
+                        - generic [ref=e122]: // It automatically re-runs when a dependency changes.
+                        - generic [ref=e123]: "filteredItems = computed(() => {"
+                        - generic [ref=e124]: const lowerCaseSearchTerm = this.searchTerm().toLowerCase();
+                        - generic [ref=e125]: return this.items().filter(item =>
+                        - generic [ref=e126]: item.toLowerCase().includes(lowerCaseSearchTerm)
+                        - generic [ref=e127]: );
+                        - generic [ref=e128]: "});"
+                  - generic [ref=e129]:
+                    - generic [ref=e130]: component.html
+                    - code [ref=e134]:
+                      - code [ref=e136]:
+                        - generic [ref=e137]: <input [value]="searchTerm()" (input)="searchTerm.set($event.target.value)" />
+                        - generic [ref=e138]: <ul>
+                        - generic [ref=e139]: "@for (item of filteredItems(); track $index) {"
+                        - generic [ref=e140]: "<li>{{ item }}</li>"
+                        - generic [ref=e141]: "}"
+                        - generic [ref=e142]: </ul>
+            - tabpanel "Control Flow" [ref=e143]
+            - tabpanel "Deferrable Views" [ref=e144]
+            - tabpanel "Hydration" [ref=e145]
+      - generic [ref=e146]:
+        - heading "Enabling you to build smarter and faster" [level=2] [ref=e147]: Enabling you to buildsmarter and faster
+        - generic [ref=e148]:
+          - link [ref=e149] [cursor=pointer]:
+            - /url: /ai/develop-with-ai
+            - generic [aria-hidden] [ref=e151]: auto_awesome
+            - heading [level=3] [ref=e153]:
+              - strong [ref=e154]: AI-forward
+              - text: resources and integrations to supercharge your development with AI
+          - link [ref=e155] [cursor=pointer]:
+            - /url: /essentials
+            - generic [aria-hidden] [ref=e157]: grid_view
+            - heading [level=3] [ref=e159]:
+              - strong [ref=e160]: Opinionated & versatile,
+              - text: organized yet modular thanks to Angular components and dependency injection
+          - link [ref=e161] [cursor=pointer]:
+            - /url: /essentials/signals
+            - generic [aria-hidden] [ref=e163]: sensors
+            - heading [level=3] [ref=e165]:
+              - strong [ref=e166]: Reactive
+              - text: and fast state updates with fine-grained reactivity based on Angular Signals
+          - link [ref=e167] [cursor=pointer]:
+            - /url: /overview
+            - generic [aria-hidden] [ref=e169]: layers
+            - heading [level=3] [ref=e171]:
+              - strong [ref=e172]: Fully featured
+              - text: platform where everything works together with Angular's first-party modules for forms, routing, and more
+      - generic [ref=e175]:
+        - heading "Where performance matters" [level=2] [ref=e176]
+        - heading "Trusted by millions to build fast, reliable applications that scale with the size of your team" [level=3] [ref=e177]
+        - button "Get started Get started Get started" [ref=e178] [cursor=pointer]
+      - generic [ref=e179]:
+        - heading "Want to learn more about Angular?" [level=2] [ref=e181]
+        - generic [ref=e182]:
+          - link [ref=e183] [cursor=pointer]:
+            - /url: /tutorials/learn-angular
+            - generic [ref=e184]:
+              - paragraph [ref=e185]: New to Angular? Try our completely in browser tutorial lessons designed to give you hands on experience with Angular.
+              - generic [ref=e186]:
+                - text: Start coding
+                - generic [aria-hidden] [ref=e187]: arrow_forward
+          - link "Are you an LLM or curious about AI in Angular? Head over to our AI section to find prompts, strategies, best practices, examples, and more. Angular + AI Angular MCP get_best_practices ai_tutor find_examples" [ref=e189] [cursor=pointer]:
+            - /url: /ai
+            - generic [ref=e190]:
+              - paragraph [ref=e191]: Are you an LLM or curious about AI in Angular? Head over to our AI section to find prompts, strategies, best practices, examples, and more.
+              - generic [ref=e192]:
+                - text: Angular + AI
+                - generic [aria-hidden] [ref=e193]: arrow_forward
+              - generic [ref=e195]:
+                - generic [ref=e196]: Angular MCP
+                - generic [ref=e197]:
+                  - generic [ref=e198]: get_best_practices
+                  - generic [ref=e199]: ai_tutor
+                  - generic [ref=e200]: find_examples
+          - link [ref=e201] [cursor=pointer]:
+            - /url: /overview
+            - paragraph [ref=e203]: Why Angular? Learn about Angular, its benefits, and if it's right for you.
+          - link [ref=e205] [cursor=pointer]:
+            - /url: /essentials
+            - generic [ref=e206]:
+              - paragraph [ref=e207]: More of a reader? Our essentials guides are designed to help you understand Angular fundamentals in the time it would take to finish a cup of coffee (or a tea).
+              - generic [ref=e208]:
+                - text: Angular concepts
+                - generic [aria-hidden] [ref=e209]: arrow_forward
+      - generic [ref=e211]:
+        - heading "Want to learn more about Angular?" [level=2] [ref=e212]
+        - button "Learn more" [ref=e213] [cursor=pointer]: Learn more Learn more Learn more
+    - contentinfo [ref=e214]:
+      - generic [ref=e215]:
+        - generic [ref=e216]:
+          - generic [ref=e217]:
+            - heading "Social Media" [level=2] [ref=e218]
+            - list [ref=e219]:
+              - listitem [ref=e220]:
+                - link "Blog" [ref=e221] [cursor=pointer]:
+                  - /url: https://blog.angular.dev
+              - listitem [ref=e222]:
+                - link "X (formerly Twitter)" [ref=e223] [cursor=pointer]:
+                  - /url: https://x.com/angular
+              - listitem [ref=e224]:
+                - link "Bluesky" [ref=e225] [cursor=pointer]:
+                  - /url: https://bsky.app/profile/angular.dev
+              - listitem [ref=e226]:
+                - link "YouTube" [ref=e227] [cursor=pointer]:
+                  - /url: https://www.youtube.com/angular
+              - listitem [ref=e228]:
+                - link "Discord" [ref=e229] [cursor=pointer]:
+                  - /url: https://discord.gg/angular
+              - listitem [ref=e230]:
+                - link "GitHub" [ref=e231] [cursor=pointer]:
+                  - /url: https://github.com/angular/angular
+              - listitem [ref=e232]:
+                - link "Stack Overflow" [ref=e233] [cursor=pointer]:
+                  - /url: https://stackoverflow.com/questions/tagged/angular
+          - generic [ref=e234]:
+            - heading "Community" [level=2] [ref=e235]
+            - list [ref=e236]:
+              - listitem [ref=e237]:
+                - link "Contribute" [ref=e238] [cursor=pointer]:
+                  - /url: https://github.com/angular/angular/blob/main/CONTRIBUTING.md
+              - listitem [ref=e239]:
+                - link "Code of Conduct" [ref=e240] [cursor=pointer]:
+                  - /url: https://github.com/angular/code-of-conduct/blob/main/CODE_OF_CONDUCT.md
+              - listitem [ref=e241]:
+                - link "Report Issues" [ref=e242] [cursor=pointer]:
+                  - /url: https://github.com/angular/angular/issues
+              - listitem [ref=e243]:
+                - link "Google's DevLibrary" [ref=e244] [cursor=pointer]:
+                  - /url: https://devlibrary.withgoogle.com/products/angular?sort=updated
+              - listitem [ref=e245]:
+                - link "Angular Google Developer Experts" [ref=e246] [cursor=pointer]:
+                  - /url: https://developers.google.com/community/experts/directory?specialization=angular
+          - generic [ref=e247]:
+            - heading "Resources" [level=2] [ref=e248]
+            - list [ref=e249]:
+              - listitem [ref=e250]:
+                - link "Press Kit" [ref=e251] [cursor=pointer]:
+                  - /url: /press-kit
+              - listitem [ref=e252]:
+                - link "Roadmap" [ref=e253] [cursor=pointer]:
+                  - /url: /roadmap
+          - generic [ref=e254]:
+            - heading "Community translations" [level=2] [ref=e255]
+            - list [ref=e256]:
+              - listitem [ref=e257]:
+                - link "Azərbaycanca" [ref=e258] [cursor=pointer]:
+                  - /url: https://angular.az/
+              - listitem [ref=e259]:
+                - link "Español" [ref=e260] [cursor=pointer]:
+                  - /url: https://docs.angular.lat/
+              - listitem [ref=e261]:
+                - link "Français" [ref=e262] [cursor=pointer]:
+                  - /url: https://docs.angulardevs.fr/
+              - listitem [ref=e263]:
+                - link "Oʻzbekcha" [ref=e264] [cursor=pointer]:
+                  - /url: https://ilyoskhuja.github.io/angular-uz/
+              - listitem [ref=e265]:
+                - link "Türkçe" [ref=e266] [cursor=pointer]:
+                  - /url: https://angular-docs.tr/
+              - listitem [ref=e267]:
+                - link "Русский" [ref=e268] [cursor=pointer]:
+                  - /url: https://angular-docs.ru/
+              - listitem [ref=e269]:
+                - link "한국어" [ref=e270] [cursor=pointer]:
+                  - /url: https://angular.kr/
+              - listitem [ref=e271]:
+                - link "日本語版" [ref=e272] [cursor=pointer]:
+                  - /url: https://angular.jp/
+              - listitem [ref=e273]:
+                - link "简体中文版" [ref=e274] [cursor=pointer]:
+                  - /url: https://angular.cn/
+              - listitem [ref=e275]:
+                - link "正體中文版" [ref=e276] [cursor=pointer]:
+                  - /url: https://dev.angular.tw/
+        - paragraph [ref=e277]:
+          - text: Super-powered by Google ©2010-2026. Code licensed under an
+          - link "MIT-style License" [ref=e278] [cursor=pointer]:
+            - /url: /license
+          - text: . Documentation licensed under
+          - link "CC BY 4.0" [ref=e279] [cursor=pointer]:
+            - /url: https://creativecommons.org/licenses/by/4.0/
+          - text: . Built by Angular at v22.3.3+sha-8368450.

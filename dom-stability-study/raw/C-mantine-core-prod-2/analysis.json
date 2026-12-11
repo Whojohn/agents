@@ -1,0 +1,635 @@
+{
+ "analysis_version": 1,
+ "site_id": "C-mantine-core-prod-2",
+ "url": "https://arcada.nicoleta.cc",
+ "group": "C",
+ "status": "ok",
+ "run3_status": "no_nav_link",
+ "runs": {
+  "run1": {
+   "page": {
+    "cls": {
+     "elements": 109,
+     "elements_with_class": 91,
+     "tokens_inst": 203,
+     "tokens_uniq": 78,
+     "hash_inst": 63,
+     "hash_inst_ratio": 0.3103448275862069,
+     "hash_uniq": 27,
+     "hash_uniq_ratio": 0.34615384615384615,
+     "library_inst": 89,
+     "library_inst_ratio": 0.43842364532019706,
+     "library_uniq": 33,
+     "library_uniq_ratio": 0.4230769230769231,
+     "atomic_inst": 0,
+     "atomic_inst_ratio": 0,
+     "atomic_uniq": 0,
+     "atomic_uniq_ratio": 0,
+     "semantic_inst": 51,
+     "semantic_inst_ratio": 0.2512315270935961,
+     "semantic_uniq": 18,
+     "semantic_uniq_ratio": 0.23076923076923078,
+     "subrules": {
+      "library:mantine": 89,
+      "hash:emotion-keyed": 63,
+      "semantic:other": 51
+     }
+    },
+    "id": {
+     "elements_with_id": 3,
+     "auto": 1,
+     "semantic": 2,
+     "auto_ratio": 0.3333333333333333,
+     "semantic_ratio": 0.6666666666666666,
+     "subrules": {
+      "semantic:other": 2,
+      "auto:mantine": 1
+     }
+    },
+    "inter": {
+     "visible": 18,
+     "invisible": 2,
+     "standard": 18,
+     "fake_buttons": 0,
+     "ax_known": 18,
+     "ax_ignored": 15,
+     "ax_ignored_reasons": {
+      "ariaHiddenSubtree": 15
+     },
+     "fake_ratio": 0,
+     "testid_ratio": 0,
+     "testid_ext_ratio": 0,
+     "named_ratio": 0.16666666666666666,
+     "btnlink": 3,
+     "btnlink_nameless": 0,
+     "btnlink_nameless_ratio": 0,
+     "nameless_btnlink_of_interactive": 0,
+     "fake_generic": 0,
+     "fake_generic_ratio": 0,
+     "id_ratio": 0,
+     "nonauto_id_ratio": 0,
+     "nonhash_class_ratio": 1,
+     "semantic_class_ratio": 0,
+     "any_class_ratio": 1,
+     "links": 0,
+     "link_href_ratio": null,
+     "shadow_ratio": 0,
+     "namesrc_aria-label": 0,
+     "namesrc_aria-labelledby": 0,
+     "namesrc_contents": 1,
+     "namesrc_title": 0,
+     "namesrc_alt": 0,
+     "namesrc_label": 0,
+     "namesrc_placeholder": 0,
+     "namesrc_value/implicit": 0,
+     "namesrc_other": 0,
+     "namesrc_raw": {
+      "contents": 3
+     }
+    }
+   },
+   "skel": {
+    "cls": {
+     "elements": 55,
+     "elements_with_class": 55,
+     "tokens_inst": 120,
+     "tokens_uniq": 34,
+     "hash_inst": 35,
+     "hash_inst_ratio": 0.2916666666666667,
+     "hash_uniq": 8,
+     "hash_uniq_ratio": 0.23529411764705882,
+     "library_inst": 43,
+     "library_inst_ratio": 0.35833333333333334,
+     "library_uniq": 10,
+     "library_uniq_ratio": 0.29411764705882354,
+     "atomic_inst": 0,
+     "atomic_inst_ratio": 0,
+     "atomic_uniq": 0,
+     "atomic_uniq_ratio": 0,
+     "semantic_inst": 42,
+     "semantic_inst_ratio": 0.35,
+     "semantic_uniq": 16,
+     "semantic_uniq_ratio": 0.47058823529411764,
+     "subrules": {
+      "library:mantine": 43,
+      "semantic:other": 42,
+      "hash:emotion-keyed": 35
+     }
+    },
+    "id": {
+     "elements_with_id": 0,
+     "auto": 0,
+     "semantic": 0,
+     "auto_ratio": null,
+     "semantic_ratio": null,
+     "subrules": {}
+    },
+    "inter": {
+     "visible": 14,
+     "invisible": 1,
+     "standard": 14,
+     "fake_buttons": 0,
+     "ax_known": 14,
+     "ax_ignored": 14,
+     "ax_ignored_reasons": {
+      "ariaHiddenSubtree": 14
+     },
+     "fake_ratio": 0,
+     "testid_ratio": 0,
+     "testid_ext_ratio": 0,
+     "named_ratio": 0,
+     "btnlink": 0,
+     "btnlink_nameless": 0,
+     "btnlink_nameless_ratio": null,
+     "nameless_btnlink_of_interactive": 0,
+     "fake_generic": 0,
+     "fake_generic_ratio": 0,
+     "id_ratio": 0,
+     "nonauto_id_ratio": 0,
+     "nonhash_class_ratio": 1,
+     "semantic_class_ratio": 0,
+     "any_class_ratio": 1,
+     "links": 0,
+     "link_href_ratio": null,
+     "shadow_ratio": 0,
+     "namesrc_aria-label": null,
+     "namesrc_aria-labelledby": null,
+     "namesrc_contents": null,
+     "namesrc_title": null,
+     "namesrc_alt": null,
+     "namesrc_label": null,
+     "namesrc_placeholder": null,
+     "namesrc_value/implicit": null,
+     "namesrc_other": null,
+     "namesrc_raw": {}
+    }
+   },
+   "ax_method": "cdp",
+   "skeleton": {
+    "roots": [
+     {
+      "rule": "landmark:nav",
+      "tag": "nav",
+      "c": "mantine-Navbar-root mantine-15kaez1",
+      "ic": 14
+     }
+    ],
+    "guards": [],
+    "rules": [
+     "landmark:nav"
+    ],
+    "interactive_share": 0.7777777777777778,
+    "elements": 55
+   },
+   "counts": {
+    "elements": 109,
+    "shadowRoots": 0,
+    "iframes": 0,
+    "svgInternalSkipped": 77,
+    "truncated": false,
+    "closedShadowHint": 0
+   },
+   "doc_h": 904,
+   "meta": {
+    "networkidle_reached": true,
+    "http_status": 200,
+    "screenshot_mode": "fullpage",
+    "url_final": "https://arcada.nicoleta.cc/",
+    "ax_missing": 0
+   }
+  },
+  "run2": {
+   "page": {
+    "cls": {
+     "elements": 109,
+     "elements_with_class": 91,
+     "tokens_inst": 203,
+     "tokens_uniq": 78,
+     "hash_inst": 63,
+     "hash_inst_ratio": 0.3103448275862069,
+     "hash_uniq": 27,
+     "hash_uniq_ratio": 0.34615384615384615,
+     "library_inst": 89,
+     "library_inst_ratio": 0.43842364532019706,
+     "library_uniq": 33,
+     "library_uniq_ratio": 0.4230769230769231,
+     "atomic_inst": 0,
+     "atomic_inst_ratio": 0,
+     "atomic_uniq": 0,
+     "atomic_uniq_ratio": 0,
+     "semantic_inst": 51,
+     "semantic_inst_ratio": 0.2512315270935961,
+     "semantic_uniq": 18,
+     "semantic_uniq_ratio": 0.23076923076923078,
+     "subrules": {
+      "library:mantine": 89,
+      "hash:emotion-keyed": 63,
+      "semantic:other": 51
+     }
+    },
+    "id": {
+     "elements_with_id": 3,
+     "auto": 1,
+     "semantic": 2,
+     "auto_ratio": 0.3333333333333333,
+     "semantic_ratio": 0.6666666666666666,
+     "subrules": {
+      "semantic:other": 2,
+      "auto:mantine": 1
+     }
+    },
+    "inter": {
+     "visible": 18,
+     "invisible": 2,
+     "standard": 18,
+     "fake_buttons": 0,
+     "ax_known": 18,
+     "ax_ignored": 15,
+     "ax_ignored_reasons": {
+      "ariaHiddenSubtree": 15
+     },
+     "fake_ratio": 0,
+     "testid_ratio": 0,
+     "testid_ext_ratio": 0,
+     "named_ratio": 0.16666666666666666,
+     "btnlink": 3,
+     "btnlink_nameless": 0,
+     "btnlink_nameless_ratio": 0,
+     "nameless_btnlink_of_interactive": 0,
+     "fake_generic": 0,
+     "fake_generic_ratio": 0,
+     "id_ratio": 0,
+     "nonauto_id_ratio": 0,
+     "nonhash_class_ratio": 1,
+     "semantic_class_ratio": 0,
+     "any_class_ratio": 1,
+     "links": 0,
+     "link_href_ratio": null,
+     "shadow_ratio": 0,
+     "namesrc_aria-label": 0,
+     "namesrc_aria-labelledby": 0,
+     "namesrc_contents": 1,
+     "namesrc_title": 0,
+     "namesrc_alt": 0,
+     "namesrc_label": 0,
+     "namesrc_placeholder": 0,
+     "namesrc_value/implicit": 0,
+     "namesrc_other": 0,
+     "namesrc_raw": {
+      "contents": 3
+     }
+    }
+   },
+   "skel": {
+    "cls": {
+     "elements": 55,
+     "elements_with_class": 55,
+     "tokens_inst": 120,
+     "tokens_uniq": 34,
+     "hash_inst": 35,
+     "hash_inst_ratio": 0.2916666666666667,
+     "hash_uniq": 8,
+     "hash_uniq_ratio": 0.23529411764705882,
+     "library_inst": 43,
+     "library_inst_ratio": 0.35833333333333334,
+     "library_uniq": 10,
+     "library_uniq_ratio": 0.29411764705882354,
+     "atomic_inst": 0,
+     "atomic_inst_ratio": 0,
+     "atomic_uniq": 0,
+     "atomic_uniq_ratio": 0,
+     "semantic_inst": 42,
+     "semantic_inst_ratio": 0.35,
+     "semantic_uniq": 16,
+     "semantic_uniq_ratio": 0.47058823529411764,
+     "subrules": {
+      "library:mantine": 43,
+      "semantic:other": 42,
+      "hash:emotion-keyed": 35
+     }
+    },
+    "id": {
+     "elements_with_id": 0,
+     "auto": 0,
+     "semantic": 0,
+     "auto_ratio": null,
+     "semantic_ratio": null,
+     "subrules": {}
+    },
+    "inter": {
+     "visible": 14,
+     "invisible": 1,
+     "standard": 14,
+     "fake_buttons": 0,
+     "ax_known": 14,
+     "ax_ignored": 14,
+     "ax_ignored_reasons": {
+      "ariaHiddenSubtree": 14
+     },
+     "fake_ratio": 0,
+     "testid_ratio": 0,
+     "testid_ext_ratio": 0,
+     "named_ratio": 0,
+     "btnlink": 0,
+     "btnlink_nameless": 0,
+     "btnlink_nameless_ratio": null,
+     "nameless_btnlink_of_interactive": 0,
+     "fake_generic": 0,
+     "fake_generic_ratio": 0,
+     "id_ratio": 0,
+     "nonauto_id_ratio": 0,
+     "nonhash_class_ratio": 1,
+     "semantic_class_ratio": 0,
+     "any_class_ratio": 1,
+     "links": 0,
+     "link_href_ratio": null,
+     "shadow_ratio": 0,
+     "namesrc_aria-label": null,
+     "namesrc_aria-labelledby": null,
+     "namesrc_contents": null,
+     "namesrc_title": null,
+     "namesrc_alt": null,
+     "namesrc_label": null,
+     "namesrc_placeholder": null,
+     "namesrc_value/implicit": null,
+     "namesrc_other": null,
+     "namesrc_raw": {}
+    }
+   },
+   "ax_method": "cdp",
+   "skeleton": {
+    "roots": [
+     {
+      "rule": "landmark:nav",
+      "tag": "nav",
+      "c": "mantine-Navbar-root mantine-15kaez1",
+      "ic": 14
+     }
+    ],
+    "guards": [],
+    "rules": [
+     "landmark:nav"
+    ],
+    "interactive_share": 0.7777777777777778,
+    "elements": 55
+   },
+   "counts": {
+    "elements": 109,
+    "shadowRoots": 0,
+    "iframes": 0,
+    "svgInternalSkipped": 77,
+    "truncated": false,
+    "closedShadowHint": 0
+   },
+   "doc_h": 904,
+   "meta": {
+    "networkidle_reached": true,
+    "http_status": 200,
+    "screenshot_mode": "fullpage",
+    "url_final": "https://arcada.nicoleta.cc/",
+    "ax_missing": 0
+   }
+  }
+ },
+ "tech": {
+  "techs": [
+   {
+    "id": "react",
+    "category": "framework",
+    "evidence": {
+     "fiber_nodes": 102,
+     "container_roots": 1,
+     "legacy_instance_nodes": 0,
+     "useid_formats": []
+    },
+    "version_hint": ">=17 (useId format not observed)",
+    "coverage": 0.936
+   },
+   {
+    "id": "emotion",
+    "category": "styling",
+    "evidence": {
+     "style_tags": 2,
+     "keys": [
+      "mantine",
+      "css-global"
+     ],
+     "css_tokens": 0
+    }
+   },
+   {
+    "id": "sass/less/stylus",
+    "category": "styling",
+    "evidence": {},
+    "status": "undetectable"
+   },
+   {
+    "id": "mantine",
+    "category": "ui",
+    "evidence": {
+     "tokens": 89,
+     "distinct_anchors": 13,
+     "anchors": [
+      "mantine-Navbar-root",
+      "mantine-Group-root",
+      "mantine-Menu-root",
+      "mantine-UnstyledButton-root",
+      "mantine-Tooltip-root",
+      "mantine-Modal-root",
+      "mantine-Paper-root",
+      "mantine-Stack-root"
+     ]
+    }
+   }
+  ],
+  "tokenTotals": {
+   "total": 203,
+   "unique": 78,
+   "tailwindish": 0
+  },
+  "signals": []
+ },
+ "tech_run": "run1",
+ "class_ctx": {
+  "libs": [
+   "mantine"
+  ],
+  "atomicSite": false
+ },
+ "stability": {
+  "r1_r2": {
+   "skel_all": {
+    "n_a": 55,
+    "n_b": 55,
+    "matched": 55,
+    "align_ratio": 1,
+    "align_ratio_b": 1,
+    "ambiguous_ratio": 0.9636363636363636,
+    "id_change_rate": null,
+    "id_pairs": 0,
+    "class_elem_change_rate": 0,
+    "class_token_change_rate": 0,
+    "class_pairs": 55,
+    "aria_elem_change_rate": 1,
+    "aria_attr_change_rate": 0.3333333333333333,
+    "aria_pairs": 1,
+    "data_elem_change_rate": null,
+    "data_attr_change_rate": null,
+    "data_pairs": 0,
+    "datav_elem_change_rate": null,
+    "datav_pairs": 0,
+    "name_change_rate": 0,
+    "name_pairs": 15,
+    "class_hash_token_change_rate": 0,
+    "class_hash_token_pairs": 35,
+    "class_library_token_change_rate": 0,
+    "class_library_token_pairs": 43,
+    "class_atomic_token_change_rate": null,
+    "class_atomic_token_pairs": 0,
+    "class_semantic_token_change_rate": 0,
+    "class_semantic_token_pairs": 42,
+    "id_auto_change_rate": null,
+    "id_auto_pairs": 0,
+    "id_semantic_change_rate": null,
+    "id_semantic_pairs": 0,
+    "examples": [
+     {
+      "k": "button||#0",
+      "what": "aria",
+      "a": {
+       "aria-haspopup": "menu",
+       "aria-expanded": "false",
+       "aria-controls": "mantine-z1xh46wef"
+      },
+      "b": {
+       "aria-haspopup": "menu",
+       "aria-expanded": "false",
+       "aria-controls": "mantine-3slb5cn7n"
+      }
+     }
+    ]
+   },
+   "skel_inter": {
+    "n_a": 14,
+    "n_b": 14,
+    "matched": 14,
+    "align_ratio": 1,
+    "align_ratio_b": 1,
+    "ambiguous_ratio": 1,
+    "id_change_rate": null,
+    "id_pairs": 0,
+    "class_elem_change_rate": 0,
+    "class_token_change_rate": 0,
+    "class_pairs": 14,
+    "aria_elem_change_rate": 1,
+    "aria_attr_change_rate": 0.3333333333333333,
+    "aria_pairs": 1,
+    "data_elem_change_rate": null,
+    "data_attr_change_rate": null,
+    "data_pairs": 0,
+    "datav_elem_change_rate": null,
+    "datav_pairs": 0,
+    "name_change_rate": 0,
+    "name_pairs": 14,
+    "class_hash_token_change_rate": 0,
+    "class_hash_token_pairs": 13,
+    "class_library_token_change_rate": 0,
+    "class_library_token_pairs": 15,
+    "class_atomic_token_change_rate": null,
+    "class_atomic_token_pairs": 0,
+    "class_semantic_token_change_rate": null,
+    "class_semantic_token_pairs": 0,
+    "id_auto_change_rate": null,
+    "id_auto_pairs": 0,
+    "id_semantic_change_rate": null,
+    "id_semantic_pairs": 0,
+    "examples": [
+     {
+      "k": "button||#0",
+      "what": "aria",
+      "a": {
+       "aria-haspopup": "menu",
+       "aria-expanded": "false",
+       "aria-controls": "mantine-z1xh46wef"
+      },
+      "b": {
+       "aria-haspopup": "menu",
+       "aria-expanded": "false",
+       "aria-controls": "mantine-3slb5cn7n"
+      }
+     }
+    ]
+   },
+   "page_inter": {
+    "n_a": 18,
+    "n_b": 18,
+    "matched": 18,
+    "align_ratio": 1,
+    "align_ratio_b": 1,
+    "ambiguous_ratio": 0.8333333333333334,
+    "id_change_rate": null,
+    "id_pairs": 0,
+    "class_elem_change_rate": 0,
+    "class_token_change_rate": 0,
+    "class_pairs": 18,
+    "aria_elem_change_rate": 1,
+    "aria_attr_change_rate": 0.3333333333333333,
+    "aria_pairs": 1,
+    "data_elem_change_rate": null,
+    "data_attr_change_rate": null,
+    "data_pairs": 0,
+    "datav_elem_change_rate": null,
+    "datav_pairs": 0,
+    "name_change_rate": 0,
+    "name_pairs": 18,
+    "class_hash_token_change_rate": 0,
+    "class_hash_token_pairs": 17,
+    "class_library_token_change_rate": 0,
+    "class_library_token_pairs": 24,
+    "class_atomic_token_change_rate": null,
+    "class_atomic_token_pairs": 0,
+    "class_semantic_token_change_rate": null,
+    "class_semantic_token_pairs": 0,
+    "id_auto_change_rate": null,
+    "id_auto_pairs": 0,
+    "id_semantic_change_rate": null,
+    "id_semantic_pairs": 0,
+    "examples": [
+     {
+      "k": "button||#0",
+      "what": "aria",
+      "a": {
+       "aria-haspopup": "menu",
+       "aria-expanded": "false",
+       "aria-controls": "mantine-z1xh46wef"
+      },
+      "b": {
+       "aria-haspopup": "menu",
+       "aria-expanded": "false",
+       "aria-controls": "mantine-3slb5cn7n"
+      }
+     }
+    ]
+   },
+   "aria_diff": {
+    "lines_a": 12,
+    "lines_b": 12,
+    "edits": 0,
+    "changed_line_ratio": 0
+   },
+   "ai_refs": {
+    "refs_a": 32,
+    "refs_b": 32,
+    "matched": 32,
+    "align_ratio": 1,
+    "same_ref_ratio": 1,
+    "interactive_refs_a": 18,
+    "interactive_matched": 18,
+    "interactive_align_ratio": 1,
+    "interactive_same_ref_ratio": 1,
+    "max_ref_a": 159,
+    "max_ref_b": 159
+   }
+  }
+ }
+}

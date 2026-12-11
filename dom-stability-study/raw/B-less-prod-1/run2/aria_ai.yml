@@ -1,0 +1,150 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - text: 
+    - navigation [ref=e4]:
+      - generic [ref=e6]:
+        - link [ref=e9] [cursor=pointer]:
+          - /url: https://gethue.com//
+          - img "logo" [ref=e10]
+        - generic [ref=e11]:
+          - list [ref=e13]:
+            - listitem [ref=e14]:
+              - text: Product 
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - list:
+                        - listitem:
+                          - link "User":
+                            - /url: https://docs.gethue.com/user/querying/
+                        - listitem:
+                          - link "Administrator":
+                            - /url: https://docs.gethue.com/administrator/
+                        - listitem:
+                          - link "Developer":
+                            - /url: https://docs.gethue.com/developer/
+            - listitem [ref=e15]:
+              - link "Blog" [ref=e16] [cursor=pointer]:
+                - /url: https://gethue.com//posts/
+            - listitem [ref=e17]:
+              - link "Forum" [ref=e18] [cursor=pointer]:
+                - /url: https://discourse.gethue.com/
+            - listitem [ref=e19]:
+              - link "" [ref=e20] [cursor=pointer]:
+                - /url: https://github.com/cloudera/hue
+          - link "Quick Start" [ref=e23] [cursor=pointer]:
+            - /url: https://docs.gethue.com/quickstart/
+  - generic [ref=e24]:
+    - generic [ref=e28]:
+      - heading "Query. Explore. Share." [level=1] [ref=e29]
+      - heading "Hue is an open source SQL Assistant for Databases & Data Warehouses" [level=3] [ref=e30]
+      - link "Try Hue Now" [ref=e31] [cursor=pointer]:
+        - /url: http://demo.gethue.com
+    - img "Image" [ref=e37]
+    - link "▶ Open Sql Scratchpad" [ref=e43] [cursor=pointer]:
+      - /url: "#"
+    - generic [ref=e46]:
+      - img "Image" [ref=e48]
+      - generic [ref=e50]:
+        - heading "Write SQL like a pro" [level=2] [ref=e51]
+        - paragraph [ref=e52]:
+          - text: Hue brings the best
+          - link "Querying Experience" [ref=e53] [cursor=pointer]:
+            - /url: https://docs.gethue.com/user/querying/
+          - text: with the most intelligent Autocompletes and Query Editor components.
+        - link "Learn More »" [ref=e54] [cursor=pointer]:
+          - /url: https://docs.gethue.com/user/concept
+    - generic [ref=e57]:
+      - img "Image" [ref=e59]
+      - generic [ref=e61]:
+        - heading "Connect to all the databases" [level=2] [ref=e62]
+        - paragraph [ref=e63]:
+          - text: Pick one of the multiple interpreters for
+          - link "Apache Hive" [ref=e64] [cursor=pointer]:
+            - /url: https://docs.gethue.com/administrator/configuration/connectors/#apache-hive
+          - text: ","
+          - link "Apache Impala" [ref=e65] [cursor=pointer]:
+            - /url: https://docs.gethue.com/administrator/configuration/connectors/#apache-impala
+          - text: ","
+          - link "Presto" [ref=e66] [cursor=pointer]:
+            - /url: https://docs.gethue.com/administrator/configuration/connectors/#presto
+          - link "Apache Flink SQL" [ref=e67] [cursor=pointer]:
+            - /url: /blog/tutorial-query-live-data-stream-with-flink-sql/
+          - text: ","
+          - link "SparkSQL" [ref=e68] [cursor=pointer]:
+            - /url: /blog/querying-spark-sql-with-spark-thrift-server-and-hue-editor/
+          - text: ","
+          - link "Apache Phoenix" [ref=e69] [cursor=pointer]:
+            - /url: /sql-querying-apache-hbase-with-apache-phoenix/
+          - text: ","
+          - link "ksqlDB" [ref=e70] [cursor=pointer]:
+            - /url: /blog/tutorial-query-live-data-stream-with-kafka-sql/
+          - text: ","
+          - link "Elastic Search" [ref=e71] [cursor=pointer]:
+            - /url: https://docs.gethue.com/administrator/configuration/connectors/#elastic-search
+          - text: ","
+          - link "Apache Druid" [ref=e72] [cursor=pointer]:
+            - /url: /quick-task-how-to-query-apache-druid-analytic-database/
+          - text: ", PostgreSQL, Redshift, BigQuery..."
+        - link "Learn More »" [ref=e73] [cursor=pointer]:
+          - /url: https://docs.gethue.com/administrator/configuration/connectors/
+    - generic [ref=e76]:
+      - img "Image" [ref=e78]
+      - generic [ref=e80]:
+        - heading "Find and connect your data" [level=2] [ref=e81]
+        - paragraph [ref=e82]: The tables and storage browsers leverage your existing Data Catalogs knowledge transparently. Help users find the correct data among thousands of databases and self document it.
+        - link "Learn More »" [ref=e83] [cursor=pointer]:
+          - /url: https://docs.gethue.com/user/browsing/
+    - generic [ref=e86]:
+      - img "Image" [ref=e88]
+      - generic [ref=e90]:
+        - heading "Install the Slack App!" [level=2] [ref=e91]
+        - paragraph [ref=e92]: Assist users with their SQL queries and leverage rich preview for links, sharing from Editor etc. directly in Slack.
+        - generic [ref=e93]:
+          - textbox "Your Hue hostname (e.g. hue.gethue.com:8000)" [ref=e94]
+          - button "Install" [ref=e95] [cursor=pointer]
+        - link "Learn More »" [ref=e96] [cursor=pointer]:
+          - /url: https://docs.gethue.com/user/concept/#slack
+  - link "":
+    - /url: "#start"
+  - contentinfo [ref=e97]:
+    - generic [ref=e98]:
+      - generic [ref=e99]:
+        - list [ref=e101]:
+          - listitem [ref=e102]:
+            - link [ref=e103] [cursor=pointer]:
+              - /url: https://jp.gethue.com/
+              - img "日本語" [ref=e104]
+          - listitem [ref=e105]:
+            - link "Contact" [ref=e106] [cursor=pointer]:
+              - /url: mailto:team@gethue.com
+          - listitem [ref=e107]:
+            - link "Work with us" [ref=e108] [cursor=pointer]:
+              - /url: https://github.com/cloudera/hue/blob/master/CONTRIBUTING.md
+          - listitem [ref=e109]:
+            - link "Blog" [ref=e110] [cursor=pointer]:
+              - /url: https://gethue.com//posts/
+          - listitem [ref=e111]:
+            - link "Stackoverflow" [ref=e112] [cursor=pointer]:
+              - /url: https://stackoverflow.com/questions/tagged/hue
+          - listitem [ref=e113]:
+            - link "" [ref=e114] [cursor=pointer]:
+              - /url: https://github.com/cloudera/hue
+          - listitem [ref=e116]:
+            - link "" [ref=e117] [cursor=pointer]:
+              - /url: https://twitter.com/gethue
+        - link "Try Hue Now" [ref=e120] [cursor=pointer]:
+          - /url: http://demo.gethue.com
+      - generic [ref=e121]:
+        - generic [ref=e122]: © 2026 gethue.com. Hue is open source under the Apache License 2.0. Hue name and logo are trademarks of Cloudera, Inc.
+        - list [ref=e125]:
+          - listitem [ref=e126]:
+            - link "Privacy Policy" [ref=e127] [cursor=pointer]:
+              - /url: /privacy-policy/
+          - listitem [ref=e128]:
+            - link "Terms & Conditions" [ref=e129] [cursor=pointer]:
+              - /url: /terms-and-conditions-of-site-use/
+  - link "":
+    - /url: "#start"
+  - text:   ×

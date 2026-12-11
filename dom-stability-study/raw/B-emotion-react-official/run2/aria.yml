@@ -1,0 +1,286 @@
+- link "🇺🇦 STOP WAR IN UKRAINE 🇺🇦":
+  - /url: https://supportukrainenow.org
+- banner:
+  - link "Avatar Emotion":
+    - /url: /
+    - img "Avatar"
+    - heading "Emotion" [level=3]
+  - navigation:
+    - list:
+      - listitem:
+        - link "Docs":
+          - /url: /docs
+      - listitem:
+        - link "Community":
+          - /url: /docs/community
+      - listitem:
+        - link "GitHub":
+          - /url: https://github.com/emotion-js/emotion
+      - listitem:
+        - link "Slack":
+          - /url: https://join.slack.com/t/emotion-slack/shared_invite/zt-rmtwsy74-2uvyFdz5uxa8OiMguJJeuQ
+      - listitem:
+        - link "v10 Docs":
+          - /url: https://5faaafd0bd0f3f0008469537--emotion.netlify.app
+- main:
+  - heading "Introduction" [level=1]
+  - link "✏️ Edit this page":
+    - /url: https://github.com/emotion-js/emotion/edit/main/docs/introduction.mdx
+  - paragraph: Emotion is a library designed for writing css styles with JavaScript. It provides powerful and predictable style composition in addition to a great developer experience with features such as source maps, labels, and testing utilities. Both string and object styles are supported.
+  - separator
+  - paragraph: There are two primary methods of using Emotion. The first is framework agnostic and the second is for use with React.
+  - heading "Framework Agnostic" [level=3]
+  - code: npm i @emotion/css
+  - paragraph:
+    - strong:
+      - link "@emotion/css documentation":
+        - /url: /docs/@emotion/css
+        - code: "@emotion/css"
+        - text: documentation
+  - paragraph:
+    - text: The
+    - link "@emotion/css":
+      - /url: https://www.npmjs.com/package/@emotion/css
+    - text: package is framework agnostic and the simplest way to use Emotion.
+  - list:
+    - listitem:
+      - paragraph: Requires no additional setup, babel plugin, or other config changes.
+    - listitem:
+      - paragraph: Has support for auto vendor-prefixing, nested selectors, and media queries.
+    - listitem:
+      - paragraph:
+        - text: You simply prefer to use the
+        - code: css
+        - text: function to generate class names and
+        - code: cx
+        - text: to compose them.
+    - listitem:
+      - paragraph:
+        - text: Server side rendering requires
+        - link "additional work to set up":
+          - /url: /docs/ssr#api
+  - textbox: "import { css } from '@emotion/css' const color = 'white' render( <div className={css` padding: 32px; background-color: hotpink; font-size: 24px; border-radius: 4px; &:hover { color: ${color}; } `} > Hover to change color. </div> )"
+  - text: Hover to change color. (Edit code to see changes)
+  - heading "React" [level=3]
+  - code: npm i @emotion/react
+  - paragraph:
+    - text: The
+    - link "@emotion/react":
+      - /url: https://www.npmjs.com/package/@emotion/react
+    - text: package requires React and is recommended for users of that framework if possible.
+  - list:
+    - listitem:
+      - paragraph: Best when using React with a build environment that can be configured.
+    - listitem:
+      - paragraph:
+        - code: css
+        - text: prop support
+      - list:
+        - listitem:
+          - paragraph:
+            - text: Similar to the
+            - code: style
+            - text: prop, but also has support for auto vendor-prefixing, nested selectors, and media queries.
+        - listitem:
+          - paragraph:
+            - text: Allows developers to skip the
+            - code: styled
+            - text: API abstraction and style components and elements directly.
+        - listitem:
+          - paragraph:
+            - text: The
+            - code: css
+            - text: prop also accepts a function that is called with your theme as an argument allowing developers easy access to common and customizable values.
+        - listitem:
+          - paragraph: Reduces boilerplate when composing components and styled with emotion.
+    - listitem:
+      - paragraph: Server side rendering with zero configuration.
+    - listitem:
+      - paragraph: Theming works out of the box.
+    - listitem:
+      - paragraph: ESLint plugins available to ensure proper patterns and configuration are set.
+  - paragraph:
+    - strong:
+      - link "@emotion/react css prop documentation":
+        - /url: /docs/css-prop
+        - code: "@emotion/react"
+        - text: css prop documentation
+  - textbox: "import { css } from '@emotion/react' const color = 'white' render( <div css={css` padding: 32px; background-color: hotpink; font-size: 24px; border-radius: 4px; &:hover { color: ${color}; } `} > Hover to change color. </div> )"
+  - text: Hover to change color. (Edit code to see changes)
+  - code: npm i @emotion/styled @emotion/react
+  - paragraph:
+    - text: The
+    - link "@emotion/styled":
+      - /url: https://www.npmjs.com/package/@emotion/styled
+    - text: package is for those who prefer to use the
+    - code: styled.div
+    - text: style API for creating components.
+  - paragraph:
+    - strong:
+      - link "@emotion/styled documentation":
+        - /url: /docs/styled
+        - code: "@emotion/styled"
+        - text: documentation
+  - textbox: "import styled from '@emotion/styled' const Button = styled.button` padding: 32px; background-color: hotpink; font-size: 24px; border-radius: 4px; color: black; font-weight: bold; &:hover { color: white; } ` render(<Button>This my button component.</Button>)"
+  - button "This my button component."
+  - text: (Edit code to see changes)
+  - heading "Browser requirements" [level=3]
+  - paragraph: Emotion supports all popular browsers and Internet Explorer 11.
+  - heading "Libraries that Inspired Us" [level=3]
+  - list:
+    - listitem:
+      - link "\"original\" glam":
+        - /url: https://github.com/threepointone/glam/tree/e9bca3950f12503246ed7fccad5cf13e5e9c86e3
+    - listitem:
+      - link "glam":
+        - /url: https://github.com/threepointone/glam
+    - listitem:
+      - link "glamor":
+        - /url: https://github.com/threepointone/glamor
+    - listitem:
+      - link "styled-components":
+        - /url: https://www.styled-components.com/
+    - listitem:
+      - link "glamorous":
+        - /url: https://glamorous.rocks
+- complementary:
+  - link "ads via Carbon":
+    - /url: https://srv.carbonads.net/ads/click/x/GTND4277CYAIE2QWF6Y4YKQUF6SDC53MCYBDTZ3JCAAIK27EC6BIV2QKC67D4KQNCYYIC53YCYYDT53ECWSDC27KC6SIL2J7CWADTK3EHJNCLSIZ
+    - img "ads via Carbon"
+  - link "Sub-second maintenance. 2x read/write performance. Built-in vector search for AI apps.":
+    - /url: https://srv.carbonads.net/ads/click/x/GTND4277CYAIE2QWF6Y4YKQUF6SDC53MCYBDTZ3JCAAIK27EC6BIV2QKC67D4KQNCYYIC53YCYYDT53ECWSDC27KC6SIL2J7CWADTK3EHJNCLSIZ
+  - link "ads via Carbon":
+    - /url: http://carbonads.net/?utm_source=emotionsh&utm_medium=ad_via_link&utm_campaign=in_unit&utm_term=carbon
+  - button "Search":
+    - img
+    - text: Search
+    - img
+    - text: K
+  - heading "Getting Started" [level=3]
+  - list:
+    - listitem:
+      - link "Introduction":
+        - /url: /docs/introduction
+    - listitem:
+      - link "Install":
+        - /url: /docs/install
+    - listitem:
+      - link "The css Prop":
+        - /url: /docs/css-prop
+    - listitem:
+      - link "Styled Components":
+        - /url: /docs/styled
+    - listitem:
+      - link "Composition":
+        - /url: /docs/composition
+    - listitem:
+      - link "Object Styles":
+        - /url: /docs/object-styles
+    - listitem:
+      - link "Nested Selectors":
+        - /url: /docs/nested
+    - listitem:
+      - link "Media Queries":
+        - /url: /docs/media-queries
+    - listitem:
+      - link "Global Styles":
+        - /url: /docs/globals
+    - listitem:
+      - link "Package Summaries":
+        - /url: /docs/package-summary
+  - heading "Advanced" [level=3]
+  - list:
+    - listitem:
+      - link "Best Practices":
+        - /url: /docs/best-practices
+    - listitem:
+      - link "Keyframes":
+        - /url: /docs/keyframes
+    - listitem:
+      - link "Server Side Rendering":
+        - /url: /docs/ssr
+    - listitem:
+      - link "Attaching Props":
+        - /url: /docs/with-props
+    - listitem:
+      - link "Theming":
+        - /url: /docs/theming
+    - listitem:
+      - link "Labels":
+        - /url: /docs/labels
+    - listitem:
+      - link "Class Names":
+        - /url: /docs/class-names
+    - listitem:
+      - link "CacheProvider":
+        - /url: /docs/cache-provider
+    - listitem:
+      - link "Performance":
+        - /url: /docs/performance
+    - listitem:
+      - link "For Library Authors":
+        - /url: /docs/for-library-authors
+  - heading "Tooling" [level=3]
+  - list:
+    - listitem:
+      - link "Babel Plugin":
+        - /url: /docs/babel
+    - listitem:
+      - link "Babel Macros":
+        - /url: /docs/babel-macros
+    - listitem:
+      - link "Source Maps":
+        - /url: /docs/source-maps
+    - listitem:
+      - link "Snapshot Testing":
+        - /url: /docs/testing
+    - listitem:
+      - link "TypeScript":
+        - /url: /docs/typescript
+    - listitem:
+      - link "eslint-plugin-react":
+        - /url: /docs/eslint-plugin-react
+  - heading "Packages" [level=3]
+  - list:
+    - listitem:
+      - link "@emotion/react":
+        - /url: /docs/@emotion/react
+    - listitem:
+      - link "@emotion/styled":
+        - /url: /docs/@emotion/styled
+    - listitem:
+      - link "@emotion/cache":
+        - /url: /docs/@emotion/cache
+    - listitem:
+      - link "@emotion/css":
+        - /url: /docs/@emotion/css
+    - listitem:
+      - link "@emotion/babel-plugin":
+        - /url: /docs/@emotion/babel-plugin
+    - listitem:
+      - link "@emotion/eslint-plugin":
+        - /url: /docs/@emotion/eslint-plugin
+    - listitem:
+      - link "@emotion/server":
+        - /url: /docs/@emotion/server
+    - listitem:
+      - link "@emotion/jest":
+        - /url: /docs/@emotion/jest
+    - listitem:
+      - link "@emotion/native":
+        - /url: /docs/@emotion/native
+    - listitem:
+      - link "@emotion/primitives":
+        - /url: /docs/@emotion/primitives
+    - listitem:
+      - link "@emotion/babel-preset-css-prop":
+        - /url: /docs/@emotion/babel-preset-css-prop
+  - heading "Posts" [level=3]
+  - list:
+    - listitem:
+      - link "Emotion 11":
+        - /url: /docs/emotion-11
+    - listitem:
+      - link "Migrating to Emotion 10":
+        - /url: /docs/migrating-to-emotion-10
+- alert

@@ -1,0 +1,483 @@
+- generic [active] [ref=e1]:
+  - link "Skip to main content" [ref=e2] [cursor=pointer]:
+    - /url: "#main-content"
+  - complementary "Primary navigation" [ref=e3]:
+    - generic [ref=e4]:
+      - generic [ref=e5]: G
+      - generic [ref=e6]: Gentelella v4
+    - navigation [ref=e7]:
+      - generic [ref=e8]:
+        - generic [ref=e9]: General
+        - generic [ref=e10]:
+          - button "Dashboards" [expanded] [ref=e11] [cursor=pointer]
+          - generic [ref=e21]:
+            - link "Operations" [ref=e22] [cursor=pointer]:
+              - /url: index.html
+            - link "Analytics" [ref=e23] [cursor=pointer]:
+              - /url: index2.html
+            - link "Sales" [ref=e24] [cursor=pointer]:
+              - /url: index3.html
+            - link "System health" [ref=e25] [cursor=pointer]:
+              - /url: index4.html
+        - generic [ref=e26]:
+          - button "Forms Hot" [ref=e27] [cursor=pointer]:
+            - generic [ref=e31]: Forms
+            - generic [ref=e32]: Hot
+          - generic [ref=e36]:
+            - link "General" [ref=e37] [cursor=pointer]:
+              - /url: form.html
+            - link "Advanced controls" [ref=e38] [cursor=pointer]:
+              - /url: form_advanced.html
+            - link "Buttons" [ref=e39] [cursor=pointer]:
+              - /url: form_buttons.html
+            - link "Upload" [ref=e40] [cursor=pointer]:
+              - /url: form_upload.html
+            - link "Validation" [ref=e41] [cursor=pointer]:
+              - /url: form_validation.html
+            - link "Wizard" [ref=e42] [cursor=pointer]:
+              - /url: form_wizards.html
+        - generic [ref=e43]:
+          - button "Tables" [ref=e44] [cursor=pointer]
+          - generic [ref=e52]:
+            - link "Static" [ref=e53] [cursor=pointer]:
+              - /url: tables.html
+            - link "Dynamic" [ref=e54] [cursor=pointer]:
+              - /url: tables_dynamic.html
+        - generic [ref=e55]:
+          - button "Charts New" [ref=e56] [cursor=pointer]:
+            - generic [ref=e59]: Charts
+            - generic [ref=e60]: New
+          - generic [ref=e64]:
+            - link "Chart cards" [ref=e65] [cursor=pointer]:
+              - /url: chartjs.html
+            - link "ECharts gallery" [ref=e66] [cursor=pointer]:
+              - /url: echarts.html
+            - link "SVG charts" [ref=e67] [cursor=pointer]:
+              - /url: other_charts.html
+        - link "Calendar" [ref=e68] [cursor=pointer]:
+          - /url: calendar.html
+        - link "Map" [ref=e73] [cursor=pointer]:
+          - /url: map.html
+      - generic [ref=e77]:
+        - generic [ref=e78]: Apps
+        - link "Chat 3" [ref=e79] [cursor=pointer]:
+          - /url: chat.html
+          - generic [ref=e82]: Chat
+          - generic [ref=e83]: "3"
+        - link "Inbox" [ref=e84] [cursor=pointer]:
+          - /url: inbox.html
+        - link "Kanban" [ref=e89] [cursor=pointer]:
+          - /url: kanban.html
+        - link "Files" [ref=e95] [cursor=pointer]:
+          - /url: file_manager.html
+        - link "Notifications" [ref=e99] [cursor=pointer]:
+          - /url: notifications.html
+      - generic [ref=e104]:
+        - generic [ref=e105]: E-commerce
+        - link "Storefront" [ref=e106] [cursor=pointer]:
+          - /url: e_commerce.html
+        - link "Product" [ref=e111] [cursor=pointer]:
+          - /url: product_detail.html
+        - generic [ref=e116]:
+          - button "Orders" [ref=e117] [cursor=pointer]
+          - generic [ref=e126]:
+            - link "All orders" [ref=e127] [cursor=pointer]:
+              - /url: orders.html
+            - link "Order detail" [ref=e128] [cursor=pointer]:
+              - /url: order_detail.html
+        - link "Invoice" [ref=e129] [cursor=pointer]:
+          - /url: invoice.html
+        - link "Pricing" [ref=e134] [cursor=pointer]:
+          - /url: pricing_tables.html
+      - generic [ref=e138]:
+        - generic [ref=e139]: Projects
+        - link "All projects" [ref=e140] [cursor=pointer]:
+          - /url: projects.html
+        - link "Project detail" [ref=e147] [cursor=pointer]:
+          - /url: project_detail.html
+      - generic [ref=e151]:
+        - generic [ref=e152]: UI library
+        - link "Elements" [ref=e153] [cursor=pointer]:
+          - /url: general_elements.html
+        - link "Widgets 5" [ref=e157] [cursor=pointer]:
+          - /url: widgets.html
+          - generic [ref=e160]: Widgets
+          - generic [ref=e161]: "5"
+        - link "Playground New" [ref=e162] [cursor=pointer]:
+          - /url: playground.html
+          - generic [ref=e165]: Playground
+          - generic [ref=e166]: New
+        - link "Theme New" [ref=e167] [cursor=pointer]:
+          - /url: theme.html
+          - generic [ref=e171]: Theme
+          - generic [ref=e172]: New
+        - link "Typography" [ref=e173] [cursor=pointer]:
+          - /url: typography.html
+        - link "Icons" [ref=e177] [cursor=pointer]:
+          - /url: icons.html
+        - link "Media" [ref=e182] [cursor=pointer]:
+          - /url: media_gallery.html
+      - generic [ref=e188]:
+        - generic [ref=e189]: Admin
+        - link "Contacts" [ref=e190] [cursor=pointer]:
+          - /url: contacts.html
+        - link "User management" [ref=e195] [cursor=pointer]:
+          - /url: user_management.html
+        - link "Your profile" [ref=e200] [cursor=pointer]:
+          - /url: profile.html
+        - link "Settings" [ref=e205] [cursor=pointer]:
+          - /url: settings.html
+        - link "Help center" [ref=e210] [cursor=pointer]:
+          - /url: faq.html
+      - generic [ref=e216]:
+        - generic [ref=e217]: Layouts
+        - link "Fixed sidebar" [ref=e218] [cursor=pointer]:
+          - /url: fixed_sidebar.html
+        - link "Fixed footer" [ref=e223] [cursor=pointer]:
+          - /url: fixed_footer.html
+        - link "Nested page" [ref=e228] [cursor=pointer]:
+          - /url: level2.html
+        - link "Blank" [ref=e232] [cursor=pointer]:
+          - /url: plain_page.html
+    - generic [ref=e237] [cursor=pointer]:
+      - generic [ref=e238]: A
+      - generic [ref=e240]:
+        - generic [ref=e241]: Aigars Silkalns
+        - generic [ref=e242]: Admin
+      - button "More options" [ref=e243]
+  - banner [ref=e248]:
+    - generic [ref=e249]:
+      - button "Open menu" [ref=e250] [cursor=pointer]
+      - navigation "Breadcrumb" [ref=e253]:
+        - link "Home" [ref=e254] [cursor=pointer]:
+          - /url: index.html
+        - generic [aria-hidden] [ref=e255]: ›
+        - generic [ref=e256]: Dashboard
+    - generic [ref=e257]:
+      - textbox "Open command palette" [ref=e261]:
+        - /placeholder: Search pages or run a command…
+      - generic [ref=e262]: ⌘K
+    - generic [ref=e263]:
+      - link "Docs" [ref=e264] [cursor=pointer]:
+        - /url: https://gentelella.colorlib.com/docs/
+      - button "Toggle theme" [ref=e269] [cursor=pointer]
+      - button "Notifications" [ref=e272] [cursor=pointer]
+      - button "Messages" [ref=e277] [cursor=pointer]
+      - button "Account menu" [ref=e281] [cursor=pointer]: A
+  - main [ref=e282]:
+    - generic [ref=e283]:
+      - generic [ref=e285]:
+        - generic [ref=e286]:
+          - generic [ref=e287]: Overview
+          - heading "Dashboard" [level=1] [ref=e288]
+        - generic [ref=e289]:
+          - button "New view" [ref=e290] [cursor=pointer]
+          - button "Create report" [ref=e293] [cursor=pointer]
+      - generic [ref=e296]:
+        - generic [ref=e305]:
+          - generic [ref=e306]: Total Users
+          - generic [ref=e307]:
+            - generic [ref=e308]: 2,500
+            - generic [ref=e309]: 12%
+          - generic [ref=e312]: 342 new this week
+        - generic [ref=e330]:
+          - generic [ref=e331]: Avg Session
+          - generic [ref=e332]:
+            - generic [ref=e333]: 123.5min
+            - generic [ref=e334]: 8%
+          - generic [ref=e337]: +14min from last week
+        - generic [ref=e355]:
+          - generic [ref=e356]: Orders
+          - generic [ref=e357]:
+            - generic [ref=e358]: 1,240
+            - generic [ref=e359]: 3%
+          - generic [ref=e362]: 78 shipped today
+      - generic [ref=e374]:
+        - generic [ref=e380]:
+          - generic [ref=e381]: Revenue
+          - generic [ref=e382]:
+            - generic [ref=e383]: $24,567
+            - generic [ref=e384]: 18%
+          - generic [ref=e387]: $3,218 today
+        - generic [ref=e396]:
+          - generic [ref=e397]: Conversions
+          - generic [ref=e398]:
+            - generic [ref=e399]: 2,315
+            - generic [ref=e400]: 5%
+          - generic [ref=e403]: "Rate: 4.2%"
+        - generic [ref=e413]:
+          - generic [ref=e414]: Page Views
+          - generic [ref=e415]:
+            - generic [ref=e416]: 47,325
+            - generic [ref=e417]: 22%
+          - generic [ref=e420]: 6,854 unique visitors
+      - generic [ref=e424]:
+        - generic [ref=e425]:
+          - generic [ref=e426]:
+            - generic [ref=e427]:
+              - generic [ref=e428]: Network Activities
+              - generic [ref=e429]: 6,782 ↑ 7%
+              - generic [ref=e430]: Total sessions this week
+            - generic [ref=e431]:
+              - button "7 days" [ref=e432] [cursor=pointer]
+              - button "30 days" [ref=e433] [cursor=pointer]
+              - button "90 days" [ref=e434] [cursor=pointer]
+          - generic [ref=e439]:
+            - generic [ref=e440]: Sessions
+            - generic [ref=e442]: Page views
+        - generic [ref=e444]:
+          - generic [ref=e445]:
+            - generic [ref=e446]: Recent Activity
+            - button "Card options" [ref=e448] [cursor=pointer]
+          - list [ref=e451]:
+            - listitem [ref=e452]:
+              - generic [ref=e453]: SK
+              - generic [ref=e454]:
+                - generic [ref=e455]:
+                  - strong [ref=e456]: Sarah K.
+                  - text: placed a new order for $245.00
+                - generic [ref=e457]: 2 min ago
+            - listitem [ref=e458]:
+              - generic [ref=e459]: MR
+              - generic [ref=e460]:
+                - generic [ref=e461]:
+                  - strong [ref=e462]: Michael R.
+                  - text: registered a new account
+                - generic [ref=e463]: 18 min ago
+            - listitem [ref=e464]:
+              - generic [ref=e465]: SY
+              - generic [ref=e466]:
+                - generic [ref=e467]:
+                  - strong [ref=e468]: Payment
+                  - text: "processed — Invoice #4521"
+                - generic [ref=e469]: 45 min ago
+            - listitem [ref=e470]:
+              - generic [ref=e471]: JL
+              - generic [ref=e472]:
+                - generic [ref=e473]:
+                  - strong [ref=e474]: Jeffie L.
+                  - text: reviewed
+                  - strong [ref=e475]: Dashboard Kit
+                - generic [ref=e476]: 1 hour ago
+            - listitem [ref=e477]:
+              - generic [ref=e478]: EL
+              - generic [ref=e479]:
+                - generic [ref=e480]:
+                  - strong [ref=e481]: Emmy L.
+                  - text: created project
+                  - strong [ref=e482]: Morning Clock
+                - generic [ref=e483]: 4 hours ago
+            - listitem [ref=e484]:
+              - generic [ref=e485]: DS
+              - generic [ref=e486]:
+                - generic [ref=e487]:
+                  - strong [ref=e488]: Shipment
+                  - text: "dispatched — Order #3847"
+                - generic [ref=e489]: 6 hours ago
+      - generic [ref=e490]:
+        - generic [ref=e491]:
+          - generic [ref=e492]:
+            - generic [ref=e493]:
+              - generic [ref=e494]: Recent Orders
+              - generic [ref=e495]: Latest 5 transactions
+            - button "View All →" [ref=e496] [cursor=pointer]
+          - table [ref=e499]:
+            - rowgroup [ref=e500]:
+              - row [ref=e501]:
+                - columnheader "Order" [ref=e502]
+                - columnheader "Customer" [ref=e503]
+                - columnheader "Product" [ref=e504]
+                - columnheader "Amount" [ref=e505]
+                - columnheader "Status" [ref=e506]
+                - columnheader "Date" [ref=e507]
+            - rowgroup [ref=e508]:
+              - row [ref=e509]:
+                - cell "#7841" [ref=e510]
+                - cell "JD John Doe" [ref=e511]:
+                  - generic [ref=e512]:
+                    - generic [ref=e513]: JD
+                    - generic [ref=e514]: John Doe
+                - cell "AdminLTE Pro" [ref=e515]
+                - cell "$245" [ref=e516]
+                - cell "Paid" [ref=e517]
+                - cell "Feb 14" [ref=e519]
+              - row [ref=e520]:
+                - cell "#7840" [ref=e521]
+                - cell "AS Anna Smith" [ref=e522]:
+                  - generic [ref=e523]:
+                    - generic [ref=e524]: AS
+                    - generic [ref=e525]: Anna Smith
+                - cell "Gentelella Theme" [ref=e526]
+                - cell "$89" [ref=e527]
+                - cell "Processing" [ref=e528]
+                - cell "Feb 13" [ref=e530]
+              - row [ref=e531]:
+                - cell "#7839" [ref=e532]
+                - cell "RJ Robert Jones" [ref=e533]:
+                  - generic [ref=e534]:
+                    - generic [ref=e535]: RJ
+                    - generic [ref=e536]: Robert Jones
+                - cell "Dashboard Pack" [ref=e537]
+                - cell "$490" [ref=e538]
+                - cell "Paid" [ref=e539]
+                - cell "Feb 13" [ref=e541]
+              - row [ref=e542]:
+                - cell "#7838" [ref=e543]
+                - cell "EW Emily Wang" [ref=e544]:
+                  - generic [ref=e545]:
+                    - generic [ref=e546]: EW
+                    - generic [ref=e547]: Emily Wang
+                - cell "ArchitectUI" [ref=e548]
+                - cell "$125" [ref=e549]
+                - cell "Pending" [ref=e550]
+                - cell "Feb 12" [ref=e552]
+              - row [ref=e553]:
+                - cell "#7837" [ref=e554]
+                - cell "MK Mark Kim" [ref=e555]:
+                  - generic [ref=e556]:
+                    - generic [ref=e557]: MK
+                    - generic [ref=e558]: Mark Kim
+                - cell "Bootstrap Bundle" [ref=e559]
+                - cell "$67" [ref=e560]
+                - cell "Cancelled" [ref=e561]
+                - cell "Feb 11" [ref=e563]
+        - generic [ref=e564]:
+          - generic [ref=e565]:
+            - generic [ref=e566]:
+              - generic [ref=e567]: Storage
+              - generic [ref=e568]: 6.8 GB of 8 GB used
+            - generic [ref=e575]:
+              - generic [ref=e576]:
+                - text: Regular
+                - generic [ref=e578]: 3.4 GB
+              - generic [ref=e579]:
+                - text: System
+                - generic [ref=e581]: 1.4 GB
+              - generic [ref=e582]:
+                - text: Shared
+                - generic [ref=e584]: 1.0 GB
+              - generic [ref=e585]:
+                - text: Free
+                - generic [ref=e587]: 1.2 GB
+          - generic [ref=e588]:
+            - generic [ref=e589]: Device Usage
+            - generic [ref=e592]:
+              - generic [ref=e597]:
+                - generic [ref=e598]: 8.4k
+                - generic [ref=e599]: devices
+              - generic [ref=e600]:
+                - generic [ref=e601]:
+                  - text: iOS
+                  - generic [ref=e603]: 30%
+                - generic [ref=e604]:
+                  - text: Android
+                  - generic [ref=e606]: 25%
+                - generic [ref=e607]:
+                  - text: Desktop
+                  - generic [ref=e609]: 20%
+                - generic [ref=e610]:
+                  - text: Tablet
+                  - generic [ref=e612]: 15%
+                - generic [ref=e613]:
+                  - text: Other
+                  - generic [ref=e615]: 10%
+      - generic [ref=e616]:
+        - generic [ref=e617]:
+          - generic [ref=e618]: Visitors by Location
+          - generic [ref=e620]:
+            - generic [ref=e621]:
+              - generic [ref=e622]: 🇺🇸
+              - generic [ref=e623]: United States
+              - generic [ref=e624]: 33%
+            - generic [ref=e627]:
+              - generic [ref=e628]: 🇫🇷
+              - generic [ref=e629]: France
+              - generic [ref=e630]: 27%
+            - generic [ref=e633]:
+              - generic [ref=e634]: 🇩🇪
+              - generic [ref=e635]: Germany
+              - generic [ref=e636]: 16%
+            - generic [ref=e639]:
+              - generic [ref=e640]: 🇪🇸
+              - generic [ref=e641]: Spain
+              - generic [ref=e642]: 11%
+            - generic [ref=e645]:
+              - generic [ref=e646]: 🇬🇧
+              - generic [ref=e647]: United Kingdom
+              - generic [ref=e648]: 10%
+            - generic [ref=e651]:
+              - generic [ref=e652]: 🇱🇻
+              - generic [ref=e653]: Latvia
+              - generic [ref=e654]: 3%
+        - generic [ref=e657]:
+          - generic [ref=e659]:
+            - generic [ref=e660]: Tasks
+            - generic [ref=e661]: 4 of 6 remaining
+          - generic [ref=e662]:
+            - generic [ref=e663]:
+              - generic [ref=e664] [cursor=pointer]
+              - generic [ref=e665]: Review Q4 analytics report
+              - generic [ref=e666]: Dec 08
+            - generic [ref=e667]:
+              - generic [ref=e668] [cursor=pointer]
+              - generic [ref=e669]: Send invoices to clients
+              - generic [ref=e670]: Jan 01
+            - generic [ref=e671]:
+              - generic [ref=e672] [cursor=pointer]
+              - generic [ref=e673]: Update user documentation
+              - generic [ref=e675]: Jan 15
+            - generic [ref=e676]:
+              - generic [ref=e677] [cursor=pointer]
+              - generic [ref=e678]: Deploy v3.2.1 to production
+              - generic [ref=e680]: Feb 01
+            - generic [ref=e681]:
+              - generic [ref=e682] [cursor=pointer]
+              - generic [ref=e683]: Fix sidebar responsive issues
+              - generic [ref=e685]: Feb 14
+            - generic [ref=e686]:
+              - generic [ref=e687] [cursor=pointer]
+              - generic [ref=e688]: Prepare team standup notes
+              - generic [ref=e690]: Feb 15
+        - generic [ref=e691]:
+          - generic [ref=e692]:
+            - generic [ref=e693]: App Versions
+            - generic [ref=e695]:
+              - generic [ref=e696]:
+                - generic [ref=e697]: v3.2.1
+                - generic [ref=e700]: 68%
+              - generic [ref=e701]:
+                - generic [ref=e702]: v3.2.0
+                - generic [ref=e705]: 52%
+              - generic [ref=e706]:
+                - generic [ref=e707]: v3.1.9
+                - generic [ref=e710]: 34%
+              - generic [ref=e711]:
+                - generic [ref=e712]: v3.1.8
+                - generic [ref=e715]: 21%
+              - generic [ref=e716]:
+                - generic [ref=e717]: v3.1.7
+                - generic [ref=e720]: 14%
+          - generic [ref=e721]:
+            - generic [ref=e722]: Quick Settings
+            - generic [ref=e724]:
+              - generic [ref=e725]:
+                - generic [ref=e726]: Email notifications
+                - generic [ref=e728] [cursor=pointer]
+              - generic [ref=e729]:
+                - generic [ref=e730]: Two-factor auth
+                - generic [ref=e732] [cursor=pointer]
+              - generic [ref=e733]:
+                - generic [ref=e734]: Dark mode
+                - generic [ref=e736] [cursor=pointer]
+              - generic [ref=e737]:
+                - generic [ref=e738]: Public profile
+                - generic [ref=e740] [cursor=pointer]
+    - generic [ref=e741]:
+      - generic [ref=e742]:
+        - text: Gentelella — free admin dashboard template by
+        - link "Colorlib" [ref=e743] [cursor=pointer]:
+          - /url: https://colorlib.com
+      - generic [ref=e744]:
+        - text: v4.2.2 ·
+        - link "MIT" [ref=e745] [cursor=pointer]:
+          - /url: https://github.com/ColorlibHQ/gentelella/blob/master/LICENSE.txt

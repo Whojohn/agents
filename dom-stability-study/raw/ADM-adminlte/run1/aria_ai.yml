@@ -1,0 +1,400 @@
+- generic [active] [ref=e1]:
+  - generic:
+    - link "Skip to main content" [ref=e2] [cursor=pointer]:
+      - /url: "#main"
+    - link "Skip to navigation" [ref=e3] [cursor=pointer]:
+      - /url: "#navigation"
+  - generic [ref=e4]:
+    - navigation [ref=e5]:
+      - generic [ref=e6]:
+        - list [ref=e7]:
+          - listitem [ref=e8]:
+            - button "Toggle sidebar" [ref=e9] [cursor=pointer]:
+              - generic [ref=e10]: 
+          - listitem [ref=e11]:
+            - link "Live preview" [ref=e12] [cursor=pointer]:
+              - /url: ./index.html
+              - generic [aria-hidden] [ref=e13]: 
+              - text: Live preview
+          - listitem [ref=e14]:
+            - link "Documentation" [ref=e15] [cursor=pointer]:
+              - /url: ./docs/introduction.html
+              - generic [aria-hidden] [ref=e16]: 
+              - text: Documentation
+        - search [ref=e17]:
+          - generic [ref=e18]: Search
+          - generic [ref=e19]:
+            - searchbox "Search" [ref=e20]
+            - button "Submit search" [ref=e21] [cursor=pointer]:
+              - generic [aria-hidden] [ref=e22]: 
+        - list [ref=e23]:
+          - text: 
+          - listitem [ref=e24]:
+            - 'link "Messages: 3 unread" [ref=e25] [cursor=pointer]':
+              - /url: "#"
+              - generic [ref=e26]: 
+              - generic [ref=e27]: "3"
+            - text:      
+          - listitem [ref=e28]:
+            - 'link "Notifications: 15 unread" [ref=e29] [cursor=pointer]':
+              - /url: "#"
+              - generic [ref=e30]: 
+              - generic [ref=e31]: "15"
+            - text:   
+          - listitem [ref=e32]:
+            - link "Change language, current language English" [ref=e33] [cursor=pointer]:
+              - /url: "#"
+              - generic [aria-hidden] [ref=e34]: 
+            - text: 
+          - listitem [ref=e35]:
+            - link "Toggle fullscreen" [ref=e36] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e37]: 
+              - text: 
+          - listitem [ref=e38]:
+            - link "Toggle color scheme" [ref=e39] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e40]: 
+              - text:  
+            - text:      
+          - listitem [ref=e41]:
+            - link [ref=e42] [cursor=pointer]:
+              - /url: "#"
+              - img "Alexander Pierce" [ref=e43]
+              - text: Alexander Pierce
+    - complementary [ref=e44]:
+      - link "AdminLTE Logo AdminLTE 4" [ref=e46] [cursor=pointer]:
+        - /url: ./index.html
+        - img "AdminLTE Logo" [ref=e47]
+        - generic [ref=e48]: AdminLTE 4
+      - search [ref=e49]:
+        - generic [ref=e50]: Filter menu
+        - searchbox "Filter menu" [ref=e51]
+      - navigation "Main navigation" [ref=e54]:
+        - list [ref=e55]:
+          - listitem [ref=e56]:
+            - link " Dashboard " [expanded] [ref=e57] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e58]: 
+              - paragraph [ref=e59]:
+                - text: Dashboard
+                - generic [ref=e60]: 
+            - list [ref=e61]:
+              - listitem [ref=e62]:
+                - link " Dashboard v1" [ref=e63] [cursor=pointer]:
+                  - /url: ./index.html
+                  - generic [ref=e64]: 
+                  - paragraph [ref=e65]: Dashboard v1
+              - listitem [ref=e66]:
+                - link " Dashboard v2" [ref=e67] [cursor=pointer]:
+                  - /url: ./index2.html
+                  - generic [ref=e68]: 
+                  - paragraph [ref=e69]: Dashboard v2
+              - listitem [ref=e70]:
+                - link " Dashboard v3" [ref=e71] [cursor=pointer]:
+                  - /url: ./index3.html
+                  - generic [ref=e72]: 
+                  - paragraph [ref=e73]: Dashboard v3
+          - listitem [ref=e74]:
+            - link " Starter Page" [ref=e75] [cursor=pointer]:
+              - /url: ./starter.html
+              - generic [ref=e76]: 
+              - paragraph [ref=e77]: Starter Page
+          - listitem [ref=e78]:
+            - link " Theme Generate" [ref=e79] [cursor=pointer]:
+              - /url: ./generate/theme.html
+              - generic [ref=e80]: 
+              - paragraph [ref=e81]: Theme Generate
+          - listitem [ref=e82]:
+            - link " Widgets " [ref=e83] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e84]: 
+              - paragraph [ref=e85]:
+                - text: Widgets
+                - generic [ref=e86]: 
+            - text:    
+          - listitem [ref=e87]:
+            - link " Layout Options 12 " [ref=e88] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e89]: 
+              - paragraph [ref=e90]:
+                - text: Layout Options
+                - generic [ref=e91]: "12"
+                - generic [ref=e92]: 
+            - text:            
+          - listitem [ref=e93]:
+            - link " UI Elements " [ref=e94] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e95]: 
+              - paragraph [ref=e96]:
+                - text: UI Elements
+                - generic [ref=e97]: 
+            - text:     
+          - listitem [ref=e98]:
+            - link " Mailbox " [ref=e99] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e100]: 
+              - paragraph [ref=e101]:
+                - text: Mailbox
+                - generic [ref=e102]: 
+            - text:   
+          - listitem [ref=e103]:
+            - link " Forms " [ref=e104] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e105]: 
+              - paragraph [ref=e106]:
+                - text: Forms
+                - generic [ref=e107]: 
+            - text:      
+          - listitem [ref=e108]:
+            - link " Tables " [ref=e109] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e110]: 
+              - paragraph [ref=e111]:
+                - text: Tables
+                - generic [ref=e112]: 
+            - text:  
+          - listitem [ref=e113]:
+            - link " Charts " [ref=e114] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e115]: 
+              - paragraph [ref=e116]:
+                - text: Charts
+                - generic [ref=e117]: 
+            - text: 
+          - listitem [ref=e118]: PAGES
+          - listitem [ref=e119]:
+            - link " Pages " [ref=e120] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e121]: 
+              - paragraph [ref=e122]:
+                - text: Pages
+                - generic [ref=e123]: 
+            - text:                 
+          - listitem [ref=e124]:
+            - link " Users" [ref=e125] [cursor=pointer]:
+              - /url: ./users.html
+              - generic [ref=e126]: 
+              - paragraph [ref=e127]: Users
+          - listitem [ref=e128]: EXAMPLES
+          - listitem [ref=e129]:
+            - link " Auth " [ref=e130] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e131]: 
+              - paragraph [ref=e132]:
+                - text: Auth
+                - generic [ref=e133]: 
+            - text:          
+          - listitem [ref=e134]: MULTI LEVEL EXAMPLE
+          - listitem [ref=e135]:
+            - link " Level 1" [ref=e136] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e137]: 
+              - paragraph [ref=e138]: Level 1
+          - listitem [ref=e139]:
+            - link " Level 1 " [ref=e140] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e141]: 
+              - paragraph [ref=e142]:
+                - text: Level 1
+                - generic [ref=e143]: 
+            - text:       
+          - listitem [ref=e144]:
+            - link " Level 1" [ref=e145] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e146]: 
+              - paragraph [ref=e147]: Level 1
+          - listitem [ref=e148]: LABELS
+          - listitem [ref=e149]:
+            - link " Important" [ref=e150] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e151]: 
+              - paragraph [ref=e152]: Important
+          - listitem [ref=e153]:
+            - link " Warning" [ref=e154] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e155]: 
+              - paragraph [ref=e156]: Warning
+          - listitem [ref=e157]:
+            - link " Informational" [ref=e158] [cursor=pointer]:
+              - /url: "#"
+              - generic [ref=e159]: 
+              - paragraph [ref=e160]: Informational
+        - link "View documentation" [ref=e162] [cursor=pointer]:
+          - /url: ./docs/introduction.html
+          - generic [aria-hidden] [ref=e163]: 
+          - text: View documentation
+    - main [ref=e164]:
+      - generic [ref=e167]:
+        - heading "Dashboard" [level=1] [ref=e169]
+        - generic [ref=e170]:
+          - navigation "breadcrumb":
+            - list [ref=e171]:
+              - listitem [ref=e172]:
+                - link "Home" [ref=e173] [cursor=pointer]:
+                  - /url: "#"
+              - listitem [ref=e174]: / Dashboard
+      - generic [ref=e176]:
+        - generic [ref=e177]:
+          - generic [ref=e179]:
+            - generic [ref=e180]:
+              - heading "150" [level=3] [ref=e181]
+              - paragraph [ref=e182]: New Orders
+            - link "More info " [ref=e185] [cursor=pointer]:
+              - /url: "#"
+              - text: More info
+              - generic [ref=e186]: 
+          - generic [ref=e188]:
+            - generic [ref=e189]:
+              - heading [level=3] [ref=e190]:
+                - text: "53"
+                - superscript [ref=e191]: "%"
+              - paragraph [ref=e192]: Bounce Rate
+            - link "More info " [ref=e195] [cursor=pointer]:
+              - /url: "#"
+              - text: More info
+              - generic [ref=e196]: 
+          - generic [ref=e198]:
+            - generic [ref=e199]:
+              - heading "44" [level=3] [ref=e200]
+              - paragraph [ref=e201]: User Registrations
+            - link "More info " [ref=e204] [cursor=pointer]:
+              - /url: "#"
+              - text: More info
+              - generic [ref=e205]: 
+          - generic [ref=e207]:
+            - generic [ref=e208]:
+              - heading "65" [level=3] [ref=e209]
+              - paragraph [ref=e210]: Unique Visitors
+            - link "More info " [ref=e214] [cursor=pointer]:
+              - /url: "#"
+              - text: More info
+              - generic [ref=e215]: 
+        - generic [ref=e216]:
+          - generic [ref=e217]:
+            - generic [ref=e218]:
+              - heading "Sales Value" [level=3] [ref=e220]
+              - img "Area chart of digital goods and electronics sales, January to July 2023" [ref=e223]
+            - generic [ref=e224]:
+              - generic [ref=e225]:
+                - heading "Direct Chat" [level=3] [ref=e226]
+                - generic [ref=e227]:
+                  - generic "3 New Messages" [ref=e228]: "3"
+                  - button "Collapse card" [ref=e229] [cursor=pointer]:
+                    - text: 
+                    - generic [ref=e230]: 
+                  - button "" [ref=e231] [cursor=pointer]
+                  - button "Remove card" [ref=e233] [cursor=pointer]:
+                    - generic [ref=e234]: 
+              - generic [ref=e235]:
+                - log "Chat messages" [ref=e236]:
+                  - generic [ref=e237]:
+                    - generic [ref=e238]:
+                      - generic [ref=e239]: Alexander Pierce
+                      - generic [ref=e240]: 23 Jan 2:00 pm
+                    - img "message user image" [ref=e241]
+                    - generic [ref=e242]: Is this template really for free? That's unbelievable!
+                  - generic [ref=e243]:
+                    - generic [ref=e244]:
+                      - generic [ref=e245]: Sarah Bullock
+                      - generic [ref=e246]: 23 Jan 2:05 pm
+                    - img "message user image" [ref=e247]
+                    - generic [ref=e248]: You better believe it!
+                  - generic [ref=e249]:
+                    - generic [ref=e250]:
+                      - generic [ref=e251]: Alexander Pierce
+                      - generic [ref=e252]: 23 Jan 5:37 pm
+                    - img "message user image" [ref=e253]
+                    - generic [ref=e254]: Working with AdminLTE on a great new app! Wanna join?
+                  - generic [ref=e255]:
+                    - generic [ref=e256]:
+                      - generic [ref=e257]: Sarah Bullock
+                      - generic [ref=e258]: 23 Jan 6:10 pm
+                    - img "message user image" [ref=e259]
+                    - generic [ref=e260]: I would love to.
+                - list [ref=e262]:
+                  - listitem [ref=e263]:
+                    - link "User Avatar Count Dracula 2/28/2023 How have you been? I was..." [ref=e264] [cursor=pointer]:
+                      - /url: "#"
+                      - img "User Avatar" [ref=e265]
+                      - generic [ref=e266]:
+                        - generic [ref=e267]:
+                          - text: Count Dracula
+                          - generic [ref=e268]: 2/28/2023
+                        - text: How have you been? I was...
+                  - listitem [ref=e269]:
+                    - link "User Avatar Sarah Doe 2/23/2023 I will be waiting for..." [ref=e270] [cursor=pointer]:
+                      - /url: "#"
+                      - img "User Avatar" [ref=e271]
+                      - generic [ref=e272]:
+                        - generic [ref=e273]:
+                          - text: Sarah Doe
+                          - generic [ref=e274]: 2/23/2023
+                        - text: I will be waiting for...
+                  - listitem [ref=e275]:
+                    - link "User Avatar Nadia Jolie 2/20/2023 I'll call you back at..." [ref=e276] [cursor=pointer]:
+                      - /url: "#"
+                      - img "User Avatar" [ref=e277]
+                      - generic [ref=e278]:
+                        - generic [ref=e279]:
+                          - text: Nadia Jolie
+                          - generic [ref=e280]: 2/20/2023
+                        - text: I'll call you back at...
+                  - listitem [ref=e281]:
+                    - link "User Avatar Nora S. Vans 2/10/2023 Where is your new..." [ref=e282] [cursor=pointer]:
+                      - /url: "#"
+                      - img "User Avatar" [ref=e283]
+                      - generic [ref=e284]:
+                        - generic [ref=e285]:
+                          - text: Nora S. Vans
+                          - generic [ref=e286]: 2/10/2023
+                        - text: Where is your new...
+                  - listitem [ref=e287]:
+                    - link "User Avatar John K. 1/27/2023 Can I take a look at..." [ref=e288] [cursor=pointer]:
+                      - /url: "#"
+                      - img "User Avatar" [ref=e289]
+                      - generic [ref=e290]:
+                        - generic [ref=e291]:
+                          - text: John K.
+                          - generic [ref=e292]: 1/27/2023
+                        - text: Can I take a look at...
+                  - listitem [ref=e293]:
+                    - link "User Avatar Kenneth M. 1/4/2023 Never mind I found..." [ref=e294] [cursor=pointer]:
+                      - /url: "#"
+                      - img "User Avatar" [ref=e295]
+                      - generic [ref=e296]:
+                        - generic [ref=e297]:
+                          - text: Kenneth M.
+                          - generic [ref=e298]: 1/4/2023
+                        - text: Never mind I found...
+              - generic [ref=e301]:
+                - textbox "Type Message ..." [ref=e302]
+                - button "Send" [ref=e304] [cursor=pointer]
+          - generic [ref=e306]:
+            - generic [ref=e307]:
+              - heading "Sales Value" [level=3] [ref=e308]
+              - button "Collapse card" [ref=e310] [cursor=pointer]:
+                - text: 
+                - generic [ref=e311]: 
+            - generic [ref=e313]:
+              - generic [ref=e492] [cursor=pointer]: +
+              - generic [ref=e493] [cursor=pointer]: −
+            - generic [ref=e495]:
+              - generic [ref=e496]:
+                - img "Visitors trend" [ref=e498]
+                - generic [ref=e499]: Visitors
+              - generic [ref=e500]:
+                - img "Online trend" [ref=e502]
+                - generic [ref=e503]: Online
+              - generic [ref=e504]:
+                - img "Sales trend" [ref=e506]
+                - generic [ref=e507]: Sales
+    - contentinfo [ref=e508]:
+      - generic [ref=e509]: Anything you want
+      - strong [ref=e510]:
+        - text: Copyright © 2014-2026
+        - link "AdminLTE.io" [ref=e511] [cursor=pointer]:
+          - /url: https://adminlte.io
+        - text: .
+      - text: All rights reserved.
+  - status [ref=e512]

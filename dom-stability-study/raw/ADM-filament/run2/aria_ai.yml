@@ -1,0 +1,607 @@
+- generic [active] [ref=f3e1]:
+  - link "Skip to content" [ref=f3e2] [cursor=pointer]:
+    - /url: "#fi-main-content"
+  - generic [ref=f3e3]:
+    - generic [ref=f3e5]:
+      - banner [ref=f3e7]:
+        - link [ref=f3e9] [cursor=pointer]:
+          - /url: https://demo.filamentphp.com
+          - img "Filament Demo logo" [ref=f3e10]
+      - generic [ref=f3e14]:
+        - generic [ref=f3e15]:
+          - generic [ref=f3e16]: Global search
+          - generic [ref=f3e17]:
+            - searchbox "Global search" [ref=f3e22]
+            - generic [ref=f3e23]: META+K
+        - paragraph [ref=f3e25]: Press Down arrow to browse results. Use Up and Down arrows to move between results, and Tab to reach result actions. Press Escape to close results.
+        - status [ref=f3e26]
+      - navigation "Sidebar navigation" [ref=f3e27]:
+        - list [ref=f3e28]:
+          - listitem [ref=f3e29]:
+            - list [ref=f3e30]:
+              - listitem [ref=f3e31]:
+                - link "Welcome" [ref=f3e32] [cursor=pointer]:
+                  - /url: https://demo.filamentphp.com
+              - listitem [ref=f3e36]:
+                - link "Shop Dashboard" [ref=f3e37] [cursor=pointer]:
+                  - /url: https://demo.filamentphp.com/shop
+              - listitem [ref=f3e41]:
+                - link "HR Dashboard" [ref=f3e42] [cursor=pointer]:
+                  - /url: https://demo.filamentphp.com/hr
+          - listitem [ref=f3e46]:
+            - generic [ref=f3e47] [cursor=pointer]:
+              - generic [ref=f3e48]: Shop
+              - button "Shop" [expanded] [ref=f3e49]
+            - list [ref=f3e52]:
+              - listitem [ref=f3e53]:
+                - link "Products 8" [ref=f3e54] [cursor=pointer]:
+                  - /url: https://demo.filamentphp.com/shop/products
+                  - generic [ref=f3e57]: Products
+                  - generic [ref=f3e58]: "8"
+              - listitem [ref=f3e62]:
+                - link "Orders 150" [ref=f3e63] [cursor=pointer]:
+                  - /url: https://demo.filamentphp.com/shop/orders
+                  - generic [ref=f3e66]: Orders
+                  - generic [ref=f3e67]: "150"
+              - listitem [ref=f3e71]:
+                - link "Customers" [ref=f3e72] [cursor=pointer]:
+                  - /url: https://demo.filamentphp.com/shop/customers
+              - listitem [ref=f3e76]:
+                - link "Brands" [ref=f3e77] [cursor=pointer]:
+                  - /url: https://demo.filamentphp.com/shop/brands
+              - listitem [ref=f3e81]:
+                - link "Product Categories" [ref=f3e82] [cursor=pointer]:
+                  - /url: https://demo.filamentphp.com/shop/categories
+          - listitem [ref=f3e87]:
+            - generic [ref=f3e88] [cursor=pointer]:
+              - generic [ref=f3e89]: HR
+              - button "HR" [expanded] [ref=f3e90]
+            - list [ref=f3e93]:
+              - listitem [ref=f3e94]:
+                - link "Employees" [ref=f3e95] [cursor=pointer]:
+                  - /url: https://demo.filamentphp.com/hr/employees
+              - listitem [ref=f3e99]:
+                - link "Departments" [ref=f3e100] [cursor=pointer]:
+                  - /url: https://demo.filamentphp.com/hr/departments
+              - listitem [ref=f3e104]:
+                - link "Leave Requests 79" [ref=f3e105] [cursor=pointer]:
+                  - /url: https://demo.filamentphp.com/hr/leave-requests
+                  - generic [ref=f3e108]: Leave Requests
+                  - generic [ref=f3e109]: "79"
+              - listitem [ref=f3e113]:
+                - link "Expenses 65" [ref=f3e114] [cursor=pointer]:
+                  - /url: https://demo.filamentphp.com/hr/expenses
+                  - generic [ref=f3e117]: Expenses
+                  - generic [ref=f3e118]: "65"
+          - listitem [ref=f3e122]:
+            - generic [ref=f3e123] [cursor=pointer]:
+              - generic [ref=f3e124]: Projects
+              - button "Projects" [expanded] [ref=f3e125]
+            - list [ref=f3e128]:
+              - listitem [ref=f3e129]:
+                - link "Projects 3" [ref=f3e130] [cursor=pointer]:
+                  - /url: https://demo.filamentphp.com/projects
+                  - generic [ref=f3e133]: Projects
+                  - generic [ref=f3e134]: "3"
+              - listitem [ref=f3e138]:
+                - link "Tasks 36" [ref=f3e139] [cursor=pointer]:
+                  - /url: https://demo.filamentphp.com/tasks
+                  - generic [ref=f3e142]: Tasks
+                  - generic [ref=f3e143]: "36"
+              - listitem [ref=f3e147]:
+                - link "Timesheets" [ref=f3e148] [cursor=pointer]:
+                  - /url: https://demo.filamentphp.com/timesheets
+          - listitem [ref=f3e152]:
+            - generic [ref=f3e153] [cursor=pointer]:
+              - generic [ref=f3e154]: Blog
+              - button "Blog" [expanded] [ref=f3e155]
+            - list [ref=f3e158]:
+              - listitem [ref=f3e159]:
+                - link "Posts" [ref=f3e160] [cursor=pointer]:
+                  - /url: https://demo.filamentphp.com/blog/posts
+              - listitem [ref=f3e164]:
+                - link "Post Categories" [ref=f3e165] [cursor=pointer]:
+                  - /url: https://demo.filamentphp.com/blog/categories
+              - listitem [ref=f3e169]:
+                - link "Authors" [ref=f3e170] [cursor=pointer]:
+                  - /url: https://demo.filamentphp.com/blog/authors
+      - generic [ref=f3e174]:
+        - button "Notifications 8" [ref=f3e178] [cursor=pointer]:
+          - generic [ref=f3e181]: Notifications
+          - generic [ref=f3e182]: "8"
+        - button "Demo User" [ref=f3e188] [cursor=pointer]:
+          - img "Avatar of Demo User" [ref=f3e189]
+    - main [ref=f3e194]:
+      - generic [ref=f3e196]:
+        - heading "Welcome to the Filament Demo!" [level=1] [ref=f3e199]
+        - generic [ref=f3e206]:
+          - generic [ref=f3e211]:
+            - img "Avatar of Demo User" [ref=f3e212]
+            - generic [ref=f3e213]:
+              - heading "Welcome" [level=2] [ref=f3e214]
+              - paragraph [ref=f3e215]: Demo User
+            - button "Sign out" [ref=f3e217] [cursor=pointer]
+          - generic [ref=f3e225]:
+            - generic [ref=f3e226]:
+              - link [ref=f3e227] [cursor=pointer]:
+                - /url: https://filamentphp.com
+                - img "Filament" [ref=f3e228]
+              - paragraph [ref=f3e239]: v5.12.3
+            - generic [ref=f3e240]:
+              - link "Documentation" [ref=f3e241] [cursor=pointer]:
+                - /url: https://filamentphp.com/docs
+              - link "GitHub" [ref=f3e245] [cursor=pointer]:
+                - /url: https://github.com/filamentphp/filament
+          - generic [ref=f3e252]:
+            - generic [ref=f3e253]:
+              - generic [ref=f3e257]:
+                - heading "Features Overview" [level=2] [ref=f3e258]
+                - paragraph [ref=f3e259]: Click any feature to see it in action across the demo
+              - generic [ref=f3e260]: 61 features
+            - generic [ref=f3e263]:
+              - generic [ref=f3e264]:
+                - generic [ref=f3e270]:
+                  - heading "Tables & Columns" [level=3] [ref=f3e271]
+                  - paragraph [ref=f3e272]: 13 features
+                - generic [ref=f3e274]:
+                  - link "Searchable & sortable Products Full-text search with sortable column headers" [ref=f3e275] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/shop/products
+                    - generic [ref=f3e277]:
+                      - generic [ref=f3e278]:
+                        - paragraph [ref=f3e279]: Searchable & sortable
+                        - generic [ref=f3e280]: Products
+                      - paragraph [ref=f3e281]: Full-text search with sortable column headers
+                  - link "Responsive mobile tables Customers Text-heavy tables without special column alignment stack into readable record cards on small screens" [ref=f3e284] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/shop/customers
+                    - generic [ref=f3e286]:
+                      - generic [ref=f3e287]:
+                        - paragraph [ref=f3e288]: Responsive mobile tables
+                        - generic [ref=f3e289]: Customers
+                      - paragraph [ref=f3e290]: Text-heavy tables without special column alignment stack into readable record cards on small screens
+                  - link "Image columns Products Thumbnails from Spatie Media Library" [ref=f3e293] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/shop/products
+                    - generic [ref=f3e295]:
+                      - generic [ref=f3e296]:
+                        - paragraph [ref=f3e297]: Image columns
+                        - generic [ref=f3e298]: Products
+                      - paragraph [ref=f3e299]: Thumbnails from Spatie Media Library
+                  - link "USD money formatting Orders Order amounts use consistent USD formatting without a redundant currency field" [ref=f3e302] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/shop/orders
+                    - generic [ref=f3e304]:
+                      - generic [ref=f3e305]:
+                        - paragraph [ref=f3e306]: USD money formatting
+                        - generic [ref=f3e307]: Orders
+                      - paragraph [ref=f3e308]: Order amounts use consistent USD formatting without a redundant currency field
+                  - link "Column summarizers Orders Scroll to the table footer to see summed order totals and shipping costs" [ref=f3e311] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/shop/orders
+                    - generic [ref=f3e313]:
+                      - generic [ref=f3e314]:
+                        - paragraph [ref=f3e315]: Column summarizers
+                        - generic [ref=f3e316]: Orders
+                      - paragraph [ref=f3e317]: Scroll to the table footer to see summed order totals and shipping costs
+                  - link "Inline editing Leave Requests Click a status cell to change it inline" [ref=f3e320] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/hr/leave-requests
+                    - generic [ref=f3e322]:
+                      - generic [ref=f3e323]:
+                        - paragraph [ref=f3e324]: Inline editing
+                        - generic [ref=f3e325]: Leave Requests
+                      - paragraph [ref=f3e326]: Click a status cell to change it inline
+                  - link "Table grouping Orders Toggle grouping using the group icon in table header" [ref=f3e329] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/shop/orders
+                    - generic [ref=f3e331]:
+                      - generic [ref=f3e332]:
+                        - paragraph [ref=f3e333]: Table grouping
+                        - generic [ref=f3e334]: Orders
+                      - paragraph [ref=f3e335]: Toggle grouping using the group icon in table header
+                  - link "Toggleable columns Employees Click the column toggle icon in the table header" [ref=f3e338] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/hr/employees
+                    - generic [ref=f3e340]:
+                      - generic [ref=f3e341]:
+                        - paragraph [ref=f3e342]: Toggleable columns
+                        - generic [ref=f3e343]: Employees
+                      - paragraph [ref=f3e344]: Click the column toggle icon in the table header
+                  - link "Color columns Employees Hidden by default — enable \"Team color\" via the column toggle icon to see swatches" [ref=f3e347] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/hr/employees
+                    - generic [ref=f3e349]:
+                      - generic [ref=f3e350]:
+                        - paragraph [ref=f3e351]: Color columns
+                        - generic [ref=f3e352]: Employees
+                      - paragraph [ref=f3e353]: Hidden by default — enable "Team color" via the column toggle icon to see swatches
+                  - link "Column layouts Authors Custom multi-row layouts with split and stack" [ref=f3e356] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/blog/authors
+                    - generic [ref=f3e358]:
+                      - generic [ref=f3e359]:
+                        - paragraph [ref=f3e360]: Column layouts
+                        - generic [ref=f3e361]: Authors
+                      - paragraph [ref=f3e362]: Custom multi-row layouts with split and stack
+                  - link "Drag-and-drop reordering Brands Click the reorder toggle in the table header, then drag rows" [ref=f3e365] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/shop/brands
+                    - generic [ref=f3e367]:
+                      - generic [ref=f3e368]:
+                        - paragraph [ref=f3e369]: Drag-and-drop reordering
+                        - generic [ref=f3e370]: Brands
+                      - paragraph [ref=f3e371]: Click the reorder toggle in the table header, then drag rows
+                  - link "Truncated text tooltips Tasks Hover over a shortened task title to reveal the complete value" [ref=f3e374] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/tasks
+                    - generic [ref=f3e376]:
+                      - generic [ref=f3e377]:
+                        - paragraph [ref=f3e378]: Truncated text tooltips
+                        - generic [ref=f3e379]: Tasks
+                      - paragraph [ref=f3e380]: Hover over a shortened task title to reveal the complete value
+                  - link "Copyable columns Orders Click identifiers such as order numbers, SKUs, references, and emails to copy them" [ref=f3e383] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/shop/orders
+                    - generic [ref=f3e385]:
+                      - generic [ref=f3e386]:
+                        - paragraph [ref=f3e387]: Copyable columns
+                        - generic [ref=f3e388]: Orders
+                      - paragraph [ref=f3e389]: Click identifiers such as order numbers, SKUs, references, and emails to copy them
+              - generic [ref=f3e392]:
+                - generic [ref=f3e398]:
+                  - heading "Forms" [level=3] [ref=f3e399]
+                  - paragraph [ref=f3e400]: 11 features
+                - generic [ref=f3e402]:
+                  - link "Wizard Orders The create form uses a step wizard at the top" [ref=f3e403] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/shop/orders/create
+                    - generic [ref=f3e405]:
+                      - generic [ref=f3e406]:
+                        - paragraph [ref=f3e407]: Wizard
+                        - generic [ref=f3e408]: Orders
+                      - paragraph [ref=f3e409]: The create form uses a step wizard at the top
+                  - link "Repeater Orders See the order items table with existing line items" [ref=f3e412] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/shop/orders/1/edit
+                    - generic [ref=f3e414]:
+                      - generic [ref=f3e415]:
+                        - paragraph [ref=f3e416]: Repeater
+                        - generic [ref=f3e417]: Orders
+                      - paragraph [ref=f3e418]: See the order items table with existing line items
+                  - link "Builder blocks Projects See the \"Plan\" tab for existing milestone and task group blocks" [ref=f3e421] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/projects/1/edit
+                    - generic [ref=f3e423]:
+                      - generic [ref=f3e424]:
+                        - paragraph [ref=f3e425]: Builder blocks
+                        - generic [ref=f3e426]: Projects
+                      - paragraph [ref=f3e427]: See the "Plan" tab for existing milestone and task group blocks
+                  - link "Rich editor Posts WYSIWYG content editing with existing content" [ref=f3e430] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/blog/posts/1/edit
+                    - generic [ref=f3e432]:
+                      - generic [ref=f3e433]:
+                        - paragraph [ref=f3e434]: Rich editor
+                        - generic [ref=f3e435]: Posts
+                      - paragraph [ref=f3e436]: WYSIWYG content editing with existing content
+                  - link "Media uploads Products Multiple images with reordering" [ref=f3e439] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/shop/products/2/edit
+                    - generic [ref=f3e441]:
+                      - generic [ref=f3e442]:
+                        - paragraph [ref=f3e443]: Media uploads
+                        - generic [ref=f3e444]: Products
+                      - paragraph [ref=f3e445]: Multiple images with reordering
+                  - link "Color picker Departments Open the create/edit modal to see the color field" [ref=f3e448] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/hr/departments
+                    - generic [ref=f3e450]:
+                      - generic [ref=f3e451]:
+                        - paragraph [ref=f3e452]: Color picker
+                        - generic [ref=f3e453]: Departments
+                      - paragraph [ref=f3e454]: Open the create/edit modal to see the color field
+                  - link "Inline create Orders Click the \"+\" icon in the Customer select to create a new customer inline" [ref=f3e457] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/shop/orders/create
+                    - generic [ref=f3e459]:
+                      - generic [ref=f3e460]:
+                        - paragraph [ref=f3e461]: Inline create
+                        - generic [ref=f3e462]: Orders
+                      - paragraph [ref=f3e463]: Click the "+" icon in the Customer select to create a new customer inline
+                  - link "Conditional fields Employees Change \"Employment type\" to see salary vs hourly rate toggle" [ref=f3e466] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/hr/employees/1/edit
+                    - generic [ref=f3e468]:
+                      - generic [ref=f3e469]:
+                        - paragraph [ref=f3e470]: Conditional fields
+                        - generic [ref=f3e471]: Employees
+                      - paragraph [ref=f3e472]: Change "Employment type" to see salary vs hourly rate toggle
+                  - link "Tags input Posts See existing tags on the post form" [ref=f3e475] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/blog/posts/1/edit
+                    - generic [ref=f3e477]:
+                      - generic [ref=f3e478]:
+                        - paragraph [ref=f3e479]: Tags input
+                        - generic [ref=f3e480]: Posts
+                      - paragraph [ref=f3e481]: See existing tags on the post form
+                  - link "Reactive fields Expenses Edit line items and watch the total auto-calculate as you type" [ref=f3e484] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/hr/expenses/1/edit
+                    - generic [ref=f3e486]:
+                      - generic [ref=f3e487]:
+                        - paragraph [ref=f3e488]: Reactive fields
+                        - generic [ref=f3e489]: Expenses
+                      - paragraph [ref=f3e490]: Edit line items and watch the total auto-calculate as you type
+                  - link "Form tabs Employees See Personal, Employment & Documents tabs with existing data" [ref=f3e493] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/hr/employees/1/edit
+                    - generic [ref=f3e495]:
+                      - generic [ref=f3e496]:
+                        - paragraph [ref=f3e497]: Form tabs
+                        - generic [ref=f3e498]: Employees
+                      - paragraph [ref=f3e499]: See Personal, Employment & Documents tabs with existing data
+              - generic [ref=f3e502]:
+                - generic [ref=f3e508]:
+                  - heading "Filters" [level=3] [ref=f3e509]
+                  - paragraph [ref=f3e510]: 5 features
+                - generic [ref=f3e512]:
+                  - link "Query builder Products Click the filter icon above the table" [ref=f3e513] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/shop/products
+                    - generic [ref=f3e515]:
+                      - generic [ref=f3e516]:
+                        - paragraph [ref=f3e517]: Query builder
+                        - generic [ref=f3e518]: Products
+                      - paragraph [ref=f3e519]: Click the filter icon above the table
+                  - link "Select filters Employees Open the filter panel to see select-based filters for type, department & more" [ref=f3e522] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/hr/employees
+                    - generic [ref=f3e524]:
+                      - generic [ref=f3e525]:
+                        - paragraph [ref=f3e526]: Select filters
+                        - generic [ref=f3e527]: Employees
+                      - paragraph [ref=f3e528]: Open the filter panel to see select-based filters for type, department & more
+                  - link "Ternary filter Employees Open the filter panel to find the three-state \"Is active\" toggle" [ref=f3e531] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/hr/employees
+                    - generic [ref=f3e533]:
+                      - generic [ref=f3e534]:
+                        - paragraph [ref=f3e535]: Ternary filter
+                        - generic [ref=f3e536]: Employees
+                      - paragraph [ref=f3e537]: Open the filter panel to find the three-state "Is active" toggle
+                  - link "Trashed filter Orders Open the filter panel to toggle soft-deleted record visibility" [ref=f3e540] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/shop/orders
+                    - generic [ref=f3e542]:
+                      - generic [ref=f3e543]:
+                        - paragraph [ref=f3e544]: Trashed filter
+                        - generic [ref=f3e545]: Orders
+                      - paragraph [ref=f3e546]: Open the filter panel to toggle soft-deleted record visibility
+                  - link "Filters above content Products Click the collapsed filter bar above the table to expand it" [ref=f3e549] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/shop/products
+                    - generic [ref=f3e551]:
+                      - generic [ref=f3e552]:
+                        - paragraph [ref=f3e553]: Filters above content
+                        - generic [ref=f3e554]: Products
+                      - paragraph [ref=f3e555]: Click the collapsed filter bar above the table to expand it
+              - generic [ref=f3e558]:
+                - generic [ref=f3e564]:
+                  - heading "Table Actions" [level=3] [ref=f3e565]
+                  - paragraph [ref=f3e566]: 13 features
+                - generic [ref=f3e568]:
+                  - link "Action groups Products Dropdown menu grouping multiple actions — click the \"...\" button on any row" [ref=f3e569] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/shop/products
+                    - generic [ref=f3e571]:
+                      - generic [ref=f3e572]:
+                        - paragraph [ref=f3e573]: Action groups
+                        - generic [ref=f3e574]: Products
+                      - paragraph [ref=f3e575]: Dropdown menu grouping multiple actions — click the "..." button on any row
+                  - link "Slide-over modals Orders Click \"Ship\" on a processing order to see a full-height slide-over panel" [ref=f3e578] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/shop/orders
+                    - generic [ref=f3e580]:
+                      - generic [ref=f3e581]:
+                        - paragraph [ref=f3e582]: Slide-over modals
+                        - generic [ref=f3e583]: Orders
+                      - paragraph [ref=f3e584]: Click "Ship" on a processing order to see a full-height slide-over panel
+                  - link "Modal forms Customers Click \"Send email\" on any row to open a form modal" [ref=f3e587] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/shop/customers
+                    - generic [ref=f3e589]:
+                      - generic [ref=f3e590]:
+                        - paragraph [ref=f3e591]: Modal forms
+                        - generic [ref=f3e592]: Customers
+                      - paragraph [ref=f3e593]: Click "Send email" on any row to open a form modal
+                  - link "Modal icon & color Products Click \"...\" then \"Adjust price\" on any row to see the custom modal icon and color" [ref=f3e596] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/shop/products
+                    - generic [ref=f3e598]:
+                      - generic [ref=f3e599]:
+                        - paragraph [ref=f3e600]: Modal icon & color
+                        - generic [ref=f3e601]: Products
+                      - paragraph [ref=f3e602]: Click "..." then "Adjust price" on any row to see the custom modal icon and color
+                  - link "Custom confirmation Projects Click \"Put on hold\" on an active project row" [ref=f3e605] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/projects
+                    - generic [ref=f3e607]:
+                      - generic [ref=f3e608]:
+                        - paragraph [ref=f3e609]: Custom confirmation
+                        - generic [ref=f3e610]: Projects
+                      - paragraph [ref=f3e611]: Click "Put on hold" on an active project row
+                  - link "URL actions Brands Click the globe icon to visit the brand's website" [ref=f3e614] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/shop/brands
+                    - generic [ref=f3e616]:
+                      - generic [ref=f3e617]:
+                        - paragraph [ref=f3e618]: URL actions
+                        - generic [ref=f3e619]: Brands
+                      - paragraph [ref=f3e620]: Click the globe icon to visit the brand's website
+                  - link "Tooltips Brands Hover over the row action icons to see tooltips" [ref=f3e623] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/shop/brands
+                    - generic [ref=f3e625]:
+                      - generic [ref=f3e626]:
+                        - paragraph [ref=f3e627]: Tooltips
+                        - generic [ref=f3e628]: Brands
+                      - paragraph [ref=f3e629]: Hover over the row action icons to see tooltips
+                  - link "Dynamic state Employees Click \"...\" on any row — the toggle action shows different icon, label & color per record" [ref=f3e632] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/hr/employees
+                    - generic [ref=f3e634]:
+                      - generic [ref=f3e635]:
+                        - paragraph [ref=f3e636]: Dynamic state
+                        - generic [ref=f3e637]: Employees
+                      - paragraph [ref=f3e638]: Click "..." on any row — the toggle action shows different icon, label & color per record
+                  - link "Lifecycle hooks Expenses Click \"Submit\" on a draft expense row — validates total > 0 before running" [ref=f3e641] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/hr/expenses
+                    - generic [ref=f3e643]:
+                      - generic [ref=f3e644]:
+                        - paragraph [ref=f3e645]: Lifecycle hooks
+                        - generic [ref=f3e646]: Expenses
+                      - paragraph [ref=f3e647]: Click "Submit" on a draft expense row — validates total > 0 before running
+                  - link "Infolist modals Employees Click \"View profile\" in the row dropdown for a read-only slide-over" [ref=f3e650] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/hr/employees
+                    - generic [ref=f3e652]:
+                      - generic [ref=f3e653]:
+                        - paragraph [ref=f3e654]: Infolist modals
+                        - generic [ref=f3e655]: Employees
+                      - paragraph [ref=f3e656]: Click "View profile" in the row dropdown for a read-only slide-over
+                  - link "Bulk actions Products Select rows with checkboxes, then use the bulk action dropdown" [ref=f3e659] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/shop/products
+                    - generic [ref=f3e661]:
+                      - generic [ref=f3e662]:
+                        - paragraph [ref=f3e663]: Bulk actions
+                        - generic [ref=f3e664]: Products
+                      - paragraph [ref=f3e665]: Select rows with checkboxes, then use the bulk action dropdown
+                  - link "Conditional logic Orders Click \"...\" on different order rows — each status shows different actions" [ref=f3e668] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/shop/orders
+                    - generic [ref=f3e670]:
+                      - generic [ref=f3e671]:
+                        - paragraph [ref=f3e672]: Conditional logic
+                        - generic [ref=f3e673]: Orders
+                      - paragraph [ref=f3e674]: Click "..." on different order rows — each status shows different actions
+                  - link "Extra modal footer actions Orders Additional buttons in modal footer — click \"Ship\" then see \"Ship & notify\"" [ref=f3e677] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/shop/orders
+                    - generic [ref=f3e679]:
+                      - generic [ref=f3e680]:
+                        - paragraph [ref=f3e681]: Extra modal footer actions
+                        - generic [ref=f3e682]: Orders
+                      - paragraph [ref=f3e683]: Additional buttons in modal footer — click "Ship" then see "Ship & notify"
+              - generic [ref=f3e686]:
+                - generic [ref=f3e693]:
+                  - heading "Infolists" [level=3] [ref=f3e694]
+                  - paragraph [ref=f3e695]: 3 features
+                - generic [ref=f3e697]:
+                  - link "Rich text entries Posts Formatted text, icons, badges & prose" [ref=f3e698] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/blog/posts/1
+                    - generic [ref=f3e700]:
+                      - generic [ref=f3e701]:
+                        - paragraph [ref=f3e702]: Rich text entries
+                        - generic [ref=f3e703]: Posts
+                      - paragraph [ref=f3e704]: Formatted text, icons, badges & prose
+                  - link "Media entries Posts Display Spatie Media Library images" [ref=f3e707] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/blog/posts/1
+                    - generic [ref=f3e709]:
+                      - generic [ref=f3e710]:
+                        - paragraph [ref=f3e711]: Media entries
+                        - generic [ref=f3e712]: Posts
+                      - paragraph [ref=f3e713]: Display Spatie Media Library images
+                  - link "Repeatable entries Expenses Table-style related record display" [ref=f3e716] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/hr/expenses/1
+                    - generic [ref=f3e718]:
+                      - generic [ref=f3e719]:
+                        - paragraph [ref=f3e720]: Repeatable entries
+                        - generic [ref=f3e721]: Expenses
+                      - paragraph [ref=f3e722]: Table-style related record display
+              - generic [ref=f3e725]:
+                - generic [ref=f3e731]:
+                  - heading "Page & Header Actions" [level=3] [ref=f3e732]
+                  - paragraph [ref=f3e733]: 6 features
+                - generic [ref=f3e735]:
+                  - link "Replicate action Orders Click \"Replicate\" in the edit page header" [ref=f3e736] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/shop/orders/1/edit
+                    - generic [ref=f3e738]:
+                      - generic [ref=f3e739]:
+                        - paragraph [ref=f3e740]: Replicate action
+                        - generic [ref=f3e741]: Orders
+                      - paragraph [ref=f3e742]: Click "Replicate" in the edit page header
+                  - link "Keyboard shortcuts Posts Press Cmd+Shift+P on the view page to quick-publish (only on unpublished posts)" [ref=f3e745] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/blog/posts/1
+                    - generic [ref=f3e747]:
+                      - generic [ref=f3e748]:
+                        - paragraph [ref=f3e749]: Keyboard shortcuts
+                        - generic [ref=f3e750]: Posts
+                      - paragraph [ref=f3e751]: Press Cmd+Shift+P on the view page to quick-publish (only on unpublished posts)
+                  - link "Export action Authors Click \"Export\" in the page header" [ref=f3e754] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/blog/authors
+                    - generic [ref=f3e756]:
+                      - generic [ref=f3e757]:
+                        - paragraph [ref=f3e758]: Export action
+                        - generic [ref=f3e759]: Authors
+                      - paragraph [ref=f3e760]: Click "Export" in the page header
+                  - link "Import action Blog Categories Click \"Import\" in the page header" [ref=f3e763] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/blog/categories
+                    - generic [ref=f3e765]:
+                      - generic [ref=f3e766]:
+                        - paragraph [ref=f3e767]: Import action
+                        - generic [ref=f3e768]: Blog Categories
+                      - paragraph [ref=f3e769]: Click "Import" in the page header
+                  - link "Badge on action Employees Dynamic count badge on action buttons — see \"Leave requests\" in the page header" [ref=f3e772] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/hr/employees
+                    - generic [ref=f3e774]:
+                      - generic [ref=f3e775]:
+                        - paragraph [ref=f3e776]: Badge on action
+                        - generic [ref=f3e777]: Employees
+                      - paragraph [ref=f3e778]: Dynamic count badge on action buttons — see "Leave requests" in the page header
+                  - link "Status workflow Expenses Actions shown depend on expense status — try a submitted expense's view page" [ref=f3e781] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/hr/expenses/1
+                    - generic [ref=f3e783]:
+                      - generic [ref=f3e784]:
+                        - paragraph [ref=f3e785]: Status workflow
+                        - generic [ref=f3e786]: Expenses
+                      - paragraph [ref=f3e787]: Actions shown depend on expense status — try a submitted expense's view page
+              - generic [ref=f3e790]:
+                - generic [ref=f3e796]:
+                  - heading "Navigation & Pages" [level=3] [ref=f3e797]
+                  - paragraph [ref=f3e798]: 10 features
+                - generic [ref=f3e800]:
+                  - link "Navigation badges Orders Live record counts on sidebar items" [ref=f3e801] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/shop/orders
+                    - generic [ref=f3e803]:
+                      - generic [ref=f3e804]:
+                        - paragraph [ref=f3e805]: Navigation badges
+                        - generic [ref=f3e806]: Orders
+                      - paragraph [ref=f3e807]: Live record counts on sidebar items
+                  - link "Sub-navigation Posts See the tabs at the top switching between View, Edit, and Comments" [ref=f3e810] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/blog/posts/1
+                    - generic [ref=f3e812]:
+                      - generic [ref=f3e813]:
+                        - paragraph [ref=f3e814]: Sub-navigation
+                        - generic [ref=f3e815]: Posts
+                      - paragraph [ref=f3e816]: See the tabs at the top switching between View, Edit, and Comments
+                  - link "Page tabs Employees Filter table content with tab toggles" [ref=f3e819] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/hr/employees
+                    - generic [ref=f3e821]:
+                      - generic [ref=f3e822]:
+                        - paragraph [ref=f3e823]: Page tabs
+                        - generic [ref=f3e824]: Employees
+                      - paragraph [ref=f3e825]: Filter table content with tab toggles
+                  - link "Deferred tab badges Orders Status counts load after the page so tabs stay informative without delaying the table" [ref=f3e828] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/shop/orders
+                    - generic [ref=f3e830]:
+                      - generic [ref=f3e831]:
+                        - paragraph [ref=f3e832]: Deferred tab badges
+                        - generic [ref=f3e833]: Orders
+                      - paragraph [ref=f3e834]: Status counts load after the page so tabs stay informative without delaying the table
+                  - link "Dashboard widgets Shop See the stats, line charts, and order table on this page" [ref=f3e837] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/shop
+                    - generic [ref=f3e839]:
+                      - generic [ref=f3e840]:
+                        - paragraph [ref=f3e841]: Dashboard widgets
+                        - generic [ref=f3e842]: Shop
+                      - paragraph [ref=f3e843]: See the stats, line charts, and order table on this page
+                  - link "Manage records Authors Create, edit, and delete authors without leaving the list page" [ref=f3e846] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/blog/authors
+                    - generic [ref=f3e848]:
+                      - generic [ref=f3e849]:
+                        - paragraph [ref=f3e850]: Manage records
+                        - generic [ref=f3e851]: Authors
+                      - paragraph [ref=f3e852]: Create, edit, and delete authors without leaving the list page
+                  - link "Relation managers Products Scroll below the form to see the Comments relation manager" [ref=f3e855] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/shop/products/2/edit
+                    - generic [ref=f3e857]:
+                      - generic [ref=f3e858]:
+                        - paragraph [ref=f3e859]: Relation managers
+                        - generic [ref=f3e860]: Products
+                      - paragraph [ref=f3e861]: Scroll below the form to see the Comments relation manager
+                  - link "Soft deletes Orders See Restore & Force Delete in the edit page header, and TrashedFilter in filters" [ref=f3e864] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/shop/orders
+                    - generic [ref=f3e866]:
+                      - generic [ref=f3e867]:
+                        - paragraph [ref=f3e868]: Soft deletes
+                        - generic [ref=f3e869]: Orders
+                      - paragraph [ref=f3e870]: See Restore & Force Delete in the edit page header, and TrashedFilter in filters
+                  - link "Global search Try it! Focus the sidebar search with Cmd+K or Ctrl+K" [ref=f3e873] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/shop/products
+                    - generic [ref=f3e875]:
+                      - generic [ref=f3e876]:
+                        - paragraph [ref=f3e877]: Global search
+                        - generic [ref=f3e878]: Try it!
+                      - paragraph [ref=f3e879]: Focus the sidebar search with Cmd+K or Ctrl+K
+                  - link "Manage related records Posts Dedicated page for child records — see the Comments tab in sub-navigation" [ref=f3e882] [cursor=pointer]:
+                    - /url: https://demo.filamentphp.com/blog/posts/1/comments
+                    - generic [ref=f3e884]:
+                      - generic [ref=f3e885]:
+                        - paragraph [ref=f3e886]: Manage related records
+                        - generic [ref=f3e887]: Posts
+                      - paragraph [ref=f3e888]: Dedicated page for child records — see the Comments tab in sub-navigation
+  - generic:
+    - status
+  - complementary "Theme preview" [ref=f3e891]:
+    - button "Switch theme" [ref=f3e892] [cursor=pointer]

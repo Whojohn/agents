@@ -1,0 +1,42 @@
+- main:
+  - navigation "Breadcrumb": Apps
+  - link "Settings":
+    - /url: /settings
+    - img
+  - heading "Apps" [level=1]
+  - paragraph: A handful of small, single-purpose tools.
+  - list "Apps":
+    - listitem:
+      - link "Icon Editor Create app icons, favicons, and logos for non-commercial projects.":
+        - /url: https://icon-editor.psychollama.io/
+        - heading "Icon Editor" [level=2]
+        - paragraph: Create app icons, favicons, and logos for non-commercial projects.
+    - listitem:
+      - link "QR Kit Scan QR codes with your camera. Decoding runs entirely on your device.":
+        - /url: https://qr.psychollama.io/
+        - heading "QR Kit" [level=2]
+        - paragraph: Scan QR codes with your camera. Decoding runs entirely on your device.
+    - listitem:
+      - link "Beam Encrypted sharing between devices.":
+        - /url: https://beam.psychollama.io/
+        - heading "Beam" [level=2]
+        - paragraph: Encrypted sharing between devices.
+  - list "Development Tools":
+    - listitem:
+      - link "Logs Browse and export the session logs this device has saved on disk.":
+        - /url: /logs
+        - heading "Logs" [level=2]
+        - paragraph: Browse and export the session logs this device has saved on disk.
+    - listitem:
+      - link "Gallery Browse the component library and design system.":
+        - /url: https://gallery.psychollama.io/
+        - heading "Gallery" [level=2]
+        - paragraph: Browse the component library and design system.
+    - listitem:
+      - link "Scratchpad Experiments and in-progress work.":
+        - /url: /scratchpad
+        - heading "Scratchpad" [level=2]
+        - paragraph: Experiments and in-progress work.
+  - link "Source on GitHub":
+    - /url: https://github.com/PsychoLlama/apps
+    - img

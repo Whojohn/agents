@@ -1,0 +1,596 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - link "Skip to content" [ref=e3] [cursor=pointer]:
+      - /url: "#main"
+    - banner [ref=e4]:
+      - generic [ref=e6]:
+        - link "PJB Back to top" [ref=e7] [cursor=pointer]:
+          - /url: "#hero"
+          - generic [ref=e8]:
+            - generic [ref=e9]: PJB
+            - generic [aria-hidden] [ref=e10]: Piotr J. Borowiecki
+          - generic [ref=e11]: Back to top
+        - navigation "Primary" [ref=e12]:
+          - link "Approach" [ref=e14] [cursor=pointer]:
+            - /url: "#philosophy"
+            - generic [ref=e15]:
+              - generic [ref=e16]: Approach
+              - generic [aria-hidden] [ref=e17]: Approach
+          - link "Expertise" [ref=e18] [cursor=pointer]:
+            - /url: "#skills"
+            - generic [ref=e19]:
+              - generic [ref=e20]: Expertise
+              - generic [aria-hidden] [ref=e21]: Expertise
+          - link "AI" [ref=e22] [cursor=pointer]:
+            - /url: "#ai"
+            - generic [ref=e23]:
+              - generic [ref=e24]: AI
+              - generic [aria-hidden] [ref=e25]: AI
+          - link "About" [ref=e26] [cursor=pointer]:
+            - /url: "#about"
+            - generic [ref=e27]:
+              - generic [ref=e28]: About
+              - generic [aria-hidden] [ref=e29]: About
+          - link "Selected work" [ref=e30] [cursor=pointer]:
+            - /url: "#work"
+            - generic [ref=e31]:
+              - generic [ref=e32]: Selected work
+              - generic [aria-hidden] [ref=e33]: Selected work
+        - link "Let’s talk" [ref=e35] [cursor=pointer]:
+          - /url: "#contact"
+          - generic [ref=e37]:
+            - generic [ref=e38]: Let’s talk
+            - generic [aria-hidden] [ref=e39]: Let’s talk
+      - generic [aria-hidden]:
+        - generic:
+          - link:
+            - /url: "#hero"
+            - generic:
+              - generic: PJB
+              - generic [aria-hidden]: Piotr J. Borowiecki
+            - generic: Back to top
+          - navigation:
+            - link:
+              - /url: "#philosophy"
+              - generic:
+                - generic: Approach
+                - generic [aria-hidden]: Approach
+            - link:
+              - /url: "#skills"
+              - generic:
+                - generic: Expertise
+                - generic [aria-hidden]: Expertise
+            - link:
+              - /url: "#ai"
+              - generic:
+                - generic: AI
+                - generic [aria-hidden]: AI
+            - link:
+              - /url: "#about"
+              - generic:
+                - generic: About
+                - generic [aria-hidden]: About
+            - link:
+              - /url: "#work"
+              - generic:
+                - generic: Selected work
+                - generic [aria-hidden]: Selected work
+          - generic:
+            - link:
+              - /url: "#contact"
+              - generic:
+                - generic:
+                  - generic: Let’s talk
+                  - generic [aria-hidden]: Let’s talk
+    - main [ref=e42]:
+      - generic [ref=e47]:
+        - generic [ref=e48]:
+          - generic [ref=e49]:
+            - paragraph [ref=e50]: Full-stack software engineer
+            - paragraph [ref=e51]: I build software where small mistakes are expensive.
+            - paragraph [ref=e52]:
+              - text: At
+              - strong [ref=e53]: IBM
+              - text: ", I work on payment software used by banks. On my own, I design and ship complete products, with a focus on"
+              - strong [ref=e54]: performance
+              - text: ","
+              - strong [ref=e55]: accessibility
+              - text: and code that stays
+              - strong [ref=e56]: maintainable
+              - text: .
+            - generic [ref=e57]:
+              - generic [ref=e58]:
+                - term [ref=e59]: Currently
+                - definition [ref=e60]: Software Engineer, IBM
+              - generic [ref=e61]:
+                - term [ref=e62]: Education
+                - definition [ref=e63]: BSc (Hons) CompSci, Durham University
+              - generic [ref=e64]:
+                - term [ref=e65]: Based in
+                - definition [ref=e66]: Krakow, PL
+            - generic [ref=e67]:
+              - link "See selected work" [ref=e68] [cursor=pointer]:
+                - /url: "#work"
+                - generic [ref=e70]:
+                  - generic [ref=e71]: See selected work
+                  - generic [aria-hidden] [ref=e72]: See selected work
+              - link "Get in touch" [ref=e75] [cursor=pointer]:
+                - /url: "#contact"
+                - generic [ref=e76]:
+                  - generic [ref=e77]: Get in touch
+                  - generic [aria-hidden] [ref=e78]: Get in touch
+          - generic [ref=e80]:
+            - paragraph [ref=e81]: Focus
+            - list [ref=e82]:
+              - listitem [ref=e83]:
+                - link "Payments & ISO 20022 Message entry and repair for IBM Financial Transaction Manager, where every field has to be exactly right." [ref=e84] [cursor=pointer]:
+                  - /url: "#skills"
+                  - generic [aria-hidden] [ref=e85]: "01"
+                  - generic [ref=e86]:
+                    - generic [ref=e87]: Payments & ISO 20022
+                    - generic [ref=e88]: Message entry and repair for IBM Financial Transaction Manager, where every field has to be exactly right.
+              - listitem [ref=e89]:
+                - 'link "Complete products From the data model to production: storefronts, booking systems and an open-source SaaS foundation." [ref=e90] [cursor=pointer]':
+                  - /url: "#skills"
+                  - generic [aria-hidden] [ref=e91]: "02"
+                  - generic [ref=e92]:
+                    - generic [ref=e93]: Complete products
+                    - generic [ref=e94]: "From the data model to production: storefronts, booking systems and an open-source SaaS foundation."
+              - listitem [ref=e95]:
+                - link "AI-assisted engineering AI agents in daily work, inside a harness of tests, guardrails and review, so speed never costs quality." [ref=e96] [cursor=pointer]:
+                  - /url: "#skills"
+                  - generic [aria-hidden] [ref=e97]: "03"
+                  - generic [ref=e98]:
+                    - generic [ref=e99]: AI-assisted engineering
+                    - generic [ref=e100]: AI agents in daily work, inside a harness of tests, guardrails and review, so speed never costs quality.
+        - heading "Piotr J. Borowiecki" [level=1] [ref=e102]
+      - generic [ref=e108]:
+        - heading "Where precision isn’t optional." [level=2] [ref=e110]:
+          - generic [aria-hidden] [ref=e112]: Where
+          - generic [aria-hidden] [ref=e114]: precision
+          - generic [aria-hidden] [ref=e116]: isn’t
+          - generic [aria-hidden] [ref=e118]: optional.
+        - generic [ref=e119]:
+          - generic [ref=e121]:
+            - img "Piotr J. Borowiecki seated at a boardroom table beside floor-to-ceiling windows, a closed laptop and notebook in front of him" [ref=e123]
+            - generic [ref=e125]:
+              - generic [ref=e126]: Location
+              - generic [ref=e127]: Krakow, PL
+          - article [ref=e129]
+        - generic [ref=e132]:
+          - generic [ref=e133]:
+            - paragraph [ref=e134]: How I work
+            - list [ref=e135]:
+              - listitem [ref=e136]
+              - listitem [ref=e137]
+              - listitem [ref=e138]
+          - generic [ref=e139]:
+            - generic [ref=e140]:
+              - term [ref=e141]: Education
+              - definition [ref=e142]: BSc (Hons) CompSci
+              - definition [ref=e143]: Durham University, UK
+            - generic [ref=e144]:
+              - term [ref=e145]: Experience
+              - definition [ref=e146]: 4+ years
+              - definition [ref=e147]: Currently at IBM
+            - generic [ref=e148]:
+              - term [ref=e149]: Codebases
+              - definition [ref=e150]:
+                - link "GitHub" [ref=e151] [cursor=pointer]:
+                  - /url: https://github.com/pjborowiecki
+                  - generic [ref=e152]:
+                    - generic [ref=e153]: GitHub
+                    - generic [aria-hidden] [ref=e154]: GitHub
+            - generic [ref=e157]:
+              - term [ref=e158]: Network
+              - definition [ref=e159]:
+                - link "LinkedIn" [ref=e160] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/in/pjborowiecki
+                  - generic [ref=e161]:
+                    - generic [ref=e162]: LinkedIn
+                    - generic [aria-hidden] [ref=e163]: LinkedIn
+      - generic [ref=e167]:
+        - generic [ref=e168]:
+          - img "Piotr J. Borowiecki holding a marker beside a whiteboard covered in a hand-drawn system diagram" [ref=e170]
+          - generic [ref=e172]:
+            - paragraph [ref=e173]: Approach
+            - heading "Complexity is expensive. Clarity compounds." [level=2] [ref=e174]
+        - 'img "An architecture diagram that starts as a tangle of direct calls into one shared database, with seven open findings, and resolves into clean layers: clients, edge, domains that each own their data, an event bus, downstream consumers and a shared platform, with no open findings." [ref=e178]':
+          - generic [ref=e180]:
+            - generic [ref=e181]: Clients
+            - generic [ref=e182]: Edge
+            - generic [ref=e183]: Domains
+            - generic [ref=e184]: Events
+            - generic [ref=e185]: Downstream
+            - generic [ref=e186]: Platform
+          - generic [ref=e230]:
+            - generic [ref=e231]:
+              - generic [ref=e232]: Event bus
+              - generic [ref=e233]: Outbox, retries, idempotency
+            - generic [ref=e234]:
+              - generic [ref=e236]:
+                - generic [ref=e237]: Observability
+                - generic [ref=e238]: Traces, metrics, alerts
+              - generic [ref=e239]:
+                - generic [ref=e240]: CI/CD
+                - generic [ref=e241]: Tests gate every merge
+              - generic [ref=e242]:
+                - generic [ref=e243]: Infrastructure as code
+                - generic [ref=e244]: Reproducible environments
+            - generic [ref=e245]:
+              - generic [ref=e246]: Sync call
+              - generic [ref=e247]: Event
+              - generic [ref=e249]: Domain boundary
+              - generic [ref=e251]: External
+          - generic [ref=e259]:
+            - generic [ref=e262]: Web app
+            - generic [ref=e263]: Storefront, back office
+          - generic [ref=e264]:
+            - generic [ref=e267]: Mobile app
+            - generic [ref=e268]: iOS, Android
+          - generic [ref=e269]:
+            - generic [ref=e272]: Partner API
+            - generic [ref=e273]: Versioned, documented
+          - generic [ref=e274]:
+            - generic [ref=e277]: CDN · WAF
+            - generic [ref=e278]: Caching, TLS, filtering
+          - generic [ref=e279]:
+            - generic [ref=e282]: API gateway
+            - generic [ref=e283]: Auth, rate limits, routing
+          - generic [ref=e284]:
+            - generic [ref=e287]: Identity
+            - generic [ref=e288]: Sessions, roles
+          - generic [ref=e289]:
+            - generic [ref=e292]: Orders
+            - generic [ref=e293]: Cart, checkout
+          - generic [ref=e294]:
+            - generic [ref=e297]: Payments
+            - generic [ref=e298]: Charges, refunds
+          - generic [ref=e299]:
+            - generic [ref=e302]: Catalog
+            - generic [ref=e303]: Products, stock
+          - generic [ref=e304]:
+            - generic [ref=e307]: AI gateway
+            - generic [ref=e308]: Guardrails, evals
+          - generic [ref=e309]: Users
+          - generic [ref=e313]: Orders
+          - generic [ref=e317]: Ledger
+          - generic [ref=e321]: Products
+          - generic [ref=e325]: Vectors
+          - generic [ref=e329]:
+            - generic [ref=e332]: Notifications
+            - generic [ref=e333]: Email, push
+          - generic [ref=e334]:
+            - generic [ref=e337]: Analytics
+            - generic [ref=e338]: Warehouse, reports
+          - generic [ref=e339]:
+            - generic [ref=e341]: Payment provider
+            - generic [ref=e342]: External
+          - generic [ref=e343]:
+            - generic [ref=e346]: Search index
+            - generic [ref=e347]: Read model
+          - generic [ref=e348]:
+            - generic [ref=e350]: LLM provider
+            - generic [ref=e351]: External
+          - generic [ref=e352]: Shared database
+          - generic [ref=e356]: Legacy admin
+          - generic [ref=e359]: Cron scripts
+          - generic [ref=e362]: CSV exports
+          - generic [ref=e365]:
+            - generic [ref=e367]: "1"
+            - generic [ref=e368]: Shared database
+          - generic [ref=e369]:
+            - generic [ref=e371]: "2"
+            - generic [ref=e372]: No API boundary
+          - generic [ref=e373]:
+            - generic [ref=e375]: "3"
+            - generic [ref=e376]: Circular dependency
+          - generic [ref=e377]:
+            - generic [ref=e379]: "4"
+            - generic [ref=e380]: LLM keys in three services
+          - generic [ref=e381]:
+            - generic [ref=e383]: "5"
+            - generic [ref=e384]: No clear owner
+          - generic [ref=e385]:
+            - generic [ref=e387]: "6"
+            - generic [ref=e388]: Undocumented cron jobs
+          - generic [ref=e389]:
+            - generic [ref=e391]: "7"
+            - generic [ref=e392]: No tracing, no tests
+          - generic [ref=e393]:
+            - generic [ref=e394]: As-is
+            - generic [ref=e397]: Target
+            - generic [ref=e400]: "Open findings: 7"
+      - generic [ref=e403]:
+        - generic [ref=e406]:
+          - heading "What I bring to a team." [level=2] [ref=e408]:
+            - generic [aria-hidden] [ref=e410]: What
+            - generic [aria-hidden] [ref=e412]: I
+            - generic [aria-hidden] [ref=e414]: bring
+            - generic [aria-hidden] [ref=e416]: to
+            - generic [aria-hidden] [ref=e418]: a
+            - generic [aria-hidden] [ref=e420]: team.
+          - article [ref=e421]:
+            - generic [ref=e422]:
+              - generic [ref=e423]:
+                - generic [aria-hidden] [ref=e424]: "01"
+                - generic [ref=e425]: At IBM
+              - heading "Payments & Financial Data" [level=3] [ref=e426]
+              - paragraph [ref=e427]: Message entry and repair for Financial Transaction Manager, across the interface and the backend-for-frontend, where payment data has to be exactly right.
+            - list [ref=e471]:
+              - listitem [ref=e472]: "ISO 20022 messages: pain.001, pacs.008, pacs.009"
+              - listitem [ref=e474]: Repair of payments that failed processing
+              - listitem [ref=e476]: XML ⇄ JSON parsing, validation and mapping
+              - listitem [ref=e478]: Time zones and locale-aware formatting
+              - listitem [ref=e480]: Large forms with standard-driven validation
+          - article [ref=e482]:
+            - generic [ref=e483]:
+              - generic [ref=e484]:
+                - generic [aria-hidden] [ref=e485]: "02"
+                - generic [ref=e486]: Enterprise scale
+              - heading "Data-Heavy Interfaces" [level=3] [ref=e487]
+              - paragraph [ref=e488]: Tables, filters and multi-section forms that stay fast, accessible and maintainable with real data, in a codebase built to last for years.
+            - list [ref=e518]:
+              - listitem [ref=e519]: Core data table rebuilt on TanStack Table
+              - listitem [ref=e521]: "Design systems: Carbon, shadcn, React Aria"
+              - listitem [ref=e523]: Accessibility to WCAG
+              - listitem [ref=e525]: Performance on the critical path
+              - listitem [ref=e527]: One shared approach, not screen-by-screen fixes
+          - article [ref=e529]:
+            - generic [ref=e530]:
+              - generic [ref=e531]:
+                - generic [aria-hidden] [ref=e532]: "03"
+                - generic [ref=e533]: Freelance and open source
+              - heading "Full-Stack Product Engineering" [level=3] [ref=e534]
+              - paragraph [ref=e535]: "Complete products as the sole engineer: requirements, data model, backend, interface, deployment and support."
+            - list [ref=e579]:
+              - listitem [ref=e580]: SaaS platforms and web applications
+              - listitem [ref=e582]: E-commerce storefronts and back offices
+              - listitem [ref=e584]: Booking and checkout flows
+              - listitem [ref=e586]: Auth and billing integrations
+              - listitem [ref=e588]: Serverless on Cloudflare Workers
+          - article [ref=e590]:
+            - generic [ref=e591]:
+              - generic [ref=e592]:
+                - generic [aria-hidden] [ref=e593]: "04"
+                - generic [ref=e594]: Daily practice
+              - heading "AI-Assisted Engineering & ML" [level=3] [ref=e595]
+              - paragraph [ref=e596]: AI coding agents every day, within enterprise standards for review, security and quality. Machine learning with PyTorch goes back to my degree.
+            - list [ref=e639]:
+              - listitem [ref=e640]: Agentic development with guardrails
+              - listitem [ref=e642]: "Harnesses: tests, evaluations, review loops"
+              - listitem [ref=e644]: Deep learning and reinforcement learning
+              - listitem [ref=e646]: Probabilistic time-series forecasting
+              - listitem [ref=e648]: Judging what to keep and what to discard
+        - generic [ref=e650]:
+          - heading "Core Technologies" [level=3] [ref=e651]
+          - generic [ref=e653]:
+            - generic [ref=e654]:
+              - generic [ref=e655]: TypeScript
+              - generic [ref=e656]: React
+              - generic [ref=e657]: TanStack
+              - generic [ref=e658]: Node.js
+              - generic [ref=e659]: Bun
+              - generic [ref=e660]: Go
+              - generic [ref=e661]: Python
+              - generic [ref=e662]: Java
+              - generic [ref=e663]: PostgreSQL
+              - generic [ref=e664]: Cloudflare Workers
+            - generic [aria-hidden] [ref=e665]:
+              - generic [ref=e666]: TypeScript
+              - generic [ref=e667]: React
+              - generic [ref=e668]: TanStack
+              - generic [ref=e669]: Node.js
+              - generic [ref=e670]: Bun
+              - generic [ref=e671]: Go
+              - generic [ref=e672]: Python
+              - generic [ref=e673]: Java
+              - generic [ref=e674]: PostgreSQL
+              - generic [ref=e675]: Cloudflare Workers
+          - heading "Practices" [level=3] [ref=e676]
+          - generic [ref=e678]:
+            - generic [ref=e679]:
+              - generic [ref=e680]: ISO 20022
+              - generic [ref=e681]: Accessibility (WCAG)
+              - generic [ref=e682]: i18n and time zones
+              - generic [ref=e683]: Vitest and Playwright
+              - generic [ref=e684]: WebSockets
+              - generic [ref=e685]: Auth and billing
+              - generic [ref=e686]: XML ⇄ JSON mapping
+              - generic [ref=e687]: Agentic development
+            - generic [aria-hidden] [ref=e688]:
+              - generic [ref=e689]: ISO 20022
+              - generic [ref=e690]: Accessibility (WCAG)
+              - generic [ref=e691]: i18n and time zones
+              - generic [ref=e692]: Vitest and Playwright
+              - generic [ref=e693]: WebSockets
+              - generic [ref=e694]: Auth and billing
+              - generic [ref=e695]: XML ⇄ JSON mapping
+              - generic [ref=e696]: Agentic development
+            - generic [aria-hidden] [ref=e697]:
+              - generic [ref=e698]: ISO 20022
+              - generic [ref=e699]: Accessibility (WCAG)
+              - generic [ref=e700]: i18n and time zones
+              - generic [ref=e701]: Vitest and Playwright
+              - generic [ref=e702]: WebSockets
+              - generic [ref=e703]: Auth and billing
+              - generic [ref=e704]: XML ⇄ JSON mapping
+              - generic [ref=e705]: Agentic development
+            - generic [aria-hidden] [ref=e706]:
+              - generic [ref=e707]: ISO 20022
+              - generic [ref=e708]: Accessibility (WCAG)
+              - generic [ref=e709]: i18n and time zones
+              - generic [ref=e710]: Vitest and Playwright
+              - generic [ref=e711]: WebSockets
+              - generic [ref=e712]: Auth and billing
+              - generic [ref=e713]: XML ⇄ JSON mapping
+              - generic [ref=e714]: Agentic development
+            - generic [aria-hidden] [ref=e715]:
+              - generic [ref=e716]: ISO 20022
+              - generic [ref=e717]: Accessibility (WCAG)
+              - generic [ref=e718]: i18n and time zones
+              - generic [ref=e719]: Vitest and Playwright
+              - generic [ref=e720]: WebSockets
+              - generic [ref=e721]: Auth and billing
+              - generic [ref=e722]: XML ⇄ JSON mapping
+              - generic [ref=e723]: Agentic development
+            - generic [aria-hidden] [ref=e724]:
+              - generic [ref=e725]: ISO 20022
+              - generic [ref=e726]: Accessibility (WCAG)
+              - generic [ref=e727]: i18n and time zones
+              - generic [ref=e728]: Vitest and Playwright
+              - generic [ref=e729]: WebSockets
+              - generic [ref=e730]: Auth and billing
+              - generic [ref=e731]: XML ⇄ JSON mapping
+              - generic [ref=e732]: Agentic development
+            - generic [aria-hidden] [ref=e733]:
+              - generic [ref=e734]: ISO 20022
+              - generic [ref=e735]: Accessibility (WCAG)
+              - generic [ref=e736]: i18n and time zones
+              - generic [ref=e737]: Vitest and Playwright
+              - generic [ref=e738]: WebSockets
+              - generic [ref=e739]: Auth and billing
+              - generic [ref=e740]: XML ⇄ JSON mapping
+              - generic [ref=e741]: Agentic development
+            - generic [aria-hidden] [ref=e742]:
+              - generic [ref=e743]: ISO 20022
+              - generic [ref=e744]: Accessibility (WCAG)
+              - generic [ref=e745]: i18n and time zones
+              - generic [ref=e746]: Vitest and Playwright
+              - generic [ref=e747]: WebSockets
+              - generic [ref=e748]: Auth and billing
+              - generic [ref=e749]: XML ⇄ JSON mapping
+              - generic [ref=e750]: Agentic development
+      - generic [ref=e753]:
+        - generic [ref=e755]:
+          - paragraph [ref=e756]: AI in practice
+          - heading "Output is cheap now. Judgment isn’t." [level=2] [ref=e757]
+          - paragraph [ref=e758]: I work with AI coding agents every day, within enterprise standards at IBM and in my own projects. The results depend less on the model than on what surrounds it.
+        - img "A bundle of tangled strands labelled AI output passes through three gates, guardrails, harness and judgment. Most strands stop at a gate, and a few clean parallel lines reach production." [ref=e763]:
+          - generic [ref=e764]: Guardrails
+          - generic [ref=e766]: Harness
+          - generic [ref=e768]: Judgment
+          - generic [ref=e770]: AI output
+          - generic [ref=e771]: Production
+      - generic [ref=e773]:
+        - img "Piotr J. Borowiecki standing in a navy suit, one hand in his pocket, against a dark studio backdrop" [ref=e776]
+        - heading "Most of my work is handling complexity." [level=2] [ref=e778]:
+          - generic [aria-hidden] [ref=e780]: Most
+          - generic [aria-hidden] [ref=e782]: of
+          - generic [aria-hidden] [ref=e784]: my
+          - generic [aria-hidden] [ref=e786]: work
+          - generic [aria-hidden] [ref=e788]: is
+          - generic [aria-hidden] [ref=e790]: handling
+          - generic [aria-hidden] [ref=e792]: complexity.
+      - generic [ref=e794]:
+        - heading "Selected projects" [level=2] [ref=e797]
+        - generic [ref=e799]:
+          - heading "MarteBizuteria.pl" [level=3] [ref=e803]
+          - 'img "MarteBizuteria.pl: Premium e-commerce platform for a Polish jewellery brand" [ref=e829]'
+          - 'button "Read case study: MarteBizuteria.pl" [ref=e837] [cursor=pointer]'
+        - generic [ref=e839]:
+          - heading "SaaSyLand.com" [level=3] [ref=e843]
+          - 'img "SaaSyLand.com: Production-ready SaaS foundation that saves teams hundreds of hours" [ref=e869]'
+          - 'button "Read case study: SaaSyLand.com" [ref=e877] [cursor=pointer]'
+        - generic [ref=e879]:
+          - paragraph [ref=e881]: Other projects
+          - heading "More of what I’ve built." [level=3] [ref=e882]:
+            - generic [aria-hidden] [ref=e884]: More
+            - generic [aria-hidden] [ref=e886]: of
+            - generic [aria-hidden] [ref=e888]: what
+            - generic [aria-hidden] [ref=e890]: I’ve
+            - generic [aria-hidden] [ref=e892]: built.
+          - list [ref=e893]:
+            - listitem [ref=e894]:
+              - link "Arka-Weterynaria.pl Website and online appointment booking for a veterinary clinic Web products 2023" [ref=e895] [cursor=pointer]:
+                - /url: https://github.com/pjborowiecki/ARKA-Veterinary-Clinic-Page-and-Appointment-Booking-System
+                - generic [ref=e896]: Arka-Weterynaria.pl
+                - generic [ref=e897]: Website and online appointment booking for a veterinary clinic
+                - generic [ref=e898]: Web products
+                - generic [ref=e899]: "2023"
+      - heading "Get in touch." [level=2] [ref=e906]:
+        - generic [aria-hidden] [ref=e908]: Get
+        - generic [aria-hidden] [ref=e910]: in
+        - generic [aria-hidden] [ref=e912]: touch.
+    - contentinfo [ref=e913]:
+      - generic [ref=e914]:
+        - generic [ref=e915]:
+          - generic [ref=e916]:
+            - paragraph [ref=e917]: Full-stack software engineer. Payments, complete products and AI-assisted engineering.
+            - link "hello@pjborowiecki.com" [ref=e918] [cursor=pointer]:
+              - /url: mailto:hello@pjborowiecki.com
+              - generic [ref=e919]:
+                - generic [ref=e920]: hello@pjborowiecki.com
+                - generic [aria-hidden] [ref=e921]: hello@pjborowiecki.com
+          - navigation "Explore" [ref=e922]:
+            - paragraph [ref=e923]: Explore
+            - list [ref=e924]:
+              - listitem [ref=e925]:
+                - link "Approach" [ref=e926] [cursor=pointer]:
+                  - /url: "#philosophy"
+                  - generic [ref=e927]:
+                    - generic [ref=e928]: Approach
+                    - generic [aria-hidden] [ref=e929]: Approach
+              - listitem [ref=e930]:
+                - link "Expertise" [ref=e931] [cursor=pointer]:
+                  - /url: "#skills"
+                  - generic [ref=e932]:
+                    - generic [ref=e933]: Expertise
+                    - generic [aria-hidden] [ref=e934]: Expertise
+              - listitem [ref=e935]:
+                - link "AI" [ref=e936] [cursor=pointer]:
+                  - /url: "#ai"
+                  - generic [ref=e937]:
+                    - generic [ref=e938]: AI
+                    - generic [aria-hidden] [ref=e939]: AI
+              - listitem [ref=e940]:
+                - link "About" [ref=e941] [cursor=pointer]:
+                  - /url: "#about"
+                  - generic [ref=e942]:
+                    - generic [ref=e943]: About
+                    - generic [aria-hidden] [ref=e944]: About
+              - listitem [ref=e945]:
+                - link "Selected work" [ref=e946] [cursor=pointer]:
+                  - /url: "#work"
+                  - generic [ref=e947]:
+                    - generic [ref=e948]: Selected work
+                    - generic [aria-hidden] [ref=e949]: Selected work
+          - generic [ref=e950]:
+            - paragraph [ref=e951]: Projects
+            - list [ref=e952]:
+              - listitem [ref=e953]:
+                - link "SaaSy Land" [ref=e954] [cursor=pointer]:
+                  - /url: https://saasyland.com
+                  - generic [ref=e955]:
+                    - generic [ref=e956]: SaaSy Land
+                    - generic [aria-hidden] [ref=e957]: SaaSy Land
+              - listitem [ref=e960]:
+                - link "ReactProjects" [ref=e961] [cursor=pointer]:
+                  - /url: https://reactprojects.com
+                  - generic [ref=e962]:
+                    - generic [ref=e963]: ReactProjects
+                    - generic [aria-hidden] [ref=e964]: ReactProjects
+              - listitem [ref=e967]:
+                - link "AngularProjects" [ref=e968] [cursor=pointer]:
+                  - /url: https://angularprojects.com
+                  - generic [ref=e969]:
+                    - generic [ref=e970]: AngularProjects
+                    - generic [aria-hidden] [ref=e971]: AngularProjects
+          - generic [ref=e974]:
+            - paragraph [ref=e975]: Elsewhere
+            - list [ref=e976]:
+              - listitem [ref=e977]:
+                - link "LinkedIn" [ref=e978] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/in/pjborowiecki
+                  - generic [ref=e979]:
+                    - generic [ref=e980]: LinkedIn
+                    - generic [aria-hidden] [ref=e981]: LinkedIn
+              - listitem [ref=e984]:
+                - link "GitHub" [ref=e985] [cursor=pointer]:
+                  - /url: https://github.com/pjborowiecki
+                  - generic [ref=e986]:
+                    - generic [ref=e987]: GitHub
+                    - generic [aria-hidden] [ref=e988]: GitHub
+              - listitem [ref=e991]: Krakow, PL
+        - paragraph [ref=e993]: © 2026 Piotr J. Borowiecki
+  - region "Notifications alt+T"

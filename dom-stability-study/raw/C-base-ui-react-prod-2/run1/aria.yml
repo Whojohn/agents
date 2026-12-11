@@ -1,0 +1,125 @@
+- banner:
+  - link "Marcos Paulo":
+    - /url: "#inicio"
+  - navigation "Navegação":
+    - link "Projetos":
+      - /url: "#projetos"
+    - link "Experiência":
+      - /url: "#experiencia"
+    - link "Sobre":
+      - /url: "#sobre"
+    - link "Stack":
+      - /url: "#stack"
+    - link "Contato":
+      - /url: "#contato"
+  - tablist:
+    - tab "PT" [selected]
+    - tab "EN"
+  - link "Currículo":
+    - /url: https://drive.google.com/file/d/15p12pUQnC8RRMpiqZqmaiKY612wmKg6J/view?usp=sharing
+- main:
+  - heading "Marcos Paulo Vimieiro" [level=1]
+  - paragraph: Desenvolvedor Full Stack em Minas Gerais. Desde 2023 construo aplicações web com Node.js, Java e React, de SaaS a agentes de IA.
+  - link "Ver projetos":
+    - /url: "#projetos"
+  - img "Retrato de estúdio de Marcos Paulo Vimieiro"
+  - text: Guiricema, MG Node.js · Java · React · IA
+  - heading "Projetos em destaque" [level=2]
+  - paragraph: Aplicações que desenvolvi para resolver rotinas reais, da gestão de atendimentos à geração automática de documentação.
+  - article:
+    - paragraph: SaaS Full Stack
+    - heading "FisioLink" [level=3]
+    - paragraph: Plataforma completa para agendamento e controle de atendimentos clínicos. Construí o back-end em NestJS integrado ao Supabase, a interface web em Next.js e o pipeline de CI/CD com GitHub Actions publicando na Vercel.
+    - paragraph: NestJS · Next.js · Supabase · GitHub Actions · Vercel
+    - link "Ver no GitHub":
+      - /url: https://github.com/marcospaulov
+  - article:
+    - paragraph: Agente de IA
+    - heading "React AI Documentation Agent" [level=3]
+    - paragraph: Agente desenvolvido em Python com Gemini usando o paradigma ReAct e ferramentas para inspecionar arquivos, código-fonte e repositórios Git, automatizando a escrita de documentação técnica.
+    - paragraph: Python · Gemini · ReAct · RAG · Git
+    - link "Ver no GitHub":
+      - /url: https://github.com/marcospaulov
+  - heading "Experiência e formação" [level=2]
+  - paragraph: Onde atuei na prática com desenvolvimento, automação e operação, junto da base acadêmica em engenharia de software.
+  - article:
+    - heading "Certa Soluções" [level=3]
+    - paragraph: Mai 2024 a Fev 2025
+    - paragraph: Ubá, MG
+    - paragraph: Desenvolvedor Full Stack
+    - paragraph: Atuação direta em rotinas críticas de backup, automação operacional e suporte técnico remoto para clientes corporativos.
+    - list:
+      - listitem: Gerenciei e otimizei backups locais e remotos mantendo 100% de integridade dos dados e reduzindo em 30% o tempo de restauração em falhas.
+      - listitem: Criei scripts em PowerShell e Bash para automatizar execução e validação de backups, ganhando 40% de eficiência e reduzindo em 25% incidentes de perda de dados.
+      - listitem: Atendi chamados remotos para servidores, estações de trabalho e impressoras com mais de 90% de resolução no primeiro contato, coordenando visitas com a equipe interna.
+  - article:
+    - heading "Addebitare Capital S.A." [level=3]
+    - paragraph: Dez 2023 a Jan 2024
+    - paragraph: São Paulo, SP
+    - paragraph: Desenvolvedor Front-end
+    - paragraph: Desenvolvimento de duas aplicações web integradas ao back-end corporativo para cadastro, consulta e acompanhamento de documentos de clientes.
+    - list:
+      - listitem: Implementei telas com React, TypeScript, Vite e Material UI conectadas a APIs REST para edição dinâmica e carregamento mais rápido no uso diário da operação.
+      - listitem: Estruturei formulários e validações com React Hook Form e Zod, padronizando o projeto com ESLint para cortar erros de entrada e retrabalho.
+  - heading "Formação acadêmica e idiomas" [level=3]
+  - paragraph: Abr 2025 a Abr 2026
+  - paragraph: PUC Minas
+  - paragraph: Pós-graduação Lato Sensu em Engenharia de Software
+  - paragraph: Jan 2021 a Dez 2024
+  - paragraph: UNIFAGOC
+  - paragraph: Bacharelado em Ciência da Computação
+  - paragraph: Mar 2025 a Mar 2027
+  - paragraph: English Live
+  - paragraph: Formação contínua em Inglês
+  - heading "Um pouco sobre mim" [level=2]
+  - paragraph: Base
+  - paragraph: Guiricema, Minas Gerais · Atuação remota
+  - paragraph: Sou o Marcos Paulo, desenvolvedor full stack de Guiricema, Minas Gerais. Desde 2023 venho concentrando meu trabalho em Node.js, Java e React, começando ainda durante a graduação em Ciência da Computação na UNIFAGOC.
+  - paragraph: Trabalhar tanto com interfaces usadas todo dia pela operação, na Addebitare Capital, quanto com infraestrutura, scripts de backup e suporte na Certa Soluções me ensinou a valorizar software previsível. Prefiro código direto, bem validado e fácil de dar manutenção a soluções complicadas sem necessidade.
+  - paragraph: Na pós-graduação em Engenharia de Software pela PUC Minas venho aprofundando arquitetura para sistemas single-tenant e multi-tenant, além de explorar projetos práticos unindo back-end, cloud e agentes de IA com Python e Gemini.
+  - heading "Ferramentas e foco técnico" [level=2]
+  - paragraph: As tecnologias que uso no dia a dia para tirar sistemas do papel e manter tudo estável em produção.
+  - heading "Back-end e arquitetura" [level=3]
+  - paragraph: Construção de APIs e serviços em Node.js, NestJS e ecossistema JVM com Java, Kotlin e Spring para aplicações single-tenant e multi-tenant.
+  - paragraph: Node.js · NestJS · Java · Kotlin · Spring · REST
+  - heading "Front-end e interfaces" [level=3]
+  - paragraph: Interfaces organizadas e responsivas com React, Next.js e TypeScript, dando atenção especial a formulários, tipagem e performance de tela.
+  - paragraph: React · Next.js · TypeScript · Vite · Material UI · Zod
+  - heading "IA aplicada e automação" [level=3]
+  - paragraph: Criação de agentes em Python com Gemini, RAG e padrão ReAct, além de scripts em PowerShell e Bash para automatizar tarefas repetitivas.
+  - paragraph: Python · Gemini · RAG · ReAct · PowerShell · Bash
+  - heading "Cloud e entrega contínua" [level=3]
+  - paragraph: Empacotamento com Docker, uso de AWS e Supabase e pipelines automatizados para publicar mudanças com segurança.
+  - paragraph: Docker · AWS · Supabase · GitHub Actions · Vercel · Git
+  - heading "Bora conversar?" [level=2]
+  - paragraph: Se você tiver uma oportunidade, um projeto em mente ou quiser trocar ideia sobre desenvolvimento, pode me chamar por aqui.
+  - tablist:
+    - tab "WhatsApp" [selected]
+    - tab "E-mail"
+  - tabpanel "WhatsApp":
+    - link "WhatsApp direto +55 (32) 99961-5269":
+      - /url: https://wa.me/5532999615269
+    - text: Retorno Costumo responder no mesmo dia
+  - text: Seu nome
+  - textbox "Seu nome":
+    - /placeholder: "Ex: Ana Paula"
+  - text: Seu e-mail ou WhatsApp
+  - textbox "Seu e-mail ou WhatsApp":
+    - /placeholder: ana@empresa.com ou (32) 99999-9999
+  - text: Mensagem
+  - textbox "Mensagem":
+    - /placeholder: Me conte um pouco sobre a vaga ou o projeto.
+  - button "Enviar mensagem"
+- contentinfo:
+  - link "Marcos Paulo Desenvolvedor Full Stack":
+    - /url: "#inicio"
+  - paragraph: © 2026 Marcos Paulo Vimieiro
+  - link "LinkedIn":
+    - /url: https://www.linkedin.com/in/marcospaulov0/
+  - link "GitHub":
+    - /url: https://github.com/marcospaulov
+  - link "X":
+    - /url: https://x.com/marcospaulov01
+  - link "Currículo":
+    - /url: https://drive.google.com/file/d/15p12pUQnC8RRMpiqZqmaiKY612wmKg6J/view?usp=sharing
+- alert

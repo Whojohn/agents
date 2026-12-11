@@ -1,0 +1,817 @@
+- link "Skip to content":
+  - /url: "#main-content"
+- banner:
+  - link "Cloudflare Docs":
+    - /url: /
+    - img "Cloudflare"
+    - text: Docs
+  - navigation "Sections":
+    - link "Directory":
+      - /url: /directory/
+    - link "API":
+      - /url: /api/
+    - link "SDKs":
+      - /url: /fundamentals/api/reference/sdks/
+    - link "Changelog":
+      - /url: /changelog/
+  - button "Search": Search Ctrl K
+  - link "GitHub":
+    - /url: https://github.com/cloudflare/cloudflare-docs
+    - img
+  - 'button "Theme: system. Activate to switch to light."':
+    - img
+  - separator
+  - link "Log in":
+    - /url: https://dash.cloudflare.com/
+- complementary:
+  - navigation "Documentation":
+    - searchbox "Filter navigation"
+    - paragraph: Get started
+    - list:
+      - listitem:
+        - link "Overview":
+          - /url: /
+      - listitem:
+        - link "API":
+          - /url: /api/
+      - listitem:
+        - link "Agent Setup":
+          - /url: /agent-setup/
+      - listitem:
+        - link "Directory":
+          - /url: /directory/
+      - listitem:
+        - link "Changelog":
+          - /url: /changelog/
+      - listitem:
+        - button "Resources"
+        - list:
+          - listitem:
+            - link "Learning paths":
+              - /url: /resources/?filter-pcx_content_type=learning-path
+          - listitem:
+            - link "Use cases":
+              - /url: /use-cases/
+          - listitem:
+            - link "Reference architecture":
+              - /url: /reference-architecture/
+      - listitem:
+        - button "API & IaC"
+        - list:
+          - listitem:
+            - link "API reference":
+              - /url: /api/
+          - listitem:
+            - link "Terraform":
+              - /url: /terraform/
+          - listitem:
+            - link "Pulumi":
+              - /url: /pulumi/
+          - listitem:
+            - link "SDKs":
+              - /url: /fundamentals/api/reference/sdks/
+      - listitem:
+        - link "Support":
+          - /url: /support/
+    - paragraph: Developer Tools
+    - list:
+      - listitem:
+        - link "Cloudflare CLI":
+          - /url: /cf/
+    - paragraph: Build
+    - list:
+      - listitem:
+        - button "Compute":
+          - img
+          - text: Compute
+        - list:
+          - listitem:
+            - link "Workers":
+              - /url: /workers/
+          - listitem:
+            - link "Containers":
+              - /url: /containers/
+          - listitem:
+            - link "Durable Objects":
+              - /url: /durable-objects/
+          - listitem:
+            - link "Queues":
+              - /url: /queues/
+          - listitem:
+            - link "Workflows":
+              - /url: /workflows/
+          - listitem:
+            - link "Flagship":
+              - /url: /flagship/
+          - listitem:
+            - link "Browser Run":
+              - /url: /browser-run/
+          - listitem:
+            - link "Workers VPC":
+              - /url: /workers-vpc/
+          - listitem:
+            - link "Cloudflare for Platforms":
+              - /url: /cloudflare-for-platforms/
+          - listitem:
+            - link "Email Service":
+              - /url: /email-service/
+      - listitem:
+        - button "AI":
+          - img
+          - text: AI
+        - list:
+          - listitem:
+            - link "Models":
+              - /url: /ai/models/
+          - listitem:
+            - link "Workers AI":
+              - /url: /workers-ai/
+          - listitem:
+            - link "AI Gateway":
+              - /url: /ai-gateway/
+          - listitem:
+            - link "Agents":
+              - /url: /agents/
+          - listitem:
+            - link "Agent Memory":
+              - /url: /agent-memory/
+          - listitem:
+            - link "Wallets":
+              - /url: /wallets/
+          - listitem:
+            - link "Sandboxes":
+              - /url: /sandbox/
+          - listitem:
+            - link "Vectorize":
+              - /url: /vectorize/
+          - listitem:
+            - link "AI Search":
+              - /url: /ai-search/
+          - listitem:
+            - link "Web Search API":
+              - /url: /web-search/
+          - listitem:
+            - link "AI Crawl Control":
+              - /url: /ai-crawl-control/
+      - listitem:
+        - button "Storage & Database":
+          - img
+          - text: Storage & Database
+        - list:
+          - listitem:
+            - link "R2":
+              - /url: /r2/
+          - listitem:
+            - button "Basin"
+            - list:
+              - listitem:
+                - link "Overview":
+                  - /url: /basin/
+              - listitem:
+                - link "Basin Pipelines":
+                  - /url: /basin-pipelines/
+              - listitem:
+                - link "Basin Catalog":
+                  - /url: /basin-catalog/
+              - listitem:
+                - link "Basin SQL":
+                  - /url: /basin-sql/
+          - listitem:
+            - link "K2":
+              - /url: /k2/
+          - listitem:
+            - link "D1":
+              - /url: /d1/
+          - listitem:
+            - link "KV":
+              - /url: /kv/
+          - listitem:
+            - link "Hyperdrive":
+              - /url: /hyperdrive/
+          - listitem:
+            - link "Artifacts":
+              - /url: /artifacts/
+      - listitem:
+        - button "Media":
+          - img
+          - text: Media
+        - list:
+          - listitem:
+            - link "Images":
+              - /url: /images/
+          - listitem:
+            - link "Stream":
+              - /url: /stream/
+          - listitem:
+            - link "Realtime":
+              - /url: /realtime/
+    - paragraph: Protect & Connect
+    - list:
+      - listitem:
+        - button "Application Security":
+          - img
+          - text: Application Security
+        - list:
+          - listitem:
+            - link "WAF":
+              - /url: /waf/
+          - listitem:
+            - link "DDoS Protection":
+              - /url: /ddos-protection/
+          - listitem:
+            - link "SSL/TLS":
+              - /url: /ssl/
+          - listitem:
+            - link "Bots":
+              - /url: /bots/
+          - listitem:
+            - link "API Shield":
+              - /url: /api-shield/
+          - listitem:
+            - link "Page Shield":
+              - /url: /page-shield/
+          - listitem:
+            - link "Turnstile":
+              - /url: /turnstile/
+          - listitem:
+            - link "Security Center":
+              - /url: /security-center/
+      - listitem:
+        - button "Cloudflare One":
+          - img
+          - text: Cloudflare One
+        - list:
+          - listitem:
+            - link "Overview":
+              - /url: /cloudflare-one/
+          - listitem:
+            - link "Insights & Logs":
+              - /url: /cloudflare-one/insights/
+          - listitem:
+            - link "Team & Resources":
+              - /url: /cloudflare-one/team-and-resources/
+          - listitem:
+            - link "Networks":
+              - /url: /cloudflare-one/networks/
+          - listitem:
+            - link "Access controls":
+              - /url: /cloudflare-one/access-controls/
+          - listitem:
+            - link "Traffic controls":
+              - /url: /cloudflare-one/traffic-controls/
+          - listitem:
+            - link "Cloud & SaaS findings":
+              - /url: /cloudflare-one/cloud-and-saas-findings/
+          - listitem:
+            - link "Email security":
+              - /url: /cloudflare-one/email-security/
+          - listitem:
+            - link "Cloud Workload Security Beta":
+              - /url: /cloudflare-one/cloud-workload-security/
+          - listitem:
+            - link "Data loss prevention":
+              - /url: /cloudflare-one/data-loss-prevention/
+          - listitem:
+            - link "Browser isolation":
+              - /url: /cloudflare-one/remote-browser-isolation/
+          - listitem:
+            - link "Reusable components":
+              - /url: /cloudflare-one/reusable-components/
+          - listitem:
+            - link "Integrations":
+              - /url: /cloudflare-one/integrations/
+      - listitem:
+        - button "Domains & DNS":
+          - img
+          - text: Domains & DNS
+        - list:
+          - listitem:
+            - link "DNS":
+              - /url: /dns/
+          - listitem:
+            - link "1.1.1.1":
+              - /url: /1.1.1.1/
+          - listitem:
+            - link "Registrar":
+              - /url: /registrar/
+          - listitem:
+            - link "Email Routing":
+              - /url: /email-service/
+          - listitem:
+            - link "DMARC Management":
+              - /url: /dmarc-management/
+      - listitem:
+        - button "Networking":
+          - img
+          - text: Networking
+        - list:
+          - listitem:
+            - link "Tunnel":
+              - /url: /tunnel/
+          - listitem:
+            - link "Mesh":
+              - /url: /mesh/
+          - listitem:
+            - link "Magic Transit":
+              - /url: /magic-transit/
+          - listitem:
+            - link "Magic WAN":
+              - /url: /cloudflare-wan/
+          - listitem:
+            - link "Network Interconnect":
+              - /url: /network-interconnect/
+          - listitem:
+            - link "Spectrum":
+              - /url: /spectrum/
+          - listitem:
+            - link "BYOIP":
+              - /url: /byoip/
+      - listitem:
+        - button "Monetize":
+          - img
+          - text: Monetize
+        - list:
+          - listitem:
+            - link "Monetization Gateway":
+              - /url: /monetization-gateway/
+      - listitem:
+        - button "Delivery & Performance":
+          - img
+          - text: Delivery & Performance
+        - list:
+          - listitem:
+            - link "Cache":
+              - /url: /cache/
+          - listitem:
+            - link "Speed":
+              - /url: /speed/
+          - listitem:
+            - link "Load Balancing":
+              - /url: /load-balancing/
+          - listitem:
+            - link "Waiting Room":
+              - /url: /waiting-room/
+          - listitem:
+            - link "Argo Smart Routing":
+              - /url: /argo-smart-routing/
+          - listitem:
+            - link "Zaraz":
+              - /url: /zaraz/
+    - paragraph: Manage & Observe
+    - list:
+      - listitem:
+        - button "Observe":
+          - img
+          - text: Observe
+        - list:
+          - listitem:
+            - link "Observability":
+              - /url: /observability/
+          - listitem:
+            - link "Analytics":
+              - /url: /analytics/
+          - listitem:
+            - link "Web Analytics":
+              - /url: /web-analytics/
+          - listitem:
+            - link "Logs":
+              - /url: /logs/
+          - listitem:
+            - link "Log Explorer":
+              - /url: /observability/logs/log-explorer/
+          - listitem:
+            - link "Health Checks":
+              - /url: /health-checks/
+- main:
+  - heading "Cloudflare Developer Docs" [level=1]
+  - paragraph: Explore guides and tutorials to start building on Cloudflare's platform
+  - link "Get started":
+    - /url: /fundamentals/get-started/
+  - link "Get started with cf CLI":
+    - /url: /cf/get-started/
+  - button "Copy prompt"
+  - region "Powerful primitives, seamlessly integrated":
+    - heading "Powerful primitives, seamlessly integrated" [level=2]
+    - tablist "Build primitives":
+      - tab "Compute" [selected]
+      - tab "AI"
+      - tab "Storage & Databases"
+      - tab "Media"
+    - tabpanel "Compute":
+      - img
+      - heading "Deploy with one command" [level=3]
+      - paragraph: Build and deploy serverless functions and full-stack apps on Cloudflare's global network. No servers to manage. No cold starts or region complexity.
+      - code: npx cf init my-app
+      - button "Copy to clipboard"
+      - link "Create your first Worker":
+        - /url: /cf/get-started/first-worker/
+        - text: Create your first Worker
+        - img
+      - paragraph:
+        - link "Workers":
+          - /url: /workers/
+        - link "Containers":
+          - /url: /containers/
+        - link "Durable Objects":
+          - /url: /durable-objects/
+        - link "Queues":
+          - /url: /queues/
+        - link "Flagship":
+          - /url: /flagship/
+  - region "Build with your favorite AI agent":
+    - heading "Build with your favorite AI agent" [level=2]
+    - paragraph: "Paste into any AI coding agent to install Cloudflare agent tooling:"
+    - button "Copy prompt"
+    - heading "Browse all agent setup guides" [level=3]
+    - link "All agents":
+      - /url: /agent-setup/
+  - region "One CLI for all of Cloudflare":
+    - text: Cloudflare CLI
+    - heading "One CLI for all of Cloudflare" [level=2]
+    - paragraph: Install the cf CLI to manage zones, DNS, storage, and security settings, and to create, develop, and deploy Workers from one command-line interface.
+    - code: npm install -g cf
+    - button "Copy to clipboard"
+    - link "Get started":
+      - /url: /cf/get-started/
+      - text: Get started
+      - img
+    - link "Explore cf docs":
+      - /url: /cf/
+    - link "cf init · cf dev · cf deploy Build and deploy Workers Create a Workers project with typed configuration, run locally, and deploy.":
+      - /url: /cf/get-started/first-worker/
+      - text: cf init · cf dev · cf deploy
+      - img
+      - heading "Build and deploy Workers" [level=3]
+      - paragraph: Create a Workers project with typed configuration, run locally, and deploy.
+    - link "cf cli search Manage the Cloudflare API Find and run commands across zones, DNS, storage, AI, and security.":
+      - /url: /cf/get-started/resources/
+      - text: cf cli search
+      - img
+      - heading "Manage the Cloudflare API" [level=3]
+      - paragraph: Find and run commands across zones, DNS, storage, AI, and security.
+    - link "cf migrate Coming from Wrangler Run cf alongside existing Wrangler projects, or convert with cf migrate.":
+      - /url: /cf/wrangler/
+      - text: cf migrate
+      - img
+      - heading "Coming from Wrangler" [level=3]
+      - paragraph: Run cf alongside existing Wrangler projects, or convert with cf migrate.
+  - region "Guides":
+    - heading "Guides" [level=2]
+    - paragraph: Start from what you want to do. Each guide walks through the Cloudflare settings that get you there.
+    - link "View all guides":
+      - /url: /use-cases/solutions/
+      - text: View all guides
+      - img
+    - link "E-commerce Get your storefront ready for AI shopping agents Find out which AI agents shop your store, let the right ones in, publish product facts agents can read, and test a full purchase with an agent. Read the guide":
+      - /url: /use-cases/solutions/prepare-storefront-for-ai-agents/
+      - text: E-commerce
+      - heading "Get your storefront ready for AI shopping agents" [level=3]
+      - paragraph: Find out which AI agents shop your store, let the right ones in, publish product facts agents can read, and test a full purchase with an agent.
+      - text: Read the guide
+      - img
+    - link "Security Stop malicious bots while allowing legitimate traffic Block malicious bots while allowing legitimate traffic using Bot Fight Mode, Turnstile, custom rules, and rate limiting on Free, Pro, and Business plans. Read the guide":
+      - /url: /use-cases/solutions/stop-malicious-bots/
+      - text: Security
+      - heading "Stop malicious bots while allowing legitimate traffic" [level=3]
+      - paragraph: Block malicious bots while allowing legitimate traffic using Bot Fight Mode, Turnstile, custom rules, and rate limiting on Free, Pro, and Business plans.
+      - text: Read the guide
+      - img
+    - link "Security Stop account takeover attacks Block credential stuffing and brute force attacks on login endpoints using a layered defense. Read the guide":
+      - /url: /use-cases/solutions/stop-account-takeover-attacks/
+      - text: Security
+      - heading "Stop account takeover attacks" [level=3]
+      - paragraph: Block credential stuffing and brute force attacks on login endpoints using a layered defense.
+      - text: Read the guide
+      - img
+    - link "Security Protect your forms from spam and abuse Block spam submissions, fake account creation, and card testing on your web forms using a layered defense. Read the guide":
+      - /url: /use-cases/solutions/protect-sensitive-forms-fraud-abuse/
+      - text: Security
+      - heading "Protect your forms from spam and abuse" [level=3]
+      - paragraph: Block spam submissions, fake account creation, and card testing on your web forms using a layered defense.
+      - text: Read the guide
+      - img
+    - link "Websites Enforce HTTPS and encrypt all traffic Configure SSL/TLS encryption from edge to origin, redirect HTTP to HTTPS, and harden your HTTPS setup with HSTS and minimum TLS versions. Read the guide":
+      - /url: /use-cases/solutions/encrypt-all-keep-site-secure/
+      - text: Websites
+      - heading "Enforce HTTPS and encrypt all traffic" [level=3]
+      - paragraph: Configure SSL/TLS encryption from edge to origin, redirect HTTP to HTTPS, and harden your HTTPS setup with HSTS and minimum TLS versions.
+      - text: Read the guide
+      - img
+  - region "What's new":
+    - heading "What's new" [level=2]
+    - paragraph: The latest features and improvements shipping across Cloudflare.
+    - link "View Changelog":
+      - /url: /changelog/
+      - text: View Changelog
+      - img
+    - link "Dec 11, 2026 Stream Faster, higher-quality previews for new Stream uploads Use the new preview-first encoding mode to get a faster, higher-quality preview while Stream encodes a new video. Read update":
+      - /url: /changelog/post/2026-12-11-fast-preview/
+      - time: Dec 11, 2026
+      - text: Stream
+      - heading "Faster, higher-quality previews for new Stream uploads" [level=3]
+      - paragraph: Use the new preview-first encoding mode to get a faster, higher-quality preview while Stream encodes a new video.
+      - text: Read update
+      - img
+    - link "Dec 11 Stream One generated caption per Stream video Requests to generate another caption in a different language now return a 409 Conflict response. Read more":
+      - /url: /changelog/post/2026-12-11-one-generated-caption-per-video/
+      - time: Dec 11
+      - text: Stream
+      - heading "One generated caption per Stream video" [level=3]
+      - paragraph: Requests to generate another caption in a different language now return a 409 Conflict response.
+      - text: Read more
+      - img
+    - link "Dec 10 AI Gateway Receive spend alerts for AI Gateway policies Set percentage thresholds on an AI Gateway policy's spend cap and receive email or webhook notifications. Read more":
+      - /url: /changelog/post/2026-12-10-policy-spend-alerts/
+      - time: Dec 10
+      - text: AI Gateway
+      - heading "Receive spend alerts for AI Gateway policies" [level=3]
+      - paragraph: Set percentage thresholds on an AI Gateway policy's spend cap and receive email or webhook notifications.
+      - text: Read more
+      - img
+    - link "Dec 10 Artifacts Artifacts is now generally available and on the Workers Free tier Cloudflare Artifacts is now generally available to all Cloudflare customers, including on the Workers Free plan, with full local event support and shallow fork. Read more":
+      - /url: /changelog/post/2026-12-10-artifacts-ga/
+      - time: Dec 10
+      - text: Artifacts
+      - heading "Artifacts is now generally available and on the Workers Free tier" [level=3]
+      - paragraph: Cloudflare Artifacts is now generally available to all Cloudflare customers, including on the Workers Free plan, with full local event support and shallow fork.
+      - text: Read more
+      - img
+    - link "Dec 10 Cloud Workload Security CWS proxy 0.3.0 Cloud Workload Security proxy 0.3.0 adds AWS SigV4A support, proxy-generated request headers, and more detailed request logs. Read more":
+      - /url: /changelog/post/2026-12-10-cws-proxy-0-3-0/
+      - time: Dec 10
+      - text: Cloud Workload Security
+      - heading "CWS proxy 0.3.0" [level=3]
+      - paragraph: Cloud Workload Security proxy 0.3.0 adds AWS SigV4A support, proxy-generated request headers, and more detailed request logs.
+      - text: Read more
+      - img
+    - link "Dec 10 Radar CVE insights and Zero Wire APIs on Cloudflare Radar The Zero Wire CVEs page on Cloudflare Radar now shows how many CVEs are published and which publishers, weaknesses, and vendors lead them, CVE pages chart each CVE's exploitation probability over time, and the Radar API now serves CVE data and Zero Wire briefings. Read more":
+      - /url: /changelog/post/2026-12-10-radar-zero-wire-cve-insights/
+      - time: Dec 10
+      - text: Radar
+      - heading "CVE insights and Zero Wire APIs on Cloudflare Radar" [level=3]
+      - paragraph: The Zero Wire CVEs page on Cloudflare Radar now shows how many CVEs are published and which publishers, weaknesses, and vendors lead them, CVE pages chart each CVE's exploitation probability over time, and the Radar API now serves CVE data and Zero Wire briefings.
+      - text: Read more
+      - img
+    - link "Dec 09 Access Make paths public without a standalone Access Bypass app Instead of creating a separate app with a Bypass policy, add public path overrides directly to your existing self-hosted Access app. Read more":
+      - /url: /changelog/post/2026-12-09-access-public-path-overrides/
+      - time: Dec 09
+      - text: Access
+      - heading "Make paths public without a standalone Access Bypass app" [level=3]
+      - paragraph: Instead of creating a separate app with a Bypass policy, add public path overrides directly to your existing self-hosted Access app.
+      - text: Read more
+      - img
+    - link "Dec 09 Agents createAI answers Clef decisions with ai.decision() Agents SDK v0.35.1 adds ai.decision() to createAI, so you can ask Clef and Clef-flash typed questions and read back probabilities. Read more":
+      - /url: /changelog/post/2026-12-09-createai-clef-decisions/
+      - time: Dec 09
+      - text: Agents
+      - heading "createAI answers Clef decisions with ai.decision()" [level=3]
+      - paragraph: Agents SDK v0.35.1 adds ai.decision() to createAI, so you can ask Clef and Clef-flash typed questions and read back probabilities.
+      - text: Read more
+      - img
+  - region "Security that scales":
+    - heading "Security that scales" [level=2]
+    - paragraph: Everything you need to secure applications, APIs, and infrastructure.
+    - heading "Public websites & apps" [level=3]
+    - link "WAF Protect your applications without sacrificing performance Identify and block malicious payloads before they can compromise your application. Harden your app with WAF":
+      - /url: /waf/
+      - img
+      - text: WAF
+      - heading "Protect your applications without sacrificing performance" [level=4]
+      - paragraph: Identify and block malicious payloads before they can compromise your application.
+      - text: Harden your app with WAF
+      - img
+    - link "SSL/TLS Encrypt your site in minutes Streamline TLS Certificate Management. Set up SSL/TLS":
+      - /url: /ssl/
+      - img
+      - text: SSL/TLS
+      - heading "Encrypt your site in minutes" [level=4]
+      - paragraph: Streamline TLS Certificate Management.
+      - text: Set up SSL/TLS
+      - img
+    - link "Turnstile Verify visitors without CAPTCHA Confirm web visitors are real and block unwanted bots without slowing down web experiences for real users. Add Turnstile protection":
+      - /url: /turnstile/
+      - img
+      - text: Turnstile
+      - heading "Verify visitors without CAPTCHA" [level=4]
+      - paragraph: Confirm web visitors are real and block unwanted bots without slowing down web experiences for real users.
+      - text: Add Turnstile protection
+      - img
+    - heading "Corporate and home networks" [level=3]
+    - link "Tunnel Securely connect origins with post-quantum encrypted tunnels Outbound-only encrypted tunnels, no open ports. Create a secure Tunnel":
+      - /url: /cloudflare-one/networks/connectors/cloudflare-tunnel/
+      - img
+      - text: Tunnel
+      - heading "Securely connect origins with post-quantum encrypted tunnels" [level=4]
+      - paragraph: Outbound-only encrypted tunnels, no open ports.
+      - text: Create a secure Tunnel
+      - img
+    - link "Access Secure internal applications with Cloudflare Access Identity-first, quantum-safe access to private applications and infrastructure. Set up Cloudflare Access":
+      - /url: /cloudflare-one/access-controls/
+      - img
+      - text: Access
+      - heading "Secure internal applications with Cloudflare Access" [level=4]
+      - paragraph: Identity-first, quantum-safe access to private applications and infrastructure.
+      - text: Set up Cloudflare Access
+      - img
+    - link "Gateway Secure Internet browsing without disruptions Cloud-native Secure Web Gateway (SWG) that inspects browser traffic without disruption. Create Gateway policies":
+      - /url: /cloudflare-one/traffic-controls/
+      - img
+      - text: Gateway
+      - heading "Secure Internet browsing without disruptions" [level=4]
+      - paragraph: Cloud-native Secure Web Gateway (SWG) that inspects browser traffic without disruption.
+      - text: Create Gateway policies
+      - img
+  - region "Faster web performance":
+    - heading "Faster web performance" [level=2]
+    - paragraph: Accelerate websites and applications with Cloudflare CDN caching, image optimization, smart routing, load balancing, and web analytics.
+    - link "Explore Directory":
+      - /url: /directory/?product-group=Application+performance
+      - text: Explore Directory
+      - img
+    - 'link "DNS Fast, reliable and resilient DNS queries World''s fastest authoritative DNS, consistently ranked #1 by DNSPerf; free, fully API-managed, DNSSEC supported. Set up Authoritative DNS"':
+      - /url: /dns/
+      - img
+      - text: DNS
+      - heading "Fast, reliable and resilient DNS queries" [level=3]
+      - paragraph: "World's fastest authoritative DNS, consistently ranked #1 by DNSPerf; free, fully API-managed, DNSSEC supported."
+      - text: Set up Authoritative DNS
+      - img
+    - link "Smart Shield Minimize origin load and accelerate dynamic content Intelligently manage traffic, optimize content delivery, and safeguard origin infrastructure. Enable Smart Shield":
+      - /url: /smart-shield/
+      - img
+      - text: Smart Shield
+      - heading "Minimize origin load and accelerate dynamic content" [level=3]
+      - paragraph: Intelligently manage traffic, optimize content delivery, and safeguard origin infrastructure.
+      - text: Enable Smart Shield
+      - img
+    - link "CDN Default caching for static assets, with cache rules for full control Caches content in 330+ cities worldwide, with instant purging and granular Cache Rules. Set up Cache Rules":
+      - /url: /cache/get-started/
+      - img
+      - text: CDN
+      - heading "Default caching for static assets, with cache rules for full control" [level=3]
+      - paragraph: Caches content in 330+ cities worldwide, with instant purging and granular Cache Rules.
+      - text: Set up Cache Rules
+      - img
+    - link "Speed Assess your site speed and apply recommended optimizations Application delivery optimizations including minification, Brotli compression, Early Hints, and HTTP/3. Improve your site speed":
+      - /url: /speed/
+      - img
+      - text: Speed
+      - heading "Assess your site speed and apply recommended optimizations" [level=3]
+      - paragraph: Application delivery optimizations including minification, Brotli compression, Early Hints, and HTTP/3.
+      - text: Improve your site speed
+      - img
+    - link "Images Transform, optimize, and deliver images worldwide Cloudflare Images handles format conversion, responsive sizing, and intelligent caching. Optimize image delivery":
+      - /url: /images/
+      - img
+      - text: Images
+      - heading "Transform, optimize, and deliver images worldwide" [level=3]
+      - paragraph: Cloudflare Images handles format conversion, responsive sizing, and intelligent caching.
+      - text: Optimize image delivery
+      - img
+    - link "Web Analytics Understand the performance of your web pages Cloudflare Web Analytics collects Core Web Vitals and performance data from 100% of page views without cookies or sampling. Track real user metrics":
+      - /url: /web-analytics/
+      - img
+      - text: Web Analytics
+      - heading "Understand the performance of your web pages" [level=3]
+      - paragraph: Cloudflare Web Analytics collects Core Web Vitals and performance data from 100% of page views without cookies or sampling.
+      - text: Track real user metrics
+      - img
+  - region "Connect with Cloudflare":
+    - heading "Connect with Cloudflare" [level=2]
+    - paragraph: Find community, read the blog, and explore open source projects.
+    - text: Community
+    - heading "Join the conversation" [level=3]
+    - paragraph: Share ideas, answers, and code with the Cloudflare community.
+    - link "Discord":
+      - /url: https://discord.cloudflare.com/
+    - link "X":
+      - /url: https://x.com/cloudflare
+    - link "Forum":
+      - /url: https://community.cloudflare.com/
+    - text: Open Source
+    - heading "View the source" [level=3]
+    - paragraph: "Cloudflare contributes to the open-source ecosystem in a variety of ways, including:"
+    - link "GitHub":
+      - /url: https://github.com/cloudflare
+    - link "Sponsors":
+      - /url: https://github.com/sponsors/cloudflare
+    - link "Style guide":
+      - /url: /style-guide/
+    - text: Blog
+    - heading "Read the latest" [level=3]
+    - paragraph: Get the latest news on Cloudflare products, technologies, and culture.
+    - link "blog.cloudflare.com":
+      - /url: https://blog.cloudflare.com/
+- contentinfo:
+  - img "Cloudflare wordmark"
+  - text: Getting started
+  - link "Plans":
+    - /url: https://www.cloudflare.com/plans/
+  - link "Contact sales":
+    - /url: https://www.cloudflare.com/resource/contact-enterprise-sales/
+  - link "Partners":
+    - /url: https://www.cloudflare.com/partners/
+  - link "Find a partner":
+    - /url: https://partnerlocator.cloudflare.com/dashboard
+  - link "Startups":
+    - /url: https://www.cloudflare.com/startups/
+  - link "Under attack?":
+    - /url: https://www.cloudflare.com/under-attack-hotline/
+  - link "Domain name search":
+    - /url: https://domains.cloudflare.com/
+  - text: Company
+  - link "About":
+    - /url: https://www.cloudflare.com/about/
+  - link "Careers":
+    - /url: https://www.cloudflare.com/careers/
+  - link "Investors":
+    - /url: https://cloudflare.net/
+  - link "Press":
+    - /url: https://www.cloudflare.com/press/
+  - link "Press kit":
+    - /url: https://www.cloudflare.com/press/press-kit/
+  - link "Global network":
+    - /url: https://www.cloudflare.com/network/
+  - text: Public interest
+  - link "Project Galileo":
+    - /url: https://www.cloudflare.com/galileo/
+  - link "Athenian Project":
+    - /url: https://www.cloudflare.com/athenian/
+  - link "Cloudflare for Campaigns":
+    - /url: https://www.cloudflare.com/campaigns/
+  - link "Project Fairshot":
+    - /url: https://www.cloudflare.com/fair-shot/
+  - link "Impact/ESG":
+    - /url: https://www.cloudflare.com/impact/
+  - text: Compliance
+  - link "Compliance resources":
+    - /url: https://www.cloudflare.com/trust-hub/compliance-resources/
+  - link "Trust Hub":
+    - /url: https://www.cloudflare.com/trust-hub/
+  - link "Data Protection":
+    - /url: https://www.cloudflare.com/trust-hub/gdpr/
+  - link "Responsible AI":
+    - /url: https://www.cloudflare.com/trust-hub/responsible-ai/
+  - link "Transparency report":
+    - /url: https://www.cloudflare.com/transparency/
+  - link "Report abuse":
+    - /url: https://www.cloudflare.com/trust-hub/abuse-approach/
+  - text: Resources
+  - link "App innovation report":
+    - /url: https://www.cloudflare.com/resource/app-innovation-report/
+  - link "Cloudflare Radar":
+    - /url: https://radar.cloudflare.com/
+  - link "Case studies":
+    - /url: https://www.cloudflare.com/case-studies/
+  - link "Status":
+    - /url: https://www.cloudflarestatus.com/
+  - link "Support":
+    - /url: https://support.cloudflare.com/
+  - link "Events":
+    - /url: https://www.cloudflare.com/events/
+  - link "Blog":
+    - /url: https://blog.cloudflare.com/
+  - text: Developers
+  - link "Documentation":
+    - /url: https://developers.cloudflare.com/
+  - link "Learning center":
+    - /url: https://www.cloudflare.com/learning/
+  - link "Community":
+    - /url: https://community.cloudflare.com/
+  - text: Solutions
+  - link "SSE and SASE platform":
+    - /url: https://www.cloudflare.com/sase/
+  - link "Cloudflare AI Cloud":
+    - /url: https://www.cloudflare.com/solutions/ai/
+  - link "AI Security":
+    - /url: https://www.cloudflare.com/solutions/ai-security/
+  - link "Frontend Development Platform":
+    - /url: https://www.cloudflare.com/solutions/frontends/
+  - link "Multi-Tenant Platform Development":
+    - /url: https://www.cloudflare.com/solutions/platforms/
+  - link "Web Security Platform":
+    - /url: https://www.cloudflare.com/solutions/security/
+  - text: © 2026 Cloudflare, Inc.
+  - link "Privacy policy":
+    - /url: https://www.cloudflare.com/policies/privacy/
+  - text: "|"
+  - link "Report security issues":
+    - /url: https://www.cloudflare.com/disclosure/
+  - text: "|"
+  - link "Terms of use":
+    - /url: https://www.cloudflare.com/policies/terms/
+  - text: "|"
+  - link "Trademark":
+    - /url: https://www.cloudflare.com/trademark/
+  - img "privacy options"
+  - button "Your Privacy Choices"
+- region "Cookie banner":
+  - dialog "Privacy":
+    - text: This website uses cookies and other tracking technologies to enhance user experience and to analyze performance and traffic on our website. We also share information about your use of our site with our social media, advertising and analytics partners. If we have detected an opt-out preference signal then it will be honored. Further information is available in our
+    - link "Cloudflare's Cookie Policy, opens in a new tab":
+      - /url: https://cookiepedia.co.uk/giving-consent-to-cookies
+      - text: Cookie Policy
+    - button "Your Privacy Choices"
+    - button "Reject All"
+    - button "Accept Cookies"
+    - button "Close"

@@ -1,0 +1,216 @@
+- navigation "Main":
+  - link "Styled-components home":
+    - /url: /
+    - text: styled-components
+  - navigation "Social links":
+    - link "styled-components on GitHub":
+      - /url: https://github.com/styled-components
+  - button "Switch to light mode"
+- navigation "Documentation sidebar":
+  - navigation "Site navigation":
+    - button "Search (Ctrl+K)":
+      - text: Search
+      - img
+      - text: K
+    - link "Home":
+      - /url: /
+    - link "Agents":
+      - /url: /llms.txt
+    - link "Documentation":
+      - /url: /docs
+    - link "Native CanIUse New":
+      - /url: /docs/compatibility
+    - link "Blog":
+      - /url: /blog
+    - link "Ecosystem":
+      - /url: /ecosystem
+    - link "Releases":
+      - /url: /releases
+    - link "Donate Help Needed":
+      - /url: https://opencollective.com/styled-components
+- main:
+  - heading "CSS for the <Component> Age" [level=1]:
+    - text: CSS for the
+    - code: <Component>
+    - text: Age
+  - heading "Fast, expressive styling for React. Server components, client components, streaming SSR, React Native, all one API." [level=2]
+  - link "Stars on GitHub":
+    - /url: https://github.com/styled-components/styled-components
+    - img "Stars on GitHub"
+  - link "Current version":
+    - /url: https://www.npmjs.com/package/styled-components
+    - img "Current version"
+  - link "Monthly downloads":
+    - /url: https://npm-stat.com/charts.html?package=styled-components
+    - img "Monthly downloads"
+  - link "Getting Started":
+    - /url: /docs/basics
+  - link "API Docs":
+    - /url: /docs/api
+  - link "GitHub":
+    - /url: https://github.com/styled-components/styled-components
+  - link "Latest Post Apr 10, 2026 Celebrating a Decade of styled-components We're so back! A retrospective on the past decade of styled-components and where we're headed.":
+    - /url: /blog/celebrating-a-decade-of-styled-components
+    - text: Latest Post
+    - time: Apr 10, 2026
+    - text: Celebrating a Decade of styled-components We're so back! A retrospective on the past decade of styled-components and where we're headed.
+  - textbox "Homepage live code editor": "/* Edit me! This renders the buttons on the left. */ const Button = styled.a` --bg: transparent; --fg: ${theme.color.text}; --border: ${theme.color.borderStrong}; --shadow: transparent; background: var(--bg); color: var(--fg); border: 1px solid var(--border); border-radius: 3px; display: inline-block; margin: 0.5rem 0; padding: 0.5rem 1rem; font-weight: 600; text-align: center; transition: all 200ms ease-in-out; &:hover { --fg: ${theme.color.accent}; --border: ${theme.color.accent}; box-shadow: 0 4px 12px var(--shadow); } &:active { scale: 0.97; box-shadow: none; } `; const PrimaryButton = styled(Button)` --bg: ${theme.color.accent}; --fg: white; --border: ${theme.color.accent}; --shadow: ${theme.color.shadow}; &:hover { --bg: ${theme.color.accentDark}; --border: ${theme.color.accentDark}; --fg: white; } &:active { --bg: ${theme.color.accent}; --border: ${theme.color.accent}; } `"
+  - paragraph: Used by folks at
+  - region "Company logos carousel (playing, click to pause)":
+    - img
+    - img
+    - img
+    - img
+    - img "Giphy"
+    - img
+    - img "Target"
+    - img
+    - img "Warner Bros."
+    - img "PLOS"
+    - img
+    - img "Coinbase"
+    - img "Entrepreneur"
+    - img
+    - img
+    - img
+    - img "LATAM Airlines"
+    - img "Northwestern Mutual"
+    - img "Artsy"
+    - img
+    - img
+    - img "SIXT"
+    - img
+    - img "Northrop Grumman"
+    - img
+    - img
+    - img
+    - img
+    - img
+    - img
+    - img
+    - img "Giphy"
+    - img
+    - img "Target"
+    - img
+    - img "Warner Bros."
+    - img "PLOS"
+    - img
+    - img "Coinbase"
+    - img "Entrepreneur"
+    - img
+    - img
+    - img
+    - img "LATAM Airlines"
+    - img "Northwestern Mutual"
+    - img "Artsy"
+    - img
+    - img
+    - img "SIXT"
+    - img
+    - img "Northrop Grumman"
+    - img
+    - img
+    - img
+  - paragraph: To create beautiful websites like these
+  - link "Spotify":
+    - /url: /showcase?item=spotify
+  - link "The Internet Movie Database":
+    - /url: /showcase?item=imdb
+  - link "Giphy":
+    - /url: /showcase?item=giphy
+  - link "Patreon":
+    - /url: /showcase?item=patreon
+  - link "Target":
+    - /url: /showcase?item=target
+  - heading "Getting started getting-started" [level=2]:
+    - text: Getting started
+    - link "getting-started":
+      - /url: "#getting-started"
+  - heading "Installation installation" [level=3]:
+    - text: Installation
+    - link "installation":
+      - /url: "#installation"
+  - paragraph: "To download styled-components run:"
+  - text: npm install styled-components
+  - paragraph: That's all you need to do, you are now ready to use it in your app! (yep, no build step needed 👌)
+  - strong: Note
+  - paragraph:
+    - text: It's recommended (but not required) to also use the
+    - link "styled-components Babel plugin":
+      - /url: https://github.com/styled-components/babel-plugin-styled-components
+    - text: if you can. It offers many benefits like more legible class names, server-side rendering compatibility, smaller bundles, and more.
+  - heading "Your first styled component your-first-styled-component" [level=2]:
+    - text: Your first styled component
+    - link "your-first-styled-component":
+      - /url: "#your-first-styled-component"
+  - paragraph:
+    - text: Let's say you want to create a simple and reusable
+    - code: <Button />
+    - text: component that you can use throughout your application. There should be a normal version and a big and
+    - code: primary
+    - text: "version for the important buttons. This is what it should look like when rendered: (this is a live example, click on them!)"
+  - button "Normal button":
+    - paragraph: Normal button
+  - button "Primary button":
+    - paragraph: Primary button
+  - paragraph:
+    - text: First, let's import styled-components and create a
+    - code: styled.button
+    - text: ":"
+  - text: "import styled from 'styled-components' const Button = styled.button``"
+  - paragraph:
+    - text: This
+    - code: Button
+    - text: variable here is now a React component that you can use like any other React component! This unusual backtick syntax is a new JavaScript feature called a
+    - link "tagged template literal":
+      - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals#Tagged_templates
+    - text: .
+  - paragraph:
+    - text: You know how you can call functions with parenthesis? (
+    - code: myFunc()
+    - text: ) Well, now you can also call functions with backticks! (
+    - link "learn more about tagged template literals":
+      - /url: /docs/advanced#tagged-template-literals
+    - text: )
+  - paragraph:
+    - text: "If you render our lovely component now (just like any other component:"
+    - code: <Button />
+    - text: ") this is what you get:"
+  - button "I'm a <Button />!"
+  - paragraph: It renders a button! That's not a very nice button though 😕 we can do better than this, let's give it a bit of styling and tickle out the hidden beauty within!
+  - text: "const Button = styled.button` background: transparent; border-radius: 3px; border: 2px solid #BF4F74; color: #BF4F74; margin: 0 1em; padding: 0.25em 1em; `"
+  - button "I'm a styled <Button />"
+  - paragraph: As you can see, styled-components lets you write actual CSS in your JavaScript. This means you can use all the features of CSS you use and love, including (but by far not limited to) media queries, all pseudo-selectors, nesting, etc.
+  - paragraph:
+    - text: The last step is that we need to define what a primary button looks like. To do that we also import
+    - code: "{ css }"
+    - text: from
+    - code: styled-components
+    - text: "and interpolate a function into our template literal, which gets passed the props of our component:"
+  - text: "import styled, { css } from 'styled-components' const Button = styled.button<{ $primary?: boolean; }>` background: transparent; border-radius: 3px; border: 2px solid #BF4F74; color: #BF4F74; margin: 0 1em; padding: 0.25em 1em; ${props => props.$primary && css` background: #BF4F74; color: white; `}; `"
+  - paragraph:
+    - text: Here we're saying that when the
+    - code: $primary
+    - text: property is set we want to add some more
+    - code: css
+    - text: to our component, in this case change the background and color.
+  - paragraph: "That's all, we're done! Take a look at our finished component:"
+  - code:
+    - textbox "Live code editor": "const Button = styled.button<{ $primary?: boolean; }>` background: transparent; border-radius: 3px; border: 2px solid #BF4F74; color: #BF4F74; margin: 0.5em 1em; padding: 0.25em 1em; ${props => props.$primary && css` background: #BF4F74; color: white; `} `; const Container = styled.div` text-align: center; ` render( <Container> <Button>Normal Button</Button> <Button $primary>Primary Button</Button> </Container> );"
+  - button "Normal Button"
+  - button "Primary Button"
+  - paragraph: "Nice 😍 That's a live updating editor too, so play around with it a bit to get a feel for what it's like to work with styled-components! Once you're ready, dive into the documentation to learn about all the cool things styled-components can do for you:"
+  - link "Continue on the next page Documentation":
+    - /url: /docs
+    - heading "Continue on the next page" [level=3]
+    - heading "Documentation" [level=2]
+  - text: Hosted on
+  - link "Vercel":
+    - /url: https://vercel.com
+  - text: . For outreach, please contact
+  - link "@quantizor":
+    - /url: https://twitter.com/quantizor
+  - text: .
+  - link "Thank you contributors!":
+    - /url: https://github.com/styled-components/styled-components/graphs/contributors
+- alert: styled-components

@@ -1,0 +1,131 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#_top"
+  - generic [ref=e3]:
+    - banner [ref=e4]:
+      - generic [ref=e6]:
+        - generic [ref=e8]:
+          - link "Gramps Web" [ref=e10] [cursor=pointer]:
+            - /url: /
+          - button "Search" [ref=e14] [cursor=pointer]:
+            - generic [aria-hidden] [ref=e17]: Search
+            - generic [ref=e18]:
+              - generic [ref=e19]: Ctrl
+              - generic [ref=e20]: K
+          - generic [ref=e21]:
+            - link "GitHub" [ref=e23] [cursor=pointer]:
+              - /url: https://github.com/gramps-project/gramps-web
+            - generic [ref=e28]:
+              - generic [ref=e29]: Select theme
+              - combobox "Select theme" [ref=e30] [cursor=pointer]:
+                - option "Dark"
+                - option "Light"
+                - option "Auto" [selected]
+            - generic [ref=e32]:
+              - generic [ref=e33]: Select language
+              - combobox "Select language" [ref=e34] [cursor=pointer]:
+                - option "English" [selected]
+                - option "Deutsch"
+                - option "Français"
+                - option "Español"
+                - option "简体中文"
+                - option "Tiếng Việt"
+                - option "Türkçe"
+                - option "Русский"
+                - option "Português"
+                - option "日本語"
+                - option "Dansk"
+                - option "Suomi"
+                - option "Italiano"
+                - option "Українська"
+        - navigation "Sections" [ref=e35]:
+          - list [ref=e36]:
+            - listitem [ref=e37]:
+              - link "Features" [ref=e38] [cursor=pointer]:
+                - /url: /features/
+            - listitem [ref=e39]:
+              - link "Blog" [ref=e40] [cursor=pointer]:
+                - /url: /blog/
+            - listitem [ref=e41]:
+              - link "Install/Setup" [ref=e42] [cursor=pointer]:
+                - /url: /install_setup/setup/
+            - listitem [ref=e43]:
+              - link "Administration" [ref=e44] [cursor=pointer]:
+                - /url: /administration/admin/
+            - listitem [ref=e45]:
+              - link "User Guide" [ref=e46] [cursor=pointer]:
+                - /url: /user-guide/
+            - listitem [ref=e47]:
+              - link "Developers" [ref=e48] [cursor=pointer]:
+                - /url: /development/dev/
+            - listitem [ref=e49]:
+              - link "Contribute" [ref=e50] [cursor=pointer]:
+                - /url: /contribute/contribute/
+            - listitem [ref=e51]:
+              - link "Get Help" [ref=e52] [cursor=pointer]:
+                - /url: /help/help/
+    - main [ref=e57]:
+      - generic [ref=e59]:
+        - generic [ref=e60]:
+          - generic [ref=e61]:
+            - 'link "New November 2026: a fresh look, an AI assistant that edits your tree, and more" [ref=e62] [cursor=pointer]':
+              - /url: /blog/2026/11/18/gramps-web-november-2026/
+              - generic [ref=e63]: New
+              - generic [ref=e64]: "November 2026: a fresh look, an AI assistant that edits your tree, and more"
+              - generic [aria-hidden] [ref=e65]: →
+            - heading "Gramps Web" [level=1] [ref=e66]
+            - paragraph [ref=e67]: The free, open-source web app for building family trees together. Compatible with Gramps Desktop, and your data stays under your control.
+            - generic [ref=e68]:
+              - link "Try the demo" [ref=e69] [cursor=pointer]:
+                - /url: https://demo.grampsweb.org/
+              - link "Installation guide" [ref=e70] [cursor=pointer]:
+                - /url: /install_setup/setup/
+            - paragraph [ref=e71]:
+              - text: "Demo login:"
+              - code [ref=e72]: owner
+              - text: /
+              - code [ref=e73]: owner
+          - img "Gramps Web" [ref=e75]
+        - generic [ref=e77]:
+          - generic [ref=e78]:
+            - heading "Learn more" [level=2] [ref=e79]
+            - generic [ref=e80]:
+              - link "Gramps Web Features Overview Explore the powerful features that make Gramps Web the ideal tool for collaborative family history research." [ref=e81] [cursor=pointer]:
+                - /url: /features/
+                - generic [ref=e85]: Gramps Web Features Overview
+                - generic [ref=e86]: Explore the powerful features that make Gramps Web the ideal tool for collaborative family history research.
+              - link "User Guide Discover how to navigate and use Gramps Web for documenting your family history." [ref=e87] [cursor=pointer]:
+                - /url: /user-guide/
+                - generic [ref=e91]: User Guide
+                - generic [ref=e92]: Discover how to navigate and use Gramps Web for documenting your family history.
+              - link "Install and Setup Information Get started with step-by-step instructions for installing and configuring Gramps Web." [ref=e93] [cursor=pointer]:
+                - /url: /install_setup/setup/
+                - generic [ref=e97]: Install and Setup Information
+                - generic [ref=e98]: Get started with step-by-step instructions for installing and configuring Gramps Web.
+              - link "Web Administrator's Guide Learn how to manage and maintain a Gramps Web instance with ease." [ref=e99] [cursor=pointer]:
+                - /url: /administration/admin/
+                - generic [ref=e103]: Web Administrator's Guide
+                - generic [ref=e104]: Learn how to manage and maintain a Gramps Web instance with ease.
+              - link "Developer Documentation Dive into the codebase, API documentation, and technical details for extending Gramps Web." [ref=e105] [cursor=pointer]:
+                - /url: /development/dev/
+                - generic [ref=e109]: Developer Documentation
+                - generic [ref=e110]: Dive into the codebase, API documentation, and technical details for extending Gramps Web.
+              - link "Get help Ask questions in the forum or report a problem." [ref=e111] [cursor=pointer]:
+                - /url: /help/help/
+                - generic [ref=e115]: Get help
+                - generic [ref=e116]: Ask questions in the forum or report a problem.
+          - generic [ref=e117]:
+            - heading "What's new" [level=2] [ref=e118]
+            - 'link "November 18, 2026 November 2026: a fresh look, an AI assistant that edits your tree, and more A refreshed look, an AI assistant that can edit your tree, easier editing, and a server that needs a third of the memory." [ref=e119] [cursor=pointer]':
+              - /url: /blog/2026/11/18/gramps-web-november-2026/
+              - generic [ref=e120]: November 18, 2026
+              - generic [ref=e121]: "November 2026: a fresh look, an AI assistant that edits your tree, and more"
+              - generic [ref=e122]: A refreshed look, an AI assistant that can edit your tree, easier editing, and a server that needs a third of the memory.
+            - link "All posts" [ref=e123] [cursor=pointer]:
+              - /url: /blog/
+              - text: All posts →
+            - heading "Community" [level=2] [ref=e124]
+            - link "Forum Questions, ideas, feedback? Discuss Gramps Web in the forum." [ref=e125] [cursor=pointer]:
+              - /url: https://gramps.discourse.group/c/gramps-web/
+              - generic [ref=e130]: Forum →
+              - generic [ref=e131]: Questions, ideas, feedback? Discuss Gramps Web in the forum.

@@ -1,0 +1,34 @@
+{
+ "run": "run3",
+ "url_requested": "https://www.firstnews.co.uk",
+ "started_at": "2026-12-11T03:47:46.909Z",
+ "errors": [],
+ "http_status": 200,
+ "goto_ms": 1401,
+ "networkidle_reached": true,
+ "networkidle_wait_ms": 2576,
+ "url_final": "https://www.firstnews.co.uk/",
+ "orig_url": "https://www.firstnews.co.uk/",
+ "nav_attempts": [
+  {
+   "link": {
+    "href": "https://www.firstnews.co.uk/about-first-news/",
+    "text": "About",
+    "normHref": "https://www.firstnews.co.uk/about-first-news"
+   },
+   "result": "click_failed:elementHandle.click: Timeout 10000ms exceeded."
+  }
+ ],
+ "nav_candidates": {
+  "eligible": 1,
+  "total": 5,
+  "skip_reasons": {
+   "current_page": 1,
+   "cross_origin": 1,
+   "target": 2
+  },
+  "skeleton_roots": 1
+ },
+ "run3_status": "nav_click_failed",
+ "ended_at": "2026-12-11T03:48:03.103Z"
+}

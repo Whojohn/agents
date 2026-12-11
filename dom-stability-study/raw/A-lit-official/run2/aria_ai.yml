@@ -1,0 +1,299 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e3]:
+    - heading "Cookies consent notice" [level=2] [ref=e4]
+    - generic [ref=e5]: Lit.dev uses cookies from Google to deliver and enhance the quality of its services and to analyze traffic.
+    - generic [ref=e6]:
+      - link "Learn more" [ref=e8] [cursor=pointer]:
+        - /url: https://policies.google.com/technologies/cookies
+      - button "Ok, got it" [ref=e11] [cursor=pointer]
+  - banner [ref=e13]:
+    - navigation [ref=e14]:
+      - link "Home" [ref=e15] [cursor=pointer]:
+        - /url: /
+        - img "Lit Home" [ref=e16]
+      - list [ref=e18]:
+        - listitem [ref=e19]:
+          - link "Documentation" [ref=e20] [cursor=pointer]:
+            - /url: /docs/
+          - combobox "Lit version selector" [ref=e22] [cursor=pointer]:
+            - option "v3" [selected]
+            - option "v2"
+            - option "v1"
+        - listitem [ref=e23]:
+          - link "Learn" [ref=e24] [cursor=pointer]:
+            - /url: /learn/
+        - listitem [ref=e25]:
+          - link "Playground" [ref=e26] [cursor=pointer]:
+            - /url: /playground/
+        - listitem [ref=e27]:
+          - link "Blog" [ref=e28] [cursor=pointer]:
+            - /url: /blog/
+        - listitem [ref=e29]:
+          - button "Site search" [ref=e31] [cursor=pointer]:
+            - generic [ref=e34]: Search
+        - listitem [ref=e35]:
+          - list [ref=e36]:
+            - listitem [ref=e37]:
+              - combobox "Theme selector" [ref=e40] [cursor=pointer]:
+                - generic:
+                  - generic "System"
+            - listitem [ref=e42]:
+              - link "GitHub" [ref=e43] [cursor=pointer]:
+                - /url: https://github.com/lit/lit/
+  - main [ref=e46]:
+    - paragraph [ref=e48]:
+      - text: 📣 Lit is now part of the OpenJS Foundation! Read
+      - link "our announcement" [ref=e49] [cursor=pointer]:
+        - /url: /blog/2025-10-14-openjs/
+      - text: .
+    - generic [ref=e50]:
+      - heading [level=1] [ref=e51]:
+        - img "Lit" [ref=e52]
+      - paragraph [ref=e55]:
+        - generic [ref=e56]: Simple.
+        - generic [ref=e57]: Fast.
+        - generic [ref=e58]: Web Components.
+      - generic [ref=e59]:
+        - link "> npm i lit" [ref=e60] [cursor=pointer]:
+          - /url: https://www.npmjs.com/package/lit
+          - generic [ref=e61]: ">"
+          - text: npm i lit
+        - link "Get Started" [ref=e62] [cursor=pointer]:
+          - /url: /docs/getting-started/
+    - generic [ref=e64]:
+      - generic [ref=e65]:
+        - heading "Simple" [level=1] [ref=e67]
+        - paragraph [ref=e68]: Skip the boilerplate
+        - paragraph [ref=e69]: "Building on top of the Web Components standards, Lit adds just what you need to be happy and productive: reactivity, declarative templates and a handful of thoughtful features to reduce boilerplate and make your job easier. Every Lit feature is carefully designed with web platform evolution in mind."
+      - generic [ref=e70]:
+        - heading "Fast" [level=1] [ref=e72]
+        - paragraph [ref=e73]: Tiny footprint, instant updates
+        - paragraph [ref=e74]: Weighing in at around 5 KB (minified and compressed), Lit helps keep your bundle size small and your loading time short. And rendering is blazing fast, because Lit touches only the dynamic parts of your UI when updating — no need to rebuild a virtual tree and diff it with the DOM.
+      - generic [ref=e75]:
+        - heading "Web Components" [level=1] [ref=e77]
+        - paragraph [ref=e78]: Interoperable & future-ready
+        - paragraph [ref=e79]: Every Lit component is a native web component, with the superpower of interoperability. Web components work anywhere you use HTML, with any framework or none at all. This makes Lit ideal for building shareable components, design systems, or maintainable, future-ready sites and apps.
+    - generic [ref=e81]:
+      - generic [ref=e82]:
+        - switch "Toggle TypeScript" [checked] [ref=e84] [cursor=pointer]:
+          - generic [aria-hidden] [ref=e85]: JS
+          - generic [aria-hidden] [ref=e86]: TS
+        - figure [ref=e89]:
+          - generic [ref=e90]: "import {html, css, LitElement} from 'lit';"
+          - generic [ref=e91]: "import {customElement, property} from 'lit/decorators.js';"
+          - generic [ref=e93]: "@customElement('simple-greeting')"
+          - generic [ref=e95]: "export class SimpleGreeting extends LitElement {"
+          - generic [ref=e96]: "static styles = css`p { color: blue }`;"
+          - generic [ref=e99]: "@property()"
+          - generic [ref=e101]: name = 'Somebody';
+          - generic [ref=e103]: "render() {"
+          - generic [ref=e104]: "return html`<p>Hello, ${this.name}!</p>`;"
+          - generic [ref=e106]: "}"
+          - generic [ref=e107]: "}"
+        - figure [ref=e109]:
+          - generic [ref=e110]: <simple-greeting name="World"></simple-greeting>
+        - link "Edit this example in the Lit Playground" [ref=e111] [cursor=pointer]:
+          - /url: /playground/
+      - generic [ref=e112]:
+        - generic [ref=e113]:
+          - heading "Custom Elements" [level=1] [ref=e114]
+          - paragraph [ref=e115]:
+            - text: Lit components are standard
+            - emphasis [ref=e116]: custom elements
+            - text: ", so the browser treats them exactly like built-in elements. Use them in hand-written HTML or framework code, output them from your CMS or static site builder, even create instances in JavaScript — they just work!"
+        - generic [ref=e117]:
+          - heading "Scoped styles" [level=1] [ref=e118]
+          - paragraph [ref=e119]:
+            - text: Lit scopes your styles by default, using
+            - emphasis [ref=e120]: Shadow DOM
+            - text: . This keeps your CSS selectors simple and ensures that your component’s styles don't affect — and aren't affected by — any other styles on the page.
+        - generic [ref=e121]:
+          - heading "Reactive properties" [level=1] [ref=e122]
+          - paragraph [ref=e123]:
+            - text: Declare
+            - emphasis [ref=e124]: reactive properties
+            - text: to model your component’s API and internal state. A Lit component efficiently re-renders whenever a reactive property (or corresponding HTML attribute) changes.
+        - generic [ref=e125]:
+          - heading "Declarative templates" [level=1] [ref=e126]
+          - paragraph [ref=e127]:
+            - text: Lit templates, based on
+            - emphasis [ref=e128]: tagged template literals
+            - text: ", are simple, expressive and fast, featuring HTML markup with native JavaScript expressions inline. No custom syntax to learn, no compilation required."
+    - generic [ref=e129]:
+      - heading "Build anything with Lit" [level=1] [ref=e130]
+      - generic [ref=e131]:
+        - generic [ref=e132]:
+          - heading "Shareable Components" [level=2] [ref=e136]
+          - paragraph [ref=e137]: Need to deliver interactive content or features that drop into any site, built on any stack? Because they're natively supported by browsers, web components are the perfect solution — and Lit makes them easy to build.
+        - generic [ref=e138]:
+          - heading "Design Systems" [level=2] [ref=e142]
+          - paragraph [ref=e143]: A design system helps you create experiences that are consistently excellent and on brand. But what if your organization uses multiple frameworks? With Lit, you can build one set of components that works for every team.
+        - generic [ref=e144]:
+          - heading "Sites and Apps" [level=2] [ref=e148]
+          - paragraph [ref=e149]: "Use Lit components to progressively enhance a static site, or build an entire app. By embracing Web Components, Lit minimizes lock-in and promotes maintainability: update or migrate one component at a time, without disrupting product development."
+    - generic [ref=e151]:
+      - heading "Many of the world's most forward-looking organizations are building with Lit" [level=1] [ref=e153]
+      - generic [ref=e156]:
+        - link "Spectrum Web Components" [ref=e157] [cursor=pointer]:
+          - /url: https://opensource.adobe.com/spectrum-web-components/#:~:text=LitElement
+          - img "Adobe" [ref=e158]
+        - link "Auro Design System" [ref=e161] [cursor=pointer]:
+          - /url: https://auro.alaskaair.com/#:~:text=Using%20LitElement%20as%20a%20base
+          - img "Alaska Airlines" [ref=e162]
+        - link "Momentum UI" [ref=e165] [cursor=pointer]:
+          - /url: https://github.com/momentum-design/momentum-ui/tree/master/web-components#:~:text=lit-element
+          - img "Cisco" [ref=e166]
+        - generic [ref=e169]:
+          - img "Google" [ref=e170]
+          - generic [ref=e171]: Many projects
+        - link "Frontend UI" [ref=e173] [cursor=pointer]:
+          - /url: https://github.com/home-assistant/frontend#:~:text=lit-element
+          - img "Home Assistant" [ref=e174]
+        - link "Carbon Web Components" [ref=e177] [cursor=pointer]:
+          - /url: https://github.com/carbon-design-system/carbon-for-ibm-dotcom#:~:text=lit-element
+          - img "IBM" [ref=e178]
+        - link "Lion Web Components" [ref=e181] [cursor=pointer]:
+          - /url: https://lion.js.org/#:~:text=LitElement
+          - img "ING" [ref=e182]
+        - link "Pharos Design System" [ref=e185] [cursor=pointer]:
+          - /url: https://github.com/ithaka/pharos/blob/70f42ef0776d1b0ff0ea32ae6560deef92757d8d/docs/development/anatomy-of-a-component.md#lit
+          - img "JSTOR" [ref=e186]
+        - link "PWA Starter" [ref=e189] [cursor=pointer]:
+          - /url: https://github.com/pwa-builder/pwa-starter#:~:text=lit-element
+          - img "Microsoft" [ref=e190]
+        - link "One Platform Components" [ref=e193] [cursor=pointer]:
+          - /url: https://github.com/1-Platform#:~:text=lit-element
+          - img "Red Hat" [ref=e194]
+        - link "UI5 Web Components" [ref=e197] [cursor=pointer]:
+          - /url: https://github.com/SAP/ui5-webcomponents/blob/master/docs/5-development/02-custom-UI5-Web-Components.md#:~:text=lit-html
+          - img "SAP" [ref=e198]
+        - link "Components" [ref=e201] [cursor=pointer]:
+          - /url: https://shoelace.style/#:~:text=LitElement
+          - img "Shoelace" [ref=e202]
+        - link "Hilla Framework" [ref=e205] [cursor=pointer]:
+          - /url: https://hilla.dev/#:~:text=Lit
+          - img "Hilla" [ref=e206]
+        - link "Clarity Core" [ref=e209] [cursor=pointer]:
+          - /url: https://core.clarity.design/
+          - img "VMWare" [ref=e210]
+        - link "Wired Elements" [ref=e213] [cursor=pointer]:
+          - /url: https://github.com/rough-stuff/wired-elements#:~:text=lit-element
+          - img "Wired Elements" [ref=e214]
+    - generic [ref=e217]:
+      - heading "Explore Lit" [level=1] [ref=e218]
+      - generic [ref=e219]:
+        - generic [ref=e220]:
+          - heading "Try our live tutorials — no installation needed" [level=2] [ref=e221]
+          - link "Tutorials" [ref=e222] [cursor=pointer]:
+            - /url: /learn/#filter=tutorial
+        - generic [ref=e223]:
+          - heading "Tinker with our interactive examples" [level=2] [ref=e224]
+          - link "Playground" [ref=e225] [cursor=pointer]:
+            - /url: /playground/
+        - generic [ref=e226]:
+          - heading "Dive deep with our extensive docs" [level=2] [ref=e227]
+          - link "Documentation" [ref=e228] [cursor=pointer]:
+            - /url: /docs/
+        - generic [ref=e229]:
+          - heading "Check out all the options for jumping in" [level=2] [ref=e230]
+          - link "Get started" [ref=e231] [cursor=pointer]:
+            - /url: /docs/getting-started/
+    - generic [ref=e233]:
+      - generic [ref=e234]:
+        - heading "Connect with Lit and the web components community" [level=1] [ref=e235]
+        - paragraph [ref=e236]: Stay up to date with new releases, learn more about how to use web components and share projects and feedback with our team. All community participation is subject to Lit’s Code of Conduct — be excellent to each other!
+      - list [ref=e238]:
+        - listitem [ref=e239]:
+          - link "Lit Discord" [ref=e240] [cursor=pointer]:
+            - /url: /discord/
+        - listitem [ref=e242]:
+          - link "Bluesky" [ref=e243] [cursor=pointer]:
+            - /url: https://bsky.app/profile/lit.dev
+        - listitem [ref=e245]:
+          - link "GitHub" [ref=e246] [cursor=pointer]:
+            - /url: https://github.com/lit/lit/
+        - listitem [ref=e248]:
+          - link "Stack Overflow" [ref=e249] [cursor=pointer]:
+            - /url: https://stackoverflow.com/questions/tagged/lit+or+lit-html+or+lit-element
+  - contentinfo [ref=e251]:
+    - generic [ref=e252]:
+      - img "Lit" [ref=e254]
+      - generic [ref=e255]:
+        - link "Discord" [ref=e256] [cursor=pointer]:
+          - /url: /discord/
+          - img "Discord" [ref=e257]
+        - link "Bluesky" [ref=e258] [cursor=pointer]:
+          - /url: https://bsky.app/profile/lit.dev
+          - img "Bluesky" [ref=e259]
+        - link "X" [ref=e260] [cursor=pointer]:
+          - /url: https://x.com/buildWithLit
+          - img "X" [ref=e261]
+        - link "GitHub" [ref=e262] [cursor=pointer]:
+          - /url: https://github.com/lit/lit/
+          - img "GitHub" [ref=e263]
+        - link "YouTube" [ref=e264] [cursor=pointer]:
+          - /url: /youtube/
+          - img "YouTube" [ref=e265]
+        - link "Stack Overflow" [ref=e266] [cursor=pointer]:
+          - /url: https://stackoverflow.com/questions/tagged/lit+or+lit-html+or+lit-element
+          - img "Stack Overflow" [ref=e267]
+        - link "Community Calendar" [ref=e268] [cursor=pointer]:
+          - /url: /community-calendar/
+          - img "Community Calendar" [ref=e269]
+    - generic [ref=e270]:
+      - generic [ref=e271]:
+        - link "OpenJS Foundation" [ref=e272] [cursor=pointer]:
+          - /url: https://openjsf.org/
+          - img "OpenJS logo" [ref=e273]
+        - paragraph [ref=e274]:
+          - link "The OpenJS Foundation" [ref=e275] [cursor=pointer]:
+            - /url: https://openjsf.org
+          - text: "|"
+          - link "Terms of Use" [ref=e276] [cursor=pointer]:
+            - /url: https://terms-of-use.openjsf.org
+          - text: "|"
+          - link "Privacy Policy" [ref=e277] [cursor=pointer]:
+            - /url: https://privacy-policy.openjsf.org
+          - text: "|"
+          - link "Bylaws" [ref=e278] [cursor=pointer]:
+            - /url: https://bylaws.openjsf.org
+          - text: "|"
+          - link "Code of Conduct" [ref=e279] [cursor=pointer]:
+            - /url: https://code-of-conduct.openjsf.org
+          - text: "|"
+          - link "Trademark Policy" [ref=e280] [cursor=pointer]:
+            - /url: https://trademark-policy.openjsf.org
+          - text: "|"
+          - link "Trademark List" [ref=e281] [cursor=pointer]:
+            - /url: https://trademark-list.openjsf.org
+          - text: "|"
+          - link "Cookie Policy" [ref=e282] [cursor=pointer]:
+            - /url: https://www.linuxfoundation.org/cookies
+      - paragraph [ref=e283]:
+        - text: Copyright
+        - link "OpenJS Foundation" [ref=e284] [cursor=pointer]:
+          - /url: https://openjsf.org
+        - text: and the Lit Project. All rights reserved. The
+        - link "OpenJS Foundation" [ref=e285] [cursor=pointer]:
+          - /url: https://openjsf.org
+        - text: has registered trademarks and uses trademarks. For a list of trademarks of the
+        - link "OpenJS Foundation" [ref=e286] [cursor=pointer]:
+          - /url: https://openjsf.org
+        - text: ", please see our"
+        - link "Trademark Policy" [ref=e287] [cursor=pointer]:
+          - /url: https://trademark-policy.openjsf.org
+        - text: and
+        - link "Trademark List" [ref=e288] [cursor=pointer]:
+          - /url: https://trademark-list.openjsf.org
+        - text: . Trademarks and logos not indicated on the
+        - link "list of OpenJS Foundation trademarks" [ref=e289] [cursor=pointer]:
+          - /url: https://trademark-list.openjsf.org
+        - text: are trademarks™ or registered® trademarks of their respective holders. Use of them does not imply any affiliation with or endorsement by them.
+      - paragraph [ref=e290]:
+        - text: Code licensed under
+        - link "BSD-3-Clause" [ref=e291] [cursor=pointer]:
+          - /url: https://spdx.org/licenses/BSD-3-Clause.html
+        - text: . Documentation licensed under
+        - link "CC-BY-3.0" [ref=e292] [cursor=pointer]:
+          - /url: https://spdx.org/licenses/CC-BY-3.0
+        - text: .

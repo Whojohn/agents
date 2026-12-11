@@ -1,0 +1,167 @@
+- button "Search":
+  - img
+  - text: Search
+  - img
+  - text: K
+- button "☀️"
+- heading "Zero-runtime Stylesheets in TypeScript." [level=1]
+- text: Use TypeScript as your preprocessor. Write type‑safe, locally scoped classes, variables and themes, then generate static CSS files at build time.
+- code: $ npm install @vanilla-extract/css
+- link "Get started":
+  - /url: /documentation/getting-started
+  - text: Get started
+  - img
+- link "10.5k":
+  - /url: https://github.com/vanilla-extract-css/vanilla-extract
+  - img
+  - img
+  - text: 10.5k
+- text: styles.css.ts
+- code: "import { createTheme, style } from '@vanilla-extract/css'; export const [themeClass, vars] = createTheme({ color: { brand: 'blue', white: '#fff' }, space: { small: '4px', medium: '8px', } }); export const hero = style({ backgroundColor: vars.color.brandd, color: vars.color.white, padding: vars.space.large });"
+- heading "Type-safe static CSS" [level=2]
+- text: All styles generated at build time — just like
+- link "Sass":
+  - /url: https://sass-lang.com
+- text: ","
+- link "LESS":
+  - /url: https://lesscss.org
+- text: ", etc, but with the power of TypeScript."
+- heading "First-class theming" [level=2]
+- text: Create a single global theme or create multiple themes, all with type-safe token contracts.
+- heading "Framework agnostic" [level=2]
+- text: Official integrations are provided for webpack, esbuild, Vite and Next.js.
+- heading "Built for extension" [level=2]
+- text: Use libraries like
+- link "Sprinkles":
+  - /url: /documentation/packages/sprinkles
+- text: ","
+- link "Recipes":
+  - /url: /documentation/packages/recipes
+- text: and
+- link "Dessert Box":
+  - /url: https://github.com/TheMightyPenguin/dessert-box
+- text: — or create your own!
+- heading "Leverage the full power of CSS & TypeScript" [level=3]
+- text: Write maintainable CSS at scale without sacrificing platform features. Variables, selectors, pseudo‑classes, media/feature/container queries, keyframes, font‑face and global styles are all supported. styles.css.ts
+- code: "import { style } from '@vanilla-extract/css'; export const className = style({ display: 'flex', flexDirection: 'column', selectors: { '&:nth-child(2n)': { background: 'aliceblue' } }, '@media': { 'screen and (min-width: 768px)': { flexDirection: 'row' } } });"
+- heading "Type-safe theming" [level=3]
+- text: Define themes with deeply nested token contracts, then let TypeScript do the heavy lifting. Never mess up a variable again. styles.css.ts
+- code: "import { createTheme, style } from '@vanilla-extract/css'; export const [themeClass, vars] = createTheme({ color: { brand: 'aquamarine', accent: 'honeydew', }, }); export const brandedSection = style({ backgroundColor: vars.color.brandd, });"
+- heading "Variables, the way they were intended" [level=3]
+- text: Define and consume variables without abstraction. All of your favourite CSS variable patterns can be translated to vanilla-extract. styles.css.ts
+- code: "import { style, createVar } from '@vanilla-extract/css'; const shadowColor = createVar(); export const shadow = style({ boxShadow: `0 0 10px ${shadowColor}`, selectors: { '.light &': { vars: { [shadowColor]: 'black' } }, '.dark &': { vars: { [shadowColor]: 'white' } }, }, });"
+- heading "Organise your styles with ease" [level=3]
+- text: Group style variants into separate collections, then look them up by name. No awkward naming conventions required. styles.css.ts
+- code: "import { styleVariants } from '@vanilla-extract/css'; export const background = styleVariants({ primary: { background: 'navy' }, secondary: { background: 'blue' }, tertiary: { background: 'aqua' }, }); export const color = styleVariants({ neutral: { color: 'black' }, secondary: { color: 'gray' }, link: { color: 'blue' }, });"
+- heading "Generate real stylesheets" [level=3]
+- text: Best-in-class developer experience without the runtime cost. Don’t ship a dynamic CSS engine to your users — ship regular CSS. output.css
+- code: ":root { --space-none__ya5b7b0: 0; --space-small__ya5b7b1: 4px; --space-medium__ya5b7b2: 8px; --space-large__ya5b7b3: 12px; } .Hero_container__1ldw6lo0 { padding: var(--space-medium__ya5b7b2); }"
+- link "John Resig @jeresig vanilla-extract is super exciting - it’s scratching an itch that we have at @khanacademy, as we look to move off of Aphrodite to something that has better perf characteristics. We were thinking CSS Modules but this is even more ideal!":
+  - /url: https://twitter.com/jeresig/status/1375609805373575175
+- link "Andrey Okonetchnikov @okonetchnikov I really don’t want to rework my whole workshop but this is looking so good I almost have to 😅🤔":
+  - /url: https://twitter.com/okonetchnikov/status/1389450586257514505
+- link "Jack Lo Russo @lorvsso I love this ✨ The first time I made a decision at work about CSS architecture, years ago now, CSS Modules was what I ended up recommending and implementing. This is CSS Modules for the new decade ❤️😍":
+  - /url: https://twitter.com/lorvsso/status/1375592486182084613
+- link "Sasha Koss @kossnocorp vanilla-extract is the first CSS-in-JS library that excites me and convinces me to ditch CSS modules in favor of it. TypeScript support is superb 👌 Looking forward to rewriting my design system using it!":
+  - /url: https://twitter.com/kossnocorp/status/1390214753352658946
+- text: Like the monospace font in our code blocks? Check out
+- link "monolisa.dev":
+  - /url: https://monolisa.dev/
+- contentinfo:
+  - heading "Overview" [level=4]
+  - link "Getting Started":
+    - /url: /documentation/getting-started/
+  - link "Styling":
+    - /url: /documentation/styling/
+  - link "Theming":
+    - /url: /documentation/theming/
+  - link "Composition":
+    - /url: /documentation/style-composition/
+  - link "Test Environments":
+    - /url: /documentation/test-environments/
+  - heading "API" [level=4]
+  - link "style":
+    - /url: /documentation/api/style/
+  - link "styleVariants":
+    - /url: /documentation/api/style-variants/
+  - link "createVar":
+    - /url: /documentation/api/create-var/
+  - link "fallbackVar":
+    - /url: /documentation/api/fallback-var/
+  - link "createTheme":
+    - /url: /documentation/api/create-theme/
+  - link "createThemeContract":
+    - /url: /documentation/api/create-theme-contract/
+  - link "assignVars":
+    - /url: /documentation/api/assign-vars/
+  - link "fontFace":
+    - /url: /documentation/api/font-face/
+  - link "keyframes":
+    - /url: /documentation/api/keyframes/
+  - link "createContainer":
+    - /url: /documentation/api/create-container/
+  - link "layer":
+    - /url: /documentation/api/layer/
+  - link "createViewTransition":
+    - /url: /documentation/api/create-view-transition/
+  - link "addFunctionSerializer":
+    - /url: /documentation/api/add-function-serializer/
+  - heading "Global API" [level=4]
+  - link "globalStyle":
+    - /url: /documentation/global-api/global-style/
+  - link "createGlobalTheme":
+    - /url: /documentation/global-api/create-global-theme/
+  - link "createGlobalThemeContract":
+    - /url: /documentation/global-api/create-global-theme-contract/
+  - link "globalFontFace":
+    - /url: /documentation/global-api/global-font-face/
+  - link "createGlobalVar":
+    - /url: /documentation/global-api/create-global-var/
+  - link "globalKeyframes":
+    - /url: /documentation/global-api/global-keyframes/
+  - link "globalLayer":
+    - /url: /documentation/global-api/global-layer/
+  - heading "Packages" [level=4]
+  - link "Sprinkles":
+    - /url: /documentation/packages/sprinkles/
+  - link "Recipes":
+    - /url: /documentation/packages/recipes/
+  - link "Dynamic":
+    - /url: /documentation/packages/dynamic/
+  - link "CSS Utils":
+    - /url: /documentation/packages/css-utils/
+  - heading "Integrations" [level=4]
+  - link "Astro":
+    - /url: /documentation/integrations/astro/
+  - link "esbuild":
+    - /url: /documentation/integrations/esbuild/
+  - link "Gatsby":
+    - /url: /documentation/integrations/gatsby/
+  - link "Next.js":
+    - /url: /documentation/integrations/next/
+  - link "Parcel":
+    - /url: /documentation/integrations/parcel/
+  - link "Remix":
+    - /url: /documentation/integrations/remix/
+  - link "Rollup":
+    - /url: /documentation/integrations/rollup/
+  - link "Vite":
+    - /url: /documentation/integrations/vite/
+  - link "Webpack":
+    - /url: /documentation/integrations/webpack/
+  - heading "Community" [level=4]
+  - link "GitHub":
+    - /url: https://github.com/vanilla-extract-css/vanilla-extract
+  - link "Discussions":
+    - /url: https://github.com/vanilla-extract-css/vanilla-extract/discussions
+  - link "Discord":
+    - /url: https://discord.gg/6nCfPwwz6w
+  - heading "Related work" [level=4]
+  - link "Braid Design System":
+    - /url: https://seek-oss.github.io/braid-design-system/
+  - link "Capsize":
+    - /url: https://seek-oss.github.io/capsize/
+  - link "Playroom":
+    - /url: https://github.com/seek-oss/playroom
+  - link "Treat":
+    - /url: https://seek-oss.github.io/treat/

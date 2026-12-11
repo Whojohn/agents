@@ -1,0 +1,301 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e3]:
+      - link "Reetesh" [ref=e4] [cursor=pointer]:
+        - /url: /
+      - navigation [ref=e5]:
+        - link "Home" [ref=e6] [cursor=pointer]:
+          - /url: /
+        - link "Work" [ref=e7] [cursor=pointer]:
+          - /url: /work
+        - link "Lextrix" [ref=e8] [cursor=pointer]:
+          - /url: /lextrix
+        - link "Blog" [ref=e10] [cursor=pointer]:
+          - /url: /blog
+        - link "Games" [ref=e11] [cursor=pointer]:
+          - /url: /games
+        - link "Stack" [ref=e12] [cursor=pointer]:
+          - /url: /stack
+        - link "About" [ref=e13] [cursor=pointer]:
+          - /url: /me
+      - generic [ref=e14]:
+        - link "GitHub — rishureetesh" [ref=e15] [cursor=pointer]:
+          - /url: https://github.com/rishureetesh
+        - link "LinkedIn — Reetesh Kumar" [ref=e18] [cursor=pointer]:
+          - /url: https://www.linkedin.com/in/iamreeteshkumar
+        - button "Switch to light mode" [ref=e21]
+  - main [ref=e28]:
+    - generic [ref=e29]:
+      - navigation "Breadcrumb" [ref=e30]:
+        - list [ref=e31]:
+          - listitem [ref=e32]:
+            - link "Home" [ref=e33] [cursor=pointer]:
+              - /url: /
+          - listitem [aria-hidden] [ref=e34]: /
+          - listitem [ref=e35]: Lextrix
+      - paragraph [ref=e36]: Open source · TypeScript · MIT
+      - heading "Lextrix — Document engine and rich-text editor" [level=1] [ref=e37]
+      - paragraph [ref=e38]: Lextrix 3.0.0 is a programmable document engine with a rich-text browser editor as one projection. ChangeSets, Documents, Versions, collaboration, and persistence ports sit under the editor — the editor was not removed.
+      - generic [ref=e39]:
+        - link [ref=e40] [cursor=pointer]:
+          - /url: https://github.com/rishureetesh/lextrix
+          - button "View on GitHub" [ref=e41]
+        - link [ref=e42] [cursor=pointer]:
+          - /url: https://www.npmjs.com/package/lextrix
+          - button "npm package" [ref=e43]
+        - link [ref=e44] [cursor=pointer]:
+          - /url: https://www.npmjs.com/package/@lextrix/react
+          - button "@lextrix/react" [ref=e45]
+        - link [ref=e46] [cursor=pointer]:
+          - /url: /docs
+          - button "Documentation" [ref=e47]
+        - link [ref=e48] [cursor=pointer]:
+          - /url: "#playground"
+          - button "Try live demo" [ref=e49]
+      - generic [ref=e50]:
+        - generic [ref=e51]:
+          - text: npm install lextrix
+          - generic [ref=e52]: · v3.0.0
+        - generic [ref=e53]:
+          - text: npm install lextrix @lextrix/react
+          - generic [ref=e54]: · React @0.3.0
+    - region [ref=e55]:
+      - heading "Live playground" [level=2] [ref=e56]
+      - paragraph [ref=e57]: Try Lextrix in your browser — switch themes, use the toolbar, and see Markdown, HTML, and JSON export as you edit.
+      - generic [ref=e59]:
+        - paragraph [ref=e62]: Interactive Lextrix editor with themes, full toolbar, and Markdown / HTML export preview.
+        - button "Open live demo" [ref=e63]
+    - region [ref=e64]:
+      - heading "What you get in 3.0.0" [level=2] [ref=e65]
+      - list [ref=e66]:
+        - listitem [ref=e67]: Browser editor — Snow, Bubble, Slate, Dawn themes and built-in modules
+        - listitem [ref=e68]: Document engine — Document, DocumentHandle, Versions, Anchors, Ranges, Proposals
+        - listitem [ref=e69]: ChangeSet OT — compose, diff, transform, invert, rebase
+        - listitem [ref=e70]: Authoritative collaboration — lextrix-collab sessions (not CRDT)
+        - listitem [ref=e71]: Persistence — CAS, changeId idempotency, owner_epoch; PostgreSQL reference host
+        - listitem [ref=e72]: Intelligence — proposal producers with explicit accept
+        - listitem [ref=e73]: Serialization — HTML, Markdown, MDX, JSON via importContent / exportContent
+        - listitem [ref=e74]: React — @lextrix/react 0.3.0 LextrixEditor with Next.js support
+    - region [ref=e75]:
+      - heading "Why Lextrix exists" [level=2] [ref=e76]
+      - paragraph [ref=e77]: Lextrix 3.0.0 keeps the browser rich-text editor and adds the document infrastructure underneath — Versions, OT collaboration, persistence ports, and proposal-based intelligence.
+      - generic [ref=e78]:
+        - generic [ref=e80]:
+          - heading "Editor still ships" [level=3] [ref=e81]
+          - paragraph [ref=e82]: Mount themes, formats, and modules as before. The browser editor is the projection layer — not a discarded prototype.
+        - generic [ref=e84]:
+          - heading "Document engine underneath" [level=3] [ref=e85]
+          - paragraph [ref=e86]: Document, DocumentHandle, Versions, Anchors, Ranges, and ChangeProposals live in lextrix-change for history, sync, and review.
+        - generic [ref=e88]:
+          - heading "Official React bindings" [level=3] [ref=e89]
+          - paragraph [ref=e90]: "@lextrix/react 0.3.0 ships LextrixEditor — controlled Markdown/HTML/MDX, destroy on unmount, peer lextrix ^3.0.0."
+        - generic [ref=e92]:
+          - heading "OT collaboration" [level=3] [ref=e93]
+          - paragraph [ref=e94]: ChangeSet transform/rebase with an authoritative server — not CRDT. Clients submit ChangeSets; the server owns Version identity.
+        - generic [ref=e96]:
+          - heading "Durable persistence ports" [level=3] [ref=e97]
+          - paragraph [ref=e98]: compareAndAppend CAS, changeId idempotency, and owner_epoch fencing — with a PostgreSQL + WebSocket reference host.
+        - generic [ref=e100]:
+          - heading "AI as proposals only" [level=3] [ref=e101]
+          - paragraph [ref=e102]: lextrix-intelligence produces ChangeProposals. Explicit accept — never privileged Document or Editor mutation.
+    - region [ref=e103]:
+      - heading "Ecosystem packages" [level=2] [ref=e104]
+      - paragraph [ref=e105]:
+        - text: Install the published editor bundle, or compose document-engine and editor packages from the monorepo. Root publish scripts ship
+        - code [ref=e106]: lextrix
+        - text: and
+        - code [ref=e107]: "@lextrix/react"
+        - text: ; other packages follow the workspace DAG.
+      - generic [ref=e108]:
+        - generic [ref=e110]:
+          - generic [ref=e111]:
+            - heading "lextrix" [level=3] [ref=e112]
+            - generic [ref=e113]: Published editor bundle
+          - paragraph [ref=e114]: Full editor ESM + UMD + CSS — npm install lextrix@3.0.0
+        - generic [ref=e116]:
+          - generic [ref=e117]:
+            - heading "@lextrix/react" [level=3] [ref=e118]
+            - generic [ref=e119]: React bindings
+          - paragraph [ref=e120]: LextrixEditor component — peer depends on lextrix ^3.0.0
+        - generic [ref=e122]:
+          - generic [ref=e123]:
+            - heading "lextrix-change" [level=3] [ref=e124]
+            - generic [ref=e125]: Document engine
+          - paragraph [ref=e126]: ChangeSet OT, Document runtime, wire, persistence/collab ports
+        - generic [ref=e128]:
+          - generic [ref=e129]:
+            - heading "lextrix-collab" [level=3] [ref=e130]
+            - generic [ref=e131]: Collaboration protocol
+          - paragraph [ref=e132]: Authoritative sessions, envelopes, reconnect, presence protocol
+        - generic [ref=e134]:
+          - generic [ref=e135]:
+            - heading "lextrix-server" [level=3] [ref=e136]
+            - generic [ref=e137]: Reference host
+          - paragraph [ref=e138]: PostgreSQL persistence + WebSocket collab server
+        - generic [ref=e140]:
+          - generic [ref=e141]:
+            - heading "lextrix-intelligence" [level=3] [ref=e142]
+            - generic [ref=e143]: Proposal producers
+          - paragraph [ref=e144]: Deterministic / OpenAI providers — proposals only
+        - generic [ref=e146]:
+          - generic [ref=e147]:
+            - heading "lextrix-dom" [level=3] [ref=e148]
+            - generic [ref=e149]: DOM model
+          - paragraph [ref=e150]: Blots, attributors, registry, and DOM sync
+        - generic [ref=e152]:
+          - generic [ref=e153]:
+            - heading "lextrix-core" [level=3] [ref=e154]
+            - generic [ref=e155]: Editor shell
+          - paragraph [ref=e156]: Selection, PluginHost, and EditorDocumentBridge
+        - generic [ref=e158]:
+          - generic [ref=e159]:
+            - heading "lextrix-formats" [level=3] [ref=e160]
+            - generic [ref=e161]: Built-in formats
+          - paragraph [ref=e162]: Bold, lists, headers, links, code blocks, tables, embeds
+        - generic [ref=e164]:
+          - generic [ref=e165]:
+            - heading "lextrix-modules" [level=3] [ref=e166]
+            - generic [ref=e167]: Editor modules
+          - paragraph [ref=e168]: Clipboard, keyboard, toolbar, syntax, image resize, tables
+        - generic [ref=e170]:
+          - generic [ref=e171]:
+            - heading "lextrix-serialize" [level=3] [ref=e172]
+            - generic [ref=e173]: Serialization
+          - paragraph [ref=e174]: Headless Markdown, MDX, JSON ↔ ChangeSet import/export
+        - generic [ref=e176]:
+          - generic [ref=e177]:
+            - heading "lextrix-ui" [level=3] [ref=e178]
+            - generic [ref=e179]: Toolbar UI
+          - paragraph [ref=e180]: Toolbar widgets and icons for Lextrix UI integrations
+        - generic [ref=e182]:
+          - generic [ref=e183]:
+            - heading "lextrix-themes" [level=3] [ref=e184]
+            - generic [ref=e185]: Themes
+          - paragraph [ref=e186]: Snow, Bubble, Slate, and Dawn theme styles
+    - region [ref=e187]:
+      - heading "Roadmap" [level=2] [ref=e188]
+      - list [ref=e189]:
+        - listitem [ref=e190]:
+          - generic [ref=e196]: Presence UI on top of the existing protocol
+        - listitem [ref=e197]:
+          - generic [ref=e203]: Stronger published typings for the Document bridge
+        - listitem [ref=e204]:
+          - generic [ref=e210]: More collab examples beyond the in-memory demo
+    - region [ref=e211]:
+      - heading "Documentation" [level=2] [ref=e212]
+      - paragraph [ref=e213]: Start with the 3.0.0 overview, then editor guides or document-engine architecture. ADRs and deep monorepo notes remain on GitHub.
+      - generic [ref=e214]:
+        - link [ref=e215] [cursor=pointer]:
+          - /url: /docs/overview
+          - button "3.0.0 overview" [ref=e216]
+        - link [ref=e217] [cursor=pointer]:
+          - /url: /docs/getting-started
+          - button "Getting started" [ref=e218]
+        - link [ref=e219] [cursor=pointer]:
+          - /url: /docs/architecture
+          - button "Architecture" [ref=e220]
+        - link [ref=e221] [cursor=pointer]:
+          - /url: /docs/migration
+          - button "Migration" [ref=e222]
+        - link [ref=e223] [cursor=pointer]:
+          - /url: /docs/collaboration
+          - button "Collaboration" [ref=e224]
+        - link [ref=e225] [cursor=pointer]:
+          - /url: /docs/commands
+          - button "API reference" [ref=e226]
+        - link [ref=e227] [cursor=pointer]:
+          - /url: https://github.com/rishureetesh/lextrix/tree/main/docs
+          - button "GitHub docs" [ref=e228]
+    - region [ref=e229]:
+      - heading "Related reading" [level=2] [ref=e230]
+      - paragraph [ref=e231]: Articles that connect to how Lextrix was designed and built.
+      - generic [ref=e232]:
+        - generic [ref=e234]:
+          - heading "Why I Started Building Lextrix" [level=3] [ref=e235]
+          - paragraph [ref=e236]: The origin story — wrong monoliths, package splits, and why the editor exists. Historical relative to 3.0.0.
+          - link [ref=e237] [cursor=pointer]:
+            - /url: /blog/why-i-started-building-lextrix
+            - button "Read article" [ref=e238]
+        - generic [ref=e240]:
+          - heading "What Reading Quill's Source Code Taught Me About Editors" [level=3] [ref=e241]
+          - paragraph [ref=e242]: Deltas, blots, clipboard, and the mental model that led to Lextrix.
+          - link [ref=e243] [cursor=pointer]:
+            - /url: /blog/reading-quill-source
+            - button "Read article" [ref=e244]
+        - generic [ref=e246]:
+          - heading "Lessons Learned Building a TypeScript Library" [level=3] [ref=e247]
+          - paragraph [ref=e248]: npm publishing lessons from lextrix and sudoku-engine.
+          - link [ref=e249] [cursor=pointer]:
+            - /url: /blog/lessons-learned-building-typescript-library
+            - button "Read article" [ref=e250]
+  - contentinfo [ref=e251]:
+    - generic [ref=e252]:
+      - generic [ref=e253]:
+        - generic [ref=e254]:
+          - heading "Reetesh Kumar" [level=2] [ref=e255]
+          - paragraph [ref=e256]: Backend engineering, generative AI, and open-source developer tools.
+          - generic [ref=e257]:
+            - link "GitHub — rishureetesh" [ref=e258] [cursor=pointer]:
+              - /url: https://github.com/rishureetesh
+            - link "LinkedIn — Reetesh Kumar" [ref=e261] [cursor=pointer]:
+              - /url: https://www.linkedin.com/in/iamreeteshkumar
+            - link "Instagram — Reetesh Kumar" [ref=e264] [cursor=pointer]:
+              - /url: https://www.instagram.com/iamrishureetesh
+            - link "X — Reetesh Kumar" [ref=e267] [cursor=pointer]:
+              - /url: https://x.com/rishureetesh
+            - link "npm — Reetesh Kumar" [ref=e270] [cursor=pointer]:
+              - /url: https://www.npmjs.com/~reetesh
+        - generic [ref=e273]:
+          - heading "Navigate" [level=3] [ref=e274]
+          - list [ref=e275]:
+            - listitem [ref=e276]:
+              - link "Home" [ref=e277] [cursor=pointer]:
+                - /url: /
+            - listitem [ref=e278]:
+              - link "Work" [ref=e279] [cursor=pointer]:
+                - /url: /work
+            - listitem [ref=e280]:
+              - link "Lextrix" [ref=e281] [cursor=pointer]:
+                - /url: /lextrix
+            - listitem [ref=e282]:
+              - link "Blog" [ref=e283] [cursor=pointer]:
+                - /url: /blog
+            - listitem [ref=e284]:
+              - link "Games" [ref=e285] [cursor=pointer]:
+                - /url: /games
+            - listitem [ref=e286]:
+              - link "Stack" [ref=e287] [cursor=pointer]:
+                - /url: /stack
+            - listitem [ref=e288]:
+              - link "About" [ref=e289] [cursor=pointer]:
+                - /url: /me
+        - generic [ref=e290]:
+          - heading "Connect" [level=3] [ref=e291]
+          - list [ref=e292]:
+            - listitem [ref=e293]:
+              - link "GitHub — rishureetesh" [ref=e294] [cursor=pointer]:
+                - /url: https://github.com/rishureetesh
+                - generic [ref=e297]: GitHub
+            - listitem [ref=e302]:
+              - link "LinkedIn — Reetesh Kumar" [ref=e303] [cursor=pointer]:
+                - /url: https://www.linkedin.com/in/iamreeteshkumar
+                - generic [ref=e306]: LinkedIn
+            - listitem [ref=e311]:
+              - link "Instagram — Reetesh Kumar" [ref=e312] [cursor=pointer]:
+                - /url: https://www.instagram.com/iamrishureetesh
+                - generic [ref=e315]: Instagram
+            - listitem [ref=e320]:
+              - link "X — Reetesh Kumar" [ref=e321] [cursor=pointer]:
+                - /url: https://x.com/rishureetesh
+                - generic [ref=e324]: X
+        - generic [ref=e329]:
+          - heading "About" [level=3] [ref=e330]
+          - paragraph [ref=e331]: Background and contact links.
+          - link [ref=e332] [cursor=pointer]:
+            - /url: /me
+            - button "About" [ref=e333]
+      - generic [ref=e335]:
+        - paragraph [ref=e336]: © 2026 Reetesh Kumar
+        - link "↑ Back to top" [ref=e337] [cursor=pointer]:
+          - /url: "#"
+  - alert [ref=e338]

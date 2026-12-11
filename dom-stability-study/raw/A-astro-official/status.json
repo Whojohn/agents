@@ -4,7 +4,43 @@
  "group": "A",
  "started_at": "2026-12-11T03:39:48.492Z",
  "playwright": "1.63.0",
- "runs": {},
- "finished": false,
- "status": "running"
+ "runs": {
+  "run1": {
+   "ok": true,
+   "http_status": 200,
+   "networkidle_reached": true,
+   "goto_ms": 736,
+   "networkidle_wait_ms": 638,
+   "capture_ms": 624,
+   "screenshot_mode": "viewport(doc_h>8000)",
+   "url_final": "https://astro.build/",
+   "errors": []
+  },
+  "run2": {
+   "ok": true,
+   "http_status": 200,
+   "networkidle_reached": true,
+   "goto_ms": 464,
+   "networkidle_wait_ms": 662,
+   "capture_ms": 485,
+   "screenshot_mode": "viewport(doc_h>8000)",
+   "url_final": "https://astro.build/",
+   "errors": []
+  },
+  "run3": {
+   "http_status": 200,
+   "networkidle_reached": true,
+   "goto_ms": 610,
+   "networkidle_wait_ms": 615,
+   "url_final": "https://astro.build/",
+   "run3_status": "not_spa",
+   "errors": []
+  }
+ },
+ "finished": true,
+ "status": "ok",
+ "browser_version": "158.0.8127.88",
+ "run3_status": "not_spa",
+ "ended_at": "2026-12-11T03:40:12.873Z",
+ "duration_s": 24
 }

@@ -1,0 +1,462 @@
+- generic [ref=e3]:
+  - complementary [ref=e4]:
+    - generic [ref=e5]:
+      - link [active] [ref=e8] [cursor=pointer]:
+        - /url: /
+      - menu [ref=e20]:
+        - menuitem [ref=e21] [cursor=pointer]:
+          - img "dashboard" [ref=e22]
+          - link "Dashboard" [ref=e26]:
+            - /url: /
+        - menuitem [ref=e27] [cursor=pointer]:
+          - img "shopping" [ref=e28]
+          - link "Orders" [ref=e32]:
+            - /url: /orders
+        - menuitem [ref=e33] [cursor=pointer]:
+          - img "user" [ref=e34]
+          - link "Customers" [ref=e38]:
+            - /url: /customers
+        - menuitem [ref=e39] [cursor=pointer]:
+          - img "unordered-list" [ref=e40]
+          - link "Products" [ref=e44]:
+            - /url: /products
+        - menuitem [ref=e45] [cursor=pointer]:
+          - img "tags" [ref=e46]
+          - link "Categories" [ref=e50]:
+            - /url: /categories
+        - menuitem [ref=e51] [cursor=pointer]:
+          - img "shop" [ref=e52]
+          - link "Stores" [ref=e56]:
+            - /url: /stores
+        - menuitem [ref=e57] [cursor=pointer]:
+          - link "Couriers" [ref=e62]:
+            - /url: /couriers
+        - menuitem "logout Logout" [ref=e63] [cursor=pointer]:
+          - img "logout" [ref=e64]
+          - generic [ref=e67]: Logout
+    - button [ref=e69] [cursor=pointer]:
+      - img "left" [ref=e70]
+  - generic [ref=e73]:
+    - banner [ref=e74]:
+      - generic [ref=e75]:
+        - generic [ref=e81] [cursor=pointer]:
+          - img "search" [ref=e83]
+          - combobox "Search by Store ID, E-mail, Keyword" [ref=e86]
+          - generic [ref=e87]: /
+        - generic [ref=e90]:
+          - button "English down" [ref=e92] [cursor=pointer]:
+            - generic [ref=e93]:
+              - generic [ref=e94]: English
+              - img "down" [ref=e96]
+          - button [ref=e100] [cursor=pointer]
+          - generic [ref=e108]:
+            - generic [ref=e109]: James Sullivan
+            - img "James Sullivan" [ref=e113]
+    - main [ref=e114]:
+      - generic [ref=e831]:
+        - generic [ref=e832]:
+          - generic [ref=e833]:
+            - heading "Overview" [level=4] [ref=e835]
+            - generic:
+              - heading [level=5]
+          - button "Last Week down" [ref=e841] [cursor=pointer]:
+            - generic [ref=e842]: Last Week
+            - img "down" [ref=e843]
+        - generic [ref=e848]:
+          - generic [ref=e850]:
+            - generic [ref=e856]:
+              - generic [ref=e857]:
+                - img "dollar-circle" [ref=e858]
+                - generic [ref=e861]: Daily Revenue
+              - generic [ref=e862]:
+                - generic [ref=e863]: $80.00
+                - img "caret-up" [ref=e864]
+            - generic [ref=e876]:
+              - generic [ref=e877]:
+                - img "shopping" [ref=e878]
+                - generic [ref=e881]: Daily Orders
+              - generic [ref=e882]:
+                - generic [ref=e883]: "150"
+                - img "caret-up" [ref=e884]
+            - generic [ref=e896]:
+              - generic [ref=e897]:
+                - img "user" [ref=e898]
+                - generic [ref=e901]: New Customers
+              - generic [ref=e902]:
+                - generic [ref=e903]: 11,000.00%
+                - img "caret-up" [ref=e904]
+          - generic [ref=e912]:
+            - generic [ref=e916]:
+              - img "clock-circle" [ref=e918]
+              - generic [ref=e922]: Delivery Map
+            - generic [ref=e924]:
+              - generic [ref=e925]:
+                - generic:
+                  - button "Keyboard shortcuts"
+                - region "Map" [ref=e926]
+                - generic [ref=e927]:
+                  - iframe [aria-hidden] [ref=e968]
+                  - button "Toggle fullscreen view" [ref=e969] [cursor=pointer]
+                  - generic:
+                    - generic:
+                      - button "Map camera controls" [ref=e971] [cursor=pointer]
+                      - button "Drag Pegman onto the map to open Street View"
+                  - link "Open this area in Google Maps (opens a new window)" [ref=e973] [cursor=pointer]:
+                    - /url: https://maps.google.com/maps?ll=40.73061,-73.935242&z=10&t=m&hl=en-US&gl=US&mapclient=apiv3
+                    - img "Google" [ref=e975]
+                  - generic [ref=e976]:
+                    - button "Keyboard shortcuts" [ref=e982] [cursor=pointer]
+                    - generic [ref=e983]: Map data ©2026 Google
+                    - link "Terms (opens in new tab)" [ref=e992] [cursor=pointer]:
+                      - /url: https://www.google.com/intl/en-US_US/help/terms_maps.html
+                      - text: Terms
+                    - link "Report a map error (opens in new tab)" [ref=e997] [cursor=pointer]:
+                      - /url: https://www.google.com/maps/@40.73061,-73.935242,10z/data=!10m1!1e1!12b1?source=apiv3&rapsrc=apiv3
+                      - text: Report a map error
+              - generic [ref=e998]:
+                - generic [ref=e1000]: This page can't load Google Maps correctly.
+                - table [ref=e1001]:
+                  - row [ref=e1002]:
+                    - cell [ref=e1003]:
+                      - link "Do you own this website?" [ref=e1004] [cursor=pointer]:
+                        - /url: http://g.co/dev/maps-no-account
+                    - cell [ref=e1005]:
+                      - button "OK" [ref=e1006] [cursor=pointer]
+          - generic [ref=e1008]:
+            - generic [ref=e1012]:
+              - img "clock-circle" [ref=e1014]
+              - generic [ref=e1018]: Timeline
+            - list [ref=e1026]:
+              - listitem [ref=e1027] [cursor=pointer]:
+                - generic [ref=e1028]:
+                  - generic [ref=e1030]:
+                    - img "close-circle" [ref=e1031]
+                    - text: Cancelled
+                  - strong [ref=e1035]: "#780767"
+                - list [ref=e1036]:
+                  - listitem [ref=e1037]: 6 hours ago
+              - listitem [ref=e1038] [cursor=pointer]:
+                - generic [ref=e1039]:
+                  - generic [ref=e1041]:
+                    - img "close-circle" [ref=e1042]
+                    - text: Cancelled
+                  - strong [ref=e1046]: "#857247"
+                - list [ref=e1047]:
+                  - listitem [ref=e1048]: 6 hours ago
+              - listitem [ref=e1049] [cursor=pointer]:
+                - generic [ref=e1050]:
+                  - generic [ref=e1052]:
+                    - img "bell" [ref=e1053]
+                    - text: Ready
+                  - strong [ref=e1057]: "#857319"
+                - list [ref=e1058]:
+                  - listitem [ref=e1059]: 7 hours ago
+              - listitem [ref=e1060] [cursor=pointer]:
+                - generic [ref=e1061]:
+                  - generic [ref=e1063]:
+                    - img "close-circle" [ref=e1064]
+                    - text: Cancelled
+                  - strong [ref=e1068]: "#245534"
+                - list [ref=e1069]:
+                  - listitem [ref=e1070]: 7 hours ago
+              - listitem [ref=e1071] [cursor=pointer]:
+                - generic [ref=e1072]:
+                  - generic [ref=e1074]:
+                    - img "close-circle" [ref=e1075]
+                    - text: Cancelled
+                  - strong [ref=e1079]: "#383546"
+                - list [ref=e1080]:
+                  - listitem [ref=e1081]: 9 hours ago
+              - listitem [ref=e1082] [cursor=pointer]:
+                - generic [ref=e1083]:
+                  - generic [ref=e1085]:
+                    - img "clock-circle" [ref=e1086]
+                    - text: Pending
+                  - strong [ref=e1091]: "#155837"
+                - list [ref=e1092]:
+                  - listitem [ref=e1093]: 9 hours ago
+              - listitem [ref=e1094] [cursor=pointer]:
+                - generic [ref=e1095]:
+                  - generic [ref=e1097]:
+                    - img "clock-circle" [ref=e1098]
+                    - text: Pending
+                  - strong [ref=e1103]: "#194996"
+                - list [ref=e1104]:
+                  - listitem [ref=e1105]: 9 hours ago
+              - listitem [ref=e1106] [cursor=pointer]:
+                - generic [ref=e1107]:
+                  - generic [ref=e1108]: On the way
+                  - strong [ref=e1114]: "#988454"
+                - list [ref=e1115]:
+                  - listitem [ref=e1116]: 11 hours ago
+          - generic [ref=e1125]:
+            - generic [ref=e1129]:
+              - img "shopping" [ref=e1131]
+              - generic [ref=e1134]: Recent Orders
+            - generic [ref=e1138]:
+              - table [ref=e1142]:
+                - rowgroup [ref=e1144]:
+                  - row [ref=e1145]:
+                    - cell [ref=e1146]:
+                      - strong [ref=e1148] [cursor=pointer]: "#155837"
+                    - cell "Cornell Littel 11318 Metz Rapid, Brooklyn, NY 11734" [ref=e1149]:
+                      - generic [ref=e1150]:
+                        - generic [ref=e1151]: Cornell Littel
+                        - generic [ref=e1153]: 11318 Metz Rapid, Brooklyn, NY 11734
+                    - cell "Bacon Cheeseburger x1 Pepperoni Pizza x1 Sprite x1" [ref=e1155]:
+                      - generic [ref=e1156]:
+                        - generic [ref=e1158]:
+                          - generic [ref=e1159]: Bacon Cheeseburger
+                          - generic [ref=e1160]: x1
+                        - generic [ref=e1162]:
+                          - generic [ref=e1163]: Pepperoni Pizza
+                          - generic [ref=e1164]: x1
+                        - generic [ref=e1166]:
+                          - generic [ref=e1167]: Sprite
+                          - generic [ref=e1168]: x1
+                    - cell "$25.00" [ref=e1169]
+                    - cell [ref=e1170]:
+                      - button "more" [ref=e1171] [cursor=pointer]
+                  - row [ref=e1174]:
+                    - cell [ref=e1175]:
+                      - strong [ref=e1177] [cursor=pointer]: "#194996"
+                    - cell "Millie Parker 11007 Jean Drives, Brooklyn, NY 11882" [ref=e1178]:
+                      - generic [ref=e1179]:
+                        - generic [ref=e1180]: Millie Parker
+                        - generic [ref=e1182]: 11007 Jean Drives, Brooklyn, NY 11882
+                    - cell "Pappardelle x1 Duck x1 House Salad x1" [ref=e1184]:
+                      - generic [ref=e1185]:
+                        - generic [ref=e1187]:
+                          - generic [ref=e1188]: Pappardelle
+                          - generic [ref=e1189]: x1
+                        - generic [ref=e1191]:
+                          - generic [ref=e1192]: Duck
+                          - generic [ref=e1193]: x1
+                        - generic [ref=e1195]:
+                          - generic [ref=e1196]: House Salad
+                          - generic [ref=e1197]: x1
+                    - cell "$43.00" [ref=e1198]
+                    - cell [ref=e1199]:
+                      - button "more" [ref=e1200] [cursor=pointer]
+                  - row [ref=e1203]:
+                    - cell [ref=e1204]:
+                      - strong [ref=e1206] [cursor=pointer]: "#956095"
+                    - cell "Isabell Davis 11623 Borer Mountains, Massapequa, NY 11039" [ref=e1207]:
+                      - generic [ref=e1208]:
+                        - generic [ref=e1209]: Isabell Davis
+                        - generic [ref=e1211]: 11623 Borer Mountains, Massapequa, NY 11039
+                    - cell "Salmon x1" [ref=e1213]:
+                      - generic [ref=e1216]:
+                        - generic [ref=e1217]: Salmon
+                        - generic [ref=e1218]: x1
+                    - cell "$18.00" [ref=e1219]
+                    - cell [ref=e1220]:
+                      - button "more" [ref=e1221] [cursor=pointer]
+                  - row [ref=e1224]:
+                    - cell [ref=e1225]:
+                      - strong [ref=e1227] [cursor=pointer]: "#120365"
+                    - cell "Jermaine Streich 11973 Fermin Mountains, Massapequa, NY 11375" [ref=e1228]:
+                      - generic [ref=e1229]:
+                        - generic [ref=e1230]: Jermaine Streich
+                        - generic [ref=e1232]: 11973 Fermin Mountains, Massapequa, NY 11375
+                    - cell "Chicken x1 Duck x1 Chicken Marsala x1" [ref=e1234]:
+                      - generic [ref=e1235]:
+                        - generic [ref=e1237]:
+                          - generic [ref=e1238]: Chicken
+                          - generic [ref=e1239]: x1
+                        - generic [ref=e1241]:
+                          - generic [ref=e1242]: Duck
+                          - generic [ref=e1243]: x1
+                        - generic [ref=e1245]:
+                          - generic [ref=e1246]: Chicken Marsala
+                          - generic [ref=e1247]: x1
+                    - cell "$52.00" [ref=e1248]
+                    - cell [ref=e1249]:
+                      - button "more" [ref=e1250] [cursor=pointer]
+                  - row [ref=e1253]:
+                    - cell [ref=e1254]:
+                      - strong [ref=e1256] [cursor=pointer]: "#874390"
+                    - cell "Laura Schumm 11634 Jaida Courts, Lindenhurst, NY 11867" [ref=e1257]:
+                      - generic [ref=e1258]:
+                        - generic [ref=e1259]: Laura Schumm
+                        - generic [ref=e1261]: 11634 Jaida Courts, Lindenhurst, NY 11867
+                    - cell "Hawaiian Pizza x1" [ref=e1263]:
+                      - generic [ref=e1266]:
+                        - generic [ref=e1267]: Hawaiian Pizza
+                        - generic [ref=e1268]: x1
+                    - cell "$14.50" [ref=e1269]
+                    - cell [ref=e1270]:
+                      - button "more" [ref=e1271] [cursor=pointer]
+                  - row [ref=e1274]:
+                    - cell [ref=e1275]:
+                      - strong [ref=e1277] [cursor=pointer]: "#144969"
+                    - cell "Jeremie Schmeler 11048 Leuschke Club, Lindenhurst, NY 11821" [ref=e1278]:
+                      - generic [ref=e1279]:
+                        - generic [ref=e1280]: Jeremie Schmeler
+                        - generic [ref=e1282]: 11048 Leuschke Club, Lindenhurst, NY 11821
+                    - cell "Brownie x1" [ref=e1284]:
+                      - generic [ref=e1287]:
+                        - generic [ref=e1288]: Brownie
+                        - generic [ref=e1289]: x1
+                    - cell "$5.00" [ref=e1290]
+                    - cell [ref=e1291]:
+                      - button "more" [ref=e1292] [cursor=pointer]
+                  - row [ref=e1295]:
+                    - cell [ref=e1296]:
+                      - strong [ref=e1298] [cursor=pointer]: "#510324"
+                    - cell "Kirstin Hermiston 11764 Altenwerth Spurs, Lindenhurst, NY 11441" [ref=e1299]:
+                      - generic [ref=e1300]:
+                        - generic [ref=e1301]: Kirstin Hermiston
+                        - generic [ref=e1303]: 11764 Altenwerth Spurs, Lindenhurst, NY 11441
+                    - cell "Coke x1 Chicken Alfredo x1" [ref=e1305]:
+                      - generic [ref=e1306]:
+                        - generic [ref=e1308]:
+                          - generic [ref=e1309]: Coke
+                          - generic [ref=e1310]: x1
+                        - generic [ref=e1312]:
+                          - generic [ref=e1313]: Chicken Alfredo
+                          - generic [ref=e1314]: x1
+                    - cell "$16.50" [ref=e1315]
+                    - cell [ref=e1316]:
+                      - button "more" [ref=e1317] [cursor=pointer]
+                  - row [ref=e1320]:
+                    - cell [ref=e1321]:
+                      - strong [ref=e1323] [cursor=pointer]: "#147950"
+                    - cell "Beaulah Gutmann 11028 Anissa Valley, Brooklyn, NY 11622" [ref=e1324]:
+                      - generic [ref=e1325]:
+                        - generic [ref=e1326]: Beaulah Gutmann
+                        - generic [ref=e1328]: 11028 Anissa Valley, Brooklyn, NY 11622
+                    - cell "Pappardelle x1 Brownie x1 Tortellini x1" [ref=e1330]:
+                      - generic [ref=e1331]:
+                        - generic [ref=e1333]:
+                          - generic [ref=e1334]: Pappardelle
+                          - generic [ref=e1335]: x1
+                        - generic [ref=e1337]:
+                          - generic [ref=e1338]: Brownie
+                          - generic [ref=e1339]: x1
+                        - generic [ref=e1341]:
+                          - generic [ref=e1342]: Tortellini
+                          - generic [ref=e1343]: x1
+                    - cell "$32.50" [ref=e1344]
+                    - cell [ref=e1345]:
+                      - button "more" [ref=e1346] [cursor=pointer]
+                  - row [ref=e1349]:
+                    - cell [ref=e1350]:
+                      - strong [ref=e1352] [cursor=pointer]: "#988091"
+                    - cell "Valentine Hartmann 11031 Bria Walks, Lindenhurst, NY 11872" [ref=e1353]:
+                      - generic [ref=e1354]:
+                        - generic [ref=e1355]: Valentine Hartmann
+                        - generic [ref=e1357]: 11031 Bria Walks, Lindenhurst, NY 11872
+                    - cell "Caprese Salad x1 Cheesecake x1 Linguine Pesto x1" [ref=e1359]:
+                      - generic [ref=e1360]:
+                        - generic [ref=e1362]:
+                          - generic [ref=e1363]: Caprese Salad
+                          - generic [ref=e1364]: x1
+                        - generic [ref=e1366]:
+                          - generic [ref=e1367]: Cheesecake
+                          - generic [ref=e1368]: x1
+                        - generic [ref=e1370]:
+                          - generic [ref=e1371]: Linguine Pesto
+                          - generic [ref=e1372]: x1
+                    - cell "$31.50" [ref=e1373]
+                    - cell [ref=e1374]:
+                      - button "more" [ref=e1375] [cursor=pointer]
+                  - row [ref=e1378]:
+                    - cell [ref=e1379]:
+                      - strong [ref=e1381] [cursor=pointer]: "#120083"
+                    - cell "Terence Muller 11908 Lon Track, Brooklyn, NY 11663" [ref=e1382]:
+                      - generic [ref=e1383]:
+                        - generic [ref=e1384]: Terence Muller
+                        - generic [ref=e1386]: 11908 Lon Track, Brooklyn, NY 11663
+                    - cell "Garlic Bread x1" [ref=e1388]:
+                      - generic [ref=e1391]:
+                        - generic [ref=e1392]: Garlic Bread
+                        - generic [ref=e1393]: x1
+                    - cell "$6.00" [ref=e1394]
+                    - cell [ref=e1395]:
+                      - button "more" [ref=e1396] [cursor=pointer]
+              - list [ref=e1399]:
+                - listitem "Previous Page" [ref=e1400]:
+                  - link [disabled] [ref=e1401] [cursor=pointer]:
+                    - /url: /?pageSize=10&sorters[0][field]=createdAt&sorters[0][order]=desc&filters[0][field]=status.text&filters[0][operator]=eq&filters[0][value]=Pending
+                    - button [disabled] [ref=e1402]:
+                      - img "left" [ref=e1403]
+                - listitem "1" [ref=e1406] [cursor=pointer]:
+                  - link "1" [ref=e1407]:
+                    - /url: /?pageSize=10&sorters[0][field]=createdAt&sorters[0][order]=desc&filters[0][field]=status.text&filters[0][operator]=eq&filters[0][value]=Pending
+                - listitem "2" [ref=e1408] [cursor=pointer]:
+                  - link "2" [ref=e1409]:
+                    - /url: /?pageSize=10&sorters[0][field]=createdAt&sorters[0][order]=desc&filters[0][field]=status.text&filters[0][operator]=eq&filters[0][value]=Pending
+                - listitem "3" [ref=e1410] [cursor=pointer]:
+                  - link "3" [ref=e1411]:
+                    - /url: /?pageSize=10&sorters[0][field]=createdAt&sorters[0][order]=desc&filters[0][field]=status.text&filters[0][operator]=eq&filters[0][value]=Pending
+                - listitem "4" [ref=e1412] [cursor=pointer]:
+                  - link "4" [ref=e1413]:
+                    - /url: /?pageSize=10&sorters[0][field]=createdAt&sorters[0][order]=desc&filters[0][field]=status.text&filters[0][operator]=eq&filters[0][value]=Pending
+                - listitem "5" [ref=e1414] [cursor=pointer]:
+                  - link "5" [ref=e1415]:
+                    - /url: /?pageSize=10&sorters[0][field]=createdAt&sorters[0][order]=desc&filters[0][field]=status.text&filters[0][operator]=eq&filters[0][value]=Pending
+                - listitem "Next 5 Pages" [ref=e1416] [cursor=pointer]:
+                  - link "double-right •••" [ref=e1417]:
+                    - /url: /?pageSize=10&sorters[0][field]=createdAt&sorters[0][order]=desc&filters[0][field]=status.text&filters[0][operator]=eq&filters[0][value]=Pending
+                    - generic [ref=e1418]:
+                      - img "double-right" [ref=e1419]
+                      - generic [ref=e1422]: •••
+                - listitem "26" [ref=e1423] [cursor=pointer]:
+                  - link "26" [ref=e1424]:
+                    - /url: /?pageSize=10&sorters[0][field]=createdAt&sorters[0][order]=desc&filters[0][field]=status.text&filters[0][operator]=eq&filters[0][value]=Pending
+                - listitem "Next Page" [ref=e1425] [cursor=pointer]:
+                  - link [ref=e1426]:
+                    - /url: /?pageSize=10&sorters[0][field]=createdAt&sorters[0][order]=desc&filters[0][field]=status.text&filters[0][operator]=eq&filters[0][value]=Pending
+                    - button [ref=e1427]:
+                      - img "right" [ref=e1428]
+          - generic [ref=e1432]:
+            - generic [ref=e1436]:
+              - img "rise" [ref=e1438]
+              - generic [ref=e1441]: Trending Products
+            - list [ref=e1446]:
+              - listitem [ref=e1447]:
+                - generic [ref=e1458]:
+                  - generic [ref=e1459]:
+                    - strong [ref=e1462]: BBQ Burger
+                    - generic [ref=e1463]: $517.00
+                  - generic [ref=e1464]:
+                    - text: Ordered
+                    - strong [ref=e1466]: "47"
+                    - text: times
+              - listitem [ref=e1467]:
+                - generic [ref=e1478]:
+                  - generic [ref=e1479]:
+                    - strong [ref=e1482]: Crispy Calamari
+                    - generic [ref=e1483]: $564.00
+                  - generic [ref=e1484]:
+                    - text: Ordered
+                    - strong [ref=e1486]: "47"
+                    - text: times
+              - listitem [ref=e1487]:
+                - generic [ref=e1498]:
+                  - generic [ref=e1499]:
+                    - strong [ref=e1502]: Pappardelle
+                    - generic [ref=e1503]: $644.00
+                  - generic [ref=e1504]:
+                    - text: Ordered
+                    - strong [ref=e1506]: "46"
+                    - text: times
+              - listitem [ref=e1507]:
+                - generic [ref=e1517]:
+                  - generic [ref=e1518]:
+                    - generic [ref=e1519]: Caesar Salad
+                    - generic [ref=e1521]: $414.00
+                  - generic [ref=e1522]:
+                    - text: Ordered
+                    - strong [ref=e1524]: "46"
+                    - text: times
+              - listitem [ref=e1525]:
+                - generic [ref=e1535]:
+                  - generic [ref=e1536]:
+                    - generic [ref=e1537]: Fettuccine Alfredo
+                    - generic [ref=e1539]: $585.00
+                  - generic [ref=e1540]:
+                    - text: Ordered
+                    - strong [ref=e1542]: "45"
+                    - text: times

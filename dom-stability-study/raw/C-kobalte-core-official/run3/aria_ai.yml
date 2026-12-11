@@ -1,0 +1,403 @@
+- generic [ref=e1]:
+  - generic [ref=e2]:
+    - link "Skip to main content" [ref=e4] [cursor=pointer]:
+      - /url: "#main-content"
+    - generic [ref=e5]:
+      - banner [ref=e6]:
+        - generic [ref=e7]:
+          - generic [ref=e8]:
+            - link [ref=e9] [cursor=pointer]:
+              - /url: /
+              - img "Kobalte" [ref=e10]
+            - button "Change version" [ref=e12] [cursor=pointer]:
+              - generic [ref=e13]: v2.1.0
+          - generic [ref=e16]:
+            - button "Search (Control+k)" [ref=e18] [cursor=pointer]:
+              - generic [ref=e19]: Search
+              - generic [ref=e24]:
+                - generic [ref=e25]: Ctrl⌘
+                - generic [ref=e26]: K
+            - link "Components" [ref=e27] [cursor=pointer]:
+              - /url: /docs/core
+            - link "Changelog" [ref=e28] [cursor=pointer]:
+              - /url: /docs/changelog/2-1-x
+            - group [ref=e29]:
+              - button [ref=e30] [cursor=pointer]:
+                - generic "System" [ref=e32]
+      - complementary [ref=e35]:
+        - navigation [ref=e37]:
+          - list [ref=e38]:
+            - listitem [ref=e39]:
+              - button "Toggle list view" [expanded] [ref=e40] [cursor=pointer]:
+                - heading "Overview" [level=2] [ref=e41]
+              - list [ref=e44]:
+                - listitem [ref=e45]:
+                  - link "Introduction" [active] [ref=e46] [cursor=pointer]:
+                    - /url: /docs/core/overview/introduction
+                - listitem [ref=e48]:
+                  - link "Getting Started" [ref=e49] [cursor=pointer]:
+                    - /url: /docs/core/overview/getting-started
+                - listitem [ref=e51]:
+                  - link "Styling" [ref=e52] [cursor=pointer]:
+                    - /url: /docs/core/overview/styling
+                - listitem [ref=e54]:
+                  - link "Animation" [ref=e55] [cursor=pointer]:
+                    - /url: /docs/core/overview/animation
+                - listitem [ref=e57]:
+                  - link "Polymorphism" [ref=e58] [cursor=pointer]:
+                    - /url: /docs/core/overview/polymorphism
+                - listitem [ref=e60]:
+                  - link "SSR" [ref=e61] [cursor=pointer]:
+                    - /url: /docs/core/overview/ssr
+            - listitem [ref=e63]:
+              - button "Toggle list view" [expanded] [ref=e64] [cursor=pointer]:
+                - heading "Components" [level=2] [ref=e65]
+              - list [ref=e68]:
+                - listitem [ref=e69]:
+                  - link "Accordion" [ref=e70] [cursor=pointer]:
+                    - /url: /docs/core/components/accordion
+                - listitem [ref=e72]:
+                  - link "Alert Dialog" [ref=e73] [cursor=pointer]:
+                    - /url: /docs/core/components/alert-dialog
+                - listitem [ref=e75]:
+                  - link "Alert" [ref=e76] [cursor=pointer]:
+                    - /url: /docs/core/components/alert
+                - listitem [ref=e78]:
+                  - link "Badge" [ref=e79] [cursor=pointer]:
+                    - /url: /docs/core/components/badge
+                - listitem [ref=e81]:
+                  - link "Breadcrumbs" [ref=e82] [cursor=pointer]:
+                    - /url: /docs/core/components/breadcrumbs
+                - listitem [ref=e84]:
+                  - link "Button" [ref=e85] [cursor=pointer]:
+                    - /url: /docs/core/components/button
+                - listitem [ref=e87]:
+                  - link "Calendar New" [ref=e88] [cursor=pointer]:
+                    - /url: /docs/core/components/calendar
+                    - generic [ref=e89]: Calendar
+                    - generic [ref=e90]: New
+                - listitem [ref=e91]:
+                  - link "Card New" [ref=e92] [cursor=pointer]:
+                    - /url: /docs/core/components/card
+                    - generic [ref=e93]: Card
+                    - generic [ref=e94]: New
+                - listitem [ref=e95]:
+                  - link "Checkbox Group New" [ref=e96] [cursor=pointer]:
+                    - /url: /docs/core/components/checkbox-group
+                    - generic [ref=e97]: Checkbox Group
+                    - generic [ref=e98]: New
+                - listitem [ref=e99]:
+                  - link "Checkbox" [ref=e100] [cursor=pointer]:
+                    - /url: /docs/core/components/checkbox
+                - listitem [ref=e102]:
+                  - link "Collapsible" [ref=e103] [cursor=pointer]:
+                    - /url: /docs/core/components/collapsible
+                - listitem [ref=e105]:
+                  - link "Color Area" [ref=e106] [cursor=pointer]:
+                    - /url: /docs/core/components/color-area
+                - listitem [ref=e108]:
+                  - link "Color Channel Field" [ref=e109] [cursor=pointer]:
+                    - /url: /docs/core/components/color-channel-field
+                - listitem [ref=e111]:
+                  - link "Color Field" [ref=e112] [cursor=pointer]:
+                    - /url: /docs/core/components/color-field
+                - listitem [ref=e114]:
+                  - link "Color Picker New" [ref=e115] [cursor=pointer]:
+                    - /url: /docs/core/components/color-picker
+                    - generic [ref=e116]: Color Picker
+                    - generic [ref=e117]: New
+                - listitem [ref=e118]:
+                  - link "Color Slider" [ref=e119] [cursor=pointer]:
+                    - /url: /docs/core/components/color-slider
+                - listitem [ref=e121]:
+                  - link "Color Swatch Picker New" [ref=e122] [cursor=pointer]:
+                    - /url: /docs/core/components/color-swatch-picker
+                    - generic [ref=e123]: Color Swatch Picker
+                    - generic [ref=e124]: New
+                - listitem [ref=e125]:
+                  - link "Color Swatch" [ref=e126] [cursor=pointer]:
+                    - /url: /docs/core/components/color-swatch
+                - listitem [ref=e128]:
+                  - link "Color Wheel" [ref=e129] [cursor=pointer]:
+                    - /url: /docs/core/components/color-wheel
+                - listitem [ref=e131]:
+                  - link "Combobox" [ref=e132] [cursor=pointer]:
+                    - /url: /docs/core/components/combobox
+                - listitem [ref=e134]:
+                  - link "Context Menu" [ref=e135] [cursor=pointer]:
+                    - /url: /docs/core/components/context-menu
+                - listitem [ref=e137]:
+                  - link "Date Field New" [ref=e138] [cursor=pointer]:
+                    - /url: /docs/core/components/date-field
+                    - generic [ref=e139]: Date Field
+                    - generic [ref=e140]: New
+                - listitem [ref=e141]:
+                  - link "Date Picker New" [ref=e142] [cursor=pointer]:
+                    - /url: /docs/core/components/date-picker
+                    - generic [ref=e143]: Date Picker
+                    - generic [ref=e144]: New
+                - listitem [ref=e145]:
+                  - link "Dialog" [ref=e146] [cursor=pointer]:
+                    - /url: /docs/core/components/dialog
+                - listitem [ref=e148]:
+                  - link "Divider New" [ref=e149] [cursor=pointer]:
+                    - /url: /docs/core/components/divider
+                    - generic [ref=e150]: Divider
+                    - generic [ref=e151]: New
+                - listitem [ref=e152]:
+                  - link "Drawer New" [ref=e153] [cursor=pointer]:
+                    - /url: /docs/core/components/drawer
+                    - generic [ref=e154]: Drawer
+                    - generic [ref=e155]: New
+                - listitem [ref=e156]:
+                  - link "Dropdown Menu" [ref=e157] [cursor=pointer]:
+                    - /url: /docs/core/components/dropdown-menu
+                - listitem [ref=e159]:
+                  - link "File Field" [ref=e160] [cursor=pointer]:
+                    - /url: /docs/core/components/file-field
+                - listitem [ref=e162]:
+                  - link "Hover Card" [ref=e163] [cursor=pointer]:
+                    - /url: /docs/core/components/hover-card
+                - listitem [ref=e165]:
+                  - link "Image" [ref=e166] [cursor=pointer]:
+                    - /url: /docs/core/components/image
+                - listitem [ref=e168]:
+                  - link "Link" [ref=e169] [cursor=pointer]:
+                    - /url: /docs/core/components/link
+                - listitem [ref=e171]:
+                  - link "Menubar" [ref=e172] [cursor=pointer]:
+                    - /url: /docs/core/components/menubar
+                - listitem [ref=e174]:
+                  - link "Meter" [ref=e175] [cursor=pointer]:
+                    - /url: /docs/core/components/meter
+                - listitem [ref=e177]:
+                  - link "Navigation Menu" [ref=e178] [cursor=pointer]:
+                    - /url: /docs/core/components/navigation-menu
+                - listitem [ref=e180]:
+                  - link "Number Field" [ref=e181] [cursor=pointer]:
+                    - /url: /docs/core/components/number-field
+                - listitem [ref=e183]:
+                  - link "OTP Field New" [ref=e184] [cursor=pointer]:
+                    - /url: /docs/core/components/otp-field
+                    - generic [ref=e185]: OTP Field
+                    - generic [ref=e186]: New
+                - listitem [ref=e187]:
+                  - link "Pagination" [ref=e188] [cursor=pointer]:
+                    - /url: /docs/core/components/pagination
+                - listitem [ref=e190]:
+                  - link "Password Input New" [ref=e191] [cursor=pointer]:
+                    - /url: /docs/core/components/password-input
+                    - generic [ref=e192]: Password Input
+                    - generic [ref=e193]: New
+                - listitem [ref=e194]:
+                  - link "Popover" [ref=e195] [cursor=pointer]:
+                    - /url: /docs/core/components/popover
+                - listitem [ref=e197]:
+                  - link "Progress" [ref=e198] [cursor=pointer]:
+                    - /url: /docs/core/components/progress
+                - listitem [ref=e200]:
+                  - link "Radio Group" [ref=e201] [cursor=pointer]:
+                    - /url: /docs/core/components/radio-group
+                - listitem [ref=e203]:
+                  - link "Rating" [ref=e204] [cursor=pointer]:
+                    - /url: /docs/core/components/rating
+                - listitem [ref=e206]:
+                  - link "Resizable New" [ref=e207] [cursor=pointer]:
+                    - /url: /docs/core/components/resizable
+                    - generic [ref=e208]: Resizable
+                    - generic [ref=e209]: New
+                - listitem [ref=e210]:
+                  - link "Search" [ref=e211] [cursor=pointer]:
+                    - /url: /docs/core/components/search
+                - listitem [ref=e213]:
+                  - link "Segmented Control" [ref=e214] [cursor=pointer]:
+                    - /url: /docs/core/components/segmented-control
+                - listitem [ref=e216]:
+                  - link "Select" [ref=e217] [cursor=pointer]:
+                    - /url: /docs/core/components/select
+                - listitem [ref=e219]:
+                  - link "Separator" [ref=e220] [cursor=pointer]:
+                    - /url: /docs/core/components/separator
+                - listitem [ref=e222]:
+                  - link "Skeleton" [ref=e223] [cursor=pointer]:
+                    - /url: /docs/core/components/skeleton
+                - listitem [ref=e225]:
+                  - link "Slider" [ref=e226] [cursor=pointer]:
+                    - /url: /docs/core/components/slider
+                - listitem [ref=e228]:
+                  - link "Statistic New" [ref=e229] [cursor=pointer]:
+                    - /url: /docs/core/components/statistic
+                    - generic [ref=e230]: Statistic
+                    - generic [ref=e231]: New
+                - listitem [ref=e232]:
+                  - link "Steps New" [ref=e233] [cursor=pointer]:
+                    - /url: /docs/core/components/steps
+                    - generic [ref=e234]: Steps
+                    - generic [ref=e235]: New
+                - listitem [ref=e236]:
+                  - link "Switch" [ref=e237] [cursor=pointer]:
+                    - /url: /docs/core/components/switch
+                - listitem [ref=e239]:
+                  - link "Tabs" [ref=e240] [cursor=pointer]:
+                    - /url: /docs/core/components/tabs
+                - listitem [ref=e242]:
+                  - link "Text Field" [ref=e243] [cursor=pointer]:
+                    - /url: /docs/core/components/text-field
+                - listitem [ref=e245]:
+                  - link "Time Field" [ref=e246] [cursor=pointer]:
+                    - /url: /docs/core/components/time-field
+                - listitem [ref=e248]:
+                  - link "Toast" [ref=e249] [cursor=pointer]:
+                    - /url: /docs/core/components/toast
+                - listitem [ref=e251]:
+                  - link "Toggle Button" [ref=e252] [cursor=pointer]:
+                    - /url: /docs/core/components/toggle-button
+                - listitem [ref=e254]:
+                  - link "Toggle Group" [ref=e255] [cursor=pointer]:
+                    - /url: /docs/core/components/toggle-group
+                - listitem [ref=e257]:
+                  - link "Tooltip" [ref=e258] [cursor=pointer]:
+                    - /url: /docs/core/components/tooltip
+                - listitem [ref=e260]:
+                  - link "I18n Provider" [ref=e261] [cursor=pointer]:
+                    - /url: /docs/core/components/i18n-provider
+      - main [ref=e263]:
+        - article [ref=e264]:
+          - generic [ref=e265]:
+            - generic [ref=e360]:
+              - heading [level=1] [ref=e361]:
+                - link "Introduction" [ref=e362] [cursor=pointer]:
+                  - /url: "#introduction"
+              - button "Copy page" [ref=e364] [cursor=pointer]
+            - paragraph [ref=e369]: Kobalte is a UI toolkit for building accessible web apps and design systems with SolidJS. It provides a set of low-level UI components and primitives which can be the foundation for your design system implementation.
+            - heading [level=2] [ref=e370]:
+              - link "Built for Solid 2.0" [ref=e371] [cursor=pointer]:
+                - /url: "#built-for-solid-20"
+            - paragraph [ref=e372]:
+              - text: Kobalte 2 is built for
+              - link "Solid 2.0" [ref=e373] [cursor=pointer]:
+                - /url: https://www.solidjs.com
+              - text: and requires
+              - code [ref=e374]: solid-js
+              - text: and
+              - code [ref=e375]: "@solidjs/web"
+              - text: at version
+              - code [ref=e376]: ^2.0.0
+              - text: . See
+              - link "Getting Started" [ref=e377] [cursor=pointer]:
+                - /url: /docs/core/overview/getting-started
+              - text: for setup, and the
+              - link "v2.0.x changelog" [ref=e378] [cursor=pointer]:
+                - /url: /docs/changelog/2-0-x
+              - text: if you are upgrading from Kobalte 0.13.
+            - generic [ref=e379]:
+              - generic [ref=e380]: info
+              - paragraph [ref=e381]:
+                - text: Still on Solid 1.x? Use
+                - link [ref=e382] [cursor=pointer]:
+                  - /url: https://v0.kobalte.dev
+                  - text: Kobalte
+                  - code [ref=e383]: 0.13.x
+                - text: ", which receives bug fixes only."
+            - heading [level=2] [ref=e384]:
+              - link "Key features" [ref=e385] [cursor=pointer]:
+                - /url: "#key-features"
+            - heading [level=3] [ref=e386]:
+              - link "Accessible" [ref=e387] [cursor=pointer]:
+                - /url: "#accessible"
+            - paragraph [ref=e388]:
+              - text: Components follow the
+              - link "WAI-ARIA Authoring Practices" [ref=e389] [cursor=pointer]:
+                - /url: https://www.w3.org/WAI/ARIA/apg/
+              - text: whenever possible. Kobalte handle accessibility implementation details like ARIA attributes, focus management, and keyboard navigation.
+            - heading [level=3] [ref=e390]:
+              - link "Composable" [ref=e391] [cursor=pointer]:
+                - /url: "#composable"
+            - paragraph [ref=e392]: Kobalte provides granular access to each component parts, so you can wrap them and add your own event listeners, props, etc.
+            - heading [level=3] [ref=e393]:
+              - link "Unstyled" [ref=e394] [cursor=pointer]:
+                - /url: "#unstyled"
+            - paragraph [ref=e395]: Components are shipped with zero styles, allowing you to completely customize the look and feel. Bring your preferred styling solution (vanilla CSS, Tailwind, CSS-in-JS libraries, etc...).
+            - heading [level=2] [ref=e396]:
+              - link "Acknowledgment" [ref=e397] [cursor=pointer]:
+                - /url: "#acknowledgment"
+            - paragraph [ref=e398]: "Kobalte would not have been possible without the prior art done by other meaningful projects from the frontend community including:"
+            - list [ref=e399]:
+              - listitem [ref=e400]:
+                - text: Ariakit -
+                - link "https://ariakit.org/" [ref=e401] [cursor=pointer]:
+                  - /url: https://ariakit.org/
+              - listitem [ref=e402]:
+                - text: Radix UI -
+                - link "https://www.radix-ui.com/" [ref=e403] [cursor=pointer]:
+                  - /url: https://www.radix-ui.com/
+              - listitem [ref=e404]:
+                - text: React Aria -
+                - link "https://react-spectrum.adobe.com/react-aria/" [ref=e405] [cursor=pointer]:
+                  - /url: https://react-spectrum.adobe.com/react-aria/
+              - listitem [ref=e406]:
+                - text: Zag -
+                - link "https://zagjs.com/" [ref=e407] [cursor=pointer]:
+                  - /url: https://zagjs.com/
+              - listitem [ref=e408]:
+                - text: corvu -
+                - link "https://corvu.dev/" [ref=e409] [cursor=pointer]:
+                  - /url: https://corvu.dev/
+            - generic [ref=e317]:
+              - paragraph [ref=e318]: "Last updated: 11/28/26, 9:28 PM"
+              - link "Edit this page on GitHub" [ref=e320] [cursor=pointer]:
+                - /url: https://github.com/kobaltedev/kobalte/edit/main/apps/docs/src/routes/docs/core/(0)overview/(0)introduction.mdx
+            - navigation [ref=e321]:
+              - link "Next Getting Started" [ref=e324] [cursor=pointer]:
+                - /url: /docs/core/overview/getting-started
+                - generic [ref=e325]: Next
+                - text: Getting Started
+            - generic [ref=e326]:
+              - generic [ref=e327]:
+                - img "Kobalte" [ref=e328]
+                - text: Unstyled components and primitives for building accessible web apps and design systems with SolidJS 2.0.
+              - generic [ref=e329]:
+                - generic [ref=e330]: Community
+                - generic [ref=e331]:
+                  - link [ref=e332] [cursor=pointer]:
+                    - /url: https://github.com/kobaltedev/kobalte
+                    - img "github" [ref=e333]
+                  - link [ref=e334] [cursor=pointer]:
+                    - /url: https://discord.com/invite/solidjs
+                    - img "discord" [ref=e335]
+              - generic [ref=e336]:
+                - link "Powered by Netlify" [ref=e337] [cursor=pointer]:
+                  - /url: https://www.netlify.com
+                - link "Built with SolidBase" [ref=e338] [cursor=pointer]:
+                  - /url: https://solidbase.dev
+          - complementary [ref=e339]:
+            - navigation [ref=e410]:
+              - generic [ref=e411]: On This Page
+              - list [ref=e412]:
+                - listitem [ref=e413]:
+                  - link "Introduction" [ref=e414] [cursor=pointer]:
+                    - /url: "#introduction"
+                  - list [ref=e415]:
+                    - listitem [ref=e416]:
+                      - link "Built for Solid 2.0" [ref=e417] [cursor=pointer]:
+                        - /url: "#built-for-solid-20"
+                    - listitem [ref=e418]:
+                      - link "Key features" [ref=e419] [cursor=pointer]:
+                        - /url: "#key-features"
+                      - list [ref=e420]:
+                        - listitem [ref=e421]:
+                          - link "Accessible" [ref=e422] [cursor=pointer]:
+                            - /url: "#accessible"
+                        - listitem [ref=e423]:
+                          - link "Composable" [ref=e424] [cursor=pointer]:
+                            - /url: "#composable"
+                        - listitem [ref=e425]:
+                          - link "Unstyled" [ref=e426] [cursor=pointer]:
+                            - /url: "#unstyled"
+                    - listitem [ref=e427]:
+                      - link "Acknowledgment" [ref=e428] [cursor=pointer]:
+                        - /url: "#acknowledgment"
+  - region "Notifications (alt+T)":
+    - list
+  - region "Notifications (alt+T)":
+    - list

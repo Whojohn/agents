@@ -28,7 +28,7 @@ const grab = name => { const m = new RegExp(`const ${name} = ([^;]+);`).exec(src
 for (const n of ['TW_COLOR', 'TW_NUM', 'TW_SIZE', 'TW_ARB', 'TW_SPACING_PREFIX', 'TW_STRONG', 'TW_PREFIX_KEYWORD', 'TW_VARIANT', 'ARB_PROP', 'BS_UTIL', 'WEAK_UTIL', 'PANDA']) L.push(`- **${n}** = ${code(esc(grab(n)))}`);
 L.push(`- **TW_KEYWORDS**（精确匹配；其中 container/group/peer/table/hidden/block/inline/collapse/border/rounded/shadow 这类歧义词只在“原子类站点”才算原子类）= ${code(grab('TW_KEYWORDS').slice(0, 2000))}`);
 L.push('', '`atomicRule` 判定顺序：variant 前缀 → 任意属性 `[prop:value]` → TW_KEYWORDS → TW_STRONG → TW_PREFIX_KEYWORD → BS_UTIL（Bootstrap/Vuetify/Quasar 工具类）→ PANDA（仅 Panda 站点）→ WEAK_UTIL（仅原子类站点：检测到 tailwind/unocss/bootstrap/vuetify/quasar/panda）。', '');
-L.push('### R4. 其余', '', '- 整个 token `looksRandom` → hash:random-looking；按 `-`/`_` 切分后任一段（长度≥6）`looksRandom` → hash:random-segment；', '- 库前缀 token 的最后一段 `looksRandom` → hash:lib-prefixed-random（如 mantine-1x2y3z）；', '- 否则 → semantic。', '');
+L.push('### R4. 其余', '', '- （紧跟 R1 之后判定）同一元素上有 styled-components componentId（`SC_COMPONENT` = `' + /export const SC_COMPONENT = (.*);/.exec(src)[1] + '`）时，4–8 个纯字母且首字母之后含大写的 token（styled-components `generateAlphabeticName` 生成名，如 `dwoKmg`）→ hash:styled-components-generated；同元素上碰巧是 `isActive` 这类驼峰语义类会被误判（已知）；', '- 整个 token `looksRandom` → hash:random-looking；按 `-`/`_` 切分后任一段（长度≥6）`looksRandom` → hash:random-segment；', '- 库前缀 token 的最后一段 `looksRandom` → hash:lib-prefixed-random（如 mantine-1x2y3z）；', '- 否则 → semantic。', '');
 L.push('### R5. id 分类（按顺序，命中即 auto）', '', '| 子规则 | 正则 |', '|---|---|');
 for (const [name, re] of C.ID_RULES) L.push(`| ${name} | ${code(esc(re))} |`);
 L.push('', '未命中 → semantic（其中以 `-数字/_数字`（1–3 位）结尾的另标 `semantic:counter-suffix`，仍计为语义 id）。', '');

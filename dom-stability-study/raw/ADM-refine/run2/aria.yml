@@ -1,0 +1,296 @@
+- complementary:
+  - link:
+    - /url: /
+    - img
+    - img
+  - menu:
+    - menuitem "dashboard Dashboard":
+      - img "dashboard"
+      - link "Dashboard":
+        - /url: /
+    - menuitem "shopping Orders":
+      - img "shopping"
+      - link "Orders":
+        - /url: /orders
+    - menuitem "user Customers":
+      - img "user"
+      - link "Customers":
+        - /url: /customers
+    - menuitem "unordered-list Products":
+      - img "unordered-list"
+      - link "Products":
+        - /url: /products
+    - menuitem "tags Categories":
+      - img "tags"
+      - link "Categories":
+        - /url: /categories
+    - menuitem "shop Stores":
+      - img "shop"
+      - link "Stores":
+        - /url: /stores
+    - menuitem "Couriers":
+      - img
+      - link "Couriers":
+        - /url: /couriers
+    - menuitem "logout Logout":
+      - img "logout"
+      - text: Logout
+  - button "left":
+    - img "left"
+- banner:
+  - img "search"
+  - combobox "Search by Store ID, E-mail, Keyword"
+  - text: /
+  - button "English down":
+    - text: English
+    - img "down"
+  - button:
+    - img
+  - text: James Sullivan
+  - img "James Sullivan"
+- main:
+  - heading "Overview" [level=4]
+  - heading [level=5]
+  - button "Last Week down":
+    - text: Last Week
+    - img "down"
+  - img "dollar-circle"
+  - text: Daily Revenue $80.00
+  - img "caret-up"
+  - img "shopping"
+  - text: Daily Orders 150
+  - img "caret-up"
+  - img "user"
+  - text: New Customers 11,000.00%
+  - img "caret-up"
+  - img "clock-circle"
+  - text: Delivery Map
+  - button "Keyboard shortcuts"
+  - region "Map"
+  - button "Toggle fullscreen view"
+  - button "Map camera controls"
+  - button "Drag Pegman onto the map to open Street View"
+  - link "Open this area in Google Maps (opens a new window)":
+    - /url: https://maps.google.com/maps?ll=40.73061,-73.935242&z=10&t=m&hl=en-US&gl=US&mapclient=apiv3
+    - img "Google"
+  - button "Keyboard shortcuts"
+  - text: Map data ©2026 Google
+  - link "Terms (opens in new tab)":
+    - /url: https://www.google.com/intl/en-US_US/help/terms_maps.html
+    - text: Terms
+  - link "Report a map error (opens in new tab)":
+    - /url: https://www.google.com/maps/@40.73061,-73.935242,10z/data=!10m1!1e1!12b1?source=apiv3&rapsrc=apiv3
+    - text: Report a map error
+  - text: This page can't load Google Maps correctly.
+  - table:
+    - row "Do you own this website? OK":
+      - cell "Do you own this website?":
+        - link "Do you own this website?":
+          - /url: http://g.co/dev/maps-no-account
+      - cell "OK":
+        - button "OK"
+  - img "clock-circle"
+  - text: Timeline
+  - list:
+    - listitem:
+      - img "close-circle"
+      - text: Cancelled
+      - strong: "#780767"
+      - list:
+        - listitem: 6 hours ago
+    - listitem:
+      - img "close-circle"
+      - text: Cancelled
+      - strong: "#857247"
+      - list:
+        - listitem: 6 hours ago
+    - listitem:
+      - img "bell"
+      - text: Ready
+      - strong: "#857319"
+      - list:
+        - listitem: 7 hours ago
+    - listitem:
+      - img "close-circle"
+      - text: Cancelled
+      - strong: "#245534"
+      - list:
+        - listitem: 7 hours ago
+    - listitem:
+      - img "close-circle"
+      - text: Cancelled
+      - strong: "#383546"
+      - list:
+        - listitem: 9 hours ago
+    - listitem:
+      - img "clock-circle"
+      - text: Pending
+      - strong: "#155837"
+      - list:
+        - listitem: 9 hours ago
+    - listitem:
+      - img "clock-circle"
+      - text: Pending
+      - strong: "#194996"
+      - list:
+        - listitem: 9 hours ago
+    - listitem:
+      - img
+      - text: On the way
+      - strong: "#988454"
+      - list:
+        - listitem: 11 hours ago
+  - img "shopping"
+  - text: Recent Orders
+  - table:
+    - rowgroup:
+      - row "#155837 Cornell Littel 11318 Metz Rapid, Brooklyn, NY 11734 Bacon Cheeseburger x1 Pepperoni Pizza x1 Sprite x1 $25.00 more":
+        - cell "#155837":
+          - strong: "#155837"
+        - cell "Cornell Littel 11318 Metz Rapid, Brooklyn, NY 11734"
+        - cell "Bacon Cheeseburger x1 Pepperoni Pizza x1 Sprite x1"
+        - cell "$25.00"
+        - cell "more":
+          - button "more"
+      - row "#194996 Millie Parker 11007 Jean Drives, Brooklyn, NY 11882 Pappardelle x1 Duck x1 House Salad x1 $43.00 more":
+        - cell "#194996":
+          - strong: "#194996"
+        - cell "Millie Parker 11007 Jean Drives, Brooklyn, NY 11882"
+        - cell "Pappardelle x1 Duck x1 House Salad x1"
+        - cell "$43.00"
+        - cell "more":
+          - button "more"
+      - row "#956095 Isabell Davis 11623 Borer Mountains, Massapequa, NY 11039 Salmon x1 $18.00 more":
+        - cell "#956095":
+          - strong: "#956095"
+        - cell "Isabell Davis 11623 Borer Mountains, Massapequa, NY 11039"
+        - cell "Salmon x1"
+        - cell "$18.00"
+        - cell "more":
+          - button "more"
+      - row "#120365 Jermaine Streich 11973 Fermin Mountains, Massapequa, NY 11375 Chicken x1 Duck x1 Chicken Marsala x1 $52.00 more":
+        - cell "#120365":
+          - strong: "#120365"
+        - cell "Jermaine Streich 11973 Fermin Mountains, Massapequa, NY 11375"
+        - cell "Chicken x1 Duck x1 Chicken Marsala x1"
+        - cell "$52.00"
+        - cell "more":
+          - button "more"
+      - row "#874390 Laura Schumm 11634 Jaida Courts, Lindenhurst, NY 11867 Hawaiian Pizza x1 $14.50 more":
+        - cell "#874390":
+          - strong: "#874390"
+        - cell "Laura Schumm 11634 Jaida Courts, Lindenhurst, NY 11867"
+        - cell "Hawaiian Pizza x1"
+        - cell "$14.50"
+        - cell "more":
+          - button "more"
+      - row "#144969 Jeremie Schmeler 11048 Leuschke Club, Lindenhurst, NY 11821 Brownie x1 $5.00 more":
+        - cell "#144969":
+          - strong: "#144969"
+        - cell "Jeremie Schmeler 11048 Leuschke Club, Lindenhurst, NY 11821"
+        - cell "Brownie x1"
+        - cell "$5.00"
+        - cell "more":
+          - button "more"
+      - row "#510324 Kirstin Hermiston 11764 Altenwerth Spurs, Lindenhurst, NY 11441 Coke x1 Chicken Alfredo x1 $16.50 more":
+        - cell "#510324":
+          - strong: "#510324"
+        - cell "Kirstin Hermiston 11764 Altenwerth Spurs, Lindenhurst, NY 11441"
+        - cell "Coke x1 Chicken Alfredo x1"
+        - cell "$16.50"
+        - cell "more":
+          - button "more"
+      - row "#147950 Beaulah Gutmann 11028 Anissa Valley, Brooklyn, NY 11622 Pappardelle x1 Brownie x1 Tortellini x1 $32.50 more":
+        - cell "#147950":
+          - strong: "#147950"
+        - cell "Beaulah Gutmann 11028 Anissa Valley, Brooklyn, NY 11622"
+        - cell "Pappardelle x1 Brownie x1 Tortellini x1"
+        - cell "$32.50"
+        - cell "more":
+          - button "more"
+      - row "#988091 Valentine Hartmann 11031 Bria Walks, Lindenhurst, NY 11872 Caprese Salad x1 Cheesecake x1 Linguine Pesto x1 $31.50 more":
+        - cell "#988091":
+          - strong: "#988091"
+        - cell "Valentine Hartmann 11031 Bria Walks, Lindenhurst, NY 11872"
+        - cell "Caprese Salad x1 Cheesecake x1 Linguine Pesto x1"
+        - cell "$31.50"
+        - cell "more":
+          - button "more"
+      - row "#120083 Terence Muller 11908 Lon Track, Brooklyn, NY 11663 Garlic Bread x1 $6.00 more":
+        - cell "#120083":
+          - strong: "#120083"
+        - cell "Terence Muller 11908 Lon Track, Brooklyn, NY 11663"
+        - cell "Garlic Bread x1"
+        - cell "$6.00"
+        - cell "more":
+          - button "more"
+  - list:
+    - listitem "Previous Page":
+      - link "left" [disabled]:
+        - /url: /?pageSize=10&sorters[0][field]=createdAt&sorters[0][order]=desc&filters[0][field]=status.text&filters[0][operator]=eq&filters[0][value]=Pending
+        - button "left" [disabled]:
+          - img "left"
+    - listitem "1":
+      - link "1":
+        - /url: /?pageSize=10&sorters[0][field]=createdAt&sorters[0][order]=desc&filters[0][field]=status.text&filters[0][operator]=eq&filters[0][value]=Pending
+    - listitem "2":
+      - link "2":
+        - /url: /?pageSize=10&sorters[0][field]=createdAt&sorters[0][order]=desc&filters[0][field]=status.text&filters[0][operator]=eq&filters[0][value]=Pending
+    - listitem "3":
+      - link "3":
+        - /url: /?pageSize=10&sorters[0][field]=createdAt&sorters[0][order]=desc&filters[0][field]=status.text&filters[0][operator]=eq&filters[0][value]=Pending
+    - listitem "4":
+      - link "4":
+        - /url: /?pageSize=10&sorters[0][field]=createdAt&sorters[0][order]=desc&filters[0][field]=status.text&filters[0][operator]=eq&filters[0][value]=Pending
+    - listitem "5":
+      - link "5":
+        - /url: /?pageSize=10&sorters[0][field]=createdAt&sorters[0][order]=desc&filters[0][field]=status.text&filters[0][operator]=eq&filters[0][value]=Pending
+    - listitem "Next 5 Pages":
+      - link "double-right •••":
+        - /url: /?pageSize=10&sorters[0][field]=createdAt&sorters[0][order]=desc&filters[0][field]=status.text&filters[0][operator]=eq&filters[0][value]=Pending
+        - img "double-right"
+        - text: •••
+    - listitem "26":
+      - link "26":
+        - /url: /?pageSize=10&sorters[0][field]=createdAt&sorters[0][order]=desc&filters[0][field]=status.text&filters[0][operator]=eq&filters[0][value]=Pending
+    - listitem "Next Page":
+      - link "right":
+        - /url: /?pageSize=10&sorters[0][field]=createdAt&sorters[0][order]=desc&filters[0][field]=status.text&filters[0][operator]=eq&filters[0][value]=Pending
+        - button "right":
+          - img "right"
+  - img "rise"
+  - text: Trending Products
+  - list:
+    - listitem:
+      - img
+      - img
+      - strong: BBQ Burger
+      - text: $517.00 Ordered
+      - strong: "47"
+      - text: times
+    - listitem:
+      - img
+      - img
+      - strong: Crispy Calamari
+      - text: $564.00 Ordered
+      - strong: "47"
+      - text: times
+    - listitem:
+      - img
+      - img
+      - strong: Pappardelle
+      - text: $644.00 Ordered
+      - strong: "46"
+      - text: times
+    - listitem:
+      - img
+      - img
+      - text: Caesar Salad $414.00 Ordered
+      - strong: "46"
+      - text: times
+    - listitem:
+      - img
+      - img
+      - text: Fettuccine Alfredo $585.00 Ordered
+      - strong: "45"
+      - text: times

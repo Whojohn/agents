@@ -1,0 +1,336 @@
+<!DOCTYPE html><html lang="en" data-mantine-color-scheme="light"><head>
+    <title>Urban Heat Island Explorer</title>
+    <meta name="description" content="Interactive urban heat island effect visualizations for European cities.">
+    <meta name="keywords" content="urban heat island, heat island effect, heat map, uhi, suhi, tirs, landsat">
+
+    <meta property="og:title" content="Urban Heat Island Explorer">
+    <meta property="og:description" content="Interactive urban heat island effect visualizations for European cities.">
+    <meta property="og:url" content="https://urbanheat.app">
+    <meta property="og:type" content="website">
+    <meta property="og:image" content="https://urbanheat.app/meta.png">
+    <meta property="og:image:alt" content="An illustrative image of urban heat island mapping">
+
+    <script type="application/ld+json">
+      {
+        "@context" : "https://schema.org",
+        "@type" : "WebSite",
+        "name" : "Urban Heat",
+        "alternateName" : ["Urban Heat Island Explorer"],
+        "url" : "https://urbanheat.app/"
+      }
+    </script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin="">
+    <link href="https://fonts.googleapis.com/css2?family=Courier+Prime:wght@400;700&amp;display=swap" rel="stylesheet">
+
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+
+    <meta name="application-name" content="Urban Heat">
+    <link rel="manifest" href="/site.webmanifest">
+
+    <meta name="apple-mobile-web-app-title" content="Urban Heat">
+    <link rel="mask-icon" href="/safari-pinned-tab.svg" color="#d84100">
+
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png">
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32x32.png">
+    <link rel="icon" type="image/png" sizes="16x16" href="/favicon-16x16.png">
+    <meta name="theme-color" content="#d84100">
+
+    <script defer="" src="https://io.dallen.dev/script.js" data-website-id="a714ca25-2278-41ac-a538-97a623538b67"></script>
+    <script type="module" crossorigin="" src="/assets/index-CIjKcDjU.js"></script>
+    <link rel="stylesheet" crossorigin="" href="/assets/index-BAmYAW1L.css">
+  <style data-jss="" data-meta="Unthemed">
+.container-0-1-22 {
+  font-size: 0.9em;
+}
+.container-0-1-22 p {
+  margin: 16px 0 0 0;
+}
+.container-0-1-22 .mantine-Modal-body {
+  margin-top: -8px;
+  margin-bottom: 8px;
+}
+.container-0-1-22 .mantine-Modal-content {
+  padding: 0 8px;
+}
+.title-0-1-23 {
+  font-weight: bold;
+}
+</style><style data-jss="" data-meta="Unthemed">
+.tooltip-0-1-16 {
+  flex: 0;
+  display: flex;
+  position: relative;
+}
+.icon-0-1-17 {
+  flex: 0;
+  cursor: pointer;
+  margin: 0 8px;
+  display: flex;
+}
+</style><style data-jss="" data-meta="Unthemed">
+.container-0-1-8 {
+  color: #333;
+  display: flex;
+  padding: 0 4px 0 8px;
+  align-items: center;
+  user-select: none;
+  justify-content: center;
+}
+.gear-0-1-9 {
+  animation: spin 5s linear infinite;
+}
+.button-0-1-10 .dice {
+  display: none;
+}
+.button-0-1-10 .city {
+  display: flex;
+}
+.button-0-1-10:hover {
+  cursor: pointer;
+}
+.button-0-1-10:hover .dice {
+  display: flex;
+}
+.button-0-1-10:hover .city {
+  display: none;
+}
+</style><style data-jss="" data-meta="Unthemed">
+.container-0-1-11 {
+  flex: 1;
+}
+.input-0-1-12 {
+  width: 100%;
+  background: none;
+}
+.input-0-1-12 .mantine-Autocomplete-input {
+  color: #333;
+  border: none;
+  font-size: 1.1em;
+}
+@media (max-width: 720px) {
+  .input-0-1-12 .mantine-Autocomplete-input {
+    font-size: 1em;
+  }
+}
+</style><style data-jss="" data-meta="Unthemed">
+.icon-0-1-13 {
+  flex: 0;
+  cursor: pointer;
+  margin: 0 8px;
+  display: flex;
+}
+.disabled-0-1-14 {
+  cursor: not-allowed;
+  opacity: 0.5;
+}
+.menuItem-0-1-15 {
+  text-align: center;
+}
+</style><style data-jss="" data-meta="Unthemed">
+.container-0-1-7 {
+  flex: 0 1;
+  width: 100vw;
+  display: flex;
+  padding: 8px 0;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.6);
+  align-items: center;
+  user-select: none;
+  border-bottom: 1px solid rgba(0, 0, 0, 0.2);
+  backdrop-filter: blur(4px);
+}
+@media (min-width: 720px) {
+  .container-0-1-7 {
+    flex: 0 1 420px;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    margin: 16px;
+    padding: 8px 4px;
+    border-radius: 8px;
+  }
+}
+</style><style data-jss="" data-meta="Unthemed">
+.items-0-1-20 {
+  gap: 16px;
+  flex: 1;
+  display: flex;
+  overflow-x: scroll;
+}
+@media (max-width: 720px) {
+  .items-0-1-20 {
+    padding: 8px 0;
+    margin-right: 16px;
+  }
+}
+@media (min-width: 720px) {
+  .items-0-1-20 {
+    margin-left: 16px;
+  }
+}
+.threholdItem-0-1-21 {
+  flex: 0;
+  padding: 4px 8px;
+  min-width: 60px;
+  background: #f00;
+  text-align: center;
+  border-radius: 4px;
+}
+</style><style data-jss="" data-meta="Unthemed">
+.container-0-1-19 {
+  flex: 0;
+  color: #666;
+  cursor: pointer;
+  display: flex;
+  font-size: 1.8em;
+  align-items: flex-end;
+}
+@media (max-width: 720px) {
+  .container-0-1-19 {
+    padding: 8px;
+    font-size: 1.6em;
+  }
+}
+</style><style data-jss="" data-meta="Unthemed">
+.container-0-1-18 {
+  flex: 1;
+  display: flex;
+  padding: 4px;
+  z-index: 100;
+  background: rgba(255, 255, 255, 0.8);
+  border-top: 1px solid rgba(0, 0, 0, 0.2);
+  user-select: none;
+  backdrop-filter: blur(4px);
+}
+@media (min-width: 720px) {
+  .container-0-1-18 {
+    flex: 0 0 280px;
+    border: 1px solid rgba(0, 0, 0, 0.2);
+    margin: 16px;
+    padding: 12px;
+    border-radius: 8px;
+  }
+}
+</style><style data-jss="" data-meta="Unthemed">
+.map-0-1-24 {
+  width: 100%;
+  height: 100%;
+  z-index: 50;
+  position: absolute;
+}
+.map-0-1-24 .maplibregl-ctrl-group {
+  opacity: 0.8;
+}
+.map-0-1-24 .maplibregl-ctrl-top-right {
+  padding: 160px 8px 0 0;
+}
+.map-0-1-24 .maplibregl-ctrl-bottom-left {
+  padding: 0 0 80px 12px;
+}
+@media (max-width: 720px) {
+  .map-0-1-24 .maplibregl-ctrl-top-right {
+    padding: 160px 0 0 0;
+    margin-right: -10px;
+  }
+  .map-0-1-24 .maplibregl-ctrl-bottom-left {
+    padding: 0 0 64px 8px;
+  }
+}
+</style><style data-jss="" data-meta="Unthemed">
+.container-0-1-25 {
+  color: #fff;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  justify-content: center;
+}
+.ring-0-1-26 {
+  flex: 1;
+}
+.state-0-1-27 {
+  flex: 1;
+}
+</style><style data-jss="" data-meta="Unthemed">
+.container-0-1-5 {
+  flex: 0;
+  margin: 16px;
+  z-index: 300;
+  user-select: none;
+}
+.title-0-1-6 {
+  color: #fff;
+  font-size: 42px;
+  font-family: "Courier Prime", monospace;
+  font-weight: 700;
+  line-height: 0.9em;
+  text-transform: uppercase;
+  -webkit-text-stroke: 0.03em rgba(216, 64, 0, 0.6);
+  font-optical-sizing: auto;
+  font-variation-settings: "MONO" 1;
+}
+@media (max-width: 720px) {
+  .title-0-1-6 {
+    font-size: 32px;
+  }
+}
+</style><style data-jss="" data-meta="Unthemed">
+.app-0-1-1 {
+  top: 0;
+  width: 100vw;
+  height: 100dvh;
+  margin: 0;
+  display: flex;
+  padding: 0;
+  position: absolute;
+  flex-direction: column;
+  justify-content: space-between;
+}
+@media (max-width: 720px) {
+  .app-0-1-1 {
+    align-items: stretch;
+  }
+}
+.row-0-1-2 {
+  flex: 0;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+}
+@media (max-width: 720px) {
+  .row-0-1-2 {
+    align-items: stretch;
+    flex-direction: column;
+    justify-content: flex-end;
+  }
+}
+.top-0-1-3 {
+  align-items: flex-start;
+}
+@media (max-width: 720px) {
+  .top-0-1-3 {
+    align-items: center;
+    flex-direction: column-reverse;
+  }
+}
+.bottom-0-1-4 {
+  align-items: flex-end;
+}
+@media (max-width: 720px) {
+  .bottom-0-1-4 {
+    align-items: stretch;
+  }
+}
+</style></head>
+  <body>
+    <div id="root"><style data-mantine-styles="true">:root, :host{--mantine-primary-color-filled: var(--mantine-color-default-filled);--mantine-primary-color-filled-hover: var(--mantine-color-default-filled-hover);--mantine-primary-color-light: var(--mantine-color-default-light);--mantine-primary-color-light-hover: var(--mantine-color-default-light-hover);--mantine-primary-color-light-color: var(--mantine-color-default-light-color);--mantine-primary-color-0: var(--mantine-color-default-0);--mantine-primary-color-1: var(--mantine-color-default-1);--mantine-primary-color-2: var(--mantine-color-default-2);--mantine-primary-color-3: var(--mantine-color-default-3);--mantine-primary-color-4: var(--mantine-color-default-4);--mantine-primary-color-5: var(--mantine-color-default-5);--mantine-primary-color-6: var(--mantine-color-default-6);--mantine-primary-color-7: var(--mantine-color-default-7);--mantine-primary-color-8: var(--mantine-color-default-8);--mantine-primary-color-9: var(--mantine-color-default-9);--mantine-color-default-0: #ffefe5;--mantine-color-default-1: #ffddce;--mantine-color-default-2: #ffb99c;--mantine-color-default-3: #fe9365;--mantine-color-default-4: #fe7338;--mantine-color-default-5: #fe5e1b;--mantine-color-default-6: #fe540c;--mantine-color-default-7: #e34400;--mantine-color-default-8: #ca3b00;--mantine-color-default-9: #b12f00;}
+
+:root[data-mantine-color-scheme="dark"], :host([data-mantine-color-scheme="dark"]){--mantine-color-anchor: var(--mantine-color-default-4);--mantine-color-default-text: var(--mantine-color-default-4);--mantine-color-default-filled: var(--mantine-color-default-8);--mantine-color-default-filled-hover: var(--mantine-color-default-9);--mantine-color-default-light: rgba(254, 84, 12, 0.15);--mantine-color-default-light-hover: rgba(254, 84, 12, 0.2);--mantine-color-default-light-color: var(--mantine-color-default-3);--mantine-color-default-outline: var(--mantine-color-default-4);--mantine-color-default-outline-hover: rgba(254, 115, 56, 0.05);}
+
+:root[data-mantine-color-scheme="light"], :host([data-mantine-color-scheme="light"]){--mantine-color-anchor: var(--mantine-color-default-6);--mantine-color-default-text: var(--mantine-color-default-filled);--mantine-color-default-filled: var(--mantine-color-default-6);--mantine-color-default-filled-hover: var(--mantine-color-default-7);--mantine-color-default-light: rgba(254, 84, 12, 0.1);--mantine-color-default-light-hover: rgba(254, 84, 12, 0.12);--mantine-color-default-light-color: var(--mantine-color-default-6);--mantine-color-default-outline: var(--mantine-color-default-6);--mantine-color-default-outline-hover: rgba(254, 84, 12, 0.05);}</style><style data-mantine-styles="classes">@media (max-width: 35.99375em) {.mantine-visible-from-xs {display: none !important;}}@media (min-width: 36em) {.mantine-hidden-from-xs {display: none !important;}}@media (max-width: 47.99375em) {.mantine-visible-from-sm {display: none !important;}}@media (min-width: 48em) {.mantine-hidden-from-sm {display: none !important;}}@media (max-width: 61.99375em) {.mantine-visible-from-md {display: none !important;}}@media (min-width: 62em) {.mantine-hidden-from-md {display: none !important;}}@media (max-width: 74.99375em) {.mantine-visible-from-lg {display: none !important;}}@media (min-width: 75em) {.mantine-hidden-from-lg {display: none !important;}}@media (max-width: 87.99375em) {.mantine-visible-from-xl {display: none !important;}}@media (min-width: 88em) {.mantine-hidden-from-xl {display: none !important;}}</style><div class="app-0-1-1"><div class="row-0-1-2 top-0-1-3"><div class="container-0-1-5"><div class="title-0-1-6">Urban Heat</div></div><div class="container-0-1-7"><div class="container-0-1-8"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" viewBox="0 0 256 256" class="gear-0-1-9"><path d="M207.86,123.18l16.78-21a99.14,99.14,0,0,0-10.07-24.29l-26.7-3a81,81,0,0,0-6.81-6.81l-3-26.71a99.43,99.43,0,0,0-24.3-10l-21,16.77a81.59,81.59,0,0,0-9.64,0l-21-16.78A99.14,99.14,0,0,0,77.91,41.43l-3,26.7a81,81,0,0,0-6.81,6.81l-26.71,3a99.43,99.43,0,0,0-10,24.3l16.77,21a81.59,81.59,0,0,0,0,9.64l-16.78,21a99.14,99.14,0,0,0,10.07,24.29l26.7,3a81,81,0,0,0,6.81,6.81l3,26.71a99.43,99.43,0,0,0,24.3,10l21-16.77a81.59,81.59,0,0,0,9.64,0l21,16.78a99.14,99.14,0,0,0,24.29-10.07l3-26.7a81,81,0,0,0,6.81-6.81l26.71-3a99.43,99.43,0,0,0,10-24.3l-16.77-21A81.59,81.59,0,0,0,207.86,123.18ZM128,168a40,40,0,1,1,40-40A40,40,0,0,1,128,168Z" opacity="0.2"></path><path d="M128,80a48,48,0,1,0,48,48A48.05,48.05,0,0,0,128,80Zm0,80a32,32,0,1,1,32-32A32,32,0,0,1,128,160Zm88-29.84q.06-2.16,0-4.32l14.92-18.64a8,8,0,0,0,1.48-7.06,107.6,107.6,0,0,0-10.88-26.25,8,8,0,0,0-6-3.93l-23.72-2.64q-1.48-1.56-3-3L186,40.54a8,8,0,0,0-3.94-6,107.29,107.29,0,0,0-26.25-10.86,8,8,0,0,0-7.06,1.48L130.16,40Q128,40,125.84,40L107.2,25.11a8,8,0,0,0-7.06-1.48A107.6,107.6,0,0,0,73.89,34.51a8,8,0,0,0-3.93,6L67.32,64.27q-1.56,1.49-3,3L40.54,70a8,8,0,0,0-6,3.94,107.71,107.71,0,0,0-10.87,26.25,8,8,0,0,0,1.49,7.06L40,125.84Q40,128,40,130.16L25.11,148.8a8,8,0,0,0-1.48,7.06,107.6,107.6,0,0,0,10.88,26.25,8,8,0,0,0,6,3.93l23.72,2.64q1.49,1.56,3,3L70,215.46a8,8,0,0,0,3.94,6,107.71,107.71,0,0,0,26.25,10.87,8,8,0,0,0,7.06-1.49L125.84,216q2.16.06,4.32,0l18.64,14.92a8,8,0,0,0,7.06,1.48,107.21,107.21,0,0,0,26.25-10.88,8,8,0,0,0,3.93-6l2.64-23.72q1.56-1.48,3-3L215.46,186a8,8,0,0,0,6-3.94,107.71,107.71,0,0,0,10.87-26.25,8,8,0,0,0-1.49-7.06Zm-16.1-6.5a73.93,73.93,0,0,1,0,8.68,8,8,0,0,0,1.74,5.48l14.19,17.73a91.57,91.57,0,0,1-6.23,15L187,173.11a8,8,0,0,0-5.1,2.64,74.11,74.11,0,0,1-6.14,6.14,8,8,0,0,0-2.64,5.1l-2.51,22.58a91.32,91.32,0,0,1-15,6.23l-17.74-14.19a8,8,0,0,0-5-1.75h-.48a73.93,73.93,0,0,1-8.68,0,8.06,8.06,0,0,0-5.48,1.74L100.45,215.8a91.57,91.57,0,0,1-15-6.23L82.89,187a8,8,0,0,0-2.64-5.1,74.11,74.11,0,0,1-6.14-6.14,8,8,0,0,0-5.1-2.64L46.43,170.6a91.32,91.32,0,0,1-6.23-15l14.19-17.74a8,8,0,0,0,1.74-5.48,73.93,73.93,0,0,1,0-8.68,8,8,0,0,0-1.74-5.48L40.2,100.45a91.57,91.57,0,0,1,6.23-15L69,82.89a8,8,0,0,0,5.1-2.64,74.11,74.11,0,0,1,6.14-6.14A8,8,0,0,0,82.89,69L85.4,46.43a91.32,91.32,0,0,1,15-6.23l17.74,14.19a8,8,0,0,0,5.48,1.74,73.93,73.93,0,0,1,8.68,0,8.06,8.06,0,0,0,5.48-1.74L155.55,40.2a91.57,91.57,0,0,1,15,6.23L173.11,69a8,8,0,0,0,2.64,5.1,74.11,74.11,0,0,1,6.14,6.14,8,8,0,0,0,5.1,2.64l22.58,2.51a91.32,91.32,0,0,1,6.23,15l-14.19,17.74A8,8,0,0,0,199.87,123.66Z"></path></svg></div><div class="container-0-1-11"><div class="input-0-1-12 m_46b77525 mantine-InputWrapper-root mantine-Autocomplete-root" data-size="sm"><div class="m_6c018570 mantine-Input-wrapper mantine-Autocomplete-wrapper" data-variant="default" data-size="sm" data-with-right-section="true" style="--input-height: var(--input-height-sm); --input-fz: var(--mantine-font-size-sm);"><input class="m_8fb7ebe7 mantine-Input-input mantine-Autocomplete-input" data-variant="default" placeholder="Contouring..." color="gray" aria-haspopup="listbox" autocomplete="off" aria-invalid="false" id="mantine-ell4syqqa" value=""><div data-position="right" class="m_82577fc2 mantine-Input-section mantine-Autocomplete-section"><svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" viewBox="0 0 256 256"><path d="M205.66,194.34a8,8,0,0,1-11.32,11.32L128,139.31,61.66,205.66a8,8,0,0,1-11.32-11.32L116.69,128,50.34,61.66A8,8,0,0,1,61.66,50.34L128,116.69l66.34-66.35a8,8,0,0,1,11.32,11.32L139.31,128Z"></path></svg></div></div></div></div><span class="icon-0-1-13 disabled-0-1-14" aria-haspopup="menu" aria-expanded="false" id="mantine-rkdpm6f9m-target"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" viewBox="0 0 256 256"><path d="M240,104,128,168,16,104,128,40Z" opacity="0.2"></path><path d="M12,111l112,64a8,8,0,0,0,7.94,0l112-64a8,8,0,0,0,0-13.9l-112-64a8,8,0,0,0-7.94,0l-112,64A8,8,0,0,0,12,111ZM128,49.21,223.87,104,128,158.79,32.13,104ZM247,140A8,8,0,0,1,244,151L132,215a8,8,0,0,1-7.94,0L12,151A8,8,0,1,1,20,137.05l108,61.74,108-61.74A8,8,0,0,1,247,140Z"></path></svg></span><span class="icon-0-1-17"><svg xmlns="http://www.w3.org/2000/svg" width="32" height="32" fill="currentColor" viewBox="0 0 256 256"><path d="M224,128a96,96,0,1,1-96-96A96,96,0,0,1,224,128Z" opacity="0.2"></path><path d="M144,176a8,8,0,0,1-8,8,16,16,0,0,1-16-16V128a8,8,0,0,1,0-16,16,16,0,0,1,16,16v40A8,8,0,0,1,144,176Zm88-48A104,104,0,1,1,128,24,104.11,104.11,0,0,1,232,128Zm-16,0a88,88,0,1,0-88,88A88.1,88.1,0,0,0,216,128ZM124,96a12,12,0,1,0-12-12A12,12,0,0,0,124,96Z"></path></svg></span></div></div><div class="row-0-1-2 bottom-0-1-4"><div class="container-0-1-18"><span class="container-0-1-19"><button class="mantine-focus-never m_77c9d27d mantine-Button-root m_87cf2631 mantine-UnstyledButton-root" data-variant="light" data-disabled="true" type="button" disabled="" style="--button-bg: var(--mantine-color-default-light); --button-hover: var(--mantine-color-default-light-hover); --button-color: var(--mantine-color-default-light-color); --button-bd: calc(0.0625rem * var(--mantine-scale)) solid transparent;"><span class="m_80f1301b mantine-Button-inner"><span class="m_811560b9 mantine-Button-label"><svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 256 256"><path d="M80,136a24,24,0,1,1-24-24A24,24,0,0,1,80,136Zm48-72a24,24,0,1,0,24,24A24,24,0,0,0,128,64Zm72,80a24,24,0,1,0,24,24A24,24,0,0,0,200,144Z" opacity="0.2"></path><path d="M64,105V40a8,8,0,0,0-16,0v65a32,32,0,0,0,0,62v49a8,8,0,0,0,16,0V167a32,32,0,0,0,0-62Zm-8,47a16,16,0,1,1,16-16A16,16,0,0,1,56,152Zm80-95V40a8,8,0,0,0-16,0V57a32,32,0,0,0,0,62v97a8,8,0,0,0,16,0V119a32,32,0,0,0,0-62Zm-8,47a16,16,0,1,1,16-16A16,16,0,0,1,128,104Zm104,64a32.06,32.06,0,0,0-24-31V40a8,8,0,0,0-16,0v97a32,32,0,0,0,0,62v17a8,8,0,0,0,16,0V199A32.06,32.06,0,0,0,232,168Zm-32,16a16,16,0,1,1,16-16A16,16,0,0,1,200,184Z"></path></svg></span></span></button></span><div class="items-0-1-20"><div class="threholdItem-0-1-21" style="background: rgba(255, 0, 0, 0.2);">+8°C</div><div class="threholdItem-0-1-21" style="background: rgba(255, 0, 0, 0.4);">+12°C</div><div class="threholdItem-0-1-21" style="background: rgba(255, 0, 0, 0.6);">+16°C</div></div></div></div><div class="map-0-1-24 maplibregl-map"><div class="maplibregl-canvas-container maplibregl-interactive maplibregl-touch-drag-pan maplibregl-touch-zoom-rotate"><canvas class="maplibregl-canvas" tabindex="0" aria-label="Map" role="region" width="1440" height="900" style="width: 1440px; height: 900px;"></canvas></div><div class="maplibregl-control-container"><div class="maplibregl-ctrl-top-left "></div><div class="maplibregl-ctrl-top-right "><div class="maplibregl-ctrl maplibregl-ctrl-group"><button class="maplibregl-ctrl-zoom-in" type="button" title="Zoom in" aria-label="Zoom in" aria-disabled="false"><span class="maplibregl-ctrl-icon" aria-hidden="true"></span></button><button class="maplibregl-ctrl-zoom-out" type="button" title="Zoom out" aria-label="Zoom out" aria-disabled="false"><span class="maplibregl-ctrl-icon" aria-hidden="true"></span></button><button class="maplibregl-ctrl-compass" type="button" title="Reset bearing to north" aria-label="Reset bearing to north"><span class="maplibregl-ctrl-icon" aria-hidden="true" style="transform: scale(1) rotateX(0deg) rotateZ(0deg);"></span></button></div></div><div class="maplibregl-ctrl-bottom-left "><div class="maplibregl-ctrl" style="display: block;"><a target="_blank" rel="noopener" href="https://www.maptiler.com/" aria-label="MapTiler logo" style="background-repeat: no-repeat; cursor: pointer; display: block; height: 30px; margin: 0px 0px -4px -4px; overflow: hidden; width: 100px; background-image: url(&quot;https://api.maptiler.com/resources/logo.svg&quot;); background-size: 100px 30px;"></a></div></div><div class="maplibregl-ctrl-bottom-right "><details class="maplibregl-ctrl maplibregl-ctrl-attrib" open=""><summary class="maplibregl-ctrl-attrib-button" title="Toggle attribution" aria-label="Toggle attribution"></summary><div class="maplibregl-ctrl-attrib-inner"><a href="https://www.maptiler.com/copyright/" target="_blank">© MapTiler</a> <a href="https://www.openstreetmap.org/copyright" target="_blank">© OpenStreetMap contributors</a></div></details></div></div></div></div></div>
+  <script type="module" src="https://static.cloudflareinsights.com/beacon.min.js/vce701823e78c4301a35b7e07294d87301792088814092" integrity="sha512-UKNk8GbxkABxKcXYuLkO16EleLGUkcvJWtpSNmExE0Too3ZaFAxTscNWEc1OdAv5/BikHawapSCaiD2XCmp+Bw==" data-cf-beacon="{&quot;version&quot;:&quot;2024.11.0&quot;,&quot;token&quot;:&quot;df9e95e7e655495da4714a943b854898&quot;,&quot;r&quot;:1,&quot;spa&quot;:2}" crossorigin="anonymous"></script>
+
+
+<div data-portal="true" data-mantine-shared-portal-node="true"><div class="m_38a85659 mantine-Popover-dropdown m_88b62a41 mantine-Autocomplete-dropdown" data-composed="true" role="presentation" data-hidden="true" data-position="bottom" style="display: none; z-index: 300; top: 69px; left: 1188px; --combobox-option-fz: var(--mantine-font-size-sm); --combobox-option-padding: var(--combobox-option-padding-sm); width: 270px;"><div class="m_b2821a6e mantine-Autocomplete-options" id="mantine-zq3t73kvt" role="listbox" style="--combobox-option-fz: var(--mantine-font-size-sm); --combobox-option-padding: var(--combobox-option-padding-sm);"><div class="" style="display: flex; overflow: hidden; max-height: calc(13.75rem * var(--mantine-scale));"><div class="" style="display: flex; flex-direction: column; flex: 1 1 0%; overflow: hidden; min-width: 0px; min-height: 0px;"><div class="m_d57069b5 mantine-ScrollArea-root" data-autosize="true" style="--scrollarea-scrollbar-size: var(--combobox-padding); --sa-corner-width: 0px; --sa-corner-height: 0px;"><div class="m_c0783ff9 mantine-ScrollArea-viewport" data-offset-scrollbars="y" data-scrollbars="xy" style="overflow: scroll;"><div class="m_b1336c6 mantine-ScrollArea-content"></div></div><div data-orientation="horizontal" data-state="hidden" class="m_c44ba933 mantine-ScrollArea-scrollbar" data-mantine-scrollbar="true" style="position: absolute; --sa-thumb-width: 18px;"></div><div data-state="hidden" class="m_c44ba933 mantine-ScrollArea-scrollbar" data-orientation="vertical" data-mantine-scrollbar="true" style="position: absolute; --sa-thumb-height: 18px;"></div></div></div></div></div></div><div><div class="container-0-1-22 m_9df02822 mantine-Modal-root" data-centered="true" style="--modal-y-offset: 5dvh; --mb-z-index: 200;"></div></div></div></body></html>

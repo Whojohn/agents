@@ -1,0 +1,12 @@
+{
+ "site_id": "A-lit-prod-1",
+ "url": "https://www.grampsweb.org",
+ "group": "A",
+ "expected_tech": "lit",
+ "role": "production",
+ "source": "https://github.com/search?q=topic%3Alit+OR+topic%3Alit-element&type=repositories&s=stars&o=desc",
+ "sampling": "seeded-random(seed=20261211,key=lit,draw=3)",
+ "candidate_pool_size": "15",
+ "pre_steps": null,
+ "notes": "来源名 gramps-project/gramps-web；GitHub search topic:lit/lit-element 按 star 降序，homepage 字段；draw1 shoelace.style、draw2 lion.js.org 经复核为 library_docs_site 剔除"
+}

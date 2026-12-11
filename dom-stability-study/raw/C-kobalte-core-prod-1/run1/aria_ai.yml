@@ -1,0 +1,288 @@
+- generic [ref=e4]:
+  - link "Перейти к рабочей области" [ref=e5] [cursor=pointer]:
+    - /url: "#setup-settings"
+  - banner [ref=e6]:
+    - generic [ref=e9]:
+      - heading "ChatYX • Оверлей мульти-чата" [level=1] [ref=e10]
+      - paragraph [ref=e11]: Настрой оформление и добавь оверлей в OBS.
+    - generic [ref=e12]:
+      - radiogroup "Язык интерфейса" [ref=e13]:
+        - radio "EN" [ref=e15]
+        - radio "РУ" [checked] [ref=e17]
+      - link "Сообщить об ошибке" [ref=e19] [cursor=pointer]:
+        - /url: https://github.com/ruinateam/ChatYX/issues
+      - link "Открыть репозиторий ChatYX на GitHub" [ref=e23] [cursor=pointer]:
+        - /url: https://github.com/ruinateam/ChatYX
+      - link "Открыть Ruina.Team" [ref=e27] [cursor=pointer]:
+        - /url: https://ruina.team
+  - main [ref=e28]:
+    - generic [ref=e29]:
+      - region "Подключение каналов" [ref=e30]:
+        - generic [ref=e31]:
+          - generic [ref=e32]: Twitch
+          - combobox "Twitch" [ref=e37]
+        - generic [ref=e38]:
+          - generic [ref=e39]: YouTube
+          - textbox "YouTube" [ref=e44]:
+            - /placeholder: "@канал или ID канала"
+        - generic [ref=e45]:
+          - generic [ref=e46]: Kick
+          - combobox "Kick" [ref=e49]
+      - generic [ref=e50]:
+        - generic [ref=e51]:
+          - heading "Ссылка для OBS" [level=2] [ref=e52]
+          - textbox "Ссылка для OBS" [ref=e53]:
+            - /placeholder: Укажи канал, чтобы создать ссылку
+        - generic [ref=e54]:
+          - generic [ref=e55]:
+            - button "Скопировать" [disabled]
+          - button "Сбросить" [ref=e56]
+    - generic [ref=e57]:
+      - complementary [ref=e58]:
+        - paragraph [ref=e59]: Настройки оверлея
+        - navigation "Разделы настроек" [ref=e60]:
+          - button "Пресеты Примени или импортируй шаблоны" [ref=e61]:
+            - generic [ref=e69]:
+              - generic [ref=e70]: Пресеты
+              - generic [ref=e71]: Примени или импортируй шаблоны
+          - button "Текст и размер Шрифт, вес и эмоуты" [ref=e72]:
+            - generic [ref=e75]:
+              - generic [ref=e76]: Текст и размер
+              - generic [ref=e77]: Шрифт, вес и эмоуты
+          - button "Внешний вид Фон, тень и цвет" [ref=e78]:
+            - generic [ref=e81]:
+              - generic [ref=e82]: Внешний вид
+              - generic [ref=e83]: Фон, тень и цвет
+          - button "Поведение Анимация и порядок" [ref=e84]:
+            - generic [ref=e89]:
+              - generic [ref=e90]: Поведение
+              - generic [ref=e91]: Анимация и порядок
+          - button "Контент и бейджи Сообщения и бейджи" [ref=e92]:
+            - generic [ref=e98]:
+              - generic [ref=e99]: Контент и бейджи
+              - generic [ref=e100]: Сообщения и бейджи
+          - button "Боты и фильтры Списки и скрытие" [ref=e101]:
+            - generic [ref=e108]:
+              - generic [ref=e109]: Боты и фильтры
+              - generic [ref=e110]: Списки и скрытие
+          - button "Озвучка сообщений TTS через ChatIS и Azure" [ref=e111]:
+            - generic [ref=e117]:
+              - generic [ref=e118]: Озвучка сообщений
+              - generic [ref=e119]: TTS через ChatIS и Azure
+          - button "RTE Прокси и косметика" [ref=e120]:
+            - generic [ref=e124]:
+              - generic [ref=e125]: RTE
+              - generic [ref=e126]: Прокси и косметика
+      - generic [ref=e127]:
+        - generic [ref=e129]:
+          - button "Поиск настроек" [ref=e130]
+          - generic [ref=e135]: Поиск настроек
+          - searchbox "Поиск настроек" [ref=e136]
+        - region [ref=e139]:
+          - generic [ref=e143]:
+            - heading "Текст и размер" [level=2] [ref=e144]
+            - paragraph [ref=e145]: Настрой, насколько крупно и каким шрифтом будет выглядеть чат.
+          - generic [ref=e146]:
+            - generic [ref=e147]:
+              - heading "Шрифт сообщений" [level=3] [ref=e148]
+              - generic [ref=e149]:
+                - generic [ref=e150]:
+                  - generic [ref=e151]: Размер сообщений
+                  - combobox "Размер сообщений" [ref=e154]:
+                    - option "Маленький" [selected]
+                    - option "Средний"
+                    - option "Большой"
+                - generic [ref=e155]:
+                  - generic [ref=e156]: Шрифт
+                  - generic [ref=e159]:
+                    - generic [aria-hidden] [ref=e160]: Aa
+                    - combobox "Шрифт" [ref=e161]:
+                      - option "Свой шрифт"
+                      - option "Baloo Tammudu"
+                      - option "Segoe UI (Chatterino)" [selected]
+                      - option "Roboto"
+                      - option "Lato"
+                      - option "Noto Sans"
+                      - option "Source Code Pro"
+                      - option "Impact"
+                      - option "Comfortaa"
+                      - option "Dancing Script"
+                      - option "Indie Flower"
+                      - option "Open Sans"
+                      - option "Alsina (Vsauce)"
+                      - option "BF Mono"
+                      - option "Monocraft"
+            - generic [ref=e162]:
+              - heading "Текст и эмоуты" [level=3] [ref=e163]
+              - generic [ref=e164]:
+                - generic [ref=e165]:
+                  - generic [ref=e166]:
+                    - generic [ref=e167]: Высота строки
+                    - generic [ref=e168]: В процентах от стандартной высоты строки. 100% сохраняет текущий интервал.
+                  - group [ref=e170]:
+                    - generic [ref=e171]:
+                      - spinbutton "Высота строки" [ref=e172]: "100"
+                      - 'group "Высота строки: ползунок" [ref=e173]':
+                        - slider [ref=e176]:
+                          - slider [ref=e177]: "100"
+                - generic [ref=e178]:
+                  - generic [ref=e179]:
+                    - generic [ref=e180]: Вес текста
+                    - generic [ref=e181]: Толщина текста сообщений. 800 — текущий стандарт.
+                  - group [ref=e183]:
+                    - generic [ref=e184]:
+                      - spinbutton "Вес текста" [ref=e185]: "800"
+                      - 'group "Вес текста: ползунок" [ref=e186]':
+                        - slider [ref=e189]:
+                          - slider [ref=e190]: "800"
+                - generic [ref=e191]:
+                  - generic [ref=e192]:
+                    - generic [ref=e193]: Вес ника
+                    - generic [ref=e194]: Толщина имени автора и двоеточия. 800 — текущий стандарт.
+                  - group [ref=e196]:
+                    - generic [ref=e197]:
+                      - spinbutton "Вес ника" [ref=e198]: "800"
+                      - 'group "Вес ника: ползунок" [ref=e199]':
+                        - slider [ref=e202]:
+                          - slider [ref=e203]: "800"
+                - generic [ref=e204]:
+                  - generic [ref=e205]: Размер эмоутов
+                  - group [ref=e208]:
+                    - generic [ref=e209]:
+                      - spinbutton "Размер эмоутов" [ref=e210]: "1"
+                      - 'group "Размер эмоутов: ползунок" [ref=e211]':
+                        - slider [ref=e214]:
+                          - slider [ref=e215]: "1"
+                - generic [ref=e216]:
+                  - generic [ref=e217]:
+                    - generic [ref=e218]: Размер GIF
+                    - generic [ref=e219]: Масштаб GIF относительно размера эмоутов.
+                  - group [ref=e221]:
+                    - generic [ref=e222]:
+                      - spinbutton "Размер GIF" [ref=e223]: "1"
+                      - 'group "Размер GIF: ползунок" [ref=e224]':
+                        - slider [ref=e227]:
+                          - slider [ref=e228]: "1.05"
+                - generic [ref=e229]:
+                  - generic [ref=e230]:
+                    - generic [ref=e231]: Размер гигантских эмоутов
+                    - generic [ref=e232]: Масштаб относительно размера, заданного пресетом.
+                  - group [ref=e234]:
+                    - generic [ref=e235]:
+                      - spinbutton "Размер гигантских эмоутов" [ref=e236]: "1"
+                      - 'group "Размер гигантских эмоутов: ползунок" [ref=e237]':
+                        - slider [ref=e240]:
+                          - slider [ref=e241]: "1.05"
+      - region "Предпросмотр" [ref=e244]:
+        - generic [ref=e246]:
+          - generic [ref=e247]:
+            - generic [ref=e248]:
+              - generic [ref=e249]:
+                - generic [ref=e250]: Цвет фона (демо)
+                - group "Фон предпросмотра" [ref=e251]:
+                  - button "Чёрная подложка" [pressed] [ref=e252] [cursor=pointer]
+                  - button "Белая подложка" [ref=e254] [cursor=pointer]
+                  - button "Подложка-сетка" [ref=e256] [cursor=pointer]
+                  - button "Свой цвет подложки" [ref=e258] [cursor=pointer]
+              - generic [ref=e260]:
+                - generic [ref=e261]: Настройки
+                - generic [ref=e262]:
+                  - generic [ref=e263]:
+                    - generic [ref=e264]: Режим чата
+                    - radiogroup "Режим чата в предпросмотре" [ref=e265]:
+                      - radio "Чат канала" [disabled] [ref=e266]
+                      - radio "Демо" [checked] [ref=e274]
+                  - generic [ref=e281]:
+                    - generic [ref=e282]: Сценарий демо
+                    - radiogroup "Сценарий демо" [ref=e283]:
+                      - radio "Сообщения" [checked] [ref=e284]
+                      - radio "Эмоуты" [ref=e289]
+            - generic [ref=e295]:
+              - generic [ref=e296]:
+                - generic [ref=e297]: Скорость
+                - group "Скорость сообщений" [ref=e298]:
+                  - slider [ref=e301]:
+                    - slider [ref=e302]: "30"
+                - generic [ref=e303]: 1500 мс
+              - button "Пауза" [ref=e304]
+            - paragraph [ref=e308]: Демо автоматически показывает удаление случайных сообщений и мут пользователей. При паузе эти события тоже останавливаются.
+          - iframe [ref=e310]:
+            - generic [ref=f1e2]:
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic: "leo22651:"
+                        - generic:
+                          - generic:
+                            - text: привет всем
+                            - generic:
+                              - img "Gayge"
+                            - generic:
+                              - img "BORT"
+                            - generic:
+                              - img "Hhhehehe"
+                      - generic:
+                        - img "moderator"
+                        - generic: "james432747:"
+                        - generic:
+                          - generic:
+                            - text: как дела?
+                            - generic:
+                              - img "ffzY"
+                      - generic:
+                        - img "broadcaster"
+                        - generic: "iron987328:"
+                        - generic:
+                          - generic:
+                            - text: классный стрим
+                            - generic:
+                              - img "h!"
+                      - generic:
+                        - img "vip"
+                        - generic: "jacob557757:"
+                        - generic:
+                          - generic:
+                            - text: го ещё
+                            - generic:
+                              - img "FailFish"
+                            - generic "AYAYA ffzW":
+                              - generic:
+                                - generic:
+                                  - generic:
+                                    - img "AYAYA"
+                      - generic:
+                        - generic:
+                          - generic: 5 000
+                          - generic: •
+                          - generic: Выделить сообщение
+                        - generic:
+                          - generic: "ryan315016:"
+                          - generic:
+                            - generic:
+                              - text: давно смотрю @jacob557757
+                              - generic:
+                                - img "RoxyPotato"
+                      - generic:
+                        - generic: "oscar444400:"
+                        - generic:
+                          - generic:
+                            - text: сегодня много народу
+                            - generic:
+                              - img "BeanieHipster"
+                            - generic:
+                              - img "haHAA"
+                      - generic:
+                        - generic "quinn537772": "quinn537772:"
+                        - generic:
+                          - generic:
+                            - generic:
+                              - img "BroBalt"
+                      - generic:
+                        - generic: "ryan363445:"
+                        - generic:
+                          - generic:
+                            - text: первый раз тут @quinn537772
+                            - generic:
+                              - img "DansGame"

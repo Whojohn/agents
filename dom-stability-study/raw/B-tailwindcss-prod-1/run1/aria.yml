@@ -1,0 +1,452 @@
+- region "Notifications (F8)":
+  - list
+- region "Notifications alt+T"
+- banner:
+  - link "Home":
+    - /url: /
+  - navigation "Main":
+    - list:
+      - listitem:
+        - button "Templates"
+      - listitem:
+        - link "Enterprise":
+          - /url: /enterprise
+      - listitem:
+        - link "Pricing":
+          - /url: /pricing
+      - listitem:
+        - link "iOS":
+          - /url: /ios
+      - listitem:
+        - link "Students":
+          - /url: /students
+      - listitem:
+        - link "FAQ":
+          - /url: /faq
+  - link "Log In":
+    - /url: /api/auth/login?next=%2F
+  - link "Sign Up":
+    - /url: /api/auth/login?next=%2F&action=signup
+- main:
+  - complementary "Use your ChatGPT plan in v0":
+    - link "Use your ChatGPT plan in v0":
+      - /url: /api/auth/login?next=%2F
+  - heading "What do you want to create?" [level=1]
+  - button "Scroll to bottom":
+    - img
+  - textbox:
+    - paragraph: Ask v0 to build…
+  - 'button "Select model, current model: v0 Max"':
+    - img
+    - text: v0 Max
+    - img
+  - button "Voice input":
+    - img
+  - button [disabled]:
+    - img
+  - img
+  - text: Drop to attach
+  - button "Contact Form":
+    - img
+    - text: Contact Form
+  - button "Image Editor":
+    - img
+    - text: Image Editor
+  - button "Mini Game":
+    - img
+    - text: Mini Game
+  - button "Finance Calculator":
+    - img
+    - text: Finance Calculator
+  - button "Refresh suggestions":
+    - img
+  - heading "Start with a template" [level=2]
+  - link "Apps and Games":
+    - /url: /templates/apps-and-games
+    - img
+    - text: Apps and Games
+  - link "Landing Pages":
+    - /url: /templates/landing-pages
+    - img
+    - text: Landing Pages
+  - link "Components":
+    - /url: /templates/components
+    - img
+    - text: Components
+  - link "Dashboards":
+    - /url: /templates/dashboards
+    - img
+    - text: Dashboards
+  - link "Browse all":
+    - /url: /templates
+    - text: Browse all
+    - img
+  - link:
+    - /url: /templates/hkRpZoLOrJC
+  - link "View Details":
+    - /url: /templates/hkRpZoLOrJC
+  - link "Avatar":
+    - /url: /@estebansuarez
+    - img "Avatar"
+  - link "Image Generation Playground 6.9K 767":
+    - /url: /templates/hkRpZoLOrJC
+    - text: Image Generation Playground
+    - img
+    - text: 6.9K
+    - img
+    - button "767":
+      - img
+      - text: "767"
+  - link:
+    - /url: /templates/zdiN8dHwaaT
+  - link "View Details":
+    - /url: /templates/zdiN8dHwaaT
+  - link "Avatar":
+    - /url: /@yadwinder
+    - img "Avatar"
+  - link "Brillance SaaS Landing Page 14.9K 2.1K":
+    - /url: /templates/zdiN8dHwaaT
+    - text: Brillance SaaS Landing Page
+    - img
+    - text: 14.9K
+    - img
+    - button "2.1K":
+      - img
+      - text: 2.1K
+  - link:
+    - /url: /templates/JUFK37Esjlj
+  - link "View Details":
+    - /url: /templates/JUFK37Esjlj
+  - link "Avatar":
+    - /url: /@joelbqz
+    - img "Avatar"
+  - link "3D Gallery Photography Template 3.7K 915":
+    - /url: /templates/JUFK37Esjlj
+    - text: 3D Gallery Photography Template
+    - img
+    - text: 3.7K
+    - img
+    - button "915":
+      - img
+      - text: "915"
+  - link:
+    - /url: /templates/LHv4frpA7Us
+  - link "View Details":
+    - /url: /templates/LHv4frpA7Us
+  - link "Avatar":
+    - /url: /@kerroudj
+    - img "Avatar"
+  - link "Optimus - The AI platform to build and ship 10.6K 1.6K":
+    - /url: /templates/LHv4frpA7Us
+    - text: Optimus - The AI platform to build and ship
+    - img
+    - text: 10.6K
+    - img
+    - button "1.6K":
+      - img
+      - text: 1.6K
+  - link:
+    - /url: /templates/1o9ZJQxDtU4
+  - link "View Details":
+    - /url: /templates/1o9ZJQxDtU4
+  - link "Avatar":
+    - /url: /@zjm-meta
+    - img "Avatar"
+  - link "Immersive Web SDK Starter App by Meta VR 161 35":
+    - /url: /templates/1o9ZJQxDtU4
+    - text: Immersive Web SDK Starter App by Meta VR
+    - img
+    - text: "161"
+    - img
+    - button "35":
+      - img
+      - text: "35"
+  - link:
+    - /url: /templates/99MAOQptgL3
+  - link "View Details":
+    - /url: /templates/99MAOQptgL3
+  - link "Avatar":
+    - /url: /@jshguo
+    - img "Avatar"
+  - link "Globe To Map Transform 2.5K 697":
+    - /url: /templates/99MAOQptgL3
+    - text: Globe To Map Transform
+    - img
+    - text: 2.5K
+    - img
+    - button "697":
+      - img
+      - text: "697"
+  - link "Browse all":
+    - /url: /templates
+  - heading "Prompt. Build. Publish." [level=3]
+  - paragraph: Generate working applications in minutes with AI. Publish as live websites in seconds.
+  - heading "Sync with a repo" [level=3]
+  - paragraph: Connect to GitHub and push code directly to your repository.
+  - img "Github"
+  - heading "Integrate with apps" [level=3]
+  - paragraph: Build with your favorite tools and APIs. Automatic integration, no accounts required.
+  - heading "Deploy to Vercel" [level=3]
+  - paragraph: Go live instantly with one-click deployment to production in seconds.
+  - img
+  - img
+  - heading "Edit with design mode" [level=3]
+  - paragraph: Fine-tune every detail with visual controls and live preview.
+  - heading "Start with templates" [level=3]
+  - paragraph: Launch faster with ready-made components and full-page designs.
+  - heading "Create design systems" [level=3]
+  - paragraph: Define colors, typography, and styles that you can use across projects.
+  - heading "Agentic by default" [level=3]
+  - paragraph: v0 plans, creates tasks, and connects to databases as it builds.
+  - img
+  - img
+  - text: Web
+  - img
+  - text: Plan
+  - img
+  - text: DB
+  - img
+  - text: API
+  - img "Vercel"
+  - text: Deploy
+  - img
+  - text: LLM
+  - heading "Create from your phone" [level=3]
+  - paragraph: Build anywhere with the v0 iOS app. Design on the go.
+  - img "v0 iOS app"
+  - img:
+    - img
+  - img:
+    - img
+  - img:
+    - img
+  - img
+  - img:
+    - img
+  - img:
+    - img
+  - heading "Ship mobile sites" [level=2]
+  - link "Browse all":
+    - /url: /templates
+    - text: Browse all
+    - img
+  - link:
+    - /url: /templates/dashboard-m-o-n-k-y-b7GDYVxuoGC
+  - link "joyco":
+    - /url: /@joyco
+    - img "joyco"
+  - link "Dashboard – M.O.N.K.Y 7.5K 720":
+    - /url: /templates/dashboard-m-o-n-k-y-b7GDYVxuoGC
+    - text: Dashboard – M.O.N.K.Y
+    - img
+    - text: 7.5K
+    - img
+    - button "720":
+      - img
+      - text: "720"
+  - link:
+    - /url: /templates/garden-city-game-yAouuBHDmnT
+  - link "willierichter123-5121":
+    - /url: /@willierichter123-5121
+    - img "willierichter123-5121"
+  - link "Garden City Game 8 3":
+    - /url: /templates/garden-city-game-yAouuBHDmnT
+    - text: Garden City Game
+    - img
+    - text: "8"
+    - img
+    - button "3":
+      - img
+      - text: "3"
+  - link:
+    - /url: /templates/3-d-gallery-photography-template-JUFK37Esjlj
+  - link "user-joelbqz":
+    - /url: /@user-joelbqz
+    - img "user-joelbqz"
+  - link "3D Gallery Photography Template 1.8K 397":
+    - /url: /templates/3-d-gallery-photography-template-JUFK37Esjlj
+    - text: 3D Gallery Photography Template
+    - img
+    - text: 1.8K
+    - img
+    - button "397":
+      - img
+      - text: "397"
+  - link:
+    - /url: /templates/modern-smart-home-dashboard-t0b0i9Q0jMS
+  - link "ultrahive":
+    - /url: /@ultrahive
+    - img "ultrahive"
+  - link "Modern Smart Home Dashboard 222 81":
+    - /url: /templates/modern-smart-home-dashboard-t0b0i9Q0jMS
+    - text: Modern Smart Home Dashboard
+    - img
+    - text: "222"
+    - img
+    - button "81":
+      - img
+      - text: "81"
+  - link:
+    - /url: /templates/new-components-shadcn-ui-rjaI1QX2ApZ
+  - link "estebansuarez":
+    - /url: /@estebansuarez
+    - img "estebansuarez"
+  - link "New Components - shadcn/ui 672 182":
+    - /url: /templates/new-components-shadcn-ui-rjaI1QX2ApZ
+    - text: New Components - shadcn/ui
+    - img
+    - text: "672"
+    - img
+    - button "182":
+      - img
+      - text: "182"
+  - link:
+    - /url: /templates/v0-icon-qK8iWfx4VMX
+  - link "yoheinishitsuji":
+    - /url: /@yoheinishitsuji
+    - img "yoheinishitsuji"
+  - link "v0 icon 539 73":
+    - /url: /templates/v0-icon-qK8iWfx4VMX
+    - text: v0 icon
+    - img
+    - text: "539"
+    - img
+    - button "73":
+      - img
+      - text: "73"
+  - link:
+    - /url: /templates/modern-booking-page-8lNrJsEZHaF
+  - link "vdimarco":
+    - /url: /@vdimarco
+    - img "vdimarco"
+  - link "Modern Booking Page 18 5":
+    - /url: /templates/modern-booking-page-8lNrJsEZHaF
+    - text: Modern Booking Page
+    - img
+    - text: "18"
+    - img
+    - button "5":
+      - img
+      - text: "5"
+  - link:
+    - /url: /templates/wadada-run-club-hero-maaLWRPC8Cr
+  - link "jondoescodingx":
+    - /url: /@jondoescodingx
+    - img "jondoescodingx"
+  - link "Wadada run club hero 590 95":
+    - /url: /templates/wadada-run-club-hero-maaLWRPC8Cr
+    - text: Wadada run club hero
+    - img
+    - text: "590"
+    - img
+    - button "95":
+      - img
+      - text: "95"
+  - link:
+    - /url: /templates/modern-agency-website-liquid-glass-ezmvVsZJxz8
+  - link "theskitbit":
+    - /url: /@theskitbit
+    - img "theskitbit"
+  - link "Modern Agency Website - Liquid Glass 4.2K 575":
+    - /url: /templates/modern-agency-website-liquid-glass-ezmvVsZJxz8
+    - text: Modern Agency Website - Liquid Glass
+    - img
+    - text: 4.2K
+    - img
+    - button "575":
+      - img
+      - text: "575"
+  - link:
+    - /url: /templates/sleek-landing-page-R5iD4luh3cv
+  - link "rajoninternet":
+    - /url: /@rajoninternet
+    - img "rajoninternet"
+  - link "Sleek Landing Page 103 33":
+    - /url: /templates/sleek-landing-page-R5iD4luh3cv
+    - text: Sleek Landing Page
+    - img
+    - text: "103"
+    - img
+    - button "33":
+      - img
+      - text: "33"
+  - link:
+    - /url: /templates/the-orb-RumDfOqDMPi
+  - link "chinpeerapat":
+    - /url: /@chinpeerapat
+    - img "chinpeerapat"
+  - link "The Orb 3.5K 81":
+    - /url: /templates/the-orb-RumDfOqDMPi
+    - text: The Orb
+    - img
+    - text: 3.5K
+    - img
+    - button "81":
+      - img
+      - text: "81"
+  - heading "Start building with v0" [level=2]
+  - paragraph: Go from idea to production in seconds with smart, secure infrastructure
+  - button "Get Started"
+- contentinfo:
+  - contentinfo:
+    - link "v0 logo":
+      - /url: /
+      - img "v0 logo"
+    - heading "Product" [level=2]
+    - list:
+      - listitem:
+        - link "Home":
+          - /url: /
+      - listitem:
+        - link "Enterprise":
+          - /url: /enterprise
+      - listitem:
+        - link "Pricing":
+          - /url: /pricing
+      - listitem:
+        - link "v0 for Students":
+          - /url: /students
+    - heading "Company" [level=2]
+    - list:
+      - listitem:
+        - link "Terms":
+          - /url: https://vercel.com/legal/terms
+          - text: Terms
+          - img
+      - listitem:
+        - link "AI Policy":
+          - /url: /policy
+      - listitem:
+        - link "Privacy":
+          - /url: https://vercel.com/legal/privacy-policy
+          - text: Privacy
+          - img
+      - listitem
+    - heading "Resources" [level=2]
+    - list:
+      - listitem:
+        - link "FAQs":
+          - /url: /faq
+      - listitem:
+        - link "Docs":
+          - /url: /docs
+      - listitem:
+        - link "Vercel Community":
+          - /url: https://community.vercel.com/c/v0/59
+          - text: Vercel Community
+          - img
+      - listitem:
+        - link "Vercel":
+          - /url: https://vercel.com/?utm_source=v0-site&utm_medium=banner&utm_campaign=home
+          - text: Vercel
+          - img
+    - heading "Social" [level=2]
+    - list:
+      - listitem:
+        - link "Twitter":
+          - /url: https://x.com/v0
+      - listitem:
+        - link "LinkedIn":
+          - /url: https://linkedin.com/company/vercel
+- alert
+- img

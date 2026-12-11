@@ -1,0 +1,49 @@
+{
+ "run": "run3",
+ "url_requested": "https://www.porsche.com",
+ "started_at": "2026-12-11T03:40:36.844Z",
+ "errors": [],
+ "http_status": 200,
+ "goto_ms": 1427,
+ "networkidle_reached": true,
+ "networkidle_wait_ms": 2447,
+ "url_final": "https://www.porsche.com/usa/?cs_redirect=1",
+ "orig_url": "https://www.porsche.com/usa/?cs_redirect=1",
+ "nav_attempts": [
+  {
+   "link": {
+    "href": "https://www.porsche.com/usa/",
+    "text": "Porsche.com",
+    "normHref": "https://www.porsche.com/usa"
+   },
+   "result": "click_failed:elementHandle.click: Timeout 10000ms exceeded."
+  },
+  {
+   "link": {
+    "href": "https://www.porsche.com/countries/?currentLocale=en-US&src=navigation-header&referer=https%3A%2F%2Fwww.porsche.com%2Fusa%2F%3Fcs_redirect%3D1",
+    "text": "change country or region",
+    "normHref": "https://www.porsche.com/countries?currentLocale=en-US&src=navigation-header&referer=https%3A%2F%2Fwww.porsche.com%2Fusa%2F%3Fcs_redirect%3D1"
+   },
+   "result": "click_failed:elementHandle.click: Timeout 10000ms exceeded."
+  },
+  {
+   "link": {
+    "href": "https://www.porsche.com/countries/?referer=https%3A%2F%2Fwww.porsche.com%2Fusa%2F%3Fcs_redirect%3D1&currentLocale=en-US&src=navigation-footer",
+    "text": "Change",
+    "normHref": "https://www.porsche.com/countries?referer=https%3A%2F%2Fwww.porsche.com%2Fusa%2F%3Fcs_redirect%3D1&currentLocale=en-US&src=navigation-footer"
+   },
+   "result": "click_failed:elementHandle.click: Timeout 10000ms exceeded."
+  }
+ ],
+ "nav_candidates": {
+  "eligible": 23,
+  "total": 34,
+  "skip_reasons": {
+   "cross_origin": 5,
+   "target": 6
+  },
+  "skeleton_roots": 7
+ },
+ "run3_status": "nav_click_failed",
+ "ended_at": "2026-12-11T03:41:12.860Z"
+}

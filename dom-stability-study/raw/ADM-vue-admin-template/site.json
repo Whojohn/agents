@@ -1,0 +1,16 @@
+{
+ "site_id": "ADM-vue-admin-template",
+ "url": "https://panjiachen.github.io/vue-admin-template/",
+ "group": "ADMIN",
+ "expected_tech": "vue2+element-ui",
+ "role": "admin",
+ "source": "https://github.com/PanJiaChen/vue-admin-template",
+ "sampling": "top-stars(rank=15)",
+ "candidate_pool_size": "100",
+ "pre_steps": {
+  "type": "click",
+  "selector": "button.el-button--primary",
+  "note": "账号已预填 admin/111111"
+ },
+ "notes": "stars=20330; 登录后落地 #/dashboard; 与 vue-element-admin 同作者同系列；登录页预填 admin/111111(页面写明 admin/any)，pre_steps 实测进入 #/dashboard；含 Carbon 广告"
+}

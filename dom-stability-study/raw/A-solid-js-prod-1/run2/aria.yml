@@ -1,0 +1,169 @@
+- link "Link":
+  - /url: https://play.krestianstvo.org/home?k=home&r=https://time.krestianstvo.org
+- heading "Krestianstvo SDK 4 | Playground" [level=1]
+- navigation:
+  - link "Home":
+    - /url: /
+  - link "Settings":
+    - /url: /settings
+  - link "GitHub source code":
+    - /url: https://github.com/NikolaySuslov/krestianstvo-playground
+- separator
+- iframe
+- iframe
+- iframe
+- iframe
+- heading "About" [level=2]
+- paragraph:
+  - strong: Krestianstvo SDK 4
+  - text: is the Open Source implementation of the
+  - strong:
+    - link "Croquet":
+      - /url: https://en.wikipedia.org/wiki/Croquet_OS
+  - text: application architecture in
+  - strong: Functional Reactive Paradigm
+  - text: .
+- paragraph:
+  - text: Krestianstvo SDK 4 is mainly developed using
+  - strong:
+    - link "Solid JS":
+      - /url: https://www.solidjs.com
+  - text: with the prototype in
+  - link "S.JS":
+    - /url: https://github.com/NikolaySuslov/krestianstvo-s.js
+  - text: . The applications built with Krestianstvo SDK 4 are using just Signals, Effects and reactive computations to get the original scene of Croquet's Objects with Message passing. It is minimal and distributed as a standalone ESM JavaScript module to be bundled within any
+  - strong:
+    - link "Solid JS":
+      - /url: https://www.solidjs.com
+  - text: or
+  - strong:
+    - link "Astro":
+      - /url: https://astro.build
+  - text: web applications.
+- heading "Read Documentation" [level=2]:
+  - link "Read Documentation":
+    - /url: https://docs.krestianstvo.org
+- heading "Playground Worlds" [level=2]
+- paragraph:
+  - img "image"
+- blockquote:
+  - list:
+    - listitem: All demos are collaborative worlds, just use the generated URL links or QR codes to join from other devices / web browsers
+    - listitem: This page is a world and is collaborative, just open this site in another browser tab
+    - listitem: You can insert in any portal's text fields links to the already created worlds, even linking worlds to themselves to make a recursive portals
+    - listitem: There is no 404 world, an inexistent world is also a world to start with
+    - listitem: No iFrames for portals. All objects in worlds are just pure Solid JS components - Signals and Effects
+- button "e"
+- button "hide"
+- strong: Selo
+- text: "World: demo1 ID: 64929892-a822-57fb-9de1-877193eda95a Reflector: https://time.krestianstvo.org Virtual Time:"
+- strong: "30.23"
+- text: "Clients:"
+- strong: reco6ln60v
+- strong: Debug
+- text: "Deep: 1"
+- button "Show state"
+- link "Link":
+  - /url: https://play.krestianstvo.org/demo1?k=64929892-a822-57fb-9de1-877193eda95a&r=https://time.krestianstvo.org&d=2
+- text: "My Avatar control:"
+- button "Random color"
+- button "Play animation"
+- text: "id: reco6ln60v x: 0.000 y: 0.000 Angle: 0 Scale: 1.000 Color: #9831B7"
+- button "New Selo"
+- button "New Counter"
+- button "New App"
+- button "New Portal"
+- button "New App Portal"
+- text: Counter
+- textbox "enter text": Counter
+- button "-"
+- text: "0"
+- button "+"
+- button "Start"
+- text: Portal
+- 'textbox "enter url or world name like: k, painter, demo1, rapier, grid, fiber"'
+- text: App
+- 'textbox "enter world name like: k, painter, demo1, rapier, grid, fiber, simple"'
+- navigation:
+  - link "Toolbox":
+    - /url: /k
+    - strong: Toolbox
+  - text: (world that support serialization & restore of Portals with JSON files, tools for creation, collaborative markdown and more...)
+  - iframe
+  - separator
+  - link "Markdown Editor":
+    - /url: /editor
+  - link "Code Mirror":
+    - /url: /code
+  - link "Portals 3D (worlds)":
+    - /url: /3d
+  - link "Portals 3D (mirror)":
+    - /url: /3d?p=mirror0.2
+  - link "Portals 3D (mirrors)":
+    - /url: /3d-2
+  - link "Hello world!":
+    - /url: /simple
+  - link "World with counter and portals":
+    - /url: /demo1
+  - 'link "RapierJS world: cross-platform determinism"':
+    - /url: /rapier
+  - 'link "MultiPixel: Recursive ThreeJS world"':
+    - /url: /multi
+  - 'link "Pixel: ThreeJS world ready for multipixel"':
+    - /url: /pixel
+  - link "SolidJS Fiber / ThreeJS world":
+    - /url: /fiber
+  - link "Paint canvas":
+    - /url: /painter
+  - link "Recursive Selo":
+    - /url: /demo3
+  - link "Recursive World app in single Selo":
+    - /url: /demo2
+  - link "Recursive World app in multi-local Selos":
+    - /url: /demo4
+  - 'link "Grid 1: world with 1 portal"':
+    - /url: /grid?p=1
+  - 'link "Grid 4: world with 4 portals"':
+    - /url: /grid?p=4
+  - link "404 world":
+    - /url: /errorworld
+  - link "Counter object as world":
+    - /url: /counter
+  - 'link "Portal example from Docs: Recursive World"':
+    - /url: /rworld
+  - 'link "Portal example from Docs: Recursive Selo"':
+    - /url: /rselo
+  - link "Prototype World on S.js":
+    - /url: https://krestianstvo.org/s
+- separator
+- heading "Open Source" [level=2]
+- code: npm install krestianstvo --save
+- paragraph: "Publicly available running reflector servers:"
+- list:
+  - listitem: https://time.krestianstvo.org
+- paragraph: "The source code:"
+- list:
+  - listitem:
+    - text: "Playground:"
+    - link "GitHub":
+      - /url: https://github.com/NikolaySuslov/krestianstvo-playground
+  - listitem:
+    - text: "Core library on Solid JS:"
+    - link "GitHub":
+      - /url: https://github.com/NikolaySuslov/krestianstvo
+  - listitem:
+    - text: "Prototype on S.js:"
+    - link "GitHub":
+      - /url: https://github.com/NikolaySuslov/krestianstvo-s.js
+  - listitem:
+    - text: "Reflector server:"
+    - link "GitHub":
+      - /url: https://github.com/NikolaySuslov/lcs-reflector
+  - listitem:
+    - text: "Docs site built with Astro:"
+    - link "GitHub":
+      - /url: https://github.com/NikolaySuslov/krestianstvo-docs
+- separator
+- link "Krestianstvo.org":
+  - /url: https://www.krestianstvo.org
+- text: "| 2022"

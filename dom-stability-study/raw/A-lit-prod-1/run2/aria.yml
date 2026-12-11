@@ -1,0 +1,91 @@
+- link "Skip to content":
+  - /url: "#_top"
+- banner:
+  - link "Gramps Web":
+    - /url: /
+  - button "Search": Ctrl K
+  - link "GitHub":
+    - /url: https://github.com/gramps-project/gramps-web
+  - text: Select theme
+  - combobox "Select theme":
+    - option "Dark"
+    - option "Light"
+    - option "Auto" [selected]
+  - text: Select language
+  - combobox "Select language":
+    - option "English" [selected]
+    - option "Deutsch"
+    - option "Français"
+    - option "Español"
+    - option "简体中文"
+    - option "Tiếng Việt"
+    - option "Türkçe"
+    - option "Русский"
+    - option "Português"
+    - option "日本語"
+    - option "Dansk"
+    - option "Suomi"
+    - option "Italiano"
+    - option "Українська"
+  - navigation "Sections":
+    - list:
+      - listitem:
+        - link "Features":
+          - /url: /features/
+      - listitem:
+        - link "Blog":
+          - /url: /blog/
+      - listitem:
+        - link "Install/Setup":
+          - /url: /install_setup/setup/
+      - listitem:
+        - link "Administration":
+          - /url: /administration/admin/
+      - listitem:
+        - link "User Guide":
+          - /url: /user-guide/
+      - listitem:
+        - link "Developers":
+          - /url: /development/dev/
+      - listitem:
+        - link "Contribute":
+          - /url: /contribute/contribute/
+      - listitem:
+        - link "Get Help":
+          - /url: /help/help/
+- main:
+  - 'link "New November 2026: a fresh look, an AI assistant that edits your tree, and more"':
+    - /url: /blog/2026/11/18/gramps-web-november-2026/
+  - heading "Gramps Web" [level=1]
+  - paragraph: The free, open-source web app for building family trees together. Compatible with Gramps Desktop, and your data stays under your control.
+  - link "Try the demo":
+    - /url: https://demo.grampsweb.org/
+  - link "Installation guide":
+    - /url: /install_setup/setup/
+  - paragraph:
+    - text: "Demo login:"
+    - code: owner
+    - text: /
+    - code: owner
+  - img "Gramps Web"
+  - heading "Learn more" [level=2]
+  - link "Gramps Web Features Overview Explore the powerful features that make Gramps Web the ideal tool for collaborative family history research.":
+    - /url: /features/
+  - link "User Guide Discover how to navigate and use Gramps Web for documenting your family history.":
+    - /url: /user-guide/
+  - link "Install and Setup Information Get started with step-by-step instructions for installing and configuring Gramps Web.":
+    - /url: /install_setup/setup/
+  - link "Web Administrator's Guide Learn how to manage and maintain a Gramps Web instance with ease.":
+    - /url: /administration/admin/
+  - link "Developer Documentation Dive into the codebase, API documentation, and technical details for extending Gramps Web.":
+    - /url: /development/dev/
+  - link "Get help Ask questions in the forum or report a problem.":
+    - /url: /help/help/
+  - heading "What's new" [level=2]
+  - 'link "November 18, 2026 November 2026: a fresh look, an AI assistant that edits your tree, and more A refreshed look, an AI assistant that can edit your tree, easier editing, and a server that needs a third of the memory."':
+    - /url: /blog/2026/11/18/gramps-web-november-2026/
+  - link "All posts":
+    - /url: /blog/
+  - heading "Community" [level=2]
+  - link "Forum Questions, ideas, feedback? Discuss Gramps Web in the forum.":
+    - /url: https://gramps.discourse.group/c/gramps-web/

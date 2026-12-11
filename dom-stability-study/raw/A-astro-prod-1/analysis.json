@@ -1,0 +1,727 @@
+{
+ "analysis_version": 1,
+ "site_id": "A-astro-prod-1",
+ "url": "https://www.porsche.com",
+ "group": "A",
+ "status": "ok",
+ "run3_status": "nav_click_failed",
+ "runs": {
+  "run1": {
+   "page": {
+    "cls": {
+     "elements": 1105,
+     "elements_with_class": 714,
+     "tokens_inst": 1207,
+     "tokens_uniq": 305,
+     "hash_inst": 324,
+     "hash_inst_ratio": 0.26843413421706713,
+     "hash_uniq": 136,
+     "hash_uniq_ratio": 0.4459016393442623,
+     "library_inst": 199,
+     "library_inst_ratio": 0.16487158243579123,
+     "library_uniq": 1,
+     "library_uniq_ratio": 0.003278688524590164,
+     "atomic_inst": 207,
+     "atomic_inst_ratio": 0.17149958574979288,
+     "atomic_uniq": 78,
+     "atomic_uniq_ratio": 0.25573770491803277,
+     "semantic_inst": 477,
+     "semantic_inst_ratio": 0.3951946975973488,
+     "semantic_uniq": 90,
+     "semantic_uniq_ratio": 0.29508196721311475,
+     "subrules": {
+      "semantic:other": 477,
+      "hash:cssmod-webpack": 324,
+      "library:stencil": 199,
+      "atomic:tw-value": 65,
+      "atomic:tw-keyword": 61,
+      "atomic:tw-prefix-keyword": 45,
+      "atomic:variant": 27,
+      "atomic:bs/vuetify/quasar-util": 9
+     }
+    },
+    "id": {
+     "elements_with_id": 24,
+     "auto": 0,
+     "semantic": 24,
+     "auto_ratio": 0,
+     "semantic_ratio": 1,
+     "subrules": {
+      "semantic:other": 20,
+      "semantic:counter-suffix": 4
+     }
+    },
+    "inter": {
+     "visible": 104,
+     "invisible": 8,
+     "standard": 83,
+     "fake_buttons": 21,
+     "ax_known": 104,
+     "ax_ignored": 101,
+     "ax_ignored_reasons": {
+      "activeModalDialog": 85,
+      "ariaHiddenElement": 16
+     },
+     "fake_ratio": 0.20192307692307693,
+     "testid_ratio": 0.028846153846153848,
+     "testid_ext_ratio": 0.028846153846153848,
+     "named_ratio": 0.028846153846153848,
+     "btnlink": 3,
+     "btnlink_nameless": 0,
+     "btnlink_nameless_ratio": 0,
+     "nameless_btnlink_of_interactive": 0,
+     "fake_generic": 21,
+     "fake_generic_ratio": 0.20192307692307693,
+     "id_ratio": 0.009615384615384616,
+     "nonauto_id_ratio": 0.009615384615384616,
+     "nonhash_class_ratio": 0.6923076923076923,
+     "semantic_class_ratio": 0.6923076923076923,
+     "any_class_ratio": 0.7788461538461539,
+     "links": 73,
+     "link_href_ratio": 1,
+     "shadow_ratio": 0.9134615384615384,
+     "namesrc_aria-label": 0,
+     "namesrc_aria-labelledby": 0,
+     "namesrc_contents": 1,
+     "namesrc_title": 0,
+     "namesrc_alt": 0,
+     "namesrc_label": 0,
+     "namesrc_placeholder": 0,
+     "namesrc_value/implicit": 0,
+     "namesrc_other": 0,
+     "namesrc_raw": {
+      "contents": 3
+     }
+    }
+   },
+   "skel": {
+    "cls": {
+     "elements": 448,
+     "elements_with_class": 336,
+     "tokens_inst": 658,
+     "tokens_uniq": 137,
+     "hash_inst": 149,
+     "hash_inst_ratio": 0.22644376899696048,
+     "hash_uniq": 35,
+     "hash_uniq_ratio": 0.25547445255474455,
+     "library_inst": 100,
+     "library_inst_ratio": 0.1519756838905775,
+     "library_uniq": 1,
+     "library_uniq_ratio": 0.0072992700729927005,
+     "atomic_inst": 161,
+     "atomic_inst_ratio": 0.24468085106382978,
+     "atomic_uniq": 57,
+     "atomic_uniq_ratio": 0.41605839416058393,
+     "semantic_inst": 248,
+     "semantic_inst_ratio": 0.3768996960486322,
+     "semantic_uniq": 44,
+     "semantic_uniq_ratio": 0.32116788321167883,
+     "subrules": {
+      "semantic:other": 248,
+      "hash:cssmod-webpack": 149,
+      "library:stencil": 100,
+      "atomic:tw-keyword": 51,
+      "atomic:tw-value": 50,
+      "atomic:tw-prefix-keyword": 37,
+      "atomic:variant": 23
+     }
+    },
+    "id": {
+     "elements_with_id": 0,
+     "auto": 0,
+     "semantic": 0,
+     "auto_ratio": null,
+     "semantic_ratio": null,
+     "subrules": {}
+    },
+    "inter": {
+     "visible": 43,
+     "invisible": 0,
+     "standard": 36,
+     "fake_buttons": 7,
+     "ax_known": 43,
+     "ax_ignored": 43,
+     "ax_ignored_reasons": {
+      "activeModalDialog": 38,
+      "ariaHiddenElement": 5
+     },
+     "fake_ratio": 0.16279069767441862,
+     "testid_ratio": 0,
+     "testid_ext_ratio": 0,
+     "named_ratio": 0,
+     "btnlink": 0,
+     "btnlink_nameless": 0,
+     "btnlink_nameless_ratio": null,
+     "nameless_btnlink_of_interactive": 0,
+     "fake_generic": 7,
+     "fake_generic_ratio": 0.16279069767441862,
+     "id_ratio": 0,
+     "nonauto_id_ratio": 0,
+     "nonhash_class_ratio": 0.8837209302325582,
+     "semantic_class_ratio": 0.8837209302325582,
+     "any_class_ratio": 1,
+     "links": 34,
+     "link_href_ratio": 1,
+     "shadow_ratio": 0.8837209302325582,
+     "namesrc_aria-label": null,
+     "namesrc_aria-labelledby": null,
+     "namesrc_contents": null,
+     "namesrc_title": null,
+     "namesrc_alt": null,
+     "namesrc_label": null,
+     "namesrc_placeholder": null,
+     "namesrc_value/implicit": null,
+     "namesrc_other": null,
+     "namesrc_raw": {}
+    }
+   },
+   "ax_method": "cdp",
+   "skeleton": {
+    "roots": [
+     {
+      "rule": "landmark:header",
+      "tag": "header",
+      "c": "p-header grid-template bg-fade-to-b-dark h-18 sm:h-37",
+      "ic": 4
+     },
+     {
+      "rule": "class:layout",
+      "tag": "div",
+      "c": "CarRange__layout__cb8da",
+      "ic": 11
+     },
+     {
+      "rule": "class:nav",
+      "tag": "pnav-current-region",
+      "c": "sc-pnav-current-region-h hydrated",
+      "ic": 2
+     },
+     {
+      "rule": "class:nav",
+      "tag": "pnav-contact",
+      "c": "sc-pnav-contact-h hydrated",
+      "ic": 2
+     },
+     {
+      "rule": "class:nav",
+      "tag": "pnav-further-links",
+      "c": "sc-pnav-further-links-h hydrated",
+      "ic": 7
+     },
+     {
+      "rule": "class:nav",
+      "tag": "pnav-further-links",
+      "c": "sc-pnav-further-links-h hydrated",
+      "ic": 5
+     },
+     {
+      "rule": "class:nav",
+      "tag": "pnav-social-media",
+      "c": "sc-pnav-social-media-h hydrated",
+      "ic": 12
+     }
+    ],
+    "guards": [],
+    "rules": [
+     "class:layout",
+     "class:nav",
+     "landmark:header"
+    ],
+    "interactive_share": 0.41346153846153844,
+    "elements": 448
+   },
+   "counts": {
+    "elements": 1105,
+    "shadowRoots": 204,
+    "iframes": 0,
+    "svgInternalSkipped": 24,
+    "truncated": false,
+    "closedShadowHint": 3
+   },
+   "doc_h": 8223,
+   "meta": {
+    "networkidle_reached": true,
+    "http_status": 200,
+    "screenshot_mode": "viewport(doc_h>8000)",
+    "url_final": "https://www.porsche.com/usa/?cs_redirect=1",
+    "ax_missing": 0
+   }
+  },
+  "run2": {
+   "page": {
+    "cls": {
+     "elements": 1105,
+     "elements_with_class": 714,
+     "tokens_inst": 1207,
+     "tokens_uniq": 305,
+     "hash_inst": 324,
+     "hash_inst_ratio": 0.26843413421706713,
+     "hash_uniq": 136,
+     "hash_uniq_ratio": 0.4459016393442623,
+     "library_inst": 199,
+     "library_inst_ratio": 0.16487158243579123,
+     "library_uniq": 1,
+     "library_uniq_ratio": 0.003278688524590164,
+     "atomic_inst": 207,
+     "atomic_inst_ratio": 0.17149958574979288,
+     "atomic_uniq": 78,
+     "atomic_uniq_ratio": 0.25573770491803277,
+     "semantic_inst": 477,
+     "semantic_inst_ratio": 0.3951946975973488,
+     "semantic_uniq": 90,
+     "semantic_uniq_ratio": 0.29508196721311475,
+     "subrules": {
+      "semantic:other": 477,
+      "hash:cssmod-webpack": 324,
+      "library:stencil": 199,
+      "atomic:tw-value": 65,
+      "atomic:tw-keyword": 61,
+      "atomic:tw-prefix-keyword": 45,
+      "atomic:variant": 27,
+      "atomic:bs/vuetify/quasar-util": 9
+     }
+    },
+    "id": {
+     "elements_with_id": 24,
+     "auto": 0,
+     "semantic": 24,
+     "auto_ratio": 0,
+     "semantic_ratio": 1,
+     "subrules": {
+      "semantic:other": 20,
+      "semantic:counter-suffix": 4
+     }
+    },
+    "inter": {
+     "visible": 101,
+     "invisible": 11,
+     "standard": 80,
+     "fake_buttons": 21,
+     "ax_known": 101,
+     "ax_ignored": 98,
+     "ax_ignored_reasons": {
+      "activeModalDialog": 83,
+      "ariaHiddenElement": 15
+     },
+     "fake_ratio": 0.2079207920792079,
+     "testid_ratio": 0.019801980198019802,
+     "testid_ext_ratio": 0.019801980198019802,
+     "named_ratio": 0.0297029702970297,
+     "btnlink": 3,
+     "btnlink_nameless": 0,
+     "btnlink_nameless_ratio": 0,
+     "nameless_btnlink_of_interactive": 0,
+     "fake_generic": 21,
+     "fake_generic_ratio": 0.2079207920792079,
+     "id_ratio": 0,
+     "nonauto_id_ratio": 0,
+     "nonhash_class_ratio": 0.693069306930693,
+     "semantic_class_ratio": 0.693069306930693,
+     "any_class_ratio": 0.7722772277227723,
+     "links": 72,
+     "link_href_ratio": 1,
+     "shadow_ratio": 0.9207920792079208,
+     "namesrc_aria-label": 0,
+     "namesrc_aria-labelledby": 0,
+     "namesrc_contents": 1,
+     "namesrc_title": 0,
+     "namesrc_alt": 0,
+     "namesrc_label": 0,
+     "namesrc_placeholder": 0,
+     "namesrc_value/implicit": 0,
+     "namesrc_other": 0,
+     "namesrc_raw": {
+      "contents": 3
+     }
+    }
+   },
+   "skel": {
+    "cls": {
+     "elements": 448,
+     "elements_with_class": 336,
+     "tokens_inst": 658,
+     "tokens_uniq": 137,
+     "hash_inst": 149,
+     "hash_inst_ratio": 0.22644376899696048,
+     "hash_uniq": 35,
+     "hash_uniq_ratio": 0.25547445255474455,
+     "library_inst": 100,
+     "library_inst_ratio": 0.1519756838905775,
+     "library_uniq": 1,
+     "library_uniq_ratio": 0.0072992700729927005,
+     "atomic_inst": 161,
+     "atomic_inst_ratio": 0.24468085106382978,
+     "atomic_uniq": 57,
+     "atomic_uniq_ratio": 0.41605839416058393,
+     "semantic_inst": 248,
+     "semantic_inst_ratio": 0.3768996960486322,
+     "semantic_uniq": 44,
+     "semantic_uniq_ratio": 0.32116788321167883,
+     "subrules": {
+      "semantic:other": 248,
+      "hash:cssmod-webpack": 149,
+      "library:stencil": 100,
+      "atomic:tw-keyword": 51,
+      "atomic:tw-value": 50,
+      "atomic:tw-prefix-keyword": 37,
+      "atomic:variant": 23
+     }
+    },
+    "id": {
+     "elements_with_id": 0,
+     "auto": 0,
+     "semantic": 0,
+     "auto_ratio": null,
+     "semantic_ratio": null,
+     "subrules": {}
+    },
+    "inter": {
+     "visible": 43,
+     "invisible": 0,
+     "standard": 36,
+     "fake_buttons": 7,
+     "ax_known": 43,
+     "ax_ignored": 43,
+     "ax_ignored_reasons": {
+      "activeModalDialog": 38,
+      "ariaHiddenElement": 5
+     },
+     "fake_ratio": 0.16279069767441862,
+     "testid_ratio": 0,
+     "testid_ext_ratio": 0,
+     "named_ratio": 0,
+     "btnlink": 0,
+     "btnlink_nameless": 0,
+     "btnlink_nameless_ratio": null,
+     "nameless_btnlink_of_interactive": 0,
+     "fake_generic": 7,
+     "fake_generic_ratio": 0.16279069767441862,
+     "id_ratio": 0,
+     "nonauto_id_ratio": 0,
+     "nonhash_class_ratio": 0.8837209302325582,
+     "semantic_class_ratio": 0.8837209302325582,
+     "any_class_ratio": 1,
+     "links": 34,
+     "link_href_ratio": 1,
+     "shadow_ratio": 0.8837209302325582,
+     "namesrc_aria-label": null,
+     "namesrc_aria-labelledby": null,
+     "namesrc_contents": null,
+     "namesrc_title": null,
+     "namesrc_alt": null,
+     "namesrc_label": null,
+     "namesrc_placeholder": null,
+     "namesrc_value/implicit": null,
+     "namesrc_other": null,
+     "namesrc_raw": {}
+    }
+   },
+   "ax_method": "cdp",
+   "skeleton": {
+    "roots": [
+     {
+      "rule": "landmark:header",
+      "tag": "header",
+      "c": "p-header grid-template bg-fade-to-b-dark h-18 sm:h-37",
+      "ic": 4
+     },
+     {
+      "rule": "class:layout",
+      "tag": "div",
+      "c": "CarRange__layout__cb8da",
+      "ic": 11
+     },
+     {
+      "rule": "class:nav",
+      "tag": "pnav-current-region",
+      "c": "sc-pnav-current-region-h hydrated",
+      "ic": 2
+     },
+     {
+      "rule": "class:nav",
+      "tag": "pnav-contact",
+      "c": "sc-pnav-contact-h hydrated",
+      "ic": 2
+     },
+     {
+      "rule": "class:nav",
+      "tag": "pnav-further-links",
+      "c": "sc-pnav-further-links-h hydrated",
+      "ic": 7
+     },
+     {
+      "rule": "class:nav",
+      "tag": "pnav-further-links",
+      "c": "sc-pnav-further-links-h hydrated",
+      "ic": 5
+     },
+     {
+      "rule": "class:nav",
+      "tag": "pnav-social-media",
+      "c": "sc-pnav-social-media-h hydrated",
+      "ic": 12
+     }
+    ],
+    "guards": [],
+    "rules": [
+     "class:layout",
+     "class:nav",
+     "landmark:header"
+    ],
+    "interactive_share": 0.42574257425742573,
+    "elements": 448
+   },
+   "counts": {
+    "elements": 1105,
+    "shadowRoots": 204,
+    "iframes": 0,
+    "svgInternalSkipped": 24,
+    "truncated": false,
+    "closedShadowHint": 3
+   },
+   "doc_h": 7813,
+   "meta": {
+    "networkidle_reached": true,
+    "http_status": 200,
+    "screenshot_mode": "fullpage",
+    "url_final": "https://www.porsche.com/usa/?cs_redirect=1",
+    "ax_missing": 0
+   }
+  }
+ },
+ "tech": {
+  "techs": [
+   {
+    "id": "vue3",
+    "category": "framework",
+    "evidence": {
+     "app_roots": 8,
+     "data_v_nodes": 1
+    },
+    "version": "3.5.45",
+    "coverage": 0.381
+   },
+   {
+    "id": "lit",
+    "category": "framework",
+    "evidence": {
+     "litElementVersions": [
+      "4.2.1"
+     ],
+     "litHtmlVersions": [
+      "3.3.1"
+     ],
+     "reactiveElementVersions": [
+      "2.1.1"
+     ]
+    },
+    "coverage": 0.681
+   },
+   {
+    "id": "web-components",
+    "category": "framework",
+    "evidence": {
+     "defined_custom_elements": 225,
+     "open_shadow_roots": 204
+    }
+   },
+   {
+    "id": "stencil",
+    "category": "framework",
+    "evidence": {
+     "hydrated_class": 199
+    }
+   },
+   {
+    "id": "astro",
+    "category": "meta-framework",
+    "evidence": {
+     "islands": 16,
+     "data_astro_cid": 6,
+     "res_astro": 63,
+     "generator": "Astro v7.4.11"
+    }
+   },
+   {
+    "id": "nextjs",
+    "category": "meta-framework",
+    "evidence": {
+     "res_next": 1,
+     "__NEXT_DATA__": false,
+     "__next_f": false,
+     "id___next": 0
+    },
+    "router": "unknown",
+    "version": null
+   },
+   {
+    "id": "generator:astro",
+    "category": "generator",
+    "evidence": {
+     "meta_generator": "Astro v7.4.11"
+    }
+   },
+   {
+    "id": "css-modules",
+    "category": "styling",
+    "evidence": {
+     "cssmod-webpack": 324
+    }
+   },
+   {
+    "id": "sass/less/stylus",
+    "category": "styling",
+    "evidence": {},
+    "status": "undetectable"
+   }
+  ],
+  "tokenTotals": {
+   "total": 1207,
+   "unique": 305,
+   "tailwindish": 163
+  },
+  "signals": [
+   "vue-any",
+   "webcomponents"
+  ]
+ },
+ "tech_run": "run1",
+ "class_ctx": {
+  "libs": [
+   "stencil",
+   "vue-router"
+  ],
+  "atomicSite": false
+ },
+ "stability": {
+  "r1_r2": {
+   "skel_all": {
+    "n_a": 448,
+    "n_b": 448,
+    "matched": 448,
+    "align_ratio": 1,
+    "align_ratio_b": 1,
+    "ambiguous_ratio": 0.6607142857142857,
+    "id_change_rate": null,
+    "id_pairs": 0,
+    "class_elem_change_rate": 0,
+    "class_token_change_rate": 0,
+    "class_pairs": 336,
+    "aria_elem_change_rate": 0,
+    "aria_attr_change_rate": 0,
+    "aria_pairs": 32,
+    "data_elem_change_rate": 0,
+    "data_attr_change_rate": 0,
+    "data_pairs": 8,
+    "datav_elem_change_rate": null,
+    "datav_pairs": 0,
+    "name_change_rate": 0,
+    "name_pairs": 43,
+    "class_hash_token_change_rate": 0,
+    "class_hash_token_pairs": 149,
+    "class_library_token_change_rate": 0,
+    "class_library_token_pairs": 100,
+    "class_atomic_token_change_rate": 0,
+    "class_atomic_token_pairs": 161,
+    "class_semantic_token_change_rate": 0,
+    "class_semantic_token_pairs": 248,
+    "id_auto_change_rate": null,
+    "id_auto_pairs": 0,
+    "id_semantic_change_rate": null,
+    "id_semantic_pairs": 0,
+    "examples": []
+   },
+   "skel_inter": {
+    "n_a": 43,
+    "n_b": 43,
+    "matched": 43,
+    "align_ratio": 1,
+    "align_ratio_b": 1,
+    "ambiguous_ratio": 0.3953488372093023,
+    "id_change_rate": null,
+    "id_pairs": 0,
+    "class_elem_change_rate": 0,
+    "class_token_change_rate": 0,
+    "class_pairs": 43,
+    "aria_elem_change_rate": 0,
+    "aria_attr_change_rate": 0,
+    "aria_pairs": 7,
+    "data_elem_change_rate": null,
+    "data_attr_change_rate": null,
+    "data_pairs": 0,
+    "datav_elem_change_rate": null,
+    "datav_pairs": 0,
+    "name_change_rate": 0,
+    "name_pairs": 43,
+    "class_hash_token_change_rate": 0,
+    "class_hash_token_pairs": 5,
+    "class_library_token_change_rate": null,
+    "class_library_token_pairs": 0,
+    "class_atomic_token_change_rate": 0,
+    "class_atomic_token_pairs": 14,
+    "class_semantic_token_change_rate": 0,
+    "class_semantic_token_pairs": 48,
+    "id_auto_change_rate": null,
+    "id_auto_pairs": 0,
+    "id_semantic_change_rate": null,
+    "id_semantic_pairs": 0,
+    "examples": []
+   },
+   "page_inter": {
+    "n_a": 104,
+    "n_b": 101,
+    "matched": 100,
+    "align_ratio": 0.9615384615384616,
+    "align_ratio_b": 0.9900990099009901,
+    "ambiguous_ratio": 0.56,
+    "id_change_rate": null,
+    "id_pairs": 0,
+    "class_elem_change_rate": 0,
+    "class_token_change_rate": 0,
+    "class_pairs": 77,
+    "aria_elem_change_rate": 0,
+    "aria_attr_change_rate": 0,
+    "aria_pairs": 26,
+    "data_elem_change_rate": 0,
+    "data_attr_change_rate": 0,
+    "data_pairs": 2,
+    "datav_elem_change_rate": null,
+    "datav_pairs": 0,
+    "name_change_rate": 0.02,
+    "name_pairs": 100,
+    "class_hash_token_change_rate": 0,
+    "class_hash_token_pairs": 11,
+    "class_library_token_change_rate": null,
+    "class_library_token_pairs": 0,
+    "class_atomic_token_change_rate": 0,
+    "class_atomic_token_pairs": 14,
+    "class_semantic_token_change_rate": 0,
+    "class_semantic_token_pairs": 79,
+    "id_auto_change_rate": null,
+    "id_auto_pairs": 0,
+    "id_semantic_change_rate": null,
+    "id_semantic_pairs": 0,
+    "examples": []
+   },
+   "aria_diff": {
+    "lines_a": 249,
+    "lines_b": 236,
+    "edits": 23,
+    "changed_line_ratio": 0.04742268041237113
+   },
+   "ai_refs": {
+    "refs_a": 290,
+    "refs_b": 270,
+    "matched": 267,
+    "align_ratio": 0.9206896551724137,
+    "same_ref_ratio": 0.48314606741573035,
+    "interactive_refs_a": 85,
+    "interactive_matched": 81,
+    "interactive_align_ratio": 0.9529411764705882,
+    "interactive_same_ref_ratio": 0.3333333333333333,
+    "max_ref_a": 791,
+    "max_ref_b": 757
+   }
+  }
+ }
+}

@@ -1,0 +1,189 @@
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - link "PJB Back to top":
+    - /url: "#hero"
+  - navigation "Primary":
+    - link "Approach":
+      - /url: "#philosophy"
+    - link "Expertise":
+      - /url: "#skills"
+    - link "AI":
+      - /url: "#ai"
+    - link "About":
+      - /url: "#about"
+    - link "Selected work":
+      - /url: "#work"
+  - link "Let’s talk":
+    - /url: "#contact"
+- main:
+  - paragraph: Full-stack software engineer
+  - paragraph: I build software where small mistakes are expensive.
+  - paragraph:
+    - text: At
+    - strong: IBM
+    - text: ", I work on payment software used by banks. On my own, I design and ship complete products, with a focus on"
+    - strong: performance
+    - text: ","
+    - strong: accessibility
+    - text: and code that stays
+    - strong: maintainable
+    - text: .
+  - term: Currently
+  - definition: Software Engineer, IBM
+  - term: Education
+  - definition: BSc (Hons) CompSci, Durham University
+  - term: Based in
+  - definition: Krakow, PL
+  - link "See selected work":
+    - /url: "#work"
+  - link "Get in touch":
+    - /url: "#contact"
+  - paragraph: Focus
+  - list:
+    - listitem:
+      - link "Payments & ISO 20022 Message entry and repair for IBM Financial Transaction Manager, where every field has to be exactly right.":
+        - /url: "#skills"
+    - listitem:
+      - 'link "Complete products From the data model to production: storefronts, booking systems and an open-source SaaS foundation."':
+        - /url: "#skills"
+    - listitem:
+      - link "AI-assisted engineering AI agents in daily work, inside a harness of tests, guardrails and review, so speed never costs quality.":
+        - /url: "#skills"
+  - heading "Piotr J. Borowiecki" [level=1]
+  - heading "Where precision isn’t optional." [level=2]
+  - img "Piotr J. Borowiecki seated at a boardroom table beside floor-to-ceiling windows, a closed laptop and notebook in front of him"
+  - text: Location Krakow, PL
+  - article
+  - paragraph: How I work
+  - list:
+    - listitem
+    - listitem
+    - listitem
+  - term: Education
+  - definition: BSc (Hons) CompSci
+  - definition: Durham University, UK
+  - term: Experience
+  - definition: 4+ years
+  - definition: Currently at IBM
+  - term: Codebases
+  - definition:
+    - link "GitHub":
+      - /url: https://github.com/pjborowiecki
+  - term: Network
+  - definition:
+    - link "LinkedIn":
+      - /url: https://www.linkedin.com/in/pjborowiecki
+  - img "Piotr J. Borowiecki holding a marker beside a whiteboard covered in a hand-drawn system diagram"
+  - paragraph: Approach
+  - heading "Complexity is expensive. Clarity compounds." [level=2]
+  - 'img "An architecture diagram that starts as a tangle of direct calls into one shared database, with seven open findings, and resolves into clean layers: clients, edge, domains that each own their data, an event bus, downstream consumers and a shared platform, with no open findings."': "Clients Edge Domains Events Downstream Platform Event bus Outbox, retries, idempotency Observability Traces, metrics, alerts CI/CD Tests gate every merge Infrastructure as code Reproducible environments Sync call Event Domain boundary External Web app Storefront, back office Mobile app iOS, Android Partner API Versioned, documented CDN · WAF Caching, TLS, filtering API gateway Auth, rate limits, routing Identity Sessions, roles Orders Cart, checkout Payments Charges, refunds Catalog Products, stock AI gateway Guardrails, evals Users Orders Ledger Products Vectors Notifications Email, push Analytics Warehouse, reports Payment provider External Search index Read model LLM provider External Shared database Legacy admin Cron scripts CSV exports 1 Shared database 2 No API boundary 3 Circular dependency 4 LLM keys in three services 5 No clear owner 6 Undocumented cron jobs 7 No tracing, no tests As-is Target Open findings: 7"
+  - heading "What I bring to a team." [level=2]
+  - article:
+    - text: At IBM
+    - heading "Payments & Financial Data" [level=3]
+    - paragraph: Message entry and repair for Financial Transaction Manager, across the interface and the backend-for-frontend, where payment data has to be exactly right.
+    - list:
+      - listitem: "ISO 20022 messages: pain.001, pacs.008, pacs.009"
+      - listitem: Repair of payments that failed processing
+      - listitem: XML ⇄ JSON parsing, validation and mapping
+      - listitem: Time zones and locale-aware formatting
+      - listitem: Large forms with standard-driven validation
+  - article:
+    - text: Enterprise scale
+    - heading "Data-Heavy Interfaces" [level=3]
+    - paragraph: Tables, filters and multi-section forms that stay fast, accessible and maintainable with real data, in a codebase built to last for years.
+    - list:
+      - listitem: Core data table rebuilt on TanStack Table
+      - listitem: "Design systems: Carbon, shadcn, React Aria"
+      - listitem: Accessibility to WCAG
+      - listitem: Performance on the critical path
+      - listitem: One shared approach, not screen-by-screen fixes
+  - article:
+    - text: Freelance and open source
+    - heading "Full-Stack Product Engineering" [level=3]
+    - paragraph: "Complete products as the sole engineer: requirements, data model, backend, interface, deployment and support."
+    - list:
+      - listitem: SaaS platforms and web applications
+      - listitem: E-commerce storefronts and back offices
+      - listitem: Booking and checkout flows
+      - listitem: Auth and billing integrations
+      - listitem: Serverless on Cloudflare Workers
+  - article:
+    - text: Daily practice
+    - heading "AI-Assisted Engineering & ML" [level=3]
+    - paragraph: AI coding agents every day, within enterprise standards for review, security and quality. Machine learning with PyTorch goes back to my degree.
+    - list:
+      - listitem: Agentic development with guardrails
+      - listitem: "Harnesses: tests, evaluations, review loops"
+      - listitem: Deep learning and reinforcement learning
+      - listitem: Probabilistic time-series forecasting
+      - listitem: Judging what to keep and what to discard
+  - heading "Core Technologies" [level=3]
+  - text: TypeScript React TanStack Node.js Bun Go Python Java PostgreSQL Cloudflare Workers
+  - heading "Practices" [level=3]
+  - text: ISO 20022 Accessibility (WCAG) i18n and time zones Vitest and Playwright WebSockets Auth and billing XML ⇄ JSON mapping Agentic development
+  - paragraph: AI in practice
+  - heading "Output is cheap now. Judgment isn’t." [level=2]
+  - paragraph: I work with AI coding agents every day, within enterprise standards at IBM and in my own projects. The results depend less on the model than on what surrounds it.
+  - img "A bundle of tangled strands labelled AI output passes through three gates, guardrails, harness and judgment. Most strands stop at a gate, and a few clean parallel lines reach production.": Guardrails Harness Judgment AI output Production
+  - img "Piotr J. Borowiecki standing in a navy suit, one hand in his pocket, against a dark studio backdrop"
+  - heading "Most of my work is handling complexity." [level=2]
+  - heading "Selected projects" [level=2]
+  - heading "MarteBizuteria.pl" [level=3]
+  - 'img "MarteBizuteria.pl: Premium e-commerce platform for a Polish jewellery brand"'
+  - 'button "Read case study: MarteBizuteria.pl"'
+  - heading "SaaSyLand.com" [level=3]
+  - 'img "SaaSyLand.com: Production-ready SaaS foundation that saves teams hundreds of hours"'
+  - 'button "Read case study: SaaSyLand.com"'
+  - paragraph: Other projects
+  - heading "More of what I’ve built." [level=3]
+  - list:
+    - listitem:
+      - link "Arka-Weterynaria.pl Website and online appointment booking for a veterinary clinic Web products 2023":
+        - /url: https://github.com/pjborowiecki/ARKA-Veterinary-Clinic-Page-and-Appointment-Booking-System
+  - heading "Get in touch." [level=2]
+- contentinfo:
+  - paragraph: Full-stack software engineer. Payments, complete products and AI-assisted engineering.
+  - link "hello@pjborowiecki.com":
+    - /url: mailto:hello@pjborowiecki.com
+  - navigation "Explore":
+    - paragraph: Explore
+    - list:
+      - listitem:
+        - link "Approach":
+          - /url: "#philosophy"
+      - listitem:
+        - link "Expertise":
+          - /url: "#skills"
+      - listitem:
+        - link "AI":
+          - /url: "#ai"
+      - listitem:
+        - link "About":
+          - /url: "#about"
+      - listitem:
+        - link "Selected work":
+          - /url: "#work"
+  - paragraph: Projects
+  - list:
+    - listitem:
+      - link "SaaSy Land":
+        - /url: https://saasyland.com
+    - listitem:
+      - link "ReactProjects":
+        - /url: https://reactprojects.com
+    - listitem:
+      - link "AngularProjects":
+        - /url: https://angularprojects.com
+  - paragraph: Elsewhere
+  - list:
+    - listitem:
+      - link "LinkedIn":
+        - /url: https://www.linkedin.com/in/pjborowiecki
+    - listitem:
+      - link "GitHub":
+        - /url: https://github.com/pjborowiecki
+    - listitem: Krakow, PL
+  - paragraph: © 2026 Piotr J. Borowiecki
+- region "Notifications alt+T"

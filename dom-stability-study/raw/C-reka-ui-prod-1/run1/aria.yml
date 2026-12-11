@@ -1,0 +1,97 @@
+- link "About JavaScript Quiz":
+  - /url: /about/
+- button "Toggle dark mode"
+- link "Your product could be here, in front of thousands of JavaScript developers. Sponsor this spot →":
+  - /url: /sponsorship/
+- button "Dismiss"
+- banner:
+  - heading "JavaScript Quiz" [level=1]
+- main:
+  - paragraph: 10 random questions. Pick an answer, then read why it's correct.
+  - button "Previous question" [disabled]:
+    - img
+  - text: 1/10
+  - button "Next question" [disabled]:
+    - img
+  - text: Do you know what will be the output of this code? JavaScript
+  - code: "var y = 1; if (true) { var y = 2; } console.log(y);"
+  - button "1"
+  - button "2"
+  - button "undefined"
+  - button "SyntaxError"
+  - heading "Quiz by topic" [level=2]
+  - list:
+    - listitem:
+      - link "Basics 19 questions":
+        - /url: /topics/basics/
+    - listitem:
+      - link "Type Coercion 12 questions":
+        - /url: /topics/type-coercion/
+    - listitem:
+      - link "Closures 7 questions":
+        - /url: /topics/closures/
+    - listitem:
+      - link "Scope & Hoisting 15 questions":
+        - /url: /topics/scope-and-hoisting/
+    - listitem:
+      - link "this 7 questions":
+        - /url: /topics/this-keyword/
+    - listitem:
+      - link "Promises & Async 12 questions":
+        - /url: /topics/promises-and-async/
+    - listitem:
+      - link "Objects 12 questions":
+        - /url: /topics/objects/
+    - listitem:
+      - link "Arrays 11 questions":
+        - /url: /topics/arrays/
+    - listitem:
+      - link "Functions 13 questions":
+        - /url: /topics/functions/
+    - listitem:
+      - link "Classes & Prototypes 8 questions":
+        - /url: /topics/classes-and-prototypes/
+    - listitem:
+      - link "ES6+ 10 questions":
+        - /url: /topics/es6/
+    - listitem:
+      - link "Strings 7 questions":
+        - /url: /topics/strings/
+    - listitem:
+      - link "Numbers 7 questions":
+        - /url: /topics/numbers/
+    - listitem:
+      - link "Types & typeof 7 questions":
+        - /url: /topics/types/
+  - heading "Preparing for an interview?" [level=2]
+  - paragraph:
+    - text: "See all 100 questions with answers on one page:"
+    - link "JavaScript interview questions and answers":
+      - /url: /javascript-interview-questions/
+    - text: .
+- contentinfo:
+  - img: "PRODUCT HUNT #2 Product of the Day"
+  - text: Made by
+  - link "Marko":
+    - /url: https://markodenic.com
+  - text: "& Oliver"
+  - navigation "More from the authors":
+    - link "Modern HTML & CSS":
+      - /url: https://markodenic.tech/modern-html-css/
+    - link "Free Code Tools":
+      - /url: https://freecodetools.org
+    - link "Tech Blogs":
+      - /url: https://tech-blogs.dev
+    - link "Web Development Resources":
+      - /url: https://web-dev-resources.com
+    - link "CSS Button Generator":
+      - /url: https://markodenic.com/tools/buttons-generator/
+  - navigation "Site":
+    - link "Quiz":
+      - /url: /
+    - link "Interview Questions":
+      - /url: /javascript-interview-questions/
+    - link "About":
+      - /url: /about/
+    - link "Sponsor JavaScript Quiz":
+      - /url: /sponsorship/

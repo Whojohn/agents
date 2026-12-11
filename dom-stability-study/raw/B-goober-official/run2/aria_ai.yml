@@ -1,0 +1,311 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - generic [ref=e5]:
+      - link "goober home" [ref=e6] [cursor=pointer]:
+        - /url: /
+        - img "goober" [ref=e7]
+      - navigation "Primary" [ref=e28]:
+        - link "Peanuts" [ref=e29] [cursor=pointer]:
+          - /url: /#weigh
+        - link "Play" [ref=e30] [cursor=pointer]:
+          - /url: /#play
+        - link "Agents" [ref=e31] [cursor=pointer]:
+          - /url: /#agents
+        - link "Docs" [ref=e32] [cursor=pointer]:
+          - /url: https://goober.js.org/
+        - link "GitHub" [ref=e33] [cursor=pointer]:
+          - /url: https://github.com/cristianbote/goober
+  - main [ref=e37]:
+    - generic [ref=e38]:
+      - generic [ref=e39]:
+        - heading "goober, css-in-js at the cost of peanuts" [level=1] [ref=e40]
+        - generic [aria-hidden] [ref=e42]:
+          - generic [ref=e44] [cursor=pointer]
+          - generic [ref=e49] [cursor=pointer]
+          - generic [ref=e54] [cursor=pointer]
+          - generic [ref=e59] [cursor=pointer]
+          - generic [ref=e64] [cursor=pointer]
+          - generic [ref=e70] [cursor=pointer]
+        - generic [ref=e75]:
+          - paragraph [ref=e76]: css-in-js at the cost of peanuts.
+          - generic [ref=e77]:
+            - paragraph [ref=e78]:
+              - text: The
+              - strong [ref=e79]: styled
+              - text: API in 1.2 KB gzipped. Works with React, Preact, Fre and plain JavaScript.
+            - generic [ref=e80]:
+              - code [ref=e81]: $npm i goober
+              - button "Copy npm i goober" [ref=e82] [cursor=pointer]:
+                - generic [ref=e89]: Copy
+            - generic [ref=e90]:
+              - link "Read the docs" [ref=e91] [cursor=pointer]:
+                - /url: https://goober.js.org/
+              - link "Try it live" [ref=e94] [cursor=pointer]:
+                - /url: "#play"
+      - generic [ref=e95]:
+        - button "Pause the scrolling list" [ref=e96] [cursor=pointer]
+        - generic [aria-hidden] [ref=e99]:
+          - list [ref=e100]:
+            - listitem [ref=e101]: styled
+            - listitem [ref=e102]: css
+            - listitem [ref=e103]: keyframes
+            - listitem [ref=e104]: extractCss
+            - listitem [ref=e105]: createGlobalStyles
+            - listitem [ref=e106]: setup
+            - listitem [ref=e107]: shouldForwardProp
+            - listitem [ref=e108]: targets
+            - listitem [ref=e109]: 1.2 KB
+          - list [ref=e110]:
+            - listitem [ref=e111]: styled
+            - listitem [ref=e112]: css
+            - listitem [ref=e113]: keyframes
+            - listitem [ref=e114]: extractCss
+            - listitem [ref=e115]: createGlobalStyles
+            - listitem [ref=e116]: setup
+            - listitem [ref=e117]: shouldForwardProp
+            - listitem [ref=e118]: targets
+            - listitem [ref=e119]: 1.2 KB
+    - generic [ref=e121]:
+      - generic [ref=e122]:
+        - generic [ref=e123]:
+          - heading "Pay in peanuts." [level=2] [ref=e124]
+          - paragraph [ref=e125]:
+            - text: One peanut is 100 bytes. Each jar holds the gzipped cost of one
+            - code [ref=e126]: styled
+            - text: button. goober fits in a handful. Click a jar to shake it.
+          - generic [ref=e127]:
+            - heading "And it renders faster" [level=3] [ref=e128]
+            - paragraph [ref=e129]:
+              - text: One lap is one
+              - code [ref=e130]: renderToString
+              - text: . Laps per second are drawn to scale.
+            - generic [ref=e131]:
+              - generic [ref=e132]:
+                - generic [ref=e133]: goober
+                - generic [ref=e139]: 210k/s
+              - generic [ref=e140]:
+                - generic [ref=e141]: emotion
+                - generic [ref=e147]: 93k/s
+              - generic [ref=e148]:
+                - generic [ref=e149]: styled-components
+                - generic [ref=e155]: 32k/s
+        - generic [ref=e157]:
+          - figure "goober 1,275 B 13 peanuts" [ref=e158]:
+            - button "13 peanuts in a jar, for goober. Activate to shake them." [ref=e159] [cursor=pointer]
+            - generic [ref=e160]:
+              - generic [ref=e161]: goober
+              - generic [ref=e162]: 1,275 B
+              - generic [ref=e163]: 13 peanuts
+          - figure "emotion 11,236 B 112 peanuts" [ref=e164]:
+            - button "112 peanuts in a jar, for emotion. Activate to shake them." [ref=e165] [cursor=pointer]
+            - generic [ref=e166]:
+              - generic [ref=e167]: emotion
+              - generic [ref=e168]: 11,236 B
+              - generic [ref=e169]: 112 peanuts
+          - figure "styled-components 11,092 B 111 peanuts" [ref=e170]:
+            - button "111 peanuts in a jar, for styled-components. Activate to shake them." [ref=e171] [cursor=pointer]
+            - generic [ref=e172]:
+              - generic [ref=e173]: styled-components
+              - generic [ref=e174]: 11,092 B
+              - generic [ref=e175]: 111 peanuts
+      - paragraph [ref=e176]:
+        - text: "Measured Nov 28, 2026: 2.2.0, @emotion/styled 11.14.1, styled-components 6.7.0. esbuild, minified, gzip level 9, react external. SSR is the median of five runs on one laptop. Reproduce it from"
+        - link "website/measure" [ref=e177] [cursor=pointer]:
+          - /url: https://github.com/cristianbote/goober/tree/master/website/measure
+        - text: .
+    - generic [ref=e179]:
+      - generic [ref=e180]:
+        - heading [level=2] [ref=e181]:
+          - text: Edit it.
+          - emphasis [ref=e182]: It's real.
+        - paragraph [ref=e183]: The button is styled by the goober running on this page. Change the css and it updates.
+      - generic [ref=e184]:
+        - generic [ref=e185]:
+          - group "Presets" [ref=e186]:
+            - button "Peanut" [pressed] [ref=e187] [cursor=pointer]
+            - button "Neon" [ref=e188] [cursor=pointer]
+            - button "Brutal" [ref=e189] [cursor=pointer]
+            - button "Sunset" [ref=e190] [cursor=pointer]
+          - generic [ref=e191]: "const Button = styled('button')`"
+          - textbox "CSS for the button" [ref=e192]: "background: #f5e6c8; color: #2a1608; padding: 0.9em 1.7em; border: 3px solid #2a1608; border-radius: 999px; font: 800 1.125rem 'Bricolage Grotesque', sans-serif; cursor: pointer; transition: transform 160ms cubic-bezier(0.23, 1, 0.32, 1); &:hover { transform: rotate(-3deg) scale(1.04); } &:active { transform: scale(0.96); }"
+          - generic [ref=e193]: "`;"
+        - generic [ref=e194]:
+          - button "Click me" [ref=e196] [cursor=pointer]
+          - generic [ref=e197]:
+            - generic [ref=e198]:
+              - text: Class
+              - code [ref=e199]: go1728896010
+              - text: ", generated at runtime."
+            - generic [ref=e200]: This preview runs the same rules through css().
+    - generic [ref=e202]:
+      - heading "The API you already know." [level=2] [ref=e203]
+      - paragraph [ref=e204]:
+        - text: Built on the shoulders of emotion and styled-components, so the shapes are familiar.
+        - code [ref=e205]: as
+        - text: ","
+        - code [ref=e206]: forwardRef
+        - text: ", theming and vendor prefixing are in the box."
+      - generic [ref=e207]:
+        - article [ref=e208]:
+          - generic [ref=e209]:
+            - heading "styled" [level=3] [ref=e210]
+            - paragraph [ref=e211]: Components with props-driven styles. Pass a tag, or any component that takes a className.
+          - generic [ref=e212]:
+            - generic "styled example" [ref=e213]:
+              - code [ref=e214]: "import { styled } from 'goober'; const Button = styled('button')` background: royalblue; color: white; &:hover { background: crimson; } `; // Styles can read props const Dot = styled('span')((props) => ({ opacity: props.dim ? 0.4 : 1 }));"
+            - button "Copy code" [ref=e216] [cursor=pointer]
+        - article [ref=e224]:
+          - generic [ref=e225]:
+            - heading "setup" [level=3] [ref=e226]
+            - paragraph [ref=e227]: Run it once, before the first styled call. goober never imports your framework.
+          - generic [ref=e228]:
+            - generic "setup example" [ref=e229]:
+              - code [ref=e230]: "import { setup } from 'goober'; import { createElement } from 'react'; // Preact: setup(h) setup(createElement);"
+            - button "Copy code" [ref=e232] [cursor=pointer]
+        - article [ref=e240]:
+          - generic [ref=e241]:
+            - heading "css" [level=3] [ref=e242]
+            - paragraph [ref=e243]: A class name, with no framework at all.
+          - generic [ref=e244]:
+            - generic "css example" [ref=e245]:
+              - code [ref=e246]: "import { css } from 'goober'; const card = css` border-radius: 12px; padding: 1rem; `; el.classList.add(card);"
+            - button "Copy code" [ref=e248] [cursor=pointer]
+        - article [ref=e256]:
+          - generic [ref=e257]:
+            - heading "keyframes" [level=3] [ref=e258]
+            - paragraph [ref=e259]: Declare once, interpolate anywhere.
+          - generic [ref=e260]:
+            - generic "keyframes example" [ref=e261]:
+              - code [ref=e262]: "import { styled, keyframes } from 'goober'; const spin = keyframes` to { transform: rotate(360deg); } `; const Wheel = styled('div')` animation: ${spin} 1s linear infinite; `;"
+            - button "Copy code" [ref=e264] [cursor=pointer]
+        - article [ref=e272]:
+          - generic [ref=e273]:
+            - heading "extractCss" [level=3] [ref=e274]
+            - paragraph [ref=e275]: Critical css on the server. Hydration picks it up by id.
+          - generic [ref=e276]:
+            - generic "extractCss example" [ref=e277]:
+              - code [ref=e278]: "import { extractCss } from 'goober'; const html = renderToString(<App />); const page = '<style id=\"_goober\">' + extractCss() + '</style>' + html;"
+            - button "Copy code" [ref=e280] [cursor=pointer]
+      - generic [ref=e288]:
+        - generic [ref=e289]: Also in the box
+        - link "createGlobalStyles" [ref=e290] [cursor=pointer]:
+          - /url: https://goober.js.org/api/createGlobalStyles
+        - link "shouldForwardProp" [ref=e291] [cursor=pointer]:
+          - /url: https://goober.js.org/api/shouldForwardProp
+        - link "targets" [ref=e292] [cursor=pointer]:
+          - /url: https://goober.js.org/api/targets
+        - link "theming" [ref=e293] [cursor=pointer]:
+          - /url: https://goober.js.org/api/setup#with-theme
+        - link "TypeScript" [ref=e294] [cursor=pointer]:
+          - /url: https://goober.js.org/features/typescript
+        - link "babel plugin" [ref=e295] [cursor=pointer]:
+          - /url: https://goober.js.org/integrations/babel-plugin
+    - generic [ref=e298]:
+      - heading "Your agent can use goober too." [level=2] [ref=e299]
+      - paragraph [ref=e300]:
+        - text: Coding agents guess at css-in-js APIs and forget to call
+        - code [ref=e301]: setup
+        - text: . Give them the docs as plain text, a skill, and a note in your project instructions.
+      - generic [ref=e302]:
+        - list [ref=e303]:
+          - listitem [ref=e304]:
+            - heading "Point it at the docs" [level=3] [ref=e305]
+            - generic [ref=e306]:
+              - generic [ref=e307]: Add goober to this project. Read https://goober.rocks/llms.txt first.
+              - button "Copy the prompt" [ref=e308] [cursor=pointer]
+          - listitem [ref=e316]:
+            - heading "Install the skill" [level=3] [ref=e317]
+            - generic [ref=e318]:
+              - generic [ref=e319]: npx skills add cristianbote/goober
+              - button "Copy the skill install command" [ref=e320] [cursor=pointer]
+          - listitem [ref=e328]:
+            - heading "Pin it in AGENTS.md or CLAUDE.md" [level=3] [ref=e329]
+            - generic [ref=e330]:
+              - generic [ref=e331]: "## Styling Use goober for css-in-js. Docs for agents: https://goober.rocks/llms.txt Call setup(pragma) once in the entry file, before any styled() call."
+              - button "Copy the AGENTS.md snippet" [ref=e332] [cursor=pointer]
+        - generic [ref=e340]:
+          - heading "goober.rocks, for agents" [level=3] [ref=e341]
+          - link "/llms.txt Index of the docs, one link per topic" [ref=e342] [cursor=pointer]:
+            - /url: /llms.txt
+            - code [ref=e343]: /llms.txt
+            - generic [ref=e344]: Index of the docs, one link per topic
+          - link "/llms-full.txt The whole API in a single file" [ref=e345] [cursor=pointer]:
+            - /url: /llms-full.txt
+            - code [ref=e346]: /llms-full.txt
+            - generic [ref=e347]: The whole API in a single file
+          - 'link "/skill/SKILL.md Agent Skill: when to use goober and the mistakes to avoid" [ref=e348] [cursor=pointer]':
+            - /url: /skill/SKILL.md
+            - code [ref=e349]: /skill/SKILL.md
+            - generic [ref=e350]: "Agent Skill: when to use goober and the mistakes to avoid"
+          - link "/index.md This page as markdown. Every page has a .md twin" [ref=e351] [cursor=pointer]:
+            - /url: /index.md
+            - code [ref=e352]: /index.md
+            - generic [ref=e353]: This page as markdown. Every page has a .md twin
+    - generic [ref=e356]:
+      - generic [ref=e357]:
+        - heading "The Great Shave Off" [level=2] [ref=e358]
+        - paragraph [ref=e359]:
+          - text: Remove bytes from goober's minified, gzipped output and get paid
+          - strong [ref=e360]: $1 for every byte
+          - text: .
+      - link "Join the challenge" [ref=e361] [cursor=pointer]:
+        - /url: /the-great-shave-off
+    - generic [ref=e366]:
+      - heading "Take goober for a spin." [level=2] [ref=e367]
+      - generic [ref=e368]:
+        - generic [ref=e369]:
+          - code [ref=e370]: $npm i goober
+          - button "Copy npm i goober" [ref=e371] [cursor=pointer]:
+            - generic [ref=e378]: Copy
+        - link "Read the docs" [ref=e379] [cursor=pointer]:
+          - /url: https://goober.js.org/
+  - contentinfo [ref=e382]:
+    - generic [ref=e383]:
+      - generic [aria-hidden] [ref=e385]:
+        - generic [ref=e387] [cursor=pointer]
+        - generic [ref=e392] [cursor=pointer]
+        - generic [ref=e397] [cursor=pointer]
+        - generic [ref=e402] [cursor=pointer]
+        - generic [ref=e407] [cursor=pointer]
+        - generic [ref=e413] [cursor=pointer]
+      - generic [ref=e418]:
+        - generic [ref=e419]:
+          - paragraph [ref=e420]: css-in-js at the cost of peanuts.
+          - paragraph [ref=e421]: Maintained with love by a bunch of good people.
+        - generic [ref=e422]:
+          - heading "Learn" [level=3] [ref=e423]
+          - list [ref=e424]:
+            - listitem [ref=e425]:
+              - link "Documentation" [ref=e426] [cursor=pointer]:
+                - /url: https://goober.js.org/
+            - listitem [ref=e427]:
+              - link "README" [ref=e428] [cursor=pointer]:
+                - /url: https://github.com/cristianbote/goober#readme
+            - listitem [ref=e429]:
+              - link "The Great Shave Off" [ref=e430] [cursor=pointer]:
+                - /url: /the-great-shave-off
+        - generic [ref=e431]:
+          - heading "Agents" [level=3] [ref=e432]
+          - list [ref=e433]:
+            - listitem [ref=e434]:
+              - link "llms.txt" [ref=e435] [cursor=pointer]:
+                - /url: /llms.txt
+            - listitem [ref=e436]:
+              - link "llms-full.txt" [ref=e437] [cursor=pointer]:
+                - /url: /llms-full.txt
+            - listitem [ref=e438]:
+              - link "SKILL.md" [ref=e439] [cursor=pointer]:
+                - /url: /skill/SKILL.md
+        - generic [ref=e440]:
+          - heading "Elsewhere" [level=3] [ref=e441]
+          - list [ref=e442]:
+            - listitem [ref=e443]:
+              - link "GitHub" [ref=e444] [cursor=pointer]:
+                - /url: https://github.com/cristianbote/goober
+            - listitem [ref=e445]:
+              - link "npm" [ref=e446] [cursor=pointer]:
+                - /url: https://www.npmjs.com/package/goober
+            - listitem [ref=e447]:
+              - link "Open Collective" [ref=e448] [cursor=pointer]:
+                - /url: https://opencollective.com/goober
+      - paragraph [ref=e449]: Built with Vite, Preact and goober.

@@ -1,0 +1,130 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e5]:
+    - generic [ref=e8]:
+      - generic [ref=e11] [cursor=pointer]:
+        - img "logo" [ref=e12]
+        - heading "SQL之父" [level=1] [ref=e13]
+      - menu [ref=e15]:
+        - menuitem "代码生成" [ref=e16] [cursor=pointer]
+        - menuitem [ref=e20] [cursor=pointer]:
+          - link "词库大全" [ref=e249]:
+            - /url: /dict/all
+        - menuitem [ref=e25] [cursor=pointer]:
+          - link "表大全" [ref=e27]:
+            - /url: /table/all
+        - menuitem [ref=e30] [cursor=pointer]:
+          - link "字段大全" [ref=e32]:
+            - /url: /field/all
+        - menuitem [ref=e35] [cursor=pointer]:
+          - link "创建词库" [ref=e37]:
+            - /url: /dict/add
+        - menuitem [ref=e40] [cursor=pointer]:
+          - link "管理" [ref=e42]:
+            - /url: /admin
+        - listitem [aria-hidden]:
+          - menuitem [disabled]
+      - link [ref=e49] [cursor=pointer]:
+        - /url: /user/login
+        - button "登 录" [ref=e50]
+    - main [ref=e52]:
+      - generic [ref=e253]:
+        - generic [ref=e256]:
+          - generic [ref=e258]:
+            - text: 快速生成 SQL 和模拟数据，大幅提高开发测试效率！
+            - link "查看视频教程" [ref=e259] [cursor=pointer]:
+              - /url: https://www.bilibili.com/video/BV1eP411N7B7/
+          - generic [ref=e263]:
+            - text: 切换布局：
+            - generic [ref=e264]:
+              - generic [ref=e265] [cursor=pointer]:
+                - generic [ref=e266]:
+                  - radio "配置"
+                - text: 配置
+              - generic [ref=e267] [cursor=pointer]:
+                - generic [ref=e268]:
+                  - radio "同屏" [checked]
+                - text: 同屏
+              - generic [ref=e269] [cursor=pointer]:
+                - generic [ref=e270]:
+                  - radio "结果"
+                - text: 结果
+        - generic [ref=e274]:
+          - generic [ref=e276]:
+            - generic [ref=e278]:
+              - generic [ref=e279]: 输入配置
+              - generic [ref=e282]:
+                - combobox [disabled] [ref=e284]
+                - generic "MySQL" [ref=e285]
+            - generic [ref=e286]:
+              - generic [ref=e287]:
+                - button "智能导入" [ref=e289] [cursor=pointer]
+                - button "导入表" [ref=e292] [cursor=pointer]
+                - button "导入配置" [ref=e295] [cursor=pointer]
+                - button "导入建表 SQL" [ref=e298] [cursor=pointer]
+                - button [ref=e303]:
+                  - button "导入 Excel" [ref=e304] [cursor=pointer]
+              - generic [ref=e306]:
+                - generic [ref=e308]:
+                  - generic "库名" [ref=e310]: "库名 :"
+                  - textbox "库名 :" [ref=e314]:
+                    - /placeholder: 多个单词间建议用下划线分割
+                - generic [ref=e316]:
+                  - generic "表名" [ref=e318]: "* 表名 :"
+                  - textbox "* 表名 :" [ref=e322]:
+                    - /placeholder: 多个单词间建议用下划线分割
+                    - text: test_table
+                - generic [ref=e324]:
+                  - generic "表注释" [ref=e326]: "表注释 :"
+                  - textbox "表注释 :" [ref=e330]:
+                    - /placeholder: 描述表的中文名称、作用等
+                - generic [ref=e332]:
+                  - generic "生成条数" [ref=e334]: "* 生成条数 :"
+                  - generic [ref=e338]:
+                    - generic [ref=e339]:
+                      - button "Increase Value" [ref=e340] [cursor=pointer]:
+                        - img "up" [ref=e341]
+                      - button "Decrease Value" [ref=e344] [cursor=pointer]:
+                        - img "down" [ref=e345]
+                    - spinbutton "* 生成条数 :" [ref=e349]: "20"
+                - generic [ref=e356]:
+                  - button "plus 新增字段" [ref=e358] [cursor=pointer]:
+                    - img "plus" [ref=e359]
+                    - generic [ref=e363]: 新增字段
+                  - button "plus 导入字段" [ref=e365] [cursor=pointer]:
+                    - img "plus" [ref=e366]
+                    - generic [ref=e370]: 导入字段
+                  - button "plus 新增通用字段" [ref=e372] [cursor=pointer]:
+                    - img "plus" [ref=e373]
+                    - generic [ref=e377]: 新增通用字段
+                - generic [ref=e383]:
+                  - button "一键生成" [ref=e385] [cursor=pointer]
+                  - button "保存表" [ref=e388] [cursor=pointer]
+                  - button "复制配置" [ref=e391] [cursor=pointer]
+                  - button "重 置" [ref=e394] [cursor=pointer]
+          - generic [ref=e397]:
+            - generic [ref=e398]: 生成结果
+            - generic [ref=e401]: 请先输入配置并点击【一键生成】
+    - generic [ref=e219]:
+      - generic [ref=e220]:
+        - link [ref=e221] [cursor=pointer]:
+          - /url: https://space.bilibili.com/12890453
+          - img "user" [ref=e222]
+          - text: 站长：程序员鱼皮
+        - link [ref=e225] [cursor=pointer]:
+          - /url: https://yupi.icu
+          - img "sketch" [ref=e226]
+          - text: 编程学习圈
+        - link [ref=e229] [cursor=pointer]:
+          - /url: https://github.com/liyupi/sql-father-frontend-public
+          - img "github" [ref=e230]
+          - text: 代码已开源
+        - link [ref=e233] [cursor=pointer]:
+          - /url: https://support.qq.com/product/440825
+          - img "bug" [ref=e234]
+          - text: 建议反馈
+      - generic [ref=e238]:
+        - img "copyright" [ref=e239]
+        - text: 2026 程序员鱼皮
+  - generic [ref=e418]:
+    - img "close-circle" [ref=e419]
+    - text: 加载词库失败，Request failed with status code 404

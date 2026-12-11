@@ -1,0 +1,12 @@
+{
+ "site_id": "B-jss-prod-2",
+ "url": "https://deepintr.js.org",
+ "group": "B",
+ "expected_tech": "jss",
+ "role": "production",
+ "source": "https://github.com/deepintr/deepintr.github.io/blob/416a0fadb85a67d70d1cc5dcf3142fd21ac03bfd/package.json",
+ "sampling": "seeded-random(seed=20261211,key=jss,draw=9)",
+ "candidate_pool_size": "40",
+ "pre_steps": null,
+ "notes": "boundary rank=11; 候选来源：GitHub 代码搜索(package.json 声明依赖)+仓库 homepage 字段，非官方 showcase；非按 star 排序（repos API 不可用）。 依赖含 jss/react-jss/@material-ui/core(v4, JSS 底层)。 候选名=deepintr/deepintr.github.io。"
+}

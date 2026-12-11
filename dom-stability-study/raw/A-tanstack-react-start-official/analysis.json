@@ -41,12 +41,13 @@
     },
     "id": {
      "elements_with_id": 15,
-     "auto": 0,
-     "semantic": 15,
-     "auto_ratio": 0,
-     "semantic_ratio": 1,
+     "auto": 7,
+     "semantic": 8,
+     "auto_ratio": 0.4666666666666667,
+     "semantic_ratio": 0.5333333333333333,
      "subrules": {
-      "semantic:other": 15
+      "auto:base-ui": 7,
+      "semantic:other": 8
      }
     },
     "inter": {
@@ -68,7 +69,7 @@
      "fake_generic": 0,
      "fake_generic_ratio": 0,
      "id_ratio": 0.04807692307692308,
-     "nonauto_id_ratio": 0.04807692307692308,
+     "nonauto_id_ratio": 0,
      "nonhash_class_ratio": 0.9903846153846154,
      "semantic_class_ratio": 0.25,
      "any_class_ratio": 0.9903846153846154,
@@ -305,12 +306,13 @@
     },
     "id": {
      "elements_with_id": 15,
-     "auto": 0,
-     "semantic": 15,
-     "auto_ratio": 0,
-     "semantic_ratio": 1,
+     "auto": 7,
+     "semantic": 8,
+     "auto_ratio": 0.4666666666666667,
+     "semantic_ratio": 0.5333333333333333,
      "subrules": {
-      "semantic:other": 15
+      "auto:base-ui": 7,
+      "semantic:other": 8
      }
     },
     "inter": {
@@ -332,7 +334,7 @@
      "fake_generic": 0,
      "fake_generic_ratio": 0,
      "id_ratio": 0.04807692307692308,
-     "nonauto_id_ratio": 0.04807692307692308,
+     "nonauto_id_ratio": 0,
      "nonhash_class_ratio": 0.9903846153846154,
      "semantic_class_ratio": 0.25,
      "any_class_ratio": 0.9903846153846154,
@@ -569,12 +571,13 @@
     },
     "id": {
      "elements_with_id": 13,
-     "auto": 0,
-     "semantic": 13,
-     "auto_ratio": 0,
-     "semantic_ratio": 1,
+     "auto": 7,
+     "semantic": 6,
+     "auto_ratio": 0.5384615384615384,
+     "semantic_ratio": 0.46153846153846156,
      "subrules": {
-      "semantic:other": 13
+      "auto:base-ui": 7,
+      "semantic:other": 6
      }
     },
     "inter": {
@@ -596,7 +599,7 @@
      "fake_generic": 0,
      "fake_generic_ratio": 0,
      "id_ratio": 0.05747126436781609,
-     "nonauto_id_ratio": 0.05747126436781609,
+     "nonauto_id_ratio": 0,
      "nonhash_class_ratio": 1,
      "semantic_class_ratio": 0.12643678160919541,
      "any_class_ratio": 1,
@@ -825,6 +828,13 @@
     "category": "styling",
     "evidence": {},
     "status": "undetectable"
+   },
+   {
+    "id": "base-ui",
+    "category": "ui",
+    "evidence": {
+     "ids": 7
+    }
    }
   ],
   "tokenTotals": {
@@ -943,10 +953,10 @@
     "class_atomic_token_pairs": 1240,
     "class_semantic_token_change_rate": 0,
     "class_semantic_token_pairs": 26,
-    "id_auto_change_rate": null,
-    "id_auto_pairs": 0,
-    "id_semantic_change_rate": 0,
-    "id_semantic_pairs": 5,
+    "id_auto_change_rate": 0,
+    "id_auto_pairs": 5,
+    "id_semantic_change_rate": null,
+    "id_semantic_pairs": 0,
     "examples": [
      {
       "k": "button|Vercel|#0",
@@ -977,15 +987,15 @@
     "changed_line_ratio": 0.06318681318681318
    },
    "ai_refs": {
-    "refs_a": 362,
-    "refs_b": 362,
-    "matched": 361,
-    "align_ratio": 0.9972375690607734,
-    "same_ref_ratio": 0.9362880886426593,
-    "interactive_refs_a": 100,
-    "interactive_matched": 100,
+    "refs_a": 366,
+    "refs_b": 366,
+    "matched": 365,
+    "align_ratio": 0.9972677595628415,
+    "same_ref_ratio": 0.936986301369863,
+    "interactive_refs_a": 104,
+    "interactive_matched": 104,
     "interactive_align_ratio": 1,
-    "interactive_same_ref_ratio": 0.87,
+    "interactive_same_ref_ratio": 0.875,
     "max_ref_a": 608,
     "max_ref_b": 608
    }
@@ -1120,10 +1130,10 @@
     "class_atomic_token_pairs": 983,
     "class_semantic_token_change_rate": 0,
     "class_semantic_token_pairs": 11,
-    "id_auto_change_rate": null,
-    "id_auto_pairs": 0,
-    "id_semantic_change_rate": 0.4,
-    "id_semantic_pairs": 5,
+    "id_auto_change_rate": 0.4,
+    "id_auto_pairs": 5,
+    "id_semantic_change_rate": null,
+    "id_semantic_pairs": 0,
     "examples": [
      {
       "k": "button|React|#0",
@@ -1166,29 +1176,29 @@
     "changed_line_ratio": 0.13149847094801223
    },
    "ai_refs": {
-    "refs_a": 362,
-    "refs_b": 302,
-    "matched": 301,
-    "align_ratio": 0.8314917127071824,
-    "same_ref_ratio": 0.23255813953488372,
-    "interactive_refs_a": 100,
-    "interactive_matched": 83,
-    "interactive_align_ratio": 0.83,
-    "interactive_same_ref_ratio": 0.5662650602409639,
+    "refs_a": 366,
+    "refs_b": 306,
+    "matched": 305,
+    "align_ratio": 0.8333333333333334,
+    "same_ref_ratio": 0.23278688524590163,
+    "interactive_refs_a": 104,
+    "interactive_matched": 87,
+    "interactive_align_ratio": 0.8365384615384616,
+    "interactive_same_ref_ratio": 0.5517241379310345,
     "max_ref_a": 608,
     "max_ref_b": 930
    }
   },
   "r3_roundtrip_refs": {
-   "refs_a": 362,
-   "refs_b": 302,
-   "matched": 302,
-   "align_ratio": 0.8342541436464088,
-   "same_ref_ratio": 0.23178807947019867,
-   "interactive_refs_a": 100,
-   "interactive_matched": 83,
-   "interactive_align_ratio": 0.83,
-   "interactive_same_ref_ratio": 0.5662650602409639,
+   "refs_a": 366,
+   "refs_b": 306,
+   "matched": 306,
+   "align_ratio": 0.8360655737704918,
+   "same_ref_ratio": 0.23202614379084968,
+   "interactive_refs_a": 104,
+   "interactive_matched": 87,
+   "interactive_align_ratio": 0.8365384615384616,
+   "interactive_same_ref_ratio": 0.5517241379310345,
    "max_ref_a": 608,
    "max_ref_b": 930
   }

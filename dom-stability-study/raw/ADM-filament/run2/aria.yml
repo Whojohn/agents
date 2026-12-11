@@ -1,0 +1,430 @@
+- link "Skip to content":
+  - /url: "#fi-main-content"
+- banner:
+  - link "Filament Demo logo":
+    - /url: https://demo.filamentphp.com
+    - img "Filament Demo logo"
+- text: Global search
+- searchbox "Global search"
+- text: META+K
+- paragraph: Press Down arrow to browse results. Use Up and Down arrows to move between results, and Tab to reach result actions. Press Escape to close results.
+- status
+- navigation "Sidebar navigation":
+  - list:
+    - listitem:
+      - list:
+        - listitem:
+          - link "Welcome":
+            - /url: https://demo.filamentphp.com
+        - listitem:
+          - link "Shop Dashboard":
+            - /url: https://demo.filamentphp.com/shop
+        - listitem:
+          - link "HR Dashboard":
+            - /url: https://demo.filamentphp.com/hr
+    - listitem:
+      - text: Shop
+      - button "Shop" [expanded]
+      - list:
+        - listitem:
+          - link "Products 8":
+            - /url: https://demo.filamentphp.com/shop/products
+        - listitem:
+          - link "Orders 150":
+            - /url: https://demo.filamentphp.com/shop/orders
+        - listitem:
+          - link "Customers":
+            - /url: https://demo.filamentphp.com/shop/customers
+        - listitem:
+          - link "Brands":
+            - /url: https://demo.filamentphp.com/shop/brands
+        - listitem:
+          - link "Product Categories":
+            - /url: https://demo.filamentphp.com/shop/categories
+    - listitem:
+      - text: HR
+      - button "HR" [expanded]
+      - list:
+        - listitem:
+          - link "Employees":
+            - /url: https://demo.filamentphp.com/hr/employees
+        - listitem:
+          - link "Departments":
+            - /url: https://demo.filamentphp.com/hr/departments
+        - listitem:
+          - link "Leave Requests 79":
+            - /url: https://demo.filamentphp.com/hr/leave-requests
+        - listitem:
+          - link "Expenses 65":
+            - /url: https://demo.filamentphp.com/hr/expenses
+    - listitem:
+      - text: Projects
+      - button "Projects" [expanded]
+      - list:
+        - listitem:
+          - link "Projects 3":
+            - /url: https://demo.filamentphp.com/projects
+        - listitem:
+          - link "Tasks 36":
+            - /url: https://demo.filamentphp.com/tasks
+        - listitem:
+          - link "Timesheets":
+            - /url: https://demo.filamentphp.com/timesheets
+    - listitem:
+      - text: Blog
+      - button "Blog" [expanded]
+      - list:
+        - listitem:
+          - link "Posts":
+            - /url: https://demo.filamentphp.com/blog/posts
+        - listitem:
+          - link "Post Categories":
+            - /url: https://demo.filamentphp.com/blog/categories
+        - listitem:
+          - link "Authors":
+            - /url: https://demo.filamentphp.com/blog/authors
+- button "Notifications 8"
+- button "Demo User":
+  - img "Avatar of Demo User"
+  - text: Demo User
+- main:
+  - heading "Welcome to the Filament Demo!" [level=1]
+  - img "Avatar of Demo User"
+  - heading "Welcome" [level=2]
+  - paragraph: Demo User
+  - button "Sign out"
+  - link "Filament":
+    - /url: https://filamentphp.com
+    - img "Filament"
+  - paragraph: v5.12.3
+  - link "Documentation":
+    - /url: https://filamentphp.com/docs
+  - link "GitHub":
+    - /url: https://github.com/filamentphp/filament
+    - img
+    - text: GitHub
+  - heading "Features Overview" [level=2]
+  - paragraph: Click any feature to see it in action across the demo
+  - text: 61 features
+  - heading "Tables & Columns" [level=3]
+  - paragraph: 13 features
+  - link "Searchable & sortable Products Full-text search with sortable column headers":
+    - /url: https://demo.filamentphp.com/shop/products
+    - paragraph: Searchable & sortable
+    - text: Products
+    - paragraph: Full-text search with sortable column headers
+  - link "Responsive mobile tables Customers Text-heavy tables without special column alignment stack into readable record cards on small screens":
+    - /url: https://demo.filamentphp.com/shop/customers
+    - paragraph: Responsive mobile tables
+    - text: Customers
+    - paragraph: Text-heavy tables without special column alignment stack into readable record cards on small screens
+  - link "Image columns Products Thumbnails from Spatie Media Library":
+    - /url: https://demo.filamentphp.com/shop/products
+    - paragraph: Image columns
+    - text: Products
+    - paragraph: Thumbnails from Spatie Media Library
+  - link "USD money formatting Orders Order amounts use consistent USD formatting without a redundant currency field":
+    - /url: https://demo.filamentphp.com/shop/orders
+    - paragraph: USD money formatting
+    - text: Orders
+    - paragraph: Order amounts use consistent USD formatting without a redundant currency field
+  - link "Column summarizers Orders Scroll to the table footer to see summed order totals and shipping costs":
+    - /url: https://demo.filamentphp.com/shop/orders
+    - paragraph: Column summarizers
+    - text: Orders
+    - paragraph: Scroll to the table footer to see summed order totals and shipping costs
+  - link "Inline editing Leave Requests Click a status cell to change it inline":
+    - /url: https://demo.filamentphp.com/hr/leave-requests
+    - paragraph: Inline editing
+    - text: Leave Requests
+    - paragraph: Click a status cell to change it inline
+  - link "Table grouping Orders Toggle grouping using the group icon in table header":
+    - /url: https://demo.filamentphp.com/shop/orders
+    - paragraph: Table grouping
+    - text: Orders
+    - paragraph: Toggle grouping using the group icon in table header
+  - link "Toggleable columns Employees Click the column toggle icon in the table header":
+    - /url: https://demo.filamentphp.com/hr/employees
+    - paragraph: Toggleable columns
+    - text: Employees
+    - paragraph: Click the column toggle icon in the table header
+  - link "Color columns Employees Hidden by default — enable \"Team color\" via the column toggle icon to see swatches":
+    - /url: https://demo.filamentphp.com/hr/employees
+    - paragraph: Color columns
+    - text: Employees
+    - paragraph: Hidden by default — enable "Team color" via the column toggle icon to see swatches
+  - link "Column layouts Authors Custom multi-row layouts with split and stack":
+    - /url: https://demo.filamentphp.com/blog/authors
+    - paragraph: Column layouts
+    - text: Authors
+    - paragraph: Custom multi-row layouts with split and stack
+  - link "Drag-and-drop reordering Brands Click the reorder toggle in the table header, then drag rows":
+    - /url: https://demo.filamentphp.com/shop/brands
+    - paragraph: Drag-and-drop reordering
+    - text: Brands
+    - paragraph: Click the reorder toggle in the table header, then drag rows
+  - link "Truncated text tooltips Tasks Hover over a shortened task title to reveal the complete value":
+    - /url: https://demo.filamentphp.com/tasks
+    - paragraph: Truncated text tooltips
+    - text: Tasks
+    - paragraph: Hover over a shortened task title to reveal the complete value
+  - link "Copyable columns Orders Click identifiers such as order numbers, SKUs, references, and emails to copy them":
+    - /url: https://demo.filamentphp.com/shop/orders
+    - paragraph: Copyable columns
+    - text: Orders
+    - paragraph: Click identifiers such as order numbers, SKUs, references, and emails to copy them
+  - heading "Forms" [level=3]
+  - paragraph: 11 features
+  - link "Wizard Orders The create form uses a step wizard at the top":
+    - /url: https://demo.filamentphp.com/shop/orders/create
+    - paragraph: Wizard
+    - text: Orders
+    - paragraph: The create form uses a step wizard at the top
+  - link "Repeater Orders See the order items table with existing line items":
+    - /url: https://demo.filamentphp.com/shop/orders/1/edit
+    - paragraph: Repeater
+    - text: Orders
+    - paragraph: See the order items table with existing line items
+  - link "Builder blocks Projects See the \"Plan\" tab for existing milestone and task group blocks":
+    - /url: https://demo.filamentphp.com/projects/1/edit
+    - paragraph: Builder blocks
+    - text: Projects
+    - paragraph: See the "Plan" tab for existing milestone and task group blocks
+  - link "Rich editor Posts WYSIWYG content editing with existing content":
+    - /url: https://demo.filamentphp.com/blog/posts/1/edit
+    - paragraph: Rich editor
+    - text: Posts
+    - paragraph: WYSIWYG content editing with existing content
+  - link "Media uploads Products Multiple images with reordering":
+    - /url: https://demo.filamentphp.com/shop/products/2/edit
+    - paragraph: Media uploads
+    - text: Products
+    - paragraph: Multiple images with reordering
+  - link "Color picker Departments Open the create/edit modal to see the color field":
+    - /url: https://demo.filamentphp.com/hr/departments
+    - paragraph: Color picker
+    - text: Departments
+    - paragraph: Open the create/edit modal to see the color field
+  - link "Inline create Orders Click the \"+\" icon in the Customer select to create a new customer inline":
+    - /url: https://demo.filamentphp.com/shop/orders/create
+    - paragraph: Inline create
+    - text: Orders
+    - paragraph: Click the "+" icon in the Customer select to create a new customer inline
+  - link "Conditional fields Employees Change \"Employment type\" to see salary vs hourly rate toggle":
+    - /url: https://demo.filamentphp.com/hr/employees/1/edit
+    - paragraph: Conditional fields
+    - text: Employees
+    - paragraph: Change "Employment type" to see salary vs hourly rate toggle
+  - link "Tags input Posts See existing tags on the post form":
+    - /url: https://demo.filamentphp.com/blog/posts/1/edit
+    - paragraph: Tags input
+    - text: Posts
+    - paragraph: See existing tags on the post form
+  - link "Reactive fields Expenses Edit line items and watch the total auto-calculate as you type":
+    - /url: https://demo.filamentphp.com/hr/expenses/1/edit
+    - paragraph: Reactive fields
+    - text: Expenses
+    - paragraph: Edit line items and watch the total auto-calculate as you type
+  - link "Form tabs Employees See Personal, Employment & Documents tabs with existing data":
+    - /url: https://demo.filamentphp.com/hr/employees/1/edit
+    - paragraph: Form tabs
+    - text: Employees
+    - paragraph: See Personal, Employment & Documents tabs with existing data
+  - heading "Filters" [level=3]
+  - paragraph: 5 features
+  - link "Query builder Products Click the filter icon above the table":
+    - /url: https://demo.filamentphp.com/shop/products
+    - paragraph: Query builder
+    - text: Products
+    - paragraph: Click the filter icon above the table
+  - link "Select filters Employees Open the filter panel to see select-based filters for type, department & more":
+    - /url: https://demo.filamentphp.com/hr/employees
+    - paragraph: Select filters
+    - text: Employees
+    - paragraph: Open the filter panel to see select-based filters for type, department & more
+  - link "Ternary filter Employees Open the filter panel to find the three-state \"Is active\" toggle":
+    - /url: https://demo.filamentphp.com/hr/employees
+    - paragraph: Ternary filter
+    - text: Employees
+    - paragraph: Open the filter panel to find the three-state "Is active" toggle
+  - link "Trashed filter Orders Open the filter panel to toggle soft-deleted record visibility":
+    - /url: https://demo.filamentphp.com/shop/orders
+    - paragraph: Trashed filter
+    - text: Orders
+    - paragraph: Open the filter panel to toggle soft-deleted record visibility
+  - link "Filters above content Products Click the collapsed filter bar above the table to expand it":
+    - /url: https://demo.filamentphp.com/shop/products
+    - paragraph: Filters above content
+    - text: Products
+    - paragraph: Click the collapsed filter bar above the table to expand it
+  - heading "Table Actions" [level=3]
+  - paragraph: 13 features
+  - link "Action groups Products Dropdown menu grouping multiple actions — click the \"...\" button on any row":
+    - /url: https://demo.filamentphp.com/shop/products
+    - paragraph: Action groups
+    - text: Products
+    - paragraph: Dropdown menu grouping multiple actions — click the "..." button on any row
+  - link "Slide-over modals Orders Click \"Ship\" on a processing order to see a full-height slide-over panel":
+    - /url: https://demo.filamentphp.com/shop/orders
+    - paragraph: Slide-over modals
+    - text: Orders
+    - paragraph: Click "Ship" on a processing order to see a full-height slide-over panel
+  - link "Modal forms Customers Click \"Send email\" on any row to open a form modal":
+    - /url: https://demo.filamentphp.com/shop/customers
+    - paragraph: Modal forms
+    - text: Customers
+    - paragraph: Click "Send email" on any row to open a form modal
+  - link "Modal icon & color Products Click \"...\" then \"Adjust price\" on any row to see the custom modal icon and color":
+    - /url: https://demo.filamentphp.com/shop/products
+    - paragraph: Modal icon & color
+    - text: Products
+    - paragraph: Click "..." then "Adjust price" on any row to see the custom modal icon and color
+  - link "Custom confirmation Projects Click \"Put on hold\" on an active project row":
+    - /url: https://demo.filamentphp.com/projects
+    - paragraph: Custom confirmation
+    - text: Projects
+    - paragraph: Click "Put on hold" on an active project row
+  - link "URL actions Brands Click the globe icon to visit the brand's website":
+    - /url: https://demo.filamentphp.com/shop/brands
+    - paragraph: URL actions
+    - text: Brands
+    - paragraph: Click the globe icon to visit the brand's website
+  - link "Tooltips Brands Hover over the row action icons to see tooltips":
+    - /url: https://demo.filamentphp.com/shop/brands
+    - paragraph: Tooltips
+    - text: Brands
+    - paragraph: Hover over the row action icons to see tooltips
+  - link "Dynamic state Employees Click \"...\" on any row — the toggle action shows different icon, label & color per record":
+    - /url: https://demo.filamentphp.com/hr/employees
+    - paragraph: Dynamic state
+    - text: Employees
+    - paragraph: Click "..." on any row — the toggle action shows different icon, label & color per record
+  - link "Lifecycle hooks Expenses Click \"Submit\" on a draft expense row — validates total > 0 before running":
+    - /url: https://demo.filamentphp.com/hr/expenses
+    - paragraph: Lifecycle hooks
+    - text: Expenses
+    - paragraph: Click "Submit" on a draft expense row — validates total > 0 before running
+  - link "Infolist modals Employees Click \"View profile\" in the row dropdown for a read-only slide-over":
+    - /url: https://demo.filamentphp.com/hr/employees
+    - paragraph: Infolist modals
+    - text: Employees
+    - paragraph: Click "View profile" in the row dropdown for a read-only slide-over
+  - link "Bulk actions Products Select rows with checkboxes, then use the bulk action dropdown":
+    - /url: https://demo.filamentphp.com/shop/products
+    - paragraph: Bulk actions
+    - text: Products
+    - paragraph: Select rows with checkboxes, then use the bulk action dropdown
+  - link "Conditional logic Orders Click \"...\" on different order rows — each status shows different actions":
+    - /url: https://demo.filamentphp.com/shop/orders
+    - paragraph: Conditional logic
+    - text: Orders
+    - paragraph: Click "..." on different order rows — each status shows different actions
+  - link "Extra modal footer actions Orders Additional buttons in modal footer — click \"Ship\" then see \"Ship & notify\"":
+    - /url: https://demo.filamentphp.com/shop/orders
+    - paragraph: Extra modal footer actions
+    - text: Orders
+    - paragraph: Additional buttons in modal footer — click "Ship" then see "Ship & notify"
+  - heading "Infolists" [level=3]
+  - paragraph: 3 features
+  - link "Rich text entries Posts Formatted text, icons, badges & prose":
+    - /url: https://demo.filamentphp.com/blog/posts/1
+    - paragraph: Rich text entries
+    - text: Posts
+    - paragraph: Formatted text, icons, badges & prose
+  - link "Media entries Posts Display Spatie Media Library images":
+    - /url: https://demo.filamentphp.com/blog/posts/1
+    - paragraph: Media entries
+    - text: Posts
+    - paragraph: Display Spatie Media Library images
+  - link "Repeatable entries Expenses Table-style related record display":
+    - /url: https://demo.filamentphp.com/hr/expenses/1
+    - paragraph: Repeatable entries
+    - text: Expenses
+    - paragraph: Table-style related record display
+  - heading "Page & Header Actions" [level=3]
+  - paragraph: 6 features
+  - link "Replicate action Orders Click \"Replicate\" in the edit page header":
+    - /url: https://demo.filamentphp.com/shop/orders/1/edit
+    - paragraph: Replicate action
+    - text: Orders
+    - paragraph: Click "Replicate" in the edit page header
+  - link "Keyboard shortcuts Posts Press Cmd+Shift+P on the view page to quick-publish (only on unpublished posts)":
+    - /url: https://demo.filamentphp.com/blog/posts/1
+    - paragraph: Keyboard shortcuts
+    - text: Posts
+    - paragraph: Press Cmd+Shift+P on the view page to quick-publish (only on unpublished posts)
+  - link "Export action Authors Click \"Export\" in the page header":
+    - /url: https://demo.filamentphp.com/blog/authors
+    - paragraph: Export action
+    - text: Authors
+    - paragraph: Click "Export" in the page header
+  - link "Import action Blog Categories Click \"Import\" in the page header":
+    - /url: https://demo.filamentphp.com/blog/categories
+    - paragraph: Import action
+    - text: Blog Categories
+    - paragraph: Click "Import" in the page header
+  - link "Badge on action Employees Dynamic count badge on action buttons — see \"Leave requests\" in the page header":
+    - /url: https://demo.filamentphp.com/hr/employees
+    - paragraph: Badge on action
+    - text: Employees
+    - paragraph: Dynamic count badge on action buttons — see "Leave requests" in the page header
+  - link "Status workflow Expenses Actions shown depend on expense status — try a submitted expense's view page":
+    - /url: https://demo.filamentphp.com/hr/expenses/1
+    - paragraph: Status workflow
+    - text: Expenses
+    - paragraph: Actions shown depend on expense status — try a submitted expense's view page
+  - heading "Navigation & Pages" [level=3]
+  - paragraph: 10 features
+  - link "Navigation badges Orders Live record counts on sidebar items":
+    - /url: https://demo.filamentphp.com/shop/orders
+    - paragraph: Navigation badges
+    - text: Orders
+    - paragraph: Live record counts on sidebar items
+  - link "Sub-navigation Posts See the tabs at the top switching between View, Edit, and Comments":
+    - /url: https://demo.filamentphp.com/blog/posts/1
+    - paragraph: Sub-navigation
+    - text: Posts
+    - paragraph: See the tabs at the top switching between View, Edit, and Comments
+  - link "Page tabs Employees Filter table content with tab toggles":
+    - /url: https://demo.filamentphp.com/hr/employees
+    - paragraph: Page tabs
+    - text: Employees
+    - paragraph: Filter table content with tab toggles
+  - link "Deferred tab badges Orders Status counts load after the page so tabs stay informative without delaying the table":
+    - /url: https://demo.filamentphp.com/shop/orders
+    - paragraph: Deferred tab badges
+    - text: Orders
+    - paragraph: Status counts load after the page so tabs stay informative without delaying the table
+  - link "Dashboard widgets Shop See the stats, line charts, and order table on this page":
+    - /url: https://demo.filamentphp.com/shop
+    - paragraph: Dashboard widgets
+    - text: Shop
+    - paragraph: See the stats, line charts, and order table on this page
+  - link "Manage records Authors Create, edit, and delete authors without leaving the list page":
+    - /url: https://demo.filamentphp.com/blog/authors
+    - paragraph: Manage records
+    - text: Authors
+    - paragraph: Create, edit, and delete authors without leaving the list page
+  - link "Relation managers Products Scroll below the form to see the Comments relation manager":
+    - /url: https://demo.filamentphp.com/shop/products/2/edit
+    - paragraph: Relation managers
+    - text: Products
+    - paragraph: Scroll below the form to see the Comments relation manager
+  - link "Soft deletes Orders See Restore & Force Delete in the edit page header, and TrashedFilter in filters":
+    - /url: https://demo.filamentphp.com/shop/orders
+    - paragraph: Soft deletes
+    - text: Orders
+    - paragraph: See Restore & Force Delete in the edit page header, and TrashedFilter in filters
+  - link "Global search Try it! Focus the sidebar search with Cmd+K or Ctrl+K":
+    - /url: https://demo.filamentphp.com/shop/products
+    - paragraph: Global search
+    - text: Try it!
+    - paragraph: Focus the sidebar search with Cmd+K or Ctrl+K
+  - link "Manage related records Posts Dedicated page for child records — see the Comments tab in sub-navigation":
+    - /url: https://demo.filamentphp.com/blog/posts/1/comments
+    - paragraph: Manage related records
+    - text: Posts
+    - paragraph: Dedicated page for child records — see the Comments tab in sub-navigation
+- status
+- complementary "Theme preview":
+  - button "Switch theme"

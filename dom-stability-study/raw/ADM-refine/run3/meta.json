@@ -1,0 +1,80 @@
+{
+ "run": "run3",
+ "url_requested": "https://example.admin.refine.dev/",
+ "started_at": "2026-12-11T03:57:21.958Z",
+ "errors": [],
+ "http_status": 200,
+ "goto_ms": 1251,
+ "networkidle_reached": true,
+ "networkidle_wait_ms": 2697,
+ "url_final": "https://example.admin.refine.dev/",
+ "orig_url": "https://example.admin.refine.dev/",
+ "nav_attempts": [
+  {
+   "link": {
+    "href": "https://example.admin.refine.dev/orders",
+    "text": "Orders",
+    "normHref": "https://example.admin.refine.dev/orders"
+   },
+   "url_after": "https://example.admin.refine.dev/orders?pageSize=10&currentPage=1&filters[0][field]=user.fullName&filters[0][operator]=contains&filters[0][value]=&filters[1][field]=store.title&filters[1][operator]=contains&filters[1][value]=",
+   "quiet": true,
+   "marker_alive": true,
+   "result": "navigated"
+  }
+ ],
+ "nav_candidates": {
+  "eligible": 6,
+  "total": 8,
+  "skip_reasons": {
+   "current_page": 2
+  },
+  "skeleton_roots": 2
+ },
+ "nav_link": {
+  "href": "https://example.admin.refine.dev/orders",
+  "text": "Orders",
+  "normHref": "https://example.admin.refine.dev/orders"
+ },
+ "after_nav_url": "https://example.admin.refine.dev/orders?pageSize=10&currentPage=1&filters[0][field]=user.fullName&filters[0][operator]=contains&filters[0][value]=&filters[1][field]=store.title&filters[1][operator]=contains&filters[1][value]=",
+ "after_nav_quiet": true,
+ "marker_after_nav": true,
+ "back_method": "click_link",
+ "back_link": {
+  "href": "https://example.admin.refine.dev/",
+  "text": ""
+ },
+ "after_back_url": "https://example.admin.refine.dev/",
+ "after_back_quiet": true,
+ "marker_after_back": true,
+ "back_url_match": true,
+ "run3_status": "ok",
+ "block_check": {
+  "blocked": false,
+  "reasons": [],
+  "title": "Dashboard | Refine",
+  "textLen": 1908
+ },
+ "aria_lines": 296,
+ "ai_lines": 462,
+ "collect_ms": 28,
+ "title": "Dashboard | Refine",
+ "doc_w": 1440,
+ "doc_h": 1958,
+ "counts": {
+  "elements": 979,
+  "shadowRoots": 0,
+  "iframes": 1,
+  "svgInternalSkipped": 134,
+  "truncated": false,
+  "closedShadowHint": 0
+ },
+ "url_at_capture": "https://example.admin.refine.dev/",
+ "ax_method": "cdp",
+ "ax_missing": 0,
+ "ax_partial_used": 11,
+ "ax_cv_override": true,
+ "screenshot_mode": "fullpage",
+ "capture_ms": 695,
+ "ok": true,
+ "ended_at": "2026-12-11T03:57:32.856Z"
+}

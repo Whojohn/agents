@@ -1,0 +1,93 @@
+- img "logo"
+- heading "SQL之父" [level=1]
+- menu:
+  - menuitem "代码生成"
+  - menuitem "词库大全":
+    - link "词库大全":
+      - /url: /dict/all
+  - menuitem "表大全":
+    - link "表大全":
+      - /url: /table/all
+  - menuitem "字段大全":
+    - link "字段大全":
+      - /url: /field/all
+  - menuitem "创建词库":
+    - link "创建词库":
+      - /url: /dict/add
+  - menuitem "管理":
+    - link "管理":
+      - /url: /admin
+- link "登 录":
+  - /url: /user/login
+  - button "登 录"
+- main:
+  - text: 快速生成 SQL 和模拟数据，大幅提高开发测试效率！
+  - link "查看视频教程":
+    - /url: https://www.bilibili.com/video/BV1eP411N7B7/
+  - text: 切换布局：
+  - radio "配置"
+  - text: 配置
+  - radio "同屏" [checked]
+  - text: 同屏
+  - radio "结果"
+  - text: 结果 输入配置
+  - combobox [disabled]
+  - text: MySQL
+  - button "智能导入"
+  - button "导入表"
+  - button "导入配置"
+  - button "导入建表 SQL"
+  - button "导入 Excel":
+    - button "导入 Excel"
+  - text: "库名 :"
+  - textbox "库名 :":
+    - /placeholder: 多个单词间建议用下划线分割
+  - text: "* 表名 :"
+  - textbox "* 表名 :":
+    - /placeholder: 多个单词间建议用下划线分割
+    - text: test_table
+  - text: "表注释 :"
+  - textbox "表注释 :":
+    - /placeholder: 描述表的中文名称、作用等
+  - text: "* 生成条数 :"
+  - button "Increase Value":
+    - img "up"
+  - button "Decrease Value":
+    - img "down"
+  - spinbutton "* 生成条数 :": "20"
+  - button "plus 新增字段":
+    - img "plus"
+    - text: 新增字段
+  - button "plus 导入字段":
+    - img "plus"
+    - text: 导入字段
+  - button "plus 新增通用字段":
+    - img "plus"
+    - text: 新增通用字段
+  - button "一键生成"
+  - button "保存表"
+  - button "复制配置"
+  - button "重 置"
+  - text: 生成结果
+  - img
+  - text: 请先输入配置并点击【一键生成】
+- link "user 站长：程序员鱼皮":
+  - /url: https://space.bilibili.com/12890453
+  - img "user"
+  - text: 站长：程序员鱼皮
+- link "sketch 编程学习圈":
+  - /url: https://yupi.icu
+  - img "sketch"
+  - text: 编程学习圈
+- link "github 代码已开源":
+  - /url: https://github.com/liyupi/sql-father-frontend-public
+  - img "github"
+  - text: 代码已开源
+- link "bug 建议反馈":
+  - /url: https://support.qq.com/product/440825
+  - img "bug"
+  - text: 建议反馈
+- img "copyright"
+- text: 2026 程序员鱼皮
+- img "close-circle"
+- text: 加载词库失败，Request failed with status code 404

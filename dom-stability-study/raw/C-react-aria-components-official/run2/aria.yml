@@ -1,0 +1,552 @@
+- banner:
+  - navigation:
+    - link "React Aria":
+      - /url: .
+      - img
+      - heading "React Aria" [level=2]
+    - button "Open search and menu": Search React Aria ⌘K
+    - link "Docs":
+      - /url: getting-started
+    - link "Releases":
+      - /url: releases/
+    - link "Blog":
+      - /url: blog/
+    - link "GitHub":
+      - /url: https://github.com/adobe/react-spectrum
+    - link "npm":
+      - /url: https://npmjs.com/react-aria-components
+  - heading "Craft world-class accessible components with custom styles." [level=1]
+  - paragraph: Over 50 components with built-in behavior, adaptive interactions, top-tier accessibility, and internationalization out of the box, ready for your styles.
+  - link "Get started":
+    - /url: getting-started
+  - button "Explore Components"
+  - text: https://your-app.com
+  - group:
+    - searchbox "Search plants"
+  - button "Filters"
+  - button "Columns"
+  - button "Add plant"
+  - grid "My plants":
+    - rowgroup:
+      - row "Select All Favorite Name Resizer Sunlight Resizer Watering Resizer Actions":
+        - columnheader "Select All":
+          - checkbox "Select All"
+        - columnheader "Favorite"
+        - columnheader "Name Resizer":
+          - text: Name
+          - slider "Resizer Name": "202"
+        - columnheader "Sunlight Resizer":
+          - text: Sunlight
+          - slider "Resizer Sunlight": "120"
+        - columnheader "Watering Resizer":
+          - text: Watering
+          - slider "Resizer Watering": "120"
+        - columnheader "Actions"
+    - rowgroup:
+      - row "Agapanthus Agapanthus praecox":
+        - gridcell "Select Agapanthus Agapanthus praecox":
+          - checkbox "Select Agapanthus Agapanthus praecox"
+        - gridcell "Favorite":
+          - button "Favorite"
+        - rowheader "Agapanthus Agapanthus praecox"
+        - gridcell "full sun"
+        - gridcell "Minimum"
+        - gridcell "Actions":
+          - button "Actions"
+      - row "Aloe Aloe vera":
+        - gridcell "Select Aloe Aloe vera":
+          - checkbox "Select Aloe Aloe vera"
+        - gridcell "Favorite":
+          - button "Favorite"
+        - rowheader "Aloe Aloe vera"
+        - gridcell "full sun"
+        - gridcell "Minimum"
+        - gridcell "Actions":
+          - button "Actions"
+      - row "Blue Jacaranda Jacaranda mimosifolia":
+        - gridcell "Select Blue Jacaranda Jacaranda mimosifolia":
+          - checkbox "Select Blue Jacaranda Jacaranda mimosifolia"
+        - gridcell "Favorite":
+          - button "Favorite"
+        - rowheader "Blue Jacaranda Jacaranda mimosifolia"
+        - gridcell "full sun"
+        - gridcell "Minimum"
+        - gridcell "Actions":
+          - button "Actions"
+      - row "Chinese Money Plant Pilea peperomioides":
+        - gridcell "Select Chinese Money Plant Pilea peperomioides":
+          - checkbox "Select Chinese Money Plant Pilea peperomioides"
+        - gridcell "Favorite":
+          - button "Favorite"
+        - rowheader "Chinese Money Plant Pilea peperomioides"
+        - gridcell "part sun"
+        - gridcell "Average"
+        - gridcell "Actions":
+          - button "Actions"
+      - row "Christmas Bush Ceratopetalum gummiferum":
+        - gridcell "Select Christmas Bush Ceratopetalum gummiferum":
+          - checkbox "Select Christmas Bush Ceratopetalum gummiferum"
+        - gridcell "Favorite":
+          - button "Favorite"
+        - rowheader "Christmas Bush Ceratopetalum gummiferum"
+        - gridcell "full sun"
+        - gridcell "Average"
+        - gridcell "Actions":
+          - button "Actions"
+      - row "Delta Maidenhair Fern Adiantum raddianum":
+        - gridcell "Select Delta Maidenhair Fern Adiantum raddianum":
+          - checkbox "Select Delta Maidenhair Fern Adiantum raddianum"
+        - gridcell "Favorite":
+          - button "Favorite"
+        - rowheader "Delta Maidenhair Fern Adiantum raddianum"
+        - gridcell "part shade"
+        - gridcell "Average"
+        - gridcell "Actions":
+          - button "Actions"
+      - row "Fiddle Leaf Fig Ficus lyrata":
+        - gridcell "Select Fiddle Leaf Fig Ficus lyrata":
+          - checkbox "Select Fiddle Leaf Fig Ficus lyrata"
+        - gridcell "Favorite":
+          - button "Favorite"
+        - rowheader "Fiddle Leaf Fig Ficus lyrata"
+        - gridcell "full sun"
+        - gridcell "Average"
+        - gridcell "Actions":
+          - button "Actions"
+      - row "Gardenia Gardenia jasminoides":
+        - gridcell "Select Gardenia Gardenia jasminoides":
+          - checkbox "Select Gardenia Gardenia jasminoides"
+        - gridcell "Favorite":
+          - button "Favorite"
+        - rowheader "Gardenia Gardenia jasminoides"
+        - gridcell "part sun"
+        - gridcell "Average"
+        - gridcell "Actions":
+          - button "Actions"
+      - row "Ivy Hedera":
+        - gridcell "Select Ivy Hedera":
+          - checkbox "Select Ivy Hedera"
+        - gridcell "Favorite":
+          - button "Favorite"
+        - rowheader "Ivy Hedera"
+        - gridcell "part sun"
+        - gridcell "Frequent"
+        - gridcell "Actions":
+          - button "Actions"
+      - row "Morning Glory Ipomoea":
+        - gridcell "Select Morning Glory Ipomoea":
+          - checkbox "Select Morning Glory Ipomoea"
+        - gridcell "Favorite":
+          - button "Favorite"
+        - rowheader "Morning Glory Ipomoea"
+        - gridcell "full sun"
+        - gridcell "Frequent"
+        - gridcell "Actions":
+          - button "Actions"
+      - row "Nasturtium Tropaeolum":
+        - gridcell "Select Nasturtium Tropaeolum":
+          - checkbox "Select Nasturtium Tropaeolum"
+        - gridcell "Favorite":
+          - button "Favorite"
+        - rowheader "Nasturtium Tropaeolum"
+        - gridcell "full sun"
+        - gridcell "Average"
+        - gridcell "Actions":
+          - button "Actions"
+      - row "Oleander Nerium oleander":
+        - gridcell "Select Oleander Nerium oleander":
+          - checkbox "Select Oleander Nerium oleander"
+        - gridcell "Favorite":
+          - button "Favorite"
+        - rowheader "Oleander Nerium oleander"
+        - gridcell "full sun"
+        - gridcell "Minimum"
+        - gridcell "Actions":
+          - button "Actions"
+      - row "Poplar Populus":
+        - gridcell "Select Poplar Populus":
+          - checkbox "Select Poplar Populus"
+        - gridcell "Favorite":
+          - button "Favorite"
+        - rowheader "Poplar Populus"
+        - gridcell "full sun"
+        - gridcell "Average"
+        - gridcell "Actions":
+          - button "Actions"
+      - row "Spider Plant Chlorophytum comosum":
+        - gridcell "Select Spider Plant Chlorophytum comosum":
+          - checkbox "Select Spider Plant Chlorophytum comosum"
+        - gridcell "Favorite":
+          - button "Favorite"
+        - rowheader "Spider Plant Chlorophytum comosum"
+        - gridcell "part sun"
+        - gridcell "Average"
+        - gridcell "Actions":
+          - button "Actions"
+      - row "Split-leaf Philodendron Monstera deliciosa":
+        - gridcell "Select Split-leaf Philodendron Monstera deliciosa":
+          - checkbox "Select Split-leaf Philodendron Monstera deliciosa"
+        - gridcell "Favorite":
+          - button "Favorite"
+        - rowheader "Split-leaf Philodendron Monstera deliciosa"
+        - gridcell "part shade"
+        - gridcell "Frequent"
+        - gridcell "Actions":
+          - button "Actions"
+      - row "Star Jasmine Trachelospermum jasminoides":
+        - gridcell "Select Star Jasmine Trachelospermum jasminoides":
+          - checkbox "Select Star Jasmine Trachelospermum jasminoides"
+        - gridcell "Favorite":
+          - button "Favorite"
+        - rowheader "Star Jasmine Trachelospermum jasminoides"
+        - gridcell "full sun"
+        - gridcell "Frequent"
+        - gridcell "Actions":
+          - button "Actions"
+      - row "Striped Dracaena Asparagaceae":
+        - gridcell "Select Striped Dracaena Asparagaceae":
+          - checkbox "Select Striped Dracaena Asparagaceae"
+        - gridcell "Favorite":
+          - button "Favorite"
+        - rowheader "Striped Dracaena Asparagaceae"
+        - gridcell "part sun"
+        - gridcell "Average"
+        - gridcell "Actions":
+          - button "Actions"
+      - row "Tree Fern Cyatheaceae":
+        - gridcell "Select Tree Fern Cyatheaceae":
+          - checkbox "Select Tree Fern Cyatheaceae"
+        - gridcell "Favorite":
+          - button "Favorite"
+        - rowheader "Tree Fern Cyatheaceae"
+        - gridcell "part sun"
+        - gridcell "Frequent"
+        - gridcell "Actions":
+          - button "Actions"
+      - row "Tuberous Sword Fern Nephrolepis cordifolia":
+        - gridcell "Select Tuberous Sword Fern Nephrolepis cordifolia":
+          - checkbox "Select Tuberous Sword Fern Nephrolepis cordifolia"
+        - gridcell "Favorite":
+          - button "Favorite"
+        - rowheader "Tuberous Sword Fern Nephrolepis cordifolia"
+        - gridcell "part shade"
+        - gridcell "Frequent"
+        - gridcell "Actions":
+          - button "Actions"
+      - row "Zanzibar Gem Zamioculcas":
+        - gridcell "Select Zanzibar Gem Zamioculcas":
+          - checkbox "Select Zanzibar Gem Zamioculcas"
+        - gridcell "Favorite":
+          - button "Favorite"
+        - rowheader "Zanzibar Gem Zamioculcas"
+        - gridcell "part sun"
+        - gridcell "Average"
+        - gridcell "Actions":
+          - button "Actions"
+  - img:
+    - link "Popover":
+      - /url: Popover
+    - link "Tooltip":
+      - /url: Tooltip
+    - link "SearchField":
+      - /url: SearchField
+    - link "Table":
+      - /url: Table
+    - link "Modal":
+      - /url: Modal
+    - link "Checkbox":
+      - /url: Checkbox
+    - link "ToggleButton":
+      - /url: ToggleButton
+    - link "Menu":
+      - /url: Menu
+  - link "View example source":
+    - /url: examples/crud
+- main:
+  - heading "Bring your own styles." [level=2]
+  - paragraph: React Aria is style-free out of the box, allowing you to build custom designs to fit your application or design system using any styling and animation solution. Each component is broken down into individual parts with built-in states, render props, and slots that make styling a breeze.
+  - link "Learn more":
+    - /url: styling
+  - tablist:
+    - tab "Vanilla CSS" [selected]
+    - tab "Tailwind"
+    - tab "Styled Components"
+    - tab "Panda"
+  - tabpanel "Vanilla CSS":
+    - text: DatePicker.tsx DatePicker.css
+    - code: "<DatePicker> <Label>Date Planted</Label> <Group> <DateInput> {segment => <DateSegment segment={segment} />} </DateInput> <Button><CalendarIcon /></Button> </Group> <Popover> <Dialog> <Calendar> <Button slot=\"previous\"><LeftIcon /></Button> <Heading /> <Button slot=\"next\"><RightIcon /></Button> <CalendarGrid> {date => <CalendarCell date={date} />} </CalendarGrid> </Calendar> </Dialog> </Popover> </DatePicker>"
+    - code: "/* Consistent default classes for each component */ .react-aria-DatePicker { /* ... */ .react-aria-Group { border: 2px solid var(--gray-300); } } .react-aria-CalendarCell { color: var(--gray-900); /* Style interactive states with data attributes */ &[data-pressed] { background: var(--gray-100); } &[data-selected] { color: var(--gray-50); background: var(--blue-600); } }"
+    - text: https://your-app.com Date Planted
+    - group "Date Planted":
+      - spinbutton "month, Date Planted": mm
+      - spinbutton "day, Date Planted": dd
+      - spinbutton "year, Date Planted": yyyy
+      - button "Calendar Date Planted"
+  - text: ComboBox.tsx
+  - code: "<ComboBox className=\"group flex ...\"> <Label>Assignee</Label> {/* Tailwind plugin for all UI states. */} <Group className=\"... focus-visible:outline-blue-600\"> <Input className=\"flex-1 ...\" /> <Button className=\"... pressed:bg-gray-100\"> <ChevronsUpDownIcon /> </Button> </Group> {/* Built-in entry and exit animation states. */} <Popover className=\"w-(--trigger-width) ... entering:animate-in entering:fade-in exiting:animate-out exiting:fade-out\"> <ListBox items={people}> {item => ( <ListBoxItem textValue={item.name} className=\"group text-gray-900 ... focus:bg-blue-600 focus:text-white\"> {/* Use render props to customize children based on state. */} {({ isSelected }) => <> <img alt=\"\" src={item.avatar} /> <span className=\"... font-normal group-selected:font-semibold\">{item.name}</span> {isSelected && <CheckIcon /> } </>} </ListBoxItem> )} </ListBox> </Popover> </ComboBox>"
+  - text: https://your-app.com Assignee
+  - group:
+    - combobox "Assignee": Gilberto Miguel
+    - button "Show suggestions Assignee"
+  - text: Slider.tsx
+  - code: "const StyledSlider = styled(Slider)` display: grid; /* ... */ `; const StyledSliderTrack = styled(SliderTrack)` background: var(--gray-300); `; const StyledSliderThumb = styled(SliderThumb)` width: 24px; height: 24px; border-radius: 50%; background: var(--gray-50); border: 2px solid var(--gray-600); &[data-dragging] { background: var(--gray-600); } `; <StyledSlider defaultValue={30}> <Label>Opacity</Label> <SliderOutput /> <StyledSliderTrack> <StyledSliderThumb /> </StyledSliderTrack> </StyledSlider>"
+  - text: https://your-app.com
+  - group "Opacity":
+    - text: Opacity
+    - status: "30"
+    - slider "Opacity": "30"
+  - text: Button.tsx
+  - code: "import {Button} from 'react-aria-components/Button'; import {styled} from '../styled-system/jsx'; const StyledButton = styled(Button, { base: { /* ... */ }, variants: { variant: { primary: { background: 'blue.600', '&[data-pressed]': { background: 'blue.700', } }, secondary: { background: 'gray.300', '&[data-pressed]': { background: 'gray.400', } } } } }); <StyledButton variant=\"primary\"> Initiate launch sequence… </StyledButton>"
+  - text: https://your-app.com
+  - button "Initiate launch sequence…"
+  - heading "Advanced features for ambitious apps." [level=2]
+  - paragraph: Make your web app feel native with rich interactions that adapt to the device, platform, and user. React Aria supports advanced features like accessible drag and drop, keyboard multi-selection, built-in form validation, table column resizing, and a ton more.
+  - link "Learn more":
+    - /url: dnd
+  - heading "Open" [level=3]
+  - text: 7 tasks
+  - grid "Open":
+    - row "UI Button Alignment Issue Buttons in the Settings menu are misaligned on smaller screens.":
+      - 'gridcell "UI Button Alignment Issue #101 Buttons in the Settings menu are misaligned on smaller screens. Gilberto Miguel Drag UI Button Alignment Issue"':
+        - text: "UI Button Alignment Issue #101 Buttons in the Settings menu are misaligned on smaller screens. Gilberto Miguel"
+        - button "Drag UI Button Alignment Issue": ≡
+    - row "Login Page Redesign Requesting a redesign of the login page to improve user experience.":
+      - 'gridcell "Login Page Redesign #102 Requesting a redesign of the login page to improve user experience. Maia Pettegree Drag Login Page Redesign"':
+        - text: "Login Page Redesign #102 Requesting a redesign of the login page to improve user experience. Maia Pettegree"
+        - button "Drag Login Page Redesign": ≡
+    - 'row "Feature: Dark Mode Implement a dark mode option for improved accessibility and user preference."':
+      - 'gridcell "Feature: Dark Mode #104 Implement a dark mode option for improved accessibility and user preference. Sarah Lee Drag Feature: Dark Mode"':
+        - text: "Feature: Dark Mode #104 Implement a dark mode option for improved accessibility and user preference. Sarah Lee"
+        - 'button "Drag Feature: Dark Mode"': ≡
+    - row "Missing User Profile Pictures Some user profile pictures are not displaying properly in the user dashboard.":
+      - 'gridcell "Missing User Profile Pictures #105 Some user profile pictures are not displaying properly in the user dashboard. David Chen Drag Missing User Profile Pictures"':
+        - text: "Missing User Profile Pictures #105 Some user profile pictures are not displaying properly in the user dashboard. David Chen"
+        - button "Drag Missing User Profile Pictures": ≡
+    - row "Broken Link on Homepage The \"Learn More\" link on the homepage is leading to a 404 error.":
+      - 'gridcell "Broken Link on Homepage #107 The \"Learn More\" link on the homepage is leading to a 404 error. Alex Turner Drag Broken Link on Homepage"':
+        - text: "Broken Link on Homepage #107 The \"Learn More\" link on the homepage is leading to a 404 error. Alex Turner"
+        - button "Drag Broken Link on Homepage": ≡
+    - 'row "Feature: Export to PDF Implement a feature to allow users to export their data to PDF format."':
+      - 'gridcell "Feature: Export to PDF #108 Implement a feature to allow users to export their data to PDF format. Maia Pettegree Drag Feature: Export to PDF"':
+        - text: "Feature: Export to PDF #108 Implement a feature to allow users to export their data to PDF format. Maia Pettegree"
+        - 'button "Drag Feature: Export to PDF"': ≡
+    - row "Mobile Responsiveness Issue The application is not rendering properly on certain mobile devices.":
+      - 'gridcell "Mobile Responsiveness Issue #109 The application is not rendering properly on certain mobile devices. Kevin Williams Drag Mobile Responsiveness Issue"':
+        - text: "Mobile Responsiveness Issue #109 The application is not rendering properly on certain mobile devices. Kevin Williams"
+        - button "Drag Mobile Responsiveness Issue": ≡
+  - heading "In Progress" [level=3]
+  - text: 2 tasks
+  - grid "In Progress":
+    - row "Database Connection Error Users are experiencing intermittent connection errors when accessing the database.":
+      - 'gridcell "Database Connection Error #103 Users are experiencing intermittent connection errors when accessing the database. Mike Johnson Drag Database Connection Error"':
+        - text: "Database Connection Error #103 Users are experiencing intermittent connection errors when accessing the database. Mike Johnson"
+        - button "Drag Database Connection Error": ≡
+    - 'row "Feature: Two-Factor Authentication Requesting the addition of two-factor authentication for improved security."':
+      - 'gridcell "Feature: Two-Factor Authentication #110 Requesting the addition of two-factor authentication for improved security. Maia Pettegree Drag Feature: Two-Factor Authentication"':
+        - text: "Feature: Two-Factor Authentication #110 Requesting the addition of two-factor authentication for improved security. Maia Pettegree"
+        - 'button "Drag Feature: Two-Factor Authentication"': ≡
+  - heading "Closed" [level=3]
+  - text: 1 task
+  - grid "Closed":
+    - row "Performance Optimization Requesting performance optimization for the application to reduce load times.":
+      - 'gridcell "Performance Optimization #106 Requesting performance optimization for the application to reduce load times. Sarah Lee Drag Performance Optimization"':
+        - text: "Performance Optimization #106 Requesting performance optimization for the application to reduce load times. Sarah Lee"
+        - button "Drag Performance Optimization": ≡
+  - link "View example source":
+    - /url: examples/kanban
+  - heading "High quality interactions on all devices." [level=2]
+  - paragraph: React Aria ensures a great experience for users, no matter their device. All components are optimized for mouse, touch, keyboard, and screen reader interactions, with a meticulous attention to detail that makes your app feel responsive and natural on every platform.
+  - link "Learn more":
+    - /url: quality#interactions
+  - heading "Touch optimized." [level=3]
+  - paragraph: Micro-interactions like dragging off to cancel a press, long pressing to select, preventing text selection on interactive elements, scroll locking, and multi-touch handling make your app feel native.
+  - switch "Example switch" [checked]
+  - heading "Mouse enhanced." [level=3]
+  - paragraph: Hover interactions only apply when using a mouse – no sticky touch hover states. Mouse features like double click, scroll wheel, tooltips, and cursor feedback enhance your app on desktop.
+  - button "Edit"
+  - button "Share"
+  - button "Settings"
+  - heading "Keyboard friendly." [level=3]
+  - paragraph: Keyboard interactions are first-class, including arrow key navigation, typeahead, multiple selection modifiers, landmark navigation, and much more.
+  - listbox "Ice cream flavor":
+    - option "Chocolate"
+    - option "Mint"
+    - option "Strawberry"
+    - option "Vanilla"
+  - heading "Focus managed." [level=3]
+  - paragraph: Focus is automatically contained within overlays, restored on close, and moved when list items are deleted. Focus rings appear only when using the keyboard to help users navigate.
+  - button "Account"
+  - heading "Accessibility that's truly first-class." [level=2]
+  - paragraph: React Aria is designed with accessibility as a top priority, and battle tested in production applications. All components are built to work across a wide variety of devices and assistive technologies to ensure the best experience possible for all users.
+  - link "Learn more":
+    - /url: quality#accessibility
+  - text: 3:53 AM
+  - img
+  - text: Permissions
+  - button "Read Only Permissions": Read Only
+  - heading "ARIA Semantics." [level=3]
+  - paragraph:
+    - text: Components implement semantics and keyboard behavior according to the W3C
+    - link "ARIA Authoring Practices Guide":
+      - /url: https://www.w3.org/WAI/ARIA/apg/
+    - text: . React Aria builds on this foundation with real-world testing and device support.
+  - heading "Mobile ready." [level=3]
+  - paragraph: All behaviors work without a keyboard, ensuring touch screen reader users have full access. Additional features such as hidden dismiss buttons in dialogs enable a great experience for mobile users.
+  - heading "Tested. Like, really." [level=3]
+  - paragraph: All components are extensively tested using many popular screen readers and devices. React Aria normalizes differing behavior between browsers and assistive technologies to ensure all users have equal access.
+  - heading "Ready for an international audience." [level=2]
+  - paragraph: React Aria is engineered for internationalization out of the box, including translations in over 30 languages, localized date and number formatting and parsing, support for 13 calendar systems, 5 numbering systems, right-to-left layout, and more.
+  - link "Learn more":
+    - /url: quality#internationalization
+  - text: Locale
+  - button "English (United States) Locale": English (United States)
+  - text: Calendar
+  - button "Gregorian Calendar": Gregorian
+  - text: Numbering System
+  - button "Latin Numbering System": Latin
+  - text: Number Format
+  - button "Decimal Number Format": Decimal
+  - application "December 2026":
+    - heading "December 2026" [level=2]
+    - button "Previous"
+    - button "Next"
+    - grid "December 2026":
+      - rowgroup:
+        - row "Sunday, November 29, 2026 Monday, November 30, 2026 Tuesday, December 1, 2026 Wednesday, December 2, 2026 Thursday, December 3, 2026 Friday, December 4, 2026 Saturday, December 5, 2026":
+          - gridcell "Sunday, November 29, 2026" [disabled]:
+            - button "Sunday, November 29, 2026" [disabled]: "29"
+          - gridcell "Monday, November 30, 2026" [disabled]:
+            - button "Monday, November 30, 2026" [disabled]: "30"
+          - gridcell "Tuesday, December 1, 2026":
+            - button "Tuesday, December 1, 2026": "1"
+          - gridcell "Wednesday, December 2, 2026":
+            - button "Wednesday, December 2, 2026": "2"
+          - gridcell "Thursday, December 3, 2026":
+            - button "Thursday, December 3, 2026": "3"
+          - gridcell "Friday, December 4, 2026":
+            - button "Friday, December 4, 2026": "4"
+          - gridcell "Saturday, December 5, 2026":
+            - button "Saturday, December 5, 2026": "5"
+        - row "Sunday, December 6, 2026 Monday, December 7, 2026 Tuesday, December 8, 2026 Wednesday, December 9, 2026 Thursday, December 10, 2026 Today, Friday, December 11, 2026 selected Saturday, December 12, 2026":
+          - gridcell "Sunday, December 6, 2026":
+            - button "Sunday, December 6, 2026": "6"
+          - gridcell "Monday, December 7, 2026":
+            - button "Monday, December 7, 2026": "7"
+          - gridcell "Tuesday, December 8, 2026":
+            - button "Tuesday, December 8, 2026": "8"
+          - gridcell "Wednesday, December 9, 2026":
+            - button "Wednesday, December 9, 2026": "9"
+          - gridcell "Thursday, December 10, 2026":
+            - button "Thursday, December 10, 2026": "10"
+          - gridcell "Today, Friday, December 11, 2026 selected" [selected]:
+            - button "Today, Friday, December 11, 2026 selected": "11"
+          - gridcell "Saturday, December 12, 2026":
+            - button "Saturday, December 12, 2026": "12"
+        - row "Sunday, December 13, 2026 Monday, December 14, 2026 Tuesday, December 15, 2026 Wednesday, December 16, 2026 Thursday, December 17, 2026 Friday, December 18, 2026 Saturday, December 19, 2026":
+          - gridcell "Sunday, December 13, 2026":
+            - button "Sunday, December 13, 2026": "13"
+          - gridcell "Monday, December 14, 2026":
+            - button "Monday, December 14, 2026": "14"
+          - gridcell "Tuesday, December 15, 2026":
+            - button "Tuesday, December 15, 2026": "15"
+          - gridcell "Wednesday, December 16, 2026":
+            - button "Wednesday, December 16, 2026": "16"
+          - gridcell "Thursday, December 17, 2026":
+            - button "Thursday, December 17, 2026": "17"
+          - gridcell "Friday, December 18, 2026":
+            - button "Friday, December 18, 2026": "18"
+          - gridcell "Saturday, December 19, 2026":
+            - button "Saturday, December 19, 2026": "19"
+        - row "Sunday, December 20, 2026 Monday, December 21, 2026 Tuesday, December 22, 2026 Wednesday, December 23, 2026 Thursday, December 24, 2026 Friday, December 25, 2026 Saturday, December 26, 2026":
+          - gridcell "Sunday, December 20, 2026":
+            - button "Sunday, December 20, 2026": "20"
+          - gridcell "Monday, December 21, 2026":
+            - button "Monday, December 21, 2026": "21"
+          - gridcell "Tuesday, December 22, 2026":
+            - button "Tuesday, December 22, 2026": "22"
+          - gridcell "Wednesday, December 23, 2026":
+            - button "Wednesday, December 23, 2026": "23"
+          - gridcell "Thursday, December 24, 2026":
+            - button "Thursday, December 24, 2026": "24"
+          - gridcell "Friday, December 25, 2026":
+            - button "Friday, December 25, 2026": "25"
+          - gridcell "Saturday, December 26, 2026":
+            - button "Saturday, December 26, 2026": "26"
+        - row "Sunday, December 27, 2026 Monday, December 28, 2026 Tuesday, December 29, 2026 Wednesday, December 30, 2026 Thursday, December 31, 2026 Friday, January 1, 2027 Saturday, January 2, 2027":
+          - gridcell "Sunday, December 27, 2026":
+            - button "Sunday, December 27, 2026": "27"
+          - gridcell "Monday, December 28, 2026":
+            - button "Monday, December 28, 2026": "28"
+          - gridcell "Tuesday, December 29, 2026":
+            - button "Tuesday, December 29, 2026": "29"
+          - gridcell "Wednesday, December 30, 2026":
+            - button "Wednesday, December 30, 2026": "30"
+          - gridcell "Thursday, December 31, 2026":
+            - button "Thursday, December 31, 2026": "31"
+          - gridcell "Friday, January 1, 2027" [disabled]:
+            - button "Friday, January 1, 2027" [disabled]: "1"
+          - gridcell "Saturday, January 2, 2027" [disabled]:
+            - button "Saturday, January 2, 2027" [disabled]: "2"
+    - button "Next"
+  - text: Number
+  - group:
+    - textbox "Number": 1,234
+    - button "Increase Number"
+    - button "Decrease Number"
+  - text: Date and Time
+  - group "Date and Time":
+    - spinbutton "month, Date and Time": "12"
+    - spinbutton "day, Date and Time": "11"
+    - spinbutton "year, Date and Time": "2026"
+    - spinbutton "hour, Date and Time": "3"
+    - spinbutton "minute, Date and Time": "53"
+    - spinbutton "AM/PM, Date and Time": AM
+    - textbox "time zone, Date and Time"
+  - heading "Customizable to the max." [level=2]
+  - paragraph: React Aria offers a flexible and scalable API that lets you dive as deep into the details as you like. Start with high-level components with a built-in DOM structure and simple styling API, compose custom patterns with contexts, and for the ultimate control, drop down to the low-level Hook-based API. Mix and match as needed.
+  - link "Learn more":
+    - /url: customization
+  - heading "Reuse styles." [level=3]
+  - paragraph: React Aria's API is designed around composition, enabling you to share common components between patterns, or even use them standalone. No need to duplicate styling code.
+  - code: <Select > <Label>Permissions</Label> <Button > <SelectValue /> <span >▼</span > </Button > <Popover> <ListBox> <ListBoxItem>Read Only</ListBoxItem> <ListBoxItem>Edit</ListBoxItem> <ListBoxItem>Admin</ListBoxItem> </ListBox> </Popover> </Select >
+  - code: <ComboBox > <Label>Permissions</Label> <Group > <Input /> <Button >▼</Button > </Group > <Popover> <ListBox> <ListBoxItem>Read Only</ListBoxItem> <ListBoxItem>Edit</ListBoxItem> <ListBoxItem>Admin</ListBoxItem> </ListBox> </Popover> </ComboBox >
+  - heading "Build custom patterns." [level=3]
+  - paragraph: Use the exported contexts for each component to build your own custom patterns with compositional APIs just like React Aria's built-in components.
+  - code: "// A Stepper component with customizable buttons. function Stepper({children}) { let [value, setValue] = useState(0); return ( <ButtonContext.Provider value={{ slots: { decrement: {onPress: () => setValue(value - 1)}, increment: {onPress: () => setValue(value + 1)} } }}> <TextContext.Provider value={{children: value}}> {children} </TextContext.Provider> </ButtonContext.Provider> ); } <Stepper> <Button slot=\"decrement\">-</Button> <Text /> <Button slot=\"increment\">+</Button> </Stepper>"
+  - heading "Customize component parts." [level=3]
+  - paragraph: React Aria's contexts let you extend components with new features, or even replace individual parts with totally custom implementations.
+  - code: "// Add a clear button to a DatePicker. function DatePickerClearButton() { let state = useContext(DatePickerStateContext); return ( <Button slot={null} aria-label=\"Clear\" onPress={() => state.setValue(null)}> ✕ </Button> ); } <DatePicker> <Label>Date</Label> <Group> <DateInput> {segment => <DateSegment segment={segment} />} </DateInput> <DatePickerClearButton /> <Button>▼</Button> </Group> <Popover> <Dialog> <Calendar> <header> <Button slot=\"previous\">◀</Button> <Heading /> <Button slot=\"next\">▶</Button> </header> <CalendarGrid> {date => <CalendarCell date={date} />} </CalendarGrid> </Calendar> </Dialog> </Popover> </DatePicker>"
+  - heading "Get complete control with hooks." [level=3]
+  - paragraph: Drop down to the low-level Hook-based API to intercept events, override behavior, customize DOM elements, and much more. Mix and match components and hooks as needed.
+  - code: "import {useCalendarGrid} from 'react-aria/useCalendar'; // Custom calendar that displays one week at a time. function WeekCalendarGrid(props) { let state = useContext(CalendarStateContext); let {gridProps} = useCalendarGrid(props, state); return ( <table {...gridProps}> <tbody> <tr> {state.getDatesInWeek(0).map((date, i) => <CalendarCell key={i} date={date} /> )} </tr> </tbody> </table> ); } <Calendar visibleDuration={{weeks: 1}}> <Button slot=\"previous\">◀</Button> <WeekCalendarGrid /> <Button slot=\"next\">▶</Button> </Calendar>"
+  - heading "Ready to get started?" [level=2]
+  - link "Install and Setup Learn how to install and setup React Aria in your project, and build and style a component.":
+    - /url: getting-started
+    - heading "Install and Setup" [level=3]
+    - paragraph: Learn how to install and setup React Aria in your project, and build and style a component.
+  - button "View Components See an overview of all of the components and hooks offered by React Aria.":
+    - heading "View Components" [level=3]
+    - paragraph: See an overview of all of the components and hooks offered by React Aria.
+  - link "Explore Examples Check out some fully styled examples showing what is possible with React Aria.":
+    - /url: examples/
+    - heading "Explore Examples" [level=3]
+    - paragraph: Check out some fully styled examples showing what is possible with React Aria.
+- contentinfo:
+  - separator
+  - list:
+    - listitem: Copyright © 2026 Adobe. All rights reserved./
+    - listitem:
+      - link "Privacy":
+        - /url: //www.adobe.com/privacy.html
+      - text: //
+    - listitem:
+      - link "Terms of Use":
+        - /url: //www.adobe.com/legal/terms.html
+      - text: //
+    - listitem:
+      - link "Cookies":
+        - /url: //www.adobe.com/privacy/cookies.html
+      - text: //
+    - listitem:
+      - link "Do not sell my personal information":
+        - /url: //www.adobe.com/privacy/ca-rights.html

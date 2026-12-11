@@ -1,0 +1,26 @@
+{
+ "site_id": "ADM-react-admin",
+ "url": "https://marmelab.com/react-admin-demo/",
+ "group": "ADMIN",
+ "expected_tech": "react+mui (framework)",
+ "role": "admin",
+ "source": "https://github.com/marmelab/react-admin",
+ "sampling": "top-stars(rank=9)",
+ "candidate_pool_size": "100",
+ "pre_steps": {
+  "type": "fill_and_click",
+  "fills": [
+   [
+    "input[name=username]",
+    "demo"
+   ],
+   [
+    "input[name=password]",
+    "demo"
+   ]
+  ],
+  "selector": "button[type=submit]",
+  "note": "登录页 Hint: demo / demo"
+ },
+ "notes": "stars=27019; 登录后落地 #/ (Posters Galore 仪表盘); 框架；官方 e-commerce demo，登录页 Hint: demo / demo(未预填)，pre_steps 填写后实测进入 #/ 仪表盘"
+}

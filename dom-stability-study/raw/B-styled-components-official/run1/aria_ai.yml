@@ -1,0 +1,356 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - navigation "Main" [ref=e3]:
+      - generic [ref=e4]:
+        - link "Styled-components home" [ref=e6] [cursor=pointer]:
+          - /url: /
+          - generic [ref=e7]: styled-components
+        - generic [ref=e10]:
+          - navigation "Social links" [ref=e11]:
+            - link "styled-components on GitHub" [ref=e12] [cursor=pointer]:
+              - /url: https://github.com/styled-components
+          - button "Switch to light mode" [ref=e15] [cursor=pointer]
+    - navigation "Documentation sidebar" [ref=e18]:
+      - navigation "Site navigation" [ref=e19]:
+        - button "Search (Ctrl+K)" [ref=e23] [cursor=pointer]:
+          - generic [ref=e24]: Search
+          - generic [ref=e28]: K
+        - link [ref=e34] [cursor=pointer]:
+          - /url: /
+        - link [ref=e39] [cursor=pointer]:
+          - /url: /llms.txt
+        - link [ref=e44] [cursor=pointer]:
+          - /url: /docs
+        - link "Native CanIUse New" [ref=e50] [cursor=pointer]:
+          - /url: /docs/compatibility
+          - text: Native CanIUse
+          - generic [ref=e54]: New
+        - link [ref=e56] [cursor=pointer]:
+          - /url: /blog
+        - link [ref=e62] [cursor=pointer]:
+          - /url: /ecosystem
+        - link [ref=e67] [cursor=pointer]:
+          - /url: /releases
+        - link "Donate Help Needed" [ref=e72] [cursor=pointer]:
+          - /url: https://opencollective.com/styled-components
+          - text: Donate
+          - generic [ref=e76]: Help Needed
+    - main [ref=e78]:
+      - generic [ref=e79]:
+        - generic [ref=e80]:
+          - generic [ref=e82]:
+            - generic [ref=e83]:
+              - heading [level=1] [ref=e86]:
+                - text: CSS for the
+                - code [ref=e87]: <Component>
+                - text: Age
+              - heading "Fast, expressive styling for React. Server components, client components, streaming SSR, React Native, all one API." [level=2] [ref=e88]
+              - generic [ref=e89]:
+                - link [ref=e90] [cursor=pointer]:
+                  - /url: https://github.com/styled-components/styled-components
+                  - img "Stars on GitHub" [ref=e91]
+                - link [ref=e92] [cursor=pointer]:
+                  - /url: https://www.npmjs.com/package/styled-components
+                  - img "Current version" [ref=e93]
+                - link [ref=e94] [cursor=pointer]:
+                  - /url: https://npm-stat.com/charts.html?package=styled-components
+                  - img "Monthly downloads" [ref=e95]
+              - generic [ref=e98]:
+                - link "Getting Started" [ref=e99] [cursor=pointer]:
+                  - /url: /docs/basics
+                - link "API Docs" [ref=e103] [cursor=pointer]:
+                  - /url: /docs/api
+                - link "GitHub" [ref=e106] [cursor=pointer]:
+                  - /url: https://github.com/styled-components/styled-components
+            - generic [ref=e109]:
+              - link "Latest Post Apr 10, 2026 Celebrating a Decade of styled-components We're so back! A retrospective on the past decade of styled-components and where we're headed." [ref=e111] [cursor=pointer]:
+                - /url: /blog/celebrating-a-decade-of-styled-components
+                - generic [ref=e112]:
+                  - generic [ref=e113]: Latest Post
+                  - time [ref=e114]: Apr 10, 2026
+                - generic [ref=e115]:
+                  - generic [ref=e116]: Celebrating a Decade of styled-components
+                  - generic [ref=e117]: We're so back! A retrospective on the past decade of styled-components and where we're headed.
+              - generic [ref=e119]:
+                - generic [aria-hidden]:
+                  - generic: /* Edit me! This renders the buttons on the left. */
+                  - generic: "const Button = styled.a`"
+                  - generic: "--bg: transparent;"
+                  - generic: "--fg: ${theme.color.text};"
+                  - generic: "--border: ${theme.color.borderStrong};"
+                  - generic: "--shadow: transparent;"
+                  - generic: "background: var(--bg);"
+                  - generic: "color: var(--fg);"
+                  - generic: "border: 1px solid var(--border);"
+                  - generic: "border-radius: 3px;"
+                  - generic: "display: inline-block;"
+                  - generic: "margin: 0.5rem 0;"
+                  - generic: "padding: 0.5rem 1rem;"
+                  - generic: "font-weight: 600;"
+                  - generic: "text-align: center;"
+                  - generic: "transition: all 200ms ease-in-out;"
+                  - generic: "&:hover {"
+                  - generic: "--fg: ${theme.color.accent};"
+                  - generic: "--border: ${theme.color.accent};"
+                  - generic: "box-shadow: 0 4px 12px var(--shadow);"
+                  - generic: "}"
+                  - generic: "&:active {"
+                  - generic: "scale: 0.97;"
+                  - generic: "box-shadow: none;"
+                  - generic: "}"
+                  - generic: "`;"
+                  - generic: "const PrimaryButton = styled(Button)`"
+                  - generic: "--bg: ${theme.color.accent};"
+                  - generic: "--fg: white;"
+                  - generic: "--border: ${theme.color.accent};"
+                  - generic: "--shadow: ${theme.color.shadow};"
+                  - generic: "&:hover {"
+                  - generic: "--bg: ${theme.color.accentDark};"
+                  - generic: "--border: ${theme.color.accentDark};"
+                  - generic: "--fg: white;"
+                  - generic: "}"
+                  - generic: "&:active {"
+                  - generic: "--bg: ${theme.color.accent};"
+                  - generic: "--border: ${theme.color.accent};"
+                  - generic: "}"
+                  - generic: "`"
+                - textbox "Homepage live code editor" [ref=e120]: "/* Edit me! This renders the buttons on the left. */ const Button = styled.a` --bg: transparent; --fg: ${theme.color.text}; --border: ${theme.color.borderStrong}; --shadow: transparent; background: var(--bg); color: var(--fg); border: 1px solid var(--border); border-radius: 3px; display: inline-block; margin: 0.5rem 0; padding: 0.5rem 1rem; font-weight: 600; text-align: center; transition: all 200ms ease-in-out; &:hover { --fg: ${theme.color.accent}; --border: ${theme.color.accent}; box-shadow: 0 4px 12px var(--shadow); } &:active { scale: 0.97; box-shadow: none; } `; const PrimaryButton = styled(Button)` --bg: ${theme.color.accent}; --fg: white; --border: ${theme.color.accent}; --shadow: ${theme.color.shadow}; &:hover { --bg: ${theme.color.accentDark}; --border: ${theme.color.accentDark}; --fg: white; } &:active { --bg: ${theme.color.accent}; --border: ${theme.color.accent}; } `"
+          - paragraph [ref=e121]: Used by folks at
+          - region "Company logos carousel (playing, click to pause)" [ref=e123] [cursor=pointer]:
+            - generic [ref=e124]:
+              - generic "Spotify" [ref=e125]
+              - generic "Vimeo" [ref=e129]
+              - generic "BBC" [ref=e136]
+              - generic "IMDb" [ref=e143]
+              - generic "Giphy" [ref=e151]:
+                - img "Giphy" [ref=e152]
+              - generic "Patreon" [ref=e162]
+              - generic "Target" [ref=e165]:
+                - img "Target" [ref=e166]
+              - generic "Xing" [ref=e169]
+              - generic "Warner Bros." [ref=e174]:
+                - img "Warner Bros." [ref=e175]
+              - generic "PLOS" [ref=e193]:
+                - img "PLOS" [ref=e194]
+              - generic "Auth0" [ref=e235]
+              - generic "Coinbase" [ref=e239]:
+                - img "Coinbase" [ref=e240]
+              - generic "Entrepreneur" [ref=e242]:
+                - img "Entrepreneur" [ref=e243]
+              - generic "Ticketmaster" [ref=e258]
+              - generic "Smallpdf" [ref=e263]
+              - generic "Priceline" [ref=e275]
+              - generic "LATAM Airlines" [ref=e278]:
+                - img "LATAM Airlines" [ref=e279]
+              - generic "Northwestern Mutual" [ref=e296]:
+                - img "Northwestern Mutual" [ref=e297]
+              - generic "Artsy" [ref=e342]:
+                - img "Artsy" [ref=e343]
+              - generic "Volkswagen" [ref=e443]
+              - generic "UnderArmour" [ref=e446]
+              - generic "SIXT" [ref=e460]:
+                - img "SIXT" [ref=e461]
+              - generic "Vogue" [ref=e464]
+              - generic "Northrop Grumman" [ref=e467]:
+                - img "Northrop Grumman" [ref=e468]
+              - generic "Taskade" [ref=e488]
+              - generic "Red Bull Music" [ref=e493]
+              - generic "Shpock" [ref=e509]
+            - generic [ref=e512]:
+              - generic "Spotify" [ref=e513]
+              - generic "Vimeo" [ref=e517]
+              - generic "BBC" [ref=e524]
+              - generic "IMDb" [ref=e531]
+              - generic "Giphy" [ref=e539]:
+                - img "Giphy" [ref=e540]
+              - generic "Patreon" [ref=e550]
+              - generic "Target" [ref=e553]:
+                - img "Target" [ref=e554]
+              - generic "Xing" [ref=e557]
+              - generic "Warner Bros." [ref=e562]:
+                - img "Warner Bros." [ref=e563]
+              - generic "PLOS" [ref=e581]:
+                - img "PLOS" [ref=e582]
+              - generic "Auth0" [ref=e623]
+              - generic "Coinbase" [ref=e627]:
+                - img "Coinbase" [ref=e628]
+              - generic "Entrepreneur" [ref=e630]:
+                - img "Entrepreneur" [ref=e631]
+              - generic "Ticketmaster" [ref=e646]
+              - generic "Smallpdf" [ref=e651]
+              - generic "Priceline" [ref=e663]
+              - generic "LATAM Airlines" [ref=e666]:
+                - img "LATAM Airlines" [ref=e667]
+              - generic "Northwestern Mutual" [ref=e684]:
+                - img "Northwestern Mutual" [ref=e685]
+              - generic "Artsy" [ref=e730]:
+                - img "Artsy" [ref=e731]
+              - generic "Volkswagen" [ref=e831]
+              - generic "UnderArmour" [ref=e834]
+              - generic "SIXT" [ref=e848]:
+                - img "SIXT" [ref=e849]
+              - generic "Vogue" [ref=e852]
+              - generic "Northrop Grumman" [ref=e855]:
+                - img "Northrop Grumman" [ref=e856]
+              - generic "Taskade" [ref=e876]
+              - generic "Red Bull Music" [ref=e881]
+              - generic "Shpock" [ref=e897]
+          - paragraph [ref=e900]: To create beautiful websites like these
+          - generic [ref=e901]:
+            - link "Spotify" [ref=e902] [cursor=pointer]:
+              - /url: /showcase?item=spotify
+            - link "The Internet Movie Database" [ref=e906] [cursor=pointer]:
+              - /url: /showcase?item=imdb
+            - link "Giphy" [ref=e910] [cursor=pointer]:
+              - /url: /showcase?item=giphy
+            - link "Patreon" [ref=e914] [cursor=pointer]:
+              - /url: /showcase?item=patreon
+            - link "Target" [ref=e918] [cursor=pointer]:
+              - /url: /showcase?item=target
+        - generic [ref=e922]:
+          - heading [level=2] [ref=e923]:
+            - text: Getting started
+            - link "getting-started" [ref=e924] [cursor=pointer]:
+              - /url: "#getting-started"
+          - heading [level=3] [ref=e927]:
+            - text: Installation
+            - link "installation" [ref=e928] [cursor=pointer]:
+              - /url: "#installation"
+          - paragraph [ref=e931]: "To download styled-components run:"
+          - generic [ref=e932]: npm install styled-components
+          - paragraph [ref=e935]: That's all you need to do, you are now ready to use it in your app! (yep, no build step needed 👌)
+          - generic [ref=e936]:
+            - strong [ref=e937]: Note
+            - paragraph [ref=e938]:
+              - text: It's recommended (but not required) to also use the
+              - link "styled-components Babel plugin" [ref=e939] [cursor=pointer]:
+                - /url: https://github.com/styled-components/babel-plugin-styled-components
+              - text: if you can. It offers many benefits like more legible class names, server-side rendering compatibility, smaller bundles, and more.
+          - heading [level=2] [ref=e940]:
+            - text: Your first styled component
+            - link "your-first-styled-component" [ref=e941] [cursor=pointer]:
+              - /url: "#your-first-styled-component"
+          - paragraph [ref=e944]:
+            - text: Let's say you want to create a simple and reusable
+            - code [ref=e945]: <Button />
+            - text: component that you can use throughout your application. There should be a normal version and a big and
+            - code [ref=e946]: primary
+            - text: "version for the important buttons. This is what it should look like when rendered: (this is a live example, click on them!)"
+          - generic [ref=e947]:
+            - button [ref=e948] [cursor=pointer]:
+              - paragraph [ref=e949]: Normal button
+            - button [ref=e950] [cursor=pointer]:
+              - paragraph [ref=e951]: Primary button
+          - paragraph [ref=e952]:
+            - text: First, let's import styled-components and create a
+            - code [ref=e953]: styled.button
+            - text: ":"
+          - generic [ref=e955]:
+            - generic [ref=e956]: import styled from 'styled-components'
+            - generic [ref=e957]: "const Button = styled.button``"
+          - paragraph [ref=e958]:
+            - text: This
+            - code [ref=e959]: Button
+            - text: variable here is now a React component that you can use like any other React component! This unusual backtick syntax is a new JavaScript feature called a
+            - link "tagged template literal" [ref=e960] [cursor=pointer]:
+              - /url: https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Template_literals#Tagged_templates
+            - text: .
+          - paragraph [ref=e961]:
+            - text: You know how you can call functions with parenthesis? (
+            - code [ref=e962]: myFunc()
+            - text: ) Well, now you can also call functions with backticks! (
+            - link "learn more about tagged template literals" [ref=e963] [cursor=pointer]:
+              - /url: /docs/advanced#tagged-template-literals
+            - text: )
+          - paragraph [ref=e964]:
+            - text: "If you render our lovely component now (just like any other component:"
+            - code [ref=e965]: <Button />
+            - text: ") this is what you get:"
+          - button "I'm a <Button />!" [ref=e967] [cursor=pointer]
+          - paragraph [ref=e968]: It renders a button! That's not a very nice button though 😕 we can do better than this, let's give it a bit of styling and tickle out the hidden beauty within!
+          - generic [ref=e970]:
+            - generic [ref=e971]: "const Button = styled.button`"
+            - generic [ref=e972]: "background: transparent;"
+            - generic [ref=e973]: "border-radius: 3px;"
+            - generic [ref=e974]: "border: 2px solid #BF4F74;"
+            - generic [ref=e975]: "color: #BF4F74;"
+            - generic [ref=e976]: "margin: 0 1em;"
+            - generic [ref=e977]: "padding: 0.25em 1em;"
+            - generic [ref=e978]: "`"
+          - button "I'm a styled <Button />" [ref=e980] [cursor=pointer]
+          - paragraph [ref=e981]: As you can see, styled-components lets you write actual CSS in your JavaScript. This means you can use all the features of CSS you use and love, including (but by far not limited to) media queries, all pseudo-selectors, nesting, etc.
+          - paragraph [ref=e982]:
+            - text: The last step is that we need to define what a primary button looks like. To do that we also import
+            - code [ref=e983]: "{ css }"
+            - text: from
+            - code [ref=e984]: styled-components
+            - text: "and interpolate a function into our template literal, which gets passed the props of our component:"
+          - generic [ref=e986]:
+            - generic [ref=e987]: "import styled, { css } from 'styled-components'"
+            - generic [ref=e988]: "const Button = styled.button<{ $primary?: boolean; }>`"
+            - generic [ref=e989]: "background: transparent;"
+            - generic [ref=e990]: "border-radius: 3px;"
+            - generic [ref=e991]: "border: 2px solid #BF4F74;"
+            - generic [ref=e992]: "color: #BF4F74;"
+            - generic [ref=e993]: "margin: 0 1em;"
+            - generic [ref=e994]: "padding: 0.25em 1em;"
+            - generic [ref=e995]: "${props =>"
+            - generic [ref=e996]: props.$primary &&
+            - generic [ref=e997]: "css`"
+            - generic [ref=e998]: "background: #BF4F74;"
+            - generic [ref=e999]: "color: white;"
+            - generic [ref=e1000]: "`};"
+            - generic [ref=e1001]: "`"
+          - paragraph [ref=e1002]:
+            - text: Here we're saying that when the
+            - code [ref=e1003]: $primary
+            - text: property is set we want to add some more
+            - code [ref=e1004]: css
+            - text: to our component, in this case change the background and color.
+          - paragraph [ref=e1005]: "That's all, we're done! Take a look at our finished component:"
+          - generic [ref=e1007]:
+            - code [ref=e1008]:
+              - generic [ref=e1009]:
+                - generic [aria-hidden]:
+                  - generic: "const Button = styled.button<{ $primary?: boolean; }>`"
+                  - generic: "background: transparent;"
+                  - generic: "border-radius: 3px;"
+                  - generic: "border: 2px solid #BF4F74;"
+                  - generic: "color: #BF4F74;"
+                  - generic: "margin: 0.5em 1em;"
+                  - generic: "padding: 0.25em 1em;"
+                  - generic: "${props => props.$primary && css`"
+                  - generic: "background: #BF4F74;"
+                  - generic: "color: white;"
+                  - generic: "`}"
+                  - generic: "`;"
+                  - generic: "const Container = styled.div`"
+                  - generic: "text-align: center;"
+                  - generic: "`"
+                  - generic: render(
+                  - generic: <Container>
+                  - generic: <Button>Normal Button</Button>
+                  - generic: <Button $primary>Primary Button</Button>
+                  - generic: </Container>
+                  - generic: );
+                - textbox "Live code editor" [ref=e1010]: "const Button = styled.button<{ $primary?: boolean; }>` background: transparent; border-radius: 3px; border: 2px solid #BF4F74; color: #BF4F74; margin: 0.5em 1em; padding: 0.25em 1em; ${props => props.$primary && css` background: #BF4F74; color: white; `} `; const Container = styled.div` text-align: center; ` render( <Container> <Button>Normal Button</Button> <Button $primary>Primary Button</Button> </Container> );"
+            - generic [ref=e1012]:
+              - button "Normal Button" [ref=e1013] [cursor=pointer]
+              - button "Primary Button" [ref=e1014] [cursor=pointer]
+          - paragraph [ref=e1015]: "Nice 😍 That's a live updating editor too, so play around with it a bit to get a feel for what it's like to work with styled-components! Once you're ready, dive into the documentation to learn about all the cool things styled-components can do for you:"
+          - link [ref=e1016] [cursor=pointer]:
+            - /url: /docs
+            - generic [ref=e1017]:
+              - heading "Continue on the next page" [level=3] [ref=e1018]
+              - heading "Documentation" [level=2] [ref=e1019]
+        - generic [ref=e1024]:
+          - text: Hosted on
+          - link "Vercel" [ref=e1025] [cursor=pointer]:
+            - /url: https://vercel.com
+          - text: . For outreach, please contact
+          - link "@quantizor" [ref=e1026] [cursor=pointer]:
+            - /url: https://twitter.com/quantizor
+          - text: .
+          - link "Thank you contributors!" [ref=e1027] [cursor=pointer]:
+            - /url: https://github.com/styled-components/styled-components/graphs/contributors
+  - alert [ref=e1028]

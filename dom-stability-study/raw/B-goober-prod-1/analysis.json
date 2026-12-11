@@ -1,0 +1,555 @@
+{
+ "analysis_version": 1,
+ "site_id": "B-goober-prod-1",
+ "url": "https://www.mit.edu/~puzzle",
+ "group": "B",
+ "status": "ok",
+ "run3_status": "not_spa",
+ "runs": {
+  "run1": {
+   "page": {
+    "cls": {
+     "elements": 156,
+     "elements_with_class": 50,
+     "tokens_inst": 54,
+     "tokens_uniq": 27,
+     "hash_inst": 35,
+     "hash_inst_ratio": 0.6481481481481481,
+     "hash_uniq": 23,
+     "hash_uniq_ratio": 0.8518518518518519,
+     "library_inst": 0,
+     "library_inst_ratio": 0,
+     "library_uniq": 0,
+     "library_uniq_ratio": 0,
+     "atomic_inst": 1,
+     "atomic_inst_ratio": 0.018518518518518517,
+     "atomic_uniq": 1,
+     "atomic_uniq_ratio": 0.037037037037037035,
+     "semantic_inst": 18,
+     "semantic_inst_ratio": 0.3333333333333333,
+     "semantic_uniq": 3,
+     "semantic_uniq_ratio": 0.1111111111111111,
+     "subrules": {
+      "hash:goober": 35,
+      "semantic:other": 18,
+      "atomic:tw-keyword": 1
+     }
+    },
+    "id": {
+     "elements_with_id": 5,
+     "auto": 0,
+     "semantic": 5,
+     "auto_ratio": 0,
+     "semantic_ratio": 1,
+     "subrules": {
+      "semantic:other": 5
+     }
+    },
+    "inter": {
+     "visible": 19,
+     "invisible": 19,
+     "standard": 18,
+     "fake_buttons": 1,
+     "ax_known": 19,
+     "ax_ignored": 0,
+     "ax_ignored_reasons": {},
+     "fake_ratio": 0.05263157894736842,
+     "testid_ratio": 0,
+     "testid_ext_ratio": 0,
+     "named_ratio": 0.9473684210526315,
+     "btnlink": 18,
+     "btnlink_nameless": 0,
+     "btnlink_nameless_ratio": 0,
+     "nameless_btnlink_of_interactive": 0,
+     "fake_generic": 1,
+     "fake_generic_ratio": 0.05263157894736842,
+     "id_ratio": 0,
+     "nonauto_id_ratio": 0,
+     "nonhash_class_ratio": 0.10526315789473684,
+     "semantic_class_ratio": 0.10526315789473684,
+     "any_class_ratio": 0.3684210526315789,
+     "links": 17,
+     "link_href_ratio": 1,
+     "shadow_ratio": 0,
+     "namesrc_aria-label": 0,
+     "namesrc_aria-labelledby": 0,
+     "namesrc_contents": 1,
+     "namesrc_title": 0,
+     "namesrc_alt": 0,
+     "namesrc_label": 0,
+     "namesrc_placeholder": 0,
+     "namesrc_value/implicit": 0,
+     "namesrc_other": 0,
+     "namesrc_raw": {
+      "contents": 18
+     }
+    }
+   },
+   "skel": {
+    "cls": {
+     "elements": 51,
+     "elements_with_class": 18,
+     "tokens_inst": 22,
+     "tokens_uniq": 16,
+     "hash_inst": 22,
+     "hash_inst_ratio": 1,
+     "hash_uniq": 16,
+     "hash_uniq_ratio": 1,
+     "library_inst": 0,
+     "library_inst_ratio": 0,
+     "library_uniq": 0,
+     "library_uniq_ratio": 0,
+     "atomic_inst": 0,
+     "atomic_inst_ratio": 0,
+     "atomic_uniq": 0,
+     "atomic_uniq_ratio": 0,
+     "semantic_inst": 0,
+     "semantic_inst_ratio": 0,
+     "semantic_uniq": 0,
+     "semantic_uniq_ratio": 0,
+     "subrules": {
+      "hash:goober": 22
+     }
+    },
+    "id": {
+     "elements_with_id": 0,
+     "auto": 0,
+     "semantic": 0,
+     "auto_ratio": null,
+     "semantic_ratio": null,
+     "subrules": {}
+    },
+    "inter": {
+     "visible": 6,
+     "invisible": 14,
+     "standard": 5,
+     "fake_buttons": 1,
+     "ax_known": 6,
+     "ax_ignored": 0,
+     "ax_ignored_reasons": {},
+     "fake_ratio": 0.16666666666666666,
+     "testid_ratio": 0,
+     "testid_ext_ratio": 0,
+     "named_ratio": 0.8333333333333334,
+     "btnlink": 5,
+     "btnlink_nameless": 0,
+     "btnlink_nameless_ratio": 0,
+     "nameless_btnlink_of_interactive": 0,
+     "fake_generic": 1,
+     "fake_generic_ratio": 0.16666666666666666,
+     "id_ratio": 0,
+     "nonauto_id_ratio": 0,
+     "nonhash_class_ratio": 0,
+     "semantic_class_ratio": 0,
+     "any_class_ratio": 0.8333333333333334,
+     "links": 4,
+     "link_href_ratio": 1,
+     "shadow_ratio": 0,
+     "namesrc_aria-label": 0,
+     "namesrc_aria-labelledby": 0,
+     "namesrc_contents": 1,
+     "namesrc_title": 0,
+     "namesrc_alt": 0,
+     "namesrc_label": 0,
+     "namesrc_placeholder": 0,
+     "namesrc_value/implicit": 0,
+     "namesrc_other": 0,
+     "namesrc_raw": {
+      "contents": 5
+     }
+    }
+   },
+   "ax_method": "cdp",
+   "skeleton": {
+    "roots": [
+     {
+      "rule": "landmark:header",
+      "tag": "header",
+      "c": "go2141672275",
+      "ic": 6
+     }
+    ],
+    "guards": [],
+    "rules": [
+     "landmark:header"
+    ],
+    "interactive_share": 0.3157894736842105,
+    "elements": 51
+   },
+   "counts": {
+    "elements": 156,
+    "shadowRoots": 0,
+    "iframes": 1,
+    "svgInternalSkipped": 0,
+    "truncated": false,
+    "closedShadowHint": 0
+   },
+   "doc_h": 2099,
+   "meta": {
+    "networkidle_reached": true,
+    "http_status": 200,
+    "screenshot_mode": "fullpage",
+    "url_final": "https://puzzles.mit.edu/",
+    "ax_missing": 0
+   }
+  },
+  "run2": {
+   "page": {
+    "cls": {
+     "elements": 156,
+     "elements_with_class": 50,
+     "tokens_inst": 54,
+     "tokens_uniq": 27,
+     "hash_inst": 35,
+     "hash_inst_ratio": 0.6481481481481481,
+     "hash_uniq": 23,
+     "hash_uniq_ratio": 0.8518518518518519,
+     "library_inst": 0,
+     "library_inst_ratio": 0,
+     "library_uniq": 0,
+     "library_uniq_ratio": 0,
+     "atomic_inst": 1,
+     "atomic_inst_ratio": 0.018518518518518517,
+     "atomic_uniq": 1,
+     "atomic_uniq_ratio": 0.037037037037037035,
+     "semantic_inst": 18,
+     "semantic_inst_ratio": 0.3333333333333333,
+     "semantic_uniq": 3,
+     "semantic_uniq_ratio": 0.1111111111111111,
+     "subrules": {
+      "hash:goober": 35,
+      "semantic:other": 18,
+      "atomic:tw-keyword": 1
+     }
+    },
+    "id": {
+     "elements_with_id": 5,
+     "auto": 0,
+     "semantic": 5,
+     "auto_ratio": 0,
+     "semantic_ratio": 1,
+     "subrules": {
+      "semantic:other": 5
+     }
+    },
+    "inter": {
+     "visible": 19,
+     "invisible": 19,
+     "standard": 18,
+     "fake_buttons": 1,
+     "ax_known": 19,
+     "ax_ignored": 0,
+     "ax_ignored_reasons": {},
+     "fake_ratio": 0.05263157894736842,
+     "testid_ratio": 0,
+     "testid_ext_ratio": 0,
+     "named_ratio": 0.9473684210526315,
+     "btnlink": 18,
+     "btnlink_nameless": 0,
+     "btnlink_nameless_ratio": 0,
+     "nameless_btnlink_of_interactive": 0,
+     "fake_generic": 1,
+     "fake_generic_ratio": 0.05263157894736842,
+     "id_ratio": 0,
+     "nonauto_id_ratio": 0,
+     "nonhash_class_ratio": 0.10526315789473684,
+     "semantic_class_ratio": 0.10526315789473684,
+     "any_class_ratio": 0.3684210526315789,
+     "links": 17,
+     "link_href_ratio": 1,
+     "shadow_ratio": 0,
+     "namesrc_aria-label": 0,
+     "namesrc_aria-labelledby": 0,
+     "namesrc_contents": 1,
+     "namesrc_title": 0,
+     "namesrc_alt": 0,
+     "namesrc_label": 0,
+     "namesrc_placeholder": 0,
+     "namesrc_value/implicit": 0,
+     "namesrc_other": 0,
+     "namesrc_raw": {
+      "contents": 18
+     }
+    }
+   },
+   "skel": {
+    "cls": {
+     "elements": 51,
+     "elements_with_class": 18,
+     "tokens_inst": 22,
+     "tokens_uniq": 16,
+     "hash_inst": 22,
+     "hash_inst_ratio": 1,
+     "hash_uniq": 16,
+     "hash_uniq_ratio": 1,
+     "library_inst": 0,
+     "library_inst_ratio": 0,
+     "library_uniq": 0,
+     "library_uniq_ratio": 0,
+     "atomic_inst": 0,
+     "atomic_inst_ratio": 0,
+     "atomic_uniq": 0,
+     "atomic_uniq_ratio": 0,
+     "semantic_inst": 0,
+     "semantic_inst_ratio": 0,
+     "semantic_uniq": 0,
+     "semantic_uniq_ratio": 0,
+     "subrules": {
+      "hash:goober": 22
+     }
+    },
+    "id": {
+     "elements_with_id": 0,
+     "auto": 0,
+     "semantic": 0,
+     "auto_ratio": null,
+     "semantic_ratio": null,
+     "subrules": {}
+    },
+    "inter": {
+     "visible": 6,
+     "invisible": 14,
+     "standard": 5,
+     "fake_buttons": 1,
+     "ax_known": 6,
+     "ax_ignored": 0,
+     "ax_ignored_reasons": {},
+     "fake_ratio": 0.16666666666666666,
+     "testid_ratio": 0,
+     "testid_ext_ratio": 0,
+     "named_ratio": 0.8333333333333334,
+     "btnlink": 5,
+     "btnlink_nameless": 0,
+     "btnlink_nameless_ratio": 0,
+     "nameless_btnlink_of_interactive": 0,
+     "fake_generic": 1,
+     "fake_generic_ratio": 0.16666666666666666,
+     "id_ratio": 0,
+     "nonauto_id_ratio": 0,
+     "nonhash_class_ratio": 0,
+     "semantic_class_ratio": 0,
+     "any_class_ratio": 0.8333333333333334,
+     "links": 4,
+     "link_href_ratio": 1,
+     "shadow_ratio": 0,
+     "namesrc_aria-label": 0,
+     "namesrc_aria-labelledby": 0,
+     "namesrc_contents": 1,
+     "namesrc_title": 0,
+     "namesrc_alt": 0,
+     "namesrc_label": 0,
+     "namesrc_placeholder": 0,
+     "namesrc_value/implicit": 0,
+     "namesrc_other": 0,
+     "namesrc_raw": {
+      "contents": 5
+     }
+    }
+   },
+   "ax_method": "cdp",
+   "skeleton": {
+    "roots": [
+     {
+      "rule": "landmark:header",
+      "tag": "header",
+      "c": "go2141672275",
+      "ic": 6
+     }
+    ],
+    "guards": [],
+    "rules": [
+     "landmark:header"
+    ],
+    "interactive_share": 0.3157894736842105,
+    "elements": 51
+   },
+   "counts": {
+    "elements": 156,
+    "shadowRoots": 0,
+    "iframes": 1,
+    "svgInternalSkipped": 0,
+    "truncated": false,
+    "closedShadowHint": 0
+   },
+   "doc_h": 2099,
+   "meta": {
+    "networkidle_reached": true,
+    "http_status": 200,
+    "screenshot_mode": "fullpage",
+    "url_final": "https://puzzles.mit.edu/",
+    "ax_missing": 0
+   }
+  }
+ },
+ "tech": {
+  "techs": [
+   {
+    "id": "preact",
+    "category": "framework",
+    "evidence": {
+     "roots": 2,
+     "listener_nodes": 6,
+     "preact8": 0,
+     "global": false
+    },
+    "coverage": 0.479
+   },
+   {
+    "id": "goober",
+    "category": "styling",
+    "evidence": {
+     "style_tags": 1,
+     "tokens": 35
+    }
+   },
+   {
+    "id": "sass/less/stylus",
+    "category": "styling",
+    "evidence": {},
+    "status": "undetectable"
+   }
+  ],
+  "tokenTotals": {
+   "total": 54,
+   "unique": 27,
+   "tailwindish": 1
+  },
+  "signals": []
+ },
+ "tech_run": "run1",
+ "class_ctx": {
+  "libs": [],
+  "atomicSite": false
+ },
+ "stability": {
+  "r1_r2": {
+   "skel_all": {
+    "n_a": 51,
+    "n_b": 51,
+    "matched": 51,
+    "align_ratio": 1,
+    "align_ratio_b": 1,
+    "ambiguous_ratio": 0.0784313725490196,
+    "id_change_rate": null,
+    "id_pairs": 0,
+    "class_elem_change_rate": 0,
+    "class_token_change_rate": 0,
+    "class_pairs": 18,
+    "aria_elem_change_rate": 0,
+    "aria_attr_change_rate": 0,
+    "aria_pairs": 5,
+    "data_elem_change_rate": null,
+    "data_attr_change_rate": null,
+    "data_pairs": 0,
+    "datav_elem_change_rate": null,
+    "datav_pairs": 0,
+    "name_change_rate": 0,
+    "name_pairs": 20,
+    "class_hash_token_change_rate": 0,
+    "class_hash_token_pairs": 22,
+    "class_library_token_change_rate": null,
+    "class_library_token_pairs": 0,
+    "class_atomic_token_change_rate": null,
+    "class_atomic_token_pairs": 0,
+    "class_semantic_token_change_rate": null,
+    "class_semantic_token_pairs": 0,
+    "id_auto_change_rate": null,
+    "id_auto_pairs": 0,
+    "id_semantic_change_rate": null,
+    "id_semantic_pairs": 0,
+    "examples": []
+   },
+   "skel_inter": {
+    "n_a": 6,
+    "n_b": 6,
+    "matched": 6,
+    "align_ratio": 1,
+    "align_ratio_b": 1,
+    "ambiguous_ratio": 0,
+    "id_change_rate": null,
+    "id_pairs": 0,
+    "class_elem_change_rate": 0,
+    "class_token_change_rate": 0,
+    "class_pairs": 5,
+    "aria_elem_change_rate": 0,
+    "aria_attr_change_rate": 0,
+    "aria_pairs": 4,
+    "data_elem_change_rate": null,
+    "data_attr_change_rate": null,
+    "data_pairs": 0,
+    "datav_elem_change_rate": null,
+    "datav_pairs": 0,
+    "name_change_rate": 0,
+    "name_pairs": 6,
+    "class_hash_token_change_rate": 0,
+    "class_hash_token_pairs": 5,
+    "class_library_token_change_rate": null,
+    "class_library_token_pairs": 0,
+    "class_atomic_token_change_rate": null,
+    "class_atomic_token_pairs": 0,
+    "class_semantic_token_change_rate": null,
+    "class_semantic_token_pairs": 0,
+    "id_auto_change_rate": null,
+    "id_auto_pairs": 0,
+    "id_semantic_change_rate": null,
+    "id_semantic_pairs": 0,
+    "examples": []
+   },
+   "page_inter": {
+    "n_a": 19,
+    "n_b": 19,
+    "matched": 19,
+    "align_ratio": 1,
+    "align_ratio_b": 1,
+    "ambiguous_ratio": 0.10526315789473684,
+    "id_change_rate": null,
+    "id_pairs": 0,
+    "class_elem_change_rate": 0,
+    "class_token_change_rate": 0,
+    "class_pairs": 7,
+    "aria_elem_change_rate": 0,
+    "aria_attr_change_rate": 0,
+    "aria_pairs": 4,
+    "data_elem_change_rate": null,
+    "data_attr_change_rate": null,
+    "data_pairs": 0,
+    "datav_elem_change_rate": null,
+    "datav_pairs": 0,
+    "name_change_rate": 0,
+    "name_pairs": 19,
+    "class_hash_token_change_rate": 0,
+    "class_hash_token_pairs": 5,
+    "class_library_token_change_rate": null,
+    "class_library_token_pairs": 0,
+    "class_atomic_token_change_rate": null,
+    "class_atomic_token_pairs": 0,
+    "class_semantic_token_change_rate": 0,
+    "class_semantic_token_pairs": 2,
+    "id_auto_change_rate": null,
+    "id_auto_pairs": 0,
+    "id_semantic_change_rate": null,
+    "id_semantic_pairs": 0,
+    "examples": []
+   },
+   "aria_diff": {
+    "lines_a": 76,
+    "lines_b": 76,
+    "edits": 2,
+    "changed_line_ratio": 0.013157894736842105
+   },
+   "ai_refs": {
+    "refs_a": 61,
+    "refs_b": 61,
+    "matched": 61,
+    "align_ratio": 1,
+    "same_ref_ratio": 1,
+    "interactive_refs_a": 18,
+    "interactive_matched": 18,
+    "interactive_align_ratio": 1,
+    "interactive_same_ref_ratio": 1,
+    "max_ref_a": 63,
+    "max_ref_b": 63
+   }
+  }
+ }
+}

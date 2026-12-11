@@ -1,0 +1,128 @@
+- link "Перейти к рабочей области":
+  - /url: "#setup-settings"
+- banner:
+  - heading "ChatYX • Оверлей мульти-чата" [level=1]
+  - paragraph: Настрой оформление и добавь оверлей в OBS.
+  - radiogroup "Язык интерфейса":
+    - radio "EN"
+    - radio "РУ" [checked]
+  - link "Сообщить об ошибке":
+    - /url: https://github.com/ruinateam/ChatYX/issues
+  - link "Открыть репозиторий ChatYX на GitHub":
+    - /url: https://github.com/ruinateam/ChatYX
+  - link "Открыть Ruina.Team":
+    - /url: https://ruina.team
+- main:
+  - region "Подключение каналов":
+    - text: Twitch
+    - combobox "Twitch"
+    - text: YouTube
+    - textbox "YouTube":
+      - /placeholder: "@канал или ID канала"
+    - text: Kick
+    - combobox "Kick"
+  - heading "Ссылка для OBS" [level=2]
+  - textbox "Ссылка для OBS":
+    - /placeholder: Укажи канал, чтобы создать ссылку
+  - button "Скопировать" [disabled]
+  - button "Сбросить"
+  - complementary:
+    - paragraph: Настройки оверлея
+    - navigation "Разделы настроек":
+      - button "Пресеты Примени или импортируй шаблоны"
+      - button "Текст и размер Шрифт, вес и эмоуты"
+      - button "Внешний вид Фон, тень и цвет"
+      - button "Поведение Анимация и порядок"
+      - button "Контент и бейджи Сообщения и бейджи"
+      - button "Боты и фильтры Списки и скрытие"
+      - button "Озвучка сообщений TTS через ChatIS и Azure"
+      - button "RTE Прокси и косметика"
+  - button "Поиск настроек"
+  - text: Поиск настроек
+  - searchbox "Поиск настроек"
+  - region "Текст и размер":
+    - heading "Текст и размер" [level=2]
+    - paragraph: Настрой, насколько крупно и каким шрифтом будет выглядеть чат.
+    - heading "Шрифт сообщений" [level=3]
+    - text: Размер сообщений
+    - combobox "Размер сообщений":
+      - option "Маленький" [selected]
+      - option "Средний"
+      - option "Большой"
+    - text: Шрифт
+    - combobox "Шрифт":
+      - option "Свой шрифт"
+      - option "Baloo Tammudu"
+      - option "Segoe UI (Chatterino)" [selected]
+      - option "Roboto"
+      - option "Lato"
+      - option "Noto Sans"
+      - option "Source Code Pro"
+      - option "Impact"
+      - option "Comfortaa"
+      - option "Dancing Script"
+      - option "Indie Flower"
+      - option "Open Sans"
+      - option "Alsina (Vsauce)"
+      - option "BF Mono"
+      - option "Monocraft"
+    - heading "Текст и эмоуты" [level=3]
+    - text: Высота строки В процентах от стандартной высоты строки. 100% сохраняет текущий интервал.
+    - group:
+      - spinbutton "Высота строки": "100"
+      - 'group "Высота строки: ползунок"':
+        - slider:
+          - slider: "100"
+    - text: Вес текста Толщина текста сообщений. 800 — текущий стандарт.
+    - group:
+      - spinbutton "Вес текста": "800"
+      - 'group "Вес текста: ползунок"':
+        - slider:
+          - slider: "800"
+    - text: Вес ника Толщина имени автора и двоеточия. 800 — текущий стандарт.
+    - group:
+      - spinbutton "Вес ника": "800"
+      - 'group "Вес ника: ползунок"':
+        - slider:
+          - slider: "800"
+    - text: Размер эмоутов
+    - group:
+      - spinbutton "Размер эмоутов": "1"
+      - 'group "Размер эмоутов: ползунок"':
+        - slider:
+          - slider: "1"
+    - text: Размер GIF Масштаб GIF относительно размера эмоутов.
+    - group:
+      - spinbutton "Размер GIF": "1"
+      - 'group "Размер GIF: ползунок"':
+        - slider:
+          - slider: "1.05"
+    - text: Размер гигантских эмоутов Масштаб относительно размера, заданного пресетом.
+    - group:
+      - spinbutton "Размер гигантских эмоутов": "1"
+      - 'group "Размер гигантских эмоутов: ползунок"':
+        - slider:
+          - slider: "1.05"
+  - region "Предпросмотр":
+    - text: Цвет фона (демо)
+    - group "Фон предпросмотра":
+      - button "Чёрная подложка" [pressed]
+      - button "Белая подложка"
+      - button "Подложка-сетка"
+      - button "Свой цвет подложки"
+    - text: Настройки Режим чата
+    - radiogroup "Режим чата в предпросмотре":
+      - radio "Чат канала" [disabled]
+      - radio "Демо" [checked]
+    - text: Сценарий демо
+    - radiogroup "Сценарий демо":
+      - radio "Сообщения" [checked]
+      - radio "Эмоуты"
+    - text: Скорость
+    - group "Скорость сообщений":
+      - slider:
+        - slider: "30"
+    - text: 1500 мс
+    - button "Пауза"
+    - paragraph: Демо автоматически показывает удаление случайных сообщений и мут пользователей. При паузе эти события тоже останавливаются.
+    - iframe

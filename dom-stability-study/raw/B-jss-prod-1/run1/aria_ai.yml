@@ -1,0 +1,23 @@
+- generic [ref=e2]:
+  - generic [ref=e3]:
+    - generic [ref=e4]: Urban Heat
+    - generic [ref=e6]:
+      - textbox "Contouring..." [ref=e14]
+      - generic [ref=e22] [cursor=pointer]
+  - button [disabled] [ref=e29]
+  - generic [ref=e39]:
+    - region "Map" [ref=e40]
+    - generic:
+      - generic [ref=e41]:
+        - button "Zoom in" [ref=e42] [cursor=pointer]
+        - button "Zoom out" [ref=e44] [cursor=pointer]
+        - button "Reset bearing to north" [ref=e46]
+      - link "MapTiler logo" [ref=e49] [cursor=pointer]:
+        - /url: https://www.maptiler.com/
+      - group [ref=e50]:
+        - generic [ref=e51]:
+          - link "© MapTiler" [ref=e52] [cursor=pointer]:
+            - /url: https://www.maptiler.com/copyright/
+          - link "© OpenStreetMap contributors" [ref=e53] [cursor=pointer]:
+            - /url: https://www.openstreetmap.org/copyright
+  - generic [ref=e54]: Loading map...

@@ -1,0 +1,16 @@
+{
+ "site_id": "ADM-filament",
+ "url": "https://demo.filamentphp.com/login",
+ "group": "ADMIN",
+ "expected_tech": "php+laravel+livewire+alpine+tailwind (framework)",
+ "role": "admin",
+ "source": "https://github.com/filamentphp/filament",
+ "sampling": "top-stars(rank=8)",
+ "candidate_pool_size": "100",
+ "pre_steps": {
+  "type": "click",
+  "selector": "button[type=submit]",
+  "note": "账号已预填 admin@filamentphp.com/公开demo密码"
+ },
+ "notes": "stars=32699; 登录后落地 https://demo.filamentphp.com/; 框架(与 react-admin 同类)；登录页预填 admin@filamentphp.com 与公开 demo 密码，pre_steps 实测进入 /(Welcome)"
+}

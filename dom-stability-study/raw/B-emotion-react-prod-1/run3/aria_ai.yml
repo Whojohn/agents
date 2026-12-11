@@ -1,0 +1,798 @@
+- generic [active] [ref=e1]:
+  - main [ref=e1282]:
+    - generic [ref=e1283]:
+      - paragraph [ref=e1284]: "Introducing Render Sandboxes: a computer for every agent."
+      - link "Learn more" [ref=e1285] [cursor=pointer]:
+        - /url: /sandboxes
+    - generic [ref=e1288]:
+      - link [ref=e1289] [cursor=pointer]:
+        - /url: /
+        - img "Render" [ref=e1290]
+      - navigation [ref=e1298]:
+        - list [ref=e1299]:
+          - listitem [ref=e1300]:
+            - button "Product" [ref=e1302] [cursor=pointer]
+          - listitem [ref=e1306]:
+            - button "Solutions" [ref=e1308] [cursor=pointer]
+          - listitem [ref=e1312]:
+            - button "Resources" [ref=e1314] [cursor=pointer]
+          - listitem [ref=e1318]:
+            - link "Docs" [ref=e1319] [cursor=pointer]:
+              - /url: /docs
+          - listitem [ref=e1320]:
+            - link "Pricing" [ref=e1321] [cursor=pointer]:
+              - /url: /pricing
+      - navigation [ref=e1322]:
+        - link "Migrate to Render" [ref=e1323] [cursor=pointer]:
+          - /url: /migration-credits
+        - generic [ref=e1326]:
+          - link "Sign in" [ref=e1327] [cursor=pointer]:
+            - /url: https://dashboard.render.com/
+          - link "Get started" [ref=e1330] [cursor=pointer]:
+            - /url: https://dashboard.render.com/register
+    - generic [ref=e1334]:
+      - generic [ref=e1339]:
+        - generic [ref=e1340]:
+          - heading "Your fastest path to production for any workload" [level=1] [ref=e1341]:
+            - generic [ref=e1342]:
+              - generic [ref=e1343]: Your fastest path to production for
+              - generic [aria-hidden] [ref=e1344]:
+                - generic [ref=e1345]:
+                  - generic [ref=e1346]: "Y"
+                  - generic [ref=e1347]: o
+                  - generic [ref=e1348]: u
+                  - generic [ref=e1349]: r
+                - generic [ref=e1350]:
+                  - generic [ref=e1351]: f
+                  - generic [ref=e1352]: a
+                  - generic [ref=e1353]: s
+                  - generic [ref=e1354]: t
+                  - generic [ref=e1355]: e
+                  - generic [ref=e1356]: s
+                  - generic [ref=e1357]: t
+                - generic [ref=e1358]:
+                  - generic [ref=e1359]: p
+                  - generic [ref=e1360]: a
+                  - generic [ref=e1361]: t
+                  - generic [ref=e1362]: h
+                - generic [ref=e1363]:
+                  - generic [ref=e1364]: t
+                  - generic [ref=e1365]: o
+                - generic [ref=e1366]:
+                  - generic [ref=e1367]: p
+                  - generic [ref=e1368]: r
+                  - generic [ref=e1369]: o
+                  - generic [ref=e1370]: d
+                  - generic [ref=e1371]: u
+                  - generic [ref=e1372]: c
+                  - generic [ref=e1373]: t
+                  - generic [ref=e1374]: i
+                  - generic [ref=e1375]: o
+                  - generic [ref=e1376]: "n"
+                - generic [ref=e1377]:
+                  - generic [ref=e1378]: f
+                  - generic [ref=e1379]: o
+                  - generic [ref=e1380]: r
+            - generic [ref=e1381]: any workload
+            - generic [ref=e1384]:
+              - generic [ref=e1385]: workflows
+              - generic [ref=e1387]:
+                - generic [ref=e1388]: w
+                - generic [ref=e1389]: o
+                - generic [ref=e1390]: r
+                - generic [ref=e1391]: k
+                - generic [ref=e1392]: f
+                - generic [ref=e1393]: l
+                - generic [ref=e1394]: o
+                - generic [ref=e1395]: w
+                - generic [ref=e1396]: s
+          - generic [ref=e1397]:
+            - paragraph [ref=e1398]: Intuitive infrastructure to scale any app or agent from your first user to your billionth.
+            - generic [ref=e1399]:
+              - generic [ref=e1400]:
+                - link "Start for free" [ref=e1401] [cursor=pointer]:
+                  - /url: https://dashboard.render.com/register
+                  - generic [aria-hidden]:
+                    - generic: Start for free
+                - link "Talk to sales" [ref=e1409] [cursor=pointer]:
+                  - /url: /contact
+                  - generic [aria-hidden]:
+                    - generic: Talk to sales
+              - generic [ref=e1411]:
+                - button "Connect your agent" [ref=e1412] [cursor=pointer]
+                - tooltip "Read render.com/agents.md and set up my environment"
+                - status [ref=e1417]
+        - 'figure "A Render project’s services on one private network, showing workflows: Orders deploy 51d2a8e is live." [ref=e1419]':
+          - generic [ref=e1420]:
+            - generic [aria-hidden] [ref=e1423]:
+              - text: Acme
+              - generic [ref=e1432]: Production
+            - generic [aria-hidden] [ref=e1433]:
+              - generic [ref=e1436]: Isolated environment
+              - generic [ref=e1444]:
+                - generic [ref=e1448]: Storefront
+                - generic [ref=e1449]: Live
+                - generic [ref=e1453]: Static site
+              - generic [ref=e1454]:
+                - generic [ref=e1457]: API
+                - generic [ref=e1458]: Live
+                - generic [ref=e1462]: Web service
+              - generic [ref=e1463]:
+                - generic [ref=e1469]: Agents
+                - generic [ref=e1470]: Live
+                - generic [ref=e1474]: Background worker
+              - generic [ref=e1475]:
+                - generic [ref=e1481]: Orders
+                - generic [ref=e1482]: Live
+                - generic [ref=e1486]: Workflows
+                - generic [ref=e1487]: New
+              - generic [ref=e1488]:
+                - generic [ref=e1491]: Database
+                - generic [ref=e1492]: Live
+                - generic [ref=e1496]: Postgres
+              - generic [ref=e1497]:
+                - generic [ref=e1500]: Code runner
+                - generic [ref=e1501]: Live
+                - generic [ref=e1505]: Sandboxes
+                - generic [ref=e1506]: New
+              - generic [ref=e1507]:
+                - generic [ref=e1512]: ETL
+                - generic [ref=e1513]: Succeeded
+                - generic [ref=e1517]: Cron job
+              - generic [ref=e1518]:
+                - generic [ref=e1521]: Records
+                - generic [ref=e1522]: Live
+                - generic [ref=e1526]: Private service
+              - generic [ref=e1527]:
+                - generic [ref=e1532]: Cache
+                - generic [ref=e1533]: Live
+                - generic [ref=e1537]: Key Value
+              - generic [ref=e1538]:
+                - generic [ref=e1539]:
+                  - generic [ref=e1540]: Orders · deploy 51d2a8e
+                  - generic [ref=e1541]: Live
+                - list [ref=e1544]:
+                  - listitem [ref=e1545]: ==> Cloning from https://github.com/acme/orders
+                  - listitem [ref=e1546]: ==> Checking out commit 51d2a8e in branch main
+                  - listitem [ref=e1547]: ==> Running 'pip install -r requirements.txt'
+                  - listitem [ref=e1548]: ==> Build successful
+                  - listitem [ref=e1549]: ==> Registered 4 tasks from workflows/orders.py
+                  - listitem [ref=e1550]: ==> Deploying...
+                  - listitem [ref=e1551]: "==> Workflow is live · retries: 3, timeout: 24h"
+                  - listitem [ref=e1552]: ==> Run wf-8f2a started · 1,204 tasks queued
+            - generic [ref=e1553]:
+              - button "Pause the deploys" [ref=e1554] [cursor=pointer]
+              - list [ref=e1557]:
+                - listitem [ref=e1558]:
+                  - button "Show the any workload deploy" [ref=e1559] [cursor=pointer]
+                - listitem [ref=e1560]:
+                  - button "Show the apps & agents deploy" [ref=e1561] [cursor=pointer]
+                - listitem [ref=e1562]:
+                  - button "Show the workflows deploy" [ref=e1563] [cursor=pointer]
+                - listitem [ref=e1564]:
+                  - button "Show the APIs & web apps deploy" [ref=e1565] [cursor=pointer]
+                - listitem [ref=e1566]:
+                  - button "Show the data pipelines deploy" [ref=e1567] [cursor=pointer]
+                - listitem [ref=e1568]:
+                  - button "Show the HIPAA apps deploy" [ref=e1569] [cursor=pointer]
+              - button "Skip to the next deploy" [ref=e1570] [cursor=pointer]
+      - generic [ref=e1573]:
+        - generic [ref=e1574]: body
+        - generic [ref=e1577]:
+          - generic [ref=e1578]: Trusted by over 8 million developers
+          - generic [ref=e1580]:
+            - img "Base 44" [ref=e1582]
+            - img "Fortune" [ref=e1584]
+            - link [ref=e1586] [cursor=pointer]:
+              - /url: /customers/every
+              - img "Conductor" [ref=e1587]
+              - tooltip "Customer story The invisible infrastructure behind Every’s AI-pilled team":
+                - generic: Customer story
+                - generic: The invisible infrastructure behind Every’s AI-pilled team →
+            - img "bluesky" [ref=e1590]
+            - link [ref=e1592] [cursor=pointer]:
+              - /url: /customers/openai
+              - img "OpenAI" [ref=e1593]
+              - tooltip "Customer story How OpenAI's DX team builds breakout apps on Render":
+                - generic: Customer story
+                - generic: How OpenAI's DX team builds breakout apps on Render →
+            - img "Blackrock" [ref=e1596]
+            - img "Basis" [ref=e1598]
+            - img "Shopify" [ref=e1600]
+            - img "Commure" [ref=e1602]
+            - img "Fleet" [ref=e1604]
+          - link "See customer stories →" [ref=e1605] [cursor=pointer]:
+            - /url: /customers
+        - generic [ref=e1607]:
+          - heading "Click, click, done." [level=2] [ref=e1608]:
+            - generic [ref=e1609]:
+              - generic [ref=e1610]: Click, click, done.
+              - generic [aria-hidden] [ref=e1611]:
+                - generic [ref=e1612]:
+                  - generic [ref=e1613]: C
+                  - generic [ref=e1614]: l
+                  - generic [ref=e1615]: i
+                  - generic [ref=e1616]: c
+                  - generic [ref=e1617]: k
+                  - generic [ref=e1618]: ","
+                - generic [ref=e1619]:
+                  - generic [ref=e1620]: c
+                  - generic [ref=e1621]: l
+                  - generic [ref=e1622]: i
+                  - generic [ref=e1623]: c
+                  - generic [ref=e1624]: k
+                  - generic [ref=e1625]: ","
+                - generic [ref=e1626]:
+                  - generic [ref=e1627]: d
+                  - generic [ref=e1628]: o
+                  - generic [ref=e1629]: "n"
+                  - generic [ref=e1630]: e
+                  - generic [ref=e1631]: .
+          - generic [ref=e1632]:
+            - generic [ref=e1633]:
+              - generic [ref=e1634]:
+                - generic [ref=e1635]: "1"
+                - generic [ref=e1637]:
+                  - heading "Create a service" [level=3] [ref=e1638]
+                  - paragraph [ref=e1641]: Choose what you need to run your apps, APIs, agent logic, databases, cron jobs, and more.
+              - img "Deploy static sites, web services, private services, workflows, background workers, cron jobs, databases, and more" [ref=e1643]
+            - generic [ref=e1644]:
+              - generic [ref=e1645]:
+                - generic [ref=e1646]: "2"
+                - generic [ref=e1648]:
+                  - heading "Push your code" [level=3] [ref=e1649]
+                  - paragraph [ref=e1652]: Just connect your repo. Render detects your framework and deploys it on the right runtime.
+              - img "Connect your code, review your build commands, and deploy in seconds." [ref=e1654]
+            - generic [ref=e1655]:
+              - generic [ref=e1656]:
+                - generic [ref=e1657]: "3"
+                - generic [ref=e1659]:
+                  - heading "Render does the rest" [level=3] [ref=e1660]
+                  - paragraph [ref=e1663]: Get instant networking, scaling, previews, deploys, rollbacks, and monitoring.
+              - img "Render automatically deploys your services on a private network whenever you push code." [ref=e1665]
+        - generic [ref=e1669]:
+          - heading "Whatever your stack, it runs on Render" [level=2] [ref=e1670]
+          - link "View templates" [ref=e1671] [cursor=pointer]:
+            - /url: /templates
+            - generic [aria-hidden]:
+              - generic: View templates
+        - generic [ref=e1861]:
+          - heading "Deploy app and agent workloads with zero ops" [level=2] [ref=e1862]:
+            - generic [ref=e1863]:
+              - generic [ref=e1864]: Deploy app and agent workloads with zero ops
+              - generic [aria-hidden] [ref=e1865]:
+                - generic [ref=e1866]:
+                  - generic [ref=e1867]: D
+                  - generic [ref=e1868]: e
+                  - generic [ref=e1869]: p
+                  - generic [ref=e1870]: l
+                  - generic [ref=e1871]: o
+                  - generic [ref=e1872]: "y"
+                - generic [ref=e1873]:
+                  - generic [ref=e1874]: a
+                  - generic [ref=e1875]: p
+                  - generic [ref=e1876]: p
+                - generic [ref=e1877]:
+                  - generic [ref=e1878]: a
+                  - generic [ref=e1879]: "n"
+                  - generic [ref=e1880]: d
+                - generic [ref=e1881]:
+                  - generic [ref=e1882]: a
+                  - generic [ref=e1883]: g
+                  - generic [ref=e1884]: e
+                  - generic [ref=e1885]: "n"
+                  - generic [ref=e1886]: t
+                - generic [ref=e1887]:
+                  - generic [ref=e1888]: w
+                  - generic [ref=e1889]: o
+                  - generic [ref=e1890]: r
+                  - generic [ref=e1891]: k
+                  - generic [ref=e1892]: l
+                  - generic [ref=e1893]: o
+                  - generic [ref=e1894]: a
+                  - generic [ref=e1895]: d
+                  - generic [ref=e1896]: s
+                - generic [ref=e1897]:
+                  - generic [ref=e1898]: w
+                  - generic [ref=e1899]: i
+                  - generic [ref=e1900]: t
+                  - generic [ref=e1901]: h
+                - generic [ref=e1902]:
+                  - generic [ref=e1903]: z
+                  - generic [ref=e1904]: e
+                  - generic [ref=e1905]: r
+                  - generic [ref=e1906]: o
+                - generic [ref=e1907]:
+                  - generic [ref=e1908]: o
+                  - generic [ref=e1909]: p
+                  - generic [ref=e1910]: s
+          - generic [ref=e1911]:
+            - generic [ref=e1912]:
+              - paragraph [ref=e1914]: Intuitive hosting and private networking for web services, Postgres databases, cron jobs, workflows, static sites, background jobs, key value stores, private services, WebSockets, edge caches, isolated environments
+              - generic [ref=e1915]:
+                - heading "Full-stack previews for every pull request" [level=3] [ref=e1917]
+                - paragraph [ref=e1919]: Iterate quickly with ephemeral previews of your entire application architecture for every change.
+                - link "Preview environment docs →" [ref=e1920] [cursor=pointer]:
+                  - /url: /docs/preview-environments
+                - img "Full-stack previews for every pull request" [ref=e1922]
+            - generic [ref=e1923]:
+              - generic [ref=e1924]:
+                - heading "Load-based autoscaling that handles 100x traffic bursts and beyond" [level=3] [ref=e1926]
+                - paragraph [ref=e1928]: Keep your workloads running smoothly through viral moments, seasonal spikes, and launch days.
+                - link "Autoscaling docs →" [ref=e1929] [cursor=pointer]:
+                  - /url: /docs/scaling
+                - img "Load-based autoscaling that handles 100x traffic bursts and beyond" [ref=e1931]
+              - generic [ref=e1932]:
+                - heading "Integrated logs and monitoring for builds, deploys and live services" [level=3] [ref=e1934]
+                - paragraph [ref=e1936]: See critical metrics for all of your Render infrastructure from day zero, and stream telemetry to external tools.
+                - link "Observability docs →" [ref=e1937] [cursor=pointer]:
+                  - /url: /docs/service-metrics
+                - img "Integrated logs and monitoring for builds, deploys and live services" [ref=e1939]
+            - generic [ref=e1940]:
+              - generic [ref=e1941]:
+                - heading "Durable, highly-parallel workflows as code" [level=3] [ref=e1943]
+                - paragraph [ref=e1945]: Deploy stateful application logic and async workloads for AI agents, data pipelines, and more. No managing workers.
+                - link "Workflow docs →" [ref=e1946] [cursor=pointer]:
+                  - /url: /docs/workflows
+                - img "Durable, highly-parallel workflows as code" [ref=e1948]
+              - generic [ref=e1949]:
+                - heading "Isolated, fast-starting sandboxes for agents" [level=3] [ref=e1951]
+                - paragraph [ref=e1953]: Give each agent its own computer to use tools, work with files, and run code, then snapshot what it built.
+                - link "Sandbox docs →" [ref=e1954] [cursor=pointer]:
+                  - /url: /docs/sandboxes
+                - img "Isolated, fast-starting sandboxes for agents" [ref=e1956]
+        - region "What customers say" [ref=e1958]:
+          - generic [ref=e1959]:
+            - img "Base44" [ref=e1963]
+            - img "Base44" [ref=e1969]
+          - generic [ref=e1970]:
+            - figure "Maor Shlomo Founder of Base44" [ref=e1972]:
+              - blockquote [ref=e1973]:
+                - paragraph [ref=e1974]:
+                  - generic [ref=e1975]: “Render
+                  - generic [ref=e1976]: has
+                  - generic [ref=e1977]: enabled
+                  - generic [ref=e1978]: us
+                  - generic [ref=e1979]: to
+                  - generic [ref=e1980]: deliver
+                  - generic [ref=e1981]: AI
+                  - generic [ref=e1982]: features
+                  - generic [ref=e1983]: much
+                  - generic [ref=e1984]: faster
+                  - generic [ref=e1985]: with
+                  - generic [ref=e1986]: a
+                  - generic [ref=e1987]: very
+                  - generic [ref=e1988]: lean
+                  - generic [ref=e1989]: engineering
+                  - generic [ref=e1990]: team.
+                  - generic [ref=e1991]: Its
+                  - generic [ref=e1992]: flexibility
+                  - generic [ref=e1993]: and
+                  - generic [ref=e1994]: reliability
+                  - generic [ref=e1995]: have
+                  - generic [ref=e1996]: scaled
+                  - generic [ref=e1997]: to
+                  - generic [ref=e1998]: meet
+                  - generic [ref=e1999]: our
+                  - generic [ref=e2000]: rapidly
+                  - generic [ref=e2001]: evolving
+                  - generic [ref=e2002]: needs.
+                  - generic [ref=e2003]: After
+                  - generic [ref=e2004]: using
+                  - generic [ref=e2005]: their
+                  - generic [ref=e2006]: platform
+                  - generic [ref=e2007]: over
+                  - generic [ref=e2008]: the
+                  - generic [ref=e2009]: last
+                  - generic [ref=e2010]: year,
+                  - generic [ref=e2011]: I’m
+                  - generic [ref=e2012]: convinced
+                  - generic [ref=e2013]: Render
+                  - generic [ref=e2014]: is
+                  - generic [ref=e2015]: the
+                  - generic [ref=e2016]: future
+                  - generic [ref=e2017]: of
+                  - generic [ref=e2018]: the
+                  - generic [ref=e2019]: cloud.”
+              - generic [ref=e2022]:
+                - generic [ref=e2023]: Maor Shlomo
+                - generic [ref=e2024]: Founder of Base44
+            - generic [ref=e2025]:
+              - group "Customers" [ref=e2026]:
+                - button "Previous customer" [ref=e2027] [cursor=pointer]
+                - button "Next customer" [ref=e2030] [cursor=pointer]
+              - link "See all customer stories →" [ref=e2033] [cursor=pointer]:
+                - /url: /customers
+        - generic [ref=e2036]:
+          - heading "Intuitive infrastructure designed for builders" [level=2] [ref=e2037]:
+            - generic [ref=e2038]:
+              - generic [ref=e2039]: Intuitive infrastructure designed for builders
+              - generic [aria-hidden] [ref=e2040]:
+                - generic [ref=e2041]:
+                  - generic [ref=e2042]: I
+                  - generic [ref=e2043]: "n"
+                  - generic [ref=e2044]: t
+                  - generic [ref=e2045]: u
+                  - generic [ref=e2046]: i
+                  - generic [ref=e2047]: t
+                  - generic [ref=e2048]: i
+                  - generic [ref=e2049]: v
+                  - generic [ref=e2050]: e
+                - generic [ref=e2051]:
+                  - generic [ref=e2052]: i
+                  - generic [ref=e2053]: "n"
+                  - generic [ref=e2054]: f
+                  - generic [ref=e2055]: r
+                  - generic [ref=e2056]: a
+                  - generic [ref=e2057]: s
+                  - generic [ref=e2058]: t
+                  - generic [ref=e2059]: r
+                  - generic [ref=e2060]: u
+                  - generic [ref=e2061]: c
+                  - generic [ref=e2062]: t
+                  - generic [ref=e2063]: u
+                  - generic [ref=e2064]: r
+                  - generic [ref=e2065]: e
+                - generic [ref=e2066]:
+                  - generic [ref=e2067]: d
+                  - generic [ref=e2068]: e
+                  - generic [ref=e2069]: s
+                  - generic [ref=e2070]: i
+                  - generic [ref=e2071]: g
+                  - generic [ref=e2072]: "n"
+                  - generic [ref=e2073]: e
+                  - generic [ref=e2074]: d
+                - generic [ref=e2075]:
+                  - generic [ref=e2076]: f
+                  - generic [ref=e2077]: o
+                  - generic [ref=e2078]: r
+                - generic [ref=e2079]:
+                  - generic [ref=e2080]: b
+                  - generic [ref=e2081]: u
+                  - generic [ref=e2082]: i
+                  - generic [ref=e2083]: l
+                  - generic [ref=e2084]: d
+                  - generic [ref=e2085]: e
+                  - generic [ref=e2086]: r
+                  - generic [ref=e2087]: s
+          - paragraph [ref=e2088]: Ship software faster with integrated primitives that just work.
+          - list [ref=e2089]:
+            - listitem [ref=e2090]:
+              - heading "Native language runtimes" [level=3] [ref=e2093]
+              - paragraph [ref=e2094]: High-performance environments for nearly every popular framework.
+            - listitem [ref=e2095]:
+              - heading "Infrastructure as code" [level=3] [ref=e2098]
+              - paragraph [ref=e2099]: Define, deploy, and version your entire architecture with a single YAML file.
+            - listitem [ref=e2100]:
+              - heading "Isolated environments" [level=3] [ref=e2103]
+              - paragraph [ref=e2104]: Prevent non-production environments from accessing production services.
+            - listitem [ref=e2105]:
+              - generic [ref=e2107]:
+                - heading "Object storage" [level=3] [ref=e2108]
+                - generic [ref=e2109]: Coming soon
+              - paragraph [ref=e2110]: Store and retrieve files from your services with lightweight SDKs.
+            - listitem [ref=e2111]:
+              - heading "Redis-compatible Key Value" [level=3] [ref=e2114]
+              - paragraph [ref=e2115]: Low-latency in-memory storage ideal for shared caches and job queues.
+            - listitem [ref=e2116]:
+              - heading "WebSockets" [level=3] [ref=e2119]
+              - paragraph [ref=e2120]: Build real-time features with long-lived, bi-direction streaming.
+            - listitem [ref=e2121]:
+              - heading "Edge caching" [level=3] [ref=e2124]
+              - paragraph [ref=e2125]: Serve static assets faster with caching powered by Render’s global CDN.
+            - listitem [ref=e2126]:
+              - heading "Fully-managed TLS" [level=3] [ref=e2129]
+              - paragraph [ref=e2130]: Free TLS certificates for every domain, including wildcards.
+        - generic [ref=e2133]:
+          - heading "Stay secure and resilient by default" [level=2] [ref=e2134]:
+            - generic [ref=e2135]:
+              - generic [ref=e2136]: Stay secure and resilient by default
+              - generic [aria-hidden] [ref=e2137]:
+                - generic [ref=e2138]:
+                  - generic [ref=e2139]: S
+                  - generic [ref=e2140]: t
+                  - generic [ref=e2141]: a
+                  - generic [ref=e2142]: "y"
+                - generic [ref=e2143]:
+                  - generic [ref=e2144]: s
+                  - generic [ref=e2145]: e
+                  - generic [ref=e2146]: c
+                  - generic [ref=e2147]: u
+                  - generic [ref=e2148]: r
+                  - generic [ref=e2149]: e
+                - generic [ref=e2150]:
+                  - generic [ref=e2151]: a
+                  - generic [ref=e2152]: "n"
+                  - generic [ref=e2153]: d
+                - generic [ref=e2154]:
+                  - generic [ref=e2155]: r
+                  - generic [ref=e2156]: e
+                  - generic [ref=e2157]: s
+                  - generic [ref=e2158]: i
+                  - generic [ref=e2159]: l
+                  - generic [ref=e2160]: i
+                  - generic [ref=e2161]: e
+                  - generic [ref=e2162]: "n"
+                  - generic [ref=e2163]: t
+                - generic [ref=e2164]:
+                  - generic [ref=e2165]: b
+                  - generic [ref=e2166]: "y"
+                - generic [ref=e2167]:
+                  - generic [ref=e2168]: d
+                  - generic [ref=e2169]: e
+                  - generic [ref=e2170]: f
+                  - generic [ref=e2171]: a
+                  - generic [ref=e2172]: u
+                  - generic [ref=e2173]: l
+                  - generic [ref=e2174]: t
+          - paragraph [ref=e2175]: Build products, not compliance.
+          - list [ref=e2176]:
+            - listitem [ref=e2177]:
+              - heading "Private networking" [level=3] [ref=e2180]
+              - paragraph [ref=e2181]: Keep internal traffic off the public internet without VPC complexity.
+            - listitem [ref=e2182]:
+              - heading "Built-in DDoS protection" [level=3] [ref=e2185]
+              - paragraph [ref=e2186]: Protect every service from attacks without extra configuration or add-ons.
+            - listitem [ref=e2187]:
+              - heading "Managed compliance" [level=3] [ref=e2190]
+              - paragraph [ref=e2191]: Meet SOC 2 Type 2, HIPAA, ISO 27001, and GDPR requirements without overhead.
+            - listitem [ref=e2192]:
+              - heading "Audit controls" [level=3] [ref=e2195]
+              - paragraph [ref=e2196]: Built-in audit logging and monitoring for platform events.
+            - listitem [ref=e2197]:
+              - heading "Encryption at rest" [level=3] [ref=e2200]
+              - paragraph [ref=e2201]: Minimum AES-256 encryption for databases, backups, and secrets.
+            - listitem [ref=e2202]:
+              - heading "Unique user identification" [level=3] [ref=e2205]
+              - paragraph [ref=e2206]: Control services and resources with role-based access control.
+          - generic [ref=e2207]:
+            - link "Trust center" [ref=e2208] [cursor=pointer]:
+              - /url: /security
+              - generic [aria-hidden]:
+                - generic: Trust center
+            - link "HIPAA on Render" [ref=e2216] [cursor=pointer]:
+              - /url: /features/hipaa
+              - generic [aria-hidden]:
+                - generic: HIPAA on Render
+        - generic [ref=e2301]:
+          - heading "Start building with Render" [level=2] [ref=e2302]:
+            - generic [ref=e2303]:
+              - generic [ref=e2304]: Start building with Render
+              - generic [aria-hidden] [ref=e2305]:
+                - generic [ref=e2306]:
+                  - generic [ref=e2307]: S
+                  - generic [ref=e2308]: t
+                  - generic [ref=e2309]: a
+                  - generic [ref=e2310]: r
+                  - generic [ref=e2311]: t
+                - generic [ref=e2312]:
+                  - generic [ref=e2313]: b
+                  - generic [ref=e2314]: u
+                  - generic [ref=e2315]: i
+                  - generic [ref=e2316]: l
+                  - generic [ref=e2317]: d
+                  - generic [ref=e2318]: i
+                  - generic [ref=e2319]: "n"
+                  - generic [ref=e2320]: g
+                - generic [ref=e2321]:
+                  - generic [ref=e2322]: w
+                  - generic [ref=e2323]: i
+                  - generic [ref=e2324]: t
+                  - generic [ref=e2325]: h
+                - generic [ref=e2326]:
+                  - generic [ref=e2327]: R
+                  - generic [ref=e2328]: e
+                  - generic [ref=e2329]: "n"
+                  - generic [ref=e2330]: d
+                  - generic [ref=e2331]: e
+                  - generic [ref=e2332]: r
+          - paragraph [ref=e2333]: Zero ops, zero surprises.
+          - link "Deploy your app for free" [ref=e2335] [cursor=pointer]:
+            - /url: https://dashboard.render.com/register
+            - generic [aria-hidden]:
+              - generic: Deploy your app for free
+    - generic [ref=e2343]:
+      - generic [ref=e2344]:
+        - generic [ref=e2346]:
+          - generic [ref=e2347]: Services
+          - list [ref=e2348]:
+            - listitem [ref=e2349]:
+              - link "Render Sandboxes" [ref=e2350] [cursor=pointer]:
+                - /url: /docs/sandboxes
+            - listitem [ref=e2352]:
+              - link "Render Workflows" [ref=e2353] [cursor=pointer]:
+                - /url: /docs/workflows
+            - listitem [ref=e2355]:
+              - link "Web Services" [ref=e2356] [cursor=pointer]:
+                - /url: https://docs.render.com/web-services
+            - listitem [ref=e2358]:
+              - link "Private Services" [ref=e2359] [cursor=pointer]:
+                - /url: https://docs.render.com/private-services
+            - listitem [ref=e2361]:
+              - link "Background Workers" [ref=e2362] [cursor=pointer]:
+                - /url: https://docs.render.com/background-workers
+            - listitem [ref=e2364]:
+              - link "Cron Jobs" [ref=e2365] [cursor=pointer]:
+                - /url: https://docs.render.com/cronjobs
+            - listitem [ref=e2367]:
+              - link "Static Sites" [ref=e2368] [cursor=pointer]:
+                - /url: https://docs.render.com/static-sites
+            - listitem [ref=e2370]:
+              - link "Render Postgres" [ref=e2371] [cursor=pointer]:
+                - /url: /docs/postgresql
+            - listitem [ref=e2373]:
+              - link "Render Key Value" [ref=e2374] [cursor=pointer]:
+                - /url: /docs/key-value
+            - listitem [ref=e2376]:
+              - link "Persistent Disks" [ref=e2377] [cursor=pointer]:
+                - /url: https://docs.render.com/disks
+        - generic [ref=e2380]:
+          - generic [ref=e2381]: Features
+          - list [ref=e2382]:
+            - listitem [ref=e2383]:
+              - link "Preview Environments" [ref=e2384] [cursor=pointer]:
+                - /url: https://docs.render.com/preview-environments
+            - listitem [ref=e2386]:
+              - link "Infrastructure As Code" [ref=e2387] [cursor=pointer]:
+                - /url: https://docs.render.com/infrastructure-as-code
+            - listitem [ref=e2389]:
+              - link "Zero Downtime Deploys" [ref=e2390] [cursor=pointer]:
+                - /url: https://docs.render.com/deploys#zero-downtime-deploys
+            - listitem [ref=e2392]:
+              - link "Render CLI" [ref=e2393] [cursor=pointer]:
+                - /url: /docs/cli
+            - listitem [ref=e2395]:
+              - link "Render MCP" [ref=e2396] [cursor=pointer]:
+                - /url: /docs/mcp-server
+            - listitem [ref=e2398]:
+              - link "Docker support" [ref=e2399] [cursor=pointer]:
+                - /url: /docs/docker
+            - listitem [ref=e2401]:
+              - link "REST API" [ref=e2402] [cursor=pointer]:
+                - /url: https://docs.render.com/api
+            - listitem [ref=e2404]:
+              - link "Autoscaling" [ref=e2405] [cursor=pointer]:
+                - /url: https://docs.render.com/scaling
+            - listitem [ref=e2407]:
+              - link "Private Networking" [ref=e2408] [cursor=pointer]:
+                - /url: /docs/private-network
+        - generic [ref=e2411]:
+          - generic [ref=e2412]: Developers
+          - list [ref=e2413]:
+            - listitem [ref=e2414]:
+              - link "Docs" [ref=e2415] [cursor=pointer]:
+                - /url: /docs
+            - listitem [ref=e2417]:
+              - link "Agents" [ref=e2418] [cursor=pointer]:
+                - /url: /agents
+            - listitem [ref=e2420]:
+              - link "Framework Quickstarts" [ref=e2421] [cursor=pointer]:
+                - /url: /docs#quickstarts
+            - listitem [ref=e2423]:
+              - link "Templates" [ref=e2424] [cursor=pointer]:
+                - /url: /templates
+            - listitem [ref=e2426]:
+              - link "Changelog" [ref=e2427] [cursor=pointer]:
+                - /url: /changelog
+            - listitem [ref=e2429]:
+              - link "Blog" [ref=e2430] [cursor=pointer]:
+                - /url: /blog
+            - listitem [ref=e2432]:
+              - link "Articles" [ref=e2433] [cursor=pointer]:
+                - /url: /articles
+        - generic [ref=e2436]:
+          - generic [ref=e2437]: Resources
+          - list [ref=e2438]:
+            - listitem [ref=e2439]:
+              - link "Pricing" [ref=e2440] [cursor=pointer]:
+                - /url: /pricing
+            - listitem [ref=e2442]:
+              - link "Customers" [ref=e2443] [cursor=pointer]:
+                - /url: /customers
+            - listitem [ref=e2445]:
+              - link "Render for Startups" [ref=e2446] [cursor=pointer]:
+                - /url: /startups
+            - listitem [ref=e2448]:
+              - link "HIPAA on Render" [ref=e2449] [cursor=pointer]:
+                - /url: /features/hipaa
+            - listitem [ref=e2451]:
+              - link "Migration Credits" [ref=e2452] [cursor=pointer]:
+                - /url: /migration-credits
+            - listitem [ref=e2454]:
+              - link "Heroku Migration Guide" [ref=e2455] [cursor=pointer]:
+                - /url: /docs/migrate-from-heroku
+            - listitem [ref=e2457]:
+              - link "Railway Migration Guide" [ref=e2458] [cursor=pointer]:
+                - /url: /docs/migrate-from-railway
+            - listitem [ref=e2460]:
+              - link "Hosting" [ref=e2461] [cursor=pointer]:
+                - /url: /hosting
+        - generic [ref=e2463]:
+          - generic [ref=e2464]:
+            - generic [ref=e2465]: Company
+            - list [ref=e2466]:
+              - listitem [ref=e2467]:
+                - link "About" [ref=e2468] [cursor=pointer]:
+                  - /url: /about
+              - listitem [ref=e2470]:
+                - link "Careers" [ref=e2471] [cursor=pointer]:
+                  - /url: /careers
+              - listitem [ref=e2473]:
+                - link "Newsroom" [ref=e2474] [cursor=pointer]:
+                  - /url: /newsroom
+              - listitem [ref=e2476]:
+                - link "Brand Kit" [ref=e2477] [cursor=pointer]:
+                  - /url: https://cdn.sanity.io/files/hvk0tap5/production/40134cba8baae95e988e65d2a0675c2521e9c731.zip
+              - listitem [ref=e2479]:
+                - link "Contact" [ref=e2480] [cursor=pointer]:
+                  - /url: /contact
+          - generic [ref=e2482]:
+            - generic [ref=e2483]: Compare
+            - list [ref=e2484]:
+              - listitem [ref=e2485]:
+                - link "Vercel" [ref=e2486] [cursor=pointer]:
+                  - /url: /docs/render-vs-vercel-comparison
+              - listitem [ref=e2488]:
+                - link "Heroku" [ref=e2489] [cursor=pointer]:
+                  - /url: /docs/render-vs-heroku-comparison
+              - listitem [ref=e2491]:
+                - link "Railway" [ref=e2492] [cursor=pointer]:
+                  - /url: /articles/render-vs-railway
+              - listitem [ref=e2494]:
+                - link "Fly.io" [ref=e2495] [cursor=pointer]:
+                  - /url: /articles/render-vs-fly-io
+        - generic [ref=e2497]:
+          - generic [ref=e2498]:
+            - generic [ref=e2499]: Legal
+            - list [ref=e2500]:
+              - listitem [ref=e2501]:
+                - link "Privacy Policy" [ref=e2502] [cursor=pointer]:
+                  - /url: /privacy
+              - listitem [ref=e2504]:
+                - link "Security" [ref=e2505] [cursor=pointer]:
+                  - /url: /security
+              - listitem [ref=e2507]:
+                - link "Shared Responsibility Model" [ref=e2508] [cursor=pointer]:
+                  - /url: /docs/shared-responsibility-model
+              - listitem [ref=e2510]:
+                - link "Terms of Use" [ref=e2511] [cursor=pointer]:
+                  - /url: /terms
+              - listitem [ref=e2513]:
+                - link "DMCA Policy" [ref=e2514] [cursor=pointer]:
+                  - /url: /dmca-policy
+              - listitem [ref=e2516]:
+                - link "DPA" [ref=e2517] [cursor=pointer]:
+                  - /url: /dpa
+              - listitem [ref=e2519]:
+                - link "Acceptable Use" [ref=e2520] [cursor=pointer]:
+                  - /url: /acceptable-use
+          - generic [ref=e2522]:
+            - generic [ref=e2523]: Socials
+            - list [ref=e2524]:
+              - listitem [ref=e2525]:
+                - link "X" [ref=e2526] [cursor=pointer]:
+                  - /url: https://x.com/render
+              - listitem [ref=e2528]:
+                - link "LinkedIn" [ref=e2529] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/renderco/
+              - listitem [ref=e2531]:
+                - link "GitHub" [ref=e2532] [cursor=pointer]:
+                  - /url: https://github.com/renderinc
+              - listitem [ref=e2534]:
+                - link "Reddit" [ref=e2535] [cursor=pointer]:
+                  - /url: https://www.reddit.com/r/render/
+              - listitem [ref=e2537]:
+                - link "YouTube" [ref=e2538] [cursor=pointer]:
+                  - /url: https://www.youtube.com/@render-inc
+              - listitem [ref=e2540]:
+                - link "Discord" [ref=e2541] [cursor=pointer]:
+                  - /url: /discord
+      - generic [ref=e2543]:
+        - link "All Systems Operational" [ref=e2547] [cursor=pointer]:
+          - /url: https://status.render.com/
+        - generic [ref=e2549]:
+          - generic [ref=e2550]: © Render Inc. All rights reserved.
+          - radiogroup [ref=e2551]:
+            - radio [checked] [ref=e2552] [cursor=pointer]
+            - radio [ref=e2555] [cursor=pointer]
+  - alert [ref=e1281]: Render | The cloud for builders
