@@ -1,0 +1,551 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2]:
+    - /url: "#main"
+  - banner [ref=e3]:
+    - navigation "Primary" [ref=e4]:
+      - link "Glide" [ref=e6]:
+        - /url: /
+        - img "Glide" [ref=e7]
+      - list [ref=e8]:
+        - listitem [ref=e9]:
+          - link "Home" [ref=e10]:
+            - /url: /
+        - listitem [ref=e20]:
+          - link "About" [ref=e21]:
+            - /url: /about
+        - listitem [ref=e31]:
+          - link "Install" [ref=e32]:
+            - /url: /install
+        - listitem [ref=e39]:
+          - link "Docs" [ref=e40]:
+            - /url: /docs
+        - listitem [ref=e49]:
+          - link "FAQ" [ref=e50]:
+            - /url: /faq
+        - listitem [ref=e58]:
+          - link "Contact" [ref=e59]:
+            - /url: /contact
+        - listitem [ref=e67]:
+          - link "Discussions" [ref=e68]:
+            - /url: https://github.com/SrivarsanK/Glide/discussions
+      - generic [ref=e76]:
+        - generic "Creator profiles" [ref=e77]:
+          - link "Srivarsan Kannan on LinkedIn" [ref=e78]:
+            - /url: https://www.linkedin.com/in/ksrivarsan/
+          - link "Srivarsan Kannan on X" [ref=e80]:
+            - /url: https://x.com/KSrivarsan
+        - link "Star SrivarsanK/Glide on GitHub (230 stars)" [ref=e82]:
+          - /url: https://github.com/SrivarsanK/Glide
+          - generic [ref=e83]: Star
+          - generic [ref=e86]: "230"
+  - main [ref=e89]:
+    - navigation "Sections of this page":
+      - list:
+        - listitem:
+          - link "01 Hero" [ref=e90]:
+            - /url: "#hero"
+            - generic [ref=e93]:
+              - generic [ref=e94]: Hero
+              - generic [aria-hidden] [ref=e95]: "01"
+        - listitem:
+          - link "02 Edits" [ref=e96]:
+            - /url: "#safe-edits"
+            - generic:
+              - generic [ref=e99]: Edits
+              - generic [aria-hidden] [ref=e100]: "02"
+        - listitem:
+          - link "03 Studio" [ref=e101]:
+            - /url: "#workspace"
+            - generic:
+              - generic [ref=e104]: Studio
+              - generic [aria-hidden] [ref=e105]: "03"
+        - listitem:
+          - link "04 Guard" [ref=e106]:
+            - /url: "#architecture"
+            - generic:
+              - generic [ref=e109]: Guard
+              - generic [aria-hidden] [ref=e110]: "04"
+        - listitem:
+          - link "05 MCP" [ref=e111]:
+            - /url: "#agents"
+            - generic:
+              - generic [ref=e114]: MCP
+              - generic [aria-hidden] [ref=e115]: "05"
+        - listitem:
+          - link "06 Next" [ref=e116]:
+            - /url: "#next"
+            - generic:
+              - generic [ref=e119]: Next
+              - generic [aria-hidden] [ref=e120]: "06"
+        - listitem:
+          - link "07 FAQ" [ref=e121]:
+            - /url: "#faq"
+            - generic:
+              - generic [ref=e124]: FAQ
+              - generic [aria-hidden] [ref=e125]: "07"
+        - listitem:
+          - link "08 Ship" [ref=e126]:
+            - /url: "#ship"
+            - generic:
+              - generic [ref=e129]: Ship
+              - generic [aria-hidden] [ref=e130]: "08"
+    - region [ref=e132]:
+      - generic [ref=e133]:
+        - generic [ref=e134]: ✦ V3.1 · 1PX VISUAL CONTROL · 0MS EXPORT
+        - generic [ref=e135]: ✦ FROZEN ARTBOARDS + LIVE PREVIEW
+        - generic [ref=e136]: ✦ OPEN SOURCE · APACHE 2.0
+      - generic [ref=e137]:
+        - heading "EDIT LIVE PAGES. SHIP REAL SOURC E ." [level=1] [ref=e138]:
+          - generic [ref=e139]:
+            - generic [aria-hidden]:
+              - generic: <h1> · Hero.tsx
+              - generic:
+                - generic: 100% · 4PX
+                - generic: 91% · 4PX
+            - generic [ref=e140]: EDIT LIVE PAGES.
+            - generic [ref=e141]:
+              - generic [ref=e142]: SHIP REAL SOURC
+              - generic [ref=e143]: E
+              - generic [ref=e145]: .
+        - generic [ref=e146]:
+          - paragraph [ref=e147]: Select any element on your running Vite or Next.js app, adjust layout, type, or tokens visually, and land one atomic AST diff straight in code.
+          - generic [ref=e148]:
+            - button "Copy npm install -D @srivarsank/glide" [ref=e149]:
+              - generic [ref=e150]: npm install -D @srivarsank/glide
+            - button "Copy install" [ref=e163]
+          - generic [ref=e164]:
+            - button "Watch 2:22 walkthrough" [ref=e165]
+            - link "Contribute" [ref=e168]:
+              - /url: /contact#contribute
+      - generic [ref=e171]:
+        - generic [ref=e172]:
+          - tablist "Hero preview mode" [ref=e174]:
+            - tab "Intro film" [selected] [ref=e175]
+            - tab "Live editor" [ref=e176]
+            - tab "Canvas still" [ref=e177]
+          - generic [ref=e178]:
+            - generic "Glide 10-second intro film showing live visual editing writing straight into source code" [ref=e180]
+            - generic [ref=e181]:
+              - generic [ref=e182]: Mockup to live source in 10 s
+              - button "Pause video" [pressed] [ref=e184]
+        - complementary "Hero.tsx atomic source diff preview" [ref=e188]:
+          - generic [ref=e189]:
+            - generic [ref=e190]: Hero.tsx:10
+            - button "Copy Hero.tsx code" [ref=e197]
+          - generic [aria-hidden] [ref=e209]:
+            - generic [ref=e210]:
+              - generic [ref=e211]: <h1> · X:0142 Y:0088
+              - generic [ref=e212]: ✦ SNAP:4PX · 11ms
+            - generic [ref=e213]:
+              - generic [ref=e218]: 24px
+              - text: Notes your whole team can find.
+          - generic [ref=e220]:
+            - generic "Click to copy code" [ref=e221]:
+              - code [ref=e222]:
+                - generic [ref=e223]: <section className="mx-auto max-w-3xl">
+                - generic [ref=e224]: <h1 className="
+                - generic [ref=e225]: mt-6 text-6xl font-semibold
+                - generic [ref=e226]: "- text-zinc-600"
+                - generic [ref=e227]: + text-emerald-400
+                - generic [ref=e228]: "\">"
+                - generic [ref=e229]: Notes your whole team can find.
+                - generic [ref=e230]: </h1>
+                - generic [ref=e231]: </section>
+            - generic:
+              - img "ATOMIC RENAME"
+          - group "Preview Tailwind class write-back" [ref=e233]:
+            - button "emerald-400" [pressed] [ref=e234]
+            - button "amber-400" [ref=e236]
+            - button "rose-400" [ref=e238]
+    - region [ref=e245]:
+      - generic [ref=e246]:
+        - generic [ref=e247]:
+          - generic [ref=e248]:
+            - button "One click edits real JSX" [ref=e250]
+            - heading "End the DevTools-to-editor loop." [level=2] [ref=e257]
+          - generic [ref=e258]:
+            - paragraph [ref=e259]: Inspect, guess a Tailwind class, tab back to VS Code, wait for HMR, repeat twenty times. Watch Glide click a live element and rewrite real TSX in one shot.
+            - generic "Core deliverables" [ref=e260]:
+              - generic [ref=e261]:
+                - strong [ref=e262]: 1 click
+                - text: → 1 AST diff
+              - generic [ref=e263]:
+                - strong [ref=e264]: "0"
+                - text: reformat drift
+              - generic [ref=e265]:
+                - strong [ref=e266]: 0 bytes
+                - text: on unsafe edits
+        - generic [ref=e267]:
+          - generic [ref=e268]:
+            - generic [ref=e269]:
+              - generic [ref=e270]: 01 · COLOR TOKEN
+              - generic [ref=e273]:
+                - generic [ref=e274]: App.tsx:24
+                - generic [ref=e275]: 0:00 / 0:24
+            - generic "Watch the code change live in App.tsx and Button.tsx as Glide edits color tokens, responsive classes, component scopes, layout, and refuses unsafe bindings" [ref=e277]
+            - generic [ref=e278]:
+              - group "Video chapter timeline" [ref=e279]:
+                - button "Jump to 0:00 Color token" [ref=e280]
+                - button "Jump to 0:08 Exact class" [ref=e282]
+                - button "Jump to 0:13 Component scope" [ref=e284]
+                - button "Jump to 0:18 Layout & safe refusal" [ref=e286]
+              - generic [ref=e288]:
+                - generic [ref=e289]:
+                  - generic [ref=e290]: 1 TOKEN SWAPPED
+                  - generic [ref=e291]: Click a swatch, rewrite one Tailwind class
+                - generic [ref=e292]:
+                  - button "Next chapter" [ref=e293]: Next beat →
+                  - button "Play video" [ref=e294]
+          - generic [ref=e297]:
+            - generic [ref=e298]:
+              - generic [ref=e299]: WHAT EVERY SECOND DELIVERS
+              - generic [ref=e300]: Click any beat to scrub
+            - group "Watch the code chapters" [ref=e301]:
+              - generic [ref=e302]:
+                - button "0:00 Color token 1 TOKEN SWAPPED" [ref=e303]:
+                  - generic [ref=e304]:
+                    - generic [ref=e305]: 0:00
+                    - generic [ref=e306]: Color token
+                  - generic [ref=e307]: 1 TOKEN SWAPPED
+                - paragraph [ref=e309]: Updates only text-brand-500 on <h1> in App.tsx. No inline style dump.
+                - generic "Source diff delivered in Color token" [ref=e310]:
+                  - generic [ref=e311]:
+                    - generic [ref=e312]: App.tsx:24
+                    - generic [ref=e313]: 1 token swapped · 0 reformats
+                  - code [ref=e315]:
+                    - generic [ref=e316]: <h1 className="mt-4 text-5xl md:text-6xl
+                    - generic [ref=e317]: font-bold tracking-tight
+                    - generic [ref=e318]: "- text-slate-900\">Building Glide.</h1>"
+                    - generic [ref=e319]: + text-brand-500">Building Glide.</h1>
+                - paragraph [ref=e320]:
+                  - generic [aria-hidden] [ref=e321]: ↳
+                  - generic [ref=e322]: Spliced directly into className — siblings and layout classes untouched.
+              - generic [ref=e323]:
+                - button "0:08 Exact class App.tsx:24" [ref=e324]:
+                  - generic [ref=e325]:
+                    - generic [ref=e326]: 0:08
+                    - generic [ref=e327]: Exact class
+                  - generic [ref=e328]: App.tsx:24
+                - paragraph [ref=e330]: Rewrites only md:text-7xl; text-5xl, font-bold, and comments stay intact.
+              - generic [ref=e331]:
+                - button "0:13 Component scope Button.tsx:18" [ref=e332]:
+                  - generic [ref=e333]:
+                    - generic [ref=e334]: 0:13
+                    - generic [ref=e335]: Component scope
+                  - generic [ref=e336]: Button.tsx:18
+                - paragraph [ref=e338]: Pick this instance, component definition, or the cva size.lg variant.
+              - generic [ref=e339]:
+                - button "0:18 Layout & safe refusal App.tsx:25" [ref=e340]:
+                  - generic [ref=e341]:
+                    - generic [ref=e342]: 0:18
+                    - generic [ref=e343]: Layout & safe refusal
+                  - generic [ref=e344]: App.tsx:25
+                - paragraph [ref=e346]: Writes left-[48px] cleanly, then blocks multi-node text edits before disk write.
+        - generic "Source-write guarantees" [ref=e347]:
+          - generic [ref=e348]:
+            - generic [ref=e349]: File · Line · Col
+            - term [ref=e353]: Exact targeting
+            - definition [ref=e354]: Stamps exact source span and JSX node hash before every write.
+          - generic [ref=e355]:
+            - generic [ref=e356]: 0 reformats
+            - term [ref=e360]: Zero-drift splice
+            - definition [ref=e361]: "Replaces only the edited token; quotes, comments, and md: prefixes stay."
+          - generic [ref=e362]:
+            - generic [ref=e363]: cn · clsx · cva
+            - term [ref=e367]: Class expressions
+            - definition [ref=e368]: Edits helper calls, variants, and static template strings natively.
+          - generic [ref=e369]:
+            - generic [ref=e370]: SHA-256 · 127.0.0.1
+            - term [ref=e374]: Refusal & loopback
+            - definition [ref=e375]: Blocks stale files and ambiguous targets with session-token isolation.
+    - region [ref=e381]:
+      - generic [ref=e382]:
+        - generic [ref=e383]:
+          - generic [ref=e384]:
+            - heading "One window. Every screen. Real source." [level=2] [ref=e385]
+            - paragraph [ref=e386]: Your app stays running on localhost. Freeze the artboard so motion holds still, line up four breakpoints across 55 Figma frame presets, drop assets from the 42px 8-bit rail, toggle Carbon Obsidian Dark or Daylight Ash Light themes, and watch the live AST diff before you commit.
+          - generic [ref=e387]:
+            - button "Live localhost artboards and diffs" [ref=e389]
+            - generic [ref=e396]: STEP 01 / 04
+        - generic [ref=e403]:
+          - tablist "Four steps inside a real Glide edit" [ref=e404]:
+            - tab "01 Freeze & click Hold the animation still. Click the real <h1>. Entrances and hover states refuse to sit still on a live site. Toggle Live in the 40px topbar to run real scroll, hover, and clicks in the Live Preview panel on the right — while the frozen Hero.tsx:32 artboard stays steady on the left. ✦ Hero.tsx:32 locked · Live Preview running" [selected] [ref=e405]:
+              - generic [ref=e406]:
+                - generic [ref=e407]: "01"
+                - generic [ref=e408]: Freeze & click
+              - generic [ref=e409]: Hold the animation still. Click the real <h1>.
+              - generic [ref=e410]: Entrances and hover states refuse to sit still on a live site. Toggle Live in the 40px topbar to run real scroll, hover, and clicks in the Live Preview panel on the right — while the frozen Hero.tsx:32 artboard stays steady on the left.
+              - generic [ref=e411]: ✦ Hero.tsx:32 locked · Live Preview running
+            - tab "02 4 breakpoints Fix mobile without breaking desktop." [ref=e412]:
+              - generic [ref=e413]:
+                - generic [ref=e414]: "02"
+                - generic [ref=e415]: 4 breakpoints
+              - generic [ref=e416]: Fix mobile without breaking desktop.
+            - tab "03 Assets & code Drop the asset. Inspect the exact AST lines." [ref=e417]:
+              - generic [ref=e418]:
+                - generic [ref=e419]: "03"
+                - generic [ref=e420]: Assets & code
+              - generic [ref=e421]: Drop the asset. Inspect the exact AST lines.
+            - tab "04 Stage & ship Review Staged diffs, open a PR, or hand off to AI." [ref=e422]:
+              - generic [ref=e423]:
+                - generic [ref=e424]: "04"
+                - generic [ref=e425]: Stage & ship
+              - generic [ref=e426]: Review Staged diffs, open a PR, or hand off to AI.
+            - generic [ref=e427]:
+              - button "← Prev" [disabled]
+              - 'button "Next: Check 4 breakpoints →" [ref=e428]'
+          - tabpanel "01 Freeze & click Hold the animation still. Click the real <h1>. Entrances and hover states refuse to sit still on a live site. Toggle Live in the 40px topbar to run real scroll, hover, and clicks in the Live Preview panel on the right — while the frozen Hero.tsx:32 artboard stays steady on the left. ✦ Hero.tsx:32 locked · Live Preview running" [ref=e430]:
+            - generic [ref=e431]:
+              - generic [ref=e432]: 01 · FREEZE & CLICK
+              - generic [ref=e434]: Hero.tsx:32 locked · Live Preview running
+            - img "Glide v3.1 Hybrid Studio with outburst callouts highlighting the frozen Hero.tsx:32 artboard selection beside the unfrozen Live Preview panel, 40px topbar, 42px 8-bit icon rail, and Design/Code/Tokens inspector" [ref=e437]
+    - region [ref=e443]:
+      - generic [ref=e444]:
+        - generic [ref=e445]:
+          - generic [ref=e446]:
+            - heading "Refuses what it can't edit cleanly." [level=2] [ref=e447]
+            - paragraph [ref=e448]: Visual editors lose trust the second they reformat a file or overwrite dynamic logic. Test a real transaction below — watch Glide pass every check or halt with zero bytes written.
+          - button "Refuses unsafe dynamic bindings" [ref=e450]
+        - generic [ref=e457]:
+          - generic [ref=e458]:
+            - tablist "Test Glide write-guard scenarios" [ref=e459]:
+              - tab "Static Tailwind edit" [selected] [ref=e460] [cursor=pointer]
+              - tab "Edited in VS Code" [ref=e463] [cursor=pointer]
+              - 'tab "Dynamic {...spread}" [ref=e466] [cursor=pointer]'
+              - tab "Conditional ternary" [ref=e469] [cursor=pointer]
+            - button "Replay transaction trace" [ref=e472]: ↻ Replay
+          - list "Glide 4-stage transaction verification pipeline" [ref=e473]:
+            - listitem [ref=e474]:
+              - generic [ref=e475]:
+                - generic [ref=e476]: "01"
+                - generic [ref=e477]: PASS
+              - heading "Session trust" [level=3] [ref=e478]
+              - code [ref=e479]: 127.0.0.1 + token
+              - paragraph [ref=e480]: Loopback Host & Origin verified.
+            - listitem [aria-hidden] [ref=e481]
+            - listitem [ref=e485]:
+              - generic [ref=e486]:
+                - generic [ref=e487]: "02"
+                - generic [ref=e488]: PASS
+              - heading "Digest & hash" [level=3] [ref=e489]
+              - code [ref=e490]: sha256:9f2a…
+              - paragraph [ref=e491]: Disk SHA-256 & JSX hash match.
+            - listitem [aria-hidden] [ref=e492]
+            - listitem [ref=e496]:
+              - generic [ref=e497]:
+                - generic [ref=e498]: "03"
+                - generic [ref=e499]: PASS
+              - heading "Exact AST span" [level=3] [ref=e500]
+              - code [ref=e501]: Recast / Template
+              - paragraph [ref=e502]: Single static className isolated.
+            - listitem [aria-hidden] [ref=e503]
+            - listitem [ref=e507]:
+              - generic [ref=e508]:
+                - generic [ref=e509]: "04"
+                - generic [ref=e510]: PASS
+              - heading "Atomic write" [level=3] [ref=e511]
+              - code [ref=e512]: temp + rename
+              - paragraph [ref=e513]: Committed cleanly; HMR updated.
+          - generic [ref=e514]:
+            - generic [ref=e515]:
+              - generic [ref=e516]:
+                - generic [ref=e517]: INPUT · SELECTED SOURCE
+                - code [ref=e518]: src/components/Button.tsx:14
+              - paragraph [ref=e519]: "Set fill to #38bdf8 on <button>"
+              - code [ref=e521]:
+                - generic [ref=e522]: // Primary CTA button
+                - generic [ref=e523]: <button className="px-4 py-2 bg-slate-800 hover:bg-slate-700">
+                - generic [ref=e524]: Start for free
+                - generic [ref=e525]: </button>
+            - generic [ref=e526]:
+              - generic [ref=e527]:
+                - generic [ref=e528]: COMMITTED · ATOMIC RENAME
+                - generic [ref=e529]: 11ms · 1 class swapped
+              - code [ref=e531]:
+                - generic [ref=e532]: // Primary CTA button
+                - generic [ref=e533]: "- <button className=\"px-4 py-2 bg-slate-800 hover:bg-slate-700\">"
+                - generic [ref=e534]: + <button className="px-4 py-2 bg-sky-400 hover:bg-slate-700">
+                - generic [ref=e535]: "→ Padding, hover: variant, and comments left untouched."
+    - region [ref=e541]:
+      - generic [ref=e542]:
+        - generic [ref=e543]:
+          - heading "Stop describing pixels to your AI." [level=2] [ref=e544]
+          - paragraph [ref=e545]: Quit pasting screenshots and typing "tighten the third card." Click the element on canvas and let Claude Code, Cursor, Codex, or Antigravity inspect the exact file, line, and styles over 18 MCP tools.
+          - generic [ref=e546]:
+            - link "Set up skills & MCP" [ref=e547]:
+              - /url: /install#agent-setup
+            - link "See all 18 tools" [ref=e548]:
+              - /url: /docs/agents#mcp-server
+          - button "18 MCP tools ready for agents" [ref=e550]
+        - complementary "Glide MCP tool call example" [ref=e558]:
+          - generic [ref=e559]:
+            - generic [ref=e560]: glide mcp
+            - button "Copy Glide MCP tool example" [ref=e561]
+          - generic "Click to copy code" [ref=e573]:
+            - code [ref=e574]:
+              - generic [ref=e575]: get_selection()
+              - generic [ref=e576]: "node: \"src/Hero.tsx:32:9\""
+              - generic [ref=e577]: "tag: \"h1\""
+              - generic [ref=e579]: "update_styles({ color: \"#38bdf8\" })"
+              - generic [ref=e580]: "- text-slate-900"
+              - generic [ref=e581]: + text-sky-400
+              - generic [ref=e583]: "capture_screenshot({ source: \"src/Hero.tsx:32:9\" })"
+              - generic [ref=e584]: "-> resting-state PNG verified"
+    - region [ref=e590]:
+      - generic [ref=e591]:
+        - generic [ref=e592]:
+          - generic [ref=e593]:
+            - heading "Pick your next step." [level=2] [ref=e594]
+            - paragraph [ref=e595]: Hear how Glide came to be, put it on your app in thirty seconds, or go deep on how every edit stays safe.
+          - button "Pick story, install, or docs" [ref=e597]
+        - list [ref=e604]:
+          - listitem [ref=e605]:
+            - link "The story What Glide is, explained like you are five, and why it exists. Read the story →" [ref=e606]:
+              - /url: /about
+              - generic [ref=e608]: The story
+              - generic [ref=e609]: What Glide is, explained like you are five, and why it exists.
+              - generic [ref=e610]: Read the story →
+          - listitem [ref=e611]:
+            - 'link "Install Every command: npm, Vite, Astro, Next.js, agent skills and MCP. Get set up →" [ref=e612]':
+              - /url: /install
+              - generic [ref=e614]: Install
+              - generic [ref=e615]: "Every command: npm, Vite, Astro, Next.js, agent skills and MCP."
+              - generic [ref=e616]: Get set up →
+          - listitem [ref=e617]:
+            - link "Docs Workspace, editing and safety, MCP tools, config and error codes. Browse the docs →" [ref=e618]:
+              - /url: /docs
+              - generic [ref=e620]: Docs
+              - generic [ref=e621]: Workspace, editing and safety, MCP tools, config and error codes.
+              - generic [ref=e622]: Browse the docs →
+    - region [ref=e628]:
+      - generic [ref=e629]:
+        - generic [ref=e630]:
+          - heading "Still skeptical? Straight answers." [level=2] [ref=e631]
+          - paragraph [ref=e632]: Bundle footprint, AST safety, framework support, and Apache 2.0 licensing — answered plainly.
+          - button "Zero reformat drift guaranteed" [ref=e634]
+          - generic [ref=e641]:
+            - link "Read full docs" [ref=e642]:
+              - /url: /docs
+            - link "GitHub Discussions" [ref=e643]:
+              - /url: https://github.com/SrivarsanK/Glide/discussions
+            - link "Ask or contribute" [ref=e644]:
+              - /url: /contact
+        - generic [ref=e645]:
+          - group [ref=e646]:
+            - generic "Does Glide ship any runtime code or attributes to production?" [ref=e647]
+            - paragraph [ref=e653]: No. glideSourceStamping() is a dev-only Vite plugin. Production builds emit zero data-gl-source attributes, zero bridge scripts, and zero editor assets.
+          - group [ref=e654]:
+            - generic "Which frameworks and build tools does Glide support?" [ref=e655]
+          - group [ref=e660]:
+            - generic "Why are animations paused on canvas artboards? How do I preview motion and scroll?" [ref=e661]
+          - group [ref=e666]:
+            - 'generic "Will Glide reformat my files or strip Tailwind variants like md: and hover:?" [ref=e667]'
+          - group [ref=e672]:
+            - generic "Why does Glide refuse edits with STALE_DIGEST, STALE_NODE, UNMAPPED_SOURCE, or UNSUPPORTED_OPERATION?" [ref=e673]
+          - group [ref=e678]:
+            - generic "Why does the editor open on 127.0.0.1 instead of localhost?" [ref=e679]
+          - group [ref=e684]:
+            - generic "How do Claude Code, Cursor, Antigravity, and Codex work with Glide?" [ref=e685]
+          - group [ref=e690]:
+            - 'generic "What is {false && <div data-gl-workspace-id=\"...\">} in my JSX?" [ref=e691]'
+          - group [ref=e696]:
+            - generic "Is Glide free and open source? How can I contribute?" [ref=e697]
+    - region [ref=e702]:
+      - generic [ref=e703]:
+        - generic [ref=e704]:
+          - generic [ref=e705]:
+            - button "Ship real source edits" [ref=e707]
+            - generic [ref=e714]:
+              - heading "Your source files are the design." [level=2] [ref=e715]
+              - paragraph [ref=e716]: Open source under Apache 2.0. Try Glide on a local branch in thirty seconds, star the repo, or open a PR.
+          - generic [ref=e717]:
+            - button "Copy npm install -D @srivarsank/glide" [ref=e718]:
+              - generic [ref=e719]: npm install -D @srivarsank/glide
+            - link "Contribute / Contact" [ref=e732]:
+              - /url: /contact
+            - link "Star on GitHub" [ref=e733]:
+              - /url: https://github.com/SrivarsanK/Glide
+        - generic "Newsletter, community discussions, and creator sprints" [ref=e734]:
+          - generic [ref=e735]:
+            - generic [ref=e736]:
+              - generic [ref=e737]:
+                - generic [ref=e738]: RELEASE DISPATCH
+                - generic [ref=e739]: 1× / MO
+              - paragraph [ref=e740]: Monthly Glide diff — releases, AST/MCP tips, zero spam.
+            - generic [ref=e741]:
+              - generic [aria-hidden] [ref=e742]:
+                - text: Website
+                - textbox [ref=e743]
+              - generic [ref=e744]:
+                - generic [ref=e745]: Email address for Monthly Glide diff
+                - textbox "Email address for Monthly Glide diff" [ref=e746]:
+                  - /placeholder: you@domain.com
+                - button "Subscribe" [ref=e747]
+          - generic [ref=e748]:
+            - generic [ref=e749]:
+              - generic [ref=e750]: COMMUNITY & CREATOR
+              - generic [ref=e751]: 2 SLOTS / MO
+            - paragraph [ref=e753]: Show what you edited or request a framework adapter in GitHub Discussions — or book a focused Glide setup & UI polish sprint directly with Srivarsan.
+            - generic [ref=e754]:
+              - link "Work with the creator (2 slots/mo) →" [ref=e755]:
+                - /url: /contact#sprint
+              - link "GitHub Discussions ↗" [ref=e756]:
+                - /url: https://github.com/SrivarsanK/Glide/discussions
+  - contentinfo [ref=e759]:
+    - generic [ref=e760]:
+      - generic [ref=e761]:
+        - link "Glide" [ref=e762]:
+          - /url: /
+          - img "Glide" [ref=e763]
+        - generic [ref=e764]: Open source · Apache 2.0
+        - generic [ref=e765]:
+          - text: By
+          - link "Srivarsan Kannan" [ref=e766]:
+            - /url: https://srivarsank.github.io/
+      - list [ref=e767]:
+        - listitem [ref=e768]:
+          - link "About" [ref=e769]:
+            - /url: /about
+        - listitem [ref=e770]:
+          - link "Install" [ref=e771]:
+            - /url: /install
+        - listitem [ref=e772]:
+          - link "Docs" [ref=e773]:
+            - /url: /docs
+        - listitem [ref=e774]:
+          - link "Compare" [ref=e775]:
+            - /url: /vs
+        - listitem [ref=e776]:
+          - link "Claude Code & MCP" [ref=e777]:
+            - /url: /for/claude-code-mcp
+        - listitem [ref=e778]:
+          - link "FAQ" [ref=e779]:
+            - /url: /faq
+        - listitem [ref=e780]:
+          - link "Contact & Contribute" [ref=e781]:
+            - /url: /contact
+        - listitem [ref=e782]:
+          - link "Work with the creator (2 slots/mo)" [ref=e783]:
+            - /url: /contact#sprint
+        - listitem [ref=e784]:
+          - link "GitHub" [ref=e785]:
+            - /url: https://github.com/SrivarsanK/Glide
+        - listitem [ref=e786]:
+          - link "Discussions" [ref=e787]:
+            - /url: https://github.com/SrivarsanK/Glide/discussions
+        - listitem [ref=e788]:
+          - link "npm" [ref=e789]:
+            - /url: https://www.npmjs.com/package/@srivarsank/glide
+        - listitem [ref=e790]:
+          - link "LinkedIn" [ref=e791]:
+            - /url: https://www.linkedin.com/in/ksrivarsan/
+        - listitem [ref=e792]:
+          - link "X" [ref=e793]:
+            - /url: https://x.com/KSrivarsan
+        - listitem [ref=e794]:
+          - link "Portfolio" [ref=e795]:
+            - /url: https://srivarsank.github.io/
+        - listitem [ref=e796]:
+          - link "Contributing" [ref=e797]:
+            - /url: https://github.com/SrivarsanK/Glide/blob/main/CONTRIBUTING.md
+  - status

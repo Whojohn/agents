@@ -1,0 +1,577 @@
+{
+ "analysis_version": 1,
+ "site_id": "A-next-prod-1",
+ "url": "https://jobs.netflix.com",
+ "group": "A",
+ "status": "ok",
+ "run3_status": "no_nav_link",
+ "runs": {
+  "run1": {
+   "page": {
+    "cls": {
+     "elements": 672,
+     "elements_with_class": 517,
+     "tokens_inst": 668,
+     "tokens_uniq": 209,
+     "hash_inst": 534,
+     "hash_inst_ratio": 0.7994011976047904,
+     "hash_uniq": 138,
+     "hash_uniq_ratio": 0.6602870813397129,
+     "library_inst": 0,
+     "library_inst_ratio": 0,
+     "library_uniq": 0,
+     "library_uniq_ratio": 0,
+     "atomic_inst": 4,
+     "atomic_inst_ratio": 0.005988023952095809,
+     "atomic_uniq": 2,
+     "atomic_uniq_ratio": 0.009569377990430622,
+     "semantic_inst": 130,
+     "semantic_inst_ratio": 0.19461077844311378,
+     "semantic_uniq": 69,
+     "semantic_uniq_ratio": 0.33014354066985646,
+     "subrules": {
+      "hash:cssmod-turbopack": 533,
+      "semantic:other": 130,
+      "atomic:tw-keyword": 3,
+      "atomic:tw-prefix-keyword": 1,
+      "hash:random-looking": 1
+     }
+    },
+    "id": {
+     "elements_with_id": 45,
+     "auto": 8,
+     "semantic": 37,
+     "auto_ratio": 0.17777777777777778,
+     "semantic_ratio": 0.8222222222222222,
+     "subrules": {
+      "semantic:other": 37,
+      "auto:4+digits": 8
+     }
+    },
+    "inter": {
+     "visible": 17,
+     "invisible": 89,
+     "standard": 17,
+     "fake_buttons": 0,
+     "ax_known": 17,
+     "ax_ignored": 0,
+     "ax_ignored_reasons": {},
+     "fake_ratio": 0,
+     "testid_ratio": 0,
+     "testid_ext_ratio": 0,
+     "named_ratio": 1,
+     "btnlink": 16,
+     "btnlink_nameless": 0,
+     "btnlink_nameless_ratio": 0,
+     "nameless_btnlink_of_interactive": 0,
+     "fake_generic": 0,
+     "fake_generic_ratio": 0,
+     "id_ratio": 0,
+     "nonauto_id_ratio": 0,
+     "nonhash_class_ratio": 0,
+     "semantic_class_ratio": 0,
+     "any_class_ratio": 0.6470588235294118,
+     "links": 8,
+     "link_href_ratio": 1,
+     "shadow_ratio": 0,
+     "namesrc_aria-label": 0,
+     "namesrc_aria-labelledby": 0,
+     "namesrc_contents": 0.9411764705882353,
+     "namesrc_title": 0,
+     "namesrc_alt": 0,
+     "namesrc_label": 0,
+     "namesrc_placeholder": 0.058823529411764705,
+     "namesrc_value/implicit": 0,
+     "namesrc_other": 0,
+     "namesrc_raw": {
+      "contents": 16,
+      "placeholder": 1
+     }
+    }
+   },
+   "skel": {
+    "cls": {
+     "elements": 19,
+     "elements_with_class": 19,
+     "tokens_inst": 24,
+     "tokens_uniq": 16,
+     "hash_inst": 23,
+     "hash_inst_ratio": 0.9583333333333334,
+     "hash_uniq": 15,
+     "hash_uniq_ratio": 0.9375,
+     "library_inst": 0,
+     "library_inst_ratio": 0,
+     "library_uniq": 0,
+     "library_uniq_ratio": 0,
+     "atomic_inst": 0,
+     "atomic_inst_ratio": 0,
+     "atomic_uniq": 0,
+     "atomic_uniq_ratio": 0,
+     "semantic_inst": 1,
+     "semantic_inst_ratio": 0.041666666666666664,
+     "semantic_uniq": 1,
+     "semantic_uniq_ratio": 0.0625,
+     "subrules": {
+      "hash:cssmod-turbopack": 23,
+      "semantic:other": 1
+     }
+    },
+    "id": {
+     "elements_with_id": 0,
+     "auto": 0,
+     "semantic": 0,
+     "auto_ratio": null,
+     "semantic_ratio": null,
+     "subrules": {}
+    },
+    "inter": {
+     "visible": 6,
+     "invisible": 2,
+     "standard": 6,
+     "fake_buttons": 0,
+     "ax_known": 6,
+     "ax_ignored": 0,
+     "ax_ignored_reasons": {},
+     "fake_ratio": 0,
+     "testid_ratio": 0,
+     "testid_ext_ratio": 0,
+     "named_ratio": 1,
+     "btnlink": 6,
+     "btnlink_nameless": 0,
+     "btnlink_nameless_ratio": 0,
+     "nameless_btnlink_of_interactive": 0,
+     "fake_generic": 0,
+     "fake_generic_ratio": 0,
+     "id_ratio": 0,
+     "nonauto_id_ratio": 0,
+     "nonhash_class_ratio": 0,
+     "semantic_class_ratio": 0,
+     "any_class_ratio": 1,
+     "links": 2,
+     "link_href_ratio": 1,
+     "shadow_ratio": 0,
+     "namesrc_aria-label": 0,
+     "namesrc_aria-labelledby": 0,
+     "namesrc_contents": 1,
+     "namesrc_title": 0,
+     "namesrc_alt": 0,
+     "namesrc_label": 0,
+     "namesrc_placeholder": 0,
+     "namesrc_value/implicit": 0,
+     "namesrc_other": 0,
+     "namesrc_raw": {
+      "contents": 6
+     }
+    }
+   },
+   "ax_method": "cdp",
+   "skeleton": {
+    "roots": [
+     {
+      "rule": "fallback:fixed-top-bar",
+      "tag": "div",
+      "c": "styles-module-scss-module__LMhtda__container",
+      "ic": 6
+     }
+    ],
+    "guards": [],
+    "rules": [
+     "fallback:fixed-top-bar"
+    ],
+    "interactive_share": 0.35294117647058826,
+    "elements": 19
+   },
+   "counts": {
+    "elements": 672,
+    "shadowRoots": 1,
+    "iframes": 1,
+    "svgInternalSkipped": 8,
+    "truncated": false,
+    "closedShadowHint": 0
+   },
+   "doc_h": 22215,
+   "meta": {
+    "networkidle_reached": true,
+    "http_status": 200,
+    "screenshot_mode": "viewport(doc_h>8000)",
+    "url_final": "https://jobs.netflix.com/",
+    "ax_missing": 0
+   }
+  },
+  "run2": {
+   "page": {
+    "cls": {
+     "elements": 672,
+     "elements_with_class": 517,
+     "tokens_inst": 668,
+     "tokens_uniq": 209,
+     "hash_inst": 534,
+     "hash_inst_ratio": 0.7994011976047904,
+     "hash_uniq": 138,
+     "hash_uniq_ratio": 0.6602870813397129,
+     "library_inst": 0,
+     "library_inst_ratio": 0,
+     "library_uniq": 0,
+     "library_uniq_ratio": 0,
+     "atomic_inst": 4,
+     "atomic_inst_ratio": 0.005988023952095809,
+     "atomic_uniq": 2,
+     "atomic_uniq_ratio": 0.009569377990430622,
+     "semantic_inst": 130,
+     "semantic_inst_ratio": 0.19461077844311378,
+     "semantic_uniq": 69,
+     "semantic_uniq_ratio": 0.33014354066985646,
+     "subrules": {
+      "hash:cssmod-turbopack": 533,
+      "semantic:other": 130,
+      "atomic:tw-keyword": 3,
+      "atomic:tw-prefix-keyword": 1,
+      "hash:random-looking": 1
+     }
+    },
+    "id": {
+     "elements_with_id": 45,
+     "auto": 8,
+     "semantic": 37,
+     "auto_ratio": 0.17777777777777778,
+     "semantic_ratio": 0.8222222222222222,
+     "subrules": {
+      "semantic:other": 37,
+      "auto:4+digits": 8
+     }
+    },
+    "inter": {
+     "visible": 17,
+     "invisible": 89,
+     "standard": 17,
+     "fake_buttons": 0,
+     "ax_known": 17,
+     "ax_ignored": 0,
+     "ax_ignored_reasons": {},
+     "fake_ratio": 0,
+     "testid_ratio": 0,
+     "testid_ext_ratio": 0,
+     "named_ratio": 1,
+     "btnlink": 16,
+     "btnlink_nameless": 0,
+     "btnlink_nameless_ratio": 0,
+     "nameless_btnlink_of_interactive": 0,
+     "fake_generic": 0,
+     "fake_generic_ratio": 0,
+     "id_ratio": 0,
+     "nonauto_id_ratio": 0,
+     "nonhash_class_ratio": 0,
+     "semantic_class_ratio": 0,
+     "any_class_ratio": 0.6470588235294118,
+     "links": 8,
+     "link_href_ratio": 1,
+     "shadow_ratio": 0,
+     "namesrc_aria-label": 0,
+     "namesrc_aria-labelledby": 0,
+     "namesrc_contents": 0.9411764705882353,
+     "namesrc_title": 0,
+     "namesrc_alt": 0,
+     "namesrc_label": 0,
+     "namesrc_placeholder": 0.058823529411764705,
+     "namesrc_value/implicit": 0,
+     "namesrc_other": 0,
+     "namesrc_raw": {
+      "contents": 16,
+      "placeholder": 1
+     }
+    }
+   },
+   "skel": {
+    "cls": {
+     "elements": 19,
+     "elements_with_class": 19,
+     "tokens_inst": 24,
+     "tokens_uniq": 16,
+     "hash_inst": 23,
+     "hash_inst_ratio": 0.9583333333333334,
+     "hash_uniq": 15,
+     "hash_uniq_ratio": 0.9375,
+     "library_inst": 0,
+     "library_inst_ratio": 0,
+     "library_uniq": 0,
+     "library_uniq_ratio": 0,
+     "atomic_inst": 0,
+     "atomic_inst_ratio": 0,
+     "atomic_uniq": 0,
+     "atomic_uniq_ratio": 0,
+     "semantic_inst": 1,
+     "semantic_inst_ratio": 0.041666666666666664,
+     "semantic_uniq": 1,
+     "semantic_uniq_ratio": 0.0625,
+     "subrules": {
+      "hash:cssmod-turbopack": 23,
+      "semantic:other": 1
+     }
+    },
+    "id": {
+     "elements_with_id": 0,
+     "auto": 0,
+     "semantic": 0,
+     "auto_ratio": null,
+     "semantic_ratio": null,
+     "subrules": {}
+    },
+    "inter": {
+     "visible": 6,
+     "invisible": 2,
+     "standard": 6,
+     "fake_buttons": 0,
+     "ax_known": 6,
+     "ax_ignored": 0,
+     "ax_ignored_reasons": {},
+     "fake_ratio": 0,
+     "testid_ratio": 0,
+     "testid_ext_ratio": 0,
+     "named_ratio": 1,
+     "btnlink": 6,
+     "btnlink_nameless": 0,
+     "btnlink_nameless_ratio": 0,
+     "nameless_btnlink_of_interactive": 0,
+     "fake_generic": 0,
+     "fake_generic_ratio": 0,
+     "id_ratio": 0,
+     "nonauto_id_ratio": 0,
+     "nonhash_class_ratio": 0,
+     "semantic_class_ratio": 0,
+     "any_class_ratio": 1,
+     "links": 2,
+     "link_href_ratio": 1,
+     "shadow_ratio": 0,
+     "namesrc_aria-label": 0,
+     "namesrc_aria-labelledby": 0,
+     "namesrc_contents": 1,
+     "namesrc_title": 0,
+     "namesrc_alt": 0,
+     "namesrc_label": 0,
+     "namesrc_placeholder": 0,
+     "namesrc_value/implicit": 0,
+     "namesrc_other": 0,
+     "namesrc_raw": {
+      "contents": 6
+     }
+    }
+   },
+   "ax_method": "cdp",
+   "skeleton": {
+    "roots": [
+     {
+      "rule": "fallback:fixed-top-bar",
+      "tag": "div",
+      "c": "styles-module-scss-module__LMhtda__container",
+      "ic": 6
+     }
+    ],
+    "guards": [],
+    "rules": [
+     "fallback:fixed-top-bar"
+    ],
+    "interactive_share": 0.35294117647058826,
+    "elements": 19
+   },
+   "counts": {
+    "elements": 672,
+    "shadowRoots": 1,
+    "iframes": 1,
+    "svgInternalSkipped": 8,
+    "truncated": false,
+    "closedShadowHint": 0
+   },
+   "doc_h": 22215,
+   "meta": {
+    "networkidle_reached": true,
+    "http_status": 200,
+    "screenshot_mode": "viewport(doc_h>8000)",
+    "url_final": "https://jobs.netflix.com/",
+    "ax_missing": 0
+   }
+  }
+ },
+ "tech": {
+  "techs": [
+   {
+    "id": "react",
+    "category": "framework",
+    "evidence": {
+     "fiber_nodes": 528,
+     "container_roots": 0,
+     "legacy_instance_nodes": 0,
+     "useid_formats": []
+    },
+    "version_hint": ">=17 (useId format not observed)",
+    "coverage": 0.786
+   },
+   {
+    "id": "nextjs",
+    "category": "meta-framework",
+    "evidence": {
+     "res_next": 87,
+     "__NEXT_DATA__": false,
+     "__next_f": true,
+     "id___next": 0
+    },
+    "router": "app",
+    "version": "16.3.8"
+   },
+   {
+    "id": "css-modules",
+    "category": "styling",
+    "evidence": {
+     "cssmod-turbopack": 533
+    }
+   },
+   {
+    "id": "sass/less",
+    "category": "styling",
+    "evidence": {},
+    "status": "undetectable"
+   }
+  ],
+  "tokenTotals": {
+   "total": 668,
+   "unique": 209,
+   "tailwindish": 4
+  },
+  "signals": []
+ },
+ "tech_run": "run1",
+ "class_ctx": {
+  "libs": [],
+  "atomicSite": false
+ },
+ "stability": {
+  "r1_r2": {
+   "skel_all": {
+    "n_a": 19,
+    "n_b": 19,
+    "matched": 19,
+    "align_ratio": 1,
+    "align_ratio_b": 1,
+    "ambiguous_ratio": 0.7368421052631579,
+    "id_change_rate": null,
+    "id_pairs": 0,
+    "class_elem_change_rate": 0,
+    "class_token_change_rate": 0,
+    "class_pairs": 19,
+    "aria_elem_change_rate": null,
+    "aria_attr_change_rate": null,
+    "aria_pairs": 0,
+    "data_elem_change_rate": 0,
+    "data_attr_change_rate": 0,
+    "data_pairs": 3,
+    "datav_elem_change_rate": null,
+    "datav_pairs": 0,
+    "name_change_rate": 0,
+    "name_pairs": 8,
+    "class_hash_token_change_rate": 0,
+    "class_hash_token_pairs": 23,
+    "class_library_token_change_rate": null,
+    "class_library_token_pairs": 0,
+    "class_atomic_token_change_rate": null,
+    "class_atomic_token_pairs": 0,
+    "class_semantic_token_change_rate": 0,
+    "class_semantic_token_pairs": 1,
+    "id_auto_change_rate": null,
+    "id_auto_pairs": 0,
+    "id_semantic_change_rate": null,
+    "id_semantic_pairs": 0,
+    "examples": []
+   },
+   "skel_inter": {
+    "n_a": 6,
+    "n_b": 6,
+    "matched": 6,
+    "align_ratio": 1,
+    "align_ratio_b": 1,
+    "ambiguous_ratio": 0,
+    "id_change_rate": null,
+    "id_pairs": 0,
+    "class_elem_change_rate": 0,
+    "class_token_change_rate": 0,
+    "class_pairs": 6,
+    "aria_elem_change_rate": null,
+    "aria_attr_change_rate": null,
+    "aria_pairs": 0,
+    "data_elem_change_rate": null,
+    "data_attr_change_rate": null,
+    "data_pairs": 0,
+    "datav_elem_change_rate": null,
+    "datav_pairs": 0,
+    "name_change_rate": 0,
+    "name_pairs": 6,
+    "class_hash_token_change_rate": 0,
+    "class_hash_token_pairs": 8,
+    "class_library_token_change_rate": null,
+    "class_library_token_pairs": 0,
+    "class_atomic_token_change_rate": null,
+    "class_atomic_token_pairs": 0,
+    "class_semantic_token_change_rate": null,
+    "class_semantic_token_pairs": 0,
+    "id_auto_change_rate": null,
+    "id_auto_pairs": 0,
+    "id_semantic_change_rate": null,
+    "id_semantic_pairs": 0,
+    "examples": []
+   },
+   "page_inter": {
+    "n_a": 17,
+    "n_b": 17,
+    "matched": 17,
+    "align_ratio": 1,
+    "align_ratio_b": 1,
+    "ambiguous_ratio": 0,
+    "id_change_rate": null,
+    "id_pairs": 0,
+    "class_elem_change_rate": 0,
+    "class_token_change_rate": 0,
+    "class_pairs": 11,
+    "aria_elem_change_rate": null,
+    "aria_attr_change_rate": null,
+    "aria_pairs": 0,
+    "data_elem_change_rate": null,
+    "data_attr_change_rate": null,
+    "data_pairs": 0,
+    "datav_elem_change_rate": null,
+    "datav_pairs": 0,
+    "name_change_rate": 0,
+    "name_pairs": 17,
+    "class_hash_token_change_rate": 0,
+    "class_hash_token_pairs": 14,
+    "class_library_token_change_rate": null,
+    "class_library_token_pairs": 0,
+    "class_atomic_token_change_rate": null,
+    "class_atomic_token_pairs": 0,
+    "class_semantic_token_change_rate": null,
+    "class_semantic_token_pairs": 0,
+    "id_auto_change_rate": null,
+    "id_auto_pairs": 0,
+    "id_semantic_change_rate": null,
+    "id_semantic_pairs": 0,
+    "examples": []
+   },
+   "aria_diff": {
+    "lines_a": 42,
+    "lines_b": 42,
+    "edits": 0,
+    "changed_line_ratio": 0
+   },
+   "ai_refs": {
+    "refs_a": 81,
+    "refs_b": 81,
+    "matched": 81,
+    "align_ratio": 1,
+    "same_ref_ratio": 1,
+    "interactive_refs_a": 17,
+    "interactive_matched": 17,
+    "interactive_align_ratio": 1,
+    "interactive_same_ref_ratio": 1,
+    "max_ref_a": 197,
+    "max_ref_b": 197
+   }
+  }
+ }
+}

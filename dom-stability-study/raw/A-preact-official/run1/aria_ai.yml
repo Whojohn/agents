@@ -1,0 +1,407 @@
+- generic [ref=e2]:
+  - banner [ref=e3]:
+    - link "We stand with Ukraine. Show your support 🇺🇦" [ref=e5] [cursor=pointer]:
+      - /url: https://u24.gov.ua/
+    - generic [ref=e7]:
+      - navigation "Main navigation" [ref=e8]:
+        - link "Tutorial" [ref=e9] [cursor=pointer]:
+          - /url: /tutorial
+        - link "Guide" [ref=e10] [cursor=pointer]:
+          - /url: /guide/v11/getting-started
+        - button "About ▼" [ref=e12] [cursor=pointer]
+        - link "Blog" [ref=e13] [cursor=pointer]:
+          - /url: /blog
+        - link "REPL" [ref=e14] [cursor=pointer]:
+          - /url: /repl
+      - button "Search" [ref=e16] [cursor=pointer]
+      - generic [ref=e19]:
+        - link "v11.3.0" [ref=e20] [cursor=pointer]:
+          - /url: https://github.com/preactjs/preact/releases/tag/11.3.0
+        - link "Browse the code on GitHub" [ref=e21] [cursor=pointer]:
+          - /url: https://github.com/preactjs/preact
+        - link "Follow us on Twitter" [ref=e24] [cursor=pointer]:
+          - /url: https://twitter.com/preactjs
+        - link "Follow us on Bluesky" [ref=e27] [cursor=pointer]:
+          - /url: https://bsky.app/profile/preactjs.com
+        - link "Chat with us on Slack" [ref=e30] [cursor=pointer]:
+          - /url: http://chat.preactjs.com/
+      - button "Select your language" [ref=e35] [cursor=pointer]: ▼
+    - link [ref=e38] [cursor=pointer]:
+      - /url: https://opencollective.com/preact
+      - generic [ref=e39]: HelpSupport Us
+  - main [ref=e41]:
+    - generic [ref=e45]:
+      - generic [ref=e47]:
+        - generic [ref=e50]:
+          - heading [level=1] [ref=e51]:
+            - img "Preact" [ref=e52]
+          - paragraph [ref=e58]: Fast 3kB alternative to React with the same modern API
+          - paragraph [ref=e59]:
+            - link "Get Started" [ref=e60] [cursor=pointer]:
+              - /url: /guide/v11/getting-started
+            - link "Switch to Preact" [ref=e61] [cursor=pointer]:
+              - /url: /guide/v11/getting-started#aliasing-react-to-preact
+        - code [ref=e64]:
+          - text: "function Counter() { const [value, setValue] = useState(0); return ("
+          - generic [ref=e65]:
+            - generic [ref=e66]: <
+            - text: ">"
+          - generic [ref=e67]:
+            - generic [ref=e68]: <div
+            - text: ">"
+          - text: "Counter: {value}"
+          - generic [ref=e69]:
+            - generic [ref=e70]: </div
+            - text: ">"
+          - generic [ref=e71]:
+            - generic [ref=e72]: <button
+            - text: onClick
+            - generic [ref=e73]: "={() => setValue(value + 1)}"
+            - text: ">"
+          - text: Increment
+          - generic [ref=e74]:
+            - generic [ref=e75]: </button
+            - text: ">"
+          - generic [ref=e76]:
+            - generic [ref=e77]: <button
+            - text: onClick
+            - generic [ref=e78]: "={() => setValue(value - 1)}"
+            - text: ">"
+          - text: Decrement
+          - generic [ref=e79]:
+            - generic [ref=e80]: </button
+            - text: ">"
+          - generic [ref=e81]:
+            - generic [ref=e82]: </
+            - text: ">"
+          - text: "); }"
+        - generic [ref=e83]:
+          - paragraph [ref=e84]:
+            - text: Proudly
+            - link "sponsored by:" [ref=e85] [cursor=pointer]:
+              - /url: https://opencollective.com/preact
+          - list [ref=e86]:
+            - listitem [ref=e87]:
+              - link "Chrome Frameworks Fund" [ref=e88] [cursor=pointer]:
+                - /url: https://opencollective.com/2021-frameworks-fund
+            - listitem [ref=e91]:
+              - link "Trivago" [ref=e92] [cursor=pointer]:
+                - /url: https://tech.trivago.com/categories/open-source/
+            - listitem [ref=e95]:
+              - link "Deno" [ref=e96] [cursor=pointer]:
+                - /url: https://deno.com
+            - listitem [ref=e99]:
+              - link "Songsterr" [ref=e100] [cursor=pointer]:
+                - /url: https://songsterr.com
+            - listitem [ref=e103]:
+              - link "loveholidays" [ref=e104] [cursor=pointer]:
+                - /url: https://tech.loveholidays.com
+            - listitem [ref=e107]:
+              - link "lynx" [ref=e108] [cursor=pointer]:
+                - /url: https://lynxjs.org/
+        - heading "A different kind of library" [level=2] [ref=e112]
+        - generic [ref=e113]:
+          - img "metal" [ref=e114]
+          - generic [ref=e115]:
+            - heading "Closer to the DOM" [level=3] [ref=e116]
+            - paragraph [ref=e117]: Preact provides the thinnest possible Virtual DOM abstraction on top of the DOM. It builds on stable platform features, registers real event handlers and plays nicely with other libraries.
+            - paragraph [ref=e118]: Preact can be used directly in the browser without any transpilation steps.
+        - generic [ref=e119]:
+          - img "size" [ref=e120]
+          - generic [ref=e121]:
+            - heading "Small Size" [level=3] [ref=e122]
+            - paragraph [ref=e123]:
+              - text: "Most UI frameworks are large enough to be the majority of an app's JavaScript size. Preact is different: it's small enough that"
+              - emphasis [ref=e124]: your code
+              - text: is the largest part of your application.
+            - paragraph [ref=e125]: That means less JavaScript to download, parse and execute - leaving more time for your code, so you can build an experience you define without fighting to keep a framework under control.
+        - generic [ref=e126]:
+          - img "performance" [ref=e127]
+          - generic [ref=e128]:
+            - heading "Big Performance" [level=3] [ref=e129]
+            - paragraph [ref=e130]: Preact is fast, and not just because of its size. It's one of the fastest Virtual DOM libraries out there, thanks to a simple and predictable diff implementation.
+            - paragraph [ref=e131]: We automatically batch updates and tune Preact to the extreme when it comes to performance. We work closely with browser engineers to get the maximum performance possible out of Preact.
+        - generic [ref=e132]:
+          - img "portable" [ref=e133]
+          - generic [ref=e134]:
+            - heading "Portable & Embeddable" [level=3] [ref=e135]
+            - paragraph [ref=e136]: Preact's tiny footprint means you can take the powerful Virtual DOM Component paradigm to new places it couldn't otherwise go.
+            - paragraph [ref=e137]: Use Preact to build parts of an app without complex integration. Embed Preact into a widget and apply the same tools and techniques that you would to build a full app.
+        - generic [ref=e138]:
+          - img "productive" [ref=e139]
+          - generic [ref=e140]:
+            - heading "Instantly Productive" [level=3] [ref=e141]
+            - paragraph [ref=e142]: "Lightweight is a lot more fun when you don't have to sacrifice productivity to get there. Preact gets you productive right away. It even has a few bonus features:"
+            - list [ref=e143]:
+              - listitem [ref=e144]:
+                - code [ref=e145]: props
+                - text: ","
+                - code [ref=e146]: state
+                - text: and
+                - code [ref=e147]: context
+                - text: are passed to
+                - code [ref=e148]: render()
+              - listitem [ref=e149]:
+                - text: Use standard HTML attributes like
+                - code [ref=e150]: class
+                - text: and
+                - code [ref=e151]: for
+        - generic [ref=e152]:
+          - img "compatible" [ref=e153]
+          - generic [ref=e154]:
+            - heading "Ecosystem Compatible" [level=3] [ref=e155]
+            - paragraph [ref=e156]: Virtual DOM Components make it easy to share reusable things - everything from buttons to data providers. Preact's design means you can seamlessly use thousands of Components available in the React ecosystem.
+            - paragraph [ref=e157]:
+              - text: Adding a simple
+              - link "preact/compat" [ref=e158] [cursor=pointer]:
+                - /url: /guide/v11/getting-started#aliasing-react-to-preact
+              - text: alias to your bundler provides a compatibility layer that enables even the most complex React components to be used in your application.
+        - heading "See it in action!" [level=2] [ref=e160]
+        - generic [ref=e161]:
+          - generic [ref=e162]:
+            - heading "Todo List" [level=3] [ref=e163]
+            - generic [ref=e164]:
+              - code [ref=e166]:
+                - text: "export default class TodoList extends Component { state = { todos: [], text: \"\" }; setText = (e) => { this.setState({ text: e.currentTarget.value }); }; addTodo = () => { let { todos, text } = this.state; todos = todos.concat({ text }); this.setState({ todos, text: \"\" }); }; render("
+                - generic [ref=e167]: "{}, { todos, text }"
+                - text: ") { return ("
+                - generic [ref=e168]:
+                  - generic [ref=e169]: <form
+                  - text: onSubmit
+                  - generic [ref=e170]: "={this.addTodo}"
+                  - text: action
+                  - generic [ref=e171]: ="javascript:"
+                  - text: ">"
+                - generic [ref=e172]:
+                  - generic [ref=e173]: <label
+                  - text: ">"
+                - generic [ref=e174]:
+                  - generic [ref=e175]: <span
+                  - text: ">"
+                - text: Add Todo
+                - generic [ref=e176]:
+                  - generic [ref=e177]: </span
+                  - text: ">"
+                - generic [ref=e178]:
+                  - generic [ref=e179]: <input
+                  - text: value
+                  - generic [ref=e180]: "={text}"
+                  - text: onInput
+                  - generic [ref=e181]: "={this.setText}"
+                  - text: />
+                - generic [ref=e182]:
+                  - generic [ref=e183]: </label
+                  - text: ">"
+                - generic [ref=e184]:
+                  - generic [ref=e185]: <button
+                  - text: type
+                  - generic [ref=e186]: ="submit"
+                  - text: ">"
+                - text: Add
+                - generic [ref=e187]:
+                  - generic [ref=e188]: </button
+                  - text: ">"
+                - generic [ref=e189]:
+                  - generic [ref=e190]: <ul
+                  - text: ">"
+                - text: "{todos.map((todo) => ("
+                - generic [ref=e191]:
+                  - generic [ref=e192]: <li
+                  - text: ">"
+                - text: "{todo.text}"
+                - generic [ref=e193]:
+                  - generic [ref=e194]: </li
+                  - text: ">"
+                - text: "))}"
+                - generic [ref=e195]:
+                  - generic [ref=e196]: </ul
+                  - text: ">"
+                - generic [ref=e197]:
+                  - generic [ref=e198]: </form
+                  - text: ">"
+                - text: "); } }"
+              - link "Run in REPL" [ref=e199] [cursor=pointer]:
+                - /url: /repl?code=aW1wb3J0IHsgQ29tcG9uZW50LCByZW5kZXIgfSBmcm9tICJwcmVhY3QiOwoKZXhwb3J0IGRlZmF1bHQgY2xhc3MgVG9kb0xpc3QgZXh0ZW5kcyBDb21wb25lbnQgewoJc3RhdGUgPSB7IHRvZG9zOiBbXSwgdGV4dDogIiIgfTsKCglzZXRUZXh0ID0gKGUpID0%2BIHsKCQl0aGlzLnNldFN0YXRlKHsgdGV4dDogZS5jdXJyZW50VGFyZ2V0LnZhbHVlIH0pOwoJfTsKCglhZGRUb2RvID0gKCkgPT4gewoJCWxldCB7IHRvZG9zLCB0ZXh0IH0gPSB0aGlzLnN0YXRlOwoJCXRvZG9zID0gdG9kb3MuY29uY2F0KHsgdGV4dCB9KTsKCQl0aGlzLnNldFN0YXRlKHsgdG9kb3MsIHRleHQ6ICIiIH0pOwoJfTsKCglyZW5kZXIoe30sIHsgdG9kb3MsIHRleHQgfSkgewoJCXJldHVybiAoCgkJCTxmb3JtIG9uU3VibWl0PXt0aGlzLmFkZFRvZG99IGFjdGlvbj0iamF2YXNjcmlwdDoiPgoJCQkJPGxhYmVsPgoJCQkJCTxzcGFuPkFkZCBUb2RvPC9zcGFuPgoJCQkJCTxpbnB1dCB2YWx1ZT17dGV4dH0gb25JbnB1dD17dGhpcy5zZXRUZXh0fSAvPgoJCQkJPC9sYWJlbD4KCQkJCTxidXR0b24gdHlwZT0ic3VibWl0Ij5BZGQ8L2J1dHRvbj4KCQkJCTx1bD4KCQkJCQl7dG9kb3MubWFwKCh0b2RvKSA9PiAoCgkJCQkJCTxsaT57dG9kby50ZXh0fTwvbGk%2BCgkJCQkJKSl9CgkJCQk8L3VsPgoJCQk8L2Zvcm0%2BCgkJKTsKCX0KfQoKcmVuZGVyKDxUb2RvTGlzdCAvPiwgZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoImFwcCIpKTsK
+          - generic [ref=e200]:
+            - heading "Running Example" [level=3] [ref=e201]
+            - code [ref=e204]:
+              - text: import TodoList from './todo-list'; render(
+              - generic [ref=e205]:
+                - generic [ref=e206]: <TodoList
+                - text: />
+              - text: ", document.body);"
+            - generic [ref=e208]:
+              - generic [ref=e209]:
+                - generic [ref=e210]: Add Todo
+                - textbox "Add Todo" [ref=e211]
+              - button "Add" [ref=e212]
+              - list
+        - generic [ref=e213]:
+          - generic [ref=e214]:
+            - heading "Fetch GitHub Repos" [level=3] [ref=e215]
+            - generic [ref=e216]:
+              - code [ref=e218]:
+                - text: const compare = (
+                - generic [ref=e219]: a, b
+                - text: ") => (a.stargazers_count < b.stargazers_count ? 1 : -1); export default function GitHubRepos("
+                - generic [ref=e220]: "{ org }"
+                - text: ") { const [items, setItems] = useState([]); useEffect(() => { fetch("
+                - generic [ref=e221]:
+                  - text: "`https://api.github.com/orgs/"
+                  - generic [ref=e222]: "${org}"
+                  - text: "/repos`"
+                - text: ") .then((res) => res.json()) .then((repos) => setItems(repos.sort(compare).slice(0, 5)) ); }, []); return ("
+                - generic [ref=e223]:
+                  - generic [ref=e224]: <div
+                  - text: ">"
+                - generic [ref=e225]:
+                  - generic [ref=e226]: <h1
+                  - text: class
+                  - generic [ref=e227]: ="repo-list-header"
+                  - text: ">"
+                - text: Preact Repositories
+                - generic [ref=e228]:
+                  - generic [ref=e229]: </h1
+                  - text: ">"
+                - generic [ref=e230]:
+                  - generic [ref=e231]: <div
+                  - text: ">"
+                - text: "{items.map((result) => ("
+                - generic [ref=e232]:
+                  - generic [ref=e233]: <Result
+                  - generic [ref=e234]: "{...result}"
+                  - text: />
+                - text: "))}"
+                - generic [ref=e235]:
+                  - generic [ref=e236]: </div
+                  - text: ">"
+                - generic [ref=e237]:
+                  - generic [ref=e238]: </div
+                  - text: ">"
+                - text: "); } function Result(result) { return ("
+                - generic [ref=e239]:
+                  - generic [ref=e240]: <div
+                  - text: class
+                  - generic [ref=e241]: ="repo-list-item"
+                  - text: ">"
+                - generic [ref=e242]:
+                  - generic [ref=e243]: <div
+                  - text: ">"
+                - generic [ref=e244]:
+                  - generic [ref=e245]: <a
+                  - text: href
+                  - generic [ref=e246]: "={result.html_url}"
+                  - text: target
+                  - generic [ref=e247]: ="_blank"
+                  - text: rel
+                  - generic [ref=e248]: ="noopener noreferrer"
+                  - text: ">"
+                - text: "{result.full_name}"
+                - generic [ref=e249]:
+                  - generic [ref=e250]: </a
+                  - text: ">"
+                - text: "{\" - \"}"
+                - generic [ref=e251]:
+                  - generic [ref=e252]: <strong
+                  - text: ">"
+                - text: "⭐️{result.stargazers_count.toLocaleString()}"
+                - generic [ref=e253]:
+                  - generic [ref=e254]: </strong
+                  - text: ">"
+                - generic [ref=e255]:
+                  - generic [ref=e256]: </div
+                  - text: ">"
+                - generic [ref=e257]:
+                  - generic [ref=e258]: <p
+                  - text: ">"
+                - text: "{result.description}"
+                - generic [ref=e259]:
+                  - generic [ref=e260]: </p
+                  - text: ">"
+                - generic [ref=e261]:
+                  - generic [ref=e262]: </div
+                  - text: ">"
+                - text: "); }"
+              - link "Run in REPL" [ref=e263] [cursor=pointer]:
+                - /url: /repl?code=aW1wb3J0IHsgcmVuZGVyIH0gZnJvbSAicHJlYWN0IjsKaW1wb3J0IHsgdXNlU3RhdGUsIHVzZUVmZmVjdCB9IGZyb20gInByZWFjdC9ob29rcyI7Cgpjb25zdCBjb21wYXJlID0gKGEsIGIpID0%2BCgkoYS5zdGFyZ2F6ZXJzX2NvdW50IDwgYi5zdGFyZ2F6ZXJzX2NvdW50ID8gMSA6IC0xKTsKCmV4cG9ydCBkZWZhdWx0IGZ1bmN0aW9uIEdpdEh1YlJlcG9zKHsgb3JnIH0pIHsKCWNvbnN0IFtpdGVtcywgc2V0SXRlbXNdID0gdXNlU3RhdGUoW10pOwoKCXVzZUVmZmVjdCgoKSA9PiB7CgkJZmV0Y2goYGh0dHBzOi8vYXBpLmdpdGh1Yi5jb20vb3Jncy8ke29yZ30vcmVwb3NgKQoJCQkudGhlbigocmVzKSA9PiByZXMuanNvbigpKQoJCQkudGhlbigocmVwb3MpID0%2BCgkJCQlzZXRJdGVtcyhyZXBvcy5zb3J0KGNvbXBhcmUpLnNsaWNlKDAsIDUpKQoJCQkpOwoJfSwgW10pOwoKCXJldHVybiAoCgkJPGRpdj4KCQkJPGgxIGNsYXNzPSJyZXBvLWxpc3QtaGVhZGVyIj4KCQkJCVByZWFjdCBSZXBvc2l0b3JpZXMKCQkJPC9oMT4KCQkJPGRpdj4KCQkJCXtpdGVtcy5tYXAoKHJlc3VsdCkgPT4gKAoJCQkJCTxSZXN1bHQgey4uLnJlc3VsdH0gLz4KCQkJCSkpfQoJCQk8L2Rpdj4KCQk8L2Rpdj4KCSk7Cn0KCmZ1bmN0aW9uIFJlc3VsdChyZXN1bHQpIHsKCXJldHVybiAoCgkJPGRpdiBjbGFzcz0icmVwby1saXN0LWl0ZW0iPgoJCQk8ZGl2PgoJCQkJPGEKCQkJCQlocmVmPXtyZXN1bHQuaHRtbF91cmx9CgkJCQkJdGFyZ2V0PSJfYmxhbmsiCgkJCQkJcmVsPSJub29wZW5lciBub3JlZmVycmVyIgoJCQkJPgoJCQkJCXtyZXN1bHQuZnVsbF9uYW1lfQoJCQkJPC9hPgoJCQkJeyIgLSAifQoJCQkJPHN0cm9uZz4KCQkJCQnirZDvuI97cmVzdWx0LnN0YXJnYXplcnNfY291bnQudG9Mb2NhbGVTdHJpbmcoKX0KCQkJCTwvc3Ryb25nPgoJCQk8L2Rpdj4KCQkJPHA%2Be3Jlc3VsdC5kZXNjcmlwdGlvbn08L3A%2BCgkJPC9kaXY%2BCgkpOwp9CgpyZW5kZXIoPEdpdEh1YlJlcG9zIG9yZz0icHJlYWN0anMiIC8%2BLCBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgiYXBwIikpOwo%3D
+          - generic [ref=e264]:
+            - heading "Running Example" [level=3] [ref=e265]
+            - code [ref=e268]:
+              - text: import GitHubRepos from './github-repos'; render(
+              - generic [ref=e269]:
+                - generic [ref=e270]: <GitHubRepos
+                - text: org
+                - generic [ref=e271]: ="preactjs"
+                - text: />
+              - text: ", document.body );"
+            - generic [ref=e273]:
+              - paragraph [ref=e274]: Preact Repositories
+              - generic [ref=e275]:
+                - generic [ref=e276]:
+                  - generic [ref=e277]:
+                    - link "preactjs/preact" [ref=e278] [cursor=pointer]:
+                      - /url: https://github.com/preactjs/preact
+                    - text: "-"
+                    - strong [ref=e279]: ⭐️39,043
+                  - paragraph [ref=e280]: ⚛️ Fast 3kB React alternative with the same modern API. Components & Virtual DOM.
+                - generic [ref=e281]:
+                  - generic [ref=e282]:
+                    - link "preactjs/wmr" [ref=e283] [cursor=pointer]:
+                      - /url: https://github.com/preactjs/wmr
+                    - text: "-"
+                    - strong [ref=e284]: ⭐️4,903
+                  - paragraph [ref=e285]: 👩‍🚀 The tiny all-in-one development tool for modern web apps.
+                - generic [ref=e286]:
+                  - generic [ref=e287]:
+                    - link "preactjs/preact-cli" [ref=e288] [cursor=pointer]:
+                      - /url: https://github.com/preactjs/preact-cli
+                    - text: "-"
+                    - strong [ref=e289]: ⭐️4,652
+                  - paragraph [ref=e290]: 😺 Your next Preact PWA starts in 30 seconds.
+                - generic [ref=e291]:
+                  - generic [ref=e292]:
+                    - link "preactjs/signals" [ref=e293] [cursor=pointer]:
+                      - /url: https://github.com/preactjs/signals
+                    - text: "-"
+                    - strong [ref=e294]: ⭐️4,508
+                  - paragraph [ref=e295]: Manage state with style in every framework
+                - generic [ref=e296]:
+                  - generic [ref=e297]:
+                    - link "preactjs/preact-router" [ref=e298] [cursor=pointer]:
+                      - /url: https://github.com/preactjs/preact-router
+                    - text: "-"
+                    - strong [ref=e299]: ⭐️1,053
+                  - paragraph [ref=e300]: ":earth_americas: URL router for Preact."
+        - heading "Ready to dive in?" [level=2] [ref=e302]
+        - generic [ref=e303]:
+          - paragraph [ref=e304]: We've got separate guides based on whether you have experience with React. Pick the guide that works best for you!
+          - paragraph [ref=e305]:
+            - link "Get Started" [ref=e306] [cursor=pointer]:
+              - /url: /guide/v11/getting-started
+            - link "Switch to Preact" [ref=e307] [cursor=pointer]:
+              - /url: /guide/v11/getting-started#aliasing-react-to-preact
+      - generic [ref=e309]:
+        - paragraph [ref=e310]:
+          - generic [ref=e311]:
+            - text: "Language:"
+            - 'combobox "Language: ?lang=en" [ref=e312]':
+              - option "English" [selected]
+              - option "German"
+              - option "Spanish"
+              - option "French"
+              - option "Italian"
+              - option "Japanese"
+              - option "Korean"
+              - option "Brazilian Portuguese"
+              - option "Русский"
+              - option "Turkish"
+              - option "简体中文"
+            - code [ref=e313]: "?lang=en"
+        - paragraph [ref=e314]:
+          - text: Built by a bunch of
+          - link "lovely people" [ref=e315] [cursor=pointer]:
+            - /url: https://github.com/preactjs/preact/graphs/contributors
+          - text: like
+          - link "@amilajack" [ref=e316] [cursor=pointer]:
+            - /url: https://github.com/amilajack
+          - text: .

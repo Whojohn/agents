@@ -1,0 +1,312 @@
+- link "Skip to content":
+  - /url: "#main"
+- banner:
+  - navigation "Primary":
+    - link "Glide":
+      - /url: /
+      - img "Glide"
+    - list:
+      - listitem:
+        - link "Home":
+          - /url: /
+      - listitem:
+        - link "About":
+          - /url: /about
+      - listitem:
+        - link "Install":
+          - /url: /install
+      - listitem:
+        - link "Docs":
+          - /url: /docs
+      - listitem:
+        - link "FAQ":
+          - /url: /faq
+      - listitem:
+        - link "Contact":
+          - /url: /contact
+      - listitem:
+        - link "Discussions":
+          - /url: https://github.com/SrivarsanK/Glide/discussions
+    - link "Srivarsan Kannan on LinkedIn":
+      - /url: https://www.linkedin.com/in/ksrivarsan/
+    - link "Srivarsan Kannan on X":
+      - /url: https://x.com/KSrivarsan
+    - link "Star SrivarsanK/Glide on GitHub (230 stars)":
+      - /url: https://github.com/SrivarsanK/Glide
+      - text: Star 230
+- main:
+  - navigation "Sections of this page":
+    - list:
+      - listitem:
+        - link "01 Hero":
+          - /url: "#hero"
+          - text: Hero
+      - listitem:
+        - link "02 Edits":
+          - /url: "#safe-edits"
+          - text: Edits
+      - listitem:
+        - link "03 Studio":
+          - /url: "#workspace"
+          - text: Studio
+      - listitem:
+        - link "04 Guard":
+          - /url: "#architecture"
+          - text: Guard
+      - listitem:
+        - link "05 MCP":
+          - /url: "#agents"
+          - text: MCP
+      - listitem:
+        - link "06 Next":
+          - /url: "#next"
+          - text: Next
+      - listitem:
+        - link "07 FAQ":
+          - /url: "#faq"
+          - text: FAQ
+      - listitem:
+        - link "08 Ship":
+          - /url: "#ship"
+          - text: Ship
+  - region "EDIT LIVE PAGES. SHIP REAL SOURC E .":
+    - text: ✦ V3.1 · 1PX VISUAL CONTROL · 0MS EXPORT ✦ FROZEN ARTBOARDS + LIVE PREVIEW ✦ OPEN SOURCE · APACHE 2.0
+    - heading "EDIT LIVE PAGES. SHIP REAL SOURC E ." [level=1]
+    - paragraph: Select any element on your running Vite or Next.js app, adjust layout, type, or tokens visually, and land one atomic AST diff straight in code.
+    - button "Copy npm install -D @srivarsank/glide": npm install -D @srivarsank/glide
+    - button "Copy install"
+    - button "Watch 2:22 walkthrough"
+    - link "Contribute":
+      - /url: /contact#contribute
+    - tablist "Hero preview mode":
+      - tab "Intro film" [selected]
+      - tab "Live editor"
+      - tab "Canvas still"
+    - text: Mockup to live source in 10 s
+    - button "Pause video" [pressed]
+    - complementary "Hero.tsx atomic source diff preview":
+      - text: Hero.tsx:10
+      - button "Copy Hero.tsx code"
+      - code: <section className="mx-auto max-w-3xl"> <h1 className=" mt-6 text-6xl font-semibold - text-zinc-600 + text-emerald-400 "> Notes your whole team can find. </h1> </section>
+      - img "ATOMIC RENAME"
+      - group "Preview Tailwind class write-back":
+        - button "emerald-400" [pressed]
+        - button "amber-400"
+        - button "rose-400"
+  - region "End the DevTools-to-editor loop.":
+    - button "One click edits real JSX"
+    - heading "End the DevTools-to-editor loop." [level=2]
+    - paragraph: Inspect, guess a Tailwind class, tab back to VS Code, wait for HMR, repeat twenty times. Watch Glide click a live element and rewrite real TSX in one shot.
+    - strong: 1 click
+    - text: → 1 AST diff
+    - strong: "0"
+    - text: reformat drift
+    - strong: 0 bytes
+    - text: on unsafe edits 01 · COLOR TOKEN App.tsx:24 0:00 / 0:24
+    - group "Video chapter timeline":
+      - button "Jump to 0:00 Color token"
+      - button "Jump to 0:08 Exact class"
+      - button "Jump to 0:13 Component scope"
+      - button "Jump to 0:18 Layout & safe refusal"
+    - text: 1 TOKEN SWAPPED Click a swatch, rewrite one Tailwind class
+    - button "Next chapter": Next beat →
+    - button "Play video"
+    - text: WHAT EVERY SECOND DELIVERS Click any beat to scrub
+    - group "Watch the code chapters":
+      - button "0:00 Color token 1 TOKEN SWAPPED"
+      - paragraph: Updates only text-brand-500 on <h1> in App.tsx. No inline style dump.
+      - text: App.tsx:24 1 token swapped · 0 reformats
+      - code: <h1 className="mt-4 text-5xl md:text-6xl font-bold tracking-tight - text-slate-900">Building Glide.</h1> + text-brand-500">Building Glide.</h1>
+      - paragraph: Spliced directly into className — siblings and layout classes untouched.
+      - button "0:08 Exact class App.tsx:24"
+      - paragraph: Rewrites only md:text-7xl; text-5xl, font-bold, and comments stay intact.
+      - button "0:13 Component scope Button.tsx:18"
+      - paragraph: Pick this instance, component definition, or the cva size.lg variant.
+      - button "0:18 Layout & safe refusal App.tsx:25"
+      - paragraph: Writes left-[48px] cleanly, then blocks multi-node text edits before disk write.
+    - text: File · Line · Col
+    - term: Exact targeting
+    - definition: Stamps exact source span and JSX node hash before every write.
+    - text: 0 reformats
+    - term: Zero-drift splice
+    - definition: "Replaces only the edited token; quotes, comments, and md: prefixes stay."
+    - text: cn · clsx · cva
+    - term: Class expressions
+    - definition: Edits helper calls, variants, and static template strings natively.
+    - text: SHA-256 · 127.0.0.1
+    - term: Refusal & loopback
+    - definition: Blocks stale files and ambiguous targets with session-token isolation.
+  - region "One window. Every screen. Real source.":
+    - heading "One window. Every screen. Real source." [level=2]
+    - paragraph: Your app stays running on localhost. Freeze the artboard so motion holds still, line up four breakpoints across 55 Figma frame presets, drop assets from the 42px 8-bit rail, toggle Carbon Obsidian Dark or Daylight Ash Light themes, and watch the live AST diff before you commit.
+    - button "Live localhost artboards and diffs"
+    - text: STEP 01 / 04
+    - tablist "Four steps inside a real Glide edit":
+      - tab "01 Freeze & click Hold the animation still. Click the real <h1>. Entrances and hover states refuse to sit still on a live site. Toggle Live in the 40px topbar to run real scroll, hover, and clicks in the Live Preview panel on the right — while the frozen Hero.tsx:32 artboard stays steady on the left. ✦ Hero.tsx:32 locked · Live Preview running" [selected]
+      - tab "02 4 breakpoints Fix mobile without breaking desktop."
+      - tab "03 Assets & code Drop the asset. Inspect the exact AST lines."
+      - tab "04 Stage & ship Review Staged diffs, open a PR, or hand off to AI."
+      - button "← Prev" [disabled]
+      - 'button "Next: Check 4 breakpoints →"'
+    - tabpanel "01 Freeze & click Hold the animation still. Click the real <h1>. Entrances and hover states refuse to sit still on a live site. Toggle Live in the 40px topbar to run real scroll, hover, and clicks in the Live Preview panel on the right — while the frozen Hero.tsx:32 artboard stays steady on the left. ✦ Hero.tsx:32 locked · Live Preview running":
+      - text: 01 · FREEZE & CLICK Hero.tsx:32 locked · Live Preview running
+      - img "Glide v3.1 Hybrid Studio with outburst callouts highlighting the frozen Hero.tsx:32 artboard selection beside the unfrozen Live Preview panel, 40px topbar, 42px 8-bit icon rail, and Design/Code/Tokens inspector"
+  - region "Refuses what it can't edit cleanly.":
+    - heading "Refuses what it can't edit cleanly." [level=2]
+    - paragraph: Visual editors lose trust the second they reformat a file or overwrite dynamic logic. Test a real transaction below — watch Glide pass every check or halt with zero bytes written.
+    - button "Refuses unsafe dynamic bindings"
+    - tablist "Test Glide write-guard scenarios":
+      - tab "Static Tailwind edit" [selected]
+      - tab "Edited in VS Code"
+      - 'tab "Dynamic {...spread}"'
+      - tab "Conditional ternary"
+    - button "Replay transaction trace": ↻ Replay
+    - list "Glide 4-stage transaction verification pipeline":
+      - listitem:
+        - text: 01 PASS
+        - heading "Session trust" [level=3]
+        - code: 127.0.0.1 + token
+        - paragraph: Loopback Host & Origin verified.
+      - listitem:
+        - text: 02 PASS
+        - heading "Digest & hash" [level=3]
+        - code: sha256:9f2a…
+        - paragraph: Disk SHA-256 & JSX hash match.
+      - listitem:
+        - text: 03 PASS
+        - heading "Exact AST span" [level=3]
+        - code: Recast / Template
+        - paragraph: Single static className isolated.
+      - listitem:
+        - text: 04 PASS
+        - heading "Atomic write" [level=3]
+        - code: temp + rename
+        - paragraph: Committed cleanly; HMR updated.
+    - text: INPUT · SELECTED SOURCE
+    - code: src/components/Button.tsx:14
+    - paragraph: "Set fill to #38bdf8 on <button>"
+    - code: // Primary CTA button <button className="px-4 py-2 bg-slate-800 hover:bg-slate-700"> Start for free </button>
+    - text: COMMITTED · ATOMIC RENAME 11ms · 1 class swapped
+    - code: "// Primary CTA button - <button className=\"px-4 py-2 bg-slate-800 hover:bg-slate-700\"> + <button className=\"px-4 py-2 bg-sky-400 hover:bg-slate-700\"> → Padding, hover: variant, and comments left untouched."
+  - region "Stop describing pixels to your AI.":
+    - heading "Stop describing pixels to your AI." [level=2]
+    - paragraph: Quit pasting screenshots and typing "tighten the third card." Click the element on canvas and let Claude Code, Cursor, Codex, or Antigravity inspect the exact file, line, and styles over 18 MCP tools.
+    - link "Set up skills & MCP":
+      - /url: /install#agent-setup
+    - link "See all 18 tools":
+      - /url: /docs/agents#mcp-server
+    - button "18 MCP tools ready for agents"
+    - complementary "Glide MCP tool call example":
+      - text: glide mcp
+      - button "Copy Glide MCP tool example"
+      - code: "get_selection() node: \"src/Hero.tsx:32:9\" tag: \"h1\" update_styles({ color: \"#38bdf8\" }) - text-slate-900 + text-sky-400 capture_screenshot({ source: \"src/Hero.tsx:32:9\" }) -> resting-state PNG verified"
+  - region "Pick your next step.":
+    - heading "Pick your next step." [level=2]
+    - paragraph: Hear how Glide came to be, put it on your app in thirty seconds, or go deep on how every edit stays safe.
+    - button "Pick story, install, or docs"
+    - list:
+      - listitem:
+        - link "The story What Glide is, explained like you are five, and why it exists. Read the story →":
+          - /url: /about
+      - listitem:
+        - 'link "Install Every command: npm, Vite, Astro, Next.js, agent skills and MCP. Get set up →"':
+          - /url: /install
+      - listitem:
+        - link "Docs Workspace, editing and safety, MCP tools, config and error codes. Browse the docs →":
+          - /url: /docs
+  - region "Still skeptical? Straight answers.":
+    - heading "Still skeptical? Straight answers." [level=2]
+    - paragraph: Bundle footprint, AST safety, framework support, and Apache 2.0 licensing — answered plainly.
+    - button "Zero reformat drift guaranteed"
+    - link "Read full docs":
+      - /url: /docs
+    - link "GitHub Discussions":
+      - /url: https://github.com/SrivarsanK/Glide/discussions
+    - link "Ask or contribute":
+      - /url: /contact
+    - group:
+      - text: Does Glide ship any runtime code or attributes to production?
+      - paragraph: No. glideSourceStamping() is a dev-only Vite plugin. Production builds emit zero data-gl-source attributes, zero bridge scripts, and zero editor assets.
+    - group: Which frameworks and build tools does Glide support?
+    - group: Why are animations paused on canvas artboards? How do I preview motion and scroll?
+    - group: "Will Glide reformat my files or strip Tailwind variants like md: and hover:?"
+    - group: Why does Glide refuse edits with STALE_DIGEST, STALE_NODE, UNMAPPED_SOURCE, or UNSUPPORTED_OPERATION?
+    - group: Why does the editor open on 127.0.0.1 instead of localhost?
+    - group: How do Claude Code, Cursor, Antigravity, and Codex work with Glide?
+    - group: "What is {false && <div data-gl-workspace-id=\"...\">} in my JSX?"
+    - group: Is Glide free and open source? How can I contribute?
+  - region "Your source files are the design.":
+    - button "Ship real source edits"
+    - heading "Your source files are the design." [level=2]
+    - paragraph: Open source under Apache 2.0. Try Glide on a local branch in thirty seconds, star the repo, or open a PR.
+    - button "Copy npm install -D @srivarsank/glide": npm install -D @srivarsank/glide
+    - link "Contribute / Contact":
+      - /url: /contact
+    - link "Star on GitHub":
+      - /url: https://github.com/SrivarsanK/Glide
+    - text: RELEASE DISPATCH 1× / MO
+    - paragraph: Monthly Glide diff — releases, AST/MCP tips, zero spam.
+    - text: Email address for Monthly Glide diff
+    - textbox "Email address for Monthly Glide diff":
+      - /placeholder: you@domain.com
+    - button "Subscribe"
+    - text: COMMUNITY & CREATOR 2 SLOTS / MO
+    - paragraph: Show what you edited or request a framework adapter in GitHub Discussions — or book a focused Glide setup & UI polish sprint directly with Srivarsan.
+    - link "Work with the creator (2 slots/mo) →":
+      - /url: /contact#sprint
+    - link "GitHub Discussions ↗":
+      - /url: https://github.com/SrivarsanK/Glide/discussions
+- contentinfo:
+  - link "Glide":
+    - /url: /
+    - img "Glide"
+  - text: Open source · Apache 2.0 By
+  - link "Srivarsan Kannan":
+    - /url: https://srivarsank.github.io/
+  - list:
+    - listitem:
+      - link "About":
+        - /url: /about
+    - listitem:
+      - link "Install":
+        - /url: /install
+    - listitem:
+      - link "Docs":
+        - /url: /docs
+    - listitem:
+      - link "Compare":
+        - /url: /vs
+    - listitem:
+      - link "Claude Code & MCP":
+        - /url: /for/claude-code-mcp
+    - listitem:
+      - link "FAQ":
+        - /url: /faq
+    - listitem:
+      - link "Contact & Contribute":
+        - /url: /contact
+    - listitem:
+      - link "Work with the creator (2 slots/mo)":
+        - /url: /contact#sprint
+    - listitem:
+      - link "GitHub":
+        - /url: https://github.com/SrivarsanK/Glide
+    - listitem:
+      - link "Discussions":
+        - /url: https://github.com/SrivarsanK/Glide/discussions
+    - listitem:
+      - link "npm":
+        - /url: https://www.npmjs.com/package/@srivarsank/glide
+    - listitem:
+      - link "LinkedIn":
+        - /url: https://www.linkedin.com/in/ksrivarsan/
+    - listitem:
+      - link "X":
+        - /url: https://x.com/KSrivarsan
+    - listitem:
+      - link "Portfolio":
+        - /url: https://srivarsank.github.io/
+    - listitem:
+      - link "Contributing":
+        - /url: https://github.com/SrivarsanK/Glide/blob/main/CONTRIBUTING.md
+- status
