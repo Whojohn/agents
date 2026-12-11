@@ -84,7 +84,7 @@ CSS Modules：没有独立 npm 包（由 webpack css-loader / Vite / Next 等构
 
 ## 5. 口径选择（对排名有决定性影响）
 1. **@radix-ui/react-dialog 代表 shadcn/ui**（用户指定）：只算这一个 primitive 包的下载（430.7M），其他 radix 包（popover、select 等）和 `radix-ui` 统一包不叠加；shadcn/ui 本身没有运行时包，`shadcn` CLI 下载量不代表使用量。若把 radix-ui 统一包（125.5M）也算进来，数字会翻倍以上，但排名第 1 不变。
-2. **headless 库是否算「UI 组件库」**：按用户规则（含 @headlessui/react、radix）计入，所以前 10 里有 6 个无样式库（见第 2 节补充视图）。
+2. **headless 库是否算「UI 组件库」**：按用户规则（含 @headlessui/react、radix）计入，所以前 10 里有 7 个无样式库：@radix-ui/react-dialog、@base-ui/react、@headlessui/react、react-aria-components、@kobalte/core、@headlessui/vue、reka-ui（见第 2 节补充视图）。〔main agent 更正：原文误写为 6 个〕
 3. **@headlessui/react 与 @headlessui/vue**：分别计入（不同框架实现，DOM 不同），两者 star 取同一个 monorepo 的数字。
 4. **@mui/material vs @mui/joy**：只算 @mui/material；@mui/joy 在 beta 且 2025-03 之后未发布。@mui/material 的 MUI 家族子包不叠加。
 5. **react-router / @tanstack/react-start 不算框架**（见上，边界案例，若 main agent 认为应计入，A 类前 10 会变）。

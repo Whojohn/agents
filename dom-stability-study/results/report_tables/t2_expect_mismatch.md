@@ -1,0 +1,26 @@
+| site_id | 角色 | 预期技术 | 运行时检测 |
+|---|---|---|---|
+| A-jquery-prod-1 | production | jquery | bootstrap;icons:fontawesome;icons:bootstrap-icons |
+| A-lit-prod-1 | production | lit | svelte;web-components;astro;generator:astro |
+| A-next-prod-2 | production | next | jquery |
+| A-preact-prod-1 | production | preact | react;nextjs;tailwind;icons:lucide |
+| A-preact-prod-2 | production | preact | （无） |
+| A-react-prod-2 | production | react | astro |
+| A-tanstack-react-start-prod-2 | production | @tanstack/react-start | react;web-components;nextjs;styled-jsx;icons:tabler |
+| A-vue-prod-1 | production | vue | preact;generator:wordpress |
+| A-vue-prod-2 | production | vue | jquery;bootstrap;icons:fontawesome |
+| B-emotion-react-prod-1 | production | @emotion/react | react;nextjs;tailwind |
+| B-emotion-react-prod-2 | production | @emotion/react | vue2;nuxt |
+| B-styled-components-prod-1 | production | styled-components | jquery;generator:wordpress;goober |
+| B-styled-jsx-official | official | styled-jsx | react;web-components;hotwire/stimulus;css-modules |
+| B-styled-jsx-prod-1 | production | styled-jsx | react;styled-components;emotion;mui |
+| B-styled-jsx-prod-2 | production | styled-jsx | react;nextjs;css-modules;styled-components |
+| B-vanilla-extract-css-official | official | @vanilla-extract/css | web-components;astro |
+| B-vanilla-extract-css-prod-1 | production | @vanilla-extract/css | react;remix/react-router;emotion;icons:lucide;base-ui |
+| B-vanilla-extract-css-prod-2 | production | @vanilla-extract/css | solid |
+| C-antd-prod-1 | production | antd | vue2 |
+| C-mui-material-prod-1 | production | @mui/material | preact;generator:wordpress |
+| C-mui-material-prod-2 | production | @mui/material | react;nextjs;styled-components;styled-jsx |
+| C-radix-ui-react-dialog-prod-2 | production | @radix-ui/react-dialog | react;nextjs;tailwind;icons:lucide;base-ui |
+| C-reka-ui-prod-1 | production | reka-ui | vue3;astro;tailwind |
+| C-reka-ui-prod-2 | production | reka-ui | vue3;icons:lucide |

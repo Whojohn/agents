@@ -1,8 +1,14 @@
 #!/usr/bin/env node
 // Aggregate raw/<site_id>/analysis.json into results CSVs.
-// Usage: node scripts/measure/summarize.mjs [--raw-dir raw] [--out results] [--reanalyze] [--audit]
-//   --reanalyze : recompute analysis.json from raw data first (after classifier changes)
-//   --audit     : also write classifier_audit_sample.csv (50 tokens per class category, seed 20261211)
+// Usage: node scripts/measure/summarize.mjs [--raw-dir raw] [--out results] [--reanalyze] [--audit [--audit-seed KEY]
+//          [--audit-out FILE] [--audit-exclude CSV[,CSV...]]]
+//   --reanalyze     : recompute analysis.json from raw data first (after classifier changes)
+//   --audit         : also write a classifier audit sample (50 tokens per class category)
+//   --audit-seed    : seed key for the sample (default 20261211 = round 1); keys used: "<KEY>|<category>", "<KEY>|<category>|instance"
+//   --audit-out     : output file (default <out>/classifier_audit_sample.csv); a bare file name goes to <out>/.
+//                     An existing file is never overwritten (the run stops with an error).
+//   --audit-exclude : CSV file(s) with a `token` column; those token strings are removed from the population (all sites)
+//                     before sampling, so a later round never re-draws tokens an earlier round already audited
 import fs from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -152,14 +158,23 @@ console.log(`by_tech.csv: ${byTech.length} rows; by_group.csv: ${byGroup.length}
 
 // ---- classifier audit sample ----
 // Population per category: distinct (site_id, token) pairs from the primary run (run1) of every analysed site.
-// Sampling: list sorted by (site_id, token), Fisher-Yates with mulberry32 seeded by "20261211|<category>", first 50.
-// Context instance: one occurrence picked with rng("20261211|<category>|instance").
+// Sampling: list sorted by (site_id, token), Fisher-Yates with mulberry32 seeded by "<seed>|<category>", first 50.
+// Context instance: one occurrence picked with rng("<seed>|<category>|instance"). Round 1: seed 20261211;
+// round 2: seed "20261211|audit-round2" with --audit-exclude results/classifier_audit_sample.csv.
 if (A.audit) {
-  const loadCtx = d => {
+  const auditSeed = typeof A['audit-seed'] === 'string' ? A['audit-seed'] : String(SEED);
+  const auditOut = typeof A['audit-out'] === 'string' ? (A['audit-out'].includes('/') ? path.resolve(ROOT, A['audit-out']) : path.join(outDir, A['audit-out'])) : path.join(outDir, 'classifier_audit_sample.csv');
+  if (exists(auditOut)) { console.error(`audit: ${path.relative(ROOT, auditOut)} exists -- refusing to overwrite (pick another --audit-out)`); process.exit(2); }
+  const excluded = new Set();
+  if (typeof A['audit-exclude'] === 'string') for (const f of A['audit-exclude'].split(',')) {
+    const rows = parseCSV(fs.readFileSync(path.resolve(ROOT, f), 'utf8'));
+    if (!rows.length || !('token' in rows[0])) { console.error(`audit: ${f} has no token column`); process.exit(2); }
+    rows.forEach(r => excluded.add(r.token));
+  }
     const an = readJSON(path.join(d, 'analysis.json'), null);
     if (!an || !an.tech || !exists(path.join(d, an.tech_run || 'run1', 'dom.json.gz'))) return null;
     const dom = readGzJSON(path.join(d, an.tech_run || 'run1', 'dom.json.gz'));
-    annotate(dom.recs, classCtx(an.tech));
+    annotate(dom.recs, classCtx(an.tech));   // an.tech carries the site's short-hash families (analyze.mjs)
     const sk = skeletonCore(dom.recs, dom.docW, dom.docH);
     return { an, dom, sk };
   };
@@ -178,9 +193,11 @@ if (A.audit) {
   }
   const picks = [];
   for (const cat of CATS) {
-    const list = [...pop[cat].values()].sort((a, b) => (a.site_id + '\u0000' + a.token).localeCompare(b.site_id + '\u0000' + b.token));
-    const R = rng(`${SEED}|${cat}|instance`);
-    seededSample(list, 50, `${SEED}|${cat}`).forEach((p, n) => picks.push({ ...p, cat, n, popSize: list.length, instPick: R() }));
+    const all = [...pop[cat].values()];
+    const list = all.filter(p => !excluded.has(p.token)).sort((a, b) => (a.site_id + '\u0000' + a.token).localeCompare(b.site_id + '\u0000' + b.token));
+    if (excluded.size) console.log(`audit ${cat}: population ${all.length} (site,token) pairs, ${all.length - list.length} removed by --audit-exclude, ${list.length} left`);
+    const R = rng(`${auditSeed}|${cat}|instance`);
+    seededSample(list, 50, `${auditSeed}|${cat}`).forEach((p, n) => picks.push({ ...p, cat, n, popSize: list.length, instPick: R() }));
   }
   const out = [];
   const byDir = new Map(); for (const p of picks) { if (!byDir.has(p.dir)) byDir.set(p.dir, []); byDir.get(p.dir).push(p); }
@@ -195,6 +212,8 @@ if (A.audit) {
     }
   }
   out.sort((a, b) => a.sample_id.localeCompare(b.sample_id));
-  fs.writeFileSync(path.join(outDir, 'classifier_audit_sample.csv'), toCSV(out));
-  console.log(`classifier_audit_sample.csv: ${out.length} rows`);
+  const leaked = out.filter(r => excluded.has(r.token)).length;
+  if (leaked) { console.error(`audit: ${leaked} sampled tokens are in --audit-exclude (bug)`); process.exit(3); }
+  fs.writeFileSync(auditOut, toCSV(out));
+  console.log(`${path.relative(ROOT, auditOut)}: ${out.length} rows (seed "${auditSeed}", ${excluded.size} excluded token strings)`);
 }

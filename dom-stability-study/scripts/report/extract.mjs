@@ -14,6 +14,7 @@
 //                         either side / pairs where it differs (value or presence); attr-level union / changed
 //   id_changes_by_rule.csv site × cmp × scope × id rule (scripts/measure classifyId): pairs / changed
 //   change_examples.csv   a few examples per site × cmp × family (values truncated to 60 chars)
+//   id_transitions.csv    changed ids by kind (React useId SSR→client format switch, appear/disappear, other) + changed class tokens that embed a React useId
 //   align_check.csv       our re-implemented alignment vs analysis.json (must be identical)
 import fs from 'node:fs';
 import path from 'node:path';
@@ -38,6 +39,19 @@ const STATE_ARIA = new Set(['aria-expanded', 'aria-selected', 'aria-pressed', 'a
 const DATA_STATE = /^data-(.*-)?(state|active|selected|open|opened|focus|focused|focus-visible|hover|checked|expanded|highlighted|disabled|pressed|current|headlessui-state|visible|collapsed|status)$/;
 
 // ---- attribute family of an attribute name (id handled separately) ----
+// React useId formats (scripts/measure/README.md R5): server/hydration ids use `R`, client-only ids use `r`
+const USEID_SRV = /(:R[0-9a-v]*(H[0-9a-v]+)?:|«R[0-9a-v]*(H[0-9a-v]+)?»|_R_[0-9a-v]*(H[0-9a-v]+)?_)/;
+const USEID_CLI = /(:r[0-9a-v]+:|«r[0-9a-v]+»|_r_[0-9a-v]+_)/;
+const USEID_ANY = /(:[rR][0-9a-v]*(H[0-9a-v]+)?:|«[rR][0-9a-v]*(H[0-9a-v]+)?»|_[rR]_[0-9a-v]*(H[0-9a-v]+)?_)/;
+// how a changed id changed: appear/disappear, React useId server(R)->client(r) format switch, client counter shift, or other (random prefix etc.)
+function idTransition(a, b) {
+  if (!a || !b) return 'appear-or-disappear';
+  if (USEID_SRV.test(a) && USEID_CLI.test(b)) return 'react-useid-ssr-to-client';
+  if (USEID_CLI.test(a) && USEID_SRV.test(b)) return 'react-useid-client-to-ssr';
+  if (USEID_ANY.test(a) && USEID_ANY.test(b)) return a.match(USEID_ANY)[0] === b.match(USEID_ANY)[0] ? 'random-prefix-useid-unchanged' : 'react-useid-counter-shift';
+  return 'other';
+}
+
 function family(name) {
   if (name === 'aria-label') return 'aria-label';
   if (IDREF_ARIA.has(name)) return 'aria-idref';
@@ -151,7 +165,7 @@ function resolve(X, s, key) {
 }
 
 // ---- main loop ----
-const rowsLoc = [], rowsSurv = [], rowsAttr = [], rowsIdRule = [], rowsEx = [], rowsCheck = [];
+const rowsLoc = [], rowsSurv = [], rowsAttr = [], rowsIdRule = [], rowsEx = [], rowsCheck = [], rowsIdTr = [];
 const sites = fs.readdirSync(RAW).filter(d => !d.startsWith('_') && exists(path.join(RAW, d, 'analysis.json'))).sort();
 const trunc = v => { if (v === undefined || v === null) return ''; v = String(v); return v.length > 60 ? v.slice(0, 57) + '...' : v; };
 
@@ -175,7 +189,9 @@ for (const site of sites) {
     const o = { site_id: site, group, scope, visible: idxs.length, ax_known: 0, named: 0, fake: 0, fake_generic: 0, btnlink: 0, btnlink_nameless: 0, testid_ext_any: 0 };
     for (const s of STRATS) { o[s + '_any'] = 0; o[s + '_unique'] = 0; }
     o.semantic_unique_any = 0; // role+name OR testid OR semantic id unique
-    o.no_unique_semantic_but_class_or_path = 0;
+    o.no_unique_semantic_but_class_or_path = 0; // = no role+name / testid / semantic-id unique (everything else)
+    o.no_semantic_but_text_or_href = 0;        //   of which: unique text or unique a[href]
+    o.only_class_or_path = 0;                   //   of which: none of the above, only class combination or structural path
     for (const i of idxs) {
       const r = X1.recs[i];
       const ax = X1.axBy && X1.axBy.get(i);
@@ -191,7 +207,10 @@ for (const site of sites) {
         if (m.length === 1 && m[0] === i) { o[s + '_unique']++; uniq[s] = 1; }
       }
       if (uniq.role_name || uniq.testid || uniq.id_semantic) o.semantic_unique_any++;
-      else if (uniq.class_nonhash || uniq.class_all || uniq.path) o.no_unique_semantic_but_class_or_path++;
+      else if (uniq.class_nonhash || uniq.class_all || uniq.path || uniq.text || uniq.href) {
+        o.no_unique_semantic_but_class_or_path++;
+        if (uniq.text || uniq.href) o.no_semantic_but_text_or_href++; else o.only_class_or_path++;
+      }
     }
     rowsLoc.push(o);
   }
@@ -209,7 +228,7 @@ for (const site of sites) {
       rowsCheck.push({ site_id: site, cmp, scope, matched: pairs.size, matched_analysis: ref ? ref.matched : '', n_a: ia.length, n_a_analysis: ref ? ref.n_a : '', ok: ref ? (ref.matched === pairs.size && ref.n_a === ia.length ? 1 : 0) : '' });
 
       // attribute families + id rules + class token categories
-      const fam = {}; const idRule = {};
+      const fam = {}; const idRule = {}; const idTr = {}; const clsUseId = {};
       const F = k => (fam[k] = fam[k] || { pairs: 0, changed: 0, attr_union: 0, attr_changed: 0, ex: [] });
       for (const [i, j] of pairs) {
         const ra = X1.recs[i], rb2 = X2.recs[j];
@@ -220,6 +239,7 @@ for (const site of sites) {
           const ch = (ra.id || '') !== (rb2.id || '');
           if (ch) { f.changed++; f.attr_changed++; if (f.ex.length < 3) f.ex.push(['id', ra.id, rb2.id]); }
           const R2 = (idRule[rule] = idRule[rule] || { cat, pairs: 0, changed: 0 }); R2.pairs++; if (ch) R2.changed++;
+          if (ch) { const k = idTransition(ra.id || '', rb2.id || ''); const key = cat + '|' + k; idTr[key] = (idTr[key] || 0) + 1; }
         }
         // class tokens by category
         if (ra.c || rb2.c) {
@@ -227,7 +247,7 @@ for (const site of sites) {
           const tb = new Map((rb2.c ? rb2.c.split(' ') : []).map((t, n) => [t, rb2._cls[n][0]]));
           const u = new Set([...ta.keys(), ...tb.keys()]);
           const perCat = {};
-          for (const t of u) { const c = ta.get(t) || tb.get(t); const pc = (perCat[c] = perCat[c] || [0, 0]); pc[0]++; if (!(ta.has(t) && tb.has(t))) pc[1]++; }
+          for (const t of u) { const c = ta.get(t) || tb.get(t); const pc = (perCat[c] = perCat[c] || [0, 0]); pc[0]++; if (!(ta.has(t) && tb.has(t))) { pc[1]++; if (USEID_ANY.test(t)) clsUseId[c] = (clsUseId[c] || 0) + 1; } }
           for (const [c, [un, chg]] of Object.entries(perCat)) { const f = F('class:' + c); f.pairs++; f.attr_union += un; f.attr_changed += chg; if (chg) { f.changed++; if (f.ex.length < 3) f.ex.push(['class', ra.c, rb2.c]); } }
         }
         // other attributes
@@ -254,6 +274,8 @@ for (const site of sites) {
         for (const e of f.ex) rowsEx.push({ site_id: site, cmp, scope, family: k, attr: e[0], run1: trunc(e[1]), other: trunc(e[2]) });
       }
       for (const [rule, v] of Object.entries(idRule)) rowsIdRule.push({ site_id: site, group, cmp, scope, id_cat: v.cat, id_rule: rule, pairs: v.pairs, changed: v.changed });
+      for (const [key, n] of Object.entries(idTr)) { const [cat, kind] = key.split('|'); rowsIdTr.push({ site_id: site, group, cmp, scope, what: 'id:' + cat, kind, changed: n }); }
+      for (const [c, n] of Object.entries(clsUseId)) rowsIdTr.push({ site_id: site, group, cmp, scope, what: 'class-token:' + c, kind: 'contains-react-useid', changed: n });
 
       // locator survival (only for interactive scopes)
       if (scope === 'pgi' || scope === 'ski') {
@@ -288,6 +310,7 @@ W('locator_survival.csv', rowsSurv);
 W('attr_changes.csv', rowsAttr);
 W('id_changes_by_rule.csv', rowsIdRule);
 W('change_examples.csv', rowsEx);
+W('id_transitions.csv', rowsIdTr);
 W('align_check.csv', rowsCheck);
 const bad = rowsCheck.filter(r => r.ok === 0);
 console.log(bad.length ? `ALIGNMENT MISMATCH vs analysis.json: ${bad.length} rows (see align_check.csv)` : 'alignment check: identical to analysis.json for all rows');
