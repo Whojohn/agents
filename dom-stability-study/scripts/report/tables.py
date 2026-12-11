@@ -17,6 +17,7 @@ Conventions
 """
 import ast
 import csv
+import datetime
 import glob
 import json
 import os
@@ -175,6 +176,9 @@ starts = [v.get('started_at') for v in STATUS.values() if v.get('started_at')]
 ends = [v.get('ended_at') for v in STATUS.values() if v.get('ended_at')]
 N['capture_first'] = min(starts) if starts else '?'
 N['capture_last'] = max(ends) if ends else '?'
+if starts and ends:
+    _iso = lambda x: datetime.datetime.fromisoformat(x.replace('Z', '+00:00'))
+    N['capture_span_min'] = round((_iso(max(ends)) - _iso(min(starts))).total_seconds() / 60)
 N['playwright'] = ', '.join(sorted({v.get('playwright', '') for v in STATUS.values() if v.get('playwright')}))
 N['chromium'] = ', '.join(sorted({v.get('browser_version', '') for v in STATUS.values() if v.get('browser_version')}))
 N['n_pre_steps'] = sum(1 for s in SITES if s.get('pre_steps'))
@@ -210,6 +214,34 @@ for cat in 'ABC':
                      f"{r['github_repo']}（{src}{'，' + mono if mono else ''}）", '是' if r['added_by_agent'] == 'yes' else '', mark])
 write_table('t1_rankings', ['类', '名次', '包', 'npm 月下载（2026-11-10~12-09）', 'GitHub star', 'star 来源仓库', 'agent 补充项', '备注'], rows)
 N['dl_window'] = f"{RK[0]['dl_start']} ~ {RK[0]['dl_end']}"
+for r in RK:
+    N[f"rank_{r['package'].replace('@', '').replace('/', '_')}"] = int(r['rank'])
+_d0 = datetime.date.fromisoformat(RK[0]['dl_start'])
+_d1 = datetime.date.fromisoformat(RK[0]['dl_end'])
+N['dl_window_days'] = (_d1 - _d0).days + 1  # npm's last-month window includes both ends
+# excluded packages: where they would rank if counted (inserted alone among the counted packages of their category)
+rows = []
+n_excl = Counter()
+for cat in 'ABC':
+    counted = sorted([int(x['downloads_last_month']) for x in RKA if x['category'] == cat and x['status'] in ('top10', 'not_top10') and x['downloads_last_month'].isdigit()], reverse=True)
+    for x in RKA:
+        if x['category'] != cat or not x['status'].startswith('excluded'):
+            continue
+        n_excl[cat] += 1
+        if not x['downloads_last_month'].isdigit():
+            continue
+        d = int(x['downloads_last_month'])
+        wr = 1 + sum(1 for v in counted if v > d)
+        key = x['package'].replace('@', '').replace('/', '_')
+        N[f'excl_rank_{key}'] = wr
+        N[f'excl_dl_{key}'] = fmt_int(d)
+        if wr <= 11:
+            rows.append([cat, wr, x['package'], fmt_int(d), x['status'].split(':', 1)[1].strip()[:160]])
+rows.sort(key=lambda r: (r[0], r[1]))
+write_table('t1c_excluded', ['类', '若计入的名次', '包', 'npm 月下载', '排除理由（rankings_all.csv status 列，截断到 160 字）'], rows,
+            note='只列「若单独计入，名次会在前 11」的被排除包；名次 = 只把这一个包放回该类已计入的包里按下载量排序（其他被排除的包仍不计）。全部被排除的包及理由见 data/rankings_all.csv（status 以 excluded: 开头）。')
+N['n_excluded_total'] = sum(n_excl.values())
+N['n_excluded_would_top11'] = len(rows)
 N['rank_fetch_first'] = min(r['fetched_at_utc'] for r in RKA if r['fetched_at_utc'])
 N['rank_fetch_last'] = max(r['fetched_at_utc'] for r in RKA if r['fetched_at_utc'])
 N['n_rank_candidates'] = len(RKA)
@@ -352,6 +384,12 @@ N['pool_median'] = f'{statistics.median(pools):g}'
 N['n_pool_lt15'] = sum(1 for p in pools if p < 15)
 admin_pool = next((s['candidate_pool_size'] for s in SITES if s['group'] == 'ADMIN'), '')
 N['admin_pool'] = admin_pool
+ADMC = rcsv(P('data', 'candidates', 'ADMIN.csv'))
+N['admin_csv_rows'] = len(ADMC)
+N['admin_csv_min_stars'] = fmt_int(min(int(x['stars']) for x in ADMC if x['stars'].isdigit()))
+N['admin_pool_ranked'] = sum(1 for x in ADMC if 'pool_rank' in x['notes'])
+N['admin_csv_excluded'] = sum(1 for x in ADMC if x['demo_status'] == 'excluded')
+N['admin_csv_rejected'] = sum(1 for x in ADMC if x['demo_status'] == 'rejected')
 
 rows = []
 for s in sorted(SM, key=lambda r: (['A', 'B', 'C', 'ADMIN'].index(r['group']), r['site_id'])):
@@ -394,6 +432,38 @@ N['n_expect_judged'] = match + mism
 N['n_expect_mismatch_prod'] = sum(1 for r in mism_rows if r[1] == 'production')
 N['n_expect_judged_prod'] = sum(1 for sid, m in SMD.items() if m['role'] == 'production' for e in m['expected_tech_all'].split(';') if MAP.get(e, 'UNMAPPED') is not None)
 write_table('t2_expect_mismatch', ['site_id', '角色', '预期技术', '运行时检测'], mism_rows)
+# production mismatches by where the candidate came from: the selected draw's row in data/candidates/<tech>.order.csv.
+# GitHub = the notes say the URL came from a GitHub search / repo homepage field / package.json code search;
+# everything else (official showcase, community showcase, awesome-* lists, README "in the wild") = showcase/curated list.
+def cand_source(site):
+    s_in = next((x for x in SITES if x['site_id'] == site), None)
+    if not s_in:
+        return '?'
+    m = re.search(r'draw=(\d+)', s_in['sampling'])
+    f = ORDER_FILE.get(s_in['expected_tech'])
+    if not m or not f:
+        return '?'
+    row = next((x for x in rcsv(f) if x['draw'] == m.group(1)), None)
+    if not row:
+        return '?'
+    return 'github' if re.search(r'GitHub (search|homepage|code search|repo)|homepage field of GitHub', row['notes']) else 'curated'
+mm_src = Counter()
+jd_src = Counter()
+for sid, m in SMD.items():
+    if m['role'] != 'production':
+        continue
+    cs = cand_source(sid)
+    for e in m['expected_tech_all'].split(';'):
+        if MAP.get(e, 'UNMAPPED') is not None:
+            jd_src[cs] += 1
+for r in mism_rows:
+    if r[1] == 'production':
+        mm_src[cand_source(r[0])] += 1
+for cs in ('curated', 'github', '?'):
+    if jd_src[cs] or mm_src[cs]:
+        N[f'expect_mismatch_prod_{cs}'] = f'{mm_src[cs]}/{jd_src[cs]}'
+N['n_expect_judged_prod_check'] = sum(jd_src.values())
+assert sum(jd_src.values()) == N['n_expect_judged_prod'] and sum(mm_src.values()) == N['n_expect_mismatch_prod']
 
 # ---------------------------------------------------------------------------
 # 3. class / id shape
@@ -418,20 +488,31 @@ def cls_cell(sids, scope, kind, cat):
     return med(vals), (num / den if den else None), len(vals)
 
 
-def cls_table(name, rowsets, scope, kind, title_col):
-    header = [title_col, 'n（有 class 的站）'] + [f'{CAT_ZH[c]} 中位数（合计）' for c in CATS]
+def cls_range(sids, scope, kind, cat):
+    vals = [fnum(SMD[s].get(f'{scope}_cls_{cat}_{kind}')) / fnum(SMD[s].get(f'{scope}_cls_tokens_{kind}'))
+            for s in sids if fnum(SMD[s].get(f'{scope}_cls_tokens_{kind}')) and fnum(SMD[s].get(f'{scope}_cls_{cat}_{kind}')) is not None]
+    return (min(vals), max(vals)) if vals else (None, None)
+
+
+def cls_table(name, rowsets, scope, kind, title_col, with_range=False):
+    header = [title_col, 'n（有 class 的站）'] + [f'{CAT_ZH[c]} 中位数（合计）' + ('〔站点最小–最大〕' if with_range else '') for c in CATS]
     rows, csvrows = [], []
     for label, sids in rowsets:
         cells = []
         n = None
         for c in CATS:
             m, pool, n = cls_cell(sids, scope, kind, c)
-            cells.append(f'{pct(m)}（{pct(pool)}）')
+            cell = f'{pct(m)}（{pct(pool)}）'
+            if with_range:
+                lo, hi = cls_range(sids, scope, kind, c)
+                cell += f'〔{pct(lo)}–{pct(hi)}〕'
+            cells.append(cell)
         rows.append([label, n] + cells)
     write_table(name, header, rows)
 
 
 group_rows = [(GROUP_LABEL[g], GS[g]) for g in ['A', 'B', 'C', 'ADMIN', 'A+B+C', 'ALL']]
+GKEY = {'全部': 'ALL', 'A+B+C': 'ABC', 'ADMIN 后台': 'ADMIN', 'ADMIN': 'ADMIN'}  # column label -> numbers.json key suffix
 role_rows = [('官网 official', [s for s in SMD if SMD[s]['role'] == 'official']), ('生产站 production', [s for s in SMD if SMD[s]['role'] == 'production']), ('后台 admin', [s for s in SMD if SMD[s]['role'] == 'admin'])]
 for scope in ('pg', 'sk'):
     for kind in ('inst', 'uniq'):
@@ -449,9 +530,11 @@ for catlabel in ('框架', '元框架', '样式', 'UI 库'):
         tech_rows_all.append((f'{t}（{catlabel}，{len(TS[t])} 站）', TS[t]))
 for scope in ('pg', 'sk'):
     for kind in ('inst', 'uniq'):
-        cls_table(f't3_cls_tech_{scope}_{kind}', tech_rows, scope, kind, f'运行时检测技术（≥{MIN_TECH} 站）')
-        cls_table(f't3_cls_techall_{scope}_{kind}', tech_rows_all, scope, kind, '运行时检测技术（全部）')
+        cls_table(f't3_cls_tech_{scope}_{kind}', tech_rows, scope, kind, f'运行时检测技术（≥{MIN_TECH} 站）', with_range=True)
+        cls_table(f't3_cls_techall_{scope}_{kind}', tech_rows_all, scope, kind, '运行时检测技术（全部）', with_range=True)
 N['n_tech_groups_ge3'] = len(tech_rows)
+N['tech_n_min'] = min(len(v) for _, v in tech_rows)
+N['tech_n_max'] = max(len(v) for _, v in tech_rows)
 # per-technology class shares (pg, token instances) for the prose: clst_<tech>_<cat>_{med,pool,n}
 for t, sids in TS.items():
     if len(sids) < MIN_TECH:
@@ -462,6 +545,23 @@ for t, sids in TS.items():
         N[f'clst_{t}_{c}_pool'] = pct(pool)
     N[f'clst_{t}_n'] = n
 N['n_tech_groups_all'] = len(tech_rows_all)
+# cross-check against the measurement agent's own per-tech / per-group summaries (results/by_tech.csv, by_group.csv;
+# their `sites` column is truncated, so membership comes from TS / GS here and only n / median / min / max are compared)
+def _cmp_summary(path, key, members):
+    ok = bad = 0
+    for r in rcsv(path):
+        sids = members.get(r[key])
+        if sids is None or not re.fullmatch(r'pg_cls_(hash|library|atomic|semantic)_inst_ratio', r['metric']) or r['median'] in ('', 'NA'):
+            continue
+        vals = [v for v in (fnum(SMD[x][r['metric']]) for x in sids) if v is not None]
+        same = (len(vals) == int(r['n']) and abs(statistics.median(vals) - float(r['median'])) < 1e-3
+                and abs(min(vals) - float(r['min'])) < 1e-3 and abs(max(vals) - float(r['max'])) < 1e-3)
+        ok, bad = ok + same, bad + (not same)
+    return ok, bad
+_ok1, _bad1 = _cmp_summary(P('results', 'by_tech.csv'), 'tech', {t: v for t, v in TS.items()})
+_ok2, _bad2 = _cmp_summary(P('results', 'by_group.csv'), 'group', {g: GS[g] for g in ('A', 'B', 'C', 'ADMIN', 'ALL')})
+N['bytech_check'] = f'{_ok1}/{_ok1 + _bad1}'
+N['bygroup_check'] = f'{_ok2}/{_ok2 + _bad2}'
 
 # headline class numbers
 for scope in ('pg', 'sk'):
@@ -473,6 +573,9 @@ for scope in ('pg', 'sk'):
             m, pool, n = cls_cell(GS['ADMIN'], scope, kind, c)
             N[f'cls_{scope}_{kind}_{c}_med_ADMIN'] = pct(m)
             N[f'cls_{scope}_{kind}_{c}_pool_ADMIN'] = pct(pool)
+            m, pool, n = cls_cell(GS['A+B+C'], scope, kind, c)
+            N[f'cls_{scope}_{kind}_{c}_med_ABC'] = pct(m)
+            N[f'cls_{scope}_{kind}_{c}_pool_ABC'] = pct(pool)
 N['n_cls_sites'] = cls_cell(GS['ALL'], 'pg', 'inst', 'hash')[2]
 N['n_sk_cls_sites'] = cls_cell(GS['ALL'], 'sk', 'inst', 'hash')[2]
 N['n_sites_hash_gt0'] = sum(1 for s in SMD if (fnum(SMD[s]['pg_cls_hash_inst']) or 0) > 0)
@@ -562,7 +665,7 @@ write_table('t3_hash_subrules', ['hash 子规则', 'token 实例数（全页 run
 N['n_hash_subrules'] = len(sub_inst)
 
 # id shape
-def id_row(label, sids, scope):
+def id_row(label, sids, scope, with_range=False):
     wid, el, auto, vals_has, vals_auto = 0, 0, 0, [], []
     sites_any_id = sites_auto = 0
     for s in sids:
@@ -579,17 +682,20 @@ def id_row(label, sids, scope):
         wid += w
         el += e
         auto += a
-    return [label, len(sids), f'{pct(med(vals_has), 2)}（{pct(wid / el if el else None, 2)}）', f'{sites_any_id}/{len(sids)}',
-            f'{pct(med(vals_auto))}（{pct(auto / wid if wid else None)}）', f'{sites_auto}/{len(sids)}', fmt_int(wid), fmt_int(auto)]
+    rng = lambda v, d: f'〔{pct(min(v), d)}–{pct(max(v), d)}〕' if (with_range and v) else ''
+    return [label, len(sids), f'{pct(med(vals_has), 2)}（{pct(wid / el if el else None, 2)}）' + rng(vals_has, 2), f'{sites_any_id}/{len(sids)}',
+            f'{pct(med(vals_auto))}（{pct(auto / wid if wid else None)}）' + rng(vals_auto, 1), f'{sites_auto}/{len(sids)}', fmt_int(wid), fmt_int(auto)]
 
 
 for scope in ('pg', 'sk'):
     hdr = ['分组', '站点数', '带 id 元素占全部元素 中位数（合计）', '有 id 的站', '自动 id 占带 id 元素 中位数（合计）', '有自动 id 的站', '带 id 元素合计', '自动 id 合计']
     write_table(f't3_id_group_{scope}', hdr, [id_row(l, s, scope) for l, s in group_rows + role_rows])
-    write_table(f't3_id_tech_{scope}', hdr, [id_row(l, s, scope) for l, s in tech_rows])
+    write_table(f't3_id_tech_{scope}', [h + ('〔站点最小–最大〕' if '中位数' in h else '') for h in hdr], [id_row(l, s, scope, with_range=True) for l, s in tech_rows],
+                note='最小–最大：该技术各站点比例的范围；「自动 id 占比」只在有 id 的站上计算。站点级明细见 results/by_tech.csv（测量脚本输出）与 results/site_metrics.csv。')
 for g in ('A', 'B', 'C', 'ADMIN'):
     r = id_row(g, GS[g], 'pg')
     N[f'id_auto_medpool_{g}'] = r[4]
+    N[f'id_auto_nhas_{g}'] = int(r[3].split('/')[0])  # the auto-id share's median is taken over sites that have any id
 for t, sids in TS.items():
     if len(sids) >= MIN_TECH:
         r = id_row(t, sids, 'pg')
@@ -624,6 +730,32 @@ for s in TS.get('react', []):
     vh[m.group(1).strip() if m else '?'] += 1
 VH_ZH = {'>=17 (useId format not observed)': '≥17（页面上没有 useId 格式的 id，无法细分）', '>=19.2': '≥19.2', '18.x-19.0': '18.x–19.0', '<=16': '≤16'}
 N['react_version_hints'] = '；'.join(f'{VH_ZH.get(k, k)} {v} 站' for k, v in vh.most_common())
+N['n_react_ge17_unobserved'] = vh.get('>=17 (useId format not observed)', 0)
+
+# wider React-version inference (extract.mjs useid_formats.csv): useId strings anywhere in id / class / id-referencing
+# attributes of run1, also embedded in a library prefix (`radix-_R_92q6l_`, `headlessui-menu-button-:R1sjm:`, `css-var-_r_0_`)
+UF = {r['site_id']: r for r in rcsv(os.path.join(EXT, 'useid_formats.csv'))}
+FMT_VER = [('underscore', '≥19.2（`_r_0_`）'), ('guillemet', '19.1（`«r0»`）'), ('colon', '18.x–19.0（`:r0:`）')]
+def wide_hint(s):
+    u = UF.get(s)
+    if not u:
+        return '无数据'
+    hits = [z for f, z in FMT_VER if int(u[f])]
+    if not hits:
+        return '≤16（沿用测量脚本的推断）' if re.search(r'react=<=16', SMD[s]['tech_versions']) else '≥17 但页面上找不到 useId 字符串，无法细分'
+    return hits[0] if len(hits) == 1 else '多种格式并存（' + '、'.join(hits) + '）'
+wh = Counter(wide_hint(s) for s in TS.get('react', []))
+N['react_version_hints_wide'] = '；'.join(f'{k} {v} 站' for k, v in wh.most_common())
+N['n_react_unobs_wide'] = wh.get('≥17 但页面上找不到 useId 字符串，无法细分', 0)
+unobs = [s for s in TS.get('react', []) if re.search(r'react=>=17 \(useId format not observed\)', SMD[s]['tech_versions'])]
+emb = [s for s in unobs if UF.get(s) and any(int(UF[s][f]) for f, _ in FMT_VER)]
+N['n_react_unobs_embedded'] = len(emb)
+N['react_unobs_embedded_sites'] = '、'.join(f"{s}（{UF[s]['examples'].split(' ')[0]}）" for s in sorted(emb))
+rows = [[s, re.search(r'react=([^;]+)', SMD[s]['tech_versions']).group(1).strip() if re.search(r'react=([^;]+)', SMD[s]['tech_versions']) else '?',
+         wide_hint(s), UF[s]['in_id'], UF[s]['in_class'], UF[s]['in_idref'], UF[s]['examples']] for s in sorted(TS.get('react', []))]
+write_table('t3_react_useid', ['site_id（检测到 React）', '测量脚本的版本推断（只看整个 id 是否为 useId）', '放宽后的推断（id / class / 引用属性中任意位置的 useId 片段）',
+                               '含 useId 的 id 数', '含 useId 的 class token 数', '含 useId 的引用属性数', '例子'], rows,
+            note='来源：_extract/useid_formats.csv（extract.mjs 扫描 run1 全部元素，含不可见元素）。格式与 React 版本的对应见 scripts/measure/README.md R5（由 react-dom 源码与 experiments/02-auto-id 实测确认）。页面上同时出现多种格式时，可能是页面内嵌了不同版本 React 构建的组件，或者一部分字符串是缓存的旧 HTML，无法据此断定版本。')
 
 # ---------------------------------------------------------------------------
 # 4. refresh / SPA stability (analysis.json numerators/denominators)
@@ -631,7 +763,7 @@ N['react_version_hints'] = '；'.join(f'{VH_ZH.get(k, k)} {v} 站' for k, v in v
 ST_METRICS = [  # (label, rate key, pairs key)
     ('id 变化（全部 id）', 'id_change_rate', 'id_pairs'),
     ('  其中自动 id', 'id_auto_change_rate', 'id_auto_pairs'),
-    ('  其中语义 id', 'id_semantic_change_rate', 'id_semantic_pairs'),
+    ('  其中非自动 id', 'id_semantic_change_rate', 'id_semantic_pairs'),
     ('class：元素级（token 集合有差异）', 'class_elem_change_rate', 'class_pairs'),
     ('class token（全部）', 'class_token_change_rate', None),
     ('  哈希/生成类 token', 'class_hash_token_change_rate', 'class_hash_token_pairs'),
@@ -845,6 +977,10 @@ for scope in ('pgi', 'sk'):
             a['cs' + t].add(r['site_id'])
     rows = []
     for k, a in sorted(agg.items(), key=lambda kv: (kv[1]['cat'], -kv[1]['p12'])):
+        kk = re.sub(r'[^A-Za-z0-9]+', '_', k).strip('_')
+        if a['p12']:
+            N[f'idr12_{scope}_{kk}'] = f"{fmt_int(a['c12'])}/{fmt_int(a['p12'])}"
+            N[f'idr12_{scope}_{kk}_sites'] = len(a['s12'])
         rows.append([k, a['cat'], f"{fmt_int(a['c12'])}/{fmt_int(a['p12'])}" if a['p12'] else '–', f"{len(a['cs12'])}/{len(a['s12'])}" if a['p12'] else '–',
                      f"{fmt_int(a['c13'])}/{fmt_int(a['p13'])}" if a['p13'] else '–', f"{len(a['cs13'])}/{len(a['s13'])}" if a['p13'] else '–'])
     write_table(f't4_id_rules_{scope}', ['id 子规则', '类别', '刷新：变化/配对', '刷新：有变化站/有该类 id 站', 'SPA 往返：变化/配对', 'SPA 往返：有变化站/站'], rows)
@@ -896,26 +1032,36 @@ LOCD = defaultdict(dict)
 for r in LOC:
     LOCD[r['scope']][r['site_id']] = {k: (int(v) if k not in ('site_id', 'group', 'scope') else v) for k, v in r.items()}
 LOC_METRICS = [  # label, numerator, denominator
+    ('其中标准交互元素（a[href]、button、input… 等选择器命中）', 'standard', 'visible'),
+    ('其中假按钮（div/span + cursor:pointer，非标准交互）', 'fake', 'visible'),
     ('有可访问名称', 'named', 'ax_known'),
+    ('  名称含私有区字符（图标字体）', 'named_pua', 'named'),
     ('role+name 在页面内唯一', 'role_name_unique', 'visible'),
     ('有 data-testid/test/cy/qa', 'testid_any', 'visible'),
     ('  且唯一', 'testid_unique', 'visible'),
     ('有扩展测试属性 data-(test|qa|cy|e2e|automation)*', 'testid_ext_any', 'visible'),
-    ('有语义 id（非自动）', 'id_semantic_any', 'visible'),
+    ('有非自动 id（启发式判断，1.4）', 'id_semantic_any', 'visible'),
     ('  且唯一', 'id_semantic_unique', 'visible'),
     ('有自动 id', 'id_auto_any', 'visible'),
+    ('有 id（任意）', 'with_id', 'visible'),
     ('有非哈希 class', 'class_nonhash_any', 'visible'),
     ('  非哈希 class 组合唯一', 'class_nonhash_unique', 'visible'),
+    ('有组件库前缀类', 'class_library_any', 'visible'),
+    ('  组件库前缀类组合唯一', 'class_library_unique', 'visible'),
     ('文字在交互元素中唯一', 'text_unique', 'visible'),
+    ('链接有 href', 'links_href', 'links'),
     ('链接 href 唯一（a[href=…]）', 'href_unique', 'href_any'),
-    ('至少有一种语义级唯一定位（role+name / testid / 语义 id）', 'semantic_unique_any', 'visible'),
-    ('没有 role+name / testid / 语义 id 唯一定位', 'no_unique_semantic_but_class_or_path', 'visible'),
+    ('至少有一种语义级唯一定位（role+name / testid / 非自动 id）', 'semantic_unique_any', 'visible'),
+    ('没有 role+name / testid / 非自动 id 唯一定位', 'no_unique_semantic_but_class_or_path', 'visible'),
     ('  其中文字或 href 唯一', 'no_semantic_but_text_or_href', 'visible'),
     ('  其中只能靠 class 组合或结构路径', 'only_class_or_path', 'visible'),
     ('无名 button/link（AX role=button/link 且名称为空）', 'btnlink_nameless', 'btnlink'),
     ('无名交互元素（全部角色）', None, 'ax_known'),
-    ('假按钮（div/span + cursor:pointer，非标准交互）', 'fake', 'visible'),
-    ('  假按钮且 AX 角色为 generic/none（对读屏与 getByRole 不可见）', 'fake_generic', 'visible'),
+    ('假按钮且 AX 角色为 generic/none（对读屏与 getByRole 不可见）', 'fake_generic', 'visible'),
+    ('对照：只算标准交互元素（分母去掉假按钮）——有可访问名称', 'std_named', 'std_ax_known'),
+    ('  ——role+name 在页面内唯一', 'std_role_name_unique', 'standard'),
+    ('  ——没有 role+name / testid / 非自动 id 唯一定位', 'std_no_unique_semantic', 'standard'),
+    ('  ——其中只能靠 class 组合或结构路径', 'std_only_class_or_path', 'standard'),
 ]
 
 
@@ -936,7 +1082,7 @@ def loc_agg(scope, sids, num, den):
 
 
 for scope, scope_zh in (('pg', '全页'), ('sk', '骨架内')):
-    cols = [('全部', GS['ALL']), ('A', GS['A']), ('B', GS['B']), ('C', GS['C']), ('ADMIN 后台', GS['ADMIN'])]
+    cols = [('全部', GS['ALL']), ('A+B+C', GS['A+B+C']), ('A', GS['A']), ('B', GS['B']), ('C', GS['C']), ('ADMIN 后台', GS['ADMIN'])]
     hdr = [f'可见交互元素（{scope_zh}）'] + [f'{l}：中位数 / 合计 / 至少 1 个的站' for l, _ in cols]
     rows = []
     for label, num, den in LOC_METRICS:
@@ -944,18 +1090,60 @@ for scope, scope_zh in (('pg', '全页'), ('sk', '骨架内')):
         for gl, sids in cols:
             a = loc_agg(scope, sids, num, den)
             row.append('–' if not a['n'] else f"{pct(a['median'])} / {pct(a['pooled'])}（{fmt_int(a['num'])}/{fmt_int(a['den'])}） / {a['pos']}/{a['n']}")
-            key = f"loc_{scope}_{num or 'nameless_all'}_{'ALL' if gl == '全部' else gl.split()[0]}"
+            key = f"loc_{scope}_{num or 'nameless_all'}_{GKEY.get(gl, gl.split()[0])}"
             N[key + '_med'] = pct(a['median'])
             N[key + '_pool'] = pct(a['pooled'])
             N[key + '_frac'] = f"{fmt_int(a['num'])}/{fmt_int(a['den'])}"
             N[key + '_pos'] = f"{a['pos']}/{a['n']}"
         rows.append(row)
     write_table(f't6_locatability_{scope}', hdr, rows,
-                note='分母：「有可访问名称」「无名交互元素」= 有 CDP AX 结果的可见交互元素；「无名 button/link」= AX role 为 button/link 的元素；「href 唯一」= 带 href 的元素；其余 = 可见交互元素。唯一 = 用该定位方式在同一页面（run1）只命中这 1 个元素。')
+                note='可见交互元素 = 标准交互元素（1.4 的选择器命中且可见）+ 假按钮，两者都计入分母。分母：「有可访问名称」「无名交互元素」= 有 CDP AX 结果的可见交互元素；「名称含私有区字符」= 有名称的元素；「无名 button/link」= AX role 为 button/link 的元素；「链接有 href」= 链接（a 元素或 role=link）；「href 唯一」= 带 href 的元素；其余 = 可见交互元素。唯一 = 用该定位方式在同一页面（run1）只命中这 1 个元素。组件库前缀类组合 = 只取元素上的组件库 / 第三方前缀类 token。')
+
+# accessible-name sources (CDP AX `src` of the computed name), pooled counts; denominator = elements that have a name
+NAMESRC = ['contents', 'aria-label', 'aria-labelledby', 'label', 'placeholder', 'title', 'alt', 'value/implicit', 'other']
+NAMESRC_ZH = {'contents': '元素内容（文字、子元素、伪元素）', 'aria-label': 'aria-label', 'aria-labelledby': 'aria-labelledby', 'label': '<label> 关联',
+              'placeholder': 'placeholder', 'title': 'title', 'alt': 'alt（img 的 alt 作为元素自身名称来源）', 'value/implicit': 'value / 隐式', 'other': '其他'}
+for scope, scope_zh in (('pg', '全页'), ('sk', '骨架内')):
+    cols = [('全部', GS['ALL']), ('A+B+C', GS['A+B+C']), ('ADMIN 后台', GS['ADMIN'])]
+    rows = []
+    for k in NAMESRC:
+        row = [NAMESRC_ZH[k]]
+        for gl, sids in cols:
+            a = loc_agg(scope, sids, 'namesrc_' + k, 'named')
+            row.append(f"{fmt_int(a['num'])}/{fmt_int(a['den'])}（{pct(a['pooled'])}）；{a['pos']}/{a['n']} 站")
+            key = f"namesrc_{scope}_{re.sub(r'[^a-z]+', '_', k)}_{GKEY.get(gl, gl.split()[0])}"
+            N[key + '_frac'] = f"{fmt_int(a['num'])}/{fmt_int(a['den'])}"
+            N[key + '_pool'] = pct(a['pooled'])
+        rows.append(row)
+    write_table(f't6_namesrc_{scope}', [f'可访问名称来源（{scope_zh}可见交互元素）'] + [f'{l}：个数/有名称的元素（合计占比）；有这种来源的站' for l, _ in cols], rows,
+                note='名称来源取 CDP Accessibility.getFullAXTree 给出的计算名称来源（scripts/measure/lib/metrics.mjs 的 namesrc_*，与 site_metrics.csv 的 pg_it_namesrc_* 同一口径）；分母 = 有非空名称的可见交互元素。「元素内容」包括文字、子元素（含 img alt）和 CSS 伪元素文字，所以这类名称随文案变化。')
 vis_tot = sum(LOCD['pg'][s]['visible'] for s in LOCD['pg'])
 N['n_visible_inter_total'] = fmt_int(vis_tot)
 N['n_visible_inter_admin'] = fmt_int(sum(LOCD['pg'][s]['visible'] for s in GS['ADMIN'] if s in LOCD['pg']))
 N['n_sk_visible_inter_total'] = fmt_int(sum(LOCD['sk'][s]['visible'] for s in LOCD['sk']))
+_ac = rcsv(os.path.join(EXT, 'align_check.csv'))
+N['n_align_check_rows'] = len(_ac)
+N['n_align_check_ok'] = sum(1 for r in _ac if r['ok'] == '1')
+N['n_visible_standard_total'] = fmt_int(sum(LOCD['pg'][s]['standard'] for s in LOCD['pg']))
+N['n_visible_fake_total'] = fmt_int(sum(LOCD['pg'][s]['fake'] for s in LOCD['pg']))
+N['n_fake_generic_total'] = fmt_int(sum(LOCD['pg'][s]['fake_generic'] for s in LOCD['pg']))
+assert sum(LOCD['pg'][s]['standard'] + LOCD['pg'][s]['fake'] for s in LOCD['pg']) == vis_tot
+# skeleton share of visible interactive elements (site_metrics.csv: sk_it_visible / pg_it_visible); >=0.8 may mean the
+# skeleton detector swallowed content areas (logs/measure-qa.md)
+skr = []
+for sid, m in SMD.items():
+    a, b = fnum(m.get('sk_it_visible')), fnum(m.get('pg_it_visible'))
+    if a is not None and b:
+        skr.append((a / b, sid))
+hi = sorted([t for t in skr if t[0] >= 0.8], key=lambda t: (-t[0], t[1]))
+N['n_skel_share_ge80'] = len(hi)
+N['skel_share_ge80_sites'] = '、'.join(f'{sid} {v:.2f}' for v, sid in hi)
+# raw files kept out of git because they contain third-party credential-like strings (raw/.gitignore, written by scripts/git_guard.sh)
+gi = [l.strip() for l in open(P('raw', '.gitignore'), encoding='utf-8') if l.strip().startswith('/')]
+gsites = Counter(l.split('/')[1] for l in gi)
+N['n_gitignored_files'] = len(gi)
+N['n_gitignored_sites'] = len(gsites)
+N['gitignored_sites'] = '、'.join(f'{sid}（{", ".join(sorted(set(os.path.basename(l) for l in gi if l.split("/")[1] == sid)))}，{k} 个文件）' for sid, k in sorted(gsites.items()))
 
 # ADMIN per-site
 rows = []
@@ -966,15 +1154,28 @@ for s in GS['ADMIN']:
     rows.append([s, SMD[s]['tech_detected'], r['visible'], f(r['named'], r['ax_known']), f(r['role_name_unique'], r['visible']), f(r['testid_any'], r['visible']),
                  f(r['id_semantic_any'], r['visible']), f(r['id_auto_any'], r['visible']), f(r['btnlink_nameless'], r['btnlink']), f(r['fake'], r['visible']),
                  f(rk.get('role_name_unique', 0), rk.get('visible', 0)), SMD[s]['sk_rules']])
-write_table('t6_admin_sites', ['site_id', '运行时检测', '可见交互', '有名称', 'role+name 唯一', 'testid', '语义 id', '自动 id', '无名 button/link', '假按钮', '骨架内 role+name 唯一', '骨架规则'], rows)
+# fake buttons in ADMIN: the two sites with most fake buttons vs the other eight
+adm_fake = sorted(GS['ADMIN'], key=lambda s: -LOCD['pg'][s]['fake'])
+top2, rest = adm_fake[:2], adm_fake[2:]
+N['admin_fake_top2'] = '、'.join(f"{s}（{LOCD['pg'][s]['fake']}/{LOCD['pg'][s]['visible']}）" for s in top2)
+N['admin_fake_top2_frac'] = f"{sum(LOCD['pg'][s]['fake'] for s in top2)}/{sum(LOCD['pg'][s]['fake'] for s in GS['ADMIN'])}"
+_rf, _rv = sum(LOCD['pg'][s]['fake'] for s in rest), sum(LOCD['pg'][s]['visible'] for s in rest)
+N['admin_fake_rest_frac'] = f'{_rf}/{_rv}'
+N['admin_fake_rest_pool'] = pct(_rf / _rv if _rv else None)
+N['admin_fake_rest_n'] = len(rest)
+# named elements with private-use glyphs, per ADMIN site
+for s in GS['ADMIN']:
+    N[f"pua_pg_{s}"] = f"{LOCD['pg'][s]['named_pua']}/{LOCD['pg'][s]['named']}"
+write_table('t6_admin_sites', ['site_id', '运行时检测', '可见交互', '有名称', 'role+name 唯一', 'testid', '非自动 id', '自动 id', '无名 button/link', '假按钮', '骨架内 role+name 唯一', '骨架规则'], rows)
 
 # ---------------------------------------------------------------------------
 # 7. locator survival on live sites (extract.mjs)
 # ---------------------------------------------------------------------------
 SV = rcsv(os.path.join(EXT, 'locator_survival.csv'))
-STRAT_ZH = {'role_name': 'role+name（getByRole 近似）', 'testid': 'data-testid 等', 'id_semantic': '语义 id（#id）', 'id_auto': '自动 id（#id）',
-            'class_nonhash': '非哈希 class 组合（.a.b）', 'class_all': '全部 class 组合（含哈希）', 'text': '文字（交互元素内精确匹配）',
-            'href': 'a[href=…]（对齐键的一部分）', 'path': '结构路径（近似 XPath）'}
+STRAT_ZH = {'role_name': 'role+name（getByRole 近似）', 'testid': 'data-testid 等', 'id_semantic': '非自动 id（#id）', 'id_auto': '自动 id（#id）',
+            'class_nonhash': '非哈希 class 组合（.a.b，去掉哈希 token）', 'class_library': '组件库前缀类组合（只取组件库 / 第三方前缀 token）',
+            'class_all': '全部 class 组合（元素的全部 token）', 'class_all_hash': '  其中元素带哈希 token', 'class_all_nohash': '  其中元素不带哈希 token',
+            'text': '文字（交互元素内精确匹配；对齐键的一部分）', 'href': 'a[href=…]（对齐键的一部分）', 'path': '结构路径（近似 XPath）'}
 
 
 def sv_agg(cmp, scope, sids):
@@ -996,22 +1197,42 @@ def sv_agg(cmp, scope, sids):
 for cmp, ctag in (('r1_r2', 'st12'), ('r1_r3', 'st13')):
     for scope in ('pgi', 'ski'):
         rows = []
-        for gl, sids in (('全部', GS['ALL']), ('ADMIN', GS['ADMIN'])):
+        for gl, sids in (('全部', GS['ALL']), ('A+B+C', GS['A+B+C']), ('ADMIN', GS['ADMIN'])):
             agg, sites = sv_agg(cmp, scope, set(sids))
             for s in STRAT_ZH:
                 a = agg.get(s)
                 if not a or not a['valid']:
-                    rows.append([gl, STRAT_ZH[s], a['run1_unique'] if a else 0, '–', '–', '–', '–', '–', '–'])
+                    rows.append([gl, STRAT_ZH[s], a['run1_unique'] if a else 0, '–', '–', '–', '–', '–', '–', '–', '–'])
                     continue
+                lb = a['same'] / a['run1_unique']
                 rows.append([gl, STRAT_ZH[s], fmt_int(a['run1_unique']), fmt_int(a['valid']), f"{pct(a['same'] / a['valid'], 2)}（{fmt_int(a['same'])}/{fmt_int(a['valid'])}）",
-                             a['missing'], a['wrong'], a['ambiguous'], f"{len(sites[s][1])}/{len(sites[s][0])}"])
-                k = f"sv_{ctag}_{scope}_{s}_{gl if gl == 'ADMIN' else 'ALL'}"
+                             a['missing'], a['wrong'], a['ambiguous'], f"{len(sites[s][1])}/{len(sites[s][0])}", fmt_int(a['unaligned']),
+                             f"{pct(lb, 1)}（{fmt_int(a['same'])}/{fmt_int(a['run1_unique'])}）"])
+                k = f"sv_{ctag}_{scope}_{s}_{GKEY[gl]}"
                 N[k + '_rate'] = pct(a['same'] / a['valid'], 2)
                 N[k + '_frac'] = f"{fmt_int(a['same'])}/{fmt_int(a['valid'])}"
                 N[k + '_failsites'] = f"{len(sites[s][1])}/{len(sites[s][0])}"
                 N[k + '_wrong'] = a['wrong']
-        write_table(f't7_survival_{ctag}_{scope}', ['分组', '定位方式', 'run1 唯一', '可比较（已对齐）', '仍唯一命中同一元素', '0 命中', '命中别的元素', '多命中', '有失败的站/可比较站'], rows,
-                    note='只评估 run1 上唯一命中的定位器；「可比较」= run1 元素在另一次 run 里按 tag+文本+href 对齐上了（没对齐上的不计入分母）。文字与 href 是对齐键的一部分，所以它们在已对齐元素上不会「变」，存活率偏高，不能与其他方式直接比较。')
+                N[k + '_missing'] = a['missing']
+                N[k + '_unaligned'] = fmt_int(a['unaligned'])
+                N[k + '_run1u'] = fmt_int(a['run1_unique'])
+                N[k + '_lb'] = pct(lb, 1)
+                N[k + '_lbfrac'] = f"{fmt_int(a['same'])}/{fmt_int(a['run1_unique'])}"
+        write_table(f't7_survival_{ctag}_{scope}', ['分组', '定位方式', 'run1 唯一', '可比较（已对齐）', '仍唯一命中同一元素（可比较口径）', '0 命中', '命中别的元素', '多命中', '有失败的站/可比较站',
+                                                    '未对齐', '下界：未对齐也算失败（同一元素/run1 唯一）'], rows,
+                    note='只评估 run1 上唯一命中的定位器。「可比较」= run1 元素在另一次 run 里按「标签 | 文字前 60 字 | href」对齐上了，即文字和 href 都没变的元素；文字或 href 变了的元素对不上，不进「可比较」的分母。所以「可比较口径」是条件存活率，偏高；「下界」把对不上的全部算作失败（其中有的元素其实只是文字变了、定位器仍可用，有的是元素消失），真实存活率在两者之间。文字与 href 本身是对齐键，可比较口径下必然 100%，只能看下界。')
+        # per-site survival for sites with failures (used in the text)
+        for r in SV:
+            if r['cmp'] == cmp and r['scope'] == scope and r['strategy'] in ('role_name', 'path', 'class_all', 'class_all_hash', 'class_nonhash') and int(r['valid']) and int(r['valid']) != int(r['same']):
+                N[f"svsite_{ctag}_{scope}_{r['strategy']}_{r['site_id']}"] = f"{r['same']}/{r['valid']}"
+        for s in ('class_all', 'class_all_hash', 'class_nonhash', 'role_name'):
+            fl = sorted([(int(r['valid']) - int(r['same']), r['site_id']) for r in SV
+                         if r['cmp'] == cmp and r['scope'] == scope and r['strategy'] == s and int(r['valid']) != int(r['same'])], key=lambda t: (-t[0], t[1]))
+            N[f"svfails_{ctag}_{scope}_{s}"] = '、'.join(f'{sid} {k}' for k, sid in fl) or '无'
+        # per-site unaligned role+name locators in the ADMIN group
+        for r in SV:
+            if r['cmp'] == cmp and r['scope'] == scope and r['strategy'] == 'role_name' and r['site_id'] in GS['ADMIN']:
+                N[f"svun_{ctag}_{scope}_role_name_{r['site_id']}"] = r['unaligned']
 
 # ---------------------------------------------------------------------------
 # 8. classifier audit (optional)

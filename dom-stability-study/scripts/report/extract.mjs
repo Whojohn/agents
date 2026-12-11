@@ -7,13 +7,16 @@
 //
 // Outputs (CSV, one row per site × ...):
 //   locators_run1.csv     site × scope(pg|sk): how many visible interactive elements of run1 have each kind of
-//                         locator, and how many of those are unique on the page (strict-mode style uniqueness)
+//                         locator, and how many of those are unique on the page (strict-mode style uniqueness);
+//                         plus standard vs fake buttons, accessible-name sources (CDP), names with private-use glyphs,
+//                         elements with an id, links / links with href
 //   locator_survival.csv  site × cmp(r1_r2|r1_r3) × scope × strategy: run1-unique locators re-evaluated on the other
 //                         run: same / missing / wrong / ambiguous (+ unaligned run1 elements)
 //   attr_changes.csv      site × cmp × scope(pgi|ski|sk) × attribute family: aligned pairs that carry the family on
 //                         either side / pairs where it differs (value or presence); attr-level union / changed
 //   id_changes_by_rule.csv site × cmp × scope × id rule (scripts/measure classifyId): pairs / changed
 //   change_examples.csv   a few examples per site × cmp × family (values truncated to 60 chars)
+//   useid_formats.csv     run1, per site: React useId strings found in id / class / id-referencing attributes, by format
 //   id_transitions.csv    changed ids by kind (React useId SSR→client format switch, appear/disappear, other) + changed class tokens that embed a React useId
 //   align_check.csv       our re-implemented alignment vs analysis.json (must be identical)
 import fs from 'node:fs';
@@ -36,6 +39,9 @@ const TESTID_ATTRS = ['data-testid', 'data-test', 'data-cy', 'data-qa'];
 const NON_ROLES = new Set(['', 'generic', 'none', 'presentation', 'StaticText', 'InlineTextBox']);
 const IDREF_ARIA = new Set(['aria-labelledby', 'aria-describedby', 'aria-controls', 'aria-owns', 'aria-activedescendant', 'aria-details', 'aria-errormessage', 'aria-flowto']);
 const STATE_ARIA = new Set(['aria-expanded', 'aria-selected', 'aria-pressed', 'aria-checked', 'aria-current', 'aria-hidden', 'aria-disabled', 'aria-busy', 'aria-invalid', 'aria-modal', 'aria-readonly', 'aria-required', 'aria-valuenow', 'aria-valuetext', 'aria-grabbed', 'aria-sort', 'aria-setsize', 'aria-posinset', 'aria-level']);
+// accessible-name sources as reported by CDP (scripts/measure/lib/metrics.mjs interactiveStats namesrc_*); anything else -> other
+const NAMESRC = ['contents', 'aria-label', 'aria-labelledby', 'label', 'placeholder', 'title', 'alt', 'value/implicit', 'other'];
+const PUA = /[\uE000-\uF8FF]/; // Unicode private use area (icon-font glyphs)
 const DATA_STATE = /^data-(.*-)?(state|active|selected|open|opened|focus|focused|focus-visible|hover|checked|expanded|highlighted|disabled|pressed|current|headlessui-state|visible|collapsed|status)$/;
 
 // ---- attribute family of an attribute name (id handled separately) ----
@@ -43,6 +49,13 @@ const DATA_STATE = /^data-(.*-)?(state|active|selected|open|opened|focus|focused
 const USEID_SRV = /(:R[0-9a-v]*(H[0-9a-v]+)?:|«R[0-9a-v]*(H[0-9a-v]+)?»|_R_[0-9a-v]*(H[0-9a-v]+)?_)/;
 const USEID_CLI = /(:r[0-9a-v]+:|«r[0-9a-v]+»|_r_[0-9a-v]+_)/;
 const USEID_ANY = /(:[rR][0-9a-v]*(H[0-9a-v]+)?:|«[rR][0-9a-v]*(H[0-9a-v]+)?»|_[rR]_[0-9a-v]*(H[0-9a-v]+)?_)/;
+// the three useId formats wherever they occur inside a string (also embedded: `radix-_R_92q6l_`, `headlessui-menu-button-:R1sjm:`,
+// `css-var-_r_0_`); boundaries as in scripts/measure/README.md R5 (colon / guillemet / underscore)
+const USEID_FORMATS = [
+  ['colon', /(^|[^\w:]|\b):(r[0-9a-v]+|R[0-9a-v]*(H[0-9a-v]+)?):(?![A-Za-z0-9:])/],   // React 18.x – 19.0
+  ['guillemet', /«(r[0-9a-v]+|R[0-9a-v]*(H[0-9a-v]+)?)»/],                               // React 19.1
+  ['underscore', /(^|[-:«])_(r_[0-9a-v]+|R_[0-9a-v]*(H[0-9a-v]+)?)_($|[-:»_])/],          // React 19.2+
+];
 // how a changed id changed: appear/disappear, React useId server(R)->client(r) format switch, client counter shift, or other (random prefix etc.)
 function idTransition(a, b) {
   if (!a || !b) return 'appear-or-disappear';
@@ -136,7 +149,11 @@ function classMatches(B, tokens) {
   return cur;
 }
 // locator key of element i in run X for each strategy (null = strategy not applicable)
-const STRATS = ['role_name', 'testid', 'id_semantic', 'id_auto', 'class_nonhash', 'class_all', 'text', 'href', 'path'];
+// class_all = all tokens of the element; class_all_hash / class_all_nohash = the same selector, split by whether the element
+// carries at least one hash token; class_nonhash = the element's tokens minus hash tokens; class_library = only its
+// library-prefix tokens (scripts/measure R2/R2b)
+const STRATS = ['role_name', 'testid', 'id_semantic', 'id_auto', 'class_nonhash', 'class_library', 'class_all', 'class_all_hash', 'class_all_nohash', 'text', 'href', 'path'];
+const hasHash = r => !!r.c && r._cls.some(c => c[0] === 'hash');
 function locKey(X, i, s) {
   const r = X.recs[i];
   switch (s) {
@@ -145,7 +162,10 @@ function locKey(X, i, s) {
     case 'id_semantic': return r.id && r._id[0] !== 'auto' ? r.id : null;
     case 'id_auto': return r.id && r._id[0] === 'auto' ? r.id : null;
     case 'class_nonhash': { if (!r.c) return null; const t = r.c.split(' ').filter((_, k) => r._cls[k][0] !== 'hash'); return t.length ? [...new Set(t)] : null; }
+    case 'class_library': { if (!r.c) return null; const t = r.c.split(' ').filter((_, k) => r._cls[k][0] === 'library'); return t.length ? [...new Set(t)] : null; }
     case 'class_all': return r.c ? [...new Set(r.c.split(' '))] : null;
+    case 'class_all_hash': return r.c && hasHash(r) ? [...new Set(r.c.split(' '))] : null;
+    case 'class_all_nohash': return r.c && !hasHash(r) ? [...new Set(r.c.split(' '))] : null;
     case 'text': return r.x || null;
     case 'href': return r.a && typeof r.a.href === 'string' && r.a.href !== '' ? r.a.href : null;
     case 'path': return X.paths[i];
@@ -157,7 +177,7 @@ function resolve(X, s, key) {
     case 'role_name': return X.ix.role_name.get(key);
     case 'testid': return X.ix.testid.get(key);
     case 'id_semantic': case 'id_auto': return X.ix.id.get(key);
-    case 'class_nonhash': case 'class_all': return classMatches(X, key);
+    case 'class_nonhash': case 'class_library': case 'class_all': case 'class_all_hash': case 'class_all_nohash': return classMatches(X, key);
     case 'text': return X.ix.text.get(key);
     case 'href': return X.ix.href.get(key);
     case 'path': return X.ix.path.get(key);
@@ -165,7 +185,7 @@ function resolve(X, s, key) {
 }
 
 // ---- main loop ----
-const rowsLoc = [], rowsSurv = [], rowsAttr = [], rowsIdRule = [], rowsEx = [], rowsCheck = [], rowsIdTr = [];
+const rowsLoc = [], rowsSurv = [], rowsAttr = [], rowsIdRule = [], rowsEx = [], rowsCheck = [], rowsIdTr = [], rowsUseId = [];
 const sites = fs.readdirSync(RAW).filter(d => !d.startsWith('_') && exists(path.join(RAW, d, 'analysis.json'))).sort();
 const trunc = v => { if (v === undefined || v === null) return ''; v = String(v); return v.length > 60 ? v.slice(0, 57) + '...' : v; };
 
@@ -186,16 +206,27 @@ for (const site of sites) {
 
   // ---- locatability on run1 ----
   for (const [scope, idxs] of [['pg', X1.pgi], ['sk', X1.ski]]) {
-    const o = { site_id: site, group, scope, visible: idxs.length, ax_known: 0, named: 0, fake: 0, fake_generic: 0, btnlink: 0, btnlink_nameless: 0, testid_ext_any: 0 };
+    const o = { site_id: site, group, scope, visible: idxs.length, standard: 0, ax_known: 0, named: 0, named_pua: 0, fake: 0, fake_generic: 0, btnlink: 0, btnlink_nameless: 0, testid_ext_any: 0, with_id: 0, links: 0, links_href: 0 };
+    for (const k of NAMESRC) o['namesrc_' + k] = 0;
     for (const s of STRATS) { o[s + '_any'] = 0; o[s + '_unique'] = 0; }
     o.semantic_unique_any = 0; // role+name OR testid OR semantic id unique
     o.no_unique_semantic_but_class_or_path = 0; // = no role+name / testid / semantic-id unique (everything else)
     o.no_semantic_but_text_or_href = 0;        //   of which: unique text or unique a[href]
     o.only_class_or_path = 0;                   //   of which: none of the above, only class combination or structural path
+    // the same counters restricted to standard interactive elements (fake buttons left out of numerator and denominator)
+    for (const k of ['std_ax_known', 'std_named', 'std_role_name_unique', 'std_semantic_unique_any', 'std_no_unique_semantic', 'std_only_class_or_path']) o[k] = 0;
     for (const i of idxs) {
       const r = X1.recs[i];
       const ax = X1.axBy && X1.axBy.get(i);
-      if (ax) { o.ax_known++; if (ax.name && ax.name.trim()) o.named++; if (ax.role === 'button' || ax.role === 'link') { o.btnlink++; if (!ax.name || !ax.name.trim()) o.btnlink_nameless++; } }
+      if (ax) {
+        o.ax_known++;
+        if (ax.name && ax.name.trim()) { o.named++; o['namesrc_' + (NAMESRC.includes(ax.src) ? ax.src : 'other')]++; if (PUA.test(ax.name)) o.named_pua++; }
+        if (ax.role === 'button' || ax.role === 'link') { o.btnlink++; if (!ax.name || !ax.name.trim()) o.btnlink_nameless++; }
+      }
+      // same definitions as scripts/measure/lib/metrics.mjs interactiveStats (id_ratio, link_href_ratio)
+      if (r.it !== 'f') o.standard++;
+      if (r.id) o.with_id++;
+      if (r.t === 'a' || (ax && ax.role === 'link') || ((r.a || {}).role || '') === 'link') { o.links++; if ('href' in (r.a || {})) o.links_href++; }
       if (r.it === 'f') { o.fake++; if (!ax || !ax.role || ax.role === 'generic' || ax.role === 'none' || ax.role === 'presentation' || ax.ign) o.fake_generic += ax ? 1 : 0; }
       if (Object.keys(r.a || {}).some(k => /^data-(test|qa|cy|e2e|automation|testing)/i.test(k))) o.testid_ext_any++;
       const uniq = {};
@@ -211,8 +242,36 @@ for (const site of sites) {
         o.no_unique_semantic_but_class_or_path++;
         if (uniq.text || uniq.href) o.no_semantic_but_text_or_href++; else o.only_class_or_path++;
       }
+      if (r.it !== 'f') {
+        if (ax) { o.std_ax_known++; if (ax.name && ax.name.trim()) o.std_named++; }
+        if (uniq.role_name) o.std_role_name_unique++;
+        if (uniq.role_name || uniq.testid || uniq.id_semantic) o.std_semantic_unique_any++;
+        else if (uniq.class_nonhash || uniq.class_all || uniq.path || uniq.text || uniq.href) {
+          o.std_no_unique_semantic++;
+          if (!(uniq.text || uniq.href)) o.std_only_class_or_path++;
+        }
+      }
     }
     rowsLoc.push(o);
+  }
+
+  // ---- React useId strings anywhere in run1 (whole page, visible or not): id, class tokens, id-referencing attributes ----
+  {
+    const u = { site_id: site, group, colon: 0, guillemet: 0, underscore: 0, in_id: 0, in_class: 0, in_idref: 0, examples: [] };
+    const scan = (v, where) => {
+      if (!v || typeof v !== 'string') return;
+      let hit = false;
+      for (const [fmt, re] of USEID_FORMATS) if (re.test(v)) { u[fmt]++; hit = true; }
+      if (hit) { u['in_' + where]++; if (u.examples.length < 3 && !u.examples.includes(v)) u.examples.push(v.length > 50 ? v.slice(0, 47) + '...' : v); }
+    };
+    for (const r of X1.recs) {
+      scan(r.id, 'id');
+      if (r.c) for (const t of new Set(r.c.split(' '))) scan(t, 'class');
+      const a = r.a || {};
+      for (const k of Object.keys(a)) if (IDREF_ARIA.has(k) || k === 'for') scan(a[k], 'idref');
+    }
+    u.examples = u.examples.join(' ');
+    rowsUseId.push(u);
   }
 
   // ---- run comparisons ----
@@ -311,6 +370,7 @@ W('attr_changes.csv', rowsAttr);
 W('id_changes_by_rule.csv', rowsIdRule);
 W('change_examples.csv', rowsEx);
 W('id_transitions.csv', rowsIdTr);
+W('useid_formats.csv', rowsUseId);
 W('align_check.csv', rowsCheck);
 const bad = rowsCheck.filter(r => r.ok === 0);
 console.log(bad.length ? `ALIGNMENT MISMATCH vs analysis.json: ${bad.length} rows (see align_check.csv)` : 'alignment check: identical to analysis.json for all rows');

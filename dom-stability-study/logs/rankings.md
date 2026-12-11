@@ -3,7 +3,7 @@
 所有数字均为「实测」（脚本抓取，原始响应在 `data/raw_api/`）；带「推测」的是对原因的解释。
 
 ## 1. 方法与抓取时间
-- npm 下载量：`https://api.npmjs.org/downloads/point/last-month/<pkg>`，每个包单独请求，间隔 0.35 s。窗口全部为 **start=2026-11-10, end=2026-12-09**（29 天窗口，API 返回值）。抓取时间 2026-12-11 02:49–02:53 UTC（每行 `fetched_at_utc` 为该包下载量请求时间）。
+- npm 下载量：`https://api.npmjs.org/downloads/point/last-month/<pkg>`，每个包单独请求，间隔 0.35 s。窗口全部为 **start=2026-11-10, end=2026-12-09**（30 天窗口，含首尾两天，API 返回值；〔更正：原写「29 天」，按 start/end 首尾都计入应为 30 天，报告 agent 2026-12-11 应审稿意见更正〕）。抓取时间 2026-12-11 02:49–02:53 UTC（每行 `fetched_at_utc` 为该包下载量请求时间）。
 - 包元数据：`https://registry.npmjs.org/<pkg>`：latest 版本、发布时间、`deprecated`、`repository`。核实了全部 198 个候选名（含 3 个不存在：`@tdesign/components`、`@heroui/react-rsc`、`@chakra-ui/react-vue`，npm 返回 404，记为 excluded）。
 - 遗漏项搜索：npm search API（keywords:react-component / vue3 ui / css-in-js / framework / ui-library / component-library，原始结果在 `data/raw_api/search/`）；GitHub topic 搜索（ui-components、css-framework、react-components、vue-components、css-in-js、frontend-framework，stars>5000，按 star 排序，结果 `data/raw_api/search/gh_topic_*.tsv`）；再加任务书里的遗漏清单和我补充的常见项。共 198 行（A 36、B 38、C 124；daisyui 在 B、C 各一行）。
 - GitHub star：见第 3 节。
@@ -111,7 +111,7 @@ npm 下载量统计的是 registry tarball 请求次数，不是「使用该技�
 - **下载量与 DOM 可见性**：postcss、sass、less、stylus 这类构建时工具，页面上看不到其痕迹；styled-jsx、goober、emotion 在 DOM 上表现为 class 名哈希或 `<style>` 标签（见后续步骤的实测）。因此本排名更适合当作「技术是否主流」的粗筛，不是站点占有率。
 
 ## 7. 异常与注意事项
-- 本榜的下载量窗口是 29 天（2026-11-10 至 2026-12-09），不是整月。
+- 本榜的下载量窗口是 30 天（2026-11-10 至 2026-12-09，含首尾两天），不是自然月。〔更正：原写「29 天」，报告 agent 2026-12-11 应审稿意见更正；排名和下载量数字不受影响。〕
 - 候选 `@tdesign/components`、`@heroui/react-rsc`、`@chakra-ui/react-vue` 不存在（404）。
 - `@base-ui-components/react`、`@nextui-org/react`、`@mui/base`、`@material-ui/core`、`@nuxt/ui-pro`、`node-sass` 被 npm 标 deprecated，已写明替代名。
 - `@vue/compat`、`@solidjs/start` 等行 star 取自同一仓库；没有的写 NA。

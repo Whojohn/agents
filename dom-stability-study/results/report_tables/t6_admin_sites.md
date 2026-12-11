@@ -1,4 +1,4 @@
-| site_id | 运行时检测 | 可见交互 | 有名称 | role+name 唯一 | testid | 语义 id | 自动 id | 无名 button/link | 假按钮 | 骨架内 role+name 唯一 | 骨架规则 |
+| site_id | 运行时检测 | 可见交互 | 有名称 | role+name 唯一 | testid | 非自动 id | 自动 id | 无名 button/link | 假按钮 | 骨架内 role+name 唯一 | 骨架规则 |
 |---|---|---|---|---|---|---|---|---|---|---|---|
 | ADM-adminlte | bootstrap;icons:bootstrap-icons;adminlte | 59 | 57/59 | 49/59 | 0/59 | 4/59 | 0/59 | 0/53 | 2/59 | 34/36 | landmark:aside;landmark:nav |
 | ADM-ant-design-pro | react;emotion;antd-cssinjs;antd | 91 | 61/91 | 59/91 | 0/91 | 0/91 | 15/91 | 0/26 | 24/91 | 21/27 | landmark:aside;landmark:header |
