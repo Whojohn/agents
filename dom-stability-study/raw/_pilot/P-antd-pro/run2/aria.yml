@@ -1,0 +1,223 @@
+- complementary:
+  - menu:
+    - menuitem "home Welcome":
+      - link "home Welcome":
+        - /url: /welcome
+        - img "home"
+        - text: Welcome
+    - menuitem "crown Admin":
+      - img "crown"
+      - text: Admin
+    - menuitem "dashboard Dashboard" [expanded]:
+      - img "dashboard"
+      - text: Dashboard
+    - menu:
+      - menuitem "Analysis":
+        - link "Analysis":
+          - /url: /dashboard/analysis
+      - menuitem "Monitor":
+        - link "Monitor":
+          - /url: /dashboard/monitor
+      - menuitem "Workplace":
+        - link "Workplace":
+          - /url: /dashboard/workplace
+    - menuitem "form Form":
+      - img "form"
+      - text: Form
+    - menuitem "table List":
+      - img "table"
+      - text: List
+    - menuitem "profile Profile":
+      - img "profile"
+      - text: Profile
+    - menuitem "check-circle Result":
+      - img "check-circle"
+      - text: Result
+    - menuitem "warning Exception":
+      - img "warning"
+      - text: Exception
+    - menuitem "user Account":
+      - img "user"
+      - text: Account
+    - menuitem "robot AI Assistant":
+      - link "robot AI Assistant":
+        - /url: /chatbot
+        - img "robot"
+        - text: AI Assistant
+  - menu
+- banner
+- banner:
+  - img "logo"
+  - heading "Ant Design Pro" [level=1]
+  - button "使用文档":
+    - img "book"
+  - button "历史版本":
+    - img "fork"
+  - button "语言切换":
+    - img "global"
+  - img
+  - text: ProUser
+- main:
+  - text: 总销售额 总销售额
+  - img "info-circle"
+  - text: ¥ 126,560 周同比12%
+  - img "caret-up"
+  - text: 日同比11%
+  - img "caret-down"
+  - text: 日销售额￥12,423 访问量 访问量
+  - img "info-circle"
+  - text: 8,846 日访问量1,234 支付笔数 支付笔数
+  - img "info-circle"
+  - text: 6,560 转化率60% 运营活动效果 运营活动效果
+  - img "info-circle"
+  - text: 78%
+  - progressbar: 78%
+  - text: 周同比12%
+  - img "caret-up"
+  - text: 日同比11%
+  - img "caret-down"
+  - tablist:
+    - tab "销售额" [selected]
+    - tab "访问量"
+    - button "今日"
+    - button "本周"
+    - button "本月"
+    - button "本年"
+    - textbox "Start date": 2026-01-01
+    - img "swap-right"
+    - textbox "End date": 2026-12-31
+    - img "calendar"
+    - button "close-circle":
+      - img "close-circle"
+  - tabpanel "销售额":
+    - heading "门店销售额排名" [level=4]
+    - list:
+      - listitem: 1 工专路 0 号店 323,234
+      - listitem: 2 工专路 1 号店 323,234
+      - listitem: 3 工专路 2 号店 323,234
+      - listitem: 4 工专路 3 号店 323,234
+      - listitem: 5 工专路 4 号店 323,234
+      - listitem: 6 工专路 5 号店 323,234
+      - listitem: 7 工专路 6 号店 323,234
+  - text: 线上热门搜索
+  - img "ellipsis"
+  - text: 搜索用户数
+  - img "info-circle"
+  - text: 12,32117.1
+  - img "caret-up"
+  - text: 人均搜索次数
+  - img "info-circle"
+  - text: 2.726.2
+  - img "caret-down"
+  - table:
+    - rowgroup:
+      - row "排名 搜索关键词 用户数 周涨幅":
+        - columnheader "排名"
+        - columnheader "搜索关键词"
+        - columnheader "用户数"
+        - columnheader "周涨幅"
+    - rowgroup:
+      - row "1 搜索关键词-0 928 16% caret-down":
+        - cell "1"
+        - cell "搜索关键词-0":
+          - link "搜索关键词-0":
+            - /url: /
+        - cell "928"
+        - cell "16% caret-down":
+          - text: 16%
+          - img "caret-down"
+      - row "2 搜索关键词-1 192 57% caret-down":
+        - cell "2"
+        - cell "搜索关键词-1":
+          - link "搜索关键词-1":
+            - /url: /
+        - cell "192"
+        - cell "57% caret-down":
+          - text: 57%
+          - img "caret-down"
+      - row "3 搜索关键词-2 999 38% caret-down":
+        - cell "3"
+        - cell "搜索关键词-2":
+          - link "搜索关键词-2":
+            - /url: /
+        - cell "999"
+        - cell "38% caret-down":
+          - text: 38%
+          - img "caret-down"
+      - row "4 搜索关键词-3 91 58% caret-up":
+        - cell "4"
+        - cell "搜索关键词-3":
+          - link "搜索关键词-3":
+            - /url: /
+        - cell "91"
+        - cell "58% caret-up":
+          - text: 58%
+          - img "caret-up"
+      - row "5 搜索关键词-4 998 88% caret-down":
+        - cell "5"
+        - cell "搜索关键词-4":
+          - link "搜索关键词-4":
+            - /url: /
+        - cell "998"
+        - cell "88% caret-down":
+          - text: 88%
+          - img "caret-down"
+  - list:
+    - listitem "Previous Page":
+      - button "left" [disabled]:
+        - img "left"
+    - listitem "1"
+    - listitem "2"
+    - listitem "3"
+    - listitem "4"
+    - listitem "5"
+    - listitem "Next 5 Pages":
+      - img "double-right"
+      - text: •••
+    - listitem "10"
+    - listitem "Next Page":
+      - button "right":
+        - img "right"
+  - text: 销售额类别占比
+  - img "ellipsis"
+  - radiogroup "segmented control":
+    - radio "全部渠道" [checked]
+    - text: 全部渠道
+    - radio "线上"
+    - text: 线上
+    - radio "门店"
+    - text: 门店
+  - text: 销售额
+  - tablist:
+    - tab "Stores 0 转化率 10%" [selected]
+    - tab "Stores 1 转化率 30%"
+    - tab "Stores 2 转化率 40%"
+    - tab "Stores 3 转化率 50%"
+    - tab "Stores 4 转化率 80%"
+    - tab "Stores 5 转化率 50%"
+    - tab "Stores 6 转化率 80%"
+    - tab "Stores 7 转化率 90%"
+    - tab "Stores 8 转化率 20%"
+    - tab "Stores 9 转化率 50%"
+    - button "ellipsis":
+      - img "ellipsis"
+  - tabpanel
+  - img "setting"
+- text: Ant Design Pro © 2026 ver
+- link "6.0.1":
+  - /url: https://github.com/ant-design/ant-design-pro
+- link "2db826c":
+  - /url: https://github.com/ant-design/ant-design-pro/commit/2db826cb350e46206252197f416a0a22f2b9bbfe
+- separator
+- text: Umi
+- link "4.6.51":
+  - /url: https://umijs.org/
+- separator
+- text: Utoo
+- link "1.4.3":
+  - /url: https://utoo.land
+- separator
+- link "github GitHub":
+  - /url: https://github.com/ant-design/ant-design-pro
+  - img "github"
+  - text: GitHub

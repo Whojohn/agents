@@ -1,0 +1,804 @@
+{
+  "experiment": "01-build",
+  "variant": "react-cssmodules-pattern",
+  "mode": "prod",
+  "comparison": "B0 vs B0cwd",
+  "build_artifacts_identical": false,
+  "elements": {
+    "a": 26,
+    "b": 26,
+    "matched": 26,
+    "only_a": [],
+    "only_b": [],
+    "tag_mismatch": 0,
+    "text_changed": 0
+  },
+  "counts": {
+    "class": {
+      "total": 28,
+      "changed": 28,
+      "added": 28,
+      "rate": 1
+    },
+    "id": {
+      "total": 2,
+      "changed": 0,
+      "added": 0,
+      "rate": 0
+    },
+    "data_v": {
+      "total": 0,
+      "changed": 0,
+      "added": 0,
+      "rate": null
+    },
+    "data_other": {
+      "total": 2,
+      "changed": 0,
+      "added": 0,
+      "rate": 0
+    },
+    "aria": {
+      "total": 4,
+      "changed": 0,
+      "added": 0,
+      "rate": 0
+    },
+    "attr_other": {
+      "total": 11,
+      "changed": 0,
+      "added": 0,
+      "rate": 0
+    }
+  },
+  "by_component": {
+    "TopNav": {
+      "class": {
+        "total": 14,
+        "changed": 14,
+        "added": 14,
+        "rate": 1
+      },
+      "id": {
+        "total": 1,
+        "changed": 0,
+        "added": 0,
+        "rate": 0
+      },
+      "data_v": {
+        "total": 0,
+        "changed": 0,
+        "added": 0,
+        "rate": null
+      },
+      "data_other": {
+        "total": 1,
+        "changed": 0,
+        "added": 0,
+        "rate": 0
+      },
+      "aria": {
+        "total": 2,
+        "changed": 0,
+        "added": 0,
+        "rate": 0
+      },
+      "attr_other": {
+        "total": 6,
+        "changed": 0,
+        "added": 0,
+        "rate": 0
+      }
+    },
+    "SideMenu": {
+      "class": {
+        "total": 14,
+        "changed": 14,
+        "added": 14,
+        "rate": 1
+      },
+      "id": {
+        "total": 1,
+        "changed": 0,
+        "added": 0,
+        "rate": 0
+      },
+      "data_v": {
+        "total": 0,
+        "changed": 0,
+        "added": 0,
+        "rate": null
+      },
+      "data_other": {
+        "total": 1,
+        "changed": 0,
+        "added": 0,
+        "rate": 0
+      },
+      "aria": {
+        "total": 2,
+        "changed": 0,
+        "added": 0,
+        "rate": 0
+      },
+      "attr_other": {
+        "total": 5,
+        "changed": 0,
+        "added": 0,
+        "rate": 0
+      }
+    }
+  },
+  "elements_with_class": 26,
+  "elements_class_changed": 26,
+  "element_class_change_rate": 1,
+  "elements_any_change": 26,
+  "element_any_change_rate": 1,
+  "class_selector_survival": {
+    "selectors": 14,
+    "same_match_set": 0,
+    "broken": 14,
+    "changed_match_set": 0,
+    "wrong_only": 0
+  },
+  "token_selector_survival": {
+    "selectors": 14,
+    "same_match_set": 0,
+    "broken": 14,
+    "changed_match_set": 0,
+    "wrong_only": 0,
+    "wrong_only_tokens": []
+  },
+  "reassigned_tokens": [],
+  "class_token_mappings": [
+    {
+      "from": "SideMenu-module__active___LBcTU",
+      "to": "SideMenu-module__active___-mELI",
+      "elements": 1,
+      "components": [
+        "SideMenu"
+      ],
+      "example_path": "body>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>aside:nth-child(1)>nav:nth-child(1)>ul:nth-child(1)>li:nth-child(2)>a:nth-child(1)"
+    },
+    {
+      "from": "SideMenu-module__item___Tvj5d",
+      "to": "SideMenu-module__item___e1sxs",
+      "elements": 5,
+      "components": [
+        "SideMenu"
+      ],
+      "example_path": "body>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>aside:nth-child(1)>nav:nth-child(1)>ul:nth-child(1)>li:nth-child(1)"
+    },
+    {
+      "from": "SideMenu-module__link___xehAt",
+      "to": "SideMenu-module__link___gsofo",
+      "elements": 5,
+      "components": [
+        "SideMenu"
+      ],
+      "example_path": "body>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>aside:nth-child(1)>nav:nth-child(1)>ul:nth-child(1)>li:nth-child(1)>a:nth-child(1)"
+    },
+    {
+      "from": "SideMenu-module__list___thN4g",
+      "to": "SideMenu-module__list___Q7qo7",
+      "elements": 1,
+      "components": [
+        "SideMenu"
+      ],
+      "example_path": "body>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>aside:nth-child(1)>nav:nth-child(1)>ul:nth-child(1)"
+    },
+    {
+      "from": "SideMenu-module__menu___GNIkk",
+      "to": "SideMenu-module__menu___cCuBL",
+      "elements": 1,
+      "components": [
+        "SideMenu"
+      ],
+      "example_path": "body>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>aside:nth-child(1)>nav:nth-child(1)"
+    },
+    {
+      "from": "SideMenu-module__sidemenu___8cwbP",
+      "to": "SideMenu-module__sidemenu___NAXVl",
+      "elements": 1,
+      "components": [
+        "SideMenu"
+      ],
+      "example_path": "body>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>aside:nth-child(1)"
+    },
+    {
+      "from": "TopNav-module__brand___YEaL6",
+      "to": "TopNav-module__brand___cwmff",
+      "elements": 1,
+      "components": [
+        "TopNav"
+      ],
+      "example_path": "body>div:nth-child(1)>div:nth-child(1)>header:nth-child(1)>a:nth-child(1)"
+    },
+    {
+      "from": "TopNav-module__button___rQOa5",
+      "to": "TopNav-module__button___YzHeZ",
+      "elements": 1,
+      "components": [
+        "TopNav"
+      ],
+      "example_path": "body>div:nth-child(1)>div:nth-child(1)>header:nth-child(1)>button:nth-child(3)"
+    },
+    {
+      "from": "TopNav-module__current___3UmUq",
+      "to": "TopNav-module__current___rqoHp",
+      "elements": 1,
+      "components": [
+        "TopNav"
+      ],
+      "example_path": "body>div:nth-child(1)>div:nth-child(1)>header:nth-child(1)>nav:nth-child(2)>ul:nth-child(1)>li:nth-child(1)>a:nth-child(1)"
+    },
+    {
+      "from": "TopNav-module__item___gtAqi",
+      "to": "TopNav-module__item___8F-4I",
+      "elements": 4,
+      "components": [
+        "TopNav"
+      ],
+      "example_path": "body>div:nth-child(1)>div:nth-child(1)>header:nth-child(1)>nav:nth-child(2)>ul:nth-child(1)>li:nth-child(1)"
+    },
+    {
+      "from": "TopNav-module__link___T-ZfD",
+      "to": "TopNav-module__link___2V1GE",
+      "elements": 4,
+      "components": [
+        "TopNav"
+      ],
+      "example_path": "body>div:nth-child(1)>div:nth-child(1)>header:nth-child(1)>nav:nth-child(2)>ul:nth-child(1)>li:nth-child(1)>a:nth-child(1)"
+    },
+    {
+      "from": "TopNav-module__list___MIlQf",
+      "to": "TopNav-module__list___VCTrw",
+      "elements": 1,
+      "components": [
+        "TopNav"
+      ],
+      "example_path": "body>div:nth-child(1)>div:nth-child(1)>header:nth-child(1)>nav:nth-child(2)>ul:nth-child(1)"
+    },
+    {
+      "from": "TopNav-module__nav___BejWf",
+      "to": "TopNav-module__nav___5z0Jf",
+      "elements": 1,
+      "components": [
+        "TopNav"
+      ],
+      "example_path": "body>div:nth-child(1)>div:nth-child(1)>header:nth-child(1)>nav:nth-child(2)"
+    },
+    {
+      "from": "TopNav-module__topnav___TXHTd",
+      "to": "TopNav-module__topnav___TT5JS",
+      "elements": 1,
+      "components": [
+        "TopNav"
+      ],
+      "example_path": "body>div:nth-child(1)>div:nth-child(1)>header:nth-child(1)"
+    }
+  ],
+  "data_v_mappings": [],
+  "probes": {
+    "a": {
+      "header.backgroundColor": "rgb(31, 41, 55)",
+      "header.paddingLeft": "16px",
+      "header a[aria-current].color": "rgb(255, 255, 255)",
+      "aside.backgroundColor": "rgb(249, 250, 251)",
+      "aside a[aria-current].backgroundColor": "rgb(219, 234, 254)",
+      "footer.backgroundColor": "rgb(243, 244, 246)"
+    },
+    "b": {
+      "header.backgroundColor": "rgb(31, 41, 55)",
+      "header.paddingLeft": "16px",
+      "header a[aria-current].color": "rgb(255, 255, 255)",
+      "aside.backgroundColor": "rgb(249, 250, 251)",
+      "aside a[aria-current].backgroundColor": "rgb(219, 234, 254)",
+      "footer.backgroundColor": "rgb(243, 244, 246)"
+    }
+  },
+  "element_changes": [
+    {
+      "path": "body>div:nth-child(1)>div:nth-child(1)>header:nth-child(1)",
+      "tag": "header",
+      "component": "TopNav",
+      "class": {
+        "before": [
+          "TopNav-module__topnav___TXHTd"
+        ],
+        "after": [
+          "TopNav-module__topnav___TT5JS"
+        ],
+        "removed": [
+          "TopNav-module__topnav___TXHTd"
+        ],
+        "added": [
+          "TopNav-module__topnav___TT5JS"
+        ]
+      }
+    },
+    {
+      "path": "body>div:nth-child(1)>div:nth-child(1)>header:nth-child(1)>a:nth-child(1)",
+      "tag": "a",
+      "component": "TopNav",
+      "class": {
+        "before": [
+          "TopNav-module__brand___YEaL6"
+        ],
+        "after": [
+          "TopNav-module__brand___cwmff"
+        ],
+        "removed": [
+          "TopNav-module__brand___YEaL6"
+        ],
+        "added": [
+          "TopNav-module__brand___cwmff"
+        ]
+      }
+    },
+    {
+      "path": "body>div:nth-child(1)>div:nth-child(1)>header:nth-child(1)>nav:nth-child(2)",
+      "tag": "nav",
+      "component": "TopNav",
+      "class": {
+        "before": [
+          "TopNav-module__nav___BejWf"
+        ],
+        "after": [
+          "TopNav-module__nav___5z0Jf"
+        ],
+        "removed": [
+          "TopNav-module__nav___BejWf"
+        ],
+        "added": [
+          "TopNav-module__nav___5z0Jf"
+        ]
+      }
+    },
+    {
+      "path": "body>div:nth-child(1)>div:nth-child(1)>header:nth-child(1)>nav:nth-child(2)>ul:nth-child(1)",
+      "tag": "ul",
+      "component": "TopNav",
+      "class": {
+        "before": [
+          "TopNav-module__list___MIlQf"
+        ],
+        "after": [
+          "TopNav-module__list___VCTrw"
+        ],
+        "removed": [
+          "TopNav-module__list___MIlQf"
+        ],
+        "added": [
+          "TopNav-module__list___VCTrw"
+        ]
+      }
+    },
+    {
+      "path": "body>div:nth-child(1)>div:nth-child(1)>header:nth-child(1)>nav:nth-child(2)>ul:nth-child(1)>li:nth-child(1)",
+      "tag": "li",
+      "component": "TopNav",
+      "class": {
+        "before": [
+          "TopNav-module__item___gtAqi"
+        ],
+        "after": [
+          "TopNav-module__item___8F-4I"
+        ],
+        "removed": [
+          "TopNav-module__item___gtAqi"
+        ],
+        "added": [
+          "TopNav-module__item___8F-4I"
+        ]
+      }
+    },
+    {
+      "path": "body>div:nth-child(1)>div:nth-child(1)>header:nth-child(1)>nav:nth-child(2)>ul:nth-child(1)>li:nth-child(1)>a:nth-child(1)",
+      "tag": "a",
+      "component": "TopNav",
+      "class": {
+        "before": [
+          "TopNav-module__link___T-ZfD",
+          "TopNav-module__current___3UmUq"
+        ],
+        "after": [
+          "TopNav-module__link___2V1GE",
+          "TopNav-module__current___rqoHp"
+        ],
+        "removed": [
+          "TopNav-module__link___T-ZfD",
+          "TopNav-module__current___3UmUq"
+        ],
+        "added": [
+          "TopNav-module__link___2V1GE",
+          "TopNav-module__current___rqoHp"
+        ]
+      }
+    },
+    {
+      "path": "body>div:nth-child(1)>div:nth-child(1)>header:nth-child(1)>nav:nth-child(2)>ul:nth-child(1)>li:nth-child(2)",
+      "tag": "li",
+      "component": "TopNav",
+      "class": {
+        "before": [
+          "TopNav-module__item___gtAqi"
+        ],
+        "after": [
+          "TopNav-module__item___8F-4I"
+        ],
+        "removed": [
+          "TopNav-module__item___gtAqi"
+        ],
+        "added": [
+          "TopNav-module__item___8F-4I"
+        ]
+      }
+    },
+    {
+      "path": "body>div:nth-child(1)>div:nth-child(1)>header:nth-child(1)>nav:nth-child(2)>ul:nth-child(1)>li:nth-child(2)>a:nth-child(1)",
+      "tag": "a",
+      "component": "TopNav",
+      "class": {
+        "before": [
+          "TopNav-module__link___T-ZfD"
+        ],
+        "after": [
+          "TopNav-module__link___2V1GE"
+        ],
+        "removed": [
+          "TopNav-module__link___T-ZfD"
+        ],
+        "added": [
+          "TopNav-module__link___2V1GE"
+        ]
+      }
+    },
+    {
+      "path": "body>div:nth-child(1)>div:nth-child(1)>header:nth-child(1)>nav:nth-child(2)>ul:nth-child(1)>li:nth-child(3)",
+      "tag": "li",
+      "component": "TopNav",
+      "class": {
+        "before": [
+          "TopNav-module__item___gtAqi"
+        ],
+        "after": [
+          "TopNav-module__item___8F-4I"
+        ],
+        "removed": [
+          "TopNav-module__item___gtAqi"
+        ],
+        "added": [
+          "TopNav-module__item___8F-4I"
+        ]
+      }
+    },
+    {
+      "path": "body>div:nth-child(1)>div:nth-child(1)>header:nth-child(1)>nav:nth-child(2)>ul:nth-child(1)>li:nth-child(3)>a:nth-child(1)",
+      "tag": "a",
+      "component": "TopNav",
+      "class": {
+        "before": [
+          "TopNav-module__link___T-ZfD"
+        ],
+        "after": [
+          "TopNav-module__link___2V1GE"
+        ],
+        "removed": [
+          "TopNav-module__link___T-ZfD"
+        ],
+        "added": [
+          "TopNav-module__link___2V1GE"
+        ]
+      }
+    },
+    {
+      "path": "body>div:nth-child(1)>div:nth-child(1)>header:nth-child(1)>nav:nth-child(2)>ul:nth-child(1)>li:nth-child(4)",
+      "tag": "li",
+      "component": "TopNav",
+      "class": {
+        "before": [
+          "TopNav-module__item___gtAqi"
+        ],
+        "after": [
+          "TopNav-module__item___8F-4I"
+        ],
+        "removed": [
+          "TopNav-module__item___gtAqi"
+        ],
+        "added": [
+          "TopNav-module__item___8F-4I"
+        ]
+      }
+    },
+    {
+      "path": "body>div:nth-child(1)>div:nth-child(1)>header:nth-child(1)>nav:nth-child(2)>ul:nth-child(1)>li:nth-child(4)>a:nth-child(1)",
+      "tag": "a",
+      "component": "TopNav",
+      "class": {
+        "before": [
+          "TopNav-module__link___T-ZfD"
+        ],
+        "after": [
+          "TopNav-module__link___2V1GE"
+        ],
+        "removed": [
+          "TopNav-module__link___T-ZfD"
+        ],
+        "added": [
+          "TopNav-module__link___2V1GE"
+        ]
+      }
+    },
+    {
+      "path": "body>div:nth-child(1)>div:nth-child(1)>header:nth-child(1)>button:nth-child(3)",
+      "tag": "button",
+      "component": "TopNav",
+      "class": {
+        "before": [
+          "TopNav-module__button___rQOa5"
+        ],
+        "after": [
+          "TopNav-module__button___YzHeZ"
+        ],
+        "removed": [
+          "TopNav-module__button___rQOa5"
+        ],
+        "added": [
+          "TopNav-module__button___YzHeZ"
+        ]
+      }
+    },
+    {
+      "path": "body>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>aside:nth-child(1)",
+      "tag": "aside",
+      "component": "SideMenu",
+      "class": {
+        "before": [
+          "SideMenu-module__sidemenu___8cwbP"
+        ],
+        "after": [
+          "SideMenu-module__sidemenu___NAXVl"
+        ],
+        "removed": [
+          "SideMenu-module__sidemenu___8cwbP"
+        ],
+        "added": [
+          "SideMenu-module__sidemenu___NAXVl"
+        ]
+      }
+    },
+    {
+      "path": "body>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>aside:nth-child(1)>nav:nth-child(1)",
+      "tag": "nav",
+      "component": "SideMenu",
+      "class": {
+        "before": [
+          "SideMenu-module__menu___GNIkk"
+        ],
+        "after": [
+          "SideMenu-module__menu___cCuBL"
+        ],
+        "removed": [
+          "SideMenu-module__menu___GNIkk"
+        ],
+        "added": [
+          "SideMenu-module__menu___cCuBL"
+        ]
+      }
+    },
+    {
+      "path": "body>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>aside:nth-child(1)>nav:nth-child(1)>ul:nth-child(1)",
+      "tag": "ul",
+      "component": "SideMenu",
+      "class": {
+        "before": [
+          "SideMenu-module__list___thN4g"
+        ],
+        "after": [
+          "SideMenu-module__list___Q7qo7"
+        ],
+        "removed": [
+          "SideMenu-module__list___thN4g"
+        ],
+        "added": [
+          "SideMenu-module__list___Q7qo7"
+        ]
+      }
+    },
+    {
+      "path": "body>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>aside:nth-child(1)>nav:nth-child(1)>ul:nth-child(1)>li:nth-child(1)",
+      "tag": "li",
+      "component": "SideMenu",
+      "class": {
+        "before": [
+          "SideMenu-module__item___Tvj5d"
+        ],
+        "after": [
+          "SideMenu-module__item___e1sxs"
+        ],
+        "removed": [
+          "SideMenu-module__item___Tvj5d"
+        ],
+        "added": [
+          "SideMenu-module__item___e1sxs"
+        ]
+      }
+    },
+    {
+      "path": "body>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>aside:nth-child(1)>nav:nth-child(1)>ul:nth-child(1)>li:nth-child(1)>a:nth-child(1)",
+      "tag": "a",
+      "component": "SideMenu",
+      "class": {
+        "before": [
+          "SideMenu-module__link___xehAt"
+        ],
+        "after": [
+          "SideMenu-module__link___gsofo"
+        ],
+        "removed": [
+          "SideMenu-module__link___xehAt"
+        ],
+        "added": [
+          "SideMenu-module__link___gsofo"
+        ]
+      }
+    },
+    {
+      "path": "body>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>aside:nth-child(1)>nav:nth-child(1)>ul:nth-child(1)>li:nth-child(2)",
+      "tag": "li",
+      "component": "SideMenu",
+      "class": {
+        "before": [
+          "SideMenu-module__item___Tvj5d"
+        ],
+        "after": [
+          "SideMenu-module__item___e1sxs"
+        ],
+        "removed": [
+          "SideMenu-module__item___Tvj5d"
+        ],
+        "added": [
+          "SideMenu-module__item___e1sxs"
+        ]
+      }
+    },
+    {
+      "path": "body>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>aside:nth-child(1)>nav:nth-child(1)>ul:nth-child(1)>li:nth-child(2)>a:nth-child(1)",
+      "tag": "a",
+      "component": "SideMenu",
+      "class": {
+        "before": [
+          "SideMenu-module__link___xehAt",
+          "SideMenu-module__active___LBcTU"
+        ],
+        "after": [
+          "SideMenu-module__link___gsofo",
+          "SideMenu-module__active___-mELI"
+        ],
+        "removed": [
+          "SideMenu-module__link___xehAt",
+          "SideMenu-module__active___LBcTU"
+        ],
+        "added": [
+          "SideMenu-module__link___gsofo",
+          "SideMenu-module__active___-mELI"
+        ]
+      }
+    },
+    {
+      "path": "body>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>aside:nth-child(1)>nav:nth-child(1)>ul:nth-child(1)>li:nth-child(3)",
+      "tag": "li",
+      "component": "SideMenu",
+      "class": {
+        "before": [
+          "SideMenu-module__item___Tvj5d"
+        ],
+        "after": [
+          "SideMenu-module__item___e1sxs"
+        ],
+        "removed": [
+          "SideMenu-module__item___Tvj5d"
+        ],
+        "added": [
+          "SideMenu-module__item___e1sxs"
+        ]
+      }
+    },
+    {
+      "path": "body>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>aside:nth-child(1)>nav:nth-child(1)>ul:nth-child(1)>li:nth-child(3)>a:nth-child(1)",
+      "tag": "a",
+      "component": "SideMenu",
+      "class": {
+        "before": [
+          "SideMenu-module__link___xehAt"
+        ],
+        "after": [
+          "SideMenu-module__link___gsofo"
+        ],
+        "removed": [
+          "SideMenu-module__link___xehAt"
+        ],
+        "added": [
+          "SideMenu-module__link___gsofo"
+        ]
+      }
+    },
+    {
+      "path": "body>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>aside:nth-child(1)>nav:nth-child(1)>ul:nth-child(1)>li:nth-child(4)",
+      "tag": "li",
+      "component": "SideMenu",
+      "class": {
+        "before": [
+          "SideMenu-module__item___Tvj5d"
+        ],
+        "after": [
+          "SideMenu-module__item___e1sxs"
+        ],
+        "removed": [
+          "SideMenu-module__item___Tvj5d"
+        ],
+        "added": [
+          "SideMenu-module__item___e1sxs"
+        ]
+      }
+    },
+    {
+      "path": "body>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>aside:nth-child(1)>nav:nth-child(1)>ul:nth-child(1)>li:nth-child(4)>a:nth-child(1)",
+      "tag": "a",
+      "component": "SideMenu",
+      "class": {
+        "before": [
+          "SideMenu-module__link___xehAt"
+        ],
+        "after": [
+          "SideMenu-module__link___gsofo"
+        ],
+        "removed": [
+          "SideMenu-module__link___xehAt"
+        ],
+        "added": [
+          "SideMenu-module__link___gsofo"
+        ]
+      }
+    },
+    {
+      "path": "body>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>aside:nth-child(1)>nav:nth-child(1)>ul:nth-child(1)>li:nth-child(5)",
+      "tag": "li",
+      "component": "SideMenu",
+      "class": {
+        "before": [
+          "SideMenu-module__item___Tvj5d"
+        ],
+        "after": [
+          "SideMenu-module__item___e1sxs"
+        ],
+        "removed": [
+          "SideMenu-module__item___Tvj5d"
+        ],
+        "added": [
+          "SideMenu-module__item___e1sxs"
+        ]
+      }
+    },
+    {
+      "path": "body>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>aside:nth-child(1)>nav:nth-child(1)>ul:nth-child(1)>li:nth-child(5)>a:nth-child(1)",
+      "tag": "a",
+      "component": "SideMenu",
+      "class": {
+        "before": [
+          "SideMenu-module__link___xehAt"
+        ],
+        "after": [
+          "SideMenu-module__link___gsofo"
+        ],
+        "removed": [
+          "SideMenu-module__link___xehAt"
+        ],
+        "added": [
+          "SideMenu-module__link___gsofo"
+        ]
+      }
+    }
+  ]
+}

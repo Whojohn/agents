@@ -1,0 +1,143 @@
+<!DOCTYPE html><html lang="en"><head>
+    <script type="module" src="/@vite/client"></script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exp01 vue-scoped</title>
+  <style type="text/css" data-vite-dev-id="/home/user/agents/dom-stability-study/experiments/01-build/variants/vue-scoped/src/TopNav.vue?vue&amp;type=style&amp;index=0&amp;scoped=204343e1&amp;lang.css">
+.topnav[data-v-204343e1] {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+  height: 56px;
+  padding: 0 16px;
+  background-color: #111827;
+  color: #f9fafb;
+}
+.brand[data-v-204343e1] {
+  font-weight: 700;
+  color: inherit;
+  text-decoration: none;
+}
+.nav[data-v-204343e1] {
+  flex: 1;
+}
+.list[data-v-204343e1] {
+  display: flex;
+  gap: 16px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.item[data-v-204343e1] {
+  margin: 0;
+}
+.link[data-v-204343e1] {
+  color: #d1d5db;
+  text-decoration: none;
+}
+.current[data-v-204343e1] {
+  color: #ffffff;
+  font-weight: 600;
+  border-bottom: 2px solid #60a5fa;
+}
+.button[data-v-204343e1] {
+  padding: 6px 12px;
+  border: 0;
+  border-radius: 4px;
+  background-color: #2563eb;
+  color: #ffffff;
+  cursor: pointer;
+}
+</style><style type="text/css" data-vite-dev-id="/home/user/agents/dom-stability-study/experiments/01-build/variants/vue-scoped/src/SideMenu.vue?vue&amp;type=style&amp;index=0&amp;scoped=d19fdb4e&amp;lang.css">
+.sidemenu[data-v-d19fdb4e] {
+  width: 200px;
+  padding: 16px 0;
+  background-color: #f9fafb;
+  border-right: 1px solid #e5e7eb;
+}
+.menu[data-v-d19fdb4e] {
+  display: block;
+}
+.list[data-v-d19fdb4e] {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.item[data-v-d19fdb4e] {
+  margin: 0;
+}
+.link[data-v-d19fdb4e] {
+  display: block;
+  padding: 8px 16px;
+  color: #374151;
+  text-decoration: none;
+}
+.active[data-v-d19fdb4e] {
+  color: #1d4ed8;
+  background-color: #dbeafe;
+  font-weight: 600;
+}
+</style><style type="text/css" data-vite-dev-id="/home/user/agents/dom-stability-study/experiments/01-build/variants/vue-scoped/src/Content.vue?vue&amp;type=style&amp;index=0&amp;scoped=14411bc5&amp;lang.css">
+.content[data-v-14411bc5] {
+  flex: 1;
+  padding: 24px;
+}
+.title[data-v-14411bc5] {
+  margin: 0 0 16px;
+  font-size: 24px;
+}
+.actions[data-v-14411bc5] {
+  display: flex;
+  gap: 8px;
+}
+.primary[data-v-14411bc5] {
+  padding: 8px 14px;
+  border: 0;
+  border-radius: 4px;
+  background-color: #2563eb;
+  color: #ffffff;
+}
+.secondary[data-v-14411bc5] {
+  padding: 8px 14px;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  background-color: #ffffff;
+  color: #111827;
+}
+.danger[data-v-14411bc5] {
+  padding: 8px 14px;
+  border: 0;
+  border-radius: 4px;
+  background-color: #dc2626;
+  color: #ffffff;
+}
+</style><style type="text/css" data-vite-dev-id="/home/user/agents/dom-stability-study/experiments/01-build/variants/vue-scoped/src/Footer.vue?vue&amp;type=style&amp;index=0&amp;scoped=5ff09ee9&amp;lang.css">
+.footer[data-v-5ff09ee9] {
+  padding: 12px 16px;
+  background-color: #f3f4f6;
+  border-top: 1px solid #e5e7eb;
+}
+.text[data-v-5ff09ee9] {
+  margin: 0;
+  font-size: 12px;
+  color: #6b7280;
+}
+</style><style type="text/css" data-vite-dev-id="/home/user/agents/dom-stability-study/experiments/01-build/variants/vue-scoped/src/App.vue?vue&amp;type=style&amp;index=0&amp;scoped=7a7a37b1&amp;lang.css">
+.app[data-v-7a7a37b1] {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  font-family: system-ui, sans-serif;
+}
+.body[data-v-7a7a37b1] {
+  flex: 1;
+  display: flex;
+}
+</style></head>
+  <body>
+    <div id="root" data-v-app=""><div data-v-7a7a37b1="" class="app"><header data-v-204343e1="" data-v-7a7a37b1="" class="topnav"><a data-v-204343e1="" class="brand" href="#/">Acme</a><nav data-v-204343e1="" class="nav" id="main-nav" aria-label="Main"><ul data-v-204343e1="" class="list"><li data-v-204343e1="" class="item"><a data-v-204343e1="" class="link current" href="#/" aria-current="page">Home</a></li><li data-v-204343e1="" class="item"><a data-v-204343e1="" class="link" href="#/products">Products</a></li><li data-v-204343e1="" class="item"><a data-v-204343e1="" class="link" href="#/pricing">Pricing</a></li><li data-v-204343e1="" class="item"><a data-v-204343e1="" class="link" href="#/docs">Docs</a></li></ul></nav><button data-v-204343e1="" type="button" class="button" data-testid="topnav-signin">Sign in</button></header><div data-v-7a7a37b1="" class="body"><aside data-v-d19fdb4e="" data-v-7a7a37b1="" data-testid="sidemenu" class="sidemenu"><nav data-v-d19fdb4e="" class="menu" id="side-nav" aria-label="Sidebar"><ul data-v-d19fdb4e="" class="list"><li data-v-d19fdb4e="" class="item"><a data-v-d19fdb4e="" class="link" href="#/dashboard">Dashboard</a></li><li data-v-d19fdb4e="" class="item"><a data-v-d19fdb4e="" class="link active" href="#/orders" aria-current="page">Orders</a></li><li data-v-d19fdb4e="" class="item"><a data-v-d19fdb4e="" class="link" href="#/customers">Customers</a></li><li data-v-d19fdb4e="" class="item"><a data-v-d19fdb4e="" class="link" href="#/reports">Reports</a></li><li data-v-d19fdb4e="" class="item"><a data-v-d19fdb4e="" class="link" href="#/settings">Settings</a></li></ul></nav></aside><main data-v-14411bc5="" data-v-7a7a37b1="" class="content"><h1 class="title" data-v-14411bc5="">Orders</h1><div class="actions" data-v-14411bc5=""><button type="button" class="primary" data-testid="btn-new" data-v-14411bc5="">New order</button><button type="button" class="secondary" data-testid="btn-export" data-v-14411bc5="">Export</button><button type="button" class="danger" data-testid="btn-delete" data-v-14411bc5="">Delete</button></div></main></div><footer data-v-5ff09ee9="" data-v-7a7a37b1="" class="footer"><p data-v-5ff09ee9="" class="text">© 2026 Acme Inc.</p></footer></div></div>
+    <script type="module" src="/src/main.js"></script>
+  
+
+</body></html>

@@ -1,0 +1,1879 @@
+- banner:
+  - heading "logo Ant Design" [level=1]:
+    - link "logo Ant Design":
+      - /url: /
+      - img "logo"
+      - text: Ant Design
+  - img "Search"
+  - textbox "Type keywords..."
+  - menu:
+    - menuitem "Design":
+      - link "Design":
+        - /url: /docs/spec/introduce
+    - menuitem "Development":
+      - link "Development":
+        - /url: /docs/react/introduce
+    - menuitem "Components":
+      - link "Components":
+        - /url: /components/overview/
+    - menuitem "Blog":
+      - link "Blog":
+        - /url: /docs/blog/v5-ood
+    - menuitem "Resources":
+      - link "Resources":
+        - /url: /docs/resources
+  - link "YouMind":
+    - /url: https://youmind.com?utm_source=ant-design
+    - img "YouMind"
+  - link "TRACTIAN":
+    - /url: https://tractian.com?utm_source=ant-design
+    - img "TRACTIAN"
+  - link "LobeHub":
+    - /url: https://lobehub.com?utm_source=ant-design
+    - img "LobeHub"
+  - link "CodeRabbit":
+    - /url: https://coderabbit.ai?utm_source=ant-design
+    - img "CodeRabbit"
+  - text: 6.7.3
+  - combobox
+  - button "中 En"
+  - button "RTL Switch Button":
+    - img:
+      - img "Direction Icon"
+  - button:
+    - img
+  - link "github":
+    - /url: https://github.com/ant-design/ant-design
+    - button "github":
+      - img "github"
+- main:
+  - menu:
+    - menuitem "Components Overview":
+      - link "Components Overview":
+        - /url: /components/overview
+    - menuitem "Changelog v6.7.3":
+      - link "Changelog v6.7.3":
+        - /url: /components/changelog
+    - text: General
+    - group:
+      - menuitem "Button":
+        - link "Button":
+          - /url: /components/button
+      - menuitem "FloatButton":
+        - link "FloatButton":
+          - /url: /components/float-button
+      - menuitem "Icon":
+        - link "Icon":
+          - /url: /components/icon
+      - menuitem "Typography":
+        - link "Typography":
+          - /url: /components/typography
+    - text: Layout
+    - group:
+      - menuitem "Divider":
+        - link "Divider":
+          - /url: /components/divider
+      - menuitem "Flex":
+        - link "Flex":
+          - /url: /components/flex
+      - menuitem "Grid":
+        - link "Grid":
+          - /url: /components/grid
+      - menuitem "Layout":
+        - link "Layout":
+          - /url: /components/layout
+      - menuitem "Masonry 6.0.0":
+        - link "Masonry 6.0.0":
+          - /url: /components/masonry
+      - menuitem "Space":
+        - link "Space":
+          - /url: /components/space
+      - menuitem "Splitter":
+        - link "Splitter":
+          - /url: /components/splitter
+    - text: Navigation
+    - group:
+      - menuitem "Anchor":
+        - link "Anchor":
+          - /url: /components/anchor
+      - menuitem "Breadcrumb":
+        - link "Breadcrumb":
+          - /url: /components/breadcrumb
+      - menuitem "Dropdown":
+        - link "Dropdown":
+          - /url: /components/dropdown
+      - menuitem "Menu":
+        - link "Menu":
+          - /url: /components/menu
+      - menuitem "Pagination":
+        - link "Pagination":
+          - /url: /components/pagination
+      - menuitem "Steps":
+        - link "Steps":
+          - /url: /components/steps
+      - menuitem "Tabs":
+        - link "Tabs":
+          - /url: /components/tabs
+    - text: Data Entry
+    - group:
+      - menuitem "AutoComplete":
+        - link "AutoComplete":
+          - /url: /components/auto-complete
+      - menuitem "Cascader":
+        - link "Cascader":
+          - /url: /components/cascader
+      - menuitem "Checkbox":
+        - link "Checkbox":
+          - /url: /components/checkbox
+      - menuitem "ColorPicker":
+        - link "ColorPicker":
+          - /url: /components/color-picker
+      - menuitem "DatePicker":
+        - link "DatePicker":
+          - /url: /components/date-picker
+      - menuitem "Form":
+        - link "Form":
+          - /url: /components/form
+      - menuitem "Input":
+        - link "Input":
+          - /url: /components/input
+      - menuitem "InputNumber":
+        - link "InputNumber":
+          - /url: /components/input-number
+      - menuitem "Mentions":
+        - link "Mentions":
+          - /url: /components/mentions
+      - menuitem "Radio":
+        - link "Radio":
+          - /url: /components/radio
+      - menuitem "Rate":
+        - link "Rate":
+          - /url: /components/rate
+      - menuitem "Select":
+        - link "Select":
+          - /url: /components/select
+      - menuitem "Slider":
+        - link "Slider":
+          - /url: /components/slider
+      - menuitem "Switch":
+        - link "Switch":
+          - /url: /components/switch
+      - menuitem "TimePicker":
+        - link "TimePicker":
+          - /url: /components/time-picker
+      - menuitem "Transfer":
+        - link "Transfer":
+          - /url: /components/transfer
+      - menuitem "TreeSelect":
+        - link "TreeSelect":
+          - /url: /components/tree-select
+      - menuitem "Upload":
+        - link "Upload":
+          - /url: /components/upload
+    - text: Data Display
+    - group:
+      - menuitem "Avatar":
+        - link "Avatar":
+          - /url: /components/avatar
+      - menuitem "Badge":
+        - link "Badge":
+          - /url: /components/badge
+      - menuitem "Calendar":
+        - link "Calendar":
+          - /url: /components/calendar
+      - menuitem "Card":
+        - link "Card":
+          - /url: /components/card
+      - menuitem "Carousel":
+        - link "Carousel":
+          - /url: /components/carousel
+      - menuitem "Collapse":
+        - link "Collapse":
+          - /url: /components/collapse
+      - menuitem "Descriptions":
+        - link "Descriptions":
+          - /url: /components/descriptions
+      - menuitem "Empty":
+        - link "Empty":
+          - /url: /components/empty
+      - menuitem "Image":
+        - link "Image":
+          - /url: /components/image
+      - menuitem "List DEPRECATED":
+        - link "List DEPRECATED":
+          - /url: /components/list
+      - menuitem "Listy 6.6.0":
+        - link "Listy 6.6.0":
+          - /url: /components/listy
+      - menuitem "Popover":
+        - link "Popover":
+          - /url: /components/popover
+      - menuitem "QRCode":
+        - link "QRCode":
+          - /url: /components/qr-code
+      - menuitem "Segmented":
+        - link "Segmented":
+          - /url: /components/segmented
+      - menuitem "Statistic":
+        - link "Statistic":
+          - /url: /components/statistic
+      - menuitem "Table":
+        - link "Table":
+          - /url: /components/table
+      - menuitem "Tag":
+        - link "Tag":
+          - /url: /components/tag
+      - menuitem "Timeline":
+        - link "Timeline":
+          - /url: /components/timeline
+      - menuitem "Tooltip":
+        - link "Tooltip":
+          - /url: /components/tooltip
+      - menuitem "Tour":
+        - link "Tour":
+          - /url: /components/tour
+      - menuitem "Tree":
+        - link "Tree":
+          - /url: /components/tree
+    - text: Feedback
+    - group:
+      - menuitem "Alert":
+        - link "Alert":
+          - /url: /components/alert
+      - menuitem "Drawer":
+        - link "Drawer":
+          - /url: /components/drawer
+      - menuitem "Message":
+        - link "Message":
+          - /url: /components/message
+      - menuitem "Modal":
+        - link "Modal":
+          - /url: /components/modal
+      - menuitem "Notification":
+        - link "Notification":
+          - /url: /components/notification
+      - menuitem "Popconfirm":
+        - link "Popconfirm":
+          - /url: /components/popconfirm
+      - menuitem "Progress":
+        - link "Progress":
+          - /url: /components/progress
+      - menuitem "Result":
+        - link "Result":
+          - /url: /components/result
+      - menuitem "Skeleton":
+        - link "Skeleton":
+          - /url: /components/skeleton
+      - menuitem "Spin":
+        - link "Spin":
+          - /url: /components/spin
+      - menuitem "Watermark":
+        - link "Watermark":
+          - /url: /components/watermark
+    - text: Other
+    - group:
+      - menuitem "Affix":
+        - link "Affix":
+          - /url: /components/affix
+      - menuitem "App":
+        - link "App":
+          - /url: /components/app
+      - menuitem "BorderBeam 6.4.0":
+        - link "BorderBeam 6.4.0":
+          - /url: /components/border-beam
+      - menuitem "ConfigProvider":
+        - link "ConfigProvider":
+          - /url: /components/config-provider
+      - menuitem "Util":
+        - link "Util":
+          - /url: /components/_util
+  - link "When To Use":
+    - /url: "#when-to-use"
+  - link "Examples":
+    - /url: "#examples"
+  - link "Syntactic sugar":
+    - /url: "#button-demo-basic"
+  - link "Color & Variant":
+    - /url: "#button-demo-color-variant"
+  - link "Icon":
+    - /url: "#button-demo-icon"
+  - link "Icon Placement":
+    - /url: "#button-demo-icon-placement"
+  - link "Size":
+    - /url: "#button-demo-size"
+  - link "Disabled":
+    - /url: "#button-demo-disabled"
+  - link "Loading":
+    - /url: "#button-demo-loading"
+  - link "Multiple Buttons":
+    - /url: "#button-demo-multiple"
+  - link "Ghost Button":
+    - /url: "#button-demo-ghost"
+  - link "Danger Buttons":
+    - /url: "#button-demo-danger"
+  - link "Block Button":
+    - /url: "#button-demo-block"
+  - link "Gradient Button":
+    - /url: "#button-demo-linear-gradient"
+  - link "Custom Wave":
+    - /url: "#button-demo-wave"
+  - link "Custom disabled backgroundColor":
+    - /url: "#button-demo-custom-disabled-bg"
+  - link "Custom semantic dom styling":
+    - /url: "#button-demo-style-class"
+  - link "API":
+    - /url: "#api"
+  - link "PresetColors":
+    - /url: "#presetcolors"
+  - link "Semantic DOM":
+    - /url: "#semantic-dom"
+  - link "Design Token":
+    - /url: "#design-token"
+  - link "FAQ":
+    - /url: "#faq"
+  - link "How to choose type and color & variant?":
+    - /url: "#faq-type-color-variant"
+  - link "How to close the click wave effect?":
+    - /url: "#faq-close-wave-effect"
+  - link "Design Guide":
+    - /url: "#design-guide"
+  - article:
+    - heading "Button" [level=1]
+    - text: To trigger an operation.
+    - table:
+      - rowgroup:
+        - 'row "Import import { Button } from ''antd'';"':
+          - 'cell "Import import { Button } from ''antd'';"'
+        - row "GitHub github components/button bug Issue issues-close Open issues 9":
+          - cell "GitHub github components/button bug Issue issues-close Open issues 9":
+            - text: GitHub
+            - link "github components/button":
+              - /url: https://github.com/ant-design/ant-design/blob/master/components/button
+              - img "github"
+              - text: components/button
+            - link "bug Issue":
+              - /url: https://github.com/ant-design/ant-design/issues/new/choose
+              - img "bug"
+              - text: Issue
+            - link "issues-close Open issues 9":
+              - /url: https://github.com/ant-design/ant-design/issues?q=is%3Aopen%20(is%3Aissue%20in%3Atitle%20Button)
+              - img "issues-close"
+              - text: Open issues 9
+        - row "Docs edit Edit this page compass Design file-text LLMs.md history Changelog":
+          - cell "Docs edit Edit this page compass Design file-text LLMs.md history Changelog":
+            - text: Docs
+            - link "edit Edit this page":
+              - /url: https://github.com/ant-design/ant-design/edit/master/components/button/index.en-US.md
+              - img "edit"
+              - text: Edit this page
+            - link "compass Design":
+              - /url: /docs/spec/buttons
+              - img "compass"
+              - text: Design
+            - link "file-text LLMs.md":
+              - /url: /components/button.md
+              - img "file-text"
+              - text: LLMs.md
+            - img "history"
+            - text: Changelog
+    - separator
+    - heading "When To Use" [level=2]
+    - paragraph: A button means an operation (or a series of operations). Clicking a button will trigger its corresponding business logic.
+    - paragraph: In Ant Design we provide 5 types of button.
+    - list:
+      - listitem: "🔵 Primary button: used for the main action, there can be at most one primary button in a section."
+      - listitem: "⚪️ Default button: used for a series of actions without priority."
+      - listitem: "😶 Dashed button: commonly used for adding more actions."
+      - listitem: "🔤 Text button: used for the most secondary action."
+      - listitem: "🔗 Link button: used for external links."
+    - paragraph: And 4 other properties additionally.
+    - list:
+      - listitem:
+        - text: 🔴
+        - code: danger
+        - text: ": used for actions of risk, like deletion or authorization."
+      - listitem:
+        - text: 👻
+        - code: ghost
+        - text: ": used in situations with complex background, home pages usually."
+      - listitem:
+        - text: 🚫
+        - code: disabled
+        - text: ": used when actions are not available."
+      - listitem:
+        - text: 🔃
+        - code: loading
+        - text: ": adds a loading spinner in button, avoids multiple submits too."
+    - heading "Examples" [level=2]
+    - button "code":
+      - img "code"
+    - button "bug":
+      - img "bug"
+    - button "Primary Button"
+    - button "Default Button"
+    - button "Dashed Button"
+    - button "Text Button"
+    - button "Link Button"
+    - link "Syntactic sugar":
+      - /url: "#button-demo-basic"
+    - link "edit":
+      - /url: https://github.com/ant-design/ant-design/edit/master/components/button/demo/basic.tsx
+      - img "edit"
+    - paragraph:
+      - text: Through the
+      - code: type
+      - text: "syntactic sugar, use the preset button styles:"
+      - code: primary
+      - text: buttons,
+      - code: default
+      - text: buttons,
+      - code: dashed
+      - text: buttons,
+      - code: text
+      - text: buttons, and
+      - code: link
+      - text: buttons.
+    - img:
+      - img "CodeSandbox Icon"
+    - img "Hitu Icon"
+    - button "open in new tab":
+      - img "thunderbolt"
+    - img:
+      - img "codepen icon"
+    - link "open in new tab":
+      - /url: /~demos/button-demo-basic?routeId=components%2Fbutton%2Findex.en-US
+      - img:
+        - img "External Link Icon"
+    - button:
+      - img:
+        - img "Expand Icon"
+    - button "search":
+      - img "search"
+    - button "A"
+    - button "search Search":
+      - img "search"
+      - text: Search
+    - button "search":
+      - img "search"
+    - button "search Search":
+      - img "search"
+      - text: Search
+    - button "search":
+      - img "search"
+    - button "search Search":
+      - img "search"
+      - text: Search
+    - button "search":
+      - img "search"
+    - button "search Search":
+      - img "search"
+      - text: Search
+    - link "search":
+      - /url: https://www.google.com
+      - img "search"
+    - link "Icon":
+      - /url: "#button-demo-icon"
+    - link "edit":
+      - /url: https://github.com/ant-design/ant-design/edit/master/components/button/demo/icon.tsx
+      - img "edit"
+    - paragraph:
+      - text: You can add an icon using the
+      - code: icon
+      - text: property.
+    - img:
+      - img "CodeSandbox Icon"
+    - img "Hitu Icon"
+    - button "open in new tab":
+      - img "thunderbolt"
+    - img:
+      - img "codepen icon"
+    - link "open in new tab":
+      - /url: /~demos/button-demo-icon?routeId=components%2Fbutton%2Findex.en-US
+      - img:
+        - img "External Link Icon"
+    - button:
+      - img:
+        - img "Expand Icon"
+    - radiogroup:
+      - radio "Large" [checked]
+      - text: Large
+      - radio "Medium"
+      - text: Medium
+      - radio "Small"
+      - text: Small
+    - separator: Preview
+    - button "Primary"
+    - button "Default"
+    - button "Dashed"
+    - button "Link"
+    - button "download":
+      - img "download"
+    - button "download":
+      - img "download"
+    - button "download":
+      - img "download"
+    - button "download Download":
+      - img "download"
+      - text: Download
+    - button "download Download":
+      - img "download"
+      - text: Download
+    - link "Size":
+      - /url: "#button-demo-size"
+    - link "edit":
+      - /url: https://github.com/ant-design/ant-design/edit/master/components/button/demo/size.tsx
+      - img "edit"
+    - paragraph: "Ant Design supports three sizes of buttons: small, medium and large."
+    - paragraph:
+      - text: If a large or small button is desired, set the
+      - code: size
+      - text: property to either
+      - code: large
+      - text: or
+      - code: small
+      - text: respectively. Omit the
+      - code: size
+      - text: property for a button with the default
+      - code: medium
+      - text: size.
+    - img:
+      - img "CodeSandbox Icon"
+    - img "Hitu Icon"
+    - button "open in new tab":
+      - img "thunderbolt"
+    - img:
+      - img "codepen icon"
+    - link "open in new tab":
+      - /url: /~demos/button-demo-size?routeId=components%2Fbutton%2Findex.en-US
+      - img:
+        - img "External Link Icon"
+    - button:
+      - img:
+        - img "Expand Icon"
+    - button "loading Loading":
+      - img "loading"
+      - text: Loading
+    - button "loading Loading":
+      - img "loading"
+      - text: Loading
+    - button "loading":
+      - img "loading"
+    - button "sync Loading Icon":
+      - img "sync"
+      - text: Loading Icon
+    - button "Icon Start"
+    - button "Icon End"
+    - button "poweroff Icon Replace":
+      - img "poweroff"
+      - text: Icon Replace
+    - button "poweroff":
+      - img "poweroff"
+    - button "poweroff Loading Icon":
+      - img "poweroff"
+      - text: Loading Icon
+    - link "Loading":
+      - /url: "#button-demo-loading"
+    - link "edit":
+      - /url: https://github.com/ant-design/ant-design/edit/master/components/button/demo/loading.tsx
+      - img "edit"
+    - paragraph:
+      - text: A loading indicator can be added to a button by setting the
+      - code: loading
+      - text: property on the
+      - code: Button
+      - text: . The
+      - code: loading.icon
+      - text: can be used to customize the loading icon.
+    - img:
+      - img "CodeSandbox Icon"
+    - img "Hitu Icon"
+    - button "open in new tab":
+      - img "thunderbolt"
+    - img:
+      - img "codepen icon"
+    - link "open in new tab":
+      - /url: /~demos/button-demo-loading?routeId=components%2Fbutton%2Findex.en-US
+      - img:
+        - img "External Link Icon"
+    - button:
+      - img:
+        - img "Expand Icon"
+    - button "Primary"
+    - button "Default"
+    - button "Dashed"
+    - button "Danger"
+    - link "Ghost Button":
+      - /url: "#button-demo-ghost"
+    - link "edit":
+      - /url: https://github.com/ant-design/ant-design/edit/master/components/button/demo/ghost.tsx
+      - img "edit"
+    - paragraph:
+      - text: The
+      - code: ghost
+      - text: property will make a button's background transparent, this is commonly used in colored background.
+    - img:
+      - img "CodeSandbox Icon"
+    - img "Hitu Icon"
+    - button "open in new tab":
+      - img "thunderbolt"
+    - img:
+      - img "codepen icon"
+    - link "open in new tab":
+      - /url: /~demos/button-demo-ghost?routeId=components%2Fbutton%2Findex.en-US
+      - img:
+        - img "External Link Icon"
+    - button:
+      - img:
+        - img "Expand Icon"
+    - button "Primary"
+    - button "Default"
+    - button "Dashed"
+    - button "disabled" [disabled]
+    - button "text"
+    - button "Link"
+    - link "Block Button":
+      - /url: "#button-demo-block"
+    - link "edit":
+      - /url: https://github.com/ant-design/ant-design/edit/master/components/button/demo/block.tsx
+      - img "edit"
+    - paragraph:
+      - text: The
+      - code: block
+      - text: property will make a button fit to its parent width.
+    - img:
+      - img "CodeSandbox Icon"
+    - img "Hitu Icon"
+    - button "open in new tab":
+      - img "thunderbolt"
+    - img:
+      - img "codepen icon"
+    - link "open in new tab":
+      - /url: /~demos/button-demo-block?routeId=components%2Fbutton%2Findex.en-US
+      - img:
+        - img "External Link Icon"
+    - button:
+      - img:
+        - img "Expand Icon"
+    - button "Disabled"
+    - button "Default"
+    - button "Inset"
+    - button "Shake"
+    - button "Happy Work"
+    - link "Custom Wave":
+      - /url: "#button-demo-wave"
+    - link "edit":
+      - /url: https://github.com/ant-design/ant-design/edit/master/components/button/demo/wave.tsx
+      - img "edit"
+    - paragraph:
+      - text: Wave effect brings dynamic. You can also use HappyProvider from
+      - link "@ant-design/happy-work-theme":
+        - /url: https://github.com/ant-design/happy-work-theme
+        - code: "@ant-design/happy-work-theme"
+      - text: to implement dynamic wave effect.
+    - img:
+      - img "CodeSandbox Icon"
+    - img "Hitu Icon"
+    - button "open in new tab":
+      - img "thunderbolt"
+    - img:
+      - img "codepen icon"
+    - link "open in new tab":
+      - /url: /~demos/button-demo-wave?routeId=components%2Fbutton%2Findex.en-US
+      - img:
+        - img "External Link Icon"
+    - button:
+      - img:
+        - img "Expand Icon"
+    - button "Object"
+    - button "Function"
+    - link "Custom semantic dom styling":
+      - /url: "#button-demo-style-class"
+    - link "edit":
+      - /url: https://github.com/ant-design/ant-design/edit/master/components/button/demo/style-class.tsx
+      - img "edit"
+    - paragraph:
+      - text: You can customize the
+      - link "semantic dom":
+        - /url: "#semantic-dom"
+      - text: style of Button by passing objects/functions through
+      - code: classNames
+      - text: and
+      - code: styles
+      - text: .
+    - img:
+      - img "CodeSandbox Icon"
+    - img "Hitu Icon"
+    - button "open in new tab":
+      - img "thunderbolt"
+    - img:
+      - img "codepen icon"
+    - link "open in new tab":
+      - /url: /~demos/button-demo-style-class?routeId=components%2Fbutton%2Findex.en-US
+      - img:
+        - img "External Link Icon"
+    - button:
+      - img:
+        - img "Expand Icon"
+    - text: 6.0.0
+    - button "Solid"
+    - button "Outlined"
+    - button "Dashed"
+    - button "Filled"
+    - button "Text"
+    - button "Link"
+    - button "Solid"
+    - button "Outlined"
+    - button "Dashed"
+    - button "Filled"
+    - button "Text"
+    - button "Link"
+    - button "Solid"
+    - button "Outlined"
+    - button "Dashed"
+    - button "Filled"
+    - button "Text"
+    - button "Link"
+    - button "Solid"
+    - button "Outlined"
+    - button "Dashed"
+    - button "Filled"
+    - button "Text"
+    - button "Link"
+    - button "Solid"
+    - button "Outlined"
+    - button "Dashed"
+    - button "Filled"
+    - button "Text"
+    - button "Link"
+    - button "Solid"
+    - button "Outlined"
+    - button "Dashed"
+    - button "Filled"
+    - button "Text"
+    - button "Link"
+    - link "Color & Variant":
+      - /url: "#button-demo-color-variant"
+    - link "edit":
+      - /url: https://github.com/ant-design/ant-design/edit/master/components/button/demo/color-variant.tsx
+      - img "edit"
+    - paragraph:
+      - text: You can set the
+      - code: color
+      - text: and
+      - code: variant
+      - text: attributes at the same time can derive more variant buttons.
+    - img:
+      - img "CodeSandbox Icon"
+    - img "Hitu Icon"
+    - button "open in new tab":
+      - img "thunderbolt"
+    - img:
+      - img "codepen icon"
+    - link "open in new tab":
+      - /url: /~demos/button-demo-color-variant?routeId=components%2Fbutton%2Findex.en-US
+      - img:
+        - img "External Link Icon"
+    - button:
+      - img:
+        - img "Expand Icon"
+    - text: 5.21.0
+    - radiogroup:
+      - radio "start"
+      - text: start
+      - radio "end" [checked]
+      - text: end
+    - separator: Preview
+    - button "search":
+      - img "search"
+    - button "A"
+    - button "search Search":
+      - img "search"
+      - text: Search
+    - button "search":
+      - img "search"
+    - button "search Search":
+      - img "search"
+      - text: Search
+    - button "search":
+      - img "search"
+    - button "search Search":
+      - img "search"
+      - text: Search
+    - button "search":
+      - img "search"
+    - button "search Search":
+      - img "search"
+      - text: Search
+    - link "search":
+      - /url: https://www.google.com
+      - img "search"
+    - button "loading Loading":
+      - img "loading"
+      - text: Loading
+    - link "Icon Placement":
+      - /url: "#button-demo-icon-placement"
+    - link "edit":
+      - /url: https://github.com/ant-design/ant-design/edit/master/components/button/demo/icon-placement.tsx
+      - img "edit"
+    - paragraph:
+      - text: You can set the position of a button's icon by setting the
+      - code: iconPlacement
+      - text: to
+      - code: start
+      - text: or
+      - code: end
+      - text: respectively.
+    - img:
+      - img "CodeSandbox Icon"
+    - img "Hitu Icon"
+    - button "open in new tab":
+      - img "thunderbolt"
+    - img:
+      - img "codepen icon"
+    - link "open in new tab":
+      - /url: /~demos/button-demo-icon-placement?routeId=components%2Fbutton%2Findex.en-US
+      - img:
+        - img "External Link Icon"
+    - button:
+      - img:
+        - img "Expand Icon"
+    - text: 5.17.0
+    - button "Primary"
+    - button "Primary(disabled)" [disabled]
+    - button "Default"
+    - button "Default(disabled)" [disabled]
+    - button "Dashed"
+    - button "Dashed(disabled)" [disabled]
+    - button "Text"
+    - button "Text(disabled)" [disabled]
+    - button "Link"
+    - button "Link(disabled)" [disabled]
+    - link "Href Primary":
+      - /url: https://ant.design/index-cn
+    - text: Href Primary(disabled)
+    - button "Danger Default"
+    - button "Danger Default(disabled)" [disabled]
+    - button "Danger Text"
+    - button "Danger Text(disabled)" [disabled]
+    - button "Danger Link"
+    - button "Danger Link(disabled)" [disabled]
+    - button "Ghost"
+    - button "Ghost(disabled)" [disabled]
+    - link "Disabled":
+      - /url: "#button-demo-disabled"
+    - link "edit":
+      - /url: https://github.com/ant-design/ant-design/edit/master/components/button/demo/disabled.tsx
+      - img "edit"
+    - paragraph:
+      - text: To mark a button as disabled, add the
+      - code: disabled
+      - text: property to the
+      - code: Button
+      - text: .
+    - img:
+      - img "CodeSandbox Icon"
+    - img "Hitu Icon"
+    - button "open in new tab":
+      - img "thunderbolt"
+    - img:
+      - img "codepen icon"
+    - link "open in new tab":
+      - /url: /~demos/button-demo-disabled?routeId=components%2Fbutton%2Findex.en-US
+      - img:
+        - img "External Link Icon"
+    - button:
+      - img:
+        - img "Expand Icon"
+    - button "primary"
+    - button "secondary"
+    - button "Actions"
+    - button "ellipsis":
+      - img "ellipsis"
+    - link "Multiple Buttons":
+      - /url: "#button-demo-multiple"
+    - link "edit":
+      - /url: https://github.com/ant-design/ant-design/edit/master/components/button/demo/multiple.tsx
+      - img "edit"
+    - paragraph:
+      - text: If you need several buttons, we recommend that you use 1 primary button + n secondary buttons. If there are more than three operations, you can group some of them into a
+      - link "Dropdown":
+        - /url: /components/dropdown/#dropdown-demo-dropdown-button
+      - text: .
+    - img:
+      - img "CodeSandbox Icon"
+    - img "Hitu Icon"
+    - button "open in new tab":
+      - img "thunderbolt"
+    - img:
+      - img "codepen icon"
+    - link "open in new tab":
+      - /url: /~demos/button-demo-multiple?routeId=components%2Fbutton%2Findex.en-US
+      - img:
+        - img "External Link Icon"
+    - button:
+      - img:
+        - img "Expand Icon"
+    - button "Primary"
+    - button "Default"
+    - button "Dashed"
+    - button "Text"
+    - button "Link"
+    - link "Danger Buttons":
+      - /url: "#button-demo-danger"
+    - link "edit":
+      - /url: https://github.com/ant-design/ant-design/edit/master/components/button/demo/danger.tsx
+      - img "edit"
+    - paragraph:
+      - text: The
+      - code: danger
+      - text: is a property of buttons after antd 4.0.
+    - img:
+      - img "CodeSandbox Icon"
+    - img "Hitu Icon"
+    - button "open in new tab":
+      - img "thunderbolt"
+    - img:
+      - img "codepen icon"
+    - link "open in new tab":
+      - /url: /~demos/button-demo-danger?routeId=components%2Fbutton%2Findex.en-US
+      - img:
+        - img "External Link Icon"
+    - button:
+      - img:
+        - img "Expand Icon"
+    - button "ant-design Gradient Button":
+      - img "ant-design"
+      - text: Gradient Button
+    - button "Button"
+    - link "Gradient Button":
+      - /url: "#button-demo-linear-gradient"
+    - link "edit":
+      - /url: https://github.com/ant-design/ant-design/edit/master/components/button/demo/linear-gradient.tsx
+      - img "edit"
+    - paragraph: Buttons with a gradient background.
+    - img:
+      - img "CodeSandbox Icon"
+    - img "Hitu Icon"
+    - button "open in new tab":
+      - img "thunderbolt"
+    - img:
+      - img "codepen icon"
+    - link "open in new tab":
+      - /url: /~demos/button-demo-linear-gradient?routeId=components%2Fbutton%2Findex.en-US
+      - img:
+        - img "External Link Icon"
+    - button:
+      - img:
+        - img "Expand Icon"
+    - button "Primary Button" [disabled]
+    - button "Default Button" [disabled]
+    - button "Dashed Button" [disabled]
+    - link "Custom disabled backgroundColor":
+      - /url: "#button-demo-custom-disabled-bg"
+    - link "edit":
+      - /url: https://github.com/ant-design/ant-design/edit/master/components/button/demo/custom-disabled-bg.tsx
+      - img "edit"
+    - paragraph:
+      - text: Customize the background color with disable (applicable to type
+      - code: default
+      - text: and
+      - code: dashed
+      - text: )
+    - img:
+      - img "CodeSandbox Icon"
+    - img "Hitu Icon"
+    - button "open in new tab":
+      - img "thunderbolt"
+    - img:
+      - img "codepen icon"
+    - link "open in new tab":
+      - /url: /~demos/button-demo-custom-disabled-bg?routeId=components%2Fbutton%2Findex.en-US
+      - img:
+        - img "External Link Icon"
+    - button:
+      - img:
+        - img "Expand Icon"
+    - heading "API" [level=2]
+    - paragraph:
+      - text: Common props ref：
+      - link "Common props":
+        - /url: /docs/react/common-props
+    - paragraph:
+      - text: "Different button styles generated by setting Button properties. The recommended order is:"
+      - code: type
+      - text: "->"
+      - code: shape
+      - text: "->"
+      - code: size
+      - text: "->"
+      - code: loading
+      - text: "->"
+      - code: disabled
+      - text: .
+    - table:
+      - rowgroup:
+        - row "Property Description Type Default Version Global Config":
+          - columnheader "Property"
+          - columnheader "Description"
+          - columnheader "Type"
+          - columnheader "Default"
+          - columnheader "Version"
+          - columnheader "Global Config":
+            - link "Global Config":
+              - /url: /components/config-provider#component-config
+      - rowgroup:
+        - row "autoInsertSpace We add a space between two Chinese characters by default, which removed by setting autoInsertSpace to false. boolean true 5.17.0 5.17.0":
+          - cell "autoInsertSpace"
+          - cell "We add a space between two Chinese characters by default, which removed by setting autoInsertSpace to false.":
+            - text: We add a space between two Chinese characters by default, which removed by setting
+            - code: autoInsertSpace
+            - text: to
+            - code: "false"
+            - text: .
+          - cell "boolean"
+          - cell "true":
+            - code: "true"
+          - cell "5.17.0"
+          - cell "5.17.0"
+        - row "block Option to fit button width to its parent width boolean false ×":
+          - cell "block"
+          - cell "Option to fit button width to its parent width"
+          - cell "boolean"
+          - cell "false"
+          - cell
+          - cell "×"
+        - 'row "classNames Customize class for each semantic structure inside the component. Supports object or function. Record<SemanticDOM, string> | (info: { props })=> Record<SemanticDOM, string> - 6.0.0 6.0.0"':
+          - cell "classNames"
+          - cell "Customize class for each semantic structure inside the component. Supports object or function."
+          - 'cell "Record<SemanticDOM, string> | (info: { props })=> Record<SemanticDOM, string>"':
+            - text: Record<
+            - link "SemanticDOM":
+              - /url: /components/button#semantic-dom
+            - text: ", string> | (info: { props })=> Record<"
+            - link "SemanticDOM":
+              - /url: /components/button#semantic-dom
+            - text: ", string>"
+          - cell "-"
+          - cell "6.0.0"
+          - cell "6.0.0"
+        - 'row "color Set button color default | primary | danger | PresetColors primary when variant=\"solid\" default, primary and danger: 5.21.0, PresetColors: 5.23.0, solid default color: 6.4.0 5.25.0"':
+          - cell "color"
+          - cell "Set button color"
+          - cell "default | primary | danger | PresetColors":
+            - code: default
+            - text: "|"
+            - code: primary
+            - text: "|"
+            - code: danger
+            - text: "|"
+            - link "PresetColors":
+              - /url: /components/button#presetcolors
+          - cell "primary when variant=\"solid\"":
+            - code: primary
+            - text: when
+            - code: variant="solid"
+          - 'cell "default, primary and danger: 5.21.0, PresetColors: 5.23.0, solid default color: 6.4.0"':
+            - code: default
+            - text: ","
+            - code: primary
+            - text: and
+            - code: danger
+            - text: ": 5.21.0,"
+            - code: PresetColors
+            - text: ": 5.23.0,"
+            - code: solid
+            - text: "default color: 6.4.0"
+          - cell "5.25.0"
+        - row "danger Syntactic sugar. Set the danger status of button. will follow color if provided boolean false ×":
+          - cell "danger"
+          - cell "Syntactic sugar. Set the danger status of button. will follow color if provided":
+            - text: Syntactic sugar. Set the danger status of button. will follow
+            - code: color
+            - text: if provided
+          - cell "boolean"
+          - cell "false"
+          - cell
+          - cell "×"
+        - row "disabled Disabled state of button boolean false ×":
+          - cell "disabled"
+          - cell "Disabled state of button"
+          - cell "boolean"
+          - cell "false"
+          - cell
+          - cell "×"
+        - row "ghost Make background transparent and invert text and border colors boolean false ×":
+          - cell "ghost"
+          - cell "Make background transparent and invert text and border colors"
+          - cell "boolean"
+          - cell "false"
+          - cell
+          - cell "×"
+        - row "href Redirect url of link button string - ×":
+          - cell "href"
+          - cell "Redirect url of link button"
+          - cell "string"
+          - cell "-"
+          - cell
+          - cell "×"
+        - 'row "htmlType Set the original html type of button, see: MDN submit | reset | button button ×"':
+          - cell "htmlType"
+          - 'cell "Set the original html type of button, see: MDN"':
+            - text: Set the original html
+            - code: type
+            - text: of
+            - code: button
+            - text: ", see:"
+            - link "MDN":
+              - /url: https://developer.mozilla.org/en-US/docs/Web/HTML/Element/button#type
+          - cell "submit | reset | button":
+            - code: submit
+            - text: "|"
+            - code: reset
+            - text: "|"
+            - code: button
+          - cell "button":
+            - code: button
+          - cell
+          - cell "×"
+        - row "icon Set the icon component of button ReactNode - ×":
+          - cell "icon"
+          - cell "Set the icon component of button"
+          - cell "ReactNode"
+          - cell "-"
+          - cell
+          - cell "×"
+        - row "iconPlacement Set the icon position of button start | end start - ×":
+          - cell "iconPlacement"
+          - cell "Set the icon position of button"
+          - cell "start | end":
+            - code: start
+            - text: "|"
+            - code: end
+          - cell "start":
+            - code: start
+          - cell "-"
+          - cell "×"
+        - 'row "loading Set the loading status of button boolean | { delay: number, icon: ReactNode } false icon: 5.23.0 ×"':
+          - cell "loading"
+          - cell "Set the loading status of button"
+          - 'cell "boolean | { delay: number, icon: ReactNode }"'
+          - cell "false"
+          - 'cell "icon: 5.23.0"'
+          - cell "×"
+        - row "loadingIcon (Only supports global configuration) Set the loading icon of button ReactNode <LoadingOutlined /> 6.3.0":
+          - cell "loadingIcon"
+          - cell "(Only supports global configuration) Set the loading icon of button"
+          - cell "ReactNode"
+          - cell "<LoadingOutlined />":
+            - code: <LoadingOutlined />
+          - cell
+          - cell "6.3.0"
+        - 'row "onClick Set the handler to handle click event (event: React.MouseEvent<HTMLElement, MouseEvent>) => void - ×"':
+          - cell "onClick"
+          - cell "Set the handler to handle click event":
+            - text: Set the handler to handle
+            - code: click
+            - text: event
+          - 'cell "(event: React.MouseEvent<HTMLElement, MouseEvent>) => void"'
+          - cell "-"
+          - cell
+          - cell "×"
+        - row "shape Can be used to set button shape default | circle | round default 5.27.0":
+          - cell "shape"
+          - cell "Can be used to set button shape"
+          - cell "default | circle | round":
+            - code: default
+            - text: "|"
+            - code: circle
+            - text: "|"
+            - code: round
+          - cell "default":
+            - code: default
+          - cell
+          - cell "5.27.0"
+        - row "size Set the size of button large | medium | small medium ×":
+          - cell "size"
+          - cell "Set the size of button"
+          - cell "large | medium | small":
+            - code: large
+            - text: "|"
+            - code: medium
+            - text: "|"
+            - code: small
+          - cell "medium":
+            - code: medium
+          - cell
+          - cell "×"
+        - 'row "styles Customize inline style for each semantic structure inside the component. Supports object or function. Record<SemanticDOM, CSSProperties> | (info: { props })=> Record<SemanticDOM, CSSProperties> - 6.0.0 6.0.0"':
+          - cell "styles"
+          - cell "Customize inline style for each semantic structure inside the component. Supports object or function."
+          - 'cell "Record<SemanticDOM, CSSProperties> | (info: { props })=> Record<SemanticDOM, CSSProperties>"':
+            - text: Record<
+            - link "SemanticDOM":
+              - /url: /components/button#semantic-dom
+            - text: ", CSSProperties> | (info: { props })=> Record<"
+            - link "SemanticDOM":
+              - /url: /components/button#semantic-dom
+            - text: ", CSSProperties>"
+          - cell "-"
+          - cell "6.0.0"
+          - cell "6.0.0"
+        - row "target Same as target attribute of a, works when href is specified string - ×":
+          - cell "target"
+          - cell "Same as target attribute of a, works when href is specified"
+          - cell "string"
+          - cell "-"
+          - cell
+          - cell "×"
+        - row "type Syntactic sugar. Set button type. Will follow variant & color if provided primary | dashed | link | text | default default ×":
+          - cell "type"
+          - cell "Syntactic sugar. Set button type. Will follow variant & color if provided":
+            - text: Syntactic sugar. Set button type. Will follow
+            - code: variant
+            - text: "&"
+            - code: color
+            - text: if provided
+          - cell "primary | dashed | link | text | default":
+            - code: primary
+            - text: "|"
+            - code: dashed
+            - text: "|"
+            - code: link
+            - text: "|"
+            - code: text
+            - text: "|"
+            - code: default
+          - cell "default":
+            - code: default
+          - cell
+          - cell "×"
+        - row "variant Set button variant outlined | dashed | solid | filled | text | link - 5.21.0 5.25.0":
+          - cell "variant"
+          - cell "Set button variant"
+          - cell "outlined | dashed | solid | filled | text | link":
+            - code: outlined
+            - text: "|"
+            - code: dashed
+            - text: "|"
+            - code: solid
+            - text: "|"
+            - code: filled
+            - text: "|"
+            - code: text
+            - text: "|"
+            - code: link
+          - cell "-"
+          - cell "5.21.0"
+          - cell "5.25.0"
+    - paragraph: It accepts all props which native buttons support.
+    - heading "PresetColors" [level=3]
+    - blockquote:
+      - paragraph: type PresetColors = 'blue' | 'purple' | 'cyan' | 'green' | 'magenta' | 'pink' | 'red' | 'orange' | 'yellow' | 'volcano' | 'geekblue' | 'lime' | 'gold';
+    - heading "Semantic DOM" [level=2]
+    - button "ant-design Ant Design":
+      - img "ant-design"
+      - text: Ant Design
+    - list:
+      - listitem:
+        - heading "root" [level=5]
+        - text: 6.0.0 Root element with comprehensive button styling including border, background, padding, border-radius, box-shadow, transitions, cursor, font-weight, alignment, and layout properties
+      - listitem:
+        - heading "icon" [level=5]
+        - text: 5.5.0 Icon element with font-size, color inheritance, and SVG style reset for proper icon display
+      - listitem:
+        - heading "content" [level=5]
+        - text: 6.0.0 Content element that wraps button text with typography styles including nowrap, text-align center, and Chinese character spacing optimization
+    - heading "Design Token" [level=2]
+    - img "right"
+    - text: Component Token
+    - img "question-circle"
+    - text: How to use?
+    - table:
+      - rowgroup:
+        - row "Token Name Description Type Default Value":
+          - columnheader "Token Name"
+          - columnheader "Description"
+          - columnheader "Type"
+          - columnheader "Default Value"
+      - rowgroup:
+        - row "contentFontSize Font size of button content number 14":
+          - cell "contentFontSize"
+          - cell "Font size of button content"
+          - cell "number"
+          - cell "14"
+        - row "contentFontSizeLG Font size of large button content number 16":
+          - cell "contentFontSizeLG"
+          - cell "Font size of large button content"
+          - cell "number"
+          - cell "16"
+        - row "contentFontSizeSM Font size of small button content number 14":
+          - cell "contentFontSizeSM"
+          - cell "Font size of small button content"
+          - cell "number"
+          - cell "14"
+        - 'row "dangerColor Text color of danger button string #fff"':
+          - cell "dangerColor"
+          - cell "Text color of danger button"
+          - cell "string"
+          - cell "#fff"
+        - row "dangerShadow Shadow of danger button string 0 2px 0 rgba(255,38,5,0.06)":
+          - cell "dangerShadow"
+          - cell "Shadow of danger button"
+          - cell "string"
+          - cell "0 2px 0 rgba(255,38,5,0.06)"
+        - row "dashedBgDisabled string rgba(0,0,0,0.04)":
+          - cell "dashedBgDisabled"
+          - cell
+          - cell "string"
+          - cell "rgba(0,0,0,0.04)"
+        - 'row "defaultActiveBg Background color of default button when active string #ffffff"':
+          - cell "defaultActiveBg"
+          - cell "Background color of default button when active"
+          - cell "string"
+          - cell "#ffffff"
+        - 'row "defaultActiveBorderColor Border color of default button when active string #0958d9"':
+          - cell "defaultActiveBorderColor"
+          - cell "Border color of default button when active"
+          - cell "string"
+          - cell "#0958d9"
+        - 'row "defaultActiveColor Text color of default button when active string #0958d9"':
+          - cell "defaultActiveColor"
+          - cell "Text color of default button when active"
+          - cell "string"
+          - cell "#0958d9"
+        - 'row "defaultBg Background color of default button string #ffffff"':
+          - cell "defaultBg"
+          - cell "Background color of default button"
+          - cell "string"
+          - cell "#ffffff"
+        - row "defaultBgDisabled string rgba(0,0,0,0.04)":
+          - cell "defaultBgDisabled"
+          - cell
+          - cell "string"
+          - cell "rgba(0,0,0,0.04)"
+        - 'row "defaultBorderColor Border color of default button string #d9d9d9"':
+          - cell "defaultBorderColor"
+          - cell "Border color of default button"
+          - cell "string"
+          - cell "#d9d9d9"
+        - row "defaultColor Text color of default button string rgba(0,0,0,0.88)":
+          - cell "defaultColor"
+          - cell "Text color of default button"
+          - cell "string"
+          - cell "rgba(0,0,0,0.88)"
+        - 'row "defaultGhostBorderColor Border color of default ghost button string #ffffff"':
+          - cell "defaultGhostBorderColor"
+          - cell "Border color of default ghost button"
+          - cell "string"
+          - cell "#ffffff"
+        - 'row "defaultGhostColor Text color of default ghost button string #ffffff"':
+          - cell "defaultGhostColor"
+          - cell "Text color of default ghost button"
+          - cell "string"
+          - cell "#ffffff"
+        - 'row "defaultHoverBg Background color of default button when hover string #ffffff"':
+          - cell "defaultHoverBg"
+          - cell "Background color of default button when hover"
+          - cell "string"
+          - cell "#ffffff"
+        - 'row "defaultHoverBorderColor Border color of default button string #4096ff"':
+          - cell "defaultHoverBorderColor"
+          - cell "Border color of default button"
+          - cell "string"
+          - cell "#4096ff"
+        - 'row "defaultHoverColor Text color of default button when hover string #4096ff"':
+          - cell "defaultHoverColor"
+          - cell "Text color of default button when hover"
+          - cell "string"
+          - cell "#4096ff"
+        - row "defaultShadow Shadow of default button string 0 2px 0 rgba(0,0,0,0.02)":
+          - cell "defaultShadow"
+          - cell "Shadow of default button"
+          - cell "string"
+          - cell "0 2px 0 rgba(0,0,0,0.02)"
+        - row "fontWeight Font weight of text FontWeight | undefined 400":
+          - cell "fontWeight"
+          - cell "Font weight of text"
+          - cell "FontWeight | undefined"
+          - cell "400"
+        - row "ghostBg Background color of ghost button string transparent":
+          - cell "ghostBg"
+          - cell "Background color of ghost button"
+          - cell "string"
+          - cell "transparent"
+        - row "iconGap Gap between icon and text Gap<string | number> | undefined 8":
+          - cell "iconGap"
+          - cell "Gap between icon and text"
+          - cell "Gap<string | number> | undefined"
+          - cell "8"
+        - row "linkHoverBg Background color of link button when hover string transparent":
+          - cell "linkHoverBg"
+          - cell "Background color of link button when hover"
+          - cell "string"
+          - cell "transparent"
+        - row "onlyIconSize Icon size of button which only contains icon string | number inherit":
+          - cell "onlyIconSize"
+          - cell "Icon size of button which only contains icon"
+          - cell "string | number"
+          - cell "inherit"
+        - row "onlyIconSizeLG Icon size of large button which only contains icon string | number inherit":
+          - cell "onlyIconSizeLG"
+          - cell "Icon size of large button which only contains icon"
+          - cell "string | number"
+          - cell "inherit"
+        - row "onlyIconSizeSM Icon size of small button which only contains icon string | number inherit":
+          - cell "onlyIconSizeSM"
+          - cell "Icon size of small button which only contains icon"
+          - cell "string | number"
+          - cell "inherit"
+        - row "paddingInline Horizontal padding of button PaddingInline<string | number> | undefined 15":
+          - cell "paddingInline"
+          - cell "Horizontal padding of button"
+          - cell "PaddingInline<string | number> | undefined"
+          - cell "15"
+        - row "paddingInlineLG Horizontal padding of large button PaddingInline<string | number> | undefined 15":
+          - cell "paddingInlineLG"
+          - cell "Horizontal padding of large button"
+          - cell "PaddingInline<string | number> | undefined"
+          - cell "15"
+        - row "paddingInlineSM Horizontal padding of small button PaddingInline<string | number> | undefined 7":
+          - cell "paddingInlineSM"
+          - cell "Horizontal padding of small button"
+          - cell "PaddingInline<string | number> | undefined"
+          - cell "7"
+        - 'row "primaryColor Text color of primary button string #fff"':
+          - cell "primaryColor"
+          - cell "Text color of primary button"
+          - cell "string"
+          - cell "#fff"
+        - row "primaryShadow Shadow of primary button string 0 2px 0 rgba(5,145,255,0.1)":
+          - cell "primaryShadow"
+          - cell "Shadow of primary button"
+          - cell "string"
+          - cell "0 2px 0 rgba(5,145,255,0.1)"
+        - 'row "solidTextColor Default text color for solid buttons. string #fff"':
+          - cell "solidTextColor"
+          - cell "Default text color for solid buttons."
+          - cell "string"
+          - cell "#fff"
+        - row "textHoverBg Background color of text button when hover string rgba(0,0,0,0.04)":
+          - cell "textHoverBg"
+          - cell "Background color of text button when hover"
+          - cell "string"
+          - cell "rgba(0,0,0,0.04)"
+        - row "textTextActiveColor Default text color for text buttons on active string rgba(0,0,0,0.88)":
+          - cell "textTextActiveColor"
+          - cell "Default text color for text buttons on active"
+          - cell "string"
+          - cell "rgba(0,0,0,0.88)"
+        - row "textTextColor Default text color for text buttons string rgba(0,0,0,0.88)":
+          - cell "textTextColor"
+          - cell "Default text color for text buttons"
+          - cell "string"
+          - cell "rgba(0,0,0,0.88)"
+        - row "textTextHoverColor Default text color for text buttons on hover string rgba(0,0,0,0.88)":
+          - cell "textTextHoverColor"
+          - cell "Default text color for text buttons on hover"
+          - cell "string"
+          - cell "rgba(0,0,0,0.88)"
+    - img "right"
+    - text: Global Token
+    - img "question-circle"
+    - text: How to use?
+    - table:
+      - rowgroup:
+        - row "Token Name Description Type Default Value":
+          - columnheader "Token Name"
+          - columnheader "Description"
+          - columnheader "Type"
+          - columnheader "Default Value"
+      - rowgroup:
+        - 'row "colorBgContainer Container background color, e.g: default button, input box, etc. Be sure not to confuse this with `colorBgElevated`. string #ffffff"':
+          - cell "colorBgContainer"
+          - 'cell "Container background color, e.g: default button, input box, etc. Be sure not to confuse this with `colorBgElevated`."'
+          - cell "string"
+          - cell "#ffffff"
+        - row "colorBgContainerDisabled Control the background color of container in disabled state. string rgba(0,0,0,0.04)":
+          - cell "colorBgContainerDisabled"
+          - cell "Control the background color of container in disabled state."
+          - cell "string"
+          - cell "rgba(0,0,0,0.04)"
+        - row "colorBgSolid Solid background color, currently only used for the default solid button background color. string rgb(0,0,0)":
+          - cell "colorBgSolid"
+          - cell "Solid background color, currently only used for the default solid button background color."
+          - cell "string"
+          - cell "rgb(0,0,0)"
+        - row "colorBgSolidActive Solid background color active state, currently only used in the active effect of the default solid button. string rgba(0,0,0,0.95)":
+          - cell "colorBgSolidActive"
+          - cell "Solid background color active state, currently only used in the active effect of the default solid button."
+          - cell "string"
+          - cell "rgba(0,0,0,0.95)"
+        - row "colorBgSolidHover Solid background color hover state, currently only used in the hover effect of the default solid button. string rgba(0,0,0,0.75)":
+          - cell "colorBgSolidHover"
+          - cell "Solid background color hover state, currently only used in the hover effect of the default solid button."
+          - cell "string"
+          - cell "rgba(0,0,0,0.75)"
+        - 'row "colorError Used to represent the visual elements of the operation failure, such as the error Button, error Result component, etc. string #ff4d4f"':
+          - cell "colorError"
+          - cell "Used to represent the visual elements of the operation failure, such as the error Button, error Result component, etc."
+          - cell "string"
+          - cell "#ff4d4f"
+        - 'row "colorErrorActive The active state of the error color. string #d9363e"':
+          - cell "colorErrorActive"
+          - cell "The active state of the error color."
+          - cell "string"
+          - cell "#d9363e"
+        - 'row "colorErrorBg The background color of the error state. string #fff2f0"':
+          - cell "colorErrorBg"
+          - cell "The background color of the error state."
+          - cell "string"
+          - cell "#fff2f0"
+        - 'row "colorErrorBgActive The active state background color of the error state. string #ffccc7"':
+          - cell "colorErrorBgActive"
+          - cell "The active state background color of the error state."
+          - cell "string"
+          - cell "#ffccc7"
+        - 'row "colorErrorBgFilledHover The wrong color fills the background color of the suspension state, which is currently only used in the hover effect of the dangerous filled button. string #ffdfdc"':
+          - cell "colorErrorBgFilledHover"
+          - cell "The wrong color fills the background color of the suspension state, which is currently only used in the hover effect of the dangerous filled button."
+          - cell "string"
+          - cell "#ffdfdc"
+        - 'row "colorErrorHover The hover state of the error color. string #ff7875"':
+          - cell "colorErrorHover"
+          - cell "The hover state of the error color."
+          - cell "string"
+          - cell "#ff7875"
+        - row "colorFill The darkest fill color is used to distinguish between the second and third level of fill color, and is currently only used in the hover effect of Slider. string rgba(0,0,0,0.15)":
+          - cell "colorFill"
+          - cell "The darkest fill color is used to distinguish between the second and third level of fill color, and is currently only used in the hover effect of Slider."
+          - cell "string"
+          - cell "rgba(0,0,0,0.15)"
+        - row "colorFillSecondary The second level of fill color can outline the shape of the element more clearly, such as Rate, Skeleton, etc. It can also be used as the Hover state of the third level of fill color, such as Table, etc. string rgba(0,0,0,0.06)":
+          - cell "colorFillSecondary"
+          - cell "The second level of fill color can outline the shape of the element more clearly, such as Rate, Skeleton, etc. It can also be used as the Hover state of the third level of fill color, such as Table, etc."
+          - cell "string"
+          - cell "rgba(0,0,0,0.06)"
+        - row "colorFillTertiary The third level of fill color is used to outline the shape of the element, such as Slider, Segmented, etc. If there is no emphasis requirement, it is recommended to use the third level of fill color as the default fill color. string rgba(0,0,0,0.04)":
+          - cell "colorFillTertiary"
+          - cell "The third level of fill color is used to outline the shape of the element, such as Slider, Segmented, etc. If there is no emphasis requirement, it is recommended to use the third level of fill color as the default fill color."
+          - cell "string"
+          - cell "rgba(0,0,0,0.04)"
+        - 'row "colorLink Control the color of hyperlink. string #1677ff"':
+          - cell "colorLink"
+          - cell "Control the color of hyperlink."
+          - cell "string"
+          - cell "#1677ff"
+        - 'row "colorLinkActive Control the color of hyperlink when clicked. string #0958d9"':
+          - cell "colorLinkActive"
+          - cell "Control the color of hyperlink when clicked."
+          - cell "string"
+          - cell "#0958d9"
+        - 'row "colorLinkHover Control the color of hyperlink when hovering. string #69b1ff"':
+          - cell "colorLinkHover"
+          - cell "Control the color of hyperlink when hovering."
+          - cell "string"
+          - cell "#69b1ff"
+        - 'row "colorPrimary Brand color is one of the most direct visual elements to reflect the characteristics and communication of the product. After you have selected the brand color, we will automatically generate a complete color palette and assign it effective design semantics. string #1677ff"':
+          - cell "colorPrimary"
+          - cell "Brand color is one of the most direct visual elements to reflect the characteristics and communication of the product. After you have selected the brand color, we will automatically generate a complete color palette and assign it effective design semantics."
+          - cell "string"
+          - cell "#1677ff"
+        - 'row "colorPrimaryActive Dark active state under the main color gradient. string #0958d9"':
+          - cell "colorPrimaryActive"
+          - cell "Dark active state under the main color gradient."
+          - cell "string"
+          - cell "#0958d9"
+        - 'row "colorPrimaryBg Light background color of primary color, usually used for weak visual level selection state. string #e6f4ff"':
+          - cell "colorPrimaryBg"
+          - cell "Light background color of primary color, usually used for weak visual level selection state."
+          - cell "string"
+          - cell "#e6f4ff"
+        - 'row "colorPrimaryBgHover The hover state color corresponding to the light background color of the primary color. string #bae0ff"':
+          - cell "colorPrimaryBgHover"
+          - cell "The hover state color corresponding to the light background color of the primary color."
+          - cell "string"
+          - cell "#bae0ff"
+        - 'row "colorPrimaryBorder The stroke color under the main color gradient, used on the stroke of components such as Slider. string #91caff"':
+          - cell "colorPrimaryBorder"
+          - cell "The stroke color under the main color gradient, used on the stroke of components such as Slider."
+          - cell "string"
+          - cell "#91caff"
+        - 'row "colorPrimaryHover Hover state under the main color gradient. string #4096ff"':
+          - cell "colorPrimaryHover"
+          - cell "Hover state under the main color gradient."
+          - cell "string"
+          - cell "#4096ff"
+        - row "colorTextDisabled Control the color of text in disabled state. string rgba(0,0,0,0.25)":
+          - cell "colorTextDisabled"
+          - cell "Control the color of text in disabled state."
+          - cell "string"
+          - cell "rgba(0,0,0,0.25)"
+        - 'row "colorTextLightSolid Control the highlight color of text with background color, such as the text in Primary Button components. string #fff"':
+          - cell "colorTextLightSolid"
+          - cell "Control the highlight color of text with background color, such as the text in Primary Button components."
+          - cell "string"
+          - cell "#fff"
+        - row "borderRadius Border radius of base components number 6":
+          - cell "borderRadius"
+          - cell "Border radius of base components"
+          - cell "number"
+          - cell "6"
+        - row "borderRadiusLG LG size border radius, used in some large border radius components, such as Card, Modal and other components. number 8":
+          - cell "borderRadiusLG"
+          - cell "LG size border radius, used in some large border radius components, such as Card, Modal and other components."
+          - cell "number"
+          - cell "8"
+        - row "borderRadiusSM SM size border radius, used in small size components, such as Button, Input, Select and other input components in small size number 4":
+          - cell "borderRadiusSM"
+          - cell "SM size border radius, used in small size components, such as Button, Input, Select and other input components in small size"
+          - cell "number"
+          - cell "4"
+        - row "controlHeight The height of the basic controls such as buttons and input boxes in Ant Design number 32":
+          - cell "controlHeight"
+          - cell "The height of the basic controls such as buttons and input boxes in Ant Design"
+          - cell "number"
+          - cell "32"
+        - row "controlHeightLG LG component height number 40":
+          - cell "controlHeightLG"
+          - cell "LG component height"
+          - cell "number"
+          - cell "40"
+        - row "controlHeightSM SM component height number 24":
+          - cell "controlHeightSM"
+          - cell "SM component height"
+          - cell "number"
+          - cell "24"
+        - row "fontSize The most widely used font size in the design system, from which the text gradient will be derived. number 14":
+          - cell "fontSize"
+          - cell "The most widely used font size in the design system, from which the text gradient will be derived."
+          - cell "number"
+          - cell "14"
+        - row "lineType Border style of base components string solid":
+          - cell "lineType"
+          - cell "Border style of base components"
+          - cell "string"
+          - cell "solid"
+        - row "lineWidth Border width of base components number 1":
+          - cell "lineWidth"
+          - cell "Border width of base components"
+          - cell "number"
+          - cell "1"
+        - row "lineWidthFocus Control the width of the line when the component is in focus state. number 3":
+          - cell "lineWidthFocus"
+          - cell "Control the width of the line when the component is in focus state."
+          - cell "number"
+          - cell "3"
+        - row "motionDurationMid Motion speed, medium speed. Used for medium element animation interaction. string 0.2s":
+          - cell "motionDurationMid"
+          - cell "Motion speed, medium speed. Used for medium element animation interaction."
+          - cell "string"
+          - cell "0.2s"
+        - row "motionDurationSlow Motion speed, slow speed. Used for large element animation interaction. string 0.3s":
+          - cell "motionDurationSlow"
+          - cell "Motion speed, slow speed. Used for large element animation interaction."
+          - cell "string"
+          - cell "0.3s"
+        - row "motionEaseInOut Preset motion curve. string Cubic Bezier Visualizer cubic-bezier(0.645, 0.045, 0.355, 1)":
+          - cell "motionEaseInOut"
+          - cell "Preset motion curve."
+          - cell "string"
+          - cell "Cubic Bezier Visualizer cubic-bezier(0.645, 0.045, 0.355, 1)":
+            - img "Cubic Bezier Visualizer"
+            - text: cubic-bezier(0.645, 0.045, 0.355, 1)
+            - link:
+              - /url: https://cubic-bezier.com/#0.645,0.045,0.355,1
+              - img:
+                - img "External Link Icon"
+        - row "opacityLoading Control the opacity of the loading state. number 0.65":
+          - cell "opacityLoading"
+          - cell "Control the opacity of the loading state."
+          - cell "number"
+          - cell "0.65"
+        - row "paddingXS Control the extra small padding of the element. number 8":
+          - cell "paddingXS"
+          - cell "Control the extra small padding of the element."
+          - cell "number"
+          - cell "8"
+    - heading "FAQ" [level=2]
+    - heading "How to choose type and color & variant?" [level=3]
+    - paragraph: Type is essentially syntactic sugar for colors and variants. It internally provides a set of mapping relationships between colors and variants for the type. If both exist at the same time, the colors and variants will be used first.
+    - text: jsx <Button type="primary">click</Button>
+    - paragraph: Equivalent
+    - text: jsx <Button color="primary" variant="solid"> click </Button>
+    - heading "How to close the click wave effect?" [level=3]
+    - paragraph:
+      - text: If you don't need this feature, you can set
+      - code: disabled
+      - text: of
+      - code: wave
+      - text: in
+      - link "ConfigProvider":
+        - /url: /components/config-provider#api
+      - text: as
+      - code: "true"
+      - text: .
+    - text: "jsx <ConfigProvider wave={{ disabled: true }}> <Button>click</Button> </ConfigProvider>"
+    - heading "Design Guide" [level=2]
+    - list:
+      - listitem:
+        - link "Where should I put my buttons!? | Ant Design 4.0 Series":
+          - /url: https://zhuanlan.zhihu.com/p/109644406
+    - text: Document Contributors
+    - img "QDyanbing"
+    - img "ug-one"
+    - img "meet-student"
+    - img "guoyunhe"
+    - img "li-jia-nan"
+    - button "Document Contributors (55)": "+50"
+  - link "left Changelog":
+    - /url: /components/changelog
+    - img "left"
+    - text: Changelog
+  - link "FloatButton right":
+    - /url: /components/float-button
+    - text: FloatButton
+    - img "right"
+  - heading "Resources" [level=2]
+  - link "Ant Design X":
+    - /url: https://x.ant.design
+  - link "Ant Design Charts":
+    - /url: https://charts.ant.design
+  - link "Ant Design Pro":
+    - /url: https://pro.ant.design
+  - link "Pro Components":
+    - /url: https://procomponents.ant.design
+  - link "Ant Design Mobile":
+    - /url: https://mobile.ant.design
+  - link "Ant Design Mini":
+    - /url: https://mini.ant.design
+  - link "Ant Design Web3":
+    - /url: https://web3.ant.design
+  - link "Ant Design Landing":
+    - /url: https://landing.ant.design
+  - text: "-Landing Templates"
+  - link "Scaffolds":
+    - /url: https://scaffold.ant.design
+  - text: "-Scaffold Market"
+  - link "Umi":
+    - /url: https://umijs.org
+  - text: "-React Application Framework"
+  - link "dumi":
+    - /url: https://d.umijs.org
+  - text: "-Component doc generator"
+  - link "qiankun":
+    - /url: https://qiankun.umijs.org
+  - text: "-Micro-Frontends Framework"
+  - link "Ant Motion":
+    - /url: https://motion.ant.design
+  - text: "-Motion Solution"
+  - link "China Mirror 🇨🇳":
+    - /url: https://ant-design.antgroup.com
+  - heading "Community" [level=2]
+  - link "ant-design Awesome Ant Design":
+    - /url: https://github.com/websemantics/awesome-ant-design
+    - img "ant-design"
+    - text: Awesome Ant Design
+  - link "medium Medium":
+    - /url: http://medium.com/ant-design/
+    - img "medium"
+    - text: Medium
+  - link "x X":
+    - /url: http://x.com/antdesignui
+    - img "x"
+    - text: X
+  - link "yuque logo Ant Design in YuQue":
+    - /url: https://yuque.com/ant-design/ant-design
+    - img "yuque logo"
+    - text: Ant Design in YuQue
+  - link "zhihu Ant Design in Zhihu":
+    - /url: https://www.zhihu.com/column/c_1564262000561106944
+    - img "zhihu"
+    - text: Ant Design in Zhihu
+  - link "zhihu Experience Cloud Blog":
+    - /url: https://www.zhihu.com/column/c_1543658574504751104
+    - img "zhihu"
+    - text: Experience Cloud Blog
+  - link "seeconf logo SEE Conf":
+    - /url: https://seeconf.antfin.com/
+    - img "seeconf logo"
+    - text: SEE Conf
+  - text: "-Experience Tech Conference"
+  - heading "Help" [level=2]
+  - link "github GitHub":
+    - /url: https://github.com/ant-design/ant-design
+    - img "github"
+    - text: GitHub
+  - link "history Change Log":
+    - /url: /changelog
+    - img "history"
+    - text: Change Log
+  - link "question-circle FAQ":
+    - /url: /docs/react/faq
+    - img "question-circle"
+    - text: FAQ
+  - link "robot For Agents":
+    - /url: https://ant.design/docs/react/for-agents.md
+    - img "robot"
+    - text: For Agents
+  - link "bug Bug Report":
+    - /url: https://new-issue.ant.design/
+    - img "bug"
+    - text: Bug Report
+  - link "issues-close Issues":
+    - /url: https://github.com/ant-design/ant-design/issues
+    - img "issues-close"
+    - text: Issues
+  - link "message Discussions":
+    - /url: https://github.com/ant-design/ant-design/discussions
+    - img "message"
+    - text: Discussions
+  - link "question-circle StackOverflow":
+    - /url: http://stackoverflow.com/questions/tagged/antd
+    - img "question-circle"
+    - text: StackOverflow
+  - link "question-circle SegmentFault":
+    - /url: https://segmentfault.com/t/antd
+    - img "question-circle"
+    - text: SegmentFault
+  - heading "Ant XTech logo More Products" [level=2]:
+    - img "Ant XTech logo"
+    - text: More Products
+  - link "yuque logo YuQue":
+    - /url: https://yuque.com
+    - img "yuque logo"
+    - text: YuQue
+  - text: "-Document Collaboration Platform"
+  - link "AntV logo AntV":
+    - /url: https://antv.antgroup.com
+    - img "AntV logo"
+    - text: AntV
+  - text: "-Data Visualization"
+  - link "Egg logo Egg":
+    - /url: https://eggjs.org
+    - img "Egg logo"
+    - text: Egg
+  - text: "-Enterprise Node.js Framework"
+  - link "Kitchen logo Kitchen":
+    - /url: https://kitchen.alipay.com
+    - img "Kitchen logo"
+    - text: Kitchen
+  - text: "-Sketch Toolkit"
+  - link "Galacean logo Galacean":
+    - /url: https://galacean.antgroup.com/
+    - img "Galacean logo"
+    - text: Galacean
+  - text: "-Interactive Graphics Solution"
+  - link "WeaveFox logo WeaveFox":
+    - /url: https://weavefox.cn/
+    - img "WeaveFox logo"
+    - text: WeaveFox
+  - text: "-AI Development with WeaveFox 🦊"
+  - link "xtech logo Ant Financial Experience Tech":
+    - /url: https://xtech.antfin.com/
+    - img "xtech logo"
+    - text: Ant Financial Experience Tech
+  - link "bg-colors Theme Editor":
+    - /url: /theme-editor
+    - img "bg-colors"
+    - text: Theme Editor
+  - text: Made with ❤ by Ant Group and Ant Design Community

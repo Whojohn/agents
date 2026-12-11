@@ -1,0 +1,431 @@
+- navigation
+- banner:
+  - link:
+    - /url: /
+    - img
+  - button "SearchCtrl+K"
+  - link "Blog":
+    - /url: /en/blog/
+  - button "Learn"
+  - button "Support"
+  - button "Ecosystem"
+  - link "Playground":
+    - /url: https://play.vuetifyjs.com
+  - link "One":
+    - /url: /en/one/
+  - separator
+  - link:
+    - /url: https://store.vuetifyjs.com/?utm_source=vuetifyjs.com&utm_medium=toolbar
+  - link:
+    - /url: https://github.com/vuetifyjs/vuetify
+  - button
+  - button
+  - separator
+  - button "Login"
+- button
+- main:
+  - text: "#1 Vue UI Library"
+  - heading "A complete design system that works." [level=1]
+  - heading "Built by the Vue Community, Backed by Sponsors." [level=2]
+  - link "Get Started":
+    - /url: /en/getting-started/installation/
+  - link "Why Vuetify?":
+    - /url: /en/getting-started/why-vuetify/
+  - button
+  - text: yarn create vuetify
+  - button
+  - text: Latest
+  - link "4.4.0":
+    - /url: /en/getting-started/release-notes/?version=v4.4.0
+  - code: <template> <v-app> <v-container> <v-btn color="primary"> Hello Vuetify! </v-btn> </v-container> </v-app> </template>
+  - separator
+  - text: Special Sponsor
+  - link "DeepCloud AG":
+    - /url: https://www.deepcloud.swiss
+    - img "DeepCloud AG":
+      - img "DeepCloud AG"
+  - separator
+  - heading "Component Gallery" [level=4]
+  - heading "Vuetify provides a comprehensive collection of components that can be used to build your application." [level=6]
+  - separator
+  - text: Vuetify Gallery
+  - button
+  - text: Vuetify
+  - button "John Leider"
+  - navigation:
+    - list:
+      - text: Application
+      - listitem: Dashboard
+      - listitem: Analytics
+      - listitem: Chat
+    - text: Settings
+  - main:
+    - list:
+      - listitem: Total subscribers 23,412
+    - list:
+      - listitem: Total revenue $14,301
+    - list:
+      - listitem: Total orders 402
+    - list:
+      - listitem: Total products 76
+    - text: Recent Orders
+    - textbox "Search"
+    - table:
+      - rowgroup:
+        - row "Name Amount Vendor Status Rating":
+          - columnheader "Name"
+          - columnheader "Amount"
+          - columnheader "Vendor"
+          - columnheader "Status"
+          - columnheader "Rating"
+      - rowgroup:
+        - row "G Pro X Superlight $149 Logitech Completed (5.0)":
+          - cell "G Pro X Superlight"
+          - cell "$149"
+          - cell "Logitech"
+          - cell "Completed"
+          - cell "(5.0)"
+        - row "DeathAdder V3 $79 Razer Pending (4.5)":
+          - cell "DeathAdder V3"
+          - cell "$79"
+          - cell "Razer"
+          - cell "Pending"
+          - cell "(4.5)"
+        - row "Pulsefire Haste 2 $299 HyperX Completed (4.8)":
+          - cell "Pulsefire Haste 2"
+          - cell "$299"
+          - cell "HyperX"
+          - cell "Completed"
+          - cell "(4.8)"
+        - row "Viper V2 Pro $29 Razer Completed (4.2)":
+          - cell "Viper V2 Pro"
+          - cell "$29"
+          - cell "Razer"
+          - cell "Completed"
+          - cell "(4.2)"
+        - row "MX Master 3S $49 Logitech Cancelled (4.0)":
+          - cell "MX Master 3S"
+          - cell "$49"
+          - cell "Logitech"
+          - cell "Cancelled"
+          - cell "(4.0)"
+    - text: Transactions JL John Leider 21 Mar 8:00PM +$36.11 $ ATM withdrawal 21 Mar 6:00PM -$20.00 JD Jane Doe 21 Mar 4:00PM +$45.00 A Amazon 21 Mar 10:00AM -$99.99 W Water Bill 16 Mar 9:00AM -$25.00 E Electricity Bill 14 Mar 8:00AM -$45.00 Summary R Revenue $47,230
+    - progressbar
+    - text: S Sales $14,345
+    - progressbar
+    - text: C Cost $12,345
+    - progressbar
+    - text: P Profit $34,567
+    - progressbar
+  - separator
+  - heading "Sponsors & Backers" [level=4]
+  - heading "Vuetify is proudly supported by these amazing companies and individuals. If you'd like to join them, please consider sponsoring Vuetify's development." [level=6]
+  - link "Abacus Research AG":
+    - /url: https://www.abacus.ch
+    - img "Abacus Research AG"
+  - link "Hoop Corporate Services SA":
+    - /url: https://www.hoop.swiss
+    - img "Hoop Corporate Services SA"
+  - link "IT Department of the municipality of Munich":
+    - /url: https://www.muenchen.de/
+    - img "IT Department of the municipality of Munich"
+  - link "Ramotion":
+    - /url: https://www.ramotion.com/web-design-san-francisco/
+    - img "Ramotion"
+  - link "Dealerdesk":
+    - /url: https://dealerdesk.com/
+    - img "Dealerdesk"
+  - link "COSMIC":
+    - /url: https://www.cosmicjs.com/
+    - img "COSMIC"
+  - link "ProjectionLab":
+    - /url: https://projectionlab.com/
+    - img "ProjectionLab"
+  - link "SocialWick":
+    - /url: https://www.socialwick.com/
+    - img "SocialWick"
+  - link "RTVision":
+    - /url: https://rtvision.com/
+    - img "RTVision"
+  - link "Intervals.icu":
+    - /url: https://www.intervals.icu/
+    - img "Intervals.icu"
+  - link "codenic":
+    - /url: https://www.codenic.de/
+    - img "codenic"
+  - link "Arctodus AS":
+    - /url: https://arctodus.no
+    - img "Arctodus AS"
+  - link "VueJobs":
+    - /url: https://vuejobs.com/?utm_source=vuejobs&utm_medium=affiliates&utm_campaign=linking
+    - img "VueJobs"
+  - link "Made with Vue.js":
+    - /url: https://madewithvuejs.com
+    - img "Made with Vue.js"
+  - link "Wappalyzer":
+    - /url: https://www.wappalyzer.com/
+    - img "Wappalyzer"
+  - link "Crowdin":
+    - /url: https://www.crowdin.com/
+    - img "Crowdin"
+  - link "Browserstack":
+    - /url: https://www.browserstack.com/
+    - img "Browserstack"
+  - link "Algolia Docsearch":
+    - /url: https://docsearch.algolia.com/
+    - img "Algolia Docsearch"
+  - link "Cloudflare":
+    - /url: https://www.cloudflare.com/
+    - img "Cloudflare"
+  - link "Become a Sponsor":
+    - /url: /en/introduction/sponsors-and-backers/
+  - separator
+  - paragraph: A complete Vue ecosystem
+  - heading "More than just Components" [level=4]
+  - heading "Vuetify is a complete Vue ecosystem that provides you with all of the tools necessary to create beautiful content rich web applications." [level=6]
+  - group:
+    - link "vissues":
+      - /url: https://issues.vuetifyjs.com
+      - img "vissues"
+    - link "vloader":
+      - /url: https://github.com/vuetifyjs/vuetify-loader
+      - img "vloader"
+    - link "vstore":
+      - /url: https://store.vuetifyjs.com
+      - img "vstore"
+    - link "vstudio":
+      - /url: https://studio.vuetifyjs.com
+      - img "vstudio"
+    - link "vbin":
+      - /url: https://bin.vuetifyjs.com
+      - img "vbin"
+    - link "vlink":
+      - /url: https://link.vuetifyjs.com
+      - img "vlink"
+    - link "vuikit":
+      - /url: https://store.vuetifyjs.com/products/vuetify-ui-kit-figma
+      - img "vuikit"
+    - link "vplay":
+      - /url: https://play.vuetifyjs.com
+      - img "vplay"
+    - link "vsnips":
+      - /url: https://snips.vuetifyjs.com
+      - img "vsnips"
+    - link "vmcp":
+      - /url: https://github.com/vuetifyjs/mcp/
+      - img "vmcp"
+    - link "vcli":
+      - /url: https://github.com/vuetifyjs/cli/
+      - img "vcli"
+    - link "veslconfig":
+      - /url: https://github.com/vuetifyjs/eslint-config-vuetify
+      - img "veslconfig"
+    - link "veslplugin":
+      - /url: https://github.com/vuetifyjs/eslint-plugin-vuetify
+      - img "veslplugin"
+    - link "vunopreset":
+      - /url: https://github.com/vuetifyjs/unocss-preset-vuetify
+      - img "vunopreset"
+    - link "vone":
+      - /url: https://vuetifyjs.com/one
+      - img "vone"
+    - link "vcreate":
+      - /url: https://github.com/vuetifyjs/create
+      - img "vcreate"
+    - link "vzero":
+      - /url: https://0.vuetifyjs.com
+      - img "vzero"
+  - separator
+  - paragraph: Everything in One Place
+  - heading "Vuetify One" [level=4]
+  - heading "A unified platform providing powerful all Ecosystem Tools in one place. Build faster, collaborate better, and create stunning Vuetify applications." [level=6]
+  - link "An interactive playground to experiment with Vuetify components and features in real-time.":
+    - /url: https://play.vuetifyjs.com
+    - paragraph: An interactive playground to experiment with Vuetify components and features in real-time.
+  - link "A code sharing platform tailored for Vuetify projects, enabling easy collaboration and sharing of code snippets.":
+    - /url: https://bin.vuetifyjs.com
+    - paragraph: A code sharing platform tailored for Vuetify projects, enabling easy collaboration and sharing of code snippets.
+  - link "A visual development environment for building Vuetify applications with drag-and-drop components and real-time previews.":
+    - /url: https://studio.vuetifyjs.com
+    - paragraph: A visual development environment for building Vuetify applications with drag-and-drop components and real-time previews.
+  - link "A URL shortening service designed for Vuetify developers to create and manage short links efficiently.":
+    - /url: https://link.vuetifyjs.com
+    - paragraph: A URL shortening service designed for Vuetify developers to create and manage short links efficiently.
+  - link "Model Context Protocol (MCP) server providing Vuetify component information and documentation.":
+    - /url: https://github.com/vuetifyjs/mcp/
+    - paragraph: Model Context Protocol (MCP) server providing Vuetify component information and documentation.
+  - link "Easily report issues and request features for projects in the Vuetify Ecosystem.":
+    - /url: https://issues.vuetifyjs.com
+    - paragraph: Easily report issues and request features for projects in the Vuetify Ecosystem.
+  - link "See Subscription Benefits":
+    - /url: /en/one/
+  - separator
+  - paragraph: Tools & Resources
+  - heading "Vuetify Tooling" [level=4]
+  - heading "Vuetify provides a suite of tools for managing your Vuetify projects." [level=6]
+  - table:
+    - rowgroup:
+      - row "Tool Type Description":
+        - columnheader "Tool"
+        - columnheader "Type"
+        - columnheader "Description"
+    - rowgroup:
+      - row "Vuetify Create Scaffolding Scaffold your next Vuetify application with just a few commands.":
+        - cell "Vuetify Create":
+          - link "Vuetify Create":
+            - /url: https://github.com/vuetifyjs/create/
+        - cell "Scaffolding"
+        - cell "Scaffold your next Vuetify application with just a few commands."
+      - row "Vuetify CLI CLI Command-line interface for managing Vuetify projects.":
+        - cell "Vuetify CLI":
+          - link "Vuetify CLI":
+            - /url: https://github.com/vuetifyjs/cli/
+        - cell "CLI"
+        - cell "Command-line interface for managing Vuetify projects."
+      - row "Vuetify UI Kit Design Figma UI Kit based on Material Design for creating custom components.":
+        - cell "Vuetify UI Kit":
+          - link "Vuetify UI Kit":
+            - /url: https://store.vuetifyjs.com/products/vuetify-ui-kit-figma
+        - cell "Design"
+        - cell "Figma UI Kit based on Material Design for creating custom components."
+      - row "Vuetify ESLint Config Linting Opinionated ESLint config to keep your code clean and consistent.":
+        - cell "Vuetify ESLint Config":
+          - link "Vuetify ESLint Config":
+            - /url: https://github.com/vuetifyjs/eslint-config-vuetify
+        - cell "Linting"
+        - cell "Opinionated ESLint config to keep your code clean and consistent."
+      - row "Vuetify ESLint Plugin Migration Automated version upgrade plugin for seamless migrations.":
+        - cell "Vuetify ESLint Plugin":
+          - link "Vuetify ESLint Plugin":
+            - /url: https://github.com/vuetifyjs/eslint-plugin-vuetify
+        - cell "Migration"
+        - cell "Automated version upgrade plugin for seamless migrations."
+      - row "Vuetify Loader Build Vite and Webpack loader for automatic component imports.":
+        - cell "Vuetify Loader":
+          - link "Vuetify Loader":
+            - /url: https://github.com/vuetifyjs/vuetify-loader
+        - cell "Build"
+        - cell "Vite and Webpack loader for automatic component imports."
+  - separator
+  - paragraph: Premium Examples
+  - heading "Beautiful UI snippets, built with Vuetify" [level=4]
+  - heading "Vuetify Snips is a collection of over 560 beautifully crafted UI snippets, built with Vuetify, aimed at making your development process easier and faster." [level=6]
+  - link "Browse Vuetify Snips":
+    - /url: https://snips.vuetifyjs.com/
+  - link "FAQs":
+    - /url: https://snips.vuetifyjs.com/#faqs
+  - text: Misty Mountains
+  - button
+  - text: 1st Dec 2025 Lake Reflection
+  - button
+  - text: 2nd Dec 2025 Forest Sunrise
+  - button
+  - text: 3rd Dec 2025 Mountain Vista
+  - button
+  - text: 4th Dec 2025 Lava Dripping
+  - button
+  - text: 5th Dec 2025 Lightning Storm
+  - button
+  - text: 6th Dec 2025 Rock Monolith
+  - button
+  - text: 7th Dec 2025 Northern Lights
+  - button
+  - text: 8th Dec 2025
+  - separator
+  - paragraph: Vuetify Support Services
+  - heading "Need support with your Vuetify project?" [level=4]
+  - heading "We've got you covered. We offer a range of support options to help you get the most out of Vuetify." [level=6]
+  - link "Get Support Now":
+    - /url: /en/introduction/enterprise-support/
+  - list:
+    - link "Single Developer Support Get professional support from the experts behind Vuetify.":
+      - /url: /en/introduction/enterprise-support/
+      - text: Single Developer Support Get professional support from the experts behind Vuetify.
+      - button
+    - separator
+    - link "Consulting Services Epicmax provides consulting services for your project.":
+      - /url: /en/introduction/enterprise-support/#consulting-services
+      - text: Consulting Services Epicmax provides consulting services for your project.
+      - button
+    - separator
+    - link "Extended LTS support HeroDevs provides extended long-term support for Vuetify 2 users.":
+      - /url: https://v2.vuetifyjs.com/about/eol/#consider-herodevs-extended-lts-support
+      - text: Extended LTS support HeroDevs provides extended long-term support for Vuetify 2 users.
+      - button
+  - separator
+  - heading "Join our community of 40k+ developers" [level=4]
+  - paragraph: Join us to get help with your Vuetify projects, share your work, and connect with other developers on Discord.
+  - link "Join Our Discord":
+    - /url: https://community.vuetifyjs.com/
+  - separator
+  - paragraph: Latest news and updates
+  - heading "Vuetify Blog" [level=4]
+  - heading "Stay up to date with the latest news and updates from the Vuetify team." [level=6]
+  - text: November 20, 2026
+  - link "Announcing Vuetify0 v1.4":
+    - /url: /en/blog/announcing-vuetify0-v1-4/
+  - text: Vuetify0 v1.4 is out. It adds TimePicker and createCalendar, and useDate now works without an adapter and handles non-Gregorian calendars. John Leider
+  - link "Read more":
+    - /url: /en/blog/announcing-vuetify0-v1-4/
+  - text: November 11, 2026
+  - link "October 2026 Update":
+    - /url: /en/blog/october-2026-update/
+  - text: v4.3.0 and Vuetify0 v1.3.0 shipped. What to check before you update, how Vuetify apps built with Vite 8 can ship less JavaScript, SSR layouts that no longer shift, and the design systems on the way for Vuetify0... John Leider
+  - link "Read more":
+    - /url: /en/blog/october-2026-update/
+  - text: October 26, 2026
+  - link "Announcing Vuetify0 v1.3":
+    - /url: /en/blog/announcing-vuetify0-v1-3/
+  - text: Vuetify0 v1.3 is out. Kanban and Menu are the pages to open first. Tour, Otp, and Virtualizer shipped as compound c John Leider
+  - link "Read more":
+    - /url: /en/blog/announcing-vuetify0-v1-3/
+  - separator
+  - text: October 20, 2026
+  - link "Announcing Vuetify v4.3":
+    - /url: /en/blog/announcing-vuetify-4.3/
+  - text: Vuetify v4.3 "Paladin" adds more control over filtering and selection in data tables and forms, a batch of new labs... John Leider
+  - link "Read more":
+    - /url: /en/blog/announcing-vuetify-4.3/
+  - separator
+  - text: October 7, 2026
+  - link "September 2026 Update":
+    - /url: /en/blog/september-2026-update/
+  - text: "Vuetify 4.2 got three patches while dev filled up for 4.3: VInfiniteCarousel, MD3 tab sliders, modal rail drawers a... Jacek Czarniecki"
+  - link "Read more":
+    - /url: /en/blog/september-2026-update/
+  - separator
+  - text: September 14, 2026
+  - link "August 2026 Update":
+    - /url: /en/blog/august-2026-update/
+  - text: Vuetify 4.2 went into beta on August 27 and stable on September 2. It makes @vuetify/v0 the framework's first (and ... Jacek Czarniecki
+  - link "Read more":
+    - /url: /en/blog/august-2026-update/
+  - link "Read More Posts":
+    - /url: /en/blog/
+- contentinfo:
+  - link "reddit":
+    - /url: https://www.reddit.com/r/vuetifyjs
+  - link "github":
+    - /url: https://github.com/vuetifyjs/vuetify
+  - link "x":
+    - /url: https://x.com/vuetifyjs
+  - link "bluesky":
+    - /url: https://bsky.app/profile/vuetify.bsky.social
+  - link "discord":
+    - /url: https://community.vuetifyjs.com
+  - separator
+  - text: Released under the
+  - link "MIT License":
+    - /url: https://github.com/vuetifyjs/vuetify/blob/master/LICENSE.md
+  - text: Copyright © 2016-2026 Vuetify
+  - link "Privacy Policy":
+    - /url: https://www.iubenda.com/privacy-policy/76325752
+  - text: •
+  - link "Cookie Policy":
+    - /url: https://www.iubenda.com/privacy-policy/76325752/cookie-policy
+  - text: •
+  - link "MCP Privacy Policy":
+    - /url: /en/legal/mcp-privacy/
+  - text: •
+  - link "Contact Us":
+    - /url: mailto:hello@vuetifyjs.com
