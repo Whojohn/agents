@@ -17,6 +17,7 @@
 import fs from 'node:fs';
 import path from 'node:path';
 import net from 'node:net';
+import os from 'node:os';
 import crypto from 'node:crypto';
 import { spawn, spawnSync } from 'node:child_process';
 import { fileURLToPath } from 'node:url';
@@ -34,6 +35,7 @@ export const VARIANTS = [
   'react-cssmodules-pattern',
   'react-cssmodules-lightningcss',
   'svelte-scoped',
+  'vue-scoped-filepath',
 ];
 const LOG_DIR = path.join(EXP_DIR, 'run-logs');
 fs.mkdirSync(LOG_DIR, { recursive: true });
@@ -124,7 +126,8 @@ function hashDir(dir) {
 }
 
 // Relocated copy for the B0reloc control (different absolute checkout path, same sources).
-const RELOC_BASE = process.env.EXP01_RELOC_DIR || '/tmp/claude-0/s/470513379645/scratchpad/exp01-reloc';
+// (the recorded run used EXP01_RELOC_DIR=<session scratch dir>/exp01-reloc; copies are deleted after use)
+const RELOC_BASE = process.env.EXP01_RELOC_DIR || path.join(os.tmpdir(), 'exp01-reloc');
 function relocDir(variant) {
   return path.join(RELOC_BASE, `checkout-${variant}`);
 }
