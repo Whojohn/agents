@@ -33,8 +33,8 @@
 - 候选池大小：15（文件 data/candidates/lit.csv，顺序文件 lit.order.csv）
 - 官方站资格检查：https://lit.dev/ ok=true
 - 按 draw 顺序检查：
-  - draw 1 https://shoelace.style → status=200 ok=True reasons=[] text_len=5599 links=127 【选中】
-  - draw 2 https://lion.js.org → status=200 ok=True reasons=[] text_len=947 links=8 【选中】
+  - draw 1 https://shoelace.style → check_site ok=true，但按规则复核为 library_docs_site（组件库文档站）【剔除】
+  - draw 2 https://lion.js.org → check_site ok=true，但复核为 library_docs_site【剔除】
 
 ## @angular/core
 - 候选来源：https://madewithangular.com/ （社区 "Made with Angular" 展示站，源 github madewithangular/madewithangular.github.io 的 sites.json，70 条，2026-12-01 更新）。优先级②；angular.dev 无 showcase 页（/showcase 渲染为 404 壳页）。
@@ -45,6 +45,10 @@
   - draw 2 https://ttp.cbp.dhs.gov → status=200 ok=True reasons=[] text_len=3763 links=76 【选中】
   - draw 3 https://www.gettyimages.com → status=403 ok=False reasons=['http_403', 'challenge_or_captcha'] text_len=692 links=1 【剔除】
   - draw 4 https://developer.db.com → status=200 ok=True reasons=[] text_len=7005 links=27 【选中】
+
+## 复核更新（coordinator 指示）
+- lit：按「不是其他库的文档站冒充生产站」复核，draw1 shoelace.style、draw2 lion.js.org 判 library_docs_site 剔除；不改池、不改顺序，继续检查：draw3 www.grampsweb.org ok（text_len=1519, links=23）【选中】；draw4 developer.mozilla.org ok（text_len=4656, links=153）【选中】。池中 auro.alaskaair.com、core.clarity.design、opensource.adobe.com/spectrum-web-components、hilla.dev 同属此类，未被抽到，未检查。
+- 其余 4 个技术已选生产站复核：play.krestianstvo.org、coinfactory.dk、www.porsche.com、developers.cloudflare.com（Cloudflare 产品文档，非其他前端库文档）、immich.app、freehire.me、ttp.cbp.dhs.gov、developer.db.com 均合格，无变动。
 
 ## 备注与问题
 - official 行的 source 与 url 相同（官网）。

@@ -27,11 +27,13 @@ const TECH_EXCLUDE = new Set(['sass/less']);
 
 function techCols(an) {
   const T = (an.tech && an.tech.techs) || [];
-  const by = cat => T.filter(t => t.category === cat && !TECH_EXCLUDE.has(t.id)).map(t => t.id).join(';');
+  const by = cat => T.filter(t => t.category === cat && !TECH_EXCLUDE.has(t.id) && !t.minor).map(t => t.id).join(';');
   const versions = T.map(t => { const v = t.version || t.version_hint || t.router || t.major_hint; return v ? `${t.id}=${t.router && t.version ? t.version + '/' + t.router : v}` : null; }).filter(Boolean).join('; ');
   const ev = Object.fromEntries(T.filter(t => !TECH_EXCLUDE.has(t.id)).map(t => [t.id, t.evidence]));
   return {
-    tech_detected: T.filter(t => !TECH_EXCLUDE.has(t.id)).map(t => t.id).join(';'),
+    tech_detected: T.filter(t => !TECH_EXCLUDE.has(t.id) && !t.minor).map(t => t.id).join(';'),
+    tech_minor: T.filter(t => t.minor).map(t => `${t.id}(coverage=${t.coverage})`).join(';'),
+    tech_coverage: T.filter(t => t.coverage !== undefined).map(t => `${t.id}=${t.coverage}`).join(';'),
     tech_framework: by('framework'), tech_meta_framework: by('meta-framework'), tech_styling: by('styling'), tech_ui: by('ui'), tech_icons: by('icons'), tech_other: [by('library'), by('generator')].filter(Boolean).join(';'),
     tech_versions: versions,
     tech_weak: T.filter(t => t.confidence).map(t => `${t.id}:${t.confidence}`).join('; '),

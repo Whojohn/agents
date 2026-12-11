@@ -1,0 +1,397 @@
+{
+  "checks": 34,
+  "matched": 34,
+  "rows": [
+    {
+      "variant": "react-cssmodules",
+      "mode": "prod",
+      "build": "B0",
+      "formula": "postcss-modules default: _[local]_[stringHash(css file)]_[line]",
+      "expected": "_topnav_quhrs_1",
+      "match": true,
+      "actual": [
+        "_topnav_quhrs_1"
+      ]
+    },
+    {
+      "variant": "react-cssmodules",
+      "mode": "dev",
+      "build": "B0",
+      "formula": "postcss-modules default: _[local]_[stringHash(css file)]_[line]",
+      "expected": "_topnav_quhrs_1",
+      "match": true,
+      "actual": [
+        "_topnav_quhrs_1"
+      ]
+    },
+    {
+      "variant": "react-cssmodules",
+      "mode": "prod",
+      "build": "B2",
+      "formula": "postcss-modules default: _[local]_[stringHash(css file)]_[line]",
+      "expected": "_topnav_1srxv_1",
+      "match": true,
+      "actual": [
+        "_topnav_1srxv_1"
+      ]
+    },
+    {
+      "variant": "react-cssmodules",
+      "mode": "dev",
+      "build": "B2",
+      "formula": "postcss-modules default: _[local]_[stringHash(css file)]_[line]",
+      "expected": "_topnav_1srxv_1",
+      "match": true,
+      "actual": [
+        "_topnav_1srxv_1"
+      ]
+    },
+    {
+      "variant": "react-cssmodules",
+      "mode": "prod",
+      "build": "B3",
+      "formula": "postcss-modules default: _[local]_[stringHash(css file)]_[line]",
+      "expected": "_topnav_1kp80_2",
+      "match": true,
+      "actual": [
+        "_topnav_1kp80_2"
+      ]
+    },
+    {
+      "variant": "react-cssmodules",
+      "mode": "dev",
+      "build": "B3",
+      "formula": "postcss-modules default: _[local]_[stringHash(css file)]_[line]",
+      "expected": "_topnav_1kp80_2",
+      "match": true,
+      "actual": [
+        "_topnav_1kp80_2"
+      ]
+    },
+    {
+      "variant": "react-cssmodules-lightningcss",
+      "mode": "prod",
+      "build": "B0",
+      "formula": "lightningcss: [hash(relpath from projectRoot)]_[local]",
+      "expected": "BxYKXW_topnav",
+      "match": true,
+      "actual": [
+        "BxYKXW_topnav"
+      ]
+    },
+    {
+      "variant": "react-cssmodules-lightningcss",
+      "mode": "prod",
+      "build": "B2",
+      "formula": "lightningcss: [hash(relpath from projectRoot)]_[local]",
+      "expected": "BxYKXW_topnav",
+      "match": true,
+      "actual": [
+        "BxYKXW_topnav"
+      ]
+    },
+    {
+      "variant": "react-cssmodules-lightningcss",
+      "mode": "prod",
+      "build": "B3",
+      "formula": "lightningcss: [hash(relpath from projectRoot)]_[local]",
+      "expected": "BxYKXW_topnav",
+      "match": true,
+      "actual": [
+        "BxYKXW_topnav"
+      ]
+    },
+    {
+      "variant": "react-cssmodules-lightningcss",
+      "mode": "prod",
+      "build": "B0cwd",
+      "formula": "lightningcss: [hash(relpath from projectRoot)]_[local]",
+      "expected": "BxYKXW_topnav",
+      "match": true,
+      "actual": [
+        "BxYKXW_topnav"
+      ]
+    },
+    {
+      "variant": "react-cssmodules-lightningcss",
+      "mode": "prod",
+      "build": "B0reloc",
+      "formula": "lightningcss: [hash(relpath from projectRoot)]_[local]",
+      "expected": "BxYKXW_topnav",
+      "match": true,
+      "actual": [
+        "BxYKXW_topnav"
+      ]
+    },
+    {
+      "variant": "vue-scoped",
+      "mode": "prod",
+      "build": "B0",
+      "formula": "plugin-vue prod: data-v-sha256(relpath + SFC source)[0:8]",
+      "expected": "data-v-e91dbdd0",
+      "match": true,
+      "actual": [
+        "data-v-e91dbdd0",
+        "data-v-4870cdbc"
+      ]
+    },
+    {
+      "variant": "vue-scoped",
+      "mode": "dev",
+      "build": "B0",
+      "formula": "plugin-vue dev: data-v-sha256(relpath)[0:8]",
+      "expected": "data-v-204343e1",
+      "match": true,
+      "actual": [
+        "data-v-204343e1",
+        "data-v-7a7a37b1"
+      ]
+    },
+    {
+      "variant": "vue-scoped",
+      "mode": "prod",
+      "build": "B2",
+      "formula": "plugin-vue prod: data-v-sha256(relpath + SFC source)[0:8]",
+      "expected": "data-v-e3f4deb0",
+      "match": true,
+      "actual": [
+        "data-v-e3f4deb0",
+        "data-v-4870cdbc"
+      ]
+    },
+    {
+      "variant": "vue-scoped",
+      "mode": "dev",
+      "build": "B2",
+      "formula": "plugin-vue dev: data-v-sha256(relpath)[0:8]",
+      "expected": "data-v-204343e1",
+      "match": true,
+      "actual": [
+        "data-v-204343e1",
+        "data-v-7a7a37b1"
+      ]
+    },
+    {
+      "variant": "vue-scoped",
+      "mode": "prod",
+      "build": "B3",
+      "formula": "plugin-vue prod: data-v-sha256(relpath + SFC source)[0:8]",
+      "expected": "data-v-1d964c07",
+      "match": true,
+      "actual": [
+        "data-v-1d964c07",
+        "data-v-4870cdbc"
+      ]
+    },
+    {
+      "variant": "vue-scoped",
+      "mode": "dev",
+      "build": "B3",
+      "formula": "plugin-vue dev: data-v-sha256(relpath)[0:8]",
+      "expected": "data-v-204343e1",
+      "match": true,
+      "actual": [
+        "data-v-204343e1",
+        "data-v-7a7a37b1"
+      ]
+    },
+    {
+      "variant": "react-styled",
+      "mode": "prod",
+      "build": "B0",
+      "formula": "styled-components componentId, Header = 1st styled() call",
+      "expected": "sc-bdnzsD",
+      "match": true,
+      "actual": [
+        "sc-bdnzsD",
+        "evkUFC"
+      ]
+    },
+    {
+      "variant": "react-styled",
+      "mode": "prod",
+      "build": "B3",
+      "formula": "styled-components componentId, Header = 2nd styled() call (Badge inserted before)",
+      "expected": "sc-gtstiM",
+      "match": true,
+      "actual": [
+        "sc-gtstiM",
+        "OhTYL"
+      ]
+    },
+    {
+      "variant": "react-styled",
+      "mode": "dev",
+      "build": "B0",
+      "formula": "styled-components componentId, Header = 1st styled() call",
+      "expected": "sc-bdnzsD",
+      "match": true,
+      "actual": [
+        "sc-bdnzsD",
+        "evkUFC"
+      ]
+    },
+    {
+      "variant": "react-styled",
+      "mode": "dev",
+      "build": "B3",
+      "formula": "styled-components componentId, Header = 2nd styled() call (Badge inserted before)",
+      "expected": "sc-gtstiM",
+      "match": true,
+      "actual": [
+        "sc-gtstiM",
+        "OhTYL"
+      ]
+    },
+    {
+      "variant": "react-emotion",
+      "mode": "prod",
+      "build": "B0",
+      "formula": "emotion: css-murmur2(Header template string)",
+      "expected": "css-cdha0k",
+      "match": true,
+      "actual": [
+        "css-cdha0k"
+      ]
+    },
+    {
+      "variant": "react-emotion",
+      "mode": "dev",
+      "build": "B0",
+      "formula": "emotion: css-murmur2(Header template string)",
+      "expected": "css-cdha0k",
+      "match": true,
+      "actual": [
+        "css-cdha0k"
+      ]
+    },
+    {
+      "variant": "react-emotion",
+      "mode": "prod",
+      "build": "B2",
+      "formula": "emotion: css-murmur2(Header template string)",
+      "expected": "css-lkt015",
+      "match": true,
+      "actual": [
+        "css-lkt015"
+      ]
+    },
+    {
+      "variant": "react-emotion",
+      "mode": "dev",
+      "build": "B2",
+      "formula": "emotion: css-murmur2(Header template string)",
+      "expected": "css-lkt015",
+      "match": true,
+      "actual": [
+        "css-lkt015"
+      ]
+    },
+    {
+      "variant": "react-emotion",
+      "mode": "prod",
+      "build": "B3",
+      "formula": "emotion: css-murmur2(Header template string)",
+      "expected": "css-cdha0k",
+      "match": true,
+      "actual": [
+        "css-cdha0k"
+      ]
+    },
+    {
+      "variant": "react-emotion",
+      "mode": "dev",
+      "build": "B3",
+      "formula": "emotion: css-murmur2(Header template string)",
+      "expected": "css-cdha0k",
+      "match": true,
+      "actual": [
+        "css-cdha0k"
+      ]
+    },
+    {
+      "variant": "svelte-scoped",
+      "mode": "prod",
+      "build": "B0",
+      "formula": "svelte: svelte-hash(filename rel. to cwd)",
+      "expected": "svelte-1x9ejxj",
+      "match": true,
+      "actual": [
+        "topnav",
+        "svelte-1x9ejxj"
+      ]
+    },
+    {
+      "variant": "svelte-scoped",
+      "mode": "dev",
+      "build": "B0",
+      "formula": "svelte: svelte-hash(filename rel. to cwd)",
+      "expected": "svelte-1x9ejxj",
+      "match": true,
+      "actual": [
+        "topnav",
+        "svelte-1x9ejxj"
+      ]
+    },
+    {
+      "variant": "svelte-scoped",
+      "mode": "prod",
+      "build": "B2",
+      "formula": "svelte: svelte-hash(filename rel. to cwd)",
+      "expected": "svelte-1x9ejxj",
+      "match": true,
+      "actual": [
+        "topnav",
+        "svelte-1x9ejxj"
+      ]
+    },
+    {
+      "variant": "svelte-scoped",
+      "mode": "dev",
+      "build": "B2",
+      "formula": "svelte: svelte-hash(filename rel. to cwd)",
+      "expected": "svelte-1x9ejxj",
+      "match": true,
+      "actual": [
+        "topnav",
+        "svelte-1x9ejxj"
+      ]
+    },
+    {
+      "variant": "svelte-scoped",
+      "mode": "prod",
+      "build": "B3",
+      "formula": "svelte: svelte-hash(filename rel. to cwd)",
+      "expected": "svelte-1x9ejxj",
+      "match": true,
+      "actual": [
+        "topnav",
+        "svelte-1x9ejxj"
+      ]
+    },
+    {
+      "variant": "svelte-scoped",
+      "mode": "dev",
+      "build": "B3",
+      "formula": "svelte: svelte-hash(filename rel. to cwd)",
+      "expected": "svelte-1x9ejxj",
+      "match": true,
+      "actual": [
+        "topnav",
+        "svelte-1x9ejxj"
+      ]
+    },
+    {
+      "variant": "svelte-scoped",
+      "mode": "prod",
+      "build": "B0cwd",
+      "formula": "svelte: svelte-hash(filename rel. to cwd) with cwd = experiments/01-build",
+      "expected": "svelte-1tmtynp",
+      "match": true,
+      "actual": [
+        "topnav",
+        "svelte-1tmtynp"
+      ]
+    }
+  ]
+}
