@@ -23,7 +23,7 @@ L.push('', '`looksRandom(s)`（随机串判定，用于 R4 与库前缀尾段）
 L.push('### R2. 组件库类（优先级 2；仅当该库在本站被检测到时生效）', '', '| lib id | 名称 | token 正则 | anchor（去误判：必须出现的组件类） | 最少 token 实例 | 最少不同 anchor |', '|---|---|---|---|---|---|');
 for (const l of C.LIBS) L.push(`| ${l.id} | ${l.label} | ${l.token ? code(esc(l.token)) : '(见 Bootstrap 词表)'} | ${l.anchors ? code(esc(l.anchors)) : (l.requireSignal ? 'signal: ' + l.requireSignal : '')} | ${l.minTokens} | ${l.minAnchors || (l.anchors ? 1 : '')}${l.requireAnchor ? '；必须含 ' + l.requireAnchor : ''}${l.cssVar ? '；或 --' + l.cssVar + '- 变量' : ''} |`);
 L.push('', 'Bootstrap 词表（无前缀；仅当 Bootstrap 被检测到时归 library:bootstrap）：', '', code(esc(C.BOOTSTRAP_LIB)), '');
-L.push('### R3. 原子类（优先级 3）', '');
+L.push('### R3. 原子类（优先级 3）', '', '（下列为 JS 源码原文：字符串常量里的 `\\\\` 即正则中的 `\\`；TW_STRONG 由前面几个片段拼成。）', '');
 const grab = name => { const m = new RegExp(`const ${name} = ([^;]+);`).exec(src); return m ? m[1] : '?'; };
 for (const n of ['TW_COLOR', 'TW_NUM', 'TW_SIZE', 'TW_ARB', 'TW_SPACING_PREFIX', 'TW_STRONG', 'TW_PREFIX_KEYWORD', 'TW_VARIANT', 'ARB_PROP', 'BS_UTIL', 'WEAK_UTIL', 'PANDA']) L.push(`- **${n}** = ${code(esc(grab(n)))}`);
 L.push(`- **TW_KEYWORDS**（精确匹配；其中 container/group/peer/table/hidden/block/inline/collapse/border/rounded/shadow 这类歧义词只在“原子类站点”才算原子类）= ${code(grab('TW_KEYWORDS').slice(0, 2000))}`);
