@@ -1,12 +1,12 @@
 {
  "site_id": "C-mantine-core-prod-1",
- "url": "https://retire.run",
+ "url": "https://stars.ensemble.moe",
  "group": "C",
  "expected_tech": "@mantine/core",
  "role": "production",
- "source": "https://github.com/retire-run/retire.run",
- "sampling": "seeded-random(seed=20261211,key=@mantine/core,draw=1)",
+ "source": "https://github.com/enstars/makotools",
+ "sampling": "seeded-random(seed=20261211,key=@mantine/core,draw=3)",
  "candidate_pool_size": "21",
  "pre_steps": null,
- "notes": "homepage field of GitHub repo retire-run/retire.run (GitHub search topic:mantine; mantine.dev has no showcase page; excluded beforehand: library docs, templates, github.io pages, sorted by stars)"
+ "notes": "homepage field of GitHub repo enstars/makotools (GitHub search topic:mantine, sorted by stars); 替换原 draw1 retire.run：第3步测量后复核发现为停放域名(parked_domain)；draw3 经 check_site.cjs 与渲染文本人工复核，是真实站点"
 }

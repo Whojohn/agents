@@ -12,3 +12,5 @@
 - results/ 已生成：site_metrics.csv（108 行）、by_tech.csv、by_group.csv（增加 expected:<tech> 分组，按 data/sites_dedup_map.csv 处理多重归属）、classifier_audit_sample.csv（200 行）。
 - QA 见 logs/measure-qa.md：检测与预期不一致 27/100 项；两站不具代表性（retire.run 是停放域名，mini-diarium.com 是改名通知页）；tanstack.com 没有 React fiber。
 - 新增 scripts/measure/qa.py（健全性检查）。
+- 04:10 两站替换后重测（C-mantine-core-prod-1→stars.ensemble.moe，C-kobalte-core-prod-2→openbot.run，旧数据在 raw/_replaced/），补了 Mantine 自定义前缀、Kobalte id、自定义 emotion key 的识别，全部重算；不一致 24/100。
+- tanstack.com 已实测：运行时是 @tanstack/redact（React 替代运行时），没有 react-dom，不是检测规则漏检（证据见 measure-qa.md）。

@@ -1,15 +1,437 @@
+- banner:
+  - link "OpenBot home":
+    - /url: /
+    - text: OpenBot
+  - navigation "Primary navigation":
+    - list:
+      - listitem:
+        - link "News":
+          - /url: /news
+      - listitem:
+        - link "Guides":
+          - /url: /guides
+      - listitem:
+        - link "Compare":
+          - /url: /compare
+      - listitem:
+        - link "Plugins":
+          - /url: /marketplace/apps
+      - listitem:
+        - button "Resources"
+      - listitem:
+        - link "For Teams":
+          - /url: /teams
+      - listitem:
+        - link "Pricing":
+          - /url: /pricing
+  - 'button "Language: English"'
+  - link "Download":
+    - /url: "#download"
+  - link "App":
+    - /url: /app
 - main:
-  - paragraph: Mini Diarium has a new name
-  - heading "Mini Diarium is now Fenmark" [level=1]
-  - paragraph: Only the name changed. It is the same encrypted, local-first journal app, and the code stays MIT-licensed.
-  - list:
-    - listitem: Your journals, settings, and backups stay where they are.
-    - listitem: You do not need to do anything. The next version opens your journals the same way.
-    - listitem: The website, downloads, and documentation now live at fenmark.app.
-  - link "Go to fenmark.app":
-    - /url: https://fenmark.app/
+  - region "Meet Animate OpenBot logo OpenBot":
+    - paragraph: NEW Available on macOS Windows Linux iOS Android
+    - heading "Meet Animate OpenBot logo OpenBot" [level=1]:
+      - text: Meet
+      - button "Animate OpenBot logo"
+      - text: OpenBot
+    - paragraph: Run Codex , Claude , Gemini , Grok and your own models in one persistent workspace. Agents hand off work, use tools and collaborate with your real teammates. Free for personal use.
+    - link "Download for Linux":
+      - /url: /download/linux/latest
+    - button "Choose download platform"
+    - link "Contact":
+      - /url: /contact
+    - region "Interactive OpenBot application preview":
+      - heading "Interactive OpenBot application preview" [level=2]
+      - iframe
+  - region "Your agents work together.":
+    - heading "Your agents work together." [level=2]
+    - paragraph: Each agent has its own role, instructions and workspace. They message one another, hand off tasks, share files and review results.
+  - region "What OpenBot does":
+    - heading "What OpenBot does" [level=2]
+    - paragraph: One app for a team of AI agents that work on a server or your computer. Running on a subscription you already have.
+    - list:
+      - listitem:
+        - heading "Agents work as a team" [level=3]
+        - paragraph: Each agent has its own name, instructions and workspace. Agents send each other messages, hand off tasks and share files.
+      - listitem:
+        - heading "Use the AI plan you have" [level=3]
+        - paragraph:
+          - text: Run
+          - link "Codex":
+            - /url: /providers/codex
+          - text: ","
+          - link "Claude Code":
+            - /url: /providers/claude-code
+          - text: ","
+          - link "Gemini":
+            - /url: /providers/gemini
+          - text: ","
+          - link "Grok":
+            - /url: /providers/grok
+          - text: ","
+          - link "OpenCode":
+            - /url: /providers/opencode
+          - text: ","
+          - link "Cursor":
+            - /url: /providers/cursor
+          - text: ","
+          - link "Cline":
+            - /url: /providers/cline
+          - text: ","
+          - link "Muse Code":
+            - /url: /providers/muse-code
+          - text: ","
+          - link "Pi":
+            - /url: /providers/pi
+          - text: or
+          - link "Mercury":
+            - /url: /providers/inception
+          - text: . Or add
+          - link "an ACP agent":
+            - /url: /providers/custom-agents
+          - text: ", an OpenAI-compatible endpoint,"
+          - link "Ollama or LM Studio":
+            - /url: /providers/local-models
+          - text: .
+      - listitem:
+        - heading "Stored on your computer" [level=3]
+        - paragraph: Workspaces, conversations, files and browser data stay on the computer that runs OpenBot, not on our servers.
+      - listitem:
+        - heading "Workflows" [level=3]
+        - paragraph: Combine agents, models and approval steps into clear, multi-step workflows. Reuse the process and update it as your work changes.
+      - listitem:
+        - heading "Multiplayer mode" [level=3]
+        - paragraph: Invite your teammates to OpenBot. People and AI agents collaborate in shared channels and work on the same projects.
+      - listitem:
+        - heading "Change the provider, keep the agent" [level=3]
+        - paragraph: An agent keeps its workspace and conversation when you restart the app or move it to a different provider. When a plan reaches its limit, it can move to a backup model.
+  - region "Free for personal use":
+    - heading "Free for personal use" [level=2]
+    - paragraph: $0 $0
+    - list:
+      - listitem: Every feature
+      - listitem: Runs on your own computer
+      - listitem: Uses the AI plans you already pay for
+    - link "Download":
+      - /url: /download
+    - link "License for work":
+      - /url: /pricing
+  - region "OpenBot for Teams":
+    - heading "OpenBot for Teams" [level=2]
+    - paragraph: AI coworkers for your whole company.
+    - paragraph: We run OpenBot on managed servers and set it up around your team and tools.
+    - link "Contact us":
+      - /url: /contact
+    - link "Learn about Teams":
+      - /url: /teams
+    - list:
+      - listitem:
+        - text: Managed servers
+        - heading "Always on" [level=3]
+        - paragraph: Agents run on managed servers, not on someone’s laptop.
+      - listitem:
+        - text: Team environments
+        - heading "Shared or personal" [level=3]
+        - paragraph: One company server, one per employee, or both.
+      - listitem:
+        - text: Custom integrations
+        - heading "Your tools" [level=3]
+        - paragraph: We connect OpenBot to your systems, APIs and workflows.
+      - listitem:
+        - text: Implementation and support
+        - heading "We launch it with you" [level=3]
+        - paragraph: Setup, testing, onboarding and ongoing support.
+  - region "Questions":
+    - heading "Questions" [level=2]
+    - paragraph: Short answers about price, setup, providers and your data.
+    - link "Ask us something else":
+      - /url: /contact
+    - group: Is OpenBot free?
+    - group: Is OpenBot's source code open?
+    - group: Can I use my ChatGPT or Claude plan?
+    - group: Which AI models can OpenBot use?
+    - group: What happens when my plan reaches its limit?
+    - group: How do I start?
+    - group: Where does my data go?
+    - group: Which computers can run OpenBot?
+    - group: Is it safe to let agents work on my computer?
+    - navigation "Compare OpenBot":
+      - heading "Compare OpenBot" [level=3]
+      - list:
+        - listitem:
+          - link "OpenBot vs Grok Bot":
+            - /url: /compare/grok-bot
+        - listitem:
+          - link "OpenBot vs Hermes Agent":
+            - /url: /compare/hermes-agent
+        - listitem:
+          - link "OpenBot vs Muse":
+            - /url: /compare/muse
+        - listitem:
+          - link "OpenBot vs OpenClaw":
+            - /url: /compare/openclaw
+        - listitem:
+          - link "OpenBot vs Claude Cowork":
+            - /url: /compare/claude-cowork
+        - listitem:
+          - link "OpenBot vs ChatGPT dots":
+            - /url: /compare/chatgpt-dots
+        - listitem:
+          - link "OpenBot vs Manus":
+            - /url: /compare/manus
+        - listitem:
+          - link "OpenBot vs Devin":
+            - /url: /compare/devin
+        - listitem:
+          - link "OpenBot vs Paperclip":
+            - /url: /compare/paperclip
+        - listitem:
+          - link "OpenBot vs Viktor":
+            - /url: /compare/viktor
+        - listitem:
+          - link "OpenBot vs Instinct":
+            - /url: /compare/instinct
+  - region "Download OpenBot":
+    - heading "Download OpenBot" [level=2]
+    - paragraph: Choose your platform. Run Codex, Claude, Gemini, Grok, OpenCode, Muse Code, Pi or your own model from one desktop app, and talk to your agents from your phone.
+    - text: Available
+    - heading "macOS" [level=3]
+    - paragraph: macOS 13+ · Apple silicon
+    - link "Download for macOS":
+      - /url: /download/macos/latest
+    - link "Download for Intel Mac":
+      - /url: /download/macos/latest?arch=x64
+    - link "Available Windows Windows 10+ · x64 Download for Windows":
+      - /url: /download/windows/latest
+      - text: Available
+      - heading "Windows" [level=3]
+      - paragraph: Windows 10+ · x64
+      - text: Download for Windows
+    - link "Available Linux x64 · AppImage Download for Linux":
+      - /url: /download/linux/latest
+      - text: Available
+      - heading "Linux" [level=3]
+      - paragraph: x64 · AppImage
+      - text: Download for Linux
+    - link "Available iPhone App Store · Connects to your computer Download on the App Store":
+      - /url: https://apps.apple.com/us/app/openbot-run/id6807024266
+      - text: Available
+      - heading "iPhone" [level=3]
+      - paragraph: App Store · Connects to your computer
+      - text: Download on the App Store
+    - text: Available
+    - heading "Android" [level=3]
+    - paragraph: Google Play · Connects to your computer
+    - link "Get it on Google Play":
+      - /url: https://play.google.com/store/apps/details?id=run.openbot.mobile
+    - link "Get the APK":
+      - /url: /download/android/latest
+    - link "Available Chrome Chrome Web Store · Your agents beside any page Add to Chrome":
+      - /url: https://chromewebstore.google.com/detail/openbot/eggdpikcggoicfcfdpdihfkinajchpfj
+      - text: Available
+      - heading "Chrome" [level=3]
+      - paragraph: Chrome Web Store · Your agents beside any page
+      - text: Add to Chrome
+    - paragraph:
+      - text: "System requirements and install steps:"
+      - link "macOS":
+        - /url: /download/macos
+      - link "Windows":
+        - /url: /download/windows
+      - link "Linux":
+        - /url: /download/linux
+      - link "iPhone":
+        - /url: /download/ios
+      - link "Android":
+        - /url: /download/android
+  - region "Meet your first teammate":
+    - heading "Meet your first teammate" [level=2]
+    - paragraph: Run Codex, Claude, Gemini, Grok or your own model with the plans you already pay for, each with its own workspace and context. Your work stays on your computer.
+    - link "Download OpenBot":
+      - /url: /download
+    - link "Contact":
+      - /url: /contact
+- contentinfo:
+  - link "OpenBot home":
+    - /url: /
+    - text: OpenBot
+  - paragraph: Persistent AI teammates on your own computer. Run Codex, Claude, Gemini, Grok, Muse Code, Pi or your own model with the plans you already pay for.
+  - link "Download OpenBot":
+    - /url: /download
+  - link "GitHub":
+    - /url: https://github.com/nightly-labs/openbot
+  - link "X":
+    - /url: https://x.com/OpenBot_
+  - link "Discord":
+    - /url: https://discord.openbot.run
+  - link "Threads":
+    - /url: https://www.threads.com/@openbot.run
+  - link "LinkedIn":
+    - /url: https://www.linkedin.com/company/openbot-si/
+  - link "Reddit":
+    - /url: https://www.reddit.com/r/OpenBot_/
+  - link "Instagram":
+    - /url: https://www.instagram.com/openbot.run/
+  - link "TikTok":
+    - /url: https://www.tiktok.com/@openbot.run
+  - link "Facebook":
+    - /url: https://www.facebook.com/profile.php?id=61595425259628
+  - navigation "Footer navigation":
+    - heading "Product" [level=2]
+    - list:
+      - listitem:
+        - link "Download":
+          - /url: /download
+      - listitem:
+        - link "News":
+          - /url: /news
+      - listitem:
+        - link "Guides":
+          - /url: /guides
+      - listitem:
+        - link "Marketplace":
+          - /url: /marketplace
+      - listitem:
+        - link "Changelog":
+          - /url: /changelog
+      - listitem:
+        - link "Teams":
+          - /url: /teams
+      - listitem:
+        - link "Pricing":
+          - /url: /pricing
+      - listitem:
+        - link "Contact":
+          - /url: /contact
+      - listitem:
+        - link "Brand":
+          - /url: /brand
+      - listitem:
+        - link "Source code":
+          - /url: https://github.com/nightly-labs/openbot
+      - listitem:
+        - link "License":
+          - /url: https://github.com/nightly-labs/openbot/blob/main/LICENSE
+      - listitem:
+        - link "Privacy policy":
+          - /url: /privacy-policy
+      - listitem:
+        - link "Terms":
+          - /url: /terms
+      - listitem:
+        - link "Commercial license":
+          - /url: /commercial-license
+      - listitem:
+        - link "DPA":
+          - /url: /dpa
+      - listitem:
+        - link "CLA":
+          - /url: /cla
+    - heading "Resources" [level=2]
+    - list:
+      - listitem:
+        - link "Documentation":
+          - /url: https://github.com/nightly-labs/openbot#readme
+      - listitem:
+        - link "Troubleshooting":
+          - /url: https://github.com/nightly-labs/openbot/blob/main/docs/TROUBLESHOOTING.md
+      - listitem:
+        - link "Status":
+          - /url: https://status.openbot.run
+      - listitem:
+        - link "Self-hosted server":
+          - /url: https://github.com/nightly-labs/openbot/blob/main/docs/self-hosted-server.md
+      - listitem:
+        - link "Architecture":
+          - /url: https://github.com/nightly-labs/openbot#architecture
+      - listitem:
+        - link "Contributing":
+          - /url: https://github.com/nightly-labs/openbot/blob/main/CONTRIBUTING.md
+      - listitem:
+        - link "Codex":
+          - /url: https://learn.chatgpt.com/docs/app-server
+      - listitem:
+        - link "Claude Code":
+          - /url: https://code.claude.com/docs/en/overview
+      - listitem:
+        - link "Discord":
+          - /url: https://discord.openbot.run
+    - heading "Providers" [level=2]
+    - list:
+      - listitem:
+        - link "Claude Code":
+          - /url: /providers/claude-code
+      - listitem:
+        - link "Codex":
+          - /url: /providers/codex
+      - listitem:
+        - link "Gemini":
+          - /url: /providers/gemini
+      - listitem:
+        - link "Grok":
+          - /url: /providers/grok
+      - listitem:
+        - link "Cursor":
+          - /url: /providers/cursor
+      - listitem:
+        - link "OpenCode":
+          - /url: /providers/opencode
+      - listitem:
+        - link "Cline":
+          - /url: /providers/cline
+      - listitem:
+        - link "Ollama and LM Studio":
+          - /url: /providers/local-models
+      - listitem:
+        - link "All providers":
+          - /url: /providers
+    - heading "Compare" [level=2]
+    - list:
+      - listitem:
+        - link "OpenBot vs Grok Bot":
+          - /url: /compare/grok-bot
+      - listitem:
+        - link "OpenBot vs Hermes Agent":
+          - /url: /compare/hermes-agent
+      - listitem:
+        - link "OpenBot vs Muse":
+          - /url: /compare/muse
+      - listitem:
+        - link "OpenBot vs OpenClaw":
+          - /url: /compare/openclaw
+      - listitem:
+        - link "OpenBot vs Claude Cowork":
+          - /url: /compare/claude-cowork
+      - listitem:
+        - link "OpenBot vs ChatGPT dots":
+          - /url: /compare/chatgpt-dots
+      - listitem:
+        - link "OpenBot vs Manus":
+          - /url: /compare/manus
+      - listitem:
+        - link "OpenBot vs Devin":
+          - /url: /compare/devin
+      - listitem:
+        - link "OpenBot vs Paperclip":
+          - /url: /compare/paperclip
+      - listitem:
+        - link "OpenBot vs Viktor":
+          - /url: /compare/viktor
+      - listitem:
+        - link "OpenBot vs Instinct":
+          - /url: /compare/instinct
+      - listitem:
+        - link "Best AI agent apps":
+          - /url: /compare/best-ai-agent-apps
+      - listitem:
+        - link "All comparisons":
+          - /url: /compare
+  - paragraph: © 2026 Synthetify Labs, All rights reserved.
+  - link "Available for macOS, Windows, Linux, iOS and Android":
+    - /url: /download
   - paragraph:
-    - text: Why the new name?
-    - link "Read the announcement":
-      - /url: https://fenmark.app/blog/mini-diarium-is-now-fenmark/
-    - text: .
+    - text: Made with
+    - img "love"
+    - text: in Poland

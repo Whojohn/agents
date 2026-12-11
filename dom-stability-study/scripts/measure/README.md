@@ -124,7 +124,7 @@ HTTP ≥400 记 `failed`（`reason=http_<码>`），一个例外：**404 但页�
 | goober | `style#_goober` 或 `go<32位无符号整数>` 类（`/^go\d{5,10}$/`）≥3；来源 goober `src/core/to-hash.js`、`get-sheet.js` |
 | vanilla-extract、Panda | 只做弱判定（标 `confidence: weak(推测)`）：VE debug 类名≥3；Panda 风格 `d_flex` 等≥10 |
 | Sass / Less / Stylus | **编译后运行时不可检测**，每站固定记 `css_preprocessor=undetectable`（tech 名 `sass/less/stylus`，不进 tech_detected/by_tech），不猜 |
-| UI 库 | 类名前缀注册表 + anchor（§6 R2），以及：Bootstrap（`window.bootstrap`、jQuery 插件 `Constructor.VERSION`、`--bs-*` 变量≥5、或类组合≥3组 / ≥2组且有 `--breakpoint-*` 变量或 bootstrap 资源）；Element 用 `--el-*` 变量或 Vue 3 判为 Element Plus，Vue 2 且无变量判为 Element UI；`ant-` 在 Vue 站点判 ant-design-vue、否则 antd，并用 cssinjs 证据给出 `≥5 / ≤4`；Prime 按框架分 PrimeReact/PrimeVue/PrimeNG；TDesign 需要 `--td-*` 变量（或 ≥3 个不同 anchor）；Naive 需要 `n-config-provider` 或内联 `--n-*` 变量≥3；Mantine/Chakra 也接受 `--mantine-*` / `--chakra-*` 变量≥5；HeroUI/NextUI：`--heroui-*`/`--nextui-*` 变量≥3 或 React displayName `HeroUI.*`；Radix：`data-radix-*` 或 `radix-` id；Headless UI：`data-headlessui-state` 或 `headlessui-` id；React Aria：`data-rac` 或 `react-aria` id；Reka UI：`data-reka-*` 属性或 `reka-`/`radix-vue-` id（reka-ui `shared/useId.js` 前缀 `reka`）；Base UI：`base-ui-` id（@base-ui/react `internals/useBaseUiId.js` 前缀）；Kobalte：`data-kb-*` 属性（离线扫描元素记录）；Nebular：`nb-*` 自定义元素标签≥3；Ark/Zag（弱）：`data-scope/data-part`≥4；shadcn/ui（弱推测）：Radix + Tailwind + `data-slot`≥3；React-Bootstrap：Bootstrap+React、无 `window.bootstrap`，且 fiber displayName 命中 React-Bootstrap 组件名；daisyUI（弱）：Tailwind + daisy 主题变量 + ≥3 个 daisy 组件类 |
+| UI 库 | 类名前缀注册表 + anchor（§6 R2），以及：Bootstrap（`window.bootstrap`、jQuery 插件 `Constructor.VERSION`、`--bs-*` 变量≥5、或类组合≥3组 / ≥2组且有 `--breakpoint-*` 变量或 bootstrap 资源）；Element 用 `--el-*` 变量或 Vue 3 判为 Element Plus，Vue 2 且无变量判为 Element UI；`ant-` 在 Vue 站点判 ant-design-vue、否则 antd，并用 cssinjs 证据给出 `≥5 / ≤4`；Prime 按框架分 PrimeReact/PrimeVue/PrimeNG；TDesign 需要 `--td-*` 变量（或 ≥3 个不同 anchor）；Naive 需要 `n-config-provider` 或内联 `--n-*` 变量≥3；Mantine/Chakra 也接受 `--mantine-*` / `--chakra-*` 变量≥5；Mantine v5/v6 自定义 `classNamesPrefix` 时，按 `<前缀>-<Mantine 组件名>-<部位>` 静态类（如 `mktl-Text-root`）在同一前缀下命中 ≥3 个不同 Mantine 组件名判定，并把该前缀的 `<前缀>-<大写开头>` 类归 library:mantine；HeroUI/NextUI：`--heroui-*`/`--nextui-*` 变量≥3 或 React displayName `HeroUI.*`；Radix：`data-radix-*` 或 `radix-` id；Headless UI：`data-headlessui-state` 或 `headlessui-` id；React Aria：`data-rac` 或 `react-aria` id；Reka UI：`data-reka-*` 属性或 `reka-`/`radix-vue-` id（reka-ui `shared/useId.js` 前缀 `reka`）；Base UI：`base-ui-` id（@base-ui/react `internals/useBaseUiId.js` 前缀）；Kobalte：`data-kb-*` 属性，或（仅 Solid 页面，弱判定）Kobalte 式 id `<组件名>-<Solid createUniqueId>[-部位]`（如 `contextmenu-1020…-trigger`，组件名表取自 @kobalte/core dist）；Nebular：`nb-*` 自定义元素标签≥3；Ark/Zag（弱）：`data-scope/data-part`≥4；shadcn/ui（弱推测）：Radix + Tailwind + `data-slot`≥3；React-Bootstrap：Bootstrap+React、无 `window.bootstrap`，且 fiber displayName 命中 React-Bootstrap 组件名；daisyUI（弱）：Tailwind + daisy 主题变量 + ≥3 个 daisy 组件类 |
 
 **Tailwind 阈值与依据。** “Tailwind 风格 token”= `isTailwindish()`（variant 前缀、任意值、Tailwind 数值/关键字语法，**排除** Bootstrap 专有工具类）。
 判定：tailwindish 实例数 ≥30 且（（`--tw-*` 计算样式变量 ≥5 或样式表 `--tw-` ≥20 次或 Tailwind CDN）且占比 ≥0.05，或无变量证据时占比 ≥0.30）。
@@ -318,6 +318,7 @@ Bootstrap 词表（无前缀；仅当 Bootstrap 被检测到时归 library:boots
 
 ### R4. 其余
 
+- （紧跟 R1 之后判定）站点 emotion 用了自定义 cache key（`style[data-emotion]` 的 key，非 css/mantine/chakra/mui/emotion/tss/cx）时，`<key>-<4–8 位小写字母数字且含数字>` → hash:emotion-keyed；检测到自定义前缀的 Mantine 时，`<前缀>-<大写开头>` → library:mantine；
 - （紧跟 R1 之后判定）同一元素上有 styled-components componentId（`SC_COMPONENT` = `/(^|-)sc-(?=[A-Za-z0-9]*[A-Z0-9])[A-Za-z0-9]{5,}(-\d+)?$/`）时，4–8 个纯字母且首字母之后含大写的 token（styled-components `generateAlphabeticName` 生成名，如 `dwoKmg`）→ hash:styled-components-generated；同元素上碰巧是 `isActive` 这类驼峰语义类会被误判（已知）；
 - 整个 token `looksRandom` → hash:random-looking；按 `-`/`_` 切分后任一段（长度≥6）`looksRandom` → hash:random-segment；
 - 库前缀 token 的最后一段 `looksRandom` → hash:lib-prefixed-random（如 mantine-1x2y3z）；
@@ -336,7 +337,7 @@ Bootstrap 词表（无前缀；仅当 Bootstrap 被检测到时归 library:boots
 | react-useid-guillemet(19.1) | `/«(r[0-9a-v]+\|R[0-9a-v]*(H[0-9a-v]+)?)»/` |
 | react-useid-underscore(19.2+) | `/(^\|[-:«])_(r_[0-9a-v]+\|R_[0-9a-v]*(H[0-9a-v]+)?)_($\|[-:»_])/` |
 | mui | `/^mui-.*\d/` |
-| mantine | `/^mantine-([rR][0-9a-v]+\|[a-z0-9]{6,})$/` |
+| mantine | `/^mantine-([rR][0-9a-v]+\|[a-z0-9]{6,})($\|-)/` |
 | rc | `/^rc[_-].*\d/` |
 | el-id | `/^el-id-\d+-\d+/` |
 | vue-useid(3.5) | `/(^\|[-_])v-\d+(-\d+)*($\|[-_])/` |

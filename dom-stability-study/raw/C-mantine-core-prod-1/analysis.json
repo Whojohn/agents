@@ -1,352 +1,644 @@
 {
  "analysis_version": 1,
  "site_id": "C-mantine-core-prod-1",
- "url": "https://retire.run",
+ "url": "https://stars.ensemble.moe",
  "group": "C",
  "status": "ok",
- "run3_status": "no_nav_link",
+ "run3_status": "ok",
  "runs": {
   "run1": {
    "page": {
     "cls": {
-     "elements": 10,
-     "elements_with_class": 2,
-     "tokens_inst": 2,
-     "tokens_uniq": 2,
-     "hash_inst": 0,
-     "hash_inst_ratio": 0,
-     "hash_uniq": 0,
-     "hash_uniq_ratio": 0,
-     "library_inst": 0,
-     "library_inst_ratio": 0,
-     "library_uniq": 0,
-     "library_uniq_ratio": 0,
+     "elements": 827,
+     "elements_with_class": 730,
+     "tokens_inst": 1452,
+     "tokens_uniq": 248,
+     "hash_inst": 661,
+     "hash_inst_ratio": 0.45523415977961434,
+     "hash_uniq": 153,
+     "hash_uniq_ratio": 0.6169354838709677,
+     "library_inst": 759,
+     "library_inst_ratio": 0.5227272727272727,
+     "library_uniq": 84,
+     "library_uniq_ratio": 0.3387096774193548,
      "atomic_inst": 0,
      "atomic_inst_ratio": 0,
      "atomic_uniq": 0,
      "atomic_uniq_ratio": 0,
-     "semantic_inst": 2,
-     "semantic_inst_ratio": 1,
-     "semantic_uniq": 2,
-     "semantic_uniq_ratio": 1,
+     "semantic_inst": 32,
+     "semantic_inst_ratio": 0.02203856749311295,
+     "semantic_uniq": 11,
+     "semantic_uniq_ratio": 0.04435483870967742,
      "subrules": {
-      "semantic:other": 2
+      "library:mantine": 685,
+      "hash:emotion-keyed": 661,
+      "library:icons:tabler": 74,
+      "semantic:other": 32
      }
     },
     "id": {
-     "elements_with_id": 1,
-     "auto": 0,
-     "semantic": 1,
-     "auto_ratio": 0,
-     "semantic_ratio": 1,
+     "elements_with_id": 12,
+     "auto": 9,
+     "semantic": 3,
+     "auto_ratio": 0.75,
+     "semantic_ratio": 0.25,
      "subrules": {
-      "semantic:other": 1
+      "semantic:other": 3,
+      "auto:mantine": 9
      }
     },
     "inter": {
-     "visible": 3,
-     "invisible": 0,
-     "standard": 3,
-     "fake_buttons": 0,
-     "ax_known": 3,
-     "ax_ignored": 0,
-     "ax_ignored_reasons": {},
-     "fake_ratio": 0,
+     "visible": 60,
+     "invisible": 13,
+     "standard": 52,
+     "fake_buttons": 8,
+     "ax_known": 60,
+     "ax_ignored": 5,
+     "ax_ignored_reasons": {
+      "ariaHiddenElement": 5
+     },
+     "fake_ratio": 0.13333333333333333,
      "testid_ratio": 0,
      "testid_ext_ratio": 0,
-     "named_ratio": 1,
-     "btnlink": 3,
-     "btnlink_nameless": 0,
-     "btnlink_nameless_ratio": 0,
-     "nameless_btnlink_of_interactive": 0,
-     "fake_generic": 0,
-     "fake_generic_ratio": 0,
-     "id_ratio": 0,
-     "nonauto_id_ratio": 0,
-     "nonhash_class_ratio": 0,
-     "semantic_class_ratio": 0,
-     "any_class_ratio": 0,
-     "links": 3,
+     "named_ratio": 0.7333333333333333,
+     "btnlink": 46,
+     "btnlink_nameless": 3,
+     "btnlink_nameless_ratio": 0.06521739130434782,
+     "nameless_btnlink_of_interactive": 0.05,
+     "fake_generic": 8,
+     "fake_generic_ratio": 0.13333333333333333,
+     "id_ratio": 0.06666666666666667,
+     "nonauto_id_ratio": 0.016666666666666666,
+     "nonhash_class_ratio": 0.9833333333333333,
+     "semantic_class_ratio": 0.06666666666666667,
+     "any_class_ratio": 0.9833333333333333,
+     "links": 39,
      "link_href_ratio": 1,
      "shadow_ratio": 0,
      "namesrc_aria-label": 0,
      "namesrc_aria-labelledby": 0,
-     "namesrc_contents": 1,
+     "namesrc_contents": 0.9772727272727273,
      "namesrc_title": 0,
      "namesrc_alt": 0,
      "namesrc_label": 0,
-     "namesrc_placeholder": 0,
+     "namesrc_placeholder": 0.022727272727272728,
      "namesrc_value/implicit": 0,
      "namesrc_other": 0,
      "namesrc_raw": {
-      "contents": 3
+      "placeholder": 1,
+      "contents": 43
      }
     }
    },
    "skel": {
     "cls": {
-     "elements": 0,
-     "elements_with_class": 0,
-     "tokens_inst": 0,
-     "tokens_uniq": 0,
-     "hash_inst": 0,
-     "hash_inst_ratio": null,
-     "hash_uniq": 0,
-     "hash_uniq_ratio": null,
-     "library_inst": 0,
-     "library_inst_ratio": null,
-     "library_uniq": 0,
-     "library_uniq_ratio": null,
+     "elements": 439,
+     "elements_with_class": 400,
+     "tokens_inst": 805,
+     "tokens_uniq": 174,
+     "hash_inst": 367,
+     "hash_inst_ratio": 0.45590062111801244,
+     "hash_uniq": 102,
+     "hash_uniq_ratio": 0.5862068965517241,
+     "library_inst": 429,
+     "library_inst_ratio": 0.5329192546583851,
+     "library_uniq": 66,
+     "library_uniq_ratio": 0.3793103448275862,
      "atomic_inst": 0,
-     "atomic_inst_ratio": null,
+     "atomic_inst_ratio": 0,
      "atomic_uniq": 0,
-     "atomic_uniq_ratio": null,
-     "semantic_inst": 0,
-     "semantic_inst_ratio": null,
-     "semantic_uniq": 0,
-     "semantic_uniq_ratio": null,
-     "subrules": {}
+     "atomic_uniq_ratio": 0,
+     "semantic_inst": 9,
+     "semantic_inst_ratio": 0.011180124223602485,
+     "semantic_uniq": 6,
+     "semantic_uniq_ratio": 0.034482758620689655,
+     "subrules": {
+      "library:mantine": 381,
+      "hash:emotion-keyed": 367,
+      "library:icons:tabler": 48,
+      "semantic:other": 9
+     }
     },
     "id": {
-     "elements_with_id": 0,
-     "auto": 0,
-     "semantic": 0,
-     "auto_ratio": null,
-     "semantic_ratio": null,
-     "subrules": {}
+     "elements_with_id": 6,
+     "auto": 5,
+     "semantic": 1,
+     "auto_ratio": 0.8333333333333334,
+     "semantic_ratio": 0.16666666666666666,
+     "subrules": {
+      "auto:mantine": 5,
+      "semantic:other": 1
+     }
     },
     "inter": {
-     "visible": 0,
-     "invisible": 0,
-     "standard": 0,
+     "visible": 20,
+     "invisible": 12,
+     "standard": 20,
      "fake_buttons": 0,
-     "ax_known": 0,
+     "ax_known": 20,
      "ax_ignored": 0,
      "ax_ignored_reasons": {},
-     "fake_ratio": null,
-     "testid_ratio": null,
-     "testid_ext_ratio": null,
-     "named_ratio": null,
-     "btnlink": 0,
-     "btnlink_nameless": 0,
-     "btnlink_nameless_ratio": null,
-     "nameless_btnlink_of_interactive": null,
+     "fake_ratio": 0,
+     "testid_ratio": 0,
+     "testid_ext_ratio": 0,
+     "named_ratio": 0.95,
+     "btnlink": 19,
+     "btnlink_nameless": 1,
+     "btnlink_nameless_ratio": 0.05263157894736842,
+     "nameless_btnlink_of_interactive": 0.05,
      "fake_generic": 0,
-     "fake_generic_ratio": null,
-     "id_ratio": null,
-     "nonauto_id_ratio": null,
-     "nonhash_class_ratio": null,
-     "semantic_class_ratio": null,
-     "any_class_ratio": null,
-     "links": 0,
-     "link_href_ratio": null,
-     "shadow_ratio": null,
-     "namesrc_aria-label": null,
-     "namesrc_aria-labelledby": null,
-     "namesrc_contents": null,
-     "namesrc_title": null,
-     "namesrc_alt": null,
-     "namesrc_label": null,
-     "namesrc_placeholder": null,
-     "namesrc_value/implicit": null,
-     "namesrc_other": null,
-     "namesrc_raw": {}
+     "fake_generic_ratio": 0,
+     "id_ratio": 0.1,
+     "nonauto_id_ratio": 0.05,
+     "nonhash_class_ratio": 0.95,
+     "semantic_class_ratio": 0,
+     "any_class_ratio": 0.95,
+     "links": 16,
+     "link_href_ratio": 1,
+     "shadow_ratio": 0,
+     "namesrc_aria-label": 0,
+     "namesrc_aria-labelledby": 0,
+     "namesrc_contents": 0.9473684210526315,
+     "namesrc_title": 0,
+     "namesrc_alt": 0,
+     "namesrc_label": 0,
+     "namesrc_placeholder": 0.05263157894736842,
+     "namesrc_value/implicit": 0,
+     "namesrc_other": 0,
+     "namesrc_raw": {
+      "placeholder": 1,
+      "contents": 18
+     }
     }
    },
    "ax_method": "cdp",
    "skeleton": {
-    "roots": [],
+    "roots": [
+     {
+      "rule": "landmark:nav",
+      "tag": "nav",
+      "c": "mktl-Navbar-root mktl-10inybn",
+      "ic": 13
+     },
+     {
+      "rule": "class:nav",
+      "tag": "div",
+      "c": "mktl-Group-root mktl-1navpin",
+      "ic": 6
+     },
+     {
+      "rule": "class:nav",
+      "tag": "a",
+      "c": "mktl-UnstyledButton-root mktl-NavLink-root mktl-rs7jtt",
+      "ic": 1
+     }
+    ],
     "guards": [],
-    "rules": [],
-    "interactive_share": 0,
-    "elements": 0
+    "rules": [
+     "class:nav",
+     "landmark:nav"
+    ],
+    "interactive_share": 0.3333333333333333,
+    "elements": 439
    },
    "counts": {
-    "elements": 10,
+    "elements": 827,
     "shadowRoots": 0,
     "iframes": 0,
-    "svgInternalSkipped": 0,
+    "svgInternalSkipped": 142,
     "truncated": false,
     "closedShadowHint": 0
    },
-   "doc_h": 900,
+   "doc_h": 1898,
    "meta": {
     "networkidle_reached": true,
     "http_status": 200,
     "screenshot_mode": "fullpage",
-    "url_final": "https://retire.run/",
+    "url_final": "https://stars.ensemble.moe/",
     "ax_missing": 0
    }
   },
   "run2": {
    "page": {
     "cls": {
-     "elements": 10,
-     "elements_with_class": 2,
-     "tokens_inst": 2,
-     "tokens_uniq": 2,
-     "hash_inst": 0,
-     "hash_inst_ratio": 0,
-     "hash_uniq": 0,
-     "hash_uniq_ratio": 0,
-     "library_inst": 0,
-     "library_inst_ratio": 0,
-     "library_uniq": 0,
-     "library_uniq_ratio": 0,
+     "elements": 827,
+     "elements_with_class": 730,
+     "tokens_inst": 1452,
+     "tokens_uniq": 248,
+     "hash_inst": 661,
+     "hash_inst_ratio": 0.45523415977961434,
+     "hash_uniq": 153,
+     "hash_uniq_ratio": 0.6169354838709677,
+     "library_inst": 759,
+     "library_inst_ratio": 0.5227272727272727,
+     "library_uniq": 84,
+     "library_uniq_ratio": 0.3387096774193548,
      "atomic_inst": 0,
      "atomic_inst_ratio": 0,
      "atomic_uniq": 0,
      "atomic_uniq_ratio": 0,
-     "semantic_inst": 2,
-     "semantic_inst_ratio": 1,
-     "semantic_uniq": 2,
-     "semantic_uniq_ratio": 1,
+     "semantic_inst": 32,
+     "semantic_inst_ratio": 0.02203856749311295,
+     "semantic_uniq": 11,
+     "semantic_uniq_ratio": 0.04435483870967742,
      "subrules": {
-      "semantic:other": 2
+      "library:mantine": 685,
+      "hash:emotion-keyed": 661,
+      "library:icons:tabler": 74,
+      "semantic:other": 32
      }
     },
     "id": {
-     "elements_with_id": 1,
-     "auto": 0,
-     "semantic": 1,
-     "auto_ratio": 0,
-     "semantic_ratio": 1,
+     "elements_with_id": 12,
+     "auto": 9,
+     "semantic": 3,
+     "auto_ratio": 0.75,
+     "semantic_ratio": 0.25,
      "subrules": {
-      "semantic:other": 1
+      "semantic:other": 3,
+      "auto:mantine": 9
      }
     },
     "inter": {
-     "visible": 3,
-     "invisible": 0,
-     "standard": 3,
-     "fake_buttons": 0,
-     "ax_known": 3,
-     "ax_ignored": 0,
-     "ax_ignored_reasons": {},
-     "fake_ratio": 0,
+     "visible": 60,
+     "invisible": 13,
+     "standard": 52,
+     "fake_buttons": 8,
+     "ax_known": 60,
+     "ax_ignored": 5,
+     "ax_ignored_reasons": {
+      "ariaHiddenElement": 5
+     },
+     "fake_ratio": 0.13333333333333333,
      "testid_ratio": 0,
      "testid_ext_ratio": 0,
-     "named_ratio": 1,
-     "btnlink": 3,
-     "btnlink_nameless": 0,
-     "btnlink_nameless_ratio": 0,
-     "nameless_btnlink_of_interactive": 0,
-     "fake_generic": 0,
-     "fake_generic_ratio": 0,
-     "id_ratio": 0,
-     "nonauto_id_ratio": 0,
-     "nonhash_class_ratio": 0,
-     "semantic_class_ratio": 0,
-     "any_class_ratio": 0,
-     "links": 3,
+     "named_ratio": 0.7333333333333333,
+     "btnlink": 46,
+     "btnlink_nameless": 3,
+     "btnlink_nameless_ratio": 0.06521739130434782,
+     "nameless_btnlink_of_interactive": 0.05,
+     "fake_generic": 8,
+     "fake_generic_ratio": 0.13333333333333333,
+     "id_ratio": 0.06666666666666667,
+     "nonauto_id_ratio": 0.016666666666666666,
+     "nonhash_class_ratio": 0.9833333333333333,
+     "semantic_class_ratio": 0.06666666666666667,
+     "any_class_ratio": 0.9833333333333333,
+     "links": 39,
      "link_href_ratio": 1,
      "shadow_ratio": 0,
      "namesrc_aria-label": 0,
      "namesrc_aria-labelledby": 0,
-     "namesrc_contents": 1,
+     "namesrc_contents": 0.9772727272727273,
      "namesrc_title": 0,
      "namesrc_alt": 0,
      "namesrc_label": 0,
-     "namesrc_placeholder": 0,
+     "namesrc_placeholder": 0.022727272727272728,
      "namesrc_value/implicit": 0,
      "namesrc_other": 0,
      "namesrc_raw": {
-      "contents": 3
+      "placeholder": 1,
+      "contents": 43
      }
     }
    },
    "skel": {
     "cls": {
-     "elements": 0,
-     "elements_with_class": 0,
-     "tokens_inst": 0,
-     "tokens_uniq": 0,
-     "hash_inst": 0,
-     "hash_inst_ratio": null,
-     "hash_uniq": 0,
-     "hash_uniq_ratio": null,
-     "library_inst": 0,
-     "library_inst_ratio": null,
-     "library_uniq": 0,
-     "library_uniq_ratio": null,
+     "elements": 439,
+     "elements_with_class": 400,
+     "tokens_inst": 805,
+     "tokens_uniq": 175,
+     "hash_inst": 367,
+     "hash_inst_ratio": 0.45590062111801244,
+     "hash_uniq": 103,
+     "hash_uniq_ratio": 0.5885714285714285,
+     "library_inst": 429,
+     "library_inst_ratio": 0.5329192546583851,
+     "library_uniq": 66,
+     "library_uniq_ratio": 0.37714285714285717,
      "atomic_inst": 0,
-     "atomic_inst_ratio": null,
+     "atomic_inst_ratio": 0,
      "atomic_uniq": 0,
-     "atomic_uniq_ratio": null,
-     "semantic_inst": 0,
-     "semantic_inst_ratio": null,
-     "semantic_uniq": 0,
-     "semantic_uniq_ratio": null,
-     "subrules": {}
+     "atomic_uniq_ratio": 0,
+     "semantic_inst": 9,
+     "semantic_inst_ratio": 0.011180124223602485,
+     "semantic_uniq": 6,
+     "semantic_uniq_ratio": 0.03428571428571429,
+     "subrules": {
+      "library:mantine": 381,
+      "hash:emotion-keyed": 367,
+      "library:icons:tabler": 48,
+      "semantic:other": 9
+     }
     },
     "id": {
-     "elements_with_id": 0,
-     "auto": 0,
-     "semantic": 0,
-     "auto_ratio": null,
-     "semantic_ratio": null,
-     "subrules": {}
+     "elements_with_id": 6,
+     "auto": 5,
+     "semantic": 1,
+     "auto_ratio": 0.8333333333333334,
+     "semantic_ratio": 0.16666666666666666,
+     "subrules": {
+      "auto:mantine": 5,
+      "semantic:other": 1
+     }
     },
     "inter": {
-     "visible": 0,
-     "invisible": 0,
-     "standard": 0,
+     "visible": 20,
+     "invisible": 12,
+     "standard": 20,
      "fake_buttons": 0,
-     "ax_known": 0,
+     "ax_known": 20,
      "ax_ignored": 0,
      "ax_ignored_reasons": {},
-     "fake_ratio": null,
-     "testid_ratio": null,
-     "testid_ext_ratio": null,
-     "named_ratio": null,
-     "btnlink": 0,
-     "btnlink_nameless": 0,
-     "btnlink_nameless_ratio": null,
-     "nameless_btnlink_of_interactive": null,
+     "fake_ratio": 0,
+     "testid_ratio": 0,
+     "testid_ext_ratio": 0,
+     "named_ratio": 0.95,
+     "btnlink": 19,
+     "btnlink_nameless": 1,
+     "btnlink_nameless_ratio": 0.05263157894736842,
+     "nameless_btnlink_of_interactive": 0.05,
      "fake_generic": 0,
-     "fake_generic_ratio": null,
-     "id_ratio": null,
-     "nonauto_id_ratio": null,
-     "nonhash_class_ratio": null,
-     "semantic_class_ratio": null,
-     "any_class_ratio": null,
-     "links": 0,
-     "link_href_ratio": null,
-     "shadow_ratio": null,
-     "namesrc_aria-label": null,
-     "namesrc_aria-labelledby": null,
-     "namesrc_contents": null,
-     "namesrc_title": null,
-     "namesrc_alt": null,
-     "namesrc_label": null,
-     "namesrc_placeholder": null,
-     "namesrc_value/implicit": null,
-     "namesrc_other": null,
-     "namesrc_raw": {}
+     "fake_generic_ratio": 0,
+     "id_ratio": 0.1,
+     "nonauto_id_ratio": 0.05,
+     "nonhash_class_ratio": 0.95,
+     "semantic_class_ratio": 0,
+     "any_class_ratio": 0.95,
+     "links": 16,
+     "link_href_ratio": 1,
+     "shadow_ratio": 0,
+     "namesrc_aria-label": 0,
+     "namesrc_aria-labelledby": 0,
+     "namesrc_contents": 0.9473684210526315,
+     "namesrc_title": 0,
+     "namesrc_alt": 0,
+     "namesrc_label": 0,
+     "namesrc_placeholder": 0.05263157894736842,
+     "namesrc_value/implicit": 0,
+     "namesrc_other": 0,
+     "namesrc_raw": {
+      "placeholder": 1,
+      "contents": 18
+     }
     }
    },
    "ax_method": "cdp",
    "skeleton": {
-    "roots": [],
+    "roots": [
+     {
+      "rule": "landmark:nav",
+      "tag": "nav",
+      "c": "mktl-Navbar-root mktl-10inybn",
+      "ic": 13
+     },
+     {
+      "rule": "class:nav",
+      "tag": "div",
+      "c": "mktl-Group-root mktl-1navpin",
+      "ic": 6
+     },
+     {
+      "rule": "class:nav",
+      "tag": "a",
+      "c": "mktl-UnstyledButton-root mktl-NavLink-root mktl-rs7jtt",
+      "ic": 1
+     }
+    ],
     "guards": [],
-    "rules": [],
-    "interactive_share": 0,
-    "elements": 0
+    "rules": [
+     "class:nav",
+     "landmark:nav"
+    ],
+    "interactive_share": 0.3333333333333333,
+    "elements": 439
    },
    "counts": {
-    "elements": 10,
+    "elements": 827,
     "shadowRoots": 0,
     "iframes": 0,
-    "svgInternalSkipped": 0,
+    "svgInternalSkipped": 142,
     "truncated": false,
     "closedShadowHint": 0
    },
-   "doc_h": 900,
+   "doc_h": 1898,
    "meta": {
     "networkidle_reached": true,
     "http_status": 200,
     "screenshot_mode": "fullpage",
-    "url_final": "https://retire.run/",
+    "url_final": "https://stars.ensemble.moe/",
+    "ax_missing": 0
+   }
+  },
+  "run3": {
+   "page": {
+    "cls": {
+     "elements": 827,
+     "elements_with_class": 730,
+     "tokens_inst": 1452,
+     "tokens_uniq": 248,
+     "hash_inst": 661,
+     "hash_inst_ratio": 0.45523415977961434,
+     "hash_uniq": 153,
+     "hash_uniq_ratio": 0.6169354838709677,
+     "library_inst": 759,
+     "library_inst_ratio": 0.5227272727272727,
+     "library_uniq": 84,
+     "library_uniq_ratio": 0.3387096774193548,
+     "atomic_inst": 0,
+     "atomic_inst_ratio": 0,
+     "atomic_uniq": 0,
+     "atomic_uniq_ratio": 0,
+     "semantic_inst": 32,
+     "semantic_inst_ratio": 0.02203856749311295,
+     "semantic_uniq": 11,
+     "semantic_uniq_ratio": 0.04435483870967742,
+     "subrules": {
+      "library:mantine": 685,
+      "hash:emotion-keyed": 661,
+      "library:icons:tabler": 74,
+      "semantic:other": 32
+     }
+    },
+    "id": {
+     "elements_with_id": 12,
+     "auto": 9,
+     "semantic": 3,
+     "auto_ratio": 0.75,
+     "semantic_ratio": 0.25,
+     "subrules": {
+      "semantic:other": 3,
+      "auto:mantine": 9
+     }
+    },
+    "inter": {
+     "visible": 60,
+     "invisible": 13,
+     "standard": 52,
+     "fake_buttons": 8,
+     "ax_known": 60,
+     "ax_ignored": 5,
+     "ax_ignored_reasons": {
+      "ariaHiddenElement": 5
+     },
+     "fake_ratio": 0.13333333333333333,
+     "testid_ratio": 0,
+     "testid_ext_ratio": 0,
+     "named_ratio": 0.7333333333333333,
+     "btnlink": 46,
+     "btnlink_nameless": 3,
+     "btnlink_nameless_ratio": 0.06521739130434782,
+     "nameless_btnlink_of_interactive": 0.05,
+     "fake_generic": 8,
+     "fake_generic_ratio": 0.13333333333333333,
+     "id_ratio": 0.06666666666666667,
+     "nonauto_id_ratio": 0.016666666666666666,
+     "nonhash_class_ratio": 0.9833333333333333,
+     "semantic_class_ratio": 0.06666666666666667,
+     "any_class_ratio": 0.9833333333333333,
+     "links": 39,
+     "link_href_ratio": 1,
+     "shadow_ratio": 0,
+     "namesrc_aria-label": 0,
+     "namesrc_aria-labelledby": 0,
+     "namesrc_contents": 0.9772727272727273,
+     "namesrc_title": 0,
+     "namesrc_alt": 0,
+     "namesrc_label": 0,
+     "namesrc_placeholder": 0.022727272727272728,
+     "namesrc_value/implicit": 0,
+     "namesrc_other": 0,
+     "namesrc_raw": {
+      "placeholder": 1,
+      "contents": 43
+     }
+    }
+   },
+   "skel": {
+    "cls": {
+     "elements": 439,
+     "elements_with_class": 400,
+     "tokens_inst": 805,
+     "tokens_uniq": 175,
+     "hash_inst": 367,
+     "hash_inst_ratio": 0.45590062111801244,
+     "hash_uniq": 103,
+     "hash_uniq_ratio": 0.5885714285714285,
+     "library_inst": 429,
+     "library_inst_ratio": 0.5329192546583851,
+     "library_uniq": 66,
+     "library_uniq_ratio": 0.37714285714285717,
+     "atomic_inst": 0,
+     "atomic_inst_ratio": 0,
+     "atomic_uniq": 0,
+     "atomic_uniq_ratio": 0,
+     "semantic_inst": 9,
+     "semantic_inst_ratio": 0.011180124223602485,
+     "semantic_uniq": 6,
+     "semantic_uniq_ratio": 0.03428571428571429,
+     "subrules": {
+      "library:mantine": 381,
+      "hash:emotion-keyed": 367,
+      "library:icons:tabler": 48,
+      "semantic:other": 9
+     }
+    },
+    "id": {
+     "elements_with_id": 6,
+     "auto": 5,
+     "semantic": 1,
+     "auto_ratio": 0.8333333333333334,
+     "semantic_ratio": 0.16666666666666666,
+     "subrules": {
+      "auto:mantine": 5,
+      "semantic:other": 1
+     }
+    },
+    "inter": {
+     "visible": 20,
+     "invisible": 12,
+     "standard": 20,
+     "fake_buttons": 0,
+     "ax_known": 20,
+     "ax_ignored": 0,
+     "ax_ignored_reasons": {},
+     "fake_ratio": 0,
+     "testid_ratio": 0,
+     "testid_ext_ratio": 0,
+     "named_ratio": 0.95,
+     "btnlink": 19,
+     "btnlink_nameless": 1,
+     "btnlink_nameless_ratio": 0.05263157894736842,
+     "nameless_btnlink_of_interactive": 0.05,
+     "fake_generic": 0,
+     "fake_generic_ratio": 0,
+     "id_ratio": 0.1,
+     "nonauto_id_ratio": 0.05,
+     "nonhash_class_ratio": 0.95,
+     "semantic_class_ratio": 0,
+     "any_class_ratio": 0.95,
+     "links": 16,
+     "link_href_ratio": 1,
+     "shadow_ratio": 0,
+     "namesrc_aria-label": 0,
+     "namesrc_aria-labelledby": 0,
+     "namesrc_contents": 0.9473684210526315,
+     "namesrc_title": 0,
+     "namesrc_alt": 0,
+     "namesrc_label": 0,
+     "namesrc_placeholder": 0.05263157894736842,
+     "namesrc_value/implicit": 0,
+     "namesrc_other": 0,
+     "namesrc_raw": {
+      "placeholder": 1,
+      "contents": 18
+     }
+    }
+   },
+   "ax_method": "cdp",
+   "skeleton": {
+    "roots": [
+     {
+      "rule": "landmark:nav",
+      "tag": "nav",
+      "c": "mktl-Navbar-root mktl-10inybn",
+      "ic": 13
+     },
+     {
+      "rule": "class:nav",
+      "tag": "div",
+      "c": "mktl-Group-root mktl-1navpin",
+      "ic": 6
+     },
+     {
+      "rule": "class:nav",
+      "tag": "a",
+      "c": "mktl-UnstyledButton-root mktl-NavLink-root mktl-rs7jtt",
+      "ic": 1
+     }
+    ],
+    "guards": [],
+    "rules": [
+     "class:nav",
+     "landmark:nav"
+    ],
+    "interactive_share": 0.3333333333333333,
+    "elements": 439
+   },
+   "counts": {
+    "elements": 827,
+    "shadowRoots": 0,
+    "iframes": 0,
+    "svgInternalSkipped": 142,
+    "truncated": false,
+    "closedShadowHint": 0
+   },
+   "doc_h": 1898,
+   "meta": {
+    "networkidle_reached": true,
+    "http_status": 200,
+    "screenshot_mode": "fullpage",
+    "url_final": "https://stars.ensemble.moe/",
     "ax_missing": 0
    }
   }
@@ -354,153 +646,541 @@
  "tech": {
   "techs": [
    {
+    "id": "react",
+    "category": "framework",
+    "evidence": {
+     "fiber_nodes": 809,
+     "container_roots": 1,
+     "legacy_instance_nodes": 0,
+     "useid_formats": []
+    },
+    "version_hint": ">=17 (useId format not observed)",
+    "coverage": 0.978
+   },
+   {
+    "id": "nextjs",
+    "category": "meta-framework",
+    "evidence": {
+     "res_next": 48,
+     "__NEXT_DATA__": true,
+     "__next_f": false,
+     "id___next": 1
+    },
+    "router": "pages",
+    "version": "13.5.6"
+   },
+   {
+    "id": "emotion",
+    "category": "styling",
+    "evidence": {
+     "style_tags": 6,
+     "keys": [
+      "mktl",
+      "css-global"
+     ],
+     "css_tokens": 0
+    }
+   },
+   {
     "id": "sass/less/stylus",
     "category": "styling",
     "evidence": {},
     "status": "undetectable"
+   },
+   {
+    "id": "icons:tabler",
+    "category": "icons",
+    "evidence": {
+     "tokens": 74,
+     "distinct_anchors": 1,
+     "anchors": [
+      "tabler-icon"
+     ]
+    }
+   },
+   {
+    "id": "mantine",
+    "category": "ui",
+    "evidence": {
+     "custom_prefix": "mktl",
+     "components": [
+      "AppShell",
+      "Navbar",
+      "UnstyledButton",
+      "NavLink",
+      "Text",
+      "InputWrapper",
+      "TextInput",
+      "Input",
+      "ScrollArea",
+      "Stack",
+      "Group",
+      "Indicator",
+      "ActionIcon",
+      "Paper",
+      "Container",
+      "Breadcrumbs",
+      "Anchor",
+      "Title",
+      "Button",
+      "SimpleGrid"
+     ]
+    }
+   },
+   {
+    "id": "radix-primitives",
+    "category": "ui",
+    "evidence": {
+     "data_radix_attrs": 1,
+     "radix_ids": 0
+    }
    }
   ],
   "tokenTotals": {
-   "total": 2,
-   "unique": 2,
+   "total": 1452,
+   "unique": 248,
    "tailwindish": 0
   },
   "signals": []
  },
  "tech_run": "run1",
  "class_ctx": {
-  "libs": [],
+  "libs": [
+   "icons:tabler",
+   "mantine"
+  ],
   "atomicSite": false
  },
  "stability": {
   "r1_r2": {
    "skel_all": {
-    "n_a": 0,
-    "n_b": 0,
-    "matched": 0,
-    "align_ratio": null,
-    "align_ratio_b": null,
-    "ambiguous_ratio": null,
-    "id_change_rate": null,
-    "id_pairs": 0,
-    "class_elem_change_rate": null,
-    "class_token_change_rate": null,
-    "class_pairs": 0,
-    "aria_elem_change_rate": null,
-    "aria_attr_change_rate": null,
-    "aria_pairs": 0,
-    "data_elem_change_rate": null,
-    "data_attr_change_rate": null,
-    "data_pairs": 0,
-    "datav_elem_change_rate": null,
-    "datav_pairs": 0,
-    "name_change_rate": null,
-    "name_pairs": 0,
-    "class_hash_token_change_rate": null,
-    "class_hash_token_pairs": 0,
-    "class_library_token_change_rate": null,
-    "class_library_token_pairs": 0,
-    "class_atomic_token_change_rate": null,
-    "class_atomic_token_pairs": 0,
-    "class_semantic_token_change_rate": null,
-    "class_semantic_token_pairs": 0,
-    "id_auto_change_rate": null,
-    "id_auto_pairs": 0,
-    "id_semantic_change_rate": null,
-    "id_semantic_pairs": 0,
-    "examples": []
-   },
-   "skel_inter": {
-    "n_a": 0,
-    "n_b": 0,
-    "matched": 0,
-    "align_ratio": null,
-    "align_ratio_b": null,
-    "ambiguous_ratio": null,
-    "id_change_rate": null,
-    "id_pairs": 0,
-    "class_elem_change_rate": null,
-    "class_token_change_rate": null,
-    "class_pairs": 0,
-    "aria_elem_change_rate": null,
-    "aria_attr_change_rate": null,
-    "aria_pairs": 0,
-    "data_elem_change_rate": null,
-    "data_attr_change_rate": null,
-    "data_pairs": 0,
-    "datav_elem_change_rate": null,
-    "datav_pairs": 0,
-    "name_change_rate": null,
-    "name_pairs": 0,
-    "class_hash_token_change_rate": null,
-    "class_hash_token_pairs": 0,
-    "class_library_token_change_rate": null,
-    "class_library_token_pairs": 0,
-    "class_atomic_token_change_rate": null,
-    "class_atomic_token_pairs": 0,
-    "class_semantic_token_change_rate": null,
-    "class_semantic_token_pairs": 0,
-    "id_auto_change_rate": null,
-    "id_auto_pairs": 0,
-    "id_semantic_change_rate": null,
-    "id_semantic_pairs": 0,
-    "examples": []
-   },
-   "page_inter": {
-    "n_a": 3,
-    "n_b": 3,
-    "matched": 3,
-    "align_ratio": 1,
-    "align_ratio_b": 1,
-    "ambiguous_ratio": 0,
-    "id_change_rate": null,
-    "id_pairs": 0,
-    "class_elem_change_rate": null,
-    "class_token_change_rate": null,
-    "class_pairs": 0,
-    "aria_elem_change_rate": null,
-    "aria_attr_change_rate": null,
-    "aria_pairs": 0,
-    "data_elem_change_rate": null,
-    "data_attr_change_rate": null,
-    "data_pairs": 0,
+    "n_a": 439,
+    "n_b": 439,
+    "matched": 426,
+    "align_ratio": 0.9703872437357631,
+    "align_ratio_b": 0.9703872437357631,
+    "ambiguous_ratio": 0.7582159624413145,
+    "id_change_rate": 0,
+    "id_pairs": 6,
+    "class_elem_change_rate": 0.002583979328165375,
+    "class_token_change_rate": 0.0025673940949935813,
+    "class_pairs": 387,
+    "aria_elem_change_rate": 0,
+    "aria_attr_change_rate": 0,
+    "aria_pairs": 17,
+    "data_elem_change_rate": 0,
+    "data_attr_change_rate": 0,
+    "data_pairs": 26,
     "datav_elem_change_rate": null,
     "datav_pairs": 0,
     "name_change_rate": 0,
-    "name_pairs": 3,
-    "class_hash_token_change_rate": null,
-    "class_hash_token_pairs": 0,
-    "class_library_token_change_rate": null,
-    "class_library_token_pairs": 0,
+    "name_pairs": 30,
+    "class_hash_token_change_rate": 0.005633802816901409,
+    "class_hash_token_pairs": 355,
+    "class_library_token_change_rate": 0,
+    "class_library_token_pairs": 415,
+    "class_atomic_token_change_rate": null,
+    "class_atomic_token_pairs": 0,
+    "class_semantic_token_change_rate": 0,
+    "class_semantic_token_pairs": 9,
+    "id_auto_change_rate": 0,
+    "id_auto_pairs": 5,
+    "id_semantic_change_rate": 0,
+    "id_semantic_pairs": 1,
+    "examples": [
+     {
+      "k": "img||#6",
+      "what": "class",
+      "a": "mktl-1qw1ms0",
+      "b": "mktl-oatj8k"
+     }
+    ]
+   },
+   "skel_inter": {
+    "n_a": 20,
+    "n_b": 20,
+    "matched": 18,
+    "align_ratio": 0.9,
+    "align_ratio_b": 0.9,
+    "ambiguous_ratio": 0,
+    "id_change_rate": 0,
+    "id_pairs": 2,
+    "class_elem_change_rate": 0,
+    "class_token_change_rate": 0,
+    "class_pairs": 17,
+    "aria_elem_change_rate": 0,
+    "aria_attr_change_rate": 0,
+    "aria_pairs": 2,
+    "data_elem_change_rate": 0,
+    "data_attr_change_rate": 0,
+    "data_pairs": 4,
+    "datav_elem_change_rate": null,
+    "datav_pairs": 0,
+    "name_change_rate": 0,
+    "name_pairs": 18,
+    "class_hash_token_change_rate": 0,
+    "class_hash_token_pairs": 17,
+    "class_library_token_change_rate": 0,
+    "class_library_token_pairs": 34,
     "class_atomic_token_change_rate": null,
     "class_atomic_token_pairs": 0,
     "class_semantic_token_change_rate": null,
     "class_semantic_token_pairs": 0,
-    "id_auto_change_rate": null,
-    "id_auto_pairs": 0,
-    "id_semantic_change_rate": null,
-    "id_semantic_pairs": 0,
+    "id_auto_change_rate": 0,
+    "id_auto_pairs": 1,
+    "id_semantic_change_rate": 0,
+    "id_semantic_pairs": 1,
+    "examples": []
+   },
+   "page_inter": {
+    "n_a": 60,
+    "n_b": 60,
+    "matched": 58,
+    "align_ratio": 0.9666666666666667,
+    "align_ratio_b": 0.9666666666666667,
+    "ambiguous_ratio": 0.1206896551724138,
+    "id_change_rate": 0,
+    "id_pairs": 4,
+    "class_elem_change_rate": 0,
+    "class_token_change_rate": 0,
+    "class_pairs": 57,
+    "aria_elem_change_rate": 0,
+    "aria_attr_change_rate": 0,
+    "aria_pairs": 9,
+    "data_elem_change_rate": 0,
+    "data_attr_change_rate": 0,
+    "data_pairs": 12,
+    "datav_elem_change_rate": null,
+    "datav_pairs": 0,
+    "name_change_rate": 0,
+    "name_pairs": 58,
+    "class_hash_token_change_rate": 0,
+    "class_hash_token_pairs": 53,
+    "class_library_token_change_rate": 0,
+    "class_library_token_pairs": 107,
+    "class_atomic_token_change_rate": null,
+    "class_atomic_token_pairs": 0,
+    "class_semantic_token_change_rate": 0,
+    "class_semantic_token_pairs": 4,
+    "id_auto_change_rate": 0,
+    "id_auto_pairs": 3,
+    "id_semantic_change_rate": 0,
+    "id_semantic_pairs": 1,
     "examples": []
    },
    "aria_diff": {
-    "lines_a": 9,
-    "lines_b": 9,
-    "edits": 0,
-    "changed_line_ratio": 0
+    "lines_a": 223,
+    "lines_b": 223,
+    "edits": 10,
+    "changed_line_ratio": 0.02242152466367713
    },
    "ai_refs": {
-    "refs_a": 7,
-    "refs_b": 7,
-    "matched": 7,
-    "align_ratio": 1,
+    "refs_a": 251,
+    "refs_b": 251,
+    "matched": 248,
+    "align_ratio": 0.9880478087649402,
     "same_ref_ratio": 1,
-    "interactive_refs_a": 3,
-    "interactive_matched": 3,
-    "interactive_align_ratio": 1,
+    "interactive_refs_a": 50,
+    "interactive_matched": 48,
+    "interactive_align_ratio": 0.96,
     "interactive_same_ref_ratio": 1,
-    "max_ref_a": 8,
-    "max_ref_b": 8
+    "max_ref_a": 530,
+    "max_ref_b": 530
    }
+  },
+  "r1_r3": {
+   "skel_all": {
+    "n_a": 439,
+    "n_b": 439,
+    "matched": 426,
+    "align_ratio": 0.9703872437357631,
+    "align_ratio_b": 0.9703872437357631,
+    "ambiguous_ratio": 0.7582159624413145,
+    "id_change_rate": 0.6666666666666666,
+    "id_pairs": 6,
+    "class_elem_change_rate": 0.01808785529715762,
+    "class_token_change_rate": 0.017834394904458598,
+    "class_pairs": 387,
+    "aria_elem_change_rate": 0.23529411764705882,
+    "aria_attr_change_rate": 0.17391304347826086,
+    "aria_pairs": 17,
+    "data_elem_change_rate": 0,
+    "data_attr_change_rate": 0,
+    "data_pairs": 26,
+    "datav_elem_change_rate": null,
+    "datav_pairs": 0,
+    "name_change_rate": 0,
+    "name_pairs": 30,
+    "class_hash_token_change_rate": 0.038781163434903045,
+    "class_hash_token_pairs": 361,
+    "class_library_token_change_rate": 0,
+    "class_library_token_pairs": 415,
+    "class_atomic_token_change_rate": null,
+    "class_atomic_token_pairs": 0,
+    "class_semantic_token_change_rate": 0,
+    "class_semantic_token_pairs": 9,
+    "id_auto_change_rate": 0.8,
+    "id_auto_pairs": 5,
+    "id_semantic_change_rate": 0,
+    "id_semantic_pairs": 1,
+    "examples": [
+     {
+      "k": "img||#4",
+      "what": "class",
+      "a": "mktl-1qw1ms0",
+      "b": "mktl-oatj8k"
+     },
+     {
+      "k": "img||#5",
+      "what": "class",
+      "a": "mktl-1qw1ms0",
+      "b": "mktl-oatj8k"
+     },
+     {
+      "k": "img||#6",
+      "what": "class",
+      "a": "mktl-1qw1ms0",
+      "b": "mktl-oatj8k"
+     },
+     {
+      "k": "img||#7",
+      "what": "class",
+      "a": "mktl-1qw1ms0",
+      "b": "mktl-oatj8k"
+     },
+     {
+      "k": "img||#8",
+      "what": "class",
+      "a": "mktl-1qw1ms0",
+      "b": "mktl-oatj8k"
+     },
+     {
+      "k": "img||#9",
+      "what": "class",
+      "a": "mktl-1qw1ms0",
+      "b": "mktl-oatj8k"
+     },
+     {
+      "k": "img||#10",
+      "what": "class",
+      "a": "mktl-1qw1ms0",
+      "b": "mktl-oatj8k"
+     },
+     {
+      "k": "button|Upcoming Campaigns|#0",
+      "what": "id",
+      "a": "mantine-rt-control-birthday",
+      "b": "mantine-r11-control-birthday"
+     },
+     {
+      "k": "button|Upcoming Campaigns|#0",
+      "what": "aria",
+      "a": {
+       "aria-expanded": "true",
+       "aria-controls": "mantine-rt-panel-birthday"
+      },
+      "b": {
+       "aria-expanded": "true",
+       "aria-controls": "mantine-r11-panel-birthday"
+      }
+     },
+     {
+      "k": "div|14 Dec Mashu Kuon birthday 14 Dec Devoted to you／IDEAL scout|#0",
+      "what": "id",
+      "a": "mantine-rt-panel-birthday",
+      "b": "mantine-r11-panel-birthday"
+     },
+     {
+      "k": "div|14 Dec Mashu Kuon birthday 14 Dec Devoted to you／IDEAL scout|#0",
+      "what": "aria",
+      "a": {
+       "aria-hidden": "false",
+       "aria-labelledby": "mantine-rt-control-birthday"
+      },
+      "b": {
+       "aria-hidden": "false",
+       "aria-labelledby": "mantine-r11-control-birthday"
+      }
+     },
+     {
+      "k": "button|Site Announcements|#0",
+      "what": "id",
+      "a": "mantine-rt-control-announcement",
+      "b": "mantine-r11-control-announcement"
+     },
+     {
+      "k": "button|Site Announcements|#0",
+      "what": "aria",
+      "a": {
+       "aria-expanded": "true",
+       "aria-controls": "mantine-rt-panel-announcement"
+      },
+      "b": {
+       "aria-expanded": "true",
+       "aria-controls": "mantine-r11-panel-announcement"
+      }
+     },
+     {
+      "k": "div|MakoTools 0.5.2 Released! Releases December 6, 2024 MakoTool|#0",
+      "what": "id",
+      "a": "mantine-rt-panel-announcement",
+      "b": "mantine-r11-panel-announcement"
+     },
+     {
+      "k": "div|MakoTools 0.5.2 Released! Releases December 6, 2024 MakoTool|#0",
+      "what": "aria",
+      "a": {
+       "aria-hidden": "false",
+       "aria-labelledby": "mantine-rt-control-announcement"
+      },
+      "b": {
+       "aria-hidden": "false",
+       "aria-labelledby": "mantine-r11-control-announcement"
+      }
+     }
+    ]
+   },
+   "skel_inter": {
+    "n_a": 20,
+    "n_b": 20,
+    "matched": 18,
+    "align_ratio": 0.9,
+    "align_ratio_b": 0.9,
+    "ambiguous_ratio": 0,
+    "id_change_rate": 0,
+    "id_pairs": 2,
+    "class_elem_change_rate": 0,
+    "class_token_change_rate": 0,
+    "class_pairs": 17,
+    "aria_elem_change_rate": 0,
+    "aria_attr_change_rate": 0,
+    "aria_pairs": 2,
+    "data_elem_change_rate": 0,
+    "data_attr_change_rate": 0,
+    "data_pairs": 4,
+    "datav_elem_change_rate": null,
+    "datav_pairs": 0,
+    "name_change_rate": 0,
+    "name_pairs": 18,
+    "class_hash_token_change_rate": 0,
+    "class_hash_token_pairs": 17,
+    "class_library_token_change_rate": 0,
+    "class_library_token_pairs": 34,
+    "class_atomic_token_change_rate": null,
+    "class_atomic_token_pairs": 0,
+    "class_semantic_token_change_rate": null,
+    "class_semantic_token_pairs": 0,
+    "id_auto_change_rate": 0,
+    "id_auto_pairs": 1,
+    "id_semantic_change_rate": 0,
+    "id_semantic_pairs": 1,
+    "examples": []
+   },
+   "page_inter": {
+    "n_a": 60,
+    "n_b": 60,
+    "matched": 58,
+    "align_ratio": 0.9666666666666667,
+    "align_ratio_b": 0.9666666666666667,
+    "ambiguous_ratio": 0.1206896551724138,
+    "id_change_rate": 0.5,
+    "id_pairs": 4,
+    "class_elem_change_rate": 0,
+    "class_token_change_rate": 0,
+    "class_pairs": 57,
+    "aria_elem_change_rate": 0.2222222222222222,
+    "aria_attr_change_rate": 0.15384615384615385,
+    "aria_pairs": 9,
+    "data_elem_change_rate": 0,
+    "data_attr_change_rate": 0,
+    "data_pairs": 12,
+    "datav_elem_change_rate": null,
+    "datav_pairs": 0,
+    "name_change_rate": 0,
+    "name_pairs": 58,
+    "class_hash_token_change_rate": 0,
+    "class_hash_token_pairs": 53,
+    "class_library_token_change_rate": 0,
+    "class_library_token_pairs": 107,
+    "class_atomic_token_change_rate": null,
+    "class_atomic_token_pairs": 0,
+    "class_semantic_token_change_rate": 0,
+    "class_semantic_token_pairs": 4,
+    "id_auto_change_rate": 0.6666666666666666,
+    "id_auto_pairs": 3,
+    "id_semantic_change_rate": 0,
+    "id_semantic_pairs": 1,
+    "examples": [
+     {
+      "k": "button|Upcoming Campaigns|#0",
+      "what": "id",
+      "a": "mantine-ru-control-birthday",
+      "b": "mantine-r12-control-birthday"
+     },
+     {
+      "k": "button|Upcoming Campaigns|#0",
+      "what": "aria",
+      "a": {
+       "aria-expanded": "true",
+       "aria-controls": "mantine-ru-panel-birthday"
+      },
+      "b": {
+       "aria-expanded": "true",
+       "aria-controls": "mantine-r12-panel-birthday"
+      }
+     },
+     {
+      "k": "button|Site Announcements|#0",
+      "what": "id",
+      "a": "mantine-ru-control-announcement",
+      "b": "mantine-r12-control-announcement"
+     },
+     {
+      "k": "button|Site Announcements|#0",
+      "what": "aria",
+      "a": {
+       "aria-expanded": "true",
+       "aria-controls": "mantine-ru-panel-announcement"
+      },
+      "b": {
+       "aria-expanded": "true",
+       "aria-controls": "mantine-r12-panel-announcement"
+      }
+     }
+    ]
+   },
+   "aria_diff": {
+    "lines_a": 223,
+    "lines_b": 223,
+    "edits": 12,
+    "changed_line_ratio": 0.026905829596412557
+   },
+   "ai_refs": {
+    "refs_a": 251,
+    "refs_b": 251,
+    "matched": 248,
+    "align_ratio": 0.9880478087649402,
+    "same_ref_ratio": 0.1693548387096774,
+    "interactive_refs_a": 50,
+    "interactive_matched": 48,
+    "interactive_align_ratio": 0.96,
+    "interactive_same_ref_ratio": 0.4375,
+    "max_ref_a": 530,
+    "max_ref_b": 880
+   }
+  },
+  "r3_roundtrip_refs": {
+   "refs_a": 251,
+   "refs_b": 251,
+   "matched": 248,
+   "align_ratio": 0.9880478087649402,
+   "same_ref_ratio": 0.1693548387096774,
+   "interactive_refs_a": 50,
+   "interactive_matched": 48,
+   "interactive_align_ratio": 0.96,
+   "interactive_same_ref_ratio": 0.4375,
+   "max_ref_a": 530,
+   "max_ref_b": 880
   }
  }
 }

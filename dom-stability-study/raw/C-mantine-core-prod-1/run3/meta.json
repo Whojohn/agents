@@ -1,21 +1,82 @@
 {
  "run": "run3",
- "url_requested": "https://retire.run",
- "started_at": "2026-12-11T03:55:06.020Z",
+ "url_requested": "https://stars.ensemble.moe",
+ "started_at": "2026-12-11T04:11:06.536Z",
  "errors": [],
  "http_status": 200,
- "goto_ms": 362,
+ "goto_ms": 3871,
  "networkidle_reached": true,
- "networkidle_wait_ms": 792,
- "url_final": "https://retire.run/",
- "orig_url": "https://retire.run/",
- "nav_attempts": [],
+ "networkidle_wait_ms": 1367,
+ "url_final": "https://stars.ensemble.moe/",
+ "orig_url": "https://stars.ensemble.moe/",
+ "nav_attempts": [
+  {
+   "link": {
+    "href": "https://stars.ensemble.moe/characters",
+    "text": "Characters",
+    "normHref": "https://stars.ensemble.moe/characters"
+   },
+   "url_after": "https://stars.ensemble.moe/characters",
+   "quiet": true,
+   "marker_alive": true,
+   "result": "navigated"
+  }
+ ],
  "nav_candidates": {
-  "eligible": 0,
-  "total": 0,
-  "skip_reasons": {},
-  "skeleton_roots": 0
+  "eligible": 13,
+  "total": 16,
+  "skip_reasons": {
+   "current_page": 1,
+   "cross_origin": 1,
+   "target": 1
+  },
+  "skeleton_roots": 3
  },
- "run3_status": "no_nav_link",
- "ended_at": "2026-12-11T03:55:09.225Z"
+ "nav_link": {
+  "href": "https://stars.ensemble.moe/characters",
+  "text": "Characters",
+  "normHref": "https://stars.ensemble.moe/characters"
+ },
+ "after_nav_url": "https://stars.ensemble.moe/characters",
+ "after_nav_quiet": true,
+ "marker_after_nav": true,
+ "back_method": "click_link",
+ "back_link": {
+  "href": "https://stars.ensemble.moe/",
+  "text": ""
+ },
+ "after_back_url": "https://stars.ensemble.moe/",
+ "after_back_quiet": true,
+ "marker_after_back": true,
+ "back_url_match": true,
+ "run3_status": "ok",
+ "block_check": {
+  "blocked": false,
+  "reasons": [],
+  "title": "MakoTools",
+  "textLen": 2010
+ },
+ "aria_lines": 223,
+ "ai_lines": 296,
+ "collect_ms": 27,
+ "title": "MakoTools",
+ "doc_w": 1440,
+ "doc_h": 1898,
+ "counts": {
+  "elements": 827,
+  "shadowRoots": 0,
+  "iframes": 0,
+  "svgInternalSkipped": 142,
+  "truncated": false,
+  "closedShadowHint": 0
+ },
+ "url_at_capture": "https://stars.ensemble.moe/",
+ "ax_method": "cdp",
+ "ax_missing": 0,
+ "ax_partial_used": 11,
+ "ax_cv_override": true,
+ "screenshot_mode": "fullpage",
+ "capture_ms": 449,
+ "ok": true,
+ "ended_at": "2026-12-11T04:11:32.399Z"
 }

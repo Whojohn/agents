@@ -1,21 +1,81 @@
 {
  "run": "run3",
- "url_requested": "https://mini-diarium.com",
- "started_at": "2026-12-11T03:54:08.903Z",
+ "url_requested": "https://openbot.run",
+ "started_at": "2026-12-11T04:11:15.498Z",
  "errors": [],
  "http_status": 200,
- "goto_ms": 667,
+ "goto_ms": 402,
  "networkidle_reached": true,
- "networkidle_wait_ms": 606,
- "url_final": "https://mini-diarium.com/",
- "orig_url": "https://mini-diarium.com/",
- "nav_attempts": [],
+ "networkidle_wait_ms": 3428,
+ "url_final": "https://openbot.run/",
+ "orig_url": "https://openbot.run/",
+ "nav_attempts": [
+  {
+   "link": {
+    "href": "https://openbot.run/news",
+    "text": "News",
+    "normHref": "https://openbot.run/news"
+   },
+   "url_after": "https://openbot.run/news",
+   "quiet": true,
+   "marker_alive": true,
+   "result": "navigated"
+  }
+ ],
  "nav_candidates": {
-  "eligible": 0,
-  "total": 0,
-  "skip_reasons": {},
-  "skeleton_roots": 0
+  "eligible": 57,
+  "total": 70,
+  "skip_reasons": {
+   "current_page": 2,
+   "target": 11
+  },
+  "skeleton_roots": 5
  },
- "run3_status": "no_nav_link",
- "ended_at": "2026-12-11T03:54:12.234Z"
+ "nav_link": {
+  "href": "https://openbot.run/news",
+  "text": "News",
+  "normHref": "https://openbot.run/news"
+ },
+ "after_nav_url": "https://openbot.run/news",
+ "after_nav_quiet": true,
+ "marker_after_nav": true,
+ "back_method": "click_link",
+ "back_link": {
+  "href": "https://openbot.run/",
+  "text": "OpenBot"
+ },
+ "after_back_url": "https://openbot.run/",
+ "after_back_quiet": true,
+ "marker_after_back": true,
+ "back_url_match": true,
+ "run3_status": "ok",
+ "block_check": {
+  "blocked": false,
+  "reasons": [],
+  "title": "OpenBot: Run a team of AI agents on your computer",
+  "textLen": 3000
+ },
+ "aria_lines": 438,
+ "ai_lines": 854,
+ "collect_ms": 41,
+ "title": "OpenBot: Run a team of AI agents on your computer",
+ "doc_w": 1440,
+ "doc_h": 11689,
+ "counts": {
+  "elements": 1707,
+  "shadowRoots": 0,
+  "iframes": 1,
+  "svgInternalSkipped": 908,
+  "truncated": false,
+  "closedShadowHint": 0
+ },
+ "url_at_capture": "https://openbot.run/",
+ "ax_method": "cdp",
+ "ax_missing": 0,
+ "ax_partial_used": 61,
+ "ax_cv_override": true,
+ "screenshot_mode": "viewport(doc_h>8000)",
+ "capture_ms": 6188,
+ "ok": true,
+ "ended_at": "2026-12-11T04:11:40.619Z"
 }

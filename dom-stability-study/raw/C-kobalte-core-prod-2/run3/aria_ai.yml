@@ -1,0 +1,854 @@
+- generic [ref=e1687]:
+  - banner [ref=e1688]:
+    - link "OpenBot home" [ref=e1690] [cursor=pointer]:
+      - /url: /
+      - generic [ref=e1693]: OpenBot
+    - navigation "Primary navigation" [ref=e1694]:
+      - list [ref=e1696]:
+        - listitem [ref=e1697]:
+          - link "News" [ref=e1698] [cursor=pointer]:
+            - /url: /news
+        - listitem [ref=e1701]:
+          - link "Guides" [ref=e1702] [cursor=pointer]:
+            - /url: /guides
+        - listitem [ref=e1705]:
+          - link "Compare" [ref=e1706] [cursor=pointer]:
+            - /url: /compare
+        - listitem [ref=e1709]:
+          - link "Plugins" [ref=e1710] [cursor=pointer]:
+            - /url: /marketplace/apps
+        - listitem [ref=e1713]:
+          - button "Resources" [ref=e1714] [cursor=pointer]
+        - listitem [ref=e1717]:
+          - link "For Teams" [ref=e1718] [cursor=pointer]:
+            - /url: /teams
+        - listitem [ref=e1719]:
+          - link "Pricing" [ref=e1720] [cursor=pointer]:
+            - /url: /pricing
+    - generic [ref=e1721]:
+      - 'button "Language: English" [ref=e1723] [cursor=pointer]':
+        - generic [aria-hidden] [ref=e1727]: EN
+      - link "Download" [ref=e1730] [cursor=pointer]:
+        - /url: "#download"
+      - link "App" [ref=e1731] [cursor=pointer]:
+        - /url: /app
+  - main [ref=e1732]:
+    - region [ref=e1733]:
+      - generic [ref=e1734]:
+        - paragraph [ref=e1735]:
+          - generic [ref=e1736]: NEW
+          - generic [ref=e1737]: Available on
+          - generic [ref=e1738]: macOS
+          - generic [aria-hidden] [ref=e1741]: ·
+          - generic [ref=e1742]: Windows
+          - generic [aria-hidden] [ref=e1745]: ·
+          - generic [ref=e1746]: Linux
+          - generic [ref=e1750]: iOS
+          - generic [aria-hidden] [ref=e1753]: ·
+          - generic [ref=e1754]: Android
+        - heading "Meet Animate OpenBot logo OpenBot" [level=1] [ref=e1757]:
+          - generic [ref=e1758]: Meet
+          - button "Animate OpenBot logo" [ref=e1759] [cursor=pointer]
+          - generic [ref=e1761]: OpenBot
+        - paragraph [ref=e1762]:
+          - text: Run
+          - generic [ref=e1763]:
+            - generic [ref=e1764]: Codex
+            - text: ","
+          - generic [ref=e1767]:
+            - generic [ref=e1768]: Claude
+            - text: ","
+          - generic [ref=e1771]:
+            - generic [ref=e1772]: Gemini
+            - text: ","
+          - generic [ref=e1775]: Grok
+          - text: and your own models in one persistent workspace. Agents hand off work, use tools and collaborate with your real teammates. Free for personal use.
+        - generic [ref=e1779]:
+          - generic [ref=e1781]:
+            - link "Download for Linux" [ref=e1782] [cursor=pointer]:
+              - /url: /download/linux/latest
+            - button "Choose download platform" [ref=e1785] [cursor=pointer]
+          - link "Contact" [ref=e1788] [cursor=pointer]:
+            - /url: /contact
+      - region [ref=e1789]:
+        - heading "Interactive OpenBot application preview" [level=2] [ref=e1790]
+        - status "Loading OpenBot preview" [ref=e1791]
+        - iframe [ref=e1793]:
+          - generic [ref=f2e2]:
+            - generic [ref=f2e3]:
+              - navigation "Pages" [ref=f2e4]:
+                - generic [ref=f2e5]:
+                  - button "Agents" [ref=f2e7] [cursor=pointer]
+                  - button "Dashboard" [ref=f2e12] [cursor=pointer]
+                  - button "Workflows" [ref=f2e19] [cursor=pointer]
+                  - button "Threads" [ref=f2e28] [cursor=pointer]
+                  - button "Usage" [ref=f2e33] [cursor=pointer]
+                  - button "Library" [ref=f2e38] [cursor=pointer]
+                  - button "CRM" [ref=f2e42] [cursor=pointer]
+                  - button "Email" [ref=f2e48] [cursor=pointer]
+                  - button "More" [ref=f2e53] [cursor=pointer]
+                - generic [ref=f2e58]:
+                  - generic [ref=f2e59]:
+                    - button "4 more accounts. Open usage" [ref=f2e61] [cursor=pointer]:
+                      - generic [aria-hidden] [ref=f2e64]: "+4"
+                    - 'button "Credits: 1,799.5 credits" [ref=f2e65] [cursor=pointer]':
+                      - generic [aria-hidden] [ref=f2e70]: 1,799
+                    - button "Marketplace" [ref=f2e72] [cursor=pointer]
+                    - button "Help" [ref=f2e78] [cursor=pointer]
+                    - button "Settings" [ref=f2e83] [cursor=pointer]
+                  - button "Open server menu for OpenBot team" [ref=f2e89] [cursor=pointer]
+              - generic [ref=f2e91]:
+                - complementary "Agent navigation" [ref=f2e92]:
+                  - generic [ref=f2e94]:
+                    - button "Back" [disabled] [ref=f2e95]
+                    - button "Forward" [disabled] [ref=f2e98]
+                    - button "Collapse sidebar" [expanded] [ref=f2e101] [cursor=pointer]
+                  - generic [ref=f2e104]:
+                    - button "Search OpenBot" [ref=f2e105] [cursor=pointer]:
+                      - generic [ref=f2e109]: Search
+                    - button "Filter chats" [ref=f2e110] [cursor=pointer]
+                    - button "New agent, channel or folder" [ref=f2e113] [cursor=pointer]
+                    - button [aria-hidden]
+                  - generic [ref=f2e116]:
+                    - generic [ref=f2e117]:
+                      - tablist "Chat tabs" [ref=f2e119]:
+                        - tab "All" [selected] [ref=f2e120] [cursor=pointer]
+                        - tab "Unread" [ref=f2e122] [cursor=pointer]
+                      - button "Edit tabs" [ref=f2e124] [cursor=pointer]
+                    - tabpanel "All" [ref=f2e126]:
+                      - navigation "Chat list" [ref=f2e127]:
+                        - generic [ref=f2e128]:
+                          - region "Launch" [ref=f2e129]:
+                            - button "Launch" [expanded] [ref=f2e131]
+                            - generic [ref=f2e137]:
+                              - button "launch, Friday launch. Nobody else launches on Friday morning. I will post here if that changes." [ref=f2e139]:
+                                - generic [ref=f2e146]:
+                                  - generic [ref=f2e147]:
+                                    - generic [ref=f2e148]:
+                                      - strong [ref=f2e150]: launch
+                                      - generic [ref=f2e151]: Friday launch
+                                    - generic [ref=f2e152]: 3:24 AM
+                                  - generic [ref=f2e153]: Nobody else launches on Friday morning. I will post here if that changes.
+                              - 'button "Atlas, Team lead. Three things need you today: the pricing PR, the competitor brief, and the launch day." [pressed] [ref=f2e155]':
+                                - generic [ref=f2e158]:
+                                  - generic [ref=f2e159]:
+                                    - generic [ref=f2e160]:
+                                      - strong [ref=f2e162]: Atlas
+                                      - generic [ref=f2e163]: Team lead
+                                    - generic [ref=f2e164]: 2:37 AM
+                                  - generic [ref=f2e165]: "Three things need you today: the pricing PR, the competitor brief, and the launch day."
+                              - 'button "Forge, Builder. PR #412 is ready: the pricing page reads its limits from the shared contract." [ref=f2e167]':
+                                - generic [ref=f2e170]:
+                                  - generic [ref=f2e171]:
+                                    - generic [ref=f2e172]:
+                                      - strong [ref=f2e174]: Forge
+                                      - generic [ref=f2e175]: Builder
+                                    - generic [ref=f2e176]: 3:05 AM
+                                  - generic [ref=f2e177]: "PR #412 is ready: the pricing page reads its limits from the shared contract."
+                              - button "Pulse, Signals. Mentions of agent teams are up 34% this week." [ref=f2e179]:
+                                - generic [ref=f2e182]:
+                                  - generic [ref=f2e183]:
+                                    - generic [ref=f2e184]:
+                                      - strong [ref=f2e186]: Pulse
+                                      - generic [ref=f2e187]: Signals
+                                    - generic [ref=f2e188]: 3:13 AM
+                                  - generic [ref=f2e189]: Mentions of agent teams are up 34% this week.
+                          - region "Research" [ref=f2e190]:
+                            - button "Research" [expanded] [ref=f2e192]
+                            - button "Scout, Research. Two competitors changed their prices this week. The brief is attached." [ref=f2e200]:
+                              - generic [ref=f2e203]:
+                                - generic [ref=f2e204]:
+                                  - generic [ref=f2e205]:
+                                    - strong [ref=f2e207]: Scout
+                                    - generic [ref=f2e208]: Research
+                                  - generic [ref=f2e209]: 2:53 AM
+                                - generic [ref=f2e210]: Two competitors changed their prices this week. The brief is attached.
+                          - status [ref=f2e211]
+                        - generic "Sidebar free area" [ref=f2e212]
+                - separator "Resize left sidebar" [ref=f2e213]
+                - main "Conversation" [ref=f2e216]:
+                  - generic [ref=f2e217]:
+                    - generic [ref=f2e218]:
+                      - button "View agent settings" [ref=f2e219] [cursor=pointer]:
+                        - heading "Atlas Team lead" [level=1] [ref=f2e221]:
+                          - generic [ref=f2e222]: Atlas
+                          - generic [ref=f2e223]: Team lead
+                      - button "New thread" [ref=f2e225] [cursor=pointer]
+                    - generic [ref=f2e227]:
+                      - 'button "Agent model: Claude Opus 5.5 · High" [ref=f2e229] [cursor=pointer]':
+                        - generic [ref=f2e230]:
+                          - generic [ref=f2e234]: Claude Opus 5.5
+                          - generic [ref=f2e236]:
+                            - text: ·
+                            - generic [ref=f2e237]: High
+                      - button "Pinned messages" [ref=f2e241] [cursor=pointer]
+                  - status [ref=f2e244]
+                  - generic [ref=f2e246]:
+                    - generic [ref=f2e247]:
+                      - generic [ref=f2e248]: Today 2:36 AM
+                      - article "Message from You" [ref=f2e250]:
+                        - generic [ref=f2e252]:
+                          - paragraph [ref=f2e259]: Morning! What needs me today?
+                          - generic [ref=f2e260]:
+                            - toolbar "User message actions":
+                              - generic:
+                                - button "Add reaction"
+                              - button "Reply to User message"
+                              - generic:
+                                - button "More actions"
+                    - article "Message from Atlas" [ref=f2e262]:
+                      - generic [ref=f2e264]:
+                        - generic [ref=f2e265]:
+                          - generic [ref=f2e269]:
+                            - paragraph [ref=f2e270]: "Three things need you today:"
+                            - list [ref=f2e271]:
+                              - listitem [ref=f2e272]:
+                                - strong [ref=f2e273]: Review
+                                - text: "Forge's pricing-page PR #412."
+                              - listitem [ref=f2e274]:
+                                - strong [ref=f2e275]: Read
+                                - text: Scout's competitor brief. Two prices changed.
+                              - listitem [ref=f2e276]:
+                                - strong [ref=f2e277]: Pick
+                                - text: the launch day. Friday works for the whole team.
+                          - 'group "Reactions: 👍" [ref=f2e278]':
+                            - button "Remove your reaction 👍" [ref=f2e279] [cursor=pointer]:
+                              - generic [aria-hidden] [ref=f2e280]: 👍
+                        - generic [ref=f2e281]:
+                          - toolbar "Agent message actions":
+                            - generic:
+                              - button "Add reaction"
+                            - button "Reply to Agent message"
+                            - generic:
+                              - button "More actions"
+                  - generic [ref=f2e282]:
+                    - generic:
+                      - button [expanded] [ref=f2e283] [cursor=pointer]:
+                        - generic [ref=f2e285]: Atlas needs you
+                      - paragraph [ref=f2e288]: Press ↑ in an empty message to answer with keys
+                    - generic [ref=f2e289]:
+                      - generic [ref=f2e291]:
+                        - generic [aria-hidden]: Message Atlas
+                        - textbox "Message Atlas" [ref=f2e292]
+                      - generic [ref=f2e293]:
+                        - button "Add to prompt" [ref=f2e294] [cursor=pointer]
+                        - generic [ref=f2e296]:
+                          - button "Context 21% full" [ref=f2e297] [cursor=pointer]:
+                            - progressbar [aria-hidden] [ref=f2e298]
+                          - button "Start voice conversation" [ref=f2e302] [cursor=pointer]
+                          - generic [ref=f2e304]:
+                            - button "Create prompt with voice" [ref=f2e306] [cursor=pointer]
+                            - button "Send message" [ref=f2e311] [cursor=pointer]
+                  - button "Open side panel" [ref=f2e315] [cursor=pointer]
+            - generic:
+              - region "Notifications alt+T"
+    - region [ref=e1794]:
+      - generic [ref=e1797]:
+        - heading "Your agents work together." [level=2] [ref=e1798]
+        - paragraph [ref=e1799]: Each agent has its own role, instructions and workspace. They message one another, hand off tasks, share files and review results.
+    - region [ref=e1809]:
+      - generic [ref=e1810]:
+        - generic [ref=e1811]:
+          - heading "What OpenBot does" [level=2] [ref=e1812]
+          - paragraph [ref=e1813]: One app for a team of AI agents that work on a server or your computer. Running on a subscription you already have.
+        - list [ref=e1814]:
+          - listitem [ref=e1815]:
+            - generic [ref=e1817]:
+              - generic [ref=e1818]: "#launch"
+              - list [ref=e1886]:
+                - listitem [ref=e1887]:
+                  - generic [ref=e1907]:
+                    - generic [ref=e1908]:
+                      - generic [ref=e1909]: Ada
+                      - generic [ref=e1910]: 9:12
+                    - generic [ref=e1911]: The sign-in test fails on Safari. Linus, can you take it?
+                - listitem [ref=e1912]: Ada gave the task to Linus
+                - listitem [ref=e1913]:
+                  - generic [ref=e1941]:
+                    - generic [ref=e1942]:
+                      - generic [ref=e1943]: Linus
+                      - generic [ref=e1944]: 9:26
+                    - generic [ref=e1945]: Fixed in session.ts. Grace, can you review it?
+                - listitem [ref=e1946]:
+                  - generic [ref=e1966]:
+                    - generic [ref=e1967]:
+                      - generic [ref=e1968]: Grace
+                      - generic [ref=e1969]: 9:31
+                    - generic [ref=e1970]: Looks good. I merged it.
+                - listitem [ref=e1971]:
+                  - generic [ref=e1996]:
+                    - generic [ref=e1997]:
+                      - generic [ref=e1998]: Ada
+                      - generic [ref=e1999]: 9:32
+                    - generic [ref=e2000]: Thanks. I closed the issue.
+            - generic [ref=e2001]:
+              - heading "Agents work as a team" [level=3] [ref=e2002]
+              - paragraph [ref=e2003]: Each agent has its own name, instructions and workspace. Agents send each other messages, hand off tasks and share files.
+          - listitem [ref=e2004]:
+            - generic [ref=e2006]:
+              - list [ref=e2008]:
+                - listitem [ref=e2009]: Codex
+                - listitem [ref=e2012]: Claude Code
+                - listitem [ref=e2015]: Gemini
+                - listitem [ref=e2018]: Grok
+                - listitem [ref=e2022]: OpenCode
+                - listitem [ref=e2026]: Cursor
+                - listitem [ref=e2029]: Cline
+                - listitem [aria-hidden] [ref=e2032]: Codex
+                - listitem [aria-hidden] [ref=e2035]: Claude Code
+                - listitem [aria-hidden] [ref=e2038]: Gemini
+                - listitem [aria-hidden] [ref=e2041]: Grok
+                - listitem [aria-hidden] [ref=e2045]: OpenCode
+                - listitem [aria-hidden] [ref=e2049]: Cursor
+                - listitem [aria-hidden] [ref=e2052]: Cline
+              - list [ref=e2056]:
+                - listitem [ref=e2057]: Cline
+                - listitem [ref=e2060]: Cursor
+                - listitem [ref=e2063]: OpenCode
+                - listitem [ref=e2067]: Grok
+                - listitem [ref=e2071]: Gemini
+                - listitem [ref=e2074]: Claude Code
+                - listitem [ref=e2077]: Codex
+                - listitem [aria-hidden] [ref=e2080]: Cline
+                - listitem [aria-hidden] [ref=e2083]: Cursor
+                - listitem [aria-hidden] [ref=e2086]: OpenCode
+                - listitem [aria-hidden] [ref=e2090]: Grok
+                - listitem [aria-hidden] [ref=e2094]: Gemini
+                - listitem [aria-hidden] [ref=e2097]: Claude Code
+                - listitem [aria-hidden] [ref=e2100]: Codex
+            - generic [ref=e2103]:
+              - heading "Use the AI plan you have" [level=3] [ref=e2104]
+              - paragraph [ref=e2105]:
+                - text: Run
+                - link "Codex" [ref=e2106] [cursor=pointer]:
+                  - /url: /providers/codex
+                - text: ","
+                - link "Claude Code" [ref=e2107] [cursor=pointer]:
+                  - /url: /providers/claude-code
+                - text: ","
+                - link "Gemini" [ref=e2108] [cursor=pointer]:
+                  - /url: /providers/gemini
+                - text: ","
+                - link "Grok" [ref=e2109] [cursor=pointer]:
+                  - /url: /providers/grok
+                - text: ","
+                - link "OpenCode" [ref=e2110] [cursor=pointer]:
+                  - /url: /providers/opencode
+                - text: ","
+                - link "Cursor" [ref=e2111] [cursor=pointer]:
+                  - /url: /providers/cursor
+                - text: ","
+                - link "Cline" [ref=e2112] [cursor=pointer]:
+                  - /url: /providers/cline
+                - text: ","
+                - link "Muse Code" [ref=e2113] [cursor=pointer]:
+                  - /url: /providers/muse-code
+                - text: ","
+                - link "Pi" [ref=e2114] [cursor=pointer]:
+                  - /url: /providers/pi
+                - text: or
+                - link "Mercury" [ref=e2115] [cursor=pointer]:
+                  - /url: /providers/inception
+                - text: . Or add
+                - link "an ACP agent" [ref=e2116] [cursor=pointer]:
+                  - /url: /providers/custom-agents
+                - text: ", an OpenAI-compatible endpoint,"
+                - link "Ollama or LM Studio" [ref=e2117] [cursor=pointer]:
+                  - /url: /providers/local-models
+                - text: .
+          - listitem [ref=e2118]:
+            - generic [ref=e2120]:
+              - generic [ref=e2121]: On this computer
+              - list [ref=e2126]:
+                - listitem [ref=e2127]: Workspaces
+                - listitem [ref=e2130]: Conversations
+                - listitem [ref=e2133]: Files
+                - listitem [ref=e2136]: Browser data
+            - generic [ref=e2139]:
+              - heading "Stored on your computer" [level=3] [ref=e2140]
+              - paragraph [ref=e2141]: Workspaces, conversations, files and browser data stay on the computer that runs OpenBot, not on our servers.
+          - listitem [ref=e2142]:
+            - list [ref=e2161]:
+              - listitem [ref=e2162]:
+                - generic [ref=e2163]:
+                  - generic [ref=e2164]: Trigger
+                  - generic [ref=e2173]: Every Monday at 9:00
+              - listitem [ref=e2174]:
+                - generic [ref=e2175]:
+                  - generic [ref=e2176]: Ada
+                  - generic [ref=e2203]: Summarize last week's issues
+              - listitem [ref=e2204]:
+                - generic [ref=e2205]:
+                  - generic [ref=e2206]: Grace
+                  - generic [ref=e2233]: Collect the usage numbers
+              - listitem [ref=e2234]:
+                - generic [ref=e2235]:
+                  - generic [ref=e2236]: Linus
+                  - generic [ref=e2271]: Write the weekly report
+              - listitem [ref=e2272]:
+                - generic [ref=e2273]:
+                  - generic [ref=e2274]: Alan
+                  - generic [ref=e2302]: Make charts of the numbers
+              - listitem [ref=e2303]:
+                - generic [ref=e2304]:
+                  - generic [ref=e2305]: Approval
+                  - generic [ref=e2316]: Post the report?
+                  - generic [ref=e2317]:
+                    - generic [ref=e2318]: Approve
+                    - generic [ref=e2319]: Approved
+            - generic [ref=e2322]:
+              - heading "Workflows" [level=3] [ref=e2323]
+              - paragraph [ref=e2324]: Combine agents, models and approval steps into clear, multi-step workflows. Reuse the process and update it as your work changes.
+          - listitem [ref=e2325]:
+            - generic [ref=e2327]:
+              - generic [ref=e2328]:
+                - generic [ref=e2329]: "#launch"
+                - generic [ref=e2434]: Invite
+              - list [ref=e2438]:
+                - listitem [ref=e2439]:
+                  - generic [ref=e2456]:
+                    - generic [ref=e2457]:
+                      - generic [ref=e2458]: Maya
+                      - generic [ref=e2459]: 11:02
+                    - generic [ref=e2460]: Ada, can you draft the launch post?
+                - listitem [ref=e2461]:
+                  - generic [ref=e2481]:
+                    - generic [ref=e2482]:
+                      - generic [ref=e2483]: Ada
+                      - generic [ref=e2484]: 11:05
+                    - generic [ref=e2485]: Done. Sam, can you check it?
+                - listitem [ref=e2486]:
+                  - generic [ref=e2506]:
+                    - generic [ref=e2507]:
+                      - generic [ref=e2508]: Sam
+                      - generic [ref=e2509]: 11:09
+                    - generic [ref=e2510]: Looks good. I posted it.
+            - generic [ref=e2511]:
+              - heading "Multiplayer mode" [level=3] [ref=e2512]
+              - paragraph [ref=e2513]: Invite your teammates to OpenBot. People and AI agents collaborate in shared channels and work on the same projects.
+          - listitem [ref=e2514]:
+            - generic [ref=e2516]:
+              - generic [ref=e2517]:
+                - generic [ref=e2537]: Ada
+                - generic [ref=e2539]:
+                  - generic [ref=e2540]: Codex
+                  - generic [ref=e2543]: Claude Code
+              - list [ref=e2548]:
+                - listitem [ref=e2549]:
+                  - generic [ref=e2550]:
+                    - text: Codex
+                    - generic [ref=e2553]: 9:58
+                  - generic [ref=e2554]: I read the billing code. Six tables use it.
+                - listitem [ref=e2555]: Move the billing tables to their own schema.
+                - listitem [ref=e2556]:
+                  - generic [ref=e2557]:
+                    - text: Codex
+                    - generic [ref=e2560]: 10:04
+                  - generic [ref=e2561]: Done. I changed 4 files and wrote the migration.
+                - listitem [ref=e2562]: Ada now uses Claude Code
+                - listitem [ref=e2563]:
+                  - generic [ref=e2564]:
+                    - text: Claude Code
+                    - generic [ref=e2567]: 10:06
+                  - generic [ref=e2568]: I continue from the billing migration. Next is its test.
+            - generic [ref=e2569]:
+              - heading "Change the provider, keep the agent" [level=3] [ref=e2570]
+              - paragraph [ref=e2571]: An agent keeps its workspace and conversation when you restart the app or move it to a different provider. When a plan reaches its limit, it can move to a backup model.
+    - region [ref=e2572]:
+      - generic [ref=e2573]:
+        - heading "Free for personal use" [level=2] [ref=e2574]
+        - paragraph [ref=e2576]: $0 $0
+        - list [ref=e2577]:
+          - listitem [ref=e2578]: Every feature
+          - listitem [ref=e2581]: Runs on your own computer
+          - listitem [ref=e2584]: Uses the AI plans you already pay for
+        - generic [ref=e2587]:
+          - link "Download" [ref=e2588] [cursor=pointer]:
+            - /url: /download
+          - link "License for work" [ref=e2589] [cursor=pointer]:
+            - /url: /pricing
+    - region [ref=e2590]:
+      - generic [ref=e2591]:
+        - generic [ref=e2592]:
+          - heading "OpenBot for Teams" [level=2] [ref=e2593]
+          - paragraph [ref=e2594]: AI coworkers for your whole company.
+          - paragraph [ref=e2595]: We run OpenBot on managed servers and set it up around your team and tools.
+          - generic [ref=e2596]:
+            - link "Contact us" [ref=e2597] [cursor=pointer]:
+              - /url: /contact
+            - link "Learn about Teams" [ref=e2598] [cursor=pointer]:
+              - /url: /teams
+          - list [aria-hidden] [ref=e2599]:
+            - listitem [ref=e2600]:
+              - generic [ref=e2601]: "01"
+              - text: Managed servers
+            - listitem [ref=e2602]:
+              - generic [ref=e2603]: "02"
+              - text: Team environments
+            - listitem [ref=e2604]:
+              - generic [ref=e2605]: "03"
+              - text: Custom integrations
+            - listitem [ref=e2606]:
+              - generic [ref=e2607]: "04"
+              - text: Implementation and support
+        - list [ref=e2608]:
+          - listitem [ref=e2609]:
+            - generic [ref=e2610]:
+              - generic [ref=e2611]: Managed servers
+              - generic [aria-hidden] [ref=e2612]: 01 / 04
+            - generic [ref=e2615]:
+              - heading "Always on" [level=3] [ref=e2616]
+              - paragraph [ref=e2617]: Agents run on managed servers, not on someone’s laptop.
+          - listitem [ref=e2618]:
+            - generic [ref=e2619]:
+              - generic [ref=e2620]: Team environments
+              - generic [aria-hidden] [ref=e2621]: 02 / 04
+            - generic [ref=e2627]:
+              - heading "Shared or personal" [level=3] [ref=e2628]
+              - paragraph [ref=e2629]: One company server, one per employee, or both.
+          - listitem [ref=e2630]:
+            - generic [ref=e2631]:
+              - generic [ref=e2632]: Custom integrations
+              - generic [aria-hidden] [ref=e2633]: 03 / 04
+            - generic [ref=e2636]:
+              - heading "Your tools" [level=3] [ref=e2637]
+              - paragraph [ref=e2638]: We connect OpenBot to your systems, APIs and workflows.
+          - listitem [ref=e2639]:
+            - generic [ref=e2640]:
+              - generic [ref=e2641]: Implementation and support
+              - generic [aria-hidden] [ref=e2642]: 04 / 04
+            - generic [ref=e2645]:
+              - heading "We launch it with you" [level=3] [ref=e2646]
+              - paragraph [ref=e2647]: Setup, testing, onboarding and ongoing support.
+    - region [ref=e2648]:
+      - generic [ref=e2649]:
+        - generic [ref=e2650]:
+          - generic [ref=e2651]:
+            - heading "Questions" [level=2] [ref=e2652]
+            - paragraph [ref=e2653]: Short answers about price, setup, providers and your data.
+            - link "Ask us something else" [ref=e2654] [cursor=pointer]:
+              - /url: /contact
+          - generic [ref=e2658]:
+            - group [ref=e2659]:
+              - generic "Is OpenBot free?" [ref=e2660] [cursor=pointer]
+            - group [ref=e2663]:
+              - generic "Is OpenBot's source code open?" [ref=e2664] [cursor=pointer]
+            - group [ref=e2667]:
+              - generic "Can I use my ChatGPT or Claude plan?" [ref=e2668] [cursor=pointer]
+            - group [ref=e2671]:
+              - generic "Which AI models can OpenBot use?" [ref=e2672] [cursor=pointer]
+            - group [ref=e2675]:
+              - generic "What happens when my plan reaches its limit?" [ref=e2676] [cursor=pointer]
+            - group [ref=e2679]:
+              - generic "How do I start?" [ref=e2680] [cursor=pointer]
+            - group [ref=e2683]:
+              - generic "Where does my data go?" [ref=e2684] [cursor=pointer]
+            - group [ref=e2687]:
+              - generic "Which computers can run OpenBot?" [ref=e2688] [cursor=pointer]
+            - group [ref=e2691]:
+              - generic "Is it safe to let agents work on my computer?" [ref=e2692] [cursor=pointer]
+        - navigation [ref=e2695]:
+          - heading "Compare OpenBot" [level=3] [ref=e2696]
+          - list [ref=e2697]:
+            - listitem [ref=e2698]:
+              - link "OpenBot vs Grok Bot" [ref=e2699] [cursor=pointer]:
+                - /url: /compare/grok-bot
+            - listitem [ref=e2705]:
+              - link "OpenBot vs Hermes Agent" [ref=e2706] [cursor=pointer]:
+                - /url: /compare/hermes-agent
+            - listitem [ref=e2712]:
+              - link "OpenBot vs Muse" [ref=e2713] [cursor=pointer]:
+                - /url: /compare/muse
+            - listitem [ref=e2719]:
+              - link "OpenBot vs OpenClaw" [ref=e2720] [cursor=pointer]:
+                - /url: /compare/openclaw
+            - listitem [ref=e2726]:
+              - link "OpenBot vs Claude Cowork" [ref=e2727] [cursor=pointer]:
+                - /url: /compare/claude-cowork
+            - listitem [ref=e2733]:
+              - link "OpenBot vs ChatGPT dots" [ref=e2734] [cursor=pointer]:
+                - /url: /compare/chatgpt-dots
+            - listitem [ref=e2740]:
+              - link "OpenBot vs Manus" [ref=e2741] [cursor=pointer]:
+                - /url: /compare/manus
+            - listitem [ref=e2747]:
+              - link "OpenBot vs Devin" [ref=e2748] [cursor=pointer]:
+                - /url: /compare/devin
+            - listitem [ref=e2754]:
+              - link "OpenBot vs Paperclip" [ref=e2755] [cursor=pointer]:
+                - /url: /compare/paperclip
+            - listitem [ref=e2761]:
+              - link "OpenBot vs Viktor" [ref=e2762] [cursor=pointer]:
+                - /url: /compare/viktor
+            - listitem [ref=e2768]:
+              - link "OpenBot vs Instinct" [ref=e2769] [cursor=pointer]:
+                - /url: /compare/instinct
+    - region [ref=e2775]:
+      - generic [ref=e2776]:
+        - generic [ref=e2777]:
+          - heading "Download OpenBot" [level=2] [ref=e2778]
+          - paragraph [ref=e2779]: Choose your platform. Run Codex, Claude, Gemini, Grok, OpenCode, Muse Code, Pi or your own model from one desktop app, and talk to your agents from your phone.
+        - generic [ref=e2780]:
+          - generic [ref=e2781]:
+            - generic [ref=e2782]: Available
+            - generic [ref=e2786]:
+              - heading "macOS" [level=3] [ref=e2787]
+              - paragraph [ref=e2788]: macOS 13+ · Apple silicon
+              - generic [ref=e2789]:
+                - link "Download for macOS" [ref=e2790] [cursor=pointer]:
+                  - /url: /download/macos/latest
+                - link "Download for Intel Mac" [ref=e2794] [cursor=pointer]:
+                  - /url: /download/macos/latest?arch=x64
+          - link "Available Windows Windows 10+ · x64 Download for Windows" [ref=e2797] [cursor=pointer]:
+            - /url: /download/windows/latest
+            - generic [ref=e2798]: Available
+            - generic [ref=e2802]:
+              - heading "Windows" [level=3] [ref=e2803]
+              - paragraph [ref=e2804]: Windows 10+ · x64
+              - generic [ref=e2805]: Download for Windows
+          - link "Available Linux x64 · AppImage Download for Linux" [ref=e2809] [cursor=pointer]:
+            - /url: /download/linux/latest
+            - generic [ref=e2810]: Available
+            - generic [ref=e2814]:
+              - heading "Linux" [level=3] [ref=e2815]
+              - paragraph [ref=e2816]: x64 · AppImage
+              - generic [ref=e2817]: Download for Linux
+        - generic [ref=e2821]:
+          - link "Available iPhone App Store · Connects to your computer Download on the App Store" [ref=e2822] [cursor=pointer]:
+            - /url: https://apps.apple.com/us/app/openbot-run/id6807024266
+            - generic [ref=e2823]: Available
+            - generic [ref=e2827]:
+              - heading "iPhone" [level=3] [ref=e2828]
+              - paragraph [ref=e2829]: App Store · Connects to your computer
+              - generic [ref=e2830]: Download on the App Store
+          - generic [ref=e2834]:
+            - generic [ref=e2835]: Available
+            - generic [ref=e2839]:
+              - heading "Android" [level=3] [ref=e2840]
+              - paragraph [ref=e2841]: Google Play · Connects to your computer
+              - generic [ref=e2842]:
+                - link "Get it on Google Play" [ref=e2843] [cursor=pointer]:
+                  - /url: https://play.google.com/store/apps/details?id=run.openbot.mobile
+                - link "Get the APK" [ref=e2847] [cursor=pointer]:
+                  - /url: /download/android/latest
+          - link "Available Chrome Chrome Web Store · Your agents beside any page Add to Chrome" [ref=e2850] [cursor=pointer]:
+            - /url: https://chromewebstore.google.com/detail/openbot/eggdpikcggoicfcfdpdihfkinajchpfj
+            - generic [ref=e2851]: Available
+            - generic [ref=e2855]:
+              - heading "Chrome" [level=3] [ref=e2856]
+              - paragraph [ref=e2857]: Chrome Web Store · Your agents beside any page
+              - generic [ref=e2858]: Add to Chrome
+        - paragraph [ref=e2862]:
+          - text: "System requirements and install steps:"
+          - link "macOS" [ref=e2863] [cursor=pointer]:
+            - /url: /download/macos
+          - link "Windows" [ref=e2864] [cursor=pointer]:
+            - /url: /download/windows
+          - link "Linux" [ref=e2865] [cursor=pointer]:
+            - /url: /download/linux
+          - generic [ref=e2866]:
+            - link "iPhone" [ref=e2867] [cursor=pointer]:
+              - /url: /download/ios
+            - link "Android" [ref=e2868] [cursor=pointer]:
+              - /url: /download/android
+    - region [ref=e2869]:
+      - generic [ref=e3201]:
+        - heading "Meet your first teammate" [level=2] [ref=e3202]
+        - paragraph [ref=e3203]: Run Codex, Claude, Gemini, Grok or your own model with the plans you already pay for, each with its own workspace and context. Your work stays on your computer.
+        - generic [ref=e3204]:
+          - link "Download OpenBot" [ref=e3205] [cursor=pointer]:
+            - /url: /download
+          - link "Contact" [ref=e3206] [cursor=pointer]:
+            - /url: /contact
+  - contentinfo [ref=e3207]:
+    - generic [ref=e3208]:
+      - generic [ref=e3209]:
+        - generic [ref=e3210]:
+          - link "OpenBot home" [ref=e3211] [cursor=pointer]:
+            - /url: /
+            - generic [ref=e3214]: OpenBot
+          - paragraph [ref=e3215]: Persistent AI teammates on your own computer. Run Codex, Claude, Gemini, Grok, Muse Code, Pi or your own model with the plans you already pay for.
+          - link "Download OpenBot" [ref=e3216] [cursor=pointer]:
+            - /url: /download
+          - generic [ref=e3220]:
+            - link "GitHub" [ref=e3221] [cursor=pointer]:
+              - /url: https://github.com/nightly-labs/openbot
+            - link "X" [ref=e3225] [cursor=pointer]:
+              - /url: https://x.com/OpenBot_
+            - link "Discord" [ref=e3229] [cursor=pointer]:
+              - /url: https://discord.openbot.run
+            - link "Threads" [ref=e3233] [cursor=pointer]:
+              - /url: https://www.threads.com/@openbot.run
+            - link "LinkedIn" [ref=e3237] [cursor=pointer]:
+              - /url: https://www.linkedin.com/company/openbot-si/
+            - link "Reddit" [ref=e3241] [cursor=pointer]:
+              - /url: https://www.reddit.com/r/OpenBot_/
+            - link "Instagram" [ref=e3245] [cursor=pointer]:
+              - /url: https://www.instagram.com/openbot.run/
+            - link "TikTok" [ref=e3249] [cursor=pointer]:
+              - /url: https://www.tiktok.com/@openbot.run
+            - link "Facebook" [ref=e3253] [cursor=pointer]:
+              - /url: https://www.facebook.com/profile.php?id=61595425259628
+        - navigation "Footer navigation" [ref=e3257]:
+          - generic [ref=e3258]:
+            - heading "Product" [level=2] [ref=e3259]
+            - list [ref=e3260]:
+              - listitem [ref=e3261]:
+                - link "Download" [ref=e3262] [cursor=pointer]:
+                  - /url: /download
+              - listitem [ref=e3263]:
+                - link "News" [ref=e3264] [cursor=pointer]:
+                  - /url: /news
+              - listitem [ref=e3265]:
+                - link "Guides" [ref=e3266] [cursor=pointer]:
+                  - /url: /guides
+              - listitem [ref=e3267]:
+                - link "Marketplace" [ref=e3268] [cursor=pointer]:
+                  - /url: /marketplace
+              - listitem [ref=e3269]:
+                - link "Changelog" [ref=e3270] [cursor=pointer]:
+                  - /url: /changelog
+              - listitem [ref=e3271]:
+                - link "Teams" [ref=e3272] [cursor=pointer]:
+                  - /url: /teams
+              - listitem [ref=e3273]:
+                - link "Pricing" [ref=e3274] [cursor=pointer]:
+                  - /url: /pricing
+              - listitem [ref=e3275]:
+                - link "Contact" [ref=e3276] [cursor=pointer]:
+                  - /url: /contact
+              - listitem [ref=e3277]:
+                - link "Brand" [ref=e3278] [cursor=pointer]:
+                  - /url: /brand
+              - listitem [ref=e3279]:
+                - link "Source code" [ref=e3280] [cursor=pointer]:
+                  - /url: https://github.com/nightly-labs/openbot
+              - listitem [ref=e3281]:
+                - link "License" [ref=e3282] [cursor=pointer]:
+                  - /url: https://github.com/nightly-labs/openbot/blob/main/LICENSE
+              - listitem [ref=e3283]:
+                - link "Privacy policy" [ref=e3284] [cursor=pointer]:
+                  - /url: /privacy-policy
+              - listitem [ref=e3285]:
+                - link "Terms" [ref=e3286] [cursor=pointer]:
+                  - /url: /terms
+              - listitem [ref=e3287]:
+                - link "Commercial license" [ref=e3288] [cursor=pointer]:
+                  - /url: /commercial-license
+              - listitem [ref=e3289]:
+                - link "DPA" [ref=e3290] [cursor=pointer]:
+                  - /url: /dpa
+              - listitem [ref=e3291]:
+                - link "CLA" [ref=e3292] [cursor=pointer]:
+                  - /url: /cla
+          - generic [ref=e3293]:
+            - heading "Resources" [level=2] [ref=e3294]
+            - list [ref=e3295]:
+              - listitem [ref=e3296]:
+                - link "Documentation" [ref=e3297] [cursor=pointer]:
+                  - /url: https://github.com/nightly-labs/openbot#readme
+              - listitem [ref=e3298]:
+                - link "Troubleshooting" [ref=e3299] [cursor=pointer]:
+                  - /url: https://github.com/nightly-labs/openbot/blob/main/docs/TROUBLESHOOTING.md
+              - listitem [ref=e3300]:
+                - link "Status" [ref=e3301] [cursor=pointer]:
+                  - /url: https://status.openbot.run
+              - listitem [ref=e3302]:
+                - link "Self-hosted server" [ref=e3303] [cursor=pointer]:
+                  - /url: https://github.com/nightly-labs/openbot/blob/main/docs/self-hosted-server.md
+              - listitem [ref=e3304]:
+                - link "Architecture" [ref=e3305] [cursor=pointer]:
+                  - /url: https://github.com/nightly-labs/openbot#architecture
+              - listitem [ref=e3306]:
+                - link "Contributing" [ref=e3307] [cursor=pointer]:
+                  - /url: https://github.com/nightly-labs/openbot/blob/main/CONTRIBUTING.md
+              - listitem [ref=e3308]:
+                - link "Codex" [ref=e3309] [cursor=pointer]:
+                  - /url: https://learn.chatgpt.com/docs/app-server
+              - listitem [ref=e3310]:
+                - link "Claude Code" [ref=e3311] [cursor=pointer]:
+                  - /url: https://code.claude.com/docs/en/overview
+              - listitem [ref=e3312]:
+                - link "Discord" [ref=e3313] [cursor=pointer]:
+                  - /url: https://discord.openbot.run
+          - generic [ref=e3314]:
+            - heading "Providers" [level=2] [ref=e3315]
+            - list [ref=e3316]:
+              - listitem [ref=e3317]:
+                - link "Claude Code" [ref=e3318] [cursor=pointer]:
+                  - /url: /providers/claude-code
+              - listitem [ref=e3319]:
+                - link "Codex" [ref=e3320] [cursor=pointer]:
+                  - /url: /providers/codex
+              - listitem [ref=e3321]:
+                - link "Gemini" [ref=e3322] [cursor=pointer]:
+                  - /url: /providers/gemini
+              - listitem [ref=e3323]:
+                - link "Grok" [ref=e3324] [cursor=pointer]:
+                  - /url: /providers/grok
+              - listitem [ref=e3325]:
+                - link "Cursor" [ref=e3326] [cursor=pointer]:
+                  - /url: /providers/cursor
+              - listitem [ref=e3327]:
+                - link "OpenCode" [ref=e3328] [cursor=pointer]:
+                  - /url: /providers/opencode
+              - listitem [ref=e3329]:
+                - link "Cline" [ref=e3330] [cursor=pointer]:
+                  - /url: /providers/cline
+              - listitem [ref=e3331]:
+                - link "Ollama and LM Studio" [ref=e3332] [cursor=pointer]:
+                  - /url: /providers/local-models
+              - listitem [ref=e3333]:
+                - link "All providers" [ref=e3334] [cursor=pointer]:
+                  - /url: /providers
+          - generic [ref=e3335]:
+            - heading "Compare" [level=2] [ref=e3336]
+            - list [ref=e3337]:
+              - listitem [ref=e3338]:
+                - link "OpenBot vs Grok Bot" [ref=e3339] [cursor=pointer]:
+                  - /url: /compare/grok-bot
+              - listitem [ref=e3340]:
+                - link "OpenBot vs Hermes Agent" [ref=e3341] [cursor=pointer]:
+                  - /url: /compare/hermes-agent
+              - listitem [ref=e3342]:
+                - link "OpenBot vs Muse" [ref=e3343] [cursor=pointer]:
+                  - /url: /compare/muse
+              - listitem [ref=e3344]:
+                - link "OpenBot vs OpenClaw" [ref=e3345] [cursor=pointer]:
+                  - /url: /compare/openclaw
+              - listitem [ref=e3346]:
+                - link "OpenBot vs Claude Cowork" [ref=e3347] [cursor=pointer]:
+                  - /url: /compare/claude-cowork
+              - listitem [ref=e3348]:
+                - link "OpenBot vs ChatGPT dots" [ref=e3349] [cursor=pointer]:
+                  - /url: /compare/chatgpt-dots
+              - listitem [ref=e3350]:
+                - link "OpenBot vs Manus" [ref=e3351] [cursor=pointer]:
+                  - /url: /compare/manus
+              - listitem [ref=e3352]:
+                - link "OpenBot vs Devin" [ref=e3353] [cursor=pointer]:
+                  - /url: /compare/devin
+              - listitem [ref=e3354]:
+                - link "OpenBot vs Paperclip" [ref=e3355] [cursor=pointer]:
+                  - /url: /compare/paperclip
+              - listitem [ref=e3356]:
+                - link "OpenBot vs Viktor" [ref=e3357] [cursor=pointer]:
+                  - /url: /compare/viktor
+              - listitem [ref=e3358]:
+                - link "OpenBot vs Instinct" [ref=e3359] [cursor=pointer]:
+                  - /url: /compare/instinct
+              - listitem [ref=e3360]:
+                - link "Best AI agent apps" [ref=e3361] [cursor=pointer]:
+                  - /url: /compare/best-ai-agent-apps
+              - listitem [ref=e3362]:
+                - link "All comparisons" [ref=e3363] [cursor=pointer]:
+                  - /url: /compare
+      - generic [ref=e3364]:
+        - paragraph [ref=e3365]: © 2026 Synthetify Labs, All rights reserved.
+        - generic [ref=e3366]:
+          - link "Available for macOS, Windows, Linux, iOS and Android" [ref=e3367] [cursor=pointer]:
+            - /url: /download
+          - paragraph [ref=e3369]:
+            - text: Made with
+            - img "love" [ref=e3370]
+            - text: in Poland

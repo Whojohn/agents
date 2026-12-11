@@ -1,12 +1,12 @@
 {
  "site_id": "C-kobalte-core-prod-2",
- "url": "https://mini-diarium.com",
+ "url": "https://openbot.run",
  "group": "C",
  "expected_tech": "@kobalte/core",
  "role": "production",
- "source": "https://github.com/fjrevoredo/mini-diarium",
- "sampling": "seeded-random(seed=20261211,key=@kobalte/core,draw=6)",
+ "source": "https://github.com/nightly-labs/openbot",
+ "sampling": "seeded-random(seed=20261211,key=@kobalte/core,draw=10)",
  "candidate_pool_size": "21",
  "pre_steps": null,
- "notes": "mini-diarium; GitHub repo fjrevoredo/mini-diarium (325 stars); root package.json depends on @kobalte/core; url from repo homepage field. A local-only journal with serious enc"
+ "notes": "openbot; 替换原 draw6 mini-diarium.com(改名通知页 rename_notice_page, 第3步测量后复核发现); draw7 solidtype library_docs_site, draw8 shadcn-admin-solid template_demo, draw9 http_502 依次剔除; 人工查看页面为真实产品落地页"
 }
