@@ -68,3 +68,7 @@ ok=true 才算合格；ok=false 的把 reasons 写进 order.csv 的 reject_reaso
 - react-router 不计（framework 模式专用包 @react-router/dev 仅 19,647,518/月，进不了前 10）。
 - 每类第 11 名为边界组，在 rankings.csv 中 rank=11、notes 以 boundary 开头：A=@angular/core，B=jss，C=@angular/material。
 - C 类口径：按下载量计入 headless 库；详见 logs/rankings.md。
+
+## Git 与第三方凭据（main agent 负责提交）
+抓取的第三方页面里可能嵌着对方的 API token（例如 2026-12-11 发现 A-preact-prod-1 的 HTML 里有 Mapbox access token，被 GitHub push protection 拦下）。
+每次提交前运行 `scripts/git_guard.sh`：用 `scripts/secret_scan.py` 扫 raw/（包括 .gz 解压后的内容），命中的文件写进 `raw/.gitignore`，只留在本地，不推送；文件内容本身不改，指标计算不受影响。
