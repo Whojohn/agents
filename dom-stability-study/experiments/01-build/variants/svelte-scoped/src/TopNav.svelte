@@ -9,7 +9,7 @@
 
 <header class="topnav">
   <a class="brand" href="#/">Acme</a>
-  <nav class="nav" aria-label="Main">
+  <nav class="nav" id="main-nav" aria-label="Main">
     <ul class="list">
       {#each links as l (l.href)}
         <li class="item">

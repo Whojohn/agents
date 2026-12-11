@@ -9,7 +9,7 @@ export default function TopNav() {
   return (
     <header className="flex h-14 items-center gap-6 bg-gray-800 px-4 text-gray-50">
       <a className="font-bold text-inherit no-underline" href="#/">Acme</a>
-      <nav className="flex-1" aria-label="Main">
+      <nav className="flex-1" id="main-nav" aria-label="Main">
         <ul className="m-0 flex list-none gap-4 p-0">
           {links.map((l) => (
             <li key={l.href} className="m-0">

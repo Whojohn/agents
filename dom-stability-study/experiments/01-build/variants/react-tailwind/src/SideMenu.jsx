@@ -8,8 +8,8 @@ const items = [
 
 export default function SideMenu() {
   return (
-    <aside className="w-50 border-r border-gray-200 bg-gray-50 py-4">
-      <nav className="block" aria-label="Sidebar">
+    <aside data-testid="sidemenu" className="w-50 border-r border-gray-200 bg-gray-50 py-4">
+      <nav className="block" id="side-nav" aria-label="Sidebar">
         <ul className="m-0 list-none p-0">
           {items.map((i) => (
             <li key={i.href} className="m-0">

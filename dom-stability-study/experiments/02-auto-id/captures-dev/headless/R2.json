@@ -1,0 +1,1325 @@
+{
+ "experiment": "02-auto-id",
+ "variant": "headless",
+ "mode": "dev",
+ "build": "B-base",
+ "region": "demo",
+ "render": "R2",
+ "captured_at": "2026-12-11T03:06:04.095Z",
+ "url": "http://localhost:5211/headless.html",
+ "errors": [],
+ "elements": [
+  {
+   "path": "body:nth-child(2)>div:nth-child(1)",
+   "tag": "div",
+   "id": "root",
+   "classes": [],
+   "attrs": {},
+   "text": "toggleaOpen menuABPA"
+  },
+  {
+   "path": "sec[dropdown]>button:nth-child(1)",
+   "tag": "button",
+   "id": "headlessui-listbox-button-_r_2_",
+   "classes": [],
+   "attrs": {
+    "type": "button",
+    "aria-haspopup": "listbox",
+    "aria-expanded": "false",
+    "data-headlessui-state": ""
+   },
+   "text": "a"
+  },
+  {
+   "path": "sec[menu]>button:nth-child(1)",
+   "tag": "button",
+   "id": "headlessui-menu-button-_r_8_",
+   "classes": [],
+   "attrs": {
+    "type": "button",
+    "aria-haspopup": "menu",
+    "aria-expanded": "false",
+    "data-headlessui-state": ""
+   },
+   "text": "Open menu"
+  },
+  {
+   "path": "sec[tabs]>div:nth-child(1)>div:nth-child(1)>button:nth-child(1)",
+   "tag": "button",
+   "id": "headlessui-tabs-tab-_r_c_",
+   "classes": [],
+   "attrs": {
+    "role": "tab",
+    "type": "button",
+    "aria-selected": "true",
+    "tabindex": "0",
+    "data-headlessui-state": "selected",
+    "data-selected": "",
+    "aria-controls": "headlessui-tabs-panel-_r_g_"
+   },
+   "text": "A"
+  },
+  {
+   "path": "sec[tabs]>div:nth-child(1)>div:nth-child(1)>button:nth-child(2)",
+   "tag": "button",
+   "id": "headlessui-tabs-tab-_r_e_",
+   "classes": [],
+   "attrs": {
+    "role": "tab",
+    "type": "button",
+    "aria-selected": "false",
+    "tabindex": "-1",
+    "data-headlessui-state": "",
+    "aria-controls": "headlessui-tabs-panel-_r_i_"
+   },
+   "text": "B"
+  },
+  {
+   "path": "sec[tabs]>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)",
+   "tag": "div",
+   "id": "headlessui-tabs-panel-_r_g_",
+   "classes": [],
+   "attrs": {
+    "role": "tabpanel",
+    "tabindex": "0",
+    "data-headlessui-state": "selected",
+    "data-selected": "",
+    "aria-labelledby": "headlessui-tabs-tab-_r_c_"
+   },
+   "text": "PA"
+  },
+  {
+   "path": "sec[tabs]>div:nth-child(1)>div:nth-child(2)>span:nth-child(2)",
+   "tag": "span",
+   "id": "headlessui-tabs-panel-_r_i_",
+   "classes": [],
+   "attrs": {
+    "aria-hidden": "true",
+    "role": "tabpanel",
+    "tabindex": "-1",
+    "aria-labelledby": "headlessui-tabs-tab-_r_e_",
+    "style": "position: fixed; top: 1px; left: 1px; width: 1px; height: 0px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; border-width: 0px;"
+   },
+   "text": ""
+  }
+ ],
+ "states": {
+  "init": {
+   "elements": [
+    {
+     "path": "body:nth-child(2)>div:nth-child(1)",
+     "tag": "div",
+     "id": "root",
+     "classes": [],
+     "attrs": {},
+     "text": "toggleaOpen menuABPA"
+    },
+    {
+     "path": "sec[dropdown]>button:nth-child(1)",
+     "tag": "button",
+     "id": "headlessui-listbox-button-_r_2_",
+     "classes": [],
+     "attrs": {
+      "type": "button",
+      "aria-haspopup": "listbox",
+      "aria-expanded": "false",
+      "data-headlessui-state": ""
+     },
+     "text": "a"
+    },
+    {
+     "path": "sec[menu]>button:nth-child(1)",
+     "tag": "button",
+     "id": "headlessui-menu-button-_r_8_",
+     "classes": [],
+     "attrs": {
+      "type": "button",
+      "aria-haspopup": "menu",
+      "aria-expanded": "false",
+      "data-headlessui-state": ""
+     },
+     "text": "Open menu"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(1)>button:nth-child(1)",
+     "tag": "button",
+     "id": "headlessui-tabs-tab-_r_c_",
+     "classes": [],
+     "attrs": {
+      "role": "tab",
+      "type": "button",
+      "aria-selected": "true",
+      "tabindex": "0",
+      "data-headlessui-state": "selected",
+      "data-selected": "",
+      "aria-controls": "headlessui-tabs-panel-_r_g_"
+     },
+     "text": "A"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(1)>button:nth-child(2)",
+     "tag": "button",
+     "id": "headlessui-tabs-tab-_r_e_",
+     "classes": [],
+     "attrs": {
+      "role": "tab",
+      "type": "button",
+      "aria-selected": "false",
+      "tabindex": "-1",
+      "data-headlessui-state": "",
+      "aria-controls": "headlessui-tabs-panel-_r_i_"
+     },
+     "text": "B"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)",
+     "tag": "div",
+     "id": "headlessui-tabs-panel-_r_g_",
+     "classes": [],
+     "attrs": {
+      "role": "tabpanel",
+      "tabindex": "0",
+      "data-headlessui-state": "selected",
+      "data-selected": "",
+      "aria-labelledby": "headlessui-tabs-tab-_r_c_"
+     },
+     "text": "PA"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(2)>span:nth-child(2)",
+     "tag": "span",
+     "id": "headlessui-tabs-panel-_r_i_",
+     "classes": [],
+     "attrs": {
+      "aria-hidden": "true",
+      "role": "tabpanel",
+      "tabindex": "-1",
+      "aria-labelledby": "headlessui-tabs-tab-_r_e_",
+      "style": "position: fixed; top: 1px; left: 1px; width: 1px; height: 0px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; border-width: 0px;"
+     },
+     "text": ""
+    }
+   ]
+  },
+  "remount0": {
+   "elements": [
+    {
+     "path": "body:nth-child(2)>div:nth-child(1)",
+     "tag": "div",
+     "id": "root",
+     "classes": [],
+     "attrs": {},
+     "text": "toggleaOpen menuABPA"
+    },
+    {
+     "path": "sec[dropdown]>button:nth-child(1)",
+     "tag": "button",
+     "id": "headlessui-listbox-button-_r_m_",
+     "classes": [],
+     "attrs": {
+      "type": "button",
+      "aria-haspopup": "listbox",
+      "aria-expanded": "false",
+      "data-headlessui-state": ""
+     },
+     "text": "a"
+    },
+    {
+     "path": "sec[menu]>button:nth-child(1)",
+     "tag": "button",
+     "id": "headlessui-menu-button-_r_s_",
+     "classes": [],
+     "attrs": {
+      "type": "button",
+      "aria-haspopup": "menu",
+      "aria-expanded": "false",
+      "data-headlessui-state": ""
+     },
+     "text": "Open menu"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(1)>button:nth-child(1)",
+     "tag": "button",
+     "id": "headlessui-tabs-tab-_r_10_",
+     "classes": [],
+     "attrs": {
+      "role": "tab",
+      "type": "button",
+      "aria-selected": "true",
+      "tabindex": "0",
+      "data-headlessui-state": "selected",
+      "data-selected": "",
+      "aria-controls": "headlessui-tabs-panel-_r_14_"
+     },
+     "text": "A"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(1)>button:nth-child(2)",
+     "tag": "button",
+     "id": "headlessui-tabs-tab-_r_12_",
+     "classes": [],
+     "attrs": {
+      "role": "tab",
+      "type": "button",
+      "aria-selected": "false",
+      "tabindex": "-1",
+      "data-headlessui-state": "",
+      "aria-controls": "headlessui-tabs-panel-_r_16_"
+     },
+     "text": "B"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)",
+     "tag": "div",
+     "id": "headlessui-tabs-panel-_r_14_",
+     "classes": [],
+     "attrs": {
+      "role": "tabpanel",
+      "tabindex": "0",
+      "data-headlessui-state": "selected",
+      "data-selected": "",
+      "aria-labelledby": "headlessui-tabs-tab-_r_10_"
+     },
+     "text": "PA"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(2)>span:nth-child(2)",
+     "tag": "span",
+     "id": "headlessui-tabs-panel-_r_16_",
+     "classes": [],
+     "attrs": {
+      "aria-hidden": "true",
+      "role": "tabpanel",
+      "tabindex": "-1",
+      "aria-labelledby": "headlessui-tabs-tab-_r_12_",
+      "style": "position: fixed; top: 1px; left: 1px; width: 1px; height: 0px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; border-width: 0px;"
+     },
+     "text": ""
+    }
+   ]
+  },
+  "dropdown-open1": {
+   "elements": [
+    {
+     "path": "body:nth-child(2)>div:nth-child(1)",
+     "tag": "div",
+     "id": "root",
+     "classes": [],
+     "attrs": {},
+     "text": "toggleaOpen menuABPA"
+    },
+    {
+     "path": "sec[dropdown]>button:nth-child(1)",
+     "tag": "button",
+     "id": "headlessui-listbox-button-_r_m_",
+     "classes": [],
+     "attrs": {
+      "type": "button",
+      "aria-haspopup": "listbox",
+      "aria-expanded": "true",
+      "data-headlessui-state": "open active hover",
+      "data-open": "",
+      "data-active": "",
+      "data-hover": "",
+      "aria-controls": "headlessui-listbox-options-_r_n_"
+     },
+     "text": "a"
+    },
+    {
+     "path": "sec[menu]>button:nth-child(1)",
+     "tag": "button",
+     "id": "headlessui-menu-button-_r_s_",
+     "classes": [],
+     "attrs": {
+      "type": "button",
+      "aria-haspopup": "menu",
+      "aria-expanded": "false",
+      "data-headlessui-state": ""
+     },
+     "text": "Open menu"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(1)>button:nth-child(1)",
+     "tag": "button",
+     "id": "headlessui-tabs-tab-_r_10_",
+     "classes": [],
+     "attrs": {
+      "role": "tab",
+      "type": "button",
+      "aria-selected": "true",
+      "tabindex": "0",
+      "data-headlessui-state": "selected",
+      "data-selected": "",
+      "aria-controls": "headlessui-tabs-panel-_r_14_"
+     },
+     "text": "A"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(1)>button:nth-child(2)",
+     "tag": "button",
+     "id": "headlessui-tabs-tab-_r_12_",
+     "classes": [],
+     "attrs": {
+      "role": "tab",
+      "type": "button",
+      "aria-selected": "false",
+      "tabindex": "-1",
+      "data-headlessui-state": "",
+      "aria-controls": "headlessui-tabs-panel-_r_16_"
+     },
+     "text": "B"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)",
+     "tag": "div",
+     "id": "headlessui-tabs-panel-_r_14_",
+     "classes": [],
+     "attrs": {
+      "role": "tabpanel",
+      "tabindex": "0",
+      "data-headlessui-state": "selected",
+      "data-selected": "",
+      "aria-labelledby": "headlessui-tabs-tab-_r_10_"
+     },
+     "text": "PA"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(2)>span:nth-child(2)",
+     "tag": "span",
+     "id": "headlessui-tabs-panel-_r_16_",
+     "classes": [],
+     "attrs": {
+      "aria-hidden": "true",
+      "role": "tabpanel",
+      "tabindex": "-1",
+      "aria-labelledby": "headlessui-tabs-tab-_r_12_",
+      "style": "position: fixed; top: 1px; left: 1px; width: 1px; height: 0px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; border-width: 0px;"
+     },
+     "text": ""
+    },
+    {
+     "path": "body:nth-child(2)>div:nth-child(3)",
+     "tag": "div",
+     "id": "headlessui-portal-root",
+     "classes": [],
+     "attrs": {},
+     "text": "AppleBanana"
+    },
+    {
+     "path": "body:nth-child(2)>div:nth-child(3)>div:nth-child(1)>div:nth-child(1)",
+     "tag": "div",
+     "id": "headlessui-listbox-options-_r_n_",
+     "classes": [],
+     "attrs": {
+      "tabindex": "0",
+      "data-floating-ui-focusable": "",
+      "data-anchor": "bottom center",
+      "aria-labelledby": "headlessui-listbox-button-_r_m_",
+      "aria-orientation": "vertical",
+      "role": "listbox",
+      "data-headlessui-state": "open",
+      "data-open": "",
+      "aria-activedescendant": "headlessui-listbox-option-_r_18_",
+      "style": "position: absolute; left: 0px; top: 50px; --button-width: 23.421875px; overflow: auto; max-width: 1280px; max-height: min(var(--anchor-max-height, 100vh), 670px);"
+     },
+     "text": "AppleBanana"
+    },
+    {
+     "path": "body:nth-child(2)>div:nth-child(3)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)",
+     "tag": "div",
+     "id": "headlessui-listbox-option-_r_18_",
+     "classes": [],
+     "attrs": {
+      "role": "option",
+      "tabindex": "-1",
+      "aria-selected": "true",
+      "data-headlessui-state": "active focus selected",
+      "data-selected": "",
+      "data-active": "",
+      "data-focus": ""
+     },
+     "text": "Apple"
+    },
+    {
+     "path": "body:nth-child(2)>div:nth-child(3)>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)",
+     "tag": "div",
+     "id": "headlessui-listbox-option-_r_19_",
+     "classes": [],
+     "attrs": {
+      "role": "option",
+      "tabindex": "-1",
+      "aria-selected": "false",
+      "data-headlessui-state": ""
+     },
+     "text": "Banana"
+    }
+   ]
+  },
+  "dropdown-closed1": {
+   "elements": [
+    {
+     "path": "body:nth-child(2)>div:nth-child(1)",
+     "tag": "div",
+     "id": "root",
+     "classes": [],
+     "attrs": {},
+     "text": "toggleaOpen menuABPA"
+    },
+    {
+     "path": "sec[dropdown]>button:nth-child(1)",
+     "tag": "button",
+     "id": "headlessui-listbox-button-_r_m_",
+     "classes": [],
+     "attrs": {
+      "type": "button",
+      "aria-haspopup": "listbox",
+      "aria-expanded": "false",
+      "data-headlessui-state": "hover focus",
+      "data-hover": "",
+      "data-focus": ""
+     },
+     "text": "a"
+    },
+    {
+     "path": "sec[menu]>button:nth-child(1)",
+     "tag": "button",
+     "id": "headlessui-menu-button-_r_s_",
+     "classes": [],
+     "attrs": {
+      "type": "button",
+      "aria-haspopup": "menu",
+      "aria-expanded": "false",
+      "data-headlessui-state": ""
+     },
+     "text": "Open menu"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(1)>button:nth-child(1)",
+     "tag": "button",
+     "id": "headlessui-tabs-tab-_r_10_",
+     "classes": [],
+     "attrs": {
+      "role": "tab",
+      "type": "button",
+      "aria-selected": "true",
+      "tabindex": "0",
+      "data-headlessui-state": "selected",
+      "data-selected": "",
+      "aria-controls": "headlessui-tabs-panel-_r_14_"
+     },
+     "text": "A"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(1)>button:nth-child(2)",
+     "tag": "button",
+     "id": "headlessui-tabs-tab-_r_12_",
+     "classes": [],
+     "attrs": {
+      "role": "tab",
+      "type": "button",
+      "aria-selected": "false",
+      "tabindex": "-1",
+      "data-headlessui-state": "",
+      "aria-controls": "headlessui-tabs-panel-_r_16_"
+     },
+     "text": "B"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)",
+     "tag": "div",
+     "id": "headlessui-tabs-panel-_r_14_",
+     "classes": [],
+     "attrs": {
+      "role": "tabpanel",
+      "tabindex": "0",
+      "data-headlessui-state": "selected",
+      "data-selected": "",
+      "aria-labelledby": "headlessui-tabs-tab-_r_10_"
+     },
+     "text": "PA"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(2)>span:nth-child(2)",
+     "tag": "span",
+     "id": "headlessui-tabs-panel-_r_16_",
+     "classes": [],
+     "attrs": {
+      "aria-hidden": "true",
+      "role": "tabpanel",
+      "tabindex": "-1",
+      "aria-labelledby": "headlessui-tabs-tab-_r_12_",
+      "style": "position: fixed; top: 1px; left: 1px; width: 1px; height: 0px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; border-width: 0px;"
+     },
+     "text": ""
+    }
+   ]
+  },
+  "dropdown-open2": {
+   "elements": [
+    {
+     "path": "body:nth-child(2)>div:nth-child(1)",
+     "tag": "div",
+     "id": "root",
+     "classes": [],
+     "attrs": {},
+     "text": "toggleaOpen menuABPA"
+    },
+    {
+     "path": "sec[dropdown]>button:nth-child(1)",
+     "tag": "button",
+     "id": "headlessui-listbox-button-_r_m_",
+     "classes": [],
+     "attrs": {
+      "type": "button",
+      "aria-haspopup": "listbox",
+      "aria-expanded": "true",
+      "data-headlessui-state": "open active hover",
+      "data-hover": "",
+      "data-open": "",
+      "data-active": "",
+      "aria-controls": "headlessui-listbox-options-_r_n_"
+     },
+     "text": "a"
+    },
+    {
+     "path": "sec[menu]>button:nth-child(1)",
+     "tag": "button",
+     "id": "headlessui-menu-button-_r_s_",
+     "classes": [],
+     "attrs": {
+      "type": "button",
+      "aria-haspopup": "menu",
+      "aria-expanded": "false",
+      "data-headlessui-state": ""
+     },
+     "text": "Open menu"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(1)>button:nth-child(1)",
+     "tag": "button",
+     "id": "headlessui-tabs-tab-_r_10_",
+     "classes": [],
+     "attrs": {
+      "role": "tab",
+      "type": "button",
+      "aria-selected": "true",
+      "tabindex": "0",
+      "data-headlessui-state": "selected",
+      "data-selected": "",
+      "aria-controls": "headlessui-tabs-panel-_r_14_"
+     },
+     "text": "A"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(1)>button:nth-child(2)",
+     "tag": "button",
+     "id": "headlessui-tabs-tab-_r_12_",
+     "classes": [],
+     "attrs": {
+      "role": "tab",
+      "type": "button",
+      "aria-selected": "false",
+      "tabindex": "-1",
+      "data-headlessui-state": "",
+      "aria-controls": "headlessui-tabs-panel-_r_16_"
+     },
+     "text": "B"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)",
+     "tag": "div",
+     "id": "headlessui-tabs-panel-_r_14_",
+     "classes": [],
+     "attrs": {
+      "role": "tabpanel",
+      "tabindex": "0",
+      "data-headlessui-state": "selected",
+      "data-selected": "",
+      "aria-labelledby": "headlessui-tabs-tab-_r_10_"
+     },
+     "text": "PA"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(2)>span:nth-child(2)",
+     "tag": "span",
+     "id": "headlessui-tabs-panel-_r_16_",
+     "classes": [],
+     "attrs": {
+      "aria-hidden": "true",
+      "role": "tabpanel",
+      "tabindex": "-1",
+      "aria-labelledby": "headlessui-tabs-tab-_r_12_",
+      "style": "position: fixed; top: 1px; left: 1px; width: 1px; height: 0px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; border-width: 0px;"
+     },
+     "text": ""
+    },
+    {
+     "path": "body:nth-child(2)>div:nth-child(3)",
+     "tag": "div",
+     "id": "headlessui-portal-root",
+     "classes": [],
+     "attrs": {},
+     "text": "AppleBanana"
+    },
+    {
+     "path": "body:nth-child(2)>div:nth-child(3)>div:nth-child(1)>div:nth-child(1)",
+     "tag": "div",
+     "id": "headlessui-listbox-options-_r_n_",
+     "classes": [],
+     "attrs": {
+      "tabindex": "0",
+      "data-floating-ui-focusable": "",
+      "data-anchor": "bottom center",
+      "aria-labelledby": "headlessui-listbox-button-_r_m_",
+      "aria-orientation": "vertical",
+      "role": "listbox",
+      "data-headlessui-state": "open",
+      "data-open": "",
+      "aria-activedescendant": "headlessui-listbox-option-_r_1a_",
+      "style": "position: absolute; left: 0px; top: 50px; --button-width: 23.421875px; overflow: auto; max-width: 1280px; max-height: min(var(--anchor-max-height, 100vh), 670px);"
+     },
+     "text": "AppleBanana"
+    },
+    {
+     "path": "body:nth-child(2)>div:nth-child(3)>div:nth-child(1)>div:nth-child(1)>div:nth-child(1)",
+     "tag": "div",
+     "id": "headlessui-listbox-option-_r_1a_",
+     "classes": [],
+     "attrs": {
+      "role": "option",
+      "tabindex": "-1",
+      "aria-selected": "true",
+      "data-headlessui-state": "active focus selected",
+      "data-selected": "",
+      "data-active": "",
+      "data-focus": ""
+     },
+     "text": "Apple"
+    },
+    {
+     "path": "body:nth-child(2)>div:nth-child(3)>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)",
+     "tag": "div",
+     "id": "headlessui-listbox-option-_r_1b_",
+     "classes": [],
+     "attrs": {
+      "role": "option",
+      "tabindex": "-1",
+      "aria-selected": "false",
+      "data-headlessui-state": ""
+     },
+     "text": "Banana"
+    }
+   ]
+  },
+  "menu-open1": {
+   "elements": [
+    {
+     "path": "body:nth-child(2)>div:nth-child(1)",
+     "tag": "div",
+     "id": "root",
+     "classes": [],
+     "attrs": {},
+     "text": "toggleaOpen menuABPA"
+    },
+    {
+     "path": "sec[dropdown]>button:nth-child(1)",
+     "tag": "button",
+     "id": "headlessui-listbox-button-_r_m_",
+     "classes": [],
+     "attrs": {
+      "type": "button",
+      "aria-haspopup": "listbox",
+      "aria-expanded": "false",
+      "data-headlessui-state": ""
+     },
+     "text": "a"
+    },
+    {
+     "path": "sec[menu]>button:nth-child(1)",
+     "tag": "button",
+     "id": "headlessui-menu-button-_r_s_",
+     "classes": [],
+     "attrs": {
+      "type": "button",
+      "aria-haspopup": "menu",
+      "aria-expanded": "true",
+      "data-headlessui-state": "open active hover",
+      "data-hover": "",
+      "data-open": "",
+      "data-active": "",
+      "aria-controls": "headlessui-menu-items-_r_t_"
+     },
+     "text": "Open menu"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(1)>button:nth-child(1)",
+     "tag": "button",
+     "id": "headlessui-tabs-tab-_r_10_",
+     "classes": [],
+     "attrs": {
+      "role": "tab",
+      "type": "button",
+      "aria-selected": "true",
+      "tabindex": "0",
+      "data-headlessui-state": "selected",
+      "data-selected": "",
+      "aria-controls": "headlessui-tabs-panel-_r_14_"
+     },
+     "text": "A"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(1)>button:nth-child(2)",
+     "tag": "button",
+     "id": "headlessui-tabs-tab-_r_12_",
+     "classes": [],
+     "attrs": {
+      "role": "tab",
+      "type": "button",
+      "aria-selected": "false",
+      "tabindex": "-1",
+      "data-headlessui-state": "",
+      "aria-controls": "headlessui-tabs-panel-_r_16_"
+     },
+     "text": "B"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)",
+     "tag": "div",
+     "id": "headlessui-tabs-panel-_r_14_",
+     "classes": [],
+     "attrs": {
+      "role": "tabpanel",
+      "tabindex": "0",
+      "data-headlessui-state": "selected",
+      "data-selected": "",
+      "aria-labelledby": "headlessui-tabs-tab-_r_10_"
+     },
+     "text": "PA"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(2)>span:nth-child(2)",
+     "tag": "span",
+     "id": "headlessui-tabs-panel-_r_16_",
+     "classes": [],
+     "attrs": {
+      "aria-hidden": "true",
+      "role": "tabpanel",
+      "tabindex": "-1",
+      "aria-labelledby": "headlessui-tabs-tab-_r_12_",
+      "style": "position: fixed; top: 1px; left: 1px; width: 1px; height: 0px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; border-width: 0px;"
+     },
+     "text": ""
+    },
+    {
+     "path": "body:nth-child(2)>div:nth-child(3)",
+     "tag": "div",
+     "id": "headlessui-portal-root",
+     "classes": [],
+     "attrs": {},
+     "text": "OneTwo"
+    },
+    {
+     "path": "body:nth-child(2)>div:nth-child(3)>div:nth-child(1)>div:nth-child(1)",
+     "tag": "div",
+     "id": "headlessui-menu-items-_r_t_",
+     "classes": [],
+     "attrs": {
+      "tabindex": "0",
+      "data-floating-ui-focusable": "",
+      "data-anchor": "bottom center",
+      "aria-labelledby": "headlessui-menu-button-_r_s_",
+      "role": "menu",
+      "data-headlessui-state": "open",
+      "data-open": "",
+      "style": "position: absolute; left: 23px; top: 71px; --button-width: 85.65625px; overflow: auto; max-width: 1280px; max-height: min(var(--anchor-max-height, 100vh), 649px);"
+     },
+     "text": "OneTwo"
+    },
+    {
+     "path": "body:nth-child(2)>div:nth-child(3)>div:nth-child(1)>div:nth-child(1)>a:nth-child(1)",
+     "tag": "a",
+     "id": "headlessui-menu-item-_r_1c_",
+     "classes": [],
+     "attrs": {
+      "href": "#1",
+      "role": "menuitem",
+      "tabindex": "-1",
+      "data-headlessui-state": ""
+     },
+     "text": "One"
+    },
+    {
+     "path": "body:nth-child(2)>div:nth-child(3)>div:nth-child(1)>div:nth-child(1)>a:nth-child(2)",
+     "tag": "a",
+     "id": "headlessui-menu-item-_r_1d_",
+     "classes": [],
+     "attrs": {
+      "href": "#2",
+      "role": "menuitem",
+      "tabindex": "-1",
+      "data-headlessui-state": ""
+     },
+     "text": "Two"
+    }
+   ]
+  },
+  "menu-closed1": {
+   "elements": [
+    {
+     "path": "body:nth-child(2)>div:nth-child(1)",
+     "tag": "div",
+     "id": "root",
+     "classes": [],
+     "attrs": {},
+     "text": "toggleaOpen menuABPA"
+    },
+    {
+     "path": "sec[dropdown]>button:nth-child(1)",
+     "tag": "button",
+     "id": "headlessui-listbox-button-_r_m_",
+     "classes": [],
+     "attrs": {
+      "type": "button",
+      "aria-haspopup": "listbox",
+      "aria-expanded": "false",
+      "data-headlessui-state": ""
+     },
+     "text": "a"
+    },
+    {
+     "path": "sec[menu]>button:nth-child(1)",
+     "tag": "button",
+     "id": "headlessui-menu-button-_r_s_",
+     "classes": [],
+     "attrs": {
+      "type": "button",
+      "aria-haspopup": "menu",
+      "aria-expanded": "false",
+      "data-headlessui-state": "hover focus",
+      "data-hover": "",
+      "data-focus": ""
+     },
+     "text": "Open menu"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(1)>button:nth-child(1)",
+     "tag": "button",
+     "id": "headlessui-tabs-tab-_r_10_",
+     "classes": [],
+     "attrs": {
+      "role": "tab",
+      "type": "button",
+      "aria-selected": "true",
+      "tabindex": "0",
+      "data-headlessui-state": "selected",
+      "data-selected": "",
+      "aria-controls": "headlessui-tabs-panel-_r_14_"
+     },
+     "text": "A"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(1)>button:nth-child(2)",
+     "tag": "button",
+     "id": "headlessui-tabs-tab-_r_12_",
+     "classes": [],
+     "attrs": {
+      "role": "tab",
+      "type": "button",
+      "aria-selected": "false",
+      "tabindex": "-1",
+      "data-headlessui-state": "",
+      "aria-controls": "headlessui-tabs-panel-_r_16_"
+     },
+     "text": "B"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)",
+     "tag": "div",
+     "id": "headlessui-tabs-panel-_r_14_",
+     "classes": [],
+     "attrs": {
+      "role": "tabpanel",
+      "tabindex": "0",
+      "data-headlessui-state": "selected",
+      "data-selected": "",
+      "aria-labelledby": "headlessui-tabs-tab-_r_10_"
+     },
+     "text": "PA"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(2)>span:nth-child(2)",
+     "tag": "span",
+     "id": "headlessui-tabs-panel-_r_16_",
+     "classes": [],
+     "attrs": {
+      "aria-hidden": "true",
+      "role": "tabpanel",
+      "tabindex": "-1",
+      "aria-labelledby": "headlessui-tabs-tab-_r_12_",
+      "style": "position: fixed; top: 1px; left: 1px; width: 1px; height: 0px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; border-width: 0px;"
+     },
+     "text": ""
+    }
+   ]
+  },
+  "menu-open2": {
+   "elements": [
+    {
+     "path": "body:nth-child(2)>div:nth-child(1)",
+     "tag": "div",
+     "id": "root",
+     "classes": [],
+     "attrs": {},
+     "text": "toggleaOpen menuABPA"
+    },
+    {
+     "path": "sec[dropdown]>button:nth-child(1)",
+     "tag": "button",
+     "id": "headlessui-listbox-button-_r_m_",
+     "classes": [],
+     "attrs": {
+      "type": "button",
+      "aria-haspopup": "listbox",
+      "aria-expanded": "false",
+      "data-headlessui-state": ""
+     },
+     "text": "a"
+    },
+    {
+     "path": "sec[menu]>button:nth-child(1)",
+     "tag": "button",
+     "id": "headlessui-menu-button-_r_s_",
+     "classes": [],
+     "attrs": {
+      "type": "button",
+      "aria-haspopup": "menu",
+      "aria-expanded": "true",
+      "data-headlessui-state": "open active hover",
+      "data-hover": "",
+      "data-open": "",
+      "data-active": "",
+      "aria-controls": "headlessui-menu-items-_r_t_"
+     },
+     "text": "Open menu"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(1)>button:nth-child(1)",
+     "tag": "button",
+     "id": "headlessui-tabs-tab-_r_10_",
+     "classes": [],
+     "attrs": {
+      "role": "tab",
+      "type": "button",
+      "aria-selected": "true",
+      "tabindex": "0",
+      "data-headlessui-state": "selected",
+      "data-selected": "",
+      "aria-controls": "headlessui-tabs-panel-_r_14_"
+     },
+     "text": "A"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(1)>button:nth-child(2)",
+     "tag": "button",
+     "id": "headlessui-tabs-tab-_r_12_",
+     "classes": [],
+     "attrs": {
+      "role": "tab",
+      "type": "button",
+      "aria-selected": "false",
+      "tabindex": "-1",
+      "data-headlessui-state": "",
+      "aria-controls": "headlessui-tabs-panel-_r_16_"
+     },
+     "text": "B"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)",
+     "tag": "div",
+     "id": "headlessui-tabs-panel-_r_14_",
+     "classes": [],
+     "attrs": {
+      "role": "tabpanel",
+      "tabindex": "0",
+      "data-headlessui-state": "selected",
+      "data-selected": "",
+      "aria-labelledby": "headlessui-tabs-tab-_r_10_"
+     },
+     "text": "PA"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(2)>span:nth-child(2)",
+     "tag": "span",
+     "id": "headlessui-tabs-panel-_r_16_",
+     "classes": [],
+     "attrs": {
+      "aria-hidden": "true",
+      "role": "tabpanel",
+      "tabindex": "-1",
+      "aria-labelledby": "headlessui-tabs-tab-_r_12_",
+      "style": "position: fixed; top: 1px; left: 1px; width: 1px; height: 0px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; border-width: 0px;"
+     },
+     "text": ""
+    },
+    {
+     "path": "body:nth-child(2)>div:nth-child(3)",
+     "tag": "div",
+     "id": "headlessui-portal-root",
+     "classes": [],
+     "attrs": {},
+     "text": "OneTwo"
+    },
+    {
+     "path": "body:nth-child(2)>div:nth-child(3)>div:nth-child(1)>div:nth-child(1)",
+     "tag": "div",
+     "id": "headlessui-menu-items-_r_t_",
+     "classes": [],
+     "attrs": {
+      "tabindex": "0",
+      "data-floating-ui-focusable": "",
+      "data-anchor": "bottom center",
+      "aria-labelledby": "headlessui-menu-button-_r_s_",
+      "role": "menu",
+      "data-headlessui-state": "open",
+      "data-open": "",
+      "style": "position: absolute; left: 23px; top: 71px; --button-width: 85.65625px; overflow: auto; max-width: 1280px; max-height: min(var(--anchor-max-height, 100vh), 649px);"
+     },
+     "text": "OneTwo"
+    },
+    {
+     "path": "body:nth-child(2)>div:nth-child(3)>div:nth-child(1)>div:nth-child(1)>a:nth-child(1)",
+     "tag": "a",
+     "id": "headlessui-menu-item-_r_1e_",
+     "classes": [],
+     "attrs": {
+      "href": "#1",
+      "role": "menuitem",
+      "tabindex": "-1",
+      "data-headlessui-state": ""
+     },
+     "text": "One"
+    },
+    {
+     "path": "body:nth-child(2)>div:nth-child(3)>div:nth-child(1)>div:nth-child(1)>a:nth-child(2)",
+     "tag": "a",
+     "id": "headlessui-menu-item-_r_1f_",
+     "classes": [],
+     "attrs": {
+      "href": "#2",
+      "role": "menuitem",
+      "tabindex": "-1",
+      "data-headlessui-state": ""
+     },
+     "text": "Two"
+    }
+   ]
+  },
+  "tabs-b": {
+   "elements": [
+    {
+     "path": "body:nth-child(2)>div:nth-child(1)",
+     "tag": "div",
+     "id": "root",
+     "classes": [],
+     "attrs": {},
+     "text": "toggleaOpen menuABPB"
+    },
+    {
+     "path": "sec[dropdown]>button:nth-child(1)",
+     "tag": "button",
+     "id": "headlessui-listbox-button-_r_m_",
+     "classes": [],
+     "attrs": {
+      "type": "button",
+      "aria-haspopup": "listbox",
+      "aria-expanded": "false",
+      "data-headlessui-state": ""
+     },
+     "text": "a"
+    },
+    {
+     "path": "sec[menu]>button:nth-child(1)",
+     "tag": "button",
+     "id": "headlessui-menu-button-_r_s_",
+     "classes": [],
+     "attrs": {
+      "type": "button",
+      "aria-haspopup": "menu",
+      "aria-expanded": "false",
+      "data-headlessui-state": ""
+     },
+     "text": "Open menu"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(1)>button:nth-child(1)",
+     "tag": "button",
+     "id": "headlessui-tabs-tab-_r_10_",
+     "classes": [],
+     "attrs": {
+      "role": "tab",
+      "type": "button",
+      "aria-selected": "false",
+      "tabindex": "-1",
+      "data-headlessui-state": "",
+      "aria-controls": "headlessui-tabs-panel-_r_14_"
+     },
+     "text": "A"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(1)>button:nth-child(2)",
+     "tag": "button",
+     "id": "headlessui-tabs-tab-_r_12_",
+     "classes": [],
+     "attrs": {
+      "role": "tab",
+      "type": "button",
+      "aria-selected": "true",
+      "tabindex": "0",
+      "data-headlessui-state": "selected hover",
+      "aria-controls": "headlessui-tabs-panel-_r_16_",
+      "data-hover": "",
+      "data-selected": ""
+     },
+     "text": "B"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(2)>span:nth-child(1)",
+     "tag": "span",
+     "id": "headlessui-tabs-panel-_r_14_",
+     "classes": [],
+     "attrs": {
+      "aria-hidden": "true",
+      "role": "tabpanel",
+      "aria-labelledby": "headlessui-tabs-tab-_r_10_",
+      "tabindex": "-1",
+      "style": "position: fixed; top: 1px; left: 1px; width: 1px; height: 0px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; border-width: 0px;"
+     },
+     "text": ""
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(2)>div:nth-child(2)",
+     "tag": "div",
+     "id": "headlessui-tabs-panel-_r_16_",
+     "classes": [],
+     "attrs": {
+      "role": "tabpanel",
+      "aria-labelledby": "headlessui-tabs-tab-_r_12_",
+      "tabindex": "0",
+      "data-headlessui-state": "selected",
+      "data-selected": ""
+     },
+     "text": "PB"
+    }
+   ]
+  },
+  "unmounted": {
+   "elements": [
+    {
+     "path": "body:nth-child(2)>div:nth-child(1)",
+     "tag": "div",
+     "id": "root",
+     "classes": [],
+     "attrs": {},
+     "text": "toggle"
+    }
+   ]
+  },
+  "remount": {
+   "elements": [
+    {
+     "path": "body:nth-child(2)>div:nth-child(1)",
+     "tag": "div",
+     "id": "root",
+     "classes": [],
+     "attrs": {},
+     "text": "toggleaOpen menuABPA"
+    },
+    {
+     "path": "sec[dropdown]>button:nth-child(1)",
+     "tag": "button",
+     "id": "headlessui-listbox-button-_r_1i_",
+     "classes": [],
+     "attrs": {
+      "type": "button",
+      "aria-haspopup": "listbox",
+      "aria-expanded": "false",
+      "data-headlessui-state": ""
+     },
+     "text": "a"
+    },
+    {
+     "path": "sec[menu]>button:nth-child(1)",
+     "tag": "button",
+     "id": "headlessui-menu-button-_r_1o_",
+     "classes": [],
+     "attrs": {
+      "type": "button",
+      "aria-haspopup": "menu",
+      "aria-expanded": "false",
+      "data-headlessui-state": ""
+     },
+     "text": "Open menu"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(1)>button:nth-child(1)",
+     "tag": "button",
+     "id": "headlessui-tabs-tab-_r_1s_",
+     "classes": [],
+     "attrs": {
+      "role": "tab",
+      "type": "button",
+      "aria-selected": "true",
+      "tabindex": "0",
+      "data-headlessui-state": "selected",
+      "data-selected": "",
+      "aria-controls": "headlessui-tabs-panel-_r_20_"
+     },
+     "text": "A"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(1)>button:nth-child(2)",
+     "tag": "button",
+     "id": "headlessui-tabs-tab-_r_1u_",
+     "classes": [],
+     "attrs": {
+      "role": "tab",
+      "type": "button",
+      "aria-selected": "false",
+      "tabindex": "-1",
+      "data-headlessui-state": "",
+      "aria-controls": "headlessui-tabs-panel-_r_22_"
+     },
+     "text": "B"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(2)>div:nth-child(1)",
+     "tag": "div",
+     "id": "headlessui-tabs-panel-_r_20_",
+     "classes": [],
+     "attrs": {
+      "role": "tabpanel",
+      "tabindex": "0",
+      "data-headlessui-state": "selected",
+      "data-selected": "",
+      "aria-labelledby": "headlessui-tabs-tab-_r_1s_"
+     },
+     "text": "PA"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(2)>span:nth-child(2)",
+     "tag": "span",
+     "id": "headlessui-tabs-panel-_r_22_",
+     "classes": [],
+     "attrs": {
+      "aria-hidden": "true",
+      "role": "tabpanel",
+      "tabindex": "-1",
+      "aria-labelledby": "headlessui-tabs-tab-_r_1u_",
+      "style": "position: fixed; top: 1px; left: 1px; width: 1px; height: 0px; padding: 0px; margin: -1px; overflow: hidden; clip: rect(0px, 0px, 0px, 0px); white-space: nowrap; border-width: 0px;"
+     },
+     "text": ""
+    }
+   ]
+  }
+ }
+}

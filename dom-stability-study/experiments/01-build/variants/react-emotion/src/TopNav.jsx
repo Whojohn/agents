@@ -53,7 +53,7 @@ export default function TopNav() {
   return (
     <Header>
       <Brand href="#/">Acme</Brand>
-      <Nav aria-label="Main">
+      <Nav id="main-nav" aria-label="Main">
         <List>
           {links.map((l) => (
             <Item key={l.href}>

@@ -4,8 +4,8 @@ EXCLUDE = {
  # ---- A
  "vite": "build tool / dev server, not a UI framework (it is a dependency of nearly every modern toolchain)",
  "@vitejs/plugin-react": "build plugin, not a framework",
- "react-router": "primarily a routing library (npm description: 'Declarative routing for React'); v7+ has a 'framework mode' but the npm package is still dominated by plain router usage; counted as part of React ecosystem, not a separate framework. BORDERLINE: would be #3 by downloads if included",
- "@tanstack/react-start": "built on @tanstack/react-router, npm description is 'Modern and scalable routing for React applications'; borderline full-stack framework; excluded under the 'mainly routing' rule. BORDERLINE: would be #6 by downloads if included, pushing @angular/core out of the top 10",
+ "@react-router/dev": "framework-mode dev package of react-router v7; 19,647,518 monthly downloads (window 2026-11-10..2026-12-09), would rank #13 in A (below @angular/core 37.4M and @sveltejs/kit 21.9M) even if counted as a framework, i.e. outside top 10; counted with react-router as routing lineage",
+ "react-router": "routing library (main-agent decision 2026-12-11: not counted); framework-mode-only package @react-router/dev has just 19.6M downloads (outside top 10 anyway). Original reason: primarily a routing library (npm description: 'Declarative routing for React'); v7+ has a 'framework mode' but the npm package is still dominated by plain router usage; counted as part of React ecosystem, not a separate framework. BORDERLINE: would be #3 by downloads if included",
  "react-native": "native (non-DOM) renderer; DOM locators not applicable",
  "@vue/compat": "migration build of vue (same repo vuejs/core), not a separate framework",
  "@lynx-js/react": "Lynx native/cross-platform renderer, not DOM-first and downloads tiny",
@@ -85,6 +85,7 @@ NOTES = {
  "@angular/core": "Monorepo angular/angular; downloads for @angular/core only.",
  "preact": "Downloads inflated by Next/Vite ecosystems (e.g. dependency of many libraries, preact/compat aliasing).",
  "lit": "Web component library; many dependents (lit-html consumers, Material Web, Shoelace, Ionic-free libs).",
+ "@tanstack/react-start": "Counted as meta-framework by main-agent decision (TanStack Start is the full-stack framework; @tanstack/react-router is the routing library; the npm description reuses router wording). Stars are for the whole TanStack/router monorepo (shared with Router).",
  "react": "Repo moved facebook/react -> react/react (GitHub redirect); stars are for react/react.",
  "@sveltejs/kit": "Monorepo sveltejs/kit.",
  "nuxt": "Monorepo nuxt/nuxt.",

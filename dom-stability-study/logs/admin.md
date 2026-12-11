@@ -10,28 +10,29 @@ topic:admin-template(863) / topic:admin-dashboard(7955) / topic:admin-panel(4045
 curl(-L, UA=Mozilla) + Playwright headless Chromium(scripts/admin/probe.js: 打开、等 4s、统计 nav/菜单/密码框/验证码元素、截图；有 pre_steps 则执行后再检测)。每个 demo 加载 2–4 次(含查看登录表单的 inputs.js/dbg.js)，站点间隔数秒；只读，未提交业务表单，未注册账号。
 所有入选站点的 pre_steps(含无 pre_steps 的)均实测进入主界面。
 
-## 入选(10)  pool 排名 / star
+## 入选(10，补测后更新：refine 入选，vue-manage-system 挤出)  pool 排名 / star
 1 vue-element-admin 90061 (pre_steps: 点登录，预填 admin/111111)
 2 AdminLTE 45722 (无登录；用 v4 demo，v3 也可用)
 3 tabler 42232 (无登录)
 5 ant-design-pro 39023 (无登录，preview.pro.ant.design)
+6 refine 36131 (补测后纳入；官方示例 https://example.admin.refine.dev/ ，Finefoods 应用，无需登录直接进 Dashboard；页内 Google Maps 报 BillingNotEnabled，不影响导航)
 8 filament 32699 (框架；登录页预填公开 demo 账号，pre_steps 点登录)
 9 react-admin 27019 (框架；Hint demo/demo，pre_steps 填写+登录)
 10 ngx-admin 25658 (demo 为主题选择页，pre_steps 点 Light 主题卡；注意直链 /pages/dashboard 服务端返回 404 后被 SPA 重定向)
 13 gentelella 21596 (无登录，preview.colorlib.com；该主机非 GitHub，属第三方预览站)
 15 vue-admin-template 20330 (与 vue-element-admin 同作者同系列；预填 admin/111111)
-17 vue-manage-system 19563 (无登录)
 附注：vue-element-admin / vue-admin-template 页面含 Carbon 广告脚本，动态内容可能影响 DOM 稳定性测量。
 
 ## 剔除（排名高于第10个入选者的）
-- 4 ruoyi-vue-pro 40928：全栈 Java 后端系统；README demo 域名实测跳到博客，无可用 admin 界面。
-- 6 refine 36131：框架，README 无独立 demo 链接，未实测。
+- 4 ruoyi-vue-pro 40928：全栈 Java 系统；初版误测旧域名，复核用 README 的 dashboard-vue3.yudao.iocoder.cn：预填 admin/admin123，但点登录后要求扫码关注公众号取验证，需真实账号，剔除。
+- (已更正) refine 初版被误剔，补测后可用，已入选。
 - 7 vue-vben-admin 33928：登录页有滑块验证码，剔除(未绕过)。
 - 11 gin-vue-admin 25168：图片验证码。
 - 12 eladmin 21879：图片验证码。
 - 14 vue-pure-admin 20793：登录有验证码输入框。
-- 16 yudao-cloud 19884：同 ruoyi-vue-pro 系列，未单独测，随其结论。
+- 16 yudao-cloud 19884：补测，README demo 为 dashboard-vue3 / dashboard-vben / dashboard .yudao.iocoder.cn；vue3 版同上需扫码验证，dashboard 版需账号密码或短信验证码且无预填，均剔除。
 - 未进池(非模板)：mall(85k，电商系统，非模板)、netdata/grafana/metabase/strapi/appsmith/redash/nocobase 等(监控/BI/CMS/低代码平台本体)。
+- 17 vue-manage-system 19563：demo 可用(无需登录)，但补测 refine 后落在前10之外，未入选(ADMIN.csv 状态 ok_not_selected)。
 - 18+ (vue-admin-better 等)：已凑满10个，未验证(ADMIN.csv 标 not_tested)。
 
 ## 用户举例
@@ -46,3 +47,10 @@ curl(-L, UA=Mozilla) + Playwright headless Chromium(scripts/admin/probe.js: 打�
 - 排名池由我按 README/描述人工判定，边界(框架类 filament/react-admin/refine 算入，服务端框架如 rails_admin/activeadmin 也算入但排名靠后)有主观性。
 - ngx-admin 的 pre_steps 是"选主题"而非登录，使用 selector nb-card:nth-of-type(3)。
 - 最后一轮没有对全部10站再整体复跑(避免超过每站加载次数上限)，用的是逐站实测结果。
+
+## 口径(补充)
+「框架自带的官方 demo 算 admin 模板」：react-admin、filament、refine 都按此口径进入池并按 star 参与排名；只要官方提供公开示例应用且可不绕过验证码进入主界面即合格。服务端框架(rails_admin、activeadmin 等)同口径入池但排名靠后。
+
+## 整体复跑(scripts/admin/replay.js，每站一次，站间隔4s，2026-12-11)
+全部 10 站执行 url + pre_steps 后均进入主界面(无密码框、有导航/菜单)：vue-element-admin→#/dashboard，adminlte，tabler，ant-design-pro→/dashboard/analysis，refine→Dashboard，filament→/，ngx-admin→/pages/dashboard?theme=default，gentelella，vue-admin-template→#/dashboard 均 PASS。
+react-admin 脚本启发式(nav 选择器)判 FAIL，但实际 URL 为 #/，页面文本含 Dashboard/Sales/Orders/Catalog 等侧边菜单，人工判定 PASS(MUI 抽屉无 nav 标签)。

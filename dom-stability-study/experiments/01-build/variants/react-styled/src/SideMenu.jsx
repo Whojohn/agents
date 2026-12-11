@@ -35,8 +35,8 @@ const Link = styled.a`
 
 export default function SideMenu() {
   return (
-    <Aside>
-      <Menu aria-label="Sidebar">
+    <Aside data-testid="sidemenu">
+      <Menu id="side-nav" aria-label="Sidebar">
         <List>
           {items.map((i) => (
             <Item key={i.href}>

@@ -4,7 +4,7 @@
   "mode": "dev",
   "build": "B1",
   "region": "nav",
-  "captured_at": "2026-12-11T03:03:49.256Z",
+  "captured_at": "2026-12-11T03:12:06.007Z",
   "url": "http://127.0.0.1:5112/",
   "elements": [
     {
@@ -34,7 +34,7 @@
     {
       "path": "body>div:nth-child(1)>div:nth-child(1)>header:nth-child(1)>nav:nth-child(2)",
       "tag": "nav",
-      "id": null,
+      "id": "main-nav",
       "classes": [
         "BxYKXW_nav"
       ],
@@ -174,14 +174,16 @@
       "classes": [
         "TOmqhW_sidemenu"
       ],
-      "attrs": {},
+      "attrs": {
+        "data-testid": "sidemenu"
+      },
       "text": "",
       "component": "SideMenu"
     },
     {
       "path": "body>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>aside:nth-child(1)>nav:nth-child(1)",
       "tag": "nav",
-      "id": null,
+      "id": "side-nav",
       "classes": [
         "TOmqhW_menu"
       ],
@@ -353,9 +355,9 @@
       "src/Content.module.css": "855c2fa5198597c1",
       "src/Footer.jsx": "728a8fc2acc8582b",
       "src/Footer.module.css": "6fed3e3774df51bf",
-      "src/SideMenu.jsx": "ccae5e66539d573e",
+      "src/SideMenu.jsx": "36234d3eae33e334",
       "src/SideMenu.module.css": "e981c8324f422265",
-      "src/TopNav.jsx": "bccc5ce15382c233",
+      "src/TopNav.jsx": "772853474fb683f6",
       "src/TopNav.module.css": "3a91fc8f84f437d9",
       "src/main.jsx": "7b158ded9d259a8a"
     },

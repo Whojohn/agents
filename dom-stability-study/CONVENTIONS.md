@@ -53,3 +53,18 @@ logs/                        各 agent 的运行日志/备注（<agent>.md）
 ```
 - path 用不含 class 的结构路径（tag + :nth-child），便于对齐；同时保留全部属性。
 - 对比时按 path 对齐，统计 id、class token、data-v-*、aria-* 的变化数量与变化率。
+
+## 资格检查脚本（第2步，所有选站 agent 一致）
+`node scripts/check_site.cjs <url> [<url>...]`：每个 URL 输出一行 JSON（status、final_url、title、challenge、login_wall、text_len、links、reasons、ok）。
+ok=true 才算合格；ok=false 的把 reasons 写进 order.csv 的 reject_reason。脚本判错的（例如明显是正常页面却被判 almost_empty_page），可以人工复核并在 reject_reason/notes 写明「人工复核：…」。
+**不要按技术栈检测结果筛选站点**（技术栈以第3步运行时检测为准，不一致的照实记录，不剔除）。
+
+## 第1步最终口径（main agent 决定，2026-12-11）
+- A：@tanstack/react-start 是全栈元框架（TanStack Router 才是路由库），计入，排第 6；react-router 不计（其 framework 模式的专用包 @react-router/dev 月下载 19.6M，也进不了前 10）。
+- 每类第 11 名作为「边界组」也抽样（不算前 10，单独标注）：A=@angular/core，B=jss，C=@angular/material。原因：边界附近的名次受口径影响大（上一条就把 Angular 挤出前 10），加一名让结论对口径不敏感，同时保留企业后台常见的 Angular。
+
+## 第1步最终口径（main agent 决定，2026-12-11）
+- A 前 10：react, next, preact, vue, jquery, @tanstack/react-start（计入元框架）, solid-js, astro, svelte, lit；@angular/core 为第 11（边界组）。
+- react-router 不计（framework 模式专用包 @react-router/dev 仅 19,647,518/月，进不了前 10）。
+- 每类第 11 名为边界组，在 rankings.csv 中 rank=11、notes 以 boundary 开头：A=@angular/core，B=jss，C=@angular/material。
+- C 类口径：按下载量计入 headless 库；详见 logs/rankings.md。

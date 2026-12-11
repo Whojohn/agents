@@ -4,7 +4,7 @@
   "mode": "prod",
   "build": "B2",
   "region": "nav",
-  "captured_at": "2026-12-11T02:56:45.973Z",
+  "captured_at": "2026-12-11T03:10:04.001Z",
   "url": "http://127.0.0.1:5103/",
   "elements": [
     {
@@ -36,7 +36,7 @@
     {
       "path": "body>div:nth-child(1)>div:nth-child(1)>header:nth-child(1)>nav:nth-child(2)",
       "tag": "nav",
-      "id": null,
+      "id": "main-nav",
       "classes": [
         "sc-dlnkXd",
         "drbtgx"
@@ -187,14 +187,16 @@
         "sc-iCoImS",
         "kavIbT"
       ],
-      "attrs": {},
+      "attrs": {
+        "data-testid": "sidemenu"
+      },
       "text": "",
       "component": "SideMenu"
     },
     {
       "path": "body>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>aside:nth-child(1)>nav:nth-child(1)",
       "tag": "nav",
-      "id": null,
+      "id": "side-nav",
       "classes": [
         "sc-fujAbj",
         "hSxDrN"
@@ -359,26 +361,28 @@
   },
   "meta": {
     "server": "vite preview --port 5103 --strictPort --host 127.0.0.1",
+    "build_root": "/home/user/agents/dom-stability-study/experiments/01-build/variants/react-styled",
+    "build_cwd": "/home/user/agents/dom-stability-study/experiments/01-build/variants/react-styled",
     "applied": [
       {
         "file": "src/TopNav.jsx",
         "from": "background-color: #1f2937;",
         "to": "background-color: #111827;",
-        "sha_before": "cd0068d4eef03f4b",
-        "sha_after": "11d6cfea562449fe"
+        "sha_before": "0adf9711afab9a83",
+        "sha_after": "a4b14cd946c82ad0"
       }
     ],
     "source_fingerprint": {
       "src/App.jsx": "87a9b009df48911c",
       "src/Content.jsx": "4a70851480ff34aa",
       "src/Footer.jsx": "ce733b0274ede07a",
-      "src/SideMenu.jsx": "9b270acd2fb6d0b7",
-      "src/TopNav.jsx": "11d6cfea562449fe",
+      "src/SideMenu.jsx": "e00cf359226ea66a",
+      "src/TopNav.jsx": "a4b14cd946c82ad0",
       "src/main.jsx": "7b158ded9d259a8a"
     },
     "dist_files": {
-      "assets/index-DSglLqFM.js": "157a8802a94da4b354266ebfae0875037b9330600b331375b85521c24d9d8c08",
-      "index.html": "9b1a455e740c83680971df8322df461823e19b1c43c6e897ecf4f65d5f44ed2a"
+      "assets/index-CvxKISth.js": "62f8c6b42a36bceb2d21291bc35aace0721282346ccecda60d4f25c804a8801c",
+      "index.html": "8f45deefe5c282bc6e1573dceeb61037c45f0d111a46a1620c075aac8f0a1bce"
     },
     "styleTagCount": 1,
     "consoleErrors": []

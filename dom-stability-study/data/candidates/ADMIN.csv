@@ -12,10 +12,10 @@ ColorlibHQ/AdminLTE,45722,2026-12-11T02:54:49Z,https://adminlte.io/themes/v4/,bo
 tabler/tabler,42232,2026-12-11T02:54:49Z,https://preview.tabler.io/,bootstrap5+vanilla-js,ok,,pool_rank=3; 无需登录；页面有促销横幅
 appsmithorg/appsmith,41357,2026-12-11T02:54:49Z,https://www.appsmith.com,,excluded,非后台模板/管理界面模板(监控、BI、低代码平台、电商系统、CMS、库、应用、与admin无关等),"Platform to build admin panels, internal tools, and dashboards. Integrates with "
 chatwoot/chatwoot,41262,2026-12-11T02:54:49Z,https://www.chatwoot.com/help-center,,excluded,非后台模板/管理界面模板(监控、BI、低代码平台、电商系统、CMS、库、应用、与admin无关等),"Open-source live-chat, email support, omni-channel desk. An alternative to Inter"
-YunaiV/ruoyi-vue-pro,40928,2026-12-11T02:54:49Z,https://doc.iocoder.cn/,vue3+element-plus (full-stack java system),rejected,full-stack Java 后端系统；README 里的 demo 域名 dashboard-vue3.iocoder.cn 实测跳转到博客 www.iocoder.cn，无可用 admin 界面,pool_rank=4; 未发现不登录/公开账号的可用 demo
+YunaiV/ruoyi-vue-pro,40928,2026-12-11T02:54:49Z,http://dashboard-vue3.yudao.iocoder.cn,vue3+element-plus (full-stack java system),rejected,README demo(dashboard-vue3.yudao.iocoder.cn)登录页预填 admin/admin123，但点登录后要求扫码关注公众号获取验证(需真实账号/微信)，剔除,pool_rank=4; 首轮误测了旧域名 dashboard-vue3.iocoder.cn(跳博客)，复核后改用 README 的 yudao 域名
 ant-design/ant-design-pro,39023,2026-12-11T02:54:49Z,https://preview.pro.ant.design/,react+antd(umi/max),ok,,pool_rank=5; 无需登录，自动落到 /dashboard/analysis
 glanceapp/glance,38582,2026-12-11T02:54:49Z,,,excluded,非后台模板/管理界面模板(监控、BI、低代码平台、电商系统、CMS、库、应用、与admin无关等),A self-hosted dashboard that puts all your feeds in one place
-refinedev/refine,36131,2026-12-11T02:54:49Z,https://refine.dev,react (framework),rejected,框架；README 无独立 demo 链接，homepage 为营销站，未发现可直接测试的公开 admin demo,pool_rank=6; 未实测
+refinedev/refine,36131,2026-12-11T02:54:49Z,https://example.admin.refine.dev/,"react+antd (framework, Finefoods example)",ok,,pool_rank=6; 框架官方示例应用(口径：框架自带官方 demo 算 admin 模板)；无需登录直接落到 Dashboard；页面内 Google Maps 因 BillingNotEnabled 报错，不影响菜单/导航
 vbenjs/vue-vben-admin,33928,2026-12-11T02:54:49Z,https://ele.vben.pro/,vue3+shadcn/element-plus/antdv,rejected,登录页含滑块验证码(请按住滑块拖动)，账号虽预填但无法不绕过验证码进入；www.vben.pro 仅停在 loading/登录；antdv.vben.pro 本环境隧道失败,pool_rank=7; 按规则不绕过验证码
 filamentphp/filament,32699,2026-12-11T02:54:49Z,https://demo.filamentphp.com/login,php+laravel+livewire+alpine+tailwind (framework),ok,,pool_rank=8; 框架(与 react-admin 同类)；登录页预填 admin@filamentphp.com 与公开 demo 密码，pre_steps 实测进入 /(Welcome)
 reflex-dev/reflex,29090,2026-12-11T02:54:49Z,https://reflex.dev,,excluded,非后台模板/管理界面模板(监控、BI、低代码平台、电商系统、CMS、库、应用、与admin无关等),🕸️ Web apps in pure Python 🐍
@@ -35,8 +35,8 @@ modood/Administrative-divisions-of-China,21032,2026-12-11T02:54:49Z,,,excluded,�
 pure-admin/vue-pure-admin,20793,2026-12-11T02:54:49Z,https://pure-admin.github.io/vue-pure-admin/,vue3+element-plus+tailwind,rejected,登录页含验证码输入框(验证码，预填 admin/admin123 但验证码为空),pool_rank=14; 
 PanJiaChen/vue-admin-template,20330,2026-12-11T02:54:49Z,https://panjiachen.github.io/vue-admin-template/,vue2+element-ui,ok,,pool_rank=15; 与 vue-element-admin 同作者同系列；登录页预填 admin/111111(页面写明 admin/any)，pre_steps 实测进入 #/dashboard；含 Carbon 广告
 ActivityWatch/activitywatch,20011,2026-12-11T02:54:49Z,https://activitywatch.net/,,excluded,非后台模板/管理界面模板(监控、BI、低代码平台、电商系统、CMS、库、应用、与admin无关等),"The best free and open-source automated time tracker. Cross-platform, extensible"
-YunaiV/yudao-cloud,19884,2026-12-11T02:54:49Z,https://cloud.iocoder.cn,java spring cloud + vue (full-stack),rejected,与 ruoyi-vue-pro 同系列的全栈后端系统，demo 同域名体系；未单独测试,pool_rank=16; 未实测，随 ruoyi-vue-pro 的结论
-lin-xin/vue-manage-system,19563,2026-12-11T02:54:49Z,https://lin-xin.github.io/example/vue-manage-system/,vue3+element-plus,ok,,pool_rank=17; 无需登录，直接落到 #/dashboard
+YunaiV/yudao-cloud,19884,2026-12-11T02:54:49Z,http://dashboard-vue3.yudao.iocoder.cn,java spring cloud + vue (full-stack),rejected,README 的 demo(dashboard-vue3.yudao.iocoder.cn / dashboard.yudao.iocoder.cn)实测：vue3 版预填 admin/admin123，但点登录后要求扫码关注公众号获取验证；dashboard 版为账号密码/短信验证码登录且无预填，均需真实账号/验证,pool_rank=16; 已单独实测
+lin-xin/vue-manage-system,19563,2026-12-11T02:54:49Z,https://lin-xin.github.io/example/vue-manage-system/,vue3+element-plus,ok_not_selected,,pool_rank=17; demo 可用(无需登录)，但补测 refine 后排在第10名之外，未入选
 plotly/plotly.py,18976,2026-12-11T02:54:49Z,https://plotly.com/python/,,excluded,非后台模板/管理界面模板(监控、BI、低代码平台、电商系统、CMS、库、应用、与admin无关等),The interactive graphing library for Python :sparkles:
 zxwk1998/vue-admin-better,18946,2026-12-11T02:54:49Z,https://vuejs-core.cn/shop-vite/?form=github,,not_tested,已凑满10个合格样本，未验证,pool_rank=18; 
 baidu/amis,18899,2026-12-11T02:54:49Z,https://baidu.github.io/amis/,,excluded,非后台模板/管理界面模板(监控、BI、低代码平台、电商系统、CMS、库、应用、与admin无关等),前端低代码框架，通过 JSON 配置就能生成各种页面。

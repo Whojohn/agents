@@ -4,7 +4,7 @@
   "mode": "prod",
   "build": "B1",
   "region": "nav",
-  "captured_at": "2026-12-11T02:57:42.249Z",
+  "captured_at": "2026-12-11T03:10:57.752Z",
   "url": "http://127.0.0.1:5109/",
   "elements": [
     {
@@ -42,7 +42,7 @@
     {
       "path": "body>div:nth-child(1)>div:nth-child(1)>header:nth-child(1)>nav:nth-child(2)",
       "tag": "nav",
-      "id": null,
+      "id": "main-nav",
       "classes": [
         "flex-1"
       ],
@@ -202,14 +202,16 @@
         "bg-gray-50",
         "py-4"
       ],
-      "attrs": {},
+      "attrs": {
+        "data-testid": "sidemenu"
+      },
       "text": "",
       "component": "SideMenu"
     },
     {
       "path": "body>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>aside:nth-child(1)>nav:nth-child(1)",
       "tag": "nav",
-      "id": null,
+      "id": "side-nav",
       "classes": [
         "block"
       ],
@@ -386,6 +388,8 @@
   },
   "meta": {
     "server": "vite preview --port 5109 --strictPort --host 127.0.0.1",
+    "build_root": "/home/user/agents/dom-stability-study/experiments/01-build/variants/react-tailwind",
+    "build_cwd": "/home/user/agents/dom-stability-study/experiments/01-build/variants/react-tailwind",
     "applied": [
       {
         "file": "src/Footer.jsx",
@@ -399,15 +403,15 @@
       "src/App.jsx": "6fc8bd1094c2fe23",
       "src/Content.jsx": "f553dadace339263",
       "src/Footer.jsx": "1cee2421d6f486b6",
-      "src/SideMenu.jsx": "e9bee5234b384af2",
-      "src/TopNav.jsx": "6a0047aab140c307",
+      "src/SideMenu.jsx": "228f4a8efc1de2a3",
+      "src/TopNav.jsx": "28a04370e6edebb4",
       "src/index.css": "42070e0b45bb201b",
       "src/main.jsx": "9751ec8fc9bc899d"
     },
     "dist_files": {
-      "assets/index-CyBDG0Ru.js": "2cfe45775dd2039a25c2614a4c3a59d4ded88ad824491de5b0cdd9483a49d8c5",
+      "assets/index-Cq6P1Bgl.js": "3961e058663108f0d9a4c2cc802a64909fdb6457e2fcf370e4648a348f0c2f48",
       "assets/index-D4A_Uyja.css": "75034412eef969211669a91ab1a1fef7d186005adb64ffc891287b8d708c79c2",
-      "index.html": "e4d0852dbae952860a09f8113ff6ef245e6d27ffc92f944ae25d16361fa166c6"
+      "index.html": "0dc88d5389358180d71446107832723fd5d7c264c7797f80dceca38c5c405f24"
     },
     "styleTagCount": 0,
     "consoleErrors": []

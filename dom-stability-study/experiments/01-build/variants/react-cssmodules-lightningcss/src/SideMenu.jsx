@@ -10,8 +10,8 @@ const items = [
 
 export default function SideMenu() {
   return (
-    <aside className={styles.sidemenu}>
-      <nav className={styles.menu} aria-label="Sidebar">
+    <aside data-testid="sidemenu" className={styles.sidemenu}>
+      <nav className={styles.menu} id="side-nav" aria-label="Sidebar">
         <ul className={styles.list}>
           {items.map((i) => (
             <li key={i.href} className={styles.item}>

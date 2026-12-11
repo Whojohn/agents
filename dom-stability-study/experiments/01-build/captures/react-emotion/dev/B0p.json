@@ -4,7 +4,7 @@
   "mode": "dev",
   "build": "B0p",
   "region": "nav",
-  "captured_at": "2026-12-11T02:57:12.405Z",
+  "captured_at": "2026-12-11T03:10:29.719Z",
   "url": "http://127.0.0.1:5104/",
   "elements": [
     {
@@ -34,7 +34,7 @@
     {
       "path": "body>div:nth-child(1)>div:nth-child(1)>header:nth-child(1)>nav:nth-child(2)",
       "tag": "nav",
-      "id": null,
+      "id": "main-nav",
       "classes": [
         "css-yp9swi"
       ],
@@ -173,14 +173,16 @@
       "classes": [
         "css-1mzgkfs"
       ],
-      "attrs": {},
+      "attrs": {
+        "data-testid": "sidemenu"
+      },
       "text": "",
       "component": "SideMenu"
     },
     {
       "path": "body>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>aside:nth-child(1)>nav:nth-child(1)",
       "tag": "nav",
-      "id": null,
+      "id": "side-nav",
       "classes": [
         "css-1i82ydo"
       ],
@@ -340,8 +342,8 @@
       "src/App.jsx": "dc38b79f83e4163e",
       "src/Content.jsx": "5c1f909d2a81e739",
       "src/Footer.jsx": "8dcf74298094517f",
-      "src/SideMenu.jsx": "42581171de423776",
-      "src/TopNav.jsx": "d95a07e9e4263872",
+      "src/SideMenu.jsx": "d494548a340c61d3",
+      "src/TopNav.jsx": "9f6bca1daedc13f8",
       "src/main.jsx": "7b158ded9d259a8a"
     },
     "styleTagCount": 23,

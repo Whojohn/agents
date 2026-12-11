@@ -9,8 +9,8 @@ const items = [
 </script>
 
 <template>
-  <aside class="sidemenu">
-    <nav class="menu" aria-label="Sidebar">
+  <aside data-testid="sidemenu" class="sidemenu">
+    <nav class="menu" id="side-nav" aria-label="Sidebar">
       <ul class="list">
         <li v-for="i in items" :key="i.href" class="item">
           <a :class="['link', { active: i.current }]" :href="i.href" :aria-current="i.current ? 'page' : undefined">{{ i.label }}</a>

@@ -4,7 +4,7 @@
   "mode": "prod",
   "build": "B3",
   "region": "nav",
-  "captured_at": "2026-12-11T02:56:48.079Z",
+  "captured_at": "2026-12-11T03:10:06.011Z",
   "url": "http://127.0.0.1:5103/",
   "elements": [
     {
@@ -36,7 +36,7 @@
     {
       "path": "body>div:nth-child(1)>div:nth-child(1)>header:nth-child(1)>nav:nth-child(2)",
       "tag": "nav",
-      "id": null,
+      "id": "main-nav",
       "classes": [
         "sc-hKFvXS",
         "cKIfBk"
@@ -187,14 +187,16 @@
         "sc-fujAbj",
         "imGsiJ"
       ],
-      "attrs": {},
+      "attrs": {
+        "data-testid": "sidemenu"
+      },
       "text": "",
       "component": "SideMenu"
     },
     {
       "path": "body>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>aside:nth-child(1)>nav:nth-child(1)",
       "tag": "nav",
-      "id": null,
+      "id": "side-nav",
       "classes": [
         "sc-pNXED",
         "cjORlW"
@@ -359,26 +361,28 @@
   },
   "meta": {
     "server": "vite preview --port 5103 --strictPort --host 127.0.0.1",
+    "build_root": "/home/user/agents/dom-stability-study/experiments/01-build/variants/react-styled",
+    "build_cwd": "/home/user/agents/dom-stability-study/experiments/01-build/variants/react-styled",
     "applied": [
       {
         "file": "src/TopNav.jsx",
         "from": "/* @@B3-INSERT@@ */",
         "to": "/* @@B3-INSERT@@ */\nexport const Badge = styled.span`\n  padding: 2px 6px;\n  border-radius: 9999px;\n  background-color: #fde68a;\n`;",
-        "sha_before": "cd0068d4eef03f4b",
-        "sha_after": "ab37ef682dee2ad5"
+        "sha_before": "0adf9711afab9a83",
+        "sha_after": "a50bd68992f3c768"
       }
     ],
     "source_fingerprint": {
       "src/App.jsx": "87a9b009df48911c",
       "src/Content.jsx": "4a70851480ff34aa",
       "src/Footer.jsx": "ce733b0274ede07a",
-      "src/SideMenu.jsx": "9b270acd2fb6d0b7",
-      "src/TopNav.jsx": "ab37ef682dee2ad5",
+      "src/SideMenu.jsx": "e00cf359226ea66a",
+      "src/TopNav.jsx": "a50bd68992f3c768",
       "src/main.jsx": "7b158ded9d259a8a"
     },
     "dist_files": {
-      "assets/index-DHvhwpCq.js": "f9bf943ea96aac9c8de5e92312b2c71347c349b855becc981b56fd0222d63bf2",
-      "index.html": "801aca95102f4795f9e351ff41004aba24e1449e278f9cdae339890f3e4a8a1e"
+      "assets/index-BFu2cASc.js": "fab8788c581bd3f8462b7eee2dbb2df72c98d2e30ed3a6489834dd3405d09000",
+      "index.html": "1f63caef012a3a0d2437cc4125f2367230dafd0093caa362b9d0d0aa0ea027b4"
     },
     "styleTagCount": 1,
     "consoleErrors": []

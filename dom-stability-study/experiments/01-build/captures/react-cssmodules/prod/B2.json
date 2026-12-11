@@ -4,7 +4,7 @@
   "mode": "prod",
   "build": "B2",
   "region": "nav",
-  "captured_at": "2026-12-11T02:55:58.735Z",
+  "captured_at": "2026-12-11T03:09:47.631Z",
   "url": "http://127.0.0.1:5101/",
   "elements": [
     {
@@ -34,7 +34,7 @@
     {
       "path": "body>div:nth-child(1)>div:nth-child(1)>header:nth-child(1)>nav:nth-child(2)",
       "tag": "nav",
-      "id": null,
+      "id": "main-nav",
       "classes": [
         "_nav_1srxv_15"
       ],
@@ -174,14 +174,16 @@
       "classes": [
         "_sidemenu_b76ci_1"
       ],
-      "attrs": {},
+      "attrs": {
+        "data-testid": "sidemenu"
+      },
       "text": "",
       "component": "SideMenu"
     },
     {
       "path": "body>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>aside:nth-child(1)>nav:nth-child(1)",
       "tag": "nav",
-      "id": null,
+      "id": "side-nav",
       "classes": [
         "_menu_b76ci_7"
       ],
@@ -335,6 +337,8 @@
   },
   "meta": {
     "server": "vite preview --port 5101 --strictPort --host 127.0.0.1",
+    "build_root": "/home/user/agents/dom-stability-study/experiments/01-build/variants/react-cssmodules",
+    "build_cwd": "/home/user/agents/dom-stability-study/experiments/01-build/variants/react-cssmodules",
     "applied": [
       {
         "file": "src/TopNav.module.css",
@@ -351,16 +355,16 @@
       "src/Content.module.css": "855c2fa5198597c1",
       "src/Footer.jsx": "728a8fc2acc8582b",
       "src/Footer.module.css": "16bfac716e4e3609",
-      "src/SideMenu.jsx": "ccae5e66539d573e",
+      "src/SideMenu.jsx": "36234d3eae33e334",
       "src/SideMenu.module.css": "e981c8324f422265",
-      "src/TopNav.jsx": "bccc5ce15382c233",
+      "src/TopNav.jsx": "772853474fb683f6",
       "src/TopNav.module.css": "bc642ff52978bae5",
       "src/main.jsx": "7b158ded9d259a8a"
     },
     "dist_files": {
+      "assets/index-CGT-Uddh.js": "84ab41d8a42da4adebeec248c803d7c746500127282d18b28d7dd5b392f9f2ea",
       "assets/index-Cp0uUdRd.css": "9df4b495891eea0a65501cc9fd7911f26c683e8014442d3bbf83611050bb11ce",
-      "assets/index-cC-Tzgcq.js": "c8f1be530caed005747269292074e3f72487ce0275c84e582cbc41cfb894a429",
-      "index.html": "c19c88e89c72c123153568a900eded836ac39f1e7ce3a757f5ec7766a107ad5b"
+      "index.html": "a9b43878c2594ac625d57813b1454ec7c849d6794beeb9b57ab70bcf3da84582"
     },
     "styleTagCount": 0,
     "consoleErrors": []

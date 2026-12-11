@@ -41,19 +41,28 @@ export async function applyState(variant, state) {
       fs.copyFileSync(path.join(vdir, f), snap);
     }
   }
-  // 2. restore pristine
-  for (const f of touched) fs.copyFileSync(path.join(pristineDir, f), path.join(vdir, f));
+  // 2. restore pristine -- only rewrite files whose content differs, so that a running dev
+  //    server's file watcher sees exactly the files that really change (matters for live HMR).
+  const restored = [];
+  for (const f of touched) {
+    const want = fs.readFileSync(path.join(pristineDir, f), 'utf8');
+    const fp = path.join(vdir, f);
+    if (fs.readFileSync(fp, 'utf8') !== want) {
+      fs.writeFileSync(fp, want);
+      restored.push(f);
+    }
+  }
   // 3. apply patches of the requested state
   const list = state === 'B0' || state === 'B0p' ? [] : patches[state];
   if (!list) throw new Error(`variant ${variant} has no patches for state ${state}`);
   const applied = [];
   for (const p of list) {
     const fp = path.join(vdir, p.file);
-    const src = fs.readFileSync(fp, 'utf8');
+    const src = fs.readFileSync(path.join(pristineDir, p.file), 'utf8');
     const n = src.split(p.from).length - 1;
     if (n !== 1) throw new Error(`${variant}/${p.file}: expected exactly 1 occurrence of ${JSON.stringify(p.from)}, found ${n}`);
     const out = src.replace(p.from, p.to);
-    fs.writeFileSync(fp, out);
+    if (fs.readFileSync(fp, 'utf8') !== out) fs.writeFileSync(fp, out);
     applied.push({ file: p.file, from: p.from, to: p.to, sha_before: sha(src), sha_after: sha(out) });
   }
   fs.writeFileSync(stateFile, state + '\n');
@@ -70,7 +79,7 @@ export async function applyState(variant, state) {
   const fingerprint = Object.fromEntries(
     srcFiles.sort().map((p) => [path.relative(vdir, p), sha(fs.readFileSync(p))]),
   );
-  return { variant, state, applied, source_fingerprint: fingerprint };
+  return { variant, state, restored, applied, source_fingerprint: fingerprint };
 }
 
 if (process.argv[1] && fileURLToPath(import.meta.url) === path.resolve(process.argv[1])) {

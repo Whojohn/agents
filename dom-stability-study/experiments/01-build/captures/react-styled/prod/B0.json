@@ -4,7 +4,7 @@
   "mode": "prod",
   "build": "B0",
   "region": "nav",
-  "captured_at": "2026-12-11T02:56:39.698Z",
+  "captured_at": "2026-12-11T03:09:57.764Z",
   "url": "http://127.0.0.1:5103/",
   "elements": [
     {
@@ -36,7 +36,7 @@
     {
       "path": "body>div:nth-child(1)>div:nth-child(1)>header:nth-child(1)>nav:nth-child(2)",
       "tag": "nav",
-      "id": null,
+      "id": "main-nav",
       "classes": [
         "sc-dlnkXd",
         "drbtgx"
@@ -187,14 +187,16 @@
         "sc-iCoImS",
         "kavIbT"
       ],
-      "attrs": {},
+      "attrs": {
+        "data-testid": "sidemenu"
+      },
       "text": "",
       "component": "SideMenu"
     },
     {
       "path": "body>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>aside:nth-child(1)>nav:nth-child(1)",
       "tag": "nav",
-      "id": null,
+      "id": "side-nav",
       "classes": [
         "sc-fujAbj",
         "hSxDrN"
@@ -359,18 +361,20 @@
   },
   "meta": {
     "server": "vite preview --port 5103 --strictPort --host 127.0.0.1",
+    "build_root": "/home/user/agents/dom-stability-study/experiments/01-build/variants/react-styled",
+    "build_cwd": "/home/user/agents/dom-stability-study/experiments/01-build/variants/react-styled",
     "applied": [],
     "source_fingerprint": {
       "src/App.jsx": "87a9b009df48911c",
       "src/Content.jsx": "4a70851480ff34aa",
       "src/Footer.jsx": "ce733b0274ede07a",
-      "src/SideMenu.jsx": "9b270acd2fb6d0b7",
-      "src/TopNav.jsx": "cd0068d4eef03f4b",
+      "src/SideMenu.jsx": "e00cf359226ea66a",
+      "src/TopNav.jsx": "0adf9711afab9a83",
       "src/main.jsx": "7b158ded9d259a8a"
     },
     "dist_files": {
-      "assets/index-DlamUg7Z.js": "51703103125fabbf60b51ac2a627b643092fe8b9476bf5066fb645459ad1aed3",
-      "index.html": "996611cd9fcddccae984a17608a1188d94debc04367fbe7594b33600c358aaea"
+      "assets/index-jRmg9Rsz.js": "b95d068af5b8434181659f72b6704a969353df1172ae019393cd880f3e78c510",
+      "index.html": "519c4ce8b1174c169c6ff2add9d374557dcd60ec21aef69aecc3c8f887a3950e"
     },
     "styleTagCount": 1,
     "consoleErrors": []

@@ -8,8 +8,8 @@
   ];
 </script>
 
-<aside class="sidemenu">
-  <nav class="menu" aria-label="Sidebar">
+<aside data-testid="sidemenu" class="sidemenu">
+  <nav class="menu" id="side-nav" aria-label="Sidebar">
     <ul class="list">
       {#each items as i (i.href)}
         <li class="item">

@@ -4,7 +4,7 @@
   "mode": "prod",
   "build": "B3",
   "region": "nav",
-  "captured_at": "2026-12-11T02:57:08.339Z",
+  "captured_at": "2026-12-11T03:10:25.851Z",
   "url": "http://127.0.0.1:5105/",
   "elements": [
     {
@@ -34,7 +34,7 @@
     {
       "path": "body>div:nth-child(1)>div:nth-child(1)>header:nth-child(1)>nav:nth-child(2)",
       "tag": "nav",
-      "id": null,
+      "id": "main-nav",
       "classes": [
         "css-yp9swi"
       ],
@@ -173,14 +173,16 @@
       "classes": [
         "css-1mzgkfs"
       ],
-      "attrs": {},
+      "attrs": {
+        "data-testid": "sidemenu"
+      },
       "text": "",
       "component": "SideMenu"
     },
     {
       "path": "body>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>aside:nth-child(1)>nav:nth-child(1)",
       "tag": "nav",
-      "id": null,
+      "id": "side-nav",
       "classes": [
         "css-1i82ydo"
       ],
@@ -333,26 +335,28 @@
   },
   "meta": {
     "server": "vite preview --port 5105 --strictPort --host 127.0.0.1",
+    "build_root": "/home/user/agents/dom-stability-study/experiments/01-build/variants/react-emotion",
+    "build_cwd": "/home/user/agents/dom-stability-study/experiments/01-build/variants/react-emotion",
     "applied": [
       {
         "file": "src/TopNav.jsx",
         "from": "/* @@B3-INSERT@@ */",
         "to": "/* @@B3-INSERT@@ */\nexport const Badge = styled.span`\n  padding: 2px 6px;\n  border-radius: 9999px;\n  background-color: #fde68a;\n`;",
-        "sha_before": "d95a07e9e4263872",
-        "sha_after": "5a1f11ae98967e25"
+        "sha_before": "9f6bca1daedc13f8",
+        "sha_after": "17094924a39d9cc1"
       }
     ],
     "source_fingerprint": {
       "src/App.jsx": "dc38b79f83e4163e",
       "src/Content.jsx": "5c1f909d2a81e739",
       "src/Footer.jsx": "8dcf74298094517f",
-      "src/SideMenu.jsx": "42581171de423776",
-      "src/TopNav.jsx": "5a1f11ae98967e25",
+      "src/SideMenu.jsx": "d494548a340c61d3",
+      "src/TopNav.jsx": "17094924a39d9cc1",
       "src/main.jsx": "7b158ded9d259a8a"
     },
     "dist_files": {
-      "assets/index-B7-JCJmZ.js": "2745472115c99e79364ff3b98dc2982f2964576633b764dc5f4aa85bafd94de7",
-      "index.html": "e0ecebedb9725b783c7f722c237facbbcf27a9f941ff6800993f09837405a615"
+      "assets/index-BTeB6prV.js": "f1f5b4dbff966d27b89bc8ea67e0870edc7bf4578d1f1d977a0d12e749b3fc7c",
+      "index.html": "ba15ba65b1bf516be916738ed228b2014d91862b57ab12ada0b5b4766d02654a"
     },
     "styleTagCount": 1,
     "consoleErrors": []

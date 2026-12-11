@@ -10,7 +10,7 @@ const links = [
 <template>
   <header class="topnav">
     <a class="brand" href="#/">Acme</a>
-    <nav class="nav" aria-label="Main">
+    <nav class="nav" id="main-nav" aria-label="Main">
       <ul class="list">
         <li v-for="l in links" :key="l.href" class="item">
           <a :class="['link', { current: l.current }]" :href="l.href" :aria-current="l.current ? 'page' : undefined">{{ l.label }}</a>

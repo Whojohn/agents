@@ -12,6 +12,7 @@ ADD_REASON = {
  "@headlessui/vue": "Vue port of Headless UI (sibling of user's @headlessui/react, different DOM output); 15.2M",
  "reka-ui": "Vue headless primitives (ex radix-vue), base of shadcn-vue and @nuxt/ui; in task's omission list; 14.8M",
 }
+ADD_REASON["@tanstack/react-start"] = "main-agent decision: full-stack meta-framework (Router is the routing lib); 67.0M downloads"
 DEFAULT_ADD = "checked as possible omission (task list / npm search / GitHub topic search)"
 def stars(repo):
     if not repo: return "NA", "NA", "no GitHub repository in npm registry"
@@ -45,6 +46,6 @@ out.sort(key=lambda r: (r["category"], order.get(r["status"], 2), r["rank"] if r
 with open(f"{ROOT}/data/rankings_all.csv", "w", newline="", encoding="utf-8") as f:
     w = csv.DictWriter(f, HDR + ["status"]); w.writeheader(); w.writerows(out)
 with open(f"{ROOT}/data/rankings.csv", "w", newline="", encoding="utf-8") as f:
-    w = csv.DictWriter(f, HDR, extrasaction="ignore"); w.writeheader(); w.writerows([r for r in out if r["status"] == "top10"])
+    w = csv.DictWriter(f, HDR, extrasaction="ignore"); w.writeheader(); w.writerows([r for r in out if r["status"] == "top10"] + [dict(r, notes=("boundary (rank 11, not in top 10; main-agent boundary group) | " + r["notes"])) for r in out if r["rank"] == 11 and r["status"] == "not_top10"])
 for r in out:
-    if r["status"] == "top10": print(r["category"], r["rank"], r["package"], r["downloads_last_month"], r["stars"], r["star_source"][:12], r["github_repo"])
+    if r["status"] == "top10" or r["rank"] == 11: print(r["category"], r["rank"], r["package"], r["downloads_last_month"], r["stars"], r["star_source"][:12], r["github_repo"])

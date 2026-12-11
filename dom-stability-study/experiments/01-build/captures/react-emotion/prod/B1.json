@@ -4,7 +4,7 @@
   "mode": "prod",
   "build": "B1",
   "region": "nav",
-  "captured_at": "2026-12-11T02:57:04.198Z",
+  "captured_at": "2026-12-11T03:10:21.732Z",
   "url": "http://127.0.0.1:5105/",
   "elements": [
     {
@@ -34,7 +34,7 @@
     {
       "path": "body>div:nth-child(1)>div:nth-child(1)>header:nth-child(1)>nav:nth-child(2)",
       "tag": "nav",
-      "id": null,
+      "id": "main-nav",
       "classes": [
         "css-yp9swi"
       ],
@@ -173,14 +173,16 @@
       "classes": [
         "css-1mzgkfs"
       ],
-      "attrs": {},
+      "attrs": {
+        "data-testid": "sidemenu"
+      },
       "text": "",
       "component": "SideMenu"
     },
     {
       "path": "body>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>aside:nth-child(1)>nav:nth-child(1)",
       "tag": "nav",
-      "id": null,
+      "id": "side-nav",
       "classes": [
         "css-1i82ydo"
       ],
@@ -333,6 +335,8 @@
   },
   "meta": {
     "server": "vite preview --port 5105 --strictPort --host 127.0.0.1",
+    "build_root": "/home/user/agents/dom-stability-study/experiments/01-build/variants/react-emotion",
+    "build_cwd": "/home/user/agents/dom-stability-study/experiments/01-build/variants/react-emotion",
     "applied": [
       {
         "file": "src/Footer.jsx",
@@ -346,13 +350,13 @@
       "src/App.jsx": "dc38b79f83e4163e",
       "src/Content.jsx": "5c1f909d2a81e739",
       "src/Footer.jsx": "d2c399b60df6b933",
-      "src/SideMenu.jsx": "42581171de423776",
-      "src/TopNav.jsx": "d95a07e9e4263872",
+      "src/SideMenu.jsx": "d494548a340c61d3",
+      "src/TopNav.jsx": "9f6bca1daedc13f8",
       "src/main.jsx": "7b158ded9d259a8a"
     },
     "dist_files": {
-      "assets/index-BFC3iMgt.js": "b760b2430ae6e2e69e58cca4504d9edc6cc1daab3fdcffda7055428062124270",
-      "index.html": "29b1905977d8d79735420b4a563c31e78812c5eaccf28b7e43e46a16b7391d30"
+      "assets/index-B7s8j9Mi.js": "35d47d2e3cd061e7b242f00dce140eb3d3892f3f49dcc07dd9a22c144429397d",
+      "index.html": "e4a6c30d4d1f5739dafe72af78b784d2ef9eac15e523af7829b1ca08d862d08c"
     },
     "styleTagCount": 1,
     "consoleErrors": []

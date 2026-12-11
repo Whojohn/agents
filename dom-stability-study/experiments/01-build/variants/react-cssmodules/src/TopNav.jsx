@@ -11,7 +11,7 @@ export default function TopNav() {
   return (
     <header className={styles.topnav}>
       <a className={styles.brand} href="#/">Acme</a>
-      <nav className={styles.nav} aria-label="Main">
+      <nav className={styles.nav} id="main-nav" aria-label="Main">
         <ul className={styles.list}>
           {links.map((l) => (
             <li key={l.href} className={styles.item}>

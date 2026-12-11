@@ -1,0 +1,947 @@
+{
+ "experiment": "02-auto-id",
+ "variant": "useid",
+ "mode": "dev",
+ "build": "B-pre",
+ "region": "demo",
+ "render": "R3",
+ "captured_at": "2026-12-11T03:06:25.003Z",
+ "url": "http://localhost:5212/useid.html",
+ "errors": [],
+ "elements": [
+  {
+   "path": "body:nth-child(2)>div:nth-child(1)",
+   "tag": "div",
+   "id": "root",
+   "classes": [],
+   "attrs": {},
+   "text": "togglePreFruitabFruitabMenuTab 0Tab 1Pan"
+  },
+  {
+   "path": "sec[pre]>div:nth-child(1)>label:nth-child(1)",
+   "tag": "label",
+   "id": null,
+   "classes": [],
+   "attrs": {
+    "for": "_r_0_"
+   },
+   "text": "Pre"
+  },
+  {
+   "path": "sec[pre]>div:nth-child(1)>input:nth-child(2)",
+   "tag": "input",
+   "id": "_r_0_",
+   "classes": [],
+   "attrs": {},
+   "text": ""
+  },
+  {
+   "path": "sec[pre]>div:nth-child(2)>label:nth-child(1)",
+   "tag": "label",
+   "id": null,
+   "classes": [],
+   "attrs": {
+    "for": "_r_1_"
+   },
+   "text": "Fruit"
+  },
+  {
+   "path": "sec[pre]>div:nth-child(2)>select:nth-child(2)",
+   "tag": "select",
+   "id": "_r_1_",
+   "classes": [],
+   "attrs": {},
+   "text": "ab"
+  },
+  {
+   "path": "sec[dropdown]>div:nth-child(1)>label:nth-child(1)",
+   "tag": "label",
+   "id": null,
+   "classes": [],
+   "attrs": {
+    "for": "_r_2_"
+   },
+   "text": "Fruit"
+  },
+  {
+   "path": "sec[dropdown]>div:nth-child(1)>select:nth-child(2)",
+   "tag": "select",
+   "id": "_r_2_",
+   "classes": [],
+   "attrs": {},
+   "text": "ab"
+  },
+  {
+   "path": "sec[menu]>div:nth-child(1)>button:nth-child(1)",
+   "tag": "button",
+   "id": null,
+   "classes": [],
+   "attrs": {
+    "aria-haspopup": "menu",
+    "aria-expanded": "false",
+    "aria-controls": "_r_3_"
+   },
+   "text": "Menu"
+  },
+  {
+   "path": "sec[tabs]>div:nth-child(1)>div:nth-child(1)>button:nth-child(1)",
+   "tag": "button",
+   "id": "_r_4_-tab-0",
+   "classes": [],
+   "attrs": {
+    "role": "tab",
+    "aria-controls": "_r_4_-panel-0",
+    "aria-selected": "true"
+   },
+   "text": "Tab 0"
+  },
+  {
+   "path": "sec[tabs]>div:nth-child(1)>div:nth-child(1)>button:nth-child(2)",
+   "tag": "button",
+   "id": "_r_4_-tab-1",
+   "classes": [],
+   "attrs": {
+    "role": "tab",
+    "aria-controls": "_r_4_-panel-1",
+    "aria-selected": "false"
+   },
+   "text": "Tab 1"
+  },
+  {
+   "path": "sec[tabs]>div:nth-child(1)>div:nth-child(2)",
+   "tag": "div",
+   "id": "_r_4_-panel-0",
+   "classes": [],
+   "attrs": {
+    "role": "tabpanel",
+    "aria-labelledby": "_r_4_-tab-0"
+   },
+   "text": "Panel 0"
+  }
+ ],
+ "states": {
+  "init": {
+   "elements": [
+    {
+     "path": "body:nth-child(2)>div:nth-child(1)",
+     "tag": "div",
+     "id": "root",
+     "classes": [],
+     "attrs": {},
+     "text": "togglePreFruitabFruitabMenuTab 0Tab 1Pan"
+    },
+    {
+     "path": "sec[pre]>div:nth-child(1)>label:nth-child(1)",
+     "tag": "label",
+     "id": null,
+     "classes": [],
+     "attrs": {
+      "for": "_r_0_"
+     },
+     "text": "Pre"
+    },
+    {
+     "path": "sec[pre]>div:nth-child(1)>input:nth-child(2)",
+     "tag": "input",
+     "id": "_r_0_",
+     "classes": [],
+     "attrs": {},
+     "text": ""
+    },
+    {
+     "path": "sec[pre]>div:nth-child(2)>label:nth-child(1)",
+     "tag": "label",
+     "id": null,
+     "classes": [],
+     "attrs": {
+      "for": "_r_1_"
+     },
+     "text": "Fruit"
+    },
+    {
+     "path": "sec[pre]>div:nth-child(2)>select:nth-child(2)",
+     "tag": "select",
+     "id": "_r_1_",
+     "classes": [],
+     "attrs": {},
+     "text": "ab"
+    },
+    {
+     "path": "sec[dropdown]>div:nth-child(1)>label:nth-child(1)",
+     "tag": "label",
+     "id": null,
+     "classes": [],
+     "attrs": {
+      "for": "_r_2_"
+     },
+     "text": "Fruit"
+    },
+    {
+     "path": "sec[dropdown]>div:nth-child(1)>select:nth-child(2)",
+     "tag": "select",
+     "id": "_r_2_",
+     "classes": [],
+     "attrs": {},
+     "text": "ab"
+    },
+    {
+     "path": "sec[menu]>div:nth-child(1)>button:nth-child(1)",
+     "tag": "button",
+     "id": null,
+     "classes": [],
+     "attrs": {
+      "aria-haspopup": "menu",
+      "aria-expanded": "false",
+      "aria-controls": "_r_3_"
+     },
+     "text": "Menu"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(1)>button:nth-child(1)",
+     "tag": "button",
+     "id": "_r_4_-tab-0",
+     "classes": [],
+     "attrs": {
+      "role": "tab",
+      "aria-controls": "_r_4_-panel-0",
+      "aria-selected": "true"
+     },
+     "text": "Tab 0"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(1)>button:nth-child(2)",
+     "tag": "button",
+     "id": "_r_4_-tab-1",
+     "classes": [],
+     "attrs": {
+      "role": "tab",
+      "aria-controls": "_r_4_-panel-1",
+      "aria-selected": "false"
+     },
+     "text": "Tab 1"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(2)",
+     "tag": "div",
+     "id": "_r_4_-panel-0",
+     "classes": [],
+     "attrs": {
+      "role": "tabpanel",
+      "aria-labelledby": "_r_4_-tab-0"
+     },
+     "text": "Panel 0"
+    }
+   ]
+  },
+  "remount0": {
+   "elements": [
+    {
+     "path": "body:nth-child(2)>div:nth-child(1)",
+     "tag": "div",
+     "id": "root",
+     "classes": [],
+     "attrs": {},
+     "text": "togglePreFruitabFruitabMenuTab 0Tab 1Pan"
+    },
+    {
+     "path": "sec[pre]>div:nth-child(1)>label:nth-child(1)",
+     "tag": "label",
+     "id": null,
+     "classes": [],
+     "attrs": {
+      "for": "_r_5_"
+     },
+     "text": "Pre"
+    },
+    {
+     "path": "sec[pre]>div:nth-child(1)>input:nth-child(2)",
+     "tag": "input",
+     "id": "_r_5_",
+     "classes": [],
+     "attrs": {},
+     "text": ""
+    },
+    {
+     "path": "sec[pre]>div:nth-child(2)>label:nth-child(1)",
+     "tag": "label",
+     "id": null,
+     "classes": [],
+     "attrs": {
+      "for": "_r_6_"
+     },
+     "text": "Fruit"
+    },
+    {
+     "path": "sec[pre]>div:nth-child(2)>select:nth-child(2)",
+     "tag": "select",
+     "id": "_r_6_",
+     "classes": [],
+     "attrs": {},
+     "text": "ab"
+    },
+    {
+     "path": "sec[dropdown]>div:nth-child(1)>label:nth-child(1)",
+     "tag": "label",
+     "id": null,
+     "classes": [],
+     "attrs": {
+      "for": "_r_7_"
+     },
+     "text": "Fruit"
+    },
+    {
+     "path": "sec[dropdown]>div:nth-child(1)>select:nth-child(2)",
+     "tag": "select",
+     "id": "_r_7_",
+     "classes": [],
+     "attrs": {},
+     "text": "ab"
+    },
+    {
+     "path": "sec[menu]>div:nth-child(1)>button:nth-child(1)",
+     "tag": "button",
+     "id": null,
+     "classes": [],
+     "attrs": {
+      "aria-haspopup": "menu",
+      "aria-expanded": "false",
+      "aria-controls": "_r_8_"
+     },
+     "text": "Menu"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(1)>button:nth-child(1)",
+     "tag": "button",
+     "id": "_r_9_-tab-0",
+     "classes": [],
+     "attrs": {
+      "role": "tab",
+      "aria-controls": "_r_9_-panel-0",
+      "aria-selected": "true"
+     },
+     "text": "Tab 0"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(1)>button:nth-child(2)",
+     "tag": "button",
+     "id": "_r_9_-tab-1",
+     "classes": [],
+     "attrs": {
+      "role": "tab",
+      "aria-controls": "_r_9_-panel-1",
+      "aria-selected": "false"
+     },
+     "text": "Tab 1"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(2)",
+     "tag": "div",
+     "id": "_r_9_-panel-0",
+     "classes": [],
+     "attrs": {
+      "role": "tabpanel",
+      "aria-labelledby": "_r_9_-tab-0"
+     },
+     "text": "Panel 0"
+    }
+   ]
+  },
+  "menu-open1": {
+   "elements": [
+    {
+     "path": "body:nth-child(2)>div:nth-child(1)",
+     "tag": "div",
+     "id": "root",
+     "classes": [],
+     "attrs": {},
+     "text": "togglePreFruitabFruitabMenuOneTwoTab 0Ta"
+    },
+    {
+     "path": "sec[pre]>div:nth-child(1)>label:nth-child(1)",
+     "tag": "label",
+     "id": null,
+     "classes": [],
+     "attrs": {
+      "for": "_r_5_"
+     },
+     "text": "Pre"
+    },
+    {
+     "path": "sec[pre]>div:nth-child(1)>input:nth-child(2)",
+     "tag": "input",
+     "id": "_r_5_",
+     "classes": [],
+     "attrs": {},
+     "text": ""
+    },
+    {
+     "path": "sec[pre]>div:nth-child(2)>label:nth-child(1)",
+     "tag": "label",
+     "id": null,
+     "classes": [],
+     "attrs": {
+      "for": "_r_6_"
+     },
+     "text": "Fruit"
+    },
+    {
+     "path": "sec[pre]>div:nth-child(2)>select:nth-child(2)",
+     "tag": "select",
+     "id": "_r_6_",
+     "classes": [],
+     "attrs": {},
+     "text": "ab"
+    },
+    {
+     "path": "sec[dropdown]>div:nth-child(1)>label:nth-child(1)",
+     "tag": "label",
+     "id": null,
+     "classes": [],
+     "attrs": {
+      "for": "_r_7_"
+     },
+     "text": "Fruit"
+    },
+    {
+     "path": "sec[dropdown]>div:nth-child(1)>select:nth-child(2)",
+     "tag": "select",
+     "id": "_r_7_",
+     "classes": [],
+     "attrs": {},
+     "text": "ab"
+    },
+    {
+     "path": "sec[menu]>div:nth-child(1)>button:nth-child(1)",
+     "tag": "button",
+     "id": null,
+     "classes": [],
+     "attrs": {
+      "aria-haspopup": "menu",
+      "aria-expanded": "true",
+      "aria-controls": "_r_8_"
+     },
+     "text": "Menu"
+    },
+    {
+     "path": "sec[menu]>div:nth-child(1)>ul:nth-child(2)",
+     "tag": "ul",
+     "id": "_r_8_",
+     "classes": [],
+     "attrs": {
+      "role": "menu"
+     },
+     "text": "OneTwo"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(1)>button:nth-child(1)",
+     "tag": "button",
+     "id": "_r_9_-tab-0",
+     "classes": [],
+     "attrs": {
+      "role": "tab",
+      "aria-controls": "_r_9_-panel-0",
+      "aria-selected": "true"
+     },
+     "text": "Tab 0"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(1)>button:nth-child(2)",
+     "tag": "button",
+     "id": "_r_9_-tab-1",
+     "classes": [],
+     "attrs": {
+      "role": "tab",
+      "aria-controls": "_r_9_-panel-1",
+      "aria-selected": "false"
+     },
+     "text": "Tab 1"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(2)",
+     "tag": "div",
+     "id": "_r_9_-panel-0",
+     "classes": [],
+     "attrs": {
+      "role": "tabpanel",
+      "aria-labelledby": "_r_9_-tab-0"
+     },
+     "text": "Panel 0"
+    }
+   ]
+  },
+  "menu-closed1": {
+   "elements": [
+    {
+     "path": "body:nth-child(2)>div:nth-child(1)",
+     "tag": "div",
+     "id": "root",
+     "classes": [],
+     "attrs": {},
+     "text": "togglePreFruitabFruitabMenuTab 0Tab 1Pan"
+    },
+    {
+     "path": "sec[pre]>div:nth-child(1)>label:nth-child(1)",
+     "tag": "label",
+     "id": null,
+     "classes": [],
+     "attrs": {
+      "for": "_r_5_"
+     },
+     "text": "Pre"
+    },
+    {
+     "path": "sec[pre]>div:nth-child(1)>input:nth-child(2)",
+     "tag": "input",
+     "id": "_r_5_",
+     "classes": [],
+     "attrs": {},
+     "text": ""
+    },
+    {
+     "path": "sec[pre]>div:nth-child(2)>label:nth-child(1)",
+     "tag": "label",
+     "id": null,
+     "classes": [],
+     "attrs": {
+      "for": "_r_6_"
+     },
+     "text": "Fruit"
+    },
+    {
+     "path": "sec[pre]>div:nth-child(2)>select:nth-child(2)",
+     "tag": "select",
+     "id": "_r_6_",
+     "classes": [],
+     "attrs": {},
+     "text": "ab"
+    },
+    {
+     "path": "sec[dropdown]>div:nth-child(1)>label:nth-child(1)",
+     "tag": "label",
+     "id": null,
+     "classes": [],
+     "attrs": {
+      "for": "_r_7_"
+     },
+     "text": "Fruit"
+    },
+    {
+     "path": "sec[dropdown]>div:nth-child(1)>select:nth-child(2)",
+     "tag": "select",
+     "id": "_r_7_",
+     "classes": [],
+     "attrs": {},
+     "text": "ab"
+    },
+    {
+     "path": "sec[menu]>div:nth-child(1)>button:nth-child(1)",
+     "tag": "button",
+     "id": null,
+     "classes": [],
+     "attrs": {
+      "aria-haspopup": "menu",
+      "aria-expanded": "false",
+      "aria-controls": "_r_8_"
+     },
+     "text": "Menu"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(1)>button:nth-child(1)",
+     "tag": "button",
+     "id": "_r_9_-tab-0",
+     "classes": [],
+     "attrs": {
+      "role": "tab",
+      "aria-controls": "_r_9_-panel-0",
+      "aria-selected": "true"
+     },
+     "text": "Tab 0"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(1)>button:nth-child(2)",
+     "tag": "button",
+     "id": "_r_9_-tab-1",
+     "classes": [],
+     "attrs": {
+      "role": "tab",
+      "aria-controls": "_r_9_-panel-1",
+      "aria-selected": "false"
+     },
+     "text": "Tab 1"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(2)",
+     "tag": "div",
+     "id": "_r_9_-panel-0",
+     "classes": [],
+     "attrs": {
+      "role": "tabpanel",
+      "aria-labelledby": "_r_9_-tab-0"
+     },
+     "text": "Panel 0"
+    }
+   ]
+  },
+  "menu-open2": {
+   "elements": [
+    {
+     "path": "body:nth-child(2)>div:nth-child(1)",
+     "tag": "div",
+     "id": "root",
+     "classes": [],
+     "attrs": {},
+     "text": "togglePreFruitabFruitabMenuOneTwoTab 0Ta"
+    },
+    {
+     "path": "sec[pre]>div:nth-child(1)>label:nth-child(1)",
+     "tag": "label",
+     "id": null,
+     "classes": [],
+     "attrs": {
+      "for": "_r_5_"
+     },
+     "text": "Pre"
+    },
+    {
+     "path": "sec[pre]>div:nth-child(1)>input:nth-child(2)",
+     "tag": "input",
+     "id": "_r_5_",
+     "classes": [],
+     "attrs": {},
+     "text": ""
+    },
+    {
+     "path": "sec[pre]>div:nth-child(2)>label:nth-child(1)",
+     "tag": "label",
+     "id": null,
+     "classes": [],
+     "attrs": {
+      "for": "_r_6_"
+     },
+     "text": "Fruit"
+    },
+    {
+     "path": "sec[pre]>div:nth-child(2)>select:nth-child(2)",
+     "tag": "select",
+     "id": "_r_6_",
+     "classes": [],
+     "attrs": {},
+     "text": "ab"
+    },
+    {
+     "path": "sec[dropdown]>div:nth-child(1)>label:nth-child(1)",
+     "tag": "label",
+     "id": null,
+     "classes": [],
+     "attrs": {
+      "for": "_r_7_"
+     },
+     "text": "Fruit"
+    },
+    {
+     "path": "sec[dropdown]>div:nth-child(1)>select:nth-child(2)",
+     "tag": "select",
+     "id": "_r_7_",
+     "classes": [],
+     "attrs": {},
+     "text": "ab"
+    },
+    {
+     "path": "sec[menu]>div:nth-child(1)>button:nth-child(1)",
+     "tag": "button",
+     "id": null,
+     "classes": [],
+     "attrs": {
+      "aria-haspopup": "menu",
+      "aria-expanded": "true",
+      "aria-controls": "_r_8_"
+     },
+     "text": "Menu"
+    },
+    {
+     "path": "sec[menu]>div:nth-child(1)>ul:nth-child(2)",
+     "tag": "ul",
+     "id": "_r_8_",
+     "classes": [],
+     "attrs": {
+      "role": "menu"
+     },
+     "text": "OneTwo"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(1)>button:nth-child(1)",
+     "tag": "button",
+     "id": "_r_9_-tab-0",
+     "classes": [],
+     "attrs": {
+      "role": "tab",
+      "aria-controls": "_r_9_-panel-0",
+      "aria-selected": "true"
+     },
+     "text": "Tab 0"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(1)>button:nth-child(2)",
+     "tag": "button",
+     "id": "_r_9_-tab-1",
+     "classes": [],
+     "attrs": {
+      "role": "tab",
+      "aria-controls": "_r_9_-panel-1",
+      "aria-selected": "false"
+     },
+     "text": "Tab 1"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(2)",
+     "tag": "div",
+     "id": "_r_9_-panel-0",
+     "classes": [],
+     "attrs": {
+      "role": "tabpanel",
+      "aria-labelledby": "_r_9_-tab-0"
+     },
+     "text": "Panel 0"
+    }
+   ]
+  },
+  "tabs-b": {
+   "elements": [
+    {
+     "path": "body:nth-child(2)>div:nth-child(1)",
+     "tag": "div",
+     "id": "root",
+     "classes": [],
+     "attrs": {},
+     "text": "togglePreFruitabFruitabMenuTab 0Tab 1Pan"
+    },
+    {
+     "path": "sec[pre]>div:nth-child(1)>label:nth-child(1)",
+     "tag": "label",
+     "id": null,
+     "classes": [],
+     "attrs": {
+      "for": "_r_5_"
+     },
+     "text": "Pre"
+    },
+    {
+     "path": "sec[pre]>div:nth-child(1)>input:nth-child(2)",
+     "tag": "input",
+     "id": "_r_5_",
+     "classes": [],
+     "attrs": {},
+     "text": ""
+    },
+    {
+     "path": "sec[pre]>div:nth-child(2)>label:nth-child(1)",
+     "tag": "label",
+     "id": null,
+     "classes": [],
+     "attrs": {
+      "for": "_r_6_"
+     },
+     "text": "Fruit"
+    },
+    {
+     "path": "sec[pre]>div:nth-child(2)>select:nth-child(2)",
+     "tag": "select",
+     "id": "_r_6_",
+     "classes": [],
+     "attrs": {},
+     "text": "ab"
+    },
+    {
+     "path": "sec[dropdown]>div:nth-child(1)>label:nth-child(1)",
+     "tag": "label",
+     "id": null,
+     "classes": [],
+     "attrs": {
+      "for": "_r_7_"
+     },
+     "text": "Fruit"
+    },
+    {
+     "path": "sec[dropdown]>div:nth-child(1)>select:nth-child(2)",
+     "tag": "select",
+     "id": "_r_7_",
+     "classes": [],
+     "attrs": {},
+     "text": "ab"
+    },
+    {
+     "path": "sec[menu]>div:nth-child(1)>button:nth-child(1)",
+     "tag": "button",
+     "id": null,
+     "classes": [],
+     "attrs": {
+      "aria-haspopup": "menu",
+      "aria-expanded": "false",
+      "aria-controls": "_r_8_"
+     },
+     "text": "Menu"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(1)>button:nth-child(1)",
+     "tag": "button",
+     "id": "_r_9_-tab-0",
+     "classes": [],
+     "attrs": {
+      "role": "tab",
+      "aria-controls": "_r_9_-panel-0",
+      "aria-selected": "false"
+     },
+     "text": "Tab 0"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(1)>button:nth-child(2)",
+     "tag": "button",
+     "id": "_r_9_-tab-1",
+     "classes": [],
+     "attrs": {
+      "role": "tab",
+      "aria-controls": "_r_9_-panel-1",
+      "aria-selected": "true"
+     },
+     "text": "Tab 1"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(2)",
+     "tag": "div",
+     "id": "_r_9_-panel-1",
+     "classes": [],
+     "attrs": {
+      "role": "tabpanel",
+      "aria-labelledby": "_r_9_-tab-1"
+     },
+     "text": "Panel 1"
+    }
+   ]
+  },
+  "unmounted": {
+   "elements": [
+    {
+     "path": "body:nth-child(2)>div:nth-child(1)",
+     "tag": "div",
+     "id": "root",
+     "classes": [],
+     "attrs": {},
+     "text": "toggle"
+    }
+   ]
+  },
+  "remount": {
+   "elements": [
+    {
+     "path": "body:nth-child(2)>div:nth-child(1)",
+     "tag": "div",
+     "id": "root",
+     "classes": [],
+     "attrs": {},
+     "text": "togglePreFruitabFruitabMenuTab 0Tab 1Pan"
+    },
+    {
+     "path": "sec[pre]>div:nth-child(1)>label:nth-child(1)",
+     "tag": "label",
+     "id": null,
+     "classes": [],
+     "attrs": {
+      "for": "_r_a_"
+     },
+     "text": "Pre"
+    },
+    {
+     "path": "sec[pre]>div:nth-child(1)>input:nth-child(2)",
+     "tag": "input",
+     "id": "_r_a_",
+     "classes": [],
+     "attrs": {},
+     "text": ""
+    },
+    {
+     "path": "sec[pre]>div:nth-child(2)>label:nth-child(1)",
+     "tag": "label",
+     "id": null,
+     "classes": [],
+     "attrs": {
+      "for": "_r_b_"
+     },
+     "text": "Fruit"
+    },
+    {
+     "path": "sec[pre]>div:nth-child(2)>select:nth-child(2)",
+     "tag": "select",
+     "id": "_r_b_",
+     "classes": [],
+     "attrs": {},
+     "text": "ab"
+    },
+    {
+     "path": "sec[dropdown]>div:nth-child(1)>label:nth-child(1)",
+     "tag": "label",
+     "id": null,
+     "classes": [],
+     "attrs": {
+      "for": "_r_c_"
+     },
+     "text": "Fruit"
+    },
+    {
+     "path": "sec[dropdown]>div:nth-child(1)>select:nth-child(2)",
+     "tag": "select",
+     "id": "_r_c_",
+     "classes": [],
+     "attrs": {},
+     "text": "ab"
+    },
+    {
+     "path": "sec[menu]>div:nth-child(1)>button:nth-child(1)",
+     "tag": "button",
+     "id": null,
+     "classes": [],
+     "attrs": {
+      "aria-haspopup": "menu",
+      "aria-expanded": "false",
+      "aria-controls": "_r_d_"
+     },
+     "text": "Menu"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(1)>button:nth-child(1)",
+     "tag": "button",
+     "id": "_r_e_-tab-0",
+     "classes": [],
+     "attrs": {
+      "role": "tab",
+      "aria-controls": "_r_e_-panel-0",
+      "aria-selected": "true"
+     },
+     "text": "Tab 0"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(1)>button:nth-child(2)",
+     "tag": "button",
+     "id": "_r_e_-tab-1",
+     "classes": [],
+     "attrs": {
+      "role": "tab",
+      "aria-controls": "_r_e_-panel-1",
+      "aria-selected": "false"
+     },
+     "text": "Tab 1"
+    },
+    {
+     "path": "sec[tabs]>div:nth-child(1)>div:nth-child(2)",
+     "tag": "div",
+     "id": "_r_e_-panel-0",
+     "classes": [],
+     "attrs": {
+      "role": "tabpanel",
+      "aria-labelledby": "_r_e_-tab-0"
+     },
+     "text": "Panel 0"
+    }
+   ]
+  }
+ }
+}

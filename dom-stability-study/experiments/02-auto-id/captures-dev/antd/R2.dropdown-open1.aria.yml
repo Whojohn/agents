@@ -1,0 +1,12 @@
+- button "toggle"
+- text: Apple
+- combobox [expanded]:
+  - listbox:
+    - option "Apple" [selected]: a
+    - option "Banana": b
+- button "Open menu"
+- tablist:
+  - tab "A" [selected]
+  - tab "B"
+- tabpanel "A": PA
+- text: Apple Banana

@@ -4,7 +4,7 @@
   "mode": "prod",
   "build": "B2",
   "region": "nav",
-  "captured_at": "2026-12-11T02:57:44.708Z",
+  "captured_at": "2026-12-11T03:10:59.909Z",
   "url": "http://127.0.0.1:5109/",
   "elements": [
     {
@@ -42,7 +42,7 @@
     {
       "path": "body>div:nth-child(1)>div:nth-child(1)>header:nth-child(1)>nav:nth-child(2)",
       "tag": "nav",
-      "id": null,
+      "id": "main-nav",
       "classes": [
         "flex-1"
       ],
@@ -202,14 +202,16 @@
         "bg-gray-50",
         "py-4"
       ],
-      "attrs": {},
+      "attrs": {
+        "data-testid": "sidemenu"
+      },
       "text": "",
       "component": "SideMenu"
     },
     {
       "path": "body>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>aside:nth-child(1)>nav:nth-child(1)",
       "tag": "nav",
-      "id": null,
+      "id": "side-nav",
       "classes": [
         "block"
       ],
@@ -386,28 +388,30 @@
   },
   "meta": {
     "server": "vite preview --port 5109 --strictPort --host 127.0.0.1",
+    "build_root": "/home/user/agents/dom-stability-study/experiments/01-build/variants/react-tailwind",
+    "build_cwd": "/home/user/agents/dom-stability-study/experiments/01-build/variants/react-tailwind",
     "applied": [
       {
         "file": "src/TopNav.jsx",
         "from": "gap-6 bg-gray-800 px-4",
         "to": "gap-6 bg-gray-900 px-4",
-        "sha_before": "6a0047aab140c307",
-        "sha_after": "bd6fcab5859f9e3d"
+        "sha_before": "28a04370e6edebb4",
+        "sha_after": "f7ab0244d7f86aee"
       }
     ],
     "source_fingerprint": {
       "src/App.jsx": "6fc8bd1094c2fe23",
       "src/Content.jsx": "f553dadace339263",
       "src/Footer.jsx": "81fd83db25b80a4c",
-      "src/SideMenu.jsx": "e9bee5234b384af2",
-      "src/TopNav.jsx": "bd6fcab5859f9e3d",
+      "src/SideMenu.jsx": "228f4a8efc1de2a3",
+      "src/TopNav.jsx": "f7ab0244d7f86aee",
       "src/index.css": "42070e0b45bb201b",
       "src/main.jsx": "9751ec8fc9bc899d"
     },
     "dist_files": {
-      "assets/index-BTuJtYks.js": "0033af4b9df2f2a0ff6a6d66c4af007ada8e143694ad7e0fd0b061924233c480",
+      "assets/index-C_L5dqed.js": "be2e306f4f383633fdd0a92e61c88ae8334fbdc82e73941df6030e4916d4e55d",
       "assets/index-D4A_Uyja.css": "75034412eef969211669a91ab1a1fef7d186005adb64ffc891287b8d708c79c2",
-      "index.html": "bc0097fc68c96481d53cf73000df74aa8a025095901ed93fb90fc925b5125ebf"
+      "index.html": "b3339b4a45540e1aac4a3347189d2b096ff7c5f33876248b41ce14623e83d18c"
     },
     "styleTagCount": 0,
     "consoleErrors": []

@@ -4,7 +4,7 @@
   "mode": "prod",
   "build": "B0p",
   "region": "nav",
-  "captured_at": "2026-12-11T03:03:22.866Z",
+  "captured_at": "2026-12-11T03:11:24.828Z",
   "url": "http://127.0.0.1:5111/",
   "elements": [
     {
@@ -34,7 +34,7 @@
     {
       "path": "body>div:nth-child(1)>div:nth-child(1)>header:nth-child(1)>nav:nth-child(2)",
       "tag": "nav",
-      "id": null,
+      "id": "main-nav",
       "classes": [
         "TopNav-module__nav___BejWf"
       ],
@@ -174,14 +174,16 @@
       "classes": [
         "SideMenu-module__sidemenu___8cwbP"
       ],
-      "attrs": {},
+      "attrs": {
+        "data-testid": "sidemenu"
+      },
       "text": "",
       "component": "SideMenu"
     },
     {
       "path": "body>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>aside:nth-child(1)>nav:nth-child(1)",
       "tag": "nav",
-      "id": null,
+      "id": "side-nav",
       "classes": [
         "SideMenu-module__menu___GNIkk"
       ],
@@ -345,16 +347,16 @@
       "src/Content.module.css": "855c2fa5198597c1",
       "src/Footer.jsx": "728a8fc2acc8582b",
       "src/Footer.module.css": "16bfac716e4e3609",
-      "src/SideMenu.jsx": "ccae5e66539d573e",
+      "src/SideMenu.jsx": "36234d3eae33e334",
       "src/SideMenu.module.css": "e981c8324f422265",
-      "src/TopNav.jsx": "bccc5ce15382c233",
+      "src/TopNav.jsx": "772853474fb683f6",
       "src/TopNav.module.css": "3a91fc8f84f437d9",
       "src/main.jsx": "7b158ded9d259a8a"
     },
     "dist_files": {
       "assets/index-BpD6VnS6.css": "bcdd8d01b1e9b5b0a4fca4318fa6022335d429ccd7ed39c4eb562e0f92a16bfc",
-      "assets/index-DJ8Wlu1Z.js": "95bad7c2af38796503f98f1a910ca652f4704519ae424ec1904740f1e58c8c44",
-      "index.html": "6da9628e5eab3fcb757651584aad915b2542b9f9ea2d300e398d5778b6921636"
+      "assets/index-DpH6Z7K9.js": "1888be361ce631899b93f06693280dc87ae7bae3538fe50a0d4ebbd150804117",
+      "index.html": "8bd15808b799e05d3751856e010a211730eaa94f78fb2175c91548da4e00a418"
     },
     "styleTagCount": 0,
     "consoleErrors": []

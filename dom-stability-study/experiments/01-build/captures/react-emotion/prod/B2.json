@@ -4,7 +4,7 @@
   "mode": "prod",
   "build": "B2",
   "region": "nav",
-  "captured_at": "2026-12-11T02:57:06.308Z",
+  "captured_at": "2026-12-11T03:10:23.778Z",
   "url": "http://127.0.0.1:5105/",
   "elements": [
     {
@@ -34,7 +34,7 @@
     {
       "path": "body>div:nth-child(1)>div:nth-child(1)>header:nth-child(1)>nav:nth-child(2)",
       "tag": "nav",
-      "id": null,
+      "id": "main-nav",
       "classes": [
         "css-yp9swi"
       ],
@@ -173,14 +173,16 @@
       "classes": [
         "css-1mzgkfs"
       ],
-      "attrs": {},
+      "attrs": {
+        "data-testid": "sidemenu"
+      },
       "text": "",
       "component": "SideMenu"
     },
     {
       "path": "body>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>aside:nth-child(1)>nav:nth-child(1)",
       "tag": "nav",
-      "id": null,
+      "id": "side-nav",
       "classes": [
         "css-1i82ydo"
       ],
@@ -333,26 +335,28 @@
   },
   "meta": {
     "server": "vite preview --port 5105 --strictPort --host 127.0.0.1",
+    "build_root": "/home/user/agents/dom-stability-study/experiments/01-build/variants/react-emotion",
+    "build_cwd": "/home/user/agents/dom-stability-study/experiments/01-build/variants/react-emotion",
     "applied": [
       {
         "file": "src/TopNav.jsx",
         "from": "background-color: #1f2937;",
         "to": "background-color: #111827;",
-        "sha_before": "d95a07e9e4263872",
-        "sha_after": "3c99bbeacd31ce17"
+        "sha_before": "9f6bca1daedc13f8",
+        "sha_after": "1f72f35b26067a07"
       }
     ],
     "source_fingerprint": {
       "src/App.jsx": "dc38b79f83e4163e",
       "src/Content.jsx": "5c1f909d2a81e739",
       "src/Footer.jsx": "8dcf74298094517f",
-      "src/SideMenu.jsx": "42581171de423776",
-      "src/TopNav.jsx": "3c99bbeacd31ce17",
+      "src/SideMenu.jsx": "d494548a340c61d3",
+      "src/TopNav.jsx": "1f72f35b26067a07",
       "src/main.jsx": "7b158ded9d259a8a"
     },
     "dist_files": {
-      "assets/index-C9ibCDPW.js": "93e155d58cf5a5951976717dbb02251f4d5fe837d982e41cf22c108867c0aeec",
-      "index.html": "ec75bdfac528c486681c10232ab2114ddaf8b90b31be98e69862362a63c58ff3"
+      "assets/index-Ce6oMdnt.js": "9e9d78e3c755c9f6e68f994df99471e0e7c68b14c7bbb96fad7985107aab371e",
+      "index.html": "23c7130f3ddfae242f431ec0b39086b262ace9cc6084db704fde68aae6e43c7f"
     },
     "styleTagCount": 1,
     "consoleErrors": []

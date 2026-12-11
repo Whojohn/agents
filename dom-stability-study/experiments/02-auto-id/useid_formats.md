@@ -48,5 +48,12 @@
 - 同一份代码 CSR 刷新后 id 相同（计数器从 0 开始），但**在它前面多挂载一个 useId 组件，后面所有 CSR id 顺延**（主实验 R3 会量化）。
 - 文档里含 `:`、`«`、`»` 的 id 用在 CSS 选择器需要转义（`#\:r0\:`）；`querySelector('#:r0:')` 会抛错。（`«»` 与 `:` 同理，属于常识性推断，未单独实测。）
 
-## 各库 id 格式
-（待主实验完成后补充：Radix、Headless UI、MUI、antd(rc-*)、Element Plus。）
+## 各库 id 格式（实测，见 RESULTS.md；React 19.3.1 production）
+
+| 库 | 版本 | 格式示例 | 是否含 useId | 备注 |
+|---|---|---|---|---|
+| Radix | react-select 2.4.4 等 | `radix-_r_1_`、`radix-_r_3_-trigger-a`、`radix-_r_3_-content-a`、Select 选项 `radix-_r_g_` | 是（`radix-` + React.useId，源码确认） | 无 useId 时退化为 `radix-<count>`（源码）。正则：`^radix-(?:_r_[0-9a-v]+_|:r[0-9a-v]+:|«r[0-9a-v]+»)(?:-.+)?$`（后两种为 React 18/19.1 的 useId 外壳，推导，未用 Radix 实测） |
+| Headless UI | 2.2.10 | `headlessui-menu-button-_r_8_`、`headlessui-listbox-options-_r_n_`、`headlessui-tabs-tab-_r_c_`、`headlessui-listbox-option-_r_18_`、`headlessui-portal-root` | 是（React.useId） | 正则：`^headlessui-[a-z-]+-(?:_r_[0-9a-v]+_|:r[0-9a-v]+:|«r[0-9a-v]+»)$`；`headlessui-portal-root` 固定 |
+| MUI | 9.6.0 | `_r_0_`、`_r_0_-label`、listbox `_r_5_`；固定 `menu-` | 是（React.useId；React<18 时 `mui-<n>`） | MUI Menu/Tabs 默认不生成 id |
+| antd | 6.7.3 | Select：`_r_0_`、`_r_4__list`、`_r_4__list_0`；Tabs：`rc-tabs-0-tab-a`、`rc-tabs-0-panel-a`、`rc-tabs-0-more` | Select 是（rc-util useId→React.useId）；Tabs 否（独立计数器） | antd 6 不再出现 `rc_select_N`（antd 5/老 rc-select 未测）。Tabs 正则：`^rc-tabs-\d+-(tab|panel)-.+$` |
+| Element Plus | 2.14.9 | `el-id-1115-9`、`el-popper-container-1115`；`tab-a`/`pane-a`（name 派生） | 否（Vue；`el-id-<随机 0-9999>-<序号>`） | 前缀每次加载随机（源码确认）。正则：`^el-id-\d{1,4}-\d+$` |

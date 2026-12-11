@@ -4,7 +4,7 @@
   "mode": "prod",
   "build": "B1",
   "region": "nav",
-  "captured_at": "2026-12-11T02:56:43.935Z",
+  "captured_at": "2026-12-11T03:10:01.952Z",
   "url": "http://127.0.0.1:5103/",
   "elements": [
     {
@@ -36,7 +36,7 @@
     {
       "path": "body>div:nth-child(1)>div:nth-child(1)>header:nth-child(1)>nav:nth-child(2)",
       "tag": "nav",
-      "id": null,
+      "id": "main-nav",
       "classes": [
         "sc-dlnkXd",
         "drbtgx"
@@ -187,14 +187,16 @@
         "sc-iCoImS",
         "kavIbT"
       ],
-      "attrs": {},
+      "attrs": {
+        "data-testid": "sidemenu"
+      },
       "text": "",
       "component": "SideMenu"
     },
     {
       "path": "body>div:nth-child(1)>div:nth-child(1)>div:nth-child(2)>aside:nth-child(1)>nav:nth-child(1)",
       "tag": "nav",
-      "id": null,
+      "id": "side-nav",
       "classes": [
         "sc-fujAbj",
         "hSxDrN"
@@ -359,6 +361,8 @@
   },
   "meta": {
     "server": "vite preview --port 5103 --strictPort --host 127.0.0.1",
+    "build_root": "/home/user/agents/dom-stability-study/experiments/01-build/variants/react-styled",
+    "build_cwd": "/home/user/agents/dom-stability-study/experiments/01-build/variants/react-styled",
     "applied": [
       {
         "file": "src/Footer.jsx",
@@ -372,13 +376,13 @@
       "src/App.jsx": "87a9b009df48911c",
       "src/Content.jsx": "4a70851480ff34aa",
       "src/Footer.jsx": "dbd096f6ef20cea7",
-      "src/SideMenu.jsx": "9b270acd2fb6d0b7",
-      "src/TopNav.jsx": "cd0068d4eef03f4b",
+      "src/SideMenu.jsx": "e00cf359226ea66a",
+      "src/TopNav.jsx": "0adf9711afab9a83",
       "src/main.jsx": "7b158ded9d259a8a"
     },
     "dist_files": {
-      "assets/index-DqWmSy7j.js": "1b8887f2b22f739dfcd12c0a18229abdaed692684f3933e87a0a221bc4e832b8",
-      "index.html": "73dba4533da2daaf6be762db28ab834ea6183eae633d7285e93fcb3ed22127a4"
+      "assets/index-DjzyHEku.js": "49bc8c029d813df56c8594232bb3a629906b795271bc72971e551468895e3a99",
+      "index.html": "9f9754b8c0c03c82f00633546baa5e61d7b447d9f747c5673299b87b2527a5f5"
     },
     "styleTagCount": 1,
     "consoleErrors": []

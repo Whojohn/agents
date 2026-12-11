@@ -231,7 +231,7 @@ function main() {
     for (const mode of ['prod', 'dev', 'dev-hmr']) {
       const base = load(v, mode, 'B0');
       if (!base) continue;
-      for (const other of ['B0p', 'B1', 'B2', 'B3']) {
+      for (const other of ['B0p', 'B0cwd', 'B0reloc', 'B1', 'B2', 'B3']) {
         const o = load(v, mode, other);
         if (o) pairs.push({ mode, a: 'B0', b: other, A: base, B: o });
       }
