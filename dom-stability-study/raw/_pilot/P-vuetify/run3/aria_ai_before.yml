@@ -1,0 +1,737 @@
+- generic [ref=e4]:
+  - navigation [ref=e5]
+  - banner [ref=e7]:
+    - generic [ref=e8]:
+      - generic [ref=e9]:
+        - link [ref=e10] [cursor=pointer]:
+          - /url: /
+        - button "SearchCtrl+K" [ref=e13] [cursor=pointer]:
+          - generic [ref=e19]:
+            - text: Search
+            - generic [ref=e20]: Ctrl+K
+      - generic [ref=e21]:
+        - generic [ref=e22]:
+          - link "Blog" [ref=e23] [cursor=pointer]:
+            - /url: /en/blog/
+          - button "Learn" [ref=e25] [cursor=pointer]
+          - button "Support" [ref=e30] [cursor=pointer]
+          - button "Ecosystem" [ref=e35] [cursor=pointer]
+          - link "Playground" [ref=e40] [cursor=pointer]:
+            - /url: https://play.vuetifyjs.com
+          - link "One" [ref=e42] [cursor=pointer]:
+            - /url: /en/one/
+        - separator [ref=e44]
+        - generic [ref=e45]:
+          - link [ref=e46] [cursor=pointer]:
+            - /url: https://store.vuetifyjs.com/?utm_source=vuetifyjs.com&utm_medium=toolbar
+          - link [ref=e54] [cursor=pointer]:
+            - /url: https://github.com/vuetifyjs/vuetify
+          - button [ref=e59] [cursor=pointer]
+          - button [ref=e64] [cursor=pointer]
+        - separator [ref=e69]
+        - button "Login" [ref=e72] [cursor=pointer]
+  - button [ref=e79] [cursor=pointer]
+  - main [ref=e84]:
+    - generic [ref=e85]:
+      - generic [ref=e89]:
+        - generic [ref=e90]:
+          - generic [ref=e91]: "#1 Vue UI Library"
+          - heading "A complete design system that works." [level=1] [ref=e93]
+          - heading "Built by the Vue Community, Backed by Sponsors." [level=2] [ref=e94]
+          - generic [ref=e95]:
+            - link "Get Started" [ref=e96] [cursor=pointer]:
+              - /url: /en/getting-started/installation/
+            - link "Why Vuetify?" [ref=e98] [cursor=pointer]:
+              - /url: /en/getting-started/why-vuetify/
+          - generic [ref=e104]:
+            - generic [ref=e105]:
+              - button [ref=e106] [cursor=pointer]
+              - text: npm create
+              - generic [ref=e111]: vuetify
+              - button [ref=e112] [cursor=pointer]
+            - generic [ref=e115]:
+              - generic [ref=e116]: Latest
+              - link "4.4.0" [ref=e117] [cursor=pointer]:
+                - /url: /en/getting-started/release-notes/?version=v4.4.0
+        - code [ref=e133]:
+          - generic [ref=e134]:
+            - generic [ref=e135]: <template
+            - text: ">"
+          - generic [ref=e136]:
+            - generic [ref=e137]: <v-app
+            - text: ">"
+          - generic [ref=e138]:
+            - generic [ref=e139]: <v-container
+            - text: ">"
+          - generic [ref=e140]:
+            - generic [ref=e141]: <v-btn
+            - text: color
+            - generic [ref=e142]: ="primary"
+            - text: ">"
+          - text: Hello Vuetify!
+          - generic [ref=e143]:
+            - generic [ref=e144]: </v-btn
+            - text: ">"
+          - generic [ref=e145]:
+            - generic [ref=e146]: </v-container
+            - text: ">"
+          - generic [ref=e147]:
+            - generic [ref=e148]: </v-app
+            - text: ">"
+          - generic [ref=e149]:
+            - generic [ref=e150]: </template
+            - text: ">"
+      - generic [ref=e152]:
+        - separator [ref=e153]
+        - generic [ref=e154]:
+          - generic [ref=e155]: Special Sponsor
+          - link "DeepCloud AG" [ref=e156] [cursor=pointer]:
+            - /url: https://www.deepcloud.swiss
+            - img "DeepCloud AG" [ref=e157]:
+              - img "DeepCloud AG" [ref=e158]
+        - separator [ref=e159]
+      - generic [ref=e161]:
+        - generic [ref=e162]:
+          - heading "Component Gallery" [level=4] [ref=e163]
+          - heading "Vuetify provides a comprehensive collection of components that can be used to build your application." [level=6] [ref=e166]
+        - generic [ref=e167]:
+          - generic [ref=e169]:
+            - generic [ref=e171] [cursor=pointer]
+            - generic [ref=e176] [cursor=pointer]
+            - generic [ref=e178] [cursor=pointer]
+            - generic [ref=e180] [cursor=pointer]
+            - generic [ref=e182] [cursor=pointer]
+            - generic [ref=e184] [cursor=pointer]
+            - separator [ref=e185]
+            - generic [ref=e186] [cursor=pointer]
+          - generic [ref=e191]:
+            - generic [ref=e192]: Vuetify Gallery
+            - generic [ref=e203]:
+              - button [ref=e204] [cursor=pointer]
+              - generic [ref=e211]: Vuetify
+              - button "John Leider" [ref=e214] [cursor=pointer]
+            - navigation [ref=e224]:
+              - list [ref=e226]:
+                - generic [ref=e227]: Application
+                - listitem [ref=e229] [cursor=pointer]:
+                  - generic [ref=e234]: Dashboard
+                - listitem [ref=e236] [cursor=pointer]:
+                  - generic [ref=e241]: Analytics
+                - listitem [ref=e243] [cursor=pointer]:
+                  - generic [ref=e248]: Chat
+              - generic [ref=e250]: Settings
+            - main [ref=e258]:
+              - generic [ref=e260]:
+                - generic [ref=e261]:
+                  - list [ref=e263]:
+                    - listitem [ref=e264]:
+                      - generic [ref=e265]:
+                        - generic [ref=e266]: Total subscribers
+                        - generic [ref=e267]: 23,412
+                  - list [ref=e273]:
+                    - listitem [ref=e274]:
+                      - generic [ref=e275]:
+                        - generic [ref=e276]: Total revenue
+                        - generic [ref=e277]: $14,301
+                  - list [ref=e283]:
+                    - listitem [ref=e284]:
+                      - generic [ref=e285]:
+                        - generic [ref=e286]: Total orders
+                        - generic [ref=e287]: "402"
+                  - list [ref=e293]:
+                    - listitem [ref=e294]:
+                      - generic [ref=e295]:
+                        - generic [ref=e296]: Total products
+                        - generic [ref=e297]: "76"
+                - generic [ref=e302]:
+                  - generic [ref=e303]: Recent Orders
+                  - generic [ref=e306]:
+                    - textbox "Search" [ref=e315]
+                    - table [ref=e318]:
+                      - rowgroup [ref=e319]:
+                        - row [ref=e320]:
+                          - columnheader "Name" [ref=e321]
+                          - columnheader "Amount" [ref=e327]
+                          - columnheader "Vendor" [ref=e333]
+                          - columnheader "Status" [ref=e339]
+                          - columnheader "Rating" [ref=e345]
+                      - rowgroup [ref=e351]:
+                        - row [ref=e352]:
+                          - cell "G Pro X Superlight" [ref=e353]
+                          - cell "$149" [ref=e358]
+                          - cell "Logitech" [ref=e359]
+                          - cell "Completed" [ref=e360]
+                          - cell "(5.0)" [ref=e363]
+                        - row [ref=e368]:
+                          - cell "DeathAdder V3" [ref=e369]
+                          - cell "$79" [ref=e374]
+                          - cell "Razer" [ref=e375]
+                          - cell "Pending" [ref=e376]
+                          - cell "(4.5)" [ref=e379]
+                        - row [ref=e384]:
+                          - cell "Pulsefire Haste 2" [ref=e385]
+                          - cell "$299" [ref=e390]
+                          - cell "HyperX" [ref=e391]
+                          - cell "Completed" [ref=e392]
+                          - cell "(4.8)" [ref=e395]
+                        - row [ref=e400]:
+                          - cell "Viper V2 Pro" [ref=e401]
+                          - cell "$29" [ref=e406]
+                          - cell "Razer" [ref=e407]
+                          - cell "Completed" [ref=e408]
+                          - cell "(4.2)" [ref=e411]
+                        - row [ref=e416]:
+                          - cell "MX Master 3S" [ref=e417]
+                          - cell "$49" [ref=e422]
+                          - cell "Logitech" [ref=e423]
+                          - cell "Cancelled" [ref=e424]
+                          - cell "(4.0)" [ref=e427]
+                - generic [ref=e432]:
+                  - generic [ref=e434]:
+                    - generic [ref=e435]: Transactions
+                    - generic [ref=e439]:
+                      - generic [ref=e440]:
+                        - generic [ref=e441]: JL
+                        - generic [ref=e443]:
+                          - generic [ref=e444]: John Leider
+                          - generic [ref=e445]: 21 Mar 8:00PM
+                        - generic [ref=e446]: +$36.11
+                      - generic [ref=e448]:
+                        - generic [ref=e449]: $
+                        - generic [ref=e451]:
+                          - generic [ref=e452]: ATM withdrawal
+                          - generic [ref=e453]: 21 Mar 6:00PM
+                        - generic [ref=e454]: "-$20.00"
+                      - generic [ref=e456]:
+                        - generic [ref=e457]: JD
+                        - generic [ref=e459]:
+                          - generic [ref=e460]: Jane Doe
+                          - generic [ref=e461]: 21 Mar 4:00PM
+                        - generic [ref=e462]: +$45.00
+                      - generic [ref=e464]:
+                        - generic [ref=e465]: A
+                        - generic [ref=e467]:
+                          - generic [ref=e468]: Amazon
+                          - generic [ref=e469]: 21 Mar 10:00AM
+                        - generic [ref=e470]: "-$99.99"
+                      - generic [ref=e472]:
+                        - generic [ref=e473]: W
+                        - generic [ref=e475]:
+                          - generic [ref=e476]: Water Bill
+                          - generic [ref=e477]: 16 Mar 9:00AM
+                        - generic [ref=e478]: "-$25.00"
+                      - generic [ref=e480]:
+                        - generic [ref=e481]: E
+                        - generic [ref=e483]:
+                          - generic [ref=e484]: Electricity Bill
+                          - generic [ref=e485]: 14 Mar 8:00AM
+                        - generic [ref=e486]: "-$45.00"
+                  - generic [ref=e489]:
+                    - generic [ref=e490]: Summary
+                    - generic [ref=e494]:
+                      - generic [ref=e495]:
+                        - generic [ref=e496]: R
+                        - generic [ref=e498]:
+                          - generic [ref=e500]:
+                            - generic [ref=e501]: Revenue
+                            - generic [ref=e502]: $47,230
+                          - progressbar [ref=e505]
+                      - generic [ref=e508]:
+                        - generic [ref=e509]: S
+                        - generic [ref=e511]:
+                          - generic [ref=e513]:
+                            - generic [ref=e514]: Sales
+                            - generic [ref=e515]: $14,345
+                          - progressbar [ref=e518]
+                      - generic [ref=e521]:
+                        - generic [ref=e522]: C
+                        - generic [ref=e524]:
+                          - generic [ref=e526]:
+                            - generic [ref=e527]: Cost
+                            - generic [ref=e528]: $12,345
+                          - progressbar [ref=e531]
+                      - generic [ref=e534]:
+                        - generic [ref=e535]: P
+                        - generic [ref=e537]:
+                          - generic [ref=e539]:
+                            - generic [ref=e540]: Profit
+                            - generic [ref=e541]: $34,567
+                          - progressbar [ref=e544]
+      - separator [ref=e547]
+      - generic [ref=e550]:
+        - generic [ref=e551]:
+          - heading "Sponsors & Backers" [level=4] [ref=e555]
+          - heading "Vuetify is proudly supported by these amazing companies and individuals. If you'd like to join them, please consider sponsoring Vuetify's development." [level=6] [ref=e558]
+        - generic [ref=e561]:
+          - link "Abacus Research AG" [ref=e563] [cursor=pointer]:
+            - /url: https://www.abacus.ch
+            - img "Abacus Research AG"
+          - link "Hoop Corporate Services SA" [ref=e565] [cursor=pointer]:
+            - /url: https://www.hoop.swiss
+            - img "Hoop Corporate Services SA"
+          - link "IT Department of the municipality of Munich" [ref=e567] [cursor=pointer]:
+            - /url: https://www.muenchen.de/
+            - img "IT Department of the municipality of Munich"
+          - link "Ramotion" [ref=e569] [cursor=pointer]:
+            - /url: https://www.ramotion.com/web-design-san-francisco/
+            - img "Ramotion"
+          - link "Dealerdesk" [ref=e571] [cursor=pointer]:
+            - /url: https://dealerdesk.com/
+            - img "Dealerdesk"
+          - link "COSMIC" [ref=e573] [cursor=pointer]:
+            - /url: https://www.cosmicjs.com/
+            - img "COSMIC"
+          - link "ProjectionLab" [ref=e575] [cursor=pointer]:
+            - /url: https://projectionlab.com/
+            - img "ProjectionLab"
+          - link "SocialWick" [ref=e577] [cursor=pointer]:
+            - /url: https://www.socialwick.com/
+            - img "SocialWick"
+          - link "RTVision" [ref=e579] [cursor=pointer]:
+            - /url: https://rtvision.com/
+            - img "RTVision"
+          - link "Intervals.icu" [ref=e581] [cursor=pointer]:
+            - /url: https://www.intervals.icu/
+            - img "Intervals.icu"
+          - link "codenic" [ref=e583] [cursor=pointer]:
+            - /url: https://www.codenic.de/
+            - img "codenic"
+          - link "Arctodus AS" [ref=e585] [cursor=pointer]:
+            - /url: https://arctodus.no
+            - img "Arctodus AS"
+          - link "VueJobs" [ref=e587] [cursor=pointer]:
+            - /url: https://vuejobs.com/?utm_source=vuejobs&utm_medium=affiliates&utm_campaign=linking
+            - img "VueJobs"
+          - link "Made with Vue.js" [ref=e589] [cursor=pointer]:
+            - /url: https://madewithvuejs.com
+            - img "Made with Vue.js"
+          - link "Wappalyzer" [ref=e591] [cursor=pointer]:
+            - /url: https://www.wappalyzer.com/
+            - img "Wappalyzer"
+          - link "Crowdin" [ref=e593] [cursor=pointer]:
+            - /url: https://www.crowdin.com/
+            - img "Crowdin"
+          - link "Browserstack" [ref=e595] [cursor=pointer]:
+            - /url: https://www.browserstack.com/
+            - img "Browserstack"
+          - link "Algolia Docsearch" [ref=e597] [cursor=pointer]:
+            - /url: https://docsearch.algolia.com/
+            - img "Algolia Docsearch"
+          - link "Cloudflare" [ref=e599] [cursor=pointer]:
+            - /url: https://www.cloudflare.com/
+            - img "Cloudflare"
+        - link "Become a Sponsor" [ref=e600] [cursor=pointer]:
+          - /url: /en/introduction/sponsors-and-backers/
+      - separator [ref=e606]
+      - generic [ref=e609]:
+        - generic [ref=e610]:
+          - paragraph [ref=e612]: A complete Vue ecosystem
+          - heading "More than just Components" [level=4] [ref=e613]
+          - heading "Vuetify is a complete Vue ecosystem that provides you with all of the tools necessary to create beautiful content rich web applications." [level=6] [ref=e616]
+        - group [ref=e617]:
+          - generic [ref=e619]:
+            - generic [ref=e620]:
+              - link [ref=e621] [cursor=pointer]:
+                - /url: https://issues.vuetifyjs.com
+                - img "vissues" [ref=e622]
+              - link [ref=e623] [cursor=pointer]:
+                - /url: https://github.com/vuetifyjs/vuetify-loader
+                - img "vloader" [ref=e624]
+              - link [ref=e625] [cursor=pointer]:
+                - /url: https://store.vuetifyjs.com
+                - img "vstore" [ref=e626]
+              - link [ref=e627] [cursor=pointer]:
+                - /url: https://studio.vuetifyjs.com
+                - img "vstudio" [ref=e628]
+              - link [ref=e629] [cursor=pointer]:
+                - /url: https://bin.vuetifyjs.com
+                - img "vbin" [ref=e630]
+              - link [ref=e631] [cursor=pointer]:
+                - /url: https://link.vuetifyjs.com
+                - img "vlink" [ref=e632]
+              - link [ref=e633] [cursor=pointer]:
+                - /url: https://store.vuetifyjs.com/products/vuetify-ui-kit-figma
+                - img "vuikit" [ref=e634]
+              - link [ref=e635] [cursor=pointer]:
+                - /url: https://play.vuetifyjs.com
+                - img "vplay" [ref=e636]
+              - link [ref=e637] [cursor=pointer]:
+                - /url: https://snips.vuetifyjs.com
+                - img "vsnips" [ref=e638]
+              - link [ref=e639] [cursor=pointer]:
+                - /url: https://github.com/vuetifyjs/mcp/
+                - img "vmcp" [ref=e640]
+              - link [ref=e641] [cursor=pointer]:
+                - /url: https://github.com/vuetifyjs/cli/
+                - img "vcli" [ref=e642]
+              - link [ref=e643] [cursor=pointer]:
+                - /url: https://github.com/vuetifyjs/eslint-config-vuetify
+                - img "veslconfig" [ref=e644]
+              - link [ref=e645] [cursor=pointer]:
+                - /url: https://github.com/vuetifyjs/eslint-plugin-vuetify
+                - img "veslplugin" [ref=e646]
+              - link [ref=e647] [cursor=pointer]:
+                - /url: https://github.com/vuetifyjs/unocss-preset-vuetify
+                - img "vunopreset" [ref=e648]
+              - link [ref=e649] [cursor=pointer]:
+                - /url: https://vuetifyjs.com/one
+                - img "vone" [ref=e650]
+              - link [ref=e651] [cursor=pointer]:
+                - /url: https://github.com/vuetifyjs/create
+                - img "vcreate" [ref=e652]
+              - link [ref=e653] [cursor=pointer]:
+                - /url: https://0.vuetifyjs.com
+                - img "vzero" [ref=e654]
+            - generic [aria-hidden] [ref=e655]:
+              - link [ref=e656] [cursor=pointer]:
+                - /url: https://issues.vuetifyjs.com
+              - link [ref=e658] [cursor=pointer]:
+                - /url: https://github.com/vuetifyjs/vuetify-loader
+              - link [ref=e660] [cursor=pointer]:
+                - /url: https://store.vuetifyjs.com
+              - link [ref=e662] [cursor=pointer]:
+                - /url: https://studio.vuetifyjs.com
+              - link [ref=e664] [cursor=pointer]:
+                - /url: https://bin.vuetifyjs.com
+              - link [ref=e666] [cursor=pointer]:
+                - /url: https://link.vuetifyjs.com
+              - link [ref=e668] [cursor=pointer]:
+                - /url: https://store.vuetifyjs.com/products/vuetify-ui-kit-figma
+              - link [ref=e670] [cursor=pointer]:
+                - /url: https://play.vuetifyjs.com
+              - link [ref=e672] [cursor=pointer]:
+                - /url: https://snips.vuetifyjs.com
+              - link [ref=e674] [cursor=pointer]:
+                - /url: https://github.com/vuetifyjs/mcp/
+              - link [ref=e676] [cursor=pointer]:
+                - /url: https://github.com/vuetifyjs/cli/
+              - link [ref=e678] [cursor=pointer]:
+                - /url: https://github.com/vuetifyjs/eslint-config-vuetify
+              - link [ref=e680] [cursor=pointer]:
+                - /url: https://github.com/vuetifyjs/eslint-plugin-vuetify
+              - link [ref=e682] [cursor=pointer]:
+                - /url: https://github.com/vuetifyjs/unocss-preset-vuetify
+              - link [ref=e684] [cursor=pointer]:
+                - /url: https://vuetifyjs.com/one
+              - link [ref=e686] [cursor=pointer]:
+                - /url: https://github.com/vuetifyjs/create
+              - link [ref=e688] [cursor=pointer]:
+                - /url: https://0.vuetifyjs.com
+            - generic [aria-hidden] [ref=e690]:
+              - link [ref=e691] [cursor=pointer]:
+                - /url: https://issues.vuetifyjs.com
+              - link [ref=e693] [cursor=pointer]:
+                - /url: https://github.com/vuetifyjs/vuetify-loader
+              - link [ref=e695] [cursor=pointer]:
+                - /url: https://store.vuetifyjs.com
+              - link [ref=e697] [cursor=pointer]:
+                - /url: https://studio.vuetifyjs.com
+              - link [ref=e699] [cursor=pointer]:
+                - /url: https://bin.vuetifyjs.com
+              - link [ref=e701] [cursor=pointer]:
+                - /url: https://link.vuetifyjs.com
+              - link [ref=e703] [cursor=pointer]:
+                - /url: https://store.vuetifyjs.com/products/vuetify-ui-kit-figma
+              - link [ref=e705] [cursor=pointer]:
+                - /url: https://play.vuetifyjs.com
+              - link [ref=e707] [cursor=pointer]:
+                - /url: https://snips.vuetifyjs.com
+              - link [ref=e709] [cursor=pointer]:
+                - /url: https://github.com/vuetifyjs/mcp/
+              - link [ref=e711] [cursor=pointer]:
+                - /url: https://github.com/vuetifyjs/cli/
+              - link [ref=e713] [cursor=pointer]:
+                - /url: https://github.com/vuetifyjs/eslint-config-vuetify
+              - link [ref=e715] [cursor=pointer]:
+                - /url: https://github.com/vuetifyjs/eslint-plugin-vuetify
+              - link [ref=e717] [cursor=pointer]:
+                - /url: https://github.com/vuetifyjs/unocss-preset-vuetify
+              - link [ref=e719] [cursor=pointer]:
+                - /url: https://vuetifyjs.com/one
+              - link [ref=e721] [cursor=pointer]:
+                - /url: https://github.com/vuetifyjs/create
+              - link [ref=e723] [cursor=pointer]:
+                - /url: https://0.vuetifyjs.com
+      - separator [ref=e725]
+      - generic [ref=e728]:
+        - generic [ref=e729]:
+          - paragraph [ref=e731]: Everything in One Place
+          - heading "Vuetify One" [level=4] [ref=e732]
+          - heading "A unified platform providing powerful all Ecosystem Tools in one place. Build faster, collaborate better, and create stunning Vuetify applications." [level=6] [ref=e735]
+        - generic [ref=e736]:
+          - link [ref=e738] [cursor=pointer]:
+            - /url: https://play.vuetifyjs.com
+            - paragraph [ref=e741]: An interactive playground to experiment with Vuetify components and features in real-time.
+          - link [ref=e743] [cursor=pointer]:
+            - /url: https://bin.vuetifyjs.com
+            - paragraph [ref=e745]: A code sharing platform tailored for Vuetify projects, enabling easy collaboration and sharing of code snippets.
+          - link [ref=e747] [cursor=pointer]:
+            - /url: https://studio.vuetifyjs.com
+            - paragraph [ref=e749]: A visual development environment for building Vuetify applications with drag-and-drop components and real-time previews.
+          - link [ref=e751] [cursor=pointer]:
+            - /url: https://link.vuetifyjs.com
+            - paragraph [ref=e753]: A URL shortening service designed for Vuetify developers to create and manage short links efficiently.
+          - link [ref=e755] [cursor=pointer]:
+            - /url: https://github.com/vuetifyjs/mcp/
+            - paragraph [ref=e757]: Model Context Protocol (MCP) server providing Vuetify component information and documentation.
+          - link [ref=e759] [cursor=pointer]:
+            - /url: https://issues.vuetifyjs.com
+            - paragraph [ref=e761]: Easily report issues and request features for projects in the Vuetify Ecosystem.
+          - link "See Subscription Benefits" [ref=e763] [cursor=pointer]:
+            - /url: /en/one/
+      - separator [ref=e769]
+      - generic [ref=e772]:
+        - generic [ref=e773]:
+          - paragraph [ref=e775]: Tools & Resources
+          - heading "Vuetify Tooling" [level=4] [ref=e776]
+          - heading "Vuetify provides a suite of tools for managing your Vuetify projects." [level=6] [ref=e779]
+        - table [ref=e783]:
+          - rowgroup [ref=e784]:
+            - row [ref=e785]:
+              - columnheader "Tool" [ref=e786]
+              - columnheader "Type" [ref=e787]
+              - columnheader "Description" [ref=e788]
+          - rowgroup [ref=e789]:
+            - row [ref=e790]:
+              - cell [ref=e791]:
+                - link "Vuetify Create" [ref=e811] [cursor=pointer]:
+                  - /url: https://github.com/vuetifyjs/create/
+              - cell "Scaffolding" [ref=e815]
+              - cell "Scaffold your next Vuetify application with just a few commands." [ref=e818]
+            - row [ref=e819]:
+              - cell [ref=e820]:
+                - link "Vuetify CLI" [ref=e827] [cursor=pointer]:
+                  - /url: https://github.com/vuetifyjs/cli/
+              - cell "CLI" [ref=e831]
+              - cell "Command-line interface for managing Vuetify projects." [ref=e834]
+            - row [ref=e835]:
+              - cell [ref=e836]:
+                - link "Vuetify UI Kit" [ref=e847] [cursor=pointer]:
+                  - /url: https://store.vuetifyjs.com/products/vuetify-ui-kit-figma
+              - cell "Design" [ref=e851]
+              - cell "Figma UI Kit based on Material Design for creating custom components." [ref=e854]
+            - row [ref=e855]:
+              - cell [ref=e856]:
+                - link "Vuetify ESLint Config" [ref=e863] [cursor=pointer]:
+                  - /url: https://github.com/vuetifyjs/eslint-config-vuetify
+              - cell "Linting" [ref=e867]
+              - cell "Opinionated ESLint config to keep your code clean and consistent." [ref=e870]
+            - row [ref=e871]:
+              - cell [ref=e872]:
+                - link "Vuetify ESLint Plugin" [ref=e879] [cursor=pointer]:
+                  - /url: https://github.com/vuetifyjs/eslint-plugin-vuetify
+              - cell "Migration" [ref=e883]
+              - cell "Automated version upgrade plugin for seamless migrations." [ref=e886]
+            - row [ref=e887]:
+              - cell [ref=e888]:
+                - link "Vuetify Loader" [ref=e895] [cursor=pointer]:
+                  - /url: https://github.com/vuetifyjs/vuetify-loader
+              - cell "Build" [ref=e899]
+              - cell "Vite and Webpack loader for automatic component imports." [ref=e902]
+      - separator [ref=e903]
+      - generic [ref=e907]:
+        - generic [ref=e908]:
+          - paragraph [ref=e909]: Premium Examples
+          - heading "Beautiful UI snippets, built with Vuetify" [level=4] [ref=e910]: Beautiful UI snippets,built with Vuetify
+          - heading "Vuetify Snips is a collection of over 560 beautifully crafted UI snippets, built with Vuetify, aimed at making your development process easier and faster." [level=6] [ref=e911]
+          - generic [ref=e912]:
+            - link "Browse Vuetify Snips" [ref=e913] [cursor=pointer]:
+              - /url: https://snips.vuetifyjs.com/
+            - link "FAQs" [ref=e919] [cursor=pointer]:
+              - /url: https://snips.vuetifyjs.com/#faqs
+        - generic [ref=e921]:
+          - generic:
+            - generic:
+              - generic:
+                - generic:
+                  - generic:
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic: Misty Mountains
+                            - button
+                          - generic: 1st Dec 2025
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic: Lake Reflection
+                            - button
+                          - generic: 2nd Dec 2025
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic: Forest Sunrise
+                            - button
+                          - generic: 3rd Dec 2025
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic: Mountain Vista
+                            - button
+                          - generic: 4th Dec 2025
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic: Lava Dripping
+                            - button
+                          - generic: 5th Dec 2025
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic: Lightning Storm
+                            - button
+                          - generic: 6th Dec 2025
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic: Rock Monolith
+                            - button
+                          - generic: 7th Dec 2025
+                    - generic:
+                      - generic:
+                        - generic:
+                          - generic:
+                            - generic: Northern Lights
+                            - button
+                          - generic: 8th Dec 2025
+      - separator [ref=e922]
+      - generic [ref=e926]:
+        - generic [ref=e927]:
+          - paragraph [ref=e928]: Vuetify Support Services
+          - heading "Need support with your Vuetify project?" [level=4] [ref=e929]
+          - heading "We've got you covered. We offer a range of support options to help you get the most out of Vuetify." [level=6] [ref=e930]
+          - link "Get Support Now" [ref=e932] [cursor=pointer]:
+            - /url: /en/introduction/enterprise-support/
+        - list [ref=e940]:
+          - link "Single Developer Support Get professional support from the experts behind Vuetify." [ref=e941] [cursor=pointer]:
+            - /url: /en/introduction/enterprise-support/
+            - generic [ref=e945]:
+              - generic [ref=e946]: Single Developer Support
+              - generic [ref=e947]: Get professional support from the experts behind Vuetify.
+            - button [ref=e949]
+          - separator [ref=e954]
+          - link "Consulting Services Epicmax provides consulting services for your project." [ref=e955] [cursor=pointer]:
+            - /url: /en/introduction/enterprise-support/#consulting-services
+            - generic [ref=e959]:
+              - generic [ref=e960]: Consulting Services
+              - generic [ref=e961]: Epicmax provides consulting services for your project.
+            - button [ref=e963]
+          - separator [ref=e968]
+          - link "Extended LTS support HeroDevs provides extended long-term support for Vuetify 2 users." [ref=e969] [cursor=pointer]:
+            - /url: https://v2.vuetifyjs.com/about/eol/#consider-herodevs-extended-lts-support
+            - generic [ref=e973]:
+              - generic [ref=e974]: Extended LTS support
+              - generic [ref=e975]: HeroDevs provides extended long-term support for Vuetify 2 users.
+            - button [ref=e977]
+      - separator [ref=e982]
+      - generic [ref=e986]:
+        - heading "Join our community of 40k+ developers" [level=4] [ref=e990]
+        - paragraph [ref=e991]: Join us to get help with your Vuetify projects, share your work, and connect with other developers on Discord.
+        - link "Join Our Discord" [ref=e992] [cursor=pointer]:
+          - /url: https://community.vuetifyjs.com/
+      - separator [ref=e998]
+      - generic [ref=e1001]:
+        - generic [ref=e1002]:
+          - paragraph [ref=e1003]: Latest news and updates
+          - heading "Vuetify Blog" [level=4] [ref=e1004]
+          - heading "Stay up to date with the latest news and updates from the Vuetify team." [level=6] [ref=e1007]
+        - generic [ref=e1008]:
+          - generic [ref=e1009]:
+            - generic [ref=e1010]:
+              - generic [ref=e1011]: November 20, 2026
+              - link "Announcing Vuetify0 v1.4" [ref=e1016] [cursor=pointer]:
+                - /url: /en/blog/announcing-vuetify0-v1-4/
+              - generic [ref=e1017]: Vuetify0 v1.4 is out. It adds TimePicker and createCalendar, and useDate now works without an adapter and handles non-Gregorian calendars.
+              - generic [ref=e1019]:
+                - text: John Leider
+                - link "Read more" [ref=e1022] [cursor=pointer]:
+                  - /url: /en/blog/announcing-vuetify0-v1-4/
+            - generic [ref=e1028]:
+              - generic [ref=e1029]: November 11, 2026
+              - link "October 2026 Update" [ref=e1034] [cursor=pointer]:
+                - /url: /en/blog/october-2026-update/
+              - generic [ref=e1035]: v4.3.0 and Vuetify0 v1.3.0 shipped. What to check before you update, how Vuetify apps built with Vite 8 can ship less JavaScript, SSR layouts that no longer shift, and the design systems on the way for Vuetify0...
+              - generic [ref=e1037]:
+                - text: John Leider
+                - link "Read more" [ref=e1040] [cursor=pointer]:
+                  - /url: /en/blog/october-2026-update/
+          - generic [ref=e1046]:
+            - generic [ref=e1047]:
+              - generic [ref=e1048]: October 26, 2026
+              - link "Announcing Vuetify0 v1.3" [ref=e1053] [cursor=pointer]:
+                - /url: /en/blog/announcing-vuetify0-v1-3/
+              - generic [ref=e1054]: Vuetify0 v1.3 is out. Kanban and Menu are the pages to open first. Tour, Otp, and Virtualizer shipped as compound c
+              - generic [ref=e1056]:
+                - text: John Leider
+                - link "Read more" [ref=e1059] [cursor=pointer]:
+                  - /url: /en/blog/announcing-vuetify0-v1-3/
+              - separator [ref=e1065]
+            - generic [ref=e1066]:
+              - generic [ref=e1067]: October 20, 2026
+              - link "Announcing Vuetify v4.3" [ref=e1072] [cursor=pointer]:
+                - /url: /en/blog/announcing-vuetify-4.3/
+              - generic [ref=e1073]: Vuetify v4.3 "Paladin" adds more control over filtering and selection in data tables and forms, a batch of new labs...
+              - generic [ref=e1075]:
+                - text: John Leider
+                - link "Read more" [ref=e1078] [cursor=pointer]:
+                  - /url: /en/blog/announcing-vuetify-4.3/
+              - separator [ref=e1084]
+            - generic [ref=e1085]:
+              - generic [ref=e1086]: October 7, 2026
+              - link "September 2026 Update" [ref=e1091] [cursor=pointer]:
+                - /url: /en/blog/september-2026-update/
+              - generic [ref=e1092]: "Vuetify 4.2 got three patches while dev filled up for 4.3: VInfiniteCarousel, MD3 tab sliders, modal rail drawers a..."
+              - generic [ref=e1094]:
+                - text: Jacek Czarniecki
+                - link "Read more" [ref=e1097] [cursor=pointer]:
+                  - /url: /en/blog/september-2026-update/
+              - separator [ref=e1103]
+            - generic [ref=e1104]:
+              - generic [ref=e1105]: September 14, 2026
+              - link "August 2026 Update" [ref=e1110] [cursor=pointer]:
+                - /url: /en/blog/august-2026-update/
+              - generic [ref=e1111]: Vuetify 4.2 went into beta on August 27 and stable on September 2. It makes @vuetify/v0 the framework's first (and ...
+              - generic [ref=e1113]:
+                - text: Jacek Czarniecki
+                - link "Read more" [ref=e1116] [cursor=pointer]:
+                  - /url: /en/blog/august-2026-update/
+        - link "Read More Posts" [ref=e1122] [cursor=pointer]:
+          - /url: /en/blog/
+  - contentinfo [ref=e1128]:
+    - generic [ref=e1129]:
+      - generic [ref=e1131]:
+        - link "reddit" [ref=e1132] [cursor=pointer]:
+          - /url: https://www.reddit.com/r/vuetifyjs
+        - link "github" [ref=e1136] [cursor=pointer]:
+          - /url: https://github.com/vuetifyjs/vuetify
+        - link "x" [ref=e1140] [cursor=pointer]:
+          - /url: https://x.com/vuetifyjs
+        - link "bluesky" [ref=e1144] [cursor=pointer]:
+          - /url: https://bsky.app/profile/vuetify.bsky.social
+        - link "discord" [ref=e1148] [cursor=pointer]:
+          - /url: https://community.vuetifyjs.com
+      - separator [ref=e1154]
+      - generic [ref=e1155]:
+        - generic [ref=e1156]:
+          - text: Released under the
+          - link "MIT License" [ref=e1157] [cursor=pointer]:
+            - /url: https://github.com/vuetifyjs/vuetify/blob/master/LICENSE.md
+        - generic [ref=e1158]: Copyright © 2016-2026 Vuetify
+        - link "Privacy Policy" [ref=e1159] [cursor=pointer]:
+          - /url: https://www.iubenda.com/privacy-policy/76325752
+        - text: •
+        - link "Cookie Policy" [ref=e1160] [cursor=pointer]:
+          - /url: https://www.iubenda.com/privacy-policy/76325752/cookie-policy
+        - text: •
+        - link "MCP Privacy Policy" [ref=e1161] [cursor=pointer]:
+          - /url: /en/legal/mcp-privacy/
+        - text: •
+        - link "Contact Us" [ref=e1162] [cursor=pointer]:
+          - /url: mailto:hello@vuetifyjs.com

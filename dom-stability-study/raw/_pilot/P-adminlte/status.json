@@ -4,7 +4,43 @@
  "group": "ADMIN",
  "started_at": "2026-12-11T03:20:44.015Z",
  "playwright": "1.63.0",
- "runs": {},
- "finished": false,
- "status": "running"
+ "runs": {
+  "run1": {
+   "ok": true,
+   "http_status": 200,
+   "networkidle_reached": true,
+   "goto_ms": 703,
+   "networkidle_wait_ms": 1151,
+   "capture_ms": 529,
+   "screenshot_mode": "fullpage",
+   "url_final": "https://adminlte.io/themes/v3/",
+   "errors": []
+  },
+  "run2": {
+   "ok": true,
+   "http_status": 200,
+   "networkidle_reached": true,
+   "goto_ms": 739,
+   "networkidle_wait_ms": 926,
+   "capture_ms": 1114,
+   "screenshot_mode": "fullpage",
+   "url_final": "https://adminlte.io/themes/v3/",
+   "errors": []
+  },
+  "run3": {
+   "http_status": 200,
+   "networkidle_reached": true,
+   "goto_ms": 965,
+   "networkidle_wait_ms": 1009,
+   "url_final": "https://adminlte.io/themes/v3/",
+   "run3_status": "not_spa",
+   "errors": []
+  }
+ },
+ "finished": true,
+ "status": "ok",
+ "browser_version": "158.0.8127.88",
+ "run3_status": "not_spa",
+ "ended_at": "2026-12-11T03:21:10.970Z",
+ "duration_s": 27
 }
