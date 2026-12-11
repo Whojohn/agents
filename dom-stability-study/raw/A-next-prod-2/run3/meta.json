@@ -1,0 +1,48 @@
+{
+ "run": "run3",
+ "url_requested": "https://www.magicleap.com",
+ "started_at": "2026-12-11T03:32:29.471Z",
+ "errors": [],
+ "http_status": 200,
+ "goto_ms": 636,
+ "networkidle_reached": true,
+ "networkidle_wait_ms": 1230,
+ "url_final": "https://www.magicleap.com/",
+ "orig_url": "https://www.magicleap.com/",
+ "nav_attempts": [
+  {
+   "link": {
+    "href": "https://www.magicleap.com/about-us",
+    "text": "About Us",
+    "normHref": "https://www.magicleap.com/about-us"
+   },
+   "result": "click_failed:elementHandle.click: Timeout 10000ms exceeded."
+  },
+  {
+   "link": {
+    "href": "https://www.magicleap.com/contact-us",
+    "text": "Contact Us",
+    "normHref": "https://www.magicleap.com/contact-us"
+   },
+   "result": "click_failed:elementHandle.click: Timeout 10000ms exceeded."
+  },
+  {
+   "link": {
+    "href": "https://www.magicleap.com/newsroom",
+    "text": "Newsroom",
+    "normHref": "https://www.magicleap.com/newsroom"
+   },
+   "result": "click_failed:elementHandle.click: Timeout 10000ms exceeded."
+  }
+ ],
+ "nav_candidates": {
+  "eligible": 4,
+  "total": 6,
+  "skip_reasons": {
+   "current_page": 2
+  },
+  "skeleton_roots": 2
+ },
+ "run3_status": "nav_click_failed",
+ "ended_at": "2026-12-11T03:33:03.516Z"
+}

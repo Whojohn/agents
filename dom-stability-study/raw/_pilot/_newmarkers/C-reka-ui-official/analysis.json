@@ -1,0 +1,979 @@
+{
+ "analysis_version": 1,
+ "site_id": "C-reka-ui-official",
+ "url": "https://reka-ui.com",
+ "group": "C",
+ "status": "ok",
+ "run3_status": "ok",
+ "runs": {
+  "run1": {
+   "page": {
+    "cls": {
+     "elements": 408,
+     "elements_with_class": 338,
+     "tokens_inst": 2940,
+     "tokens_uniq": 436,
+     "hash_inst": 0,
+     "hash_inst_ratio": 0,
+     "hash_uniq": 0,
+     "hash_uniq_ratio": 0,
+     "library_inst": 72,
+     "library_inst_ratio": 0.024489795918367346,
+     "library_uniq": 6,
+     "library_uniq_ratio": 0.013761467889908258,
+     "atomic_inst": 2844,
+     "atomic_inst_ratio": 0.9673469387755103,
+     "atomic_uniq": 418,
+     "atomic_uniq_ratio": 0.9587155963302753,
+     "semantic_inst": 24,
+     "semantic_inst_ratio": 0.00816326530612245,
+     "semantic_uniq": 12,
+     "semantic_uniq_ratio": 0.027522935779816515,
+     "subrules": {
+      "atomic:variant": 1112,
+      "atomic:tw-value": 803,
+      "atomic:tw-prefix-keyword": 394,
+      "atomic:tw-keyword": 392,
+      "atomic:weak-util": 124,
+      "library:icons:iconify": 72,
+      "semantic:other": 24,
+      "atomic:bs/vuetify/quasar-util": 19
+     }
+    },
+    "id": {
+     "elements_with_id": 6,
+     "auto": 2,
+     "semantic": 4,
+     "auto_ratio": 0.3333333333333333,
+     "semantic_ratio": 0.6666666666666666,
+     "subrules": {
+      "semantic:other": 4,
+      "auto:vue-useid(3.5)": 2
+     }
+    },
+    "inter": {
+     "visible": 92,
+     "invisible": 1,
+     "standard": 92,
+     "fake_buttons": 0,
+     "ax_known": 92,
+     "ax_ignored": 1,
+     "ax_ignored_reasons": {
+      "ariaHiddenElement": 1
+     },
+     "fake_ratio": 0,
+     "testid_ratio": 0,
+     "testid_ext_ratio": 0,
+     "named_ratio": 0.967391304347826,
+     "btnlink": 77,
+     "btnlink_nameless": 0,
+     "btnlink_nameless_ratio": 0,
+     "nameless_btnlink_of_interactive": 0,
+     "fake_generic": 0,
+     "fake_generic_ratio": 0,
+     "id_ratio": 0.043478260869565216,
+     "nonauto_id_ratio": 0.03260869565217391,
+     "nonhash_class_ratio": 0.9782608695652174,
+     "semantic_class_ratio": 0,
+     "any_class_ratio": 0.9782608695652174,
+     "links": 21,
+     "link_href_ratio": 1,
+     "shadow_ratio": 0,
+     "namesrc_aria-label": 0.7528089887640449,
+     "namesrc_aria-labelledby": 0,
+     "namesrc_contents": 0.2247191011235955,
+     "namesrc_title": 0,
+     "namesrc_alt": 0,
+     "namesrc_label": 0.011235955056179775,
+     "namesrc_placeholder": 0.011235955056179775,
+     "namesrc_value/implicit": 0,
+     "namesrc_other": 0,
+     "namesrc_raw": {
+      "contents": 20,
+      "aria-label": 67,
+      "label": 1,
+      "placeholder": 1
+     }
+    }
+   },
+   "skel": {
+    "cls": {
+     "elements": 33,
+     "elements_with_class": 31,
+     "tokens_inst": 190,
+     "tokens_uniq": 90,
+     "hash_inst": 0,
+     "hash_inst_ratio": 0,
+     "hash_uniq": 0,
+     "hash_uniq_ratio": 0,
+     "library_inst": 14,
+     "library_inst_ratio": 0.07368421052631578,
+     "library_uniq": 4,
+     "library_uniq_ratio": 0.044444444444444446,
+     "atomic_inst": 176,
+     "atomic_inst_ratio": 0.9263157894736842,
+     "atomic_uniq": 86,
+     "atomic_uniq_ratio": 0.9555555555555556,
+     "semantic_inst": 0,
+     "semantic_inst_ratio": 0,
+     "semantic_uniq": 0,
+     "semantic_uniq_ratio": 0,
+     "subrules": {
+      "atomic:tw-value": 79,
+      "atomic:tw-prefix-keyword": 30,
+      "atomic:variant": 26,
+      "atomic:tw-keyword": 22,
+      "atomic:weak-util": 16,
+      "library:icons:iconify": 14,
+      "atomic:bs/vuetify/quasar-util": 3
+     }
+    },
+    "id": {
+     "elements_with_id": 3,
+     "auto": 2,
+     "semantic": 1,
+     "auto_ratio": 0.6666666666666666,
+     "semantic_ratio": 0.3333333333333333,
+     "subrules": {
+      "auto:vue-useid(3.5)": 2,
+      "semantic:other": 1
+     }
+    },
+    "inter": {
+     "visible": 10,
+     "invisible": 1,
+     "standard": 10,
+     "fake_buttons": 0,
+     "ax_known": 10,
+     "ax_ignored": 0,
+     "ax_ignored_reasons": {},
+     "fake_ratio": 0,
+     "testid_ratio": 0,
+     "testid_ext_ratio": 0,
+     "named_ratio": 1,
+     "btnlink": 9,
+     "btnlink_nameless": 0,
+     "btnlink_nameless_ratio": 0,
+     "nameless_btnlink_of_interactive": 0,
+     "fake_generic": 0,
+     "fake_generic_ratio": 0,
+     "id_ratio": 0.2,
+     "nonauto_id_ratio": 0.1,
+     "nonhash_class_ratio": 1,
+     "semantic_class_ratio": 0,
+     "any_class_ratio": 1,
+     "links": 7,
+     "link_href_ratio": 1,
+     "shadow_ratio": 0,
+     "namesrc_aria-label": 0.4,
+     "namesrc_aria-labelledby": 0,
+     "namesrc_contents": 0.6,
+     "namesrc_title": 0,
+     "namesrc_alt": 0,
+     "namesrc_label": 0,
+     "namesrc_placeholder": 0,
+     "namesrc_value/implicit": 0,
+     "namesrc_other": 0,
+     "namesrc_raw": {
+      "contents": 6,
+      "aria-label": 4
+     }
+    }
+   },
+   "ax_method": "cdp",
+   "skeleton": {
+    "roots": [
+     {
+      "rule": "landmark:header",
+      "tag": "header",
+      "c": "w-full py-4 sticky top-0 z-20 transition-all duration-500 h-[68px] md:h-full bg-",
+      "ic": 10
+     }
+    ],
+    "guards": [],
+    "rules": [
+     "landmark:header"
+    ],
+    "interactive_share": 0.10869565217391304,
+    "elements": 33
+   },
+   "counts": {
+    "elements": 408,
+    "shadowRoots": 0,
+    "iframes": 0,
+    "svgInternalSkipped": 58,
+    "truncated": false,
+    "closedShadowHint": 0
+   },
+   "doc_h": 4478,
+   "meta": {
+    "networkidle_reached": true,
+    "http_status": 200,
+    "screenshot_mode": "fullpage",
+    "url_final": "https://reka-ui.com/",
+    "ax_missing": 0
+   }
+  },
+  "run2": {
+   "page": {
+    "cls": {
+     "elements": 408,
+     "elements_with_class": 338,
+     "tokens_inst": 2940,
+     "tokens_uniq": 436,
+     "hash_inst": 0,
+     "hash_inst_ratio": 0,
+     "hash_uniq": 0,
+     "hash_uniq_ratio": 0,
+     "library_inst": 72,
+     "library_inst_ratio": 0.024489795918367346,
+     "library_uniq": 6,
+     "library_uniq_ratio": 0.013761467889908258,
+     "atomic_inst": 2844,
+     "atomic_inst_ratio": 0.9673469387755103,
+     "atomic_uniq": 418,
+     "atomic_uniq_ratio": 0.9587155963302753,
+     "semantic_inst": 24,
+     "semantic_inst_ratio": 0.00816326530612245,
+     "semantic_uniq": 12,
+     "semantic_uniq_ratio": 0.027522935779816515,
+     "subrules": {
+      "atomic:variant": 1112,
+      "atomic:tw-value": 803,
+      "atomic:tw-prefix-keyword": 394,
+      "atomic:tw-keyword": 392,
+      "atomic:weak-util": 124,
+      "library:icons:iconify": 72,
+      "semantic:other": 24,
+      "atomic:bs/vuetify/quasar-util": 19
+     }
+    },
+    "id": {
+     "elements_with_id": 6,
+     "auto": 2,
+     "semantic": 4,
+     "auto_ratio": 0.3333333333333333,
+     "semantic_ratio": 0.6666666666666666,
+     "subrules": {
+      "semantic:other": 4,
+      "auto:vue-useid(3.5)": 2
+     }
+    },
+    "inter": {
+     "visible": 92,
+     "invisible": 1,
+     "standard": 92,
+     "fake_buttons": 0,
+     "ax_known": 92,
+     "ax_ignored": 1,
+     "ax_ignored_reasons": {
+      "ariaHiddenElement": 1
+     },
+     "fake_ratio": 0,
+     "testid_ratio": 0,
+     "testid_ext_ratio": 0,
+     "named_ratio": 0.967391304347826,
+     "btnlink": 77,
+     "btnlink_nameless": 0,
+     "btnlink_nameless_ratio": 0,
+     "nameless_btnlink_of_interactive": 0,
+     "fake_generic": 0,
+     "fake_generic_ratio": 0,
+     "id_ratio": 0.043478260869565216,
+     "nonauto_id_ratio": 0.03260869565217391,
+     "nonhash_class_ratio": 0.9782608695652174,
+     "semantic_class_ratio": 0,
+     "any_class_ratio": 0.9782608695652174,
+     "links": 21,
+     "link_href_ratio": 1,
+     "shadow_ratio": 0,
+     "namesrc_aria-label": 0.7528089887640449,
+     "namesrc_aria-labelledby": 0,
+     "namesrc_contents": 0.2247191011235955,
+     "namesrc_title": 0,
+     "namesrc_alt": 0,
+     "namesrc_label": 0.011235955056179775,
+     "namesrc_placeholder": 0.011235955056179775,
+     "namesrc_value/implicit": 0,
+     "namesrc_other": 0,
+     "namesrc_raw": {
+      "contents": 20,
+      "aria-label": 67,
+      "label": 1,
+      "placeholder": 1
+     }
+    }
+   },
+   "skel": {
+    "cls": {
+     "elements": 33,
+     "elements_with_class": 31,
+     "tokens_inst": 190,
+     "tokens_uniq": 90,
+     "hash_inst": 0,
+     "hash_inst_ratio": 0,
+     "hash_uniq": 0,
+     "hash_uniq_ratio": 0,
+     "library_inst": 14,
+     "library_inst_ratio": 0.07368421052631578,
+     "library_uniq": 4,
+     "library_uniq_ratio": 0.044444444444444446,
+     "atomic_inst": 176,
+     "atomic_inst_ratio": 0.9263157894736842,
+     "atomic_uniq": 86,
+     "atomic_uniq_ratio": 0.9555555555555556,
+     "semantic_inst": 0,
+     "semantic_inst_ratio": 0,
+     "semantic_uniq": 0,
+     "semantic_uniq_ratio": 0,
+     "subrules": {
+      "atomic:tw-value": 79,
+      "atomic:tw-prefix-keyword": 30,
+      "atomic:variant": 26,
+      "atomic:tw-keyword": 22,
+      "atomic:weak-util": 16,
+      "library:icons:iconify": 14,
+      "atomic:bs/vuetify/quasar-util": 3
+     }
+    },
+    "id": {
+     "elements_with_id": 3,
+     "auto": 2,
+     "semantic": 1,
+     "auto_ratio": 0.6666666666666666,
+     "semantic_ratio": 0.3333333333333333,
+     "subrules": {
+      "auto:vue-useid(3.5)": 2,
+      "semantic:other": 1
+     }
+    },
+    "inter": {
+     "visible": 10,
+     "invisible": 1,
+     "standard": 10,
+     "fake_buttons": 0,
+     "ax_known": 10,
+     "ax_ignored": 0,
+     "ax_ignored_reasons": {},
+     "fake_ratio": 0,
+     "testid_ratio": 0,
+     "testid_ext_ratio": 0,
+     "named_ratio": 1,
+     "btnlink": 9,
+     "btnlink_nameless": 0,
+     "btnlink_nameless_ratio": 0,
+     "nameless_btnlink_of_interactive": 0,
+     "fake_generic": 0,
+     "fake_generic_ratio": 0,
+     "id_ratio": 0.2,
+     "nonauto_id_ratio": 0.1,
+     "nonhash_class_ratio": 1,
+     "semantic_class_ratio": 0,
+     "any_class_ratio": 1,
+     "links": 7,
+     "link_href_ratio": 1,
+     "shadow_ratio": 0,
+     "namesrc_aria-label": 0.4,
+     "namesrc_aria-labelledby": 0,
+     "namesrc_contents": 0.6,
+     "namesrc_title": 0,
+     "namesrc_alt": 0,
+     "namesrc_label": 0,
+     "namesrc_placeholder": 0,
+     "namesrc_value/implicit": 0,
+     "namesrc_other": 0,
+     "namesrc_raw": {
+      "contents": 6,
+      "aria-label": 4
+     }
+    }
+   },
+   "ax_method": "cdp",
+   "skeleton": {
+    "roots": [
+     {
+      "rule": "landmark:header",
+      "tag": "header",
+      "c": "w-full py-4 sticky top-0 z-20 transition-all duration-500 h-[68px] md:h-full bg-",
+      "ic": 10
+     }
+    ],
+    "guards": [],
+    "rules": [
+     "landmark:header"
+    ],
+    "interactive_share": 0.10869565217391304,
+    "elements": 33
+   },
+   "counts": {
+    "elements": 408,
+    "shadowRoots": 0,
+    "iframes": 0,
+    "svgInternalSkipped": 58,
+    "truncated": false,
+    "closedShadowHint": 0
+   },
+   "doc_h": 4478,
+   "meta": {
+    "networkidle_reached": true,
+    "http_status": 200,
+    "screenshot_mode": "fullpage",
+    "url_final": "https://reka-ui.com/",
+    "ax_missing": 0
+   }
+  },
+  "run3": {
+   "page": {
+    "cls": {
+     "elements": 408,
+     "elements_with_class": 338,
+     "tokens_inst": 2940,
+     "tokens_uniq": 436,
+     "hash_inst": 0,
+     "hash_inst_ratio": 0,
+     "hash_uniq": 0,
+     "hash_uniq_ratio": 0,
+     "library_inst": 72,
+     "library_inst_ratio": 0.024489795918367346,
+     "library_uniq": 6,
+     "library_uniq_ratio": 0.013761467889908258,
+     "atomic_inst": 2844,
+     "atomic_inst_ratio": 0.9673469387755103,
+     "atomic_uniq": 418,
+     "atomic_uniq_ratio": 0.9587155963302753,
+     "semantic_inst": 24,
+     "semantic_inst_ratio": 0.00816326530612245,
+     "semantic_uniq": 12,
+     "semantic_uniq_ratio": 0.027522935779816515,
+     "subrules": {
+      "atomic:variant": 1112,
+      "atomic:tw-value": 803,
+      "atomic:tw-prefix-keyword": 394,
+      "atomic:tw-keyword": 392,
+      "atomic:weak-util": 124,
+      "library:icons:iconify": 72,
+      "semantic:other": 24,
+      "atomic:bs/vuetify/quasar-util": 19
+     }
+    },
+    "id": {
+     "elements_with_id": 6,
+     "auto": 2,
+     "semantic": 4,
+     "auto_ratio": 0.3333333333333333,
+     "semantic_ratio": 0.6666666666666666,
+     "subrules": {
+      "semantic:other": 4,
+      "auto:vue-useid(3.5)": 2
+     }
+    },
+    "inter": {
+     "visible": 92,
+     "invisible": 1,
+     "standard": 92,
+     "fake_buttons": 0,
+     "ax_known": 92,
+     "ax_ignored": 1,
+     "ax_ignored_reasons": {
+      "ariaHiddenElement": 1
+     },
+     "fake_ratio": 0,
+     "testid_ratio": 0,
+     "testid_ext_ratio": 0,
+     "named_ratio": 0.967391304347826,
+     "btnlink": 77,
+     "btnlink_nameless": 0,
+     "btnlink_nameless_ratio": 0,
+     "nameless_btnlink_of_interactive": 0,
+     "fake_generic": 0,
+     "fake_generic_ratio": 0,
+     "id_ratio": 0.043478260869565216,
+     "nonauto_id_ratio": 0.03260869565217391,
+     "nonhash_class_ratio": 0.9782608695652174,
+     "semantic_class_ratio": 0,
+     "any_class_ratio": 0.9782608695652174,
+     "links": 21,
+     "link_href_ratio": 1,
+     "shadow_ratio": 0,
+     "namesrc_aria-label": 0.7528089887640449,
+     "namesrc_aria-labelledby": 0,
+     "namesrc_contents": 0.2247191011235955,
+     "namesrc_title": 0,
+     "namesrc_alt": 0,
+     "namesrc_label": 0.011235955056179775,
+     "namesrc_placeholder": 0.011235955056179775,
+     "namesrc_value/implicit": 0,
+     "namesrc_other": 0,
+     "namesrc_raw": {
+      "contents": 20,
+      "aria-label": 67,
+      "label": 1,
+      "placeholder": 1
+     }
+    }
+   },
+   "skel": {
+    "cls": {
+     "elements": 33,
+     "elements_with_class": 31,
+     "tokens_inst": 190,
+     "tokens_uniq": 90,
+     "hash_inst": 0,
+     "hash_inst_ratio": 0,
+     "hash_uniq": 0,
+     "hash_uniq_ratio": 0,
+     "library_inst": 14,
+     "library_inst_ratio": 0.07368421052631578,
+     "library_uniq": 4,
+     "library_uniq_ratio": 0.044444444444444446,
+     "atomic_inst": 176,
+     "atomic_inst_ratio": 0.9263157894736842,
+     "atomic_uniq": 86,
+     "atomic_uniq_ratio": 0.9555555555555556,
+     "semantic_inst": 0,
+     "semantic_inst_ratio": 0,
+     "semantic_uniq": 0,
+     "semantic_uniq_ratio": 0,
+     "subrules": {
+      "atomic:tw-value": 79,
+      "atomic:tw-prefix-keyword": 30,
+      "atomic:variant": 26,
+      "atomic:tw-keyword": 22,
+      "atomic:weak-util": 16,
+      "library:icons:iconify": 14,
+      "atomic:bs/vuetify/quasar-util": 3
+     }
+    },
+    "id": {
+     "elements_with_id": 3,
+     "auto": 2,
+     "semantic": 1,
+     "auto_ratio": 0.6666666666666666,
+     "semantic_ratio": 0.3333333333333333,
+     "subrules": {
+      "auto:vue-useid(3.5)": 2,
+      "semantic:other": 1
+     }
+    },
+    "inter": {
+     "visible": 10,
+     "invisible": 1,
+     "standard": 10,
+     "fake_buttons": 0,
+     "ax_known": 10,
+     "ax_ignored": 0,
+     "ax_ignored_reasons": {},
+     "fake_ratio": 0,
+     "testid_ratio": 0,
+     "testid_ext_ratio": 0,
+     "named_ratio": 1,
+     "btnlink": 9,
+     "btnlink_nameless": 0,
+     "btnlink_nameless_ratio": 0,
+     "nameless_btnlink_of_interactive": 0,
+     "fake_generic": 0,
+     "fake_generic_ratio": 0,
+     "id_ratio": 0.2,
+     "nonauto_id_ratio": 0.1,
+     "nonhash_class_ratio": 1,
+     "semantic_class_ratio": 0,
+     "any_class_ratio": 1,
+     "links": 7,
+     "link_href_ratio": 1,
+     "shadow_ratio": 0,
+     "namesrc_aria-label": 0.4,
+     "namesrc_aria-labelledby": 0,
+     "namesrc_contents": 0.6,
+     "namesrc_title": 0,
+     "namesrc_alt": 0,
+     "namesrc_label": 0,
+     "namesrc_placeholder": 0,
+     "namesrc_value/implicit": 0,
+     "namesrc_other": 0,
+     "namesrc_raw": {
+      "contents": 6,
+      "aria-label": 4
+     }
+    }
+   },
+   "ax_method": "cdp",
+   "skeleton": {
+    "roots": [
+     {
+      "rule": "landmark:header",
+      "tag": "header",
+      "c": "w-full py-4 sticky top-0 z-20 transition-all duration-500 h-[68px] md:h-full bg-",
+      "ic": 10
+     }
+    ],
+    "guards": [],
+    "rules": [
+     "landmark:header"
+    ],
+    "interactive_share": 0.10869565217391304,
+    "elements": 33
+   },
+   "counts": {
+    "elements": 408,
+    "shadowRoots": 0,
+    "iframes": 0,
+    "svgInternalSkipped": 58,
+    "truncated": false,
+    "closedShadowHint": 0
+   },
+   "doc_h": 4478,
+   "meta": {
+    "networkidle_reached": true,
+    "http_status": 200,
+    "screenshot_mode": "fullpage",
+    "url_final": "https://reka-ui.com/",
+    "ax_missing": 0
+   }
+  }
+ },
+ "tech": {
+  "techs": [
+   {
+    "id": "vue3",
+    "category": "framework",
+    "evidence": {
+     "app_roots": 1,
+     "data_v_nodes": 0
+    },
+    "version": "3.5.46",
+    "coverage": 0.994
+   },
+   {
+    "id": "generator:vitepress",
+    "category": "generator",
+    "evidence": {
+     "meta_generator": "VitePress v1.6.3"
+    }
+   },
+   {
+    "id": "tailwind",
+    "category": "styling",
+    "evidence": {
+     "tw_css_vars": 51,
+     "tw_sheet_markers": 1526,
+     "tailwindish_tokens": 2403,
+     "tailwindish_share": 0.817
+    }
+   },
+   {
+    "id": "sass/less/stylus",
+    "category": "styling",
+    "evidence": {},
+    "status": "undetectable"
+   },
+   {
+    "id": "icons:iconify",
+    "category": "icons",
+    "evidence": {
+     "tokens": 72,
+     "distinct_anchors": 1,
+     "anchors": [
+      "iconify"
+     ]
+    }
+   },
+   {
+    "id": "reka-ui",
+    "category": "ui",
+    "evidence": {
+     "data_reka_attrs": 80,
+     "ids": 0
+    }
+   }
+  ],
+  "tokenTotals": {
+   "total": 2940,
+   "unique": 436,
+   "tailwindish": 2403
+  },
+  "signals": [
+   "vue-any"
+  ]
+ },
+ "tech_run": "run1",
+ "class_ctx": {
+  "libs": [
+   "icons:iconify",
+   "vue-router"
+  ],
+  "atomicSite": true
+ },
+ "stability": {
+  "r1_r2": {
+   "skel_all": {
+    "n_a": 33,
+    "n_b": 33,
+    "matched": 33,
+    "align_ratio": 1,
+    "align_ratio_b": 1,
+    "ambiguous_ratio": 0.3939393939393939,
+    "id_change_rate": 0,
+    "id_pairs": 3,
+    "class_elem_change_rate": 0,
+    "class_token_change_rate": 0,
+    "class_pairs": 31,
+    "aria_elem_change_rate": 0,
+    "aria_attr_change_rate": 0,
+    "aria_pairs": 14,
+    "data_elem_change_rate": 0,
+    "data_attr_change_rate": 0,
+    "data_pairs": 8,
+    "datav_elem_change_rate": null,
+    "datav_pairs": 0,
+    "name_change_rate": 0,
+    "name_pairs": 11,
+    "class_hash_token_change_rate": null,
+    "class_hash_token_pairs": 0,
+    "class_library_token_change_rate": 0,
+    "class_library_token_pairs": 14,
+    "class_atomic_token_change_rate": 0,
+    "class_atomic_token_pairs": 176,
+    "class_semantic_token_change_rate": null,
+    "class_semantic_token_pairs": 0,
+    "id_auto_change_rate": 0,
+    "id_auto_pairs": 2,
+    "id_semantic_change_rate": 0,
+    "id_semantic_pairs": 1,
+    "examples": []
+   },
+   "skel_inter": {
+    "n_a": 10,
+    "n_b": 10,
+    "matched": 10,
+    "align_ratio": 1,
+    "align_ratio_b": 1,
+    "ambiguous_ratio": 0,
+    "id_change_rate": 0,
+    "id_pairs": 2,
+    "class_elem_change_rate": 0,
+    "class_token_change_rate": 0,
+    "class_pairs": 10,
+    "aria_elem_change_rate": 0,
+    "aria_attr_change_rate": 0,
+    "aria_pairs": 6,
+    "data_elem_change_rate": 0,
+    "data_attr_change_rate": 0,
+    "data_pairs": 3,
+    "datav_elem_change_rate": null,
+    "datav_pairs": 0,
+    "name_change_rate": 0,
+    "name_pairs": 10,
+    "class_hash_token_change_rate": null,
+    "class_hash_token_pairs": 0,
+    "class_library_token_change_rate": null,
+    "class_library_token_pairs": 0,
+    "class_atomic_token_change_rate": 0,
+    "class_atomic_token_pairs": 102,
+    "class_semantic_token_change_rate": null,
+    "class_semantic_token_pairs": 0,
+    "id_auto_change_rate": 0,
+    "id_auto_pairs": 1,
+    "id_semantic_change_rate": 0,
+    "id_semantic_pairs": 1,
+    "examples": []
+   },
+   "page_inter": {
+    "n_a": 92,
+    "n_b": 92,
+    "matched": 92,
+    "align_ratio": 1,
+    "align_ratio_b": 1,
+    "ambiguous_ratio": 0.5217391304347826,
+    "id_change_rate": 0,
+    "id_pairs": 4,
+    "class_elem_change_rate": 0,
+    "class_token_change_rate": 0,
+    "class_pairs": 90,
+    "aria_elem_change_rate": 0,
+    "aria_attr_change_rate": 0,
+    "aria_pairs": 72,
+    "data_elem_change_rate": 0,
+    "data_attr_change_rate": 0,
+    "data_pairs": 64,
+    "datav_elem_change_rate": null,
+    "datav_pairs": 0,
+    "name_change_rate": 0,
+    "name_pairs": 92,
+    "class_hash_token_change_rate": null,
+    "class_hash_token_pairs": 0,
+    "class_library_token_change_rate": null,
+    "class_library_token_pairs": 0,
+    "class_atomic_token_change_rate": 0,
+    "class_atomic_token_pairs": 1856,
+    "class_semantic_token_change_rate": null,
+    "class_semantic_token_pairs": 0,
+    "id_auto_change_rate": 0,
+    "id_auto_pairs": 1,
+    "id_semantic_change_rate": 0,
+    "id_semantic_pairs": 3,
+    "examples": []
+   },
+   "aria_diff": {
+    "lines_a": 218,
+    "lines_b": 218,
+    "edits": 0,
+    "changed_line_ratio": 0
+   },
+   "ai_refs": {
+    "refs_a": 263,
+    "refs_b": 263,
+    "matched": 263,
+    "align_ratio": 1,
+    "same_ref_ratio": 1,
+    "interactive_refs_a": 92,
+    "interactive_matched": 92,
+    "interactive_align_ratio": 1,
+    "interactive_same_ref_ratio": 1,
+    "max_ref_a": 404,
+    "max_ref_b": 404
+   }
+  },
+  "r1_r3": {
+   "skel_all": {
+    "n_a": 33,
+    "n_b": 33,
+    "matched": 33,
+    "align_ratio": 1,
+    "align_ratio_b": 1,
+    "ambiguous_ratio": 0.3939393939393939,
+    "id_change_rate": 0,
+    "id_pairs": 3,
+    "class_elem_change_rate": 0,
+    "class_token_change_rate": 0,
+    "class_pairs": 31,
+    "aria_elem_change_rate": 0,
+    "aria_attr_change_rate": 0,
+    "aria_pairs": 14,
+    "data_elem_change_rate": 0,
+    "data_attr_change_rate": 0,
+    "data_pairs": 8,
+    "datav_elem_change_rate": null,
+    "datav_pairs": 0,
+    "name_change_rate": 0,
+    "name_pairs": 11,
+    "class_hash_token_change_rate": null,
+    "class_hash_token_pairs": 0,
+    "class_library_token_change_rate": 0,
+    "class_library_token_pairs": 14,
+    "class_atomic_token_change_rate": 0,
+    "class_atomic_token_pairs": 176,
+    "class_semantic_token_change_rate": null,
+    "class_semantic_token_pairs": 0,
+    "id_auto_change_rate": 0,
+    "id_auto_pairs": 2,
+    "id_semantic_change_rate": 0,
+    "id_semantic_pairs": 1,
+    "examples": []
+   },
+   "skel_inter": {
+    "n_a": 10,
+    "n_b": 10,
+    "matched": 10,
+    "align_ratio": 1,
+    "align_ratio_b": 1,
+    "ambiguous_ratio": 0,
+    "id_change_rate": 0,
+    "id_pairs": 2,
+    "class_elem_change_rate": 0,
+    "class_token_change_rate": 0,
+    "class_pairs": 10,
+    "aria_elem_change_rate": 0,
+    "aria_attr_change_rate": 0,
+    "aria_pairs": 6,
+    "data_elem_change_rate": 0,
+    "data_attr_change_rate": 0,
+    "data_pairs": 3,
+    "datav_elem_change_rate": null,
+    "datav_pairs": 0,
+    "name_change_rate": 0,
+    "name_pairs": 10,
+    "class_hash_token_change_rate": null,
+    "class_hash_token_pairs": 0,
+    "class_library_token_change_rate": null,
+    "class_library_token_pairs": 0,
+    "class_atomic_token_change_rate": 0,
+    "class_atomic_token_pairs": 102,
+    "class_semantic_token_change_rate": null,
+    "class_semantic_token_pairs": 0,
+    "id_auto_change_rate": 0,
+    "id_auto_pairs": 1,
+    "id_semantic_change_rate": 0,
+    "id_semantic_pairs": 1,
+    "examples": []
+   },
+   "page_inter": {
+    "n_a": 92,
+    "n_b": 92,
+    "matched": 92,
+    "align_ratio": 1,
+    "align_ratio_b": 1,
+    "ambiguous_ratio": 0.5217391304347826,
+    "id_change_rate": 0,
+    "id_pairs": 4,
+    "class_elem_change_rate": 0,
+    "class_token_change_rate": 0,
+    "class_pairs": 90,
+    "aria_elem_change_rate": 0,
+    "aria_attr_change_rate": 0,
+    "aria_pairs": 72,
+    "data_elem_change_rate": 0,
+    "data_attr_change_rate": 0,
+    "data_pairs": 64,
+    "datav_elem_change_rate": null,
+    "datav_pairs": 0,
+    "name_change_rate": 0,
+    "name_pairs": 92,
+    "class_hash_token_change_rate": null,
+    "class_hash_token_pairs": 0,
+    "class_library_token_change_rate": null,
+    "class_library_token_pairs": 0,
+    "class_atomic_token_change_rate": 0,
+    "class_atomic_token_pairs": 1856,
+    "class_semantic_token_change_rate": null,
+    "class_semantic_token_pairs": 0,
+    "id_auto_change_rate": 0,
+    "id_auto_pairs": 1,
+    "id_semantic_change_rate": 0,
+    "id_semantic_pairs": 3,
+    "examples": []
+   },
+   "aria_diff": {
+    "lines_a": 218,
+    "lines_b": 218,
+    "edits": 0,
+    "changed_line_ratio": 0
+   },
+   "ai_refs": {
+    "refs_a": 263,
+    "refs_b": 263,
+    "matched": 263,
+    "align_ratio": 1,
+    "same_ref_ratio": 0.07224334600760456,
+    "interactive_refs_a": 92,
+    "interactive_matched": 92,
+    "interactive_align_ratio": 1,
+    "interactive_same_ref_ratio": 0.10869565217391304,
+    "max_ref_a": 404,
+    "max_ref_b": 771
+   }
+  },
+  "r3_roundtrip_refs": {
+   "refs_a": 263,
+   "refs_b": 263,
+   "matched": 263,
+   "align_ratio": 1,
+   "same_ref_ratio": 0.07224334600760456,
+   "interactive_refs_a": 92,
+   "interactive_matched": 92,
+   "interactive_align_ratio": 1,
+   "interactive_same_ref_ratio": 0.10869565217391304,
+   "max_ref_a": 404,
+   "max_ref_b": 771
+  }
+ }
+}

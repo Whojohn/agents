@@ -23,7 +23,7 @@ const siteDirs = fs.readdirSync(rawDir).filter(d => !d.startsWith('_') && exists
 if (A.reanalyze) for (const d of siteDirs) { try { analyzeSite(d); } catch (e) { console.error('analyze failed', d, e.message); } }
 
 const r6 = x => (x === null || x === undefined || !Number.isFinite(x) ? null : +x.toFixed(4));
-const TECH_EXCLUDE = new Set(['sass/less']);
+const TECH_EXCLUDE = new Set(['sass/less/stylus']);
 
 function techCols(an) {
   const T = (an.tech && an.tech.techs) || [];

@@ -1,0 +1,44 @@
+{
+ "site_id": "A-preact-prod-2",
+ "url": "https://next.smashingmagazine.com",
+ "group": "A",
+ "started_at": "2026-12-11T03:32:49.155Z",
+ "playwright": "1.63.0",
+ "runs": {
+  "run1": {
+   "ok": true,
+   "http_status": 200,
+   "networkidle_reached": true,
+   "goto_ms": 688,
+   "networkidle_wait_ms": 678,
+   "capture_ms": 684,
+   "screenshot_mode": "viewport(doc_h>8000)",
+   "url_final": "https://next.smashingmagazine.com/",
+   "errors": []
+  },
+  "run2": {
+   "ok": true,
+   "http_status": 200,
+   "networkidle_reached": true,
+   "goto_ms": 422,
+   "networkidle_wait_ms": 757,
+   "capture_ms": 613,
+   "screenshot_mode": "viewport(doc_h>8000)",
+   "url_final": "https://next.smashingmagazine.com/",
+   "errors": []
+  },
+  "run3": {
+   "ok": false,
+   "run3_status": "error",
+   "errors": [
+    "run3:browser.newContext: Target page, context or browser has been closed"
+   ]
+  }
+ },
+ "finished": true,
+ "status": "ok",
+ "browser_version": "158.0.8127.88",
+ "run3_status": "error",
+ "ended_at": "2026-12-11T03:33:07.232Z",
+ "duration_s": 18
+}

@@ -4,7 +4,43 @@
  "group": "A",
  "started_at": "2026-12-11T03:32:11.075Z",
  "playwright": "1.63.0",
- "runs": {},
- "finished": false,
- "status": "running"
+ "runs": {
+  "run1": {
+   "ok": true,
+   "http_status": 200,
+   "networkidle_reached": true,
+   "goto_ms": 571,
+   "networkidle_wait_ms": 1053,
+   "capture_ms": 461,
+   "screenshot_mode": "fullpage",
+   "url_final": "https://www.magicleap.com/",
+   "errors": []
+  },
+  "run2": {
+   "ok": true,
+   "http_status": 200,
+   "networkidle_reached": true,
+   "goto_ms": 629,
+   "networkidle_wait_ms": 1103,
+   "capture_ms": 430,
+   "screenshot_mode": "fullpage",
+   "url_final": "https://www.magicleap.com/",
+   "errors": []
+  },
+  "run3": {
+   "http_status": 200,
+   "networkidle_reached": true,
+   "goto_ms": 636,
+   "networkidle_wait_ms": 1230,
+   "url_final": "https://www.magicleap.com/",
+   "run3_status": "nav_click_failed",
+   "errors": []
+  }
+ },
+ "finished": true,
+ "status": "ok",
+ "browser_version": "158.0.8127.88",
+ "run3_status": "nav_click_failed",
+ "ended_at": "2026-12-11T03:33:03.522Z",
+ "duration_s": 52
 }

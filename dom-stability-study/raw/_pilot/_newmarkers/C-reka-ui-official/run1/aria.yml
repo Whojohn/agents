@@ -1,0 +1,218 @@
+- banner:
+  - link "Reka UI logo Reka":
+    - /url: /
+    - img "Reka UI logo"
+    - text: Reka
+  - button "Search ⌘ K"
+  - navigation:
+    - link "Docs":
+      - /url: /docs/overview/getting-started
+    - link "Examples":
+      - /url: /examples/checkbox-group
+    - link "Showcase":
+      - /url: /showcase
+    - button "v2.12.0"
+    - switch "Switch to light theme" [checked]
+    - link "Sponsor":
+      - /url: https://github.com/sponsors/zernonia
+    - link "discord":
+      - /url: https://chat.unovue.com
+    - link "github":
+      - /url: https://github.com/unovue/reka-ui
+- main:
+  - 'link "✨ New in v2.12: Carousel, Slider Area & Vapor"':
+    - /url: /docs/overview/releases#v2-12
+  - heading "Craft accessible web apps with Vue" [level=1]
+  - paragraph:
+    - text: An open-source library with
+    - link "unstyled":
+      - /url: /docs/guides/styling
+    - text: ","
+    - link "primitive":
+      - /url: /docs/guides/composition
+    - text: components, accompanied by a variety of
+    - link "examples & use cases":
+      - /url: /examples
+    - text: ready to be integrated into your projects.
+  - link "Get started":
+    - /url: /docs/overview/getting-started
+  - link "Explore components":
+    - /url: /docs/components/checkbox
+  - img "backdrop"
+  - group:
+    - text: Color
+    - textbox: "#56d799"
+  - text: Booking
+  - group:
+    - spinbutton "hour,": ––
+    - spinbutton "minute,": ––
+    - spinbutton "AM/PM": AM
+    - text: "-"
+    - spinbutton "hour,": ––
+    - spinbutton "minute,": ––
+    - spinbutton "AM/PM": AM
+  - button "Previous page"
+  - text: October 2024
+  - button "Next page"
+  - application:
+    - rowgroup:
+      - row "Sunday, September 29, 2024 Monday, September 30, 2024 Tuesday, October 1, 2024 Wednesday, October 2, 2024 Thursday, October 3, 2024 Friday, October 4, 2024 Saturday, October 5, 2024":
+        - gridcell "Sunday, September 29, 2024":
+          - button "Sunday, September 29, 2024": "29"
+        - gridcell "Monday, September 30, 2024":
+          - button "Monday, September 30, 2024": "30"
+        - gridcell "Tuesday, October 1, 2024":
+          - button "Tuesday, October 1, 2024": "1"
+        - gridcell "Wednesday, October 2, 2024":
+          - button "Wednesday, October 2, 2024": "2"
+        - gridcell "Thursday, October 3, 2024" [selected]:
+          - button "Thursday, October 3, 2024": "3"
+        - gridcell "Friday, October 4, 2024":
+          - button "Friday, October 4, 2024": "4"
+        - gridcell "Saturday, October 5, 2024":
+          - button "Saturday, October 5, 2024": "5"
+      - row "Sunday, October 6, 2024 Monday, October 7, 2024 Tuesday, October 8, 2024 Wednesday, October 9, 2024 Thursday, October 10, 2024 Friday, October 11, 2024 Saturday, October 12, 2024":
+        - gridcell "Sunday, October 6, 2024":
+          - button "Sunday, October 6, 2024": "6"
+        - gridcell "Monday, October 7, 2024":
+          - button "Monday, October 7, 2024": "7"
+        - gridcell "Tuesday, October 8, 2024":
+          - button "Tuesday, October 8, 2024": "8"
+        - gridcell "Wednesday, October 9, 2024":
+          - button "Wednesday, October 9, 2024": "9"
+        - gridcell "Thursday, October 10, 2024":
+          - button "Thursday, October 10, 2024": "10"
+        - gridcell "Friday, October 11, 2024":
+          - button "Friday, October 11, 2024": "11"
+        - gridcell "Saturday, October 12, 2024":
+          - button "Saturday, October 12, 2024": "12"
+      - row "Sunday, October 13, 2024 Monday, October 14, 2024 Tuesday, October 15, 2024 Wednesday, October 16, 2024 Thursday, October 17, 2024 Friday, October 18, 2024 Saturday, October 19, 2024":
+        - gridcell "Sunday, October 13, 2024":
+          - button "Sunday, October 13, 2024": "13"
+        - gridcell "Monday, October 14, 2024":
+          - button "Monday, October 14, 2024": "14"
+        - gridcell "Tuesday, October 15, 2024":
+          - button "Tuesday, October 15, 2024": "15"
+        - gridcell "Wednesday, October 16, 2024":
+          - button "Wednesday, October 16, 2024": "16"
+        - gridcell "Thursday, October 17, 2024" [disabled]:
+          - button "Thursday, October 17, 2024" [disabled]: "17"
+        - gridcell "Friday, October 18, 2024" [disabled]:
+          - button "Friday, October 18, 2024" [disabled]: "18"
+        - gridcell "Saturday, October 19, 2024":
+          - button "Saturday, October 19, 2024": "19"
+      - row "Sunday, October 20, 2024 Monday, October 21, 2024 Tuesday, October 22, 2024 Wednesday, October 23, 2024 Thursday, October 24, 2024 Friday, October 25, 2024 Saturday, October 26, 2024":
+        - gridcell "Sunday, October 20, 2024":
+          - button "Sunday, October 20, 2024": "20"
+        - gridcell "Monday, October 21, 2024":
+          - button "Monday, October 21, 2024": "21"
+        - gridcell "Tuesday, October 22, 2024":
+          - button "Tuesday, October 22, 2024": "22"
+        - gridcell "Wednesday, October 23, 2024":
+          - button "Wednesday, October 23, 2024": "23"
+        - gridcell "Thursday, October 24, 2024":
+          - button "Thursday, October 24, 2024": "24"
+        - gridcell "Friday, October 25, 2024":
+          - button "Friday, October 25, 2024": "25"
+        - gridcell "Saturday, October 26, 2024":
+          - button "Saturday, October 26, 2024": "26"
+      - row "Sunday, October 27, 2024 Monday, October 28, 2024 Tuesday, October 29, 2024 Wednesday, October 30, 2024 Thursday, October 31, 2024 Friday, November 1, 2024 Saturday, November 2, 2024":
+        - gridcell "Sunday, October 27, 2024":
+          - button "Sunday, October 27, 2024": "27"
+        - gridcell "Monday, October 28, 2024":
+          - button "Monday, October 28, 2024": "28"
+        - gridcell "Tuesday, October 29, 2024":
+          - button "Tuesday, October 29, 2024": "29"
+        - gridcell "Wednesday, October 30, 2024":
+          - button "Wednesday, October 30, 2024": "30"
+        - gridcell "Thursday, October 31, 2024":
+          - button "Thursday, October 31, 2024": "31"
+        - gridcell "Friday, November 1, 2024":
+          - button "Friday, November 1, 2024": "1"
+        - gridcell "Saturday, November 2, 2024":
+          - button "Saturday, November 2, 2024": "2"
+      - row "Sunday, November 3, 2024 Monday, November 4, 2024 Tuesday, November 5, 2024 Wednesday, November 6, 2024 Thursday, November 7, 2024 Friday, November 8, 2024 Saturday, November 9, 2024":
+        - gridcell "Sunday, November 3, 2024":
+          - button "Sunday, November 3, 2024": "3"
+        - gridcell "Monday, November 4, 2024":
+          - button "Monday, November 4, 2024": "4"
+        - gridcell "Tuesday, November 5, 2024":
+          - button "Tuesday, November 5, 2024": "5"
+        - gridcell "Wednesday, November 6, 2024":
+          - button "Wednesday, November 6, 2024": "6"
+        - gridcell "Thursday, November 7, 2024":
+          - button "Thursday, November 7, 2024": "7"
+        - gridcell "Friday, November 8, 2024":
+          - button "Friday, November 8, 2024": "8"
+        - gridcell "Saturday, November 9, 2024":
+          - button "Saturday, November 9, 2024": "9"
+  - heading "Event Date, October 2024" [level=2]
+  - text: "Current: #56d799"
+  - group:
+    - application:
+      - slider "Hue, Saturation"
+  - tree:
+    - heading "Directory Structure" [level=2]
+    - treeitem "composables" [level=1]
+    - treeitem "components" [expanded] [level=1]
+    - treeitem "Home" [level=2]
+    - treeitem "app.vue" [level=1]
+    - treeitem "nuxt.config.ts" [level=1]
+  - slider "Volume"
+  - group:
+    - text: Age
+    - button "Decrease"
+    - spinbutton "Age": "18"
+    - button "Increase"
+  - combobox "Type or select an option..."
+  - button "Show popup"
+  - link "Unovue":
+    - /url: https://twitter.com/unovue
+    - img "Unovue"
+  - toolbar "Formatting options":
+    - group "Text formatting":
+      - button "Bold"
+      - button "Italic"
+      - button "Strike through"
+    - separator
+    - group "Text Alignment":
+      - button "Left Aligned"
+      - button "Center Aligned" [pressed]
+      - button "Right Aligned"
+    - separator
+    - link "Edited 2 hours ago":
+      - /url: "#"
+    - button "Share"
+  - progressbar "40%"
+  - text: Accessibility out of the box. Supports assistive technology
+  - img "Background"
+  - text: WAI-ARIA compliant Keyboard navigation Focus management Screen reader support Save time. Ship faster. 40+ Primitive Components
+  - img "Lightning"
+  - text: Developer Experience First. Unstyled, Customizable, Familiar API
+  - code: "<script setup lang=\"ts\"> import { AccordionRoot, AccordionItem } from 'reka-ui' </script> <template> <AccordionRoot v-model=\"controlRef\"> <!-- css --> <AccordionItem class=\"AccordionItem\" /> <!-- tailwind --> <AccordionItem class=\"bg-white px-4 py-2\" /> </AccordionRoot> </template>"
+  - text: Ready for an international audience RTL support, Locale, Numbering System
+  - img "Globe image"
+  - text: 2.9mil+ Monthly downloads 220+ Contributors 6.2k+ GitHub Stars
+  - heading "Our Sponsors" [level=2]
+  - paragraph: Reka UI is free and open source. It is made possible by the generous support of our sponsors.
+  - link "Sponsor Reka UI on GitHub":
+    - /url: https://github.com/sponsors/zernonia
+    - img "Reka UI sponsors"
+  - link "Sponsor as a company":
+    - /url: https://opencollective.com/unovue
+  - link "Sponsor on GitHub":
+    - /url: https://github.com/sponsors/zernonia
+  - heading "Ready to get started?" [level=2]
+  - link "Install and Setup Learn how to install and setup Reka UI in your project, and build and style a component.":
+    - /url: /docs/overview/installation
+    - heading "Install and Setup" [level=3]
+    - paragraph: Learn how to install and setup Reka UI in your project, and build and style a component.
+  - link "Browse components Check out all the components and utilities offered by Reka UI.":
+    - /url: /docs/components/checkbox
+    - heading "Browse components" [level=3]
+    - paragraph: Check out all the components and utilities offered by Reka UI.
+  - link "Explore Examples Check out some fully styled examples showing what is possible with Reka UI.":
+    - /url: /examples/checkbox-group
+    - heading "Explore Examples" [level=3]
+    - paragraph: Check out some fully styled examples showing what is possible with Reka UI.
+  - text: 2025 @ unovue

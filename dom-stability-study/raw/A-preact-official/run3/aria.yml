@@ -1,0 +1,178 @@
+- banner:
+  - link "We stand with Ukraine. Show your support 🇺🇦":
+    - /url: https://u24.gov.ua/
+  - navigation "Main navigation":
+    - link "Tutorial":
+      - /url: /tutorial
+    - link "Guide":
+      - /url: /guide/v11/getting-started
+    - button "About ▼"
+    - link "Blog":
+      - /url: /blog
+    - link "REPL":
+      - /url: /repl
+  - button "Search"
+  - link "v11.3.0":
+    - /url: https://github.com/preactjs/preact/releases/tag/11.3.0
+  - link "Browse the code on GitHub":
+    - /url: https://github.com/preactjs/preact
+  - link "Follow us on Twitter":
+    - /url: https://twitter.com/preactjs
+  - link "Follow us on Bluesky":
+    - /url: https://bsky.app/profile/preactjs.com
+  - link "Chat with us on Slack":
+    - /url: http://chat.preactjs.com/
+  - button "Select your language": ▼
+  - link "Help Support Us":
+    - /url: https://opencollective.com/preact
+- main:
+  - heading "Preact" [level=1]:
+    - img "Preact"
+  - paragraph: Fast 3kB alternative to React with the same modern API
+  - paragraph:
+    - link "Get Started":
+      - /url: /guide/v11/getting-started
+    - link "Switch to Preact":
+      - /url: /guide/v11/getting-started#aliasing-react-to-preact
+  - code: "function Counter() { const [value, setValue] = useState(0); return ( <> <div>Counter: {value}</div> <button onClick={() => setValue(value + 1)}>Increment</button> <button onClick={() => setValue(value - 1)}>Decrement</button> </> ); }"
+  - paragraph:
+    - text: Proudly
+    - link "sponsored by:":
+      - /url: https://opencollective.com/preact
+  - list:
+    - listitem:
+      - link "Chrome Frameworks Fund":
+        - /url: https://opencollective.com/2021-frameworks-fund
+    - listitem:
+      - link "Trivago":
+        - /url: https://tech.trivago.com/categories/open-source/
+    - listitem:
+      - link "Deno":
+        - /url: https://deno.com
+    - listitem:
+      - link "Songsterr":
+        - /url: https://songsterr.com
+    - listitem:
+      - link "loveholidays":
+        - /url: https://tech.loveholidays.com
+    - listitem:
+      - link "lynx":
+        - /url: https://lynxjs.org/
+  - heading "A different kind of library" [level=2]
+  - img "metal"
+  - heading "Closer to the DOM" [level=3]
+  - paragraph: Preact provides the thinnest possible Virtual DOM abstraction on top of the DOM. It builds on stable platform features, registers real event handlers and plays nicely with other libraries.
+  - paragraph: Preact can be used directly in the browser without any transpilation steps.
+  - img "size"
+  - heading "Small Size" [level=3]
+  - paragraph:
+    - text: "Most UI frameworks are large enough to be the majority of an app's JavaScript size. Preact is different: it's small enough that"
+    - emphasis: your code
+    - text: is the largest part of your application.
+  - paragraph: That means less JavaScript to download, parse and execute - leaving more time for your code, so you can build an experience you define without fighting to keep a framework under control.
+  - img "performance"
+  - heading "Big Performance" [level=3]
+  - paragraph: Preact is fast, and not just because of its size. It's one of the fastest Virtual DOM libraries out there, thanks to a simple and predictable diff implementation.
+  - paragraph: We automatically batch updates and tune Preact to the extreme when it comes to performance. We work closely with browser engineers to get the maximum performance possible out of Preact.
+  - img "portable"
+  - heading "Portable & Embeddable" [level=3]
+  - paragraph: Preact's tiny footprint means you can take the powerful Virtual DOM Component paradigm to new places it couldn't otherwise go.
+  - paragraph: Use Preact to build parts of an app without complex integration. Embed Preact into a widget and apply the same tools and techniques that you would to build a full app.
+  - img "productive"
+  - heading "Instantly Productive" [level=3]
+  - paragraph: "Lightweight is a lot more fun when you don't have to sacrifice productivity to get there. Preact gets you productive right away. It even has a few bonus features:"
+  - list:
+    - listitem:
+      - code: props
+      - text: ","
+      - code: state
+      - text: and
+      - code: context
+      - text: are passed to
+      - code: render()
+    - listitem:
+      - text: Use standard HTML attributes like
+      - code: class
+      - text: and
+      - code: for
+  - img "compatible"
+  - heading "Ecosystem Compatible" [level=3]
+  - paragraph: Virtual DOM Components make it easy to share reusable things - everything from buttons to data providers. Preact's design means you can seamlessly use thousands of Components available in the React ecosystem.
+  - paragraph:
+    - text: Adding a simple
+    - link "preact/compat":
+      - /url: /guide/v11/getting-started#aliasing-react-to-preact
+    - text: alias to your bundler provides a compatibility layer that enables even the most complex React components to be used in your application.
+  - heading "See it in action!" [level=2]
+  - heading "Todo List" [level=3]
+  - code: "export default class TodoList extends Component { state = { todos: [], text: \"\" }; setText = (e) => { this.setState({ text: e.currentTarget.value }); }; addTodo = () => { let { todos, text } = this.state; todos = todos.concat({ text }); this.setState({ todos, text: \"\" }); }; render({}, { todos, text }) { return ( <form onSubmit={this.addTodo} action=\"javascript:\"> <label> <span>Add Todo</span> <input value={text} onInput={this.setText} /> </label> <button type=\"submit\">Add</button> <ul> {todos.map((todo) => ( <li>{todo.text}</li> ))} </ul> </form> ); } }"
+  - link "Run in REPL":
+    - /url: /repl?code=aW1wb3J0IHsgQ29tcG9uZW50LCByZW5kZXIgfSBmcm9tICJwcmVhY3QiOwoKZXhwb3J0IGRlZmF1bHQgY2xhc3MgVG9kb0xpc3QgZXh0ZW5kcyBDb21wb25lbnQgewoJc3RhdGUgPSB7IHRvZG9zOiBbXSwgdGV4dDogIiIgfTsKCglzZXRUZXh0ID0gKGUpID0%2BIHsKCQl0aGlzLnNldFN0YXRlKHsgdGV4dDogZS5jdXJyZW50VGFyZ2V0LnZhbHVlIH0pOwoJfTsKCglhZGRUb2RvID0gKCkgPT4gewoJCWxldCB7IHRvZG9zLCB0ZXh0IH0gPSB0aGlzLnN0YXRlOwoJCXRvZG9zID0gdG9kb3MuY29uY2F0KHsgdGV4dCB9KTsKCQl0aGlzLnNldFN0YXRlKHsgdG9kb3MsIHRleHQ6ICIiIH0pOwoJfTsKCglyZW5kZXIoe30sIHsgdG9kb3MsIHRleHQgfSkgewoJCXJldHVybiAoCgkJCTxmb3JtIG9uU3VibWl0PXt0aGlzLmFkZFRvZG99IGFjdGlvbj0iamF2YXNjcmlwdDoiPgoJCQkJPGxhYmVsPgoJCQkJCTxzcGFuPkFkZCBUb2RvPC9zcGFuPgoJCQkJCTxpbnB1dCB2YWx1ZT17dGV4dH0gb25JbnB1dD17dGhpcy5zZXRUZXh0fSAvPgoJCQkJPC9sYWJlbD4KCQkJCTxidXR0b24gdHlwZT0ic3VibWl0Ij5BZGQ8L2J1dHRvbj4KCQkJCTx1bD4KCQkJCQl7dG9kb3MubWFwKCh0b2RvKSA9PiAoCgkJCQkJCTxsaT57dG9kby50ZXh0fTwvbGk%2BCgkJCQkJKSl9CgkJCQk8L3VsPgoJCQk8L2Zvcm0%2BCgkJKTsKCX0KfQoKcmVuZGVyKDxUb2RvTGlzdCAvPiwgZG9jdW1lbnQuZ2V0RWxlbWVudEJ5SWQoImFwcCIpKTsK
+  - heading "Running Example" [level=3]
+  - code: import TodoList from './todo-list'; render(<TodoList />, document.body);
+  - text: Add Todo
+  - textbox "Add Todo"
+  - button "Add"
+  - list
+  - heading "Fetch GitHub Repos" [level=3]
+  - code: "const compare = (a, b) => (a.stargazers_count < b.stargazers_count ? 1 : -1); export default function GitHubRepos({ org }) { const [items, setItems] = useState([]); useEffect(() => { fetch(`https://api.github.com/orgs/${org}/repos`) .then((res) => res.json()) .then((repos) => setItems(repos.sort(compare).slice(0, 5)) ); }, []); return ( <div> <h1 class=\"repo-list-header\"> Preact Repositories </h1> <div> {items.map((result) => ( <Result {...result} /> ))} </div> </div> ); } function Result(result) { return ( <div class=\"repo-list-item\"> <div> <a href={result.html_url} target=\"_blank\" rel=\"noopener noreferrer\" > {result.full_name} </a> {\" - \"} <strong> ⭐️{result.stargazers_count.toLocaleString()} </strong> </div> <p>{result.description}</p> </div> ); }"
+  - link "Run in REPL":
+    - /url: /repl?code=aW1wb3J0IHsgcmVuZGVyIH0gZnJvbSAicHJlYWN0IjsKaW1wb3J0IHsgdXNlU3RhdGUsIHVzZUVmZmVjdCB9IGZyb20gInByZWFjdC9ob29rcyI7Cgpjb25zdCBjb21wYXJlID0gKGEsIGIpID0%2BCgkoYS5zdGFyZ2F6ZXJzX2NvdW50IDwgYi5zdGFyZ2F6ZXJzX2NvdW50ID8gMSA6IC0xKTsKCmV4cG9ydCBkZWZhdWx0IGZ1bmN0aW9uIEdpdEh1YlJlcG9zKHsgb3JnIH0pIHsKCWNvbnN0IFtpdGVtcywgc2V0SXRlbXNdID0gdXNlU3RhdGUoW10pOwoKCXVzZUVmZmVjdCgoKSA9PiB7CgkJZmV0Y2goYGh0dHBzOi8vYXBpLmdpdGh1Yi5jb20vb3Jncy8ke29yZ30vcmVwb3NgKQoJCQkudGhlbigocmVzKSA9PiByZXMuanNvbigpKQoJCQkudGhlbigocmVwb3MpID0%2BCgkJCQlzZXRJdGVtcyhyZXBvcy5zb3J0KGNvbXBhcmUpLnNsaWNlKDAsIDUpKQoJCQkpOwoJfSwgW10pOwoKCXJldHVybiAoCgkJPGRpdj4KCQkJPGgxIGNsYXNzPSJyZXBvLWxpc3QtaGVhZGVyIj4KCQkJCVByZWFjdCBSZXBvc2l0b3JpZXMKCQkJPC9oMT4KCQkJPGRpdj4KCQkJCXtpdGVtcy5tYXAoKHJlc3VsdCkgPT4gKAoJCQkJCTxSZXN1bHQgey4uLnJlc3VsdH0gLz4KCQkJCSkpfQoJCQk8L2Rpdj4KCQk8L2Rpdj4KCSk7Cn0KCmZ1bmN0aW9uIFJlc3VsdChyZXN1bHQpIHsKCXJldHVybiAoCgkJPGRpdiBjbGFzcz0icmVwby1saXN0LWl0ZW0iPgoJCQk8ZGl2PgoJCQkJPGEKCQkJCQlocmVmPXtyZXN1bHQuaHRtbF91cmx9CgkJCQkJdGFyZ2V0PSJfYmxhbmsiCgkJCQkJcmVsPSJub29wZW5lciBub3JlZmVycmVyIgoJCQkJPgoJCQkJCXtyZXN1bHQuZnVsbF9uYW1lfQoJCQkJPC9hPgoJCQkJeyIgLSAifQoJCQkJPHN0cm9uZz4KCQkJCQnirZDvuI97cmVzdWx0LnN0YXJnYXplcnNfY291bnQudG9Mb2NhbGVTdHJpbmcoKX0KCQkJCTwvc3Ryb25nPgoJCQk8L2Rpdj4KCQkJPHA%2Be3Jlc3VsdC5kZXNjcmlwdGlvbn08L3A%2BCgkJPC9kaXY%2BCgkpOwp9CgpyZW5kZXIoPEdpdEh1YlJlcG9zIG9yZz0icHJlYWN0anMiIC8%2BLCBkb2N1bWVudC5nZXRFbGVtZW50QnlJZCgiYXBwIikpOwo%3D
+  - heading "Running Example" [level=3]
+  - code: import GitHubRepos from './github-repos'; render( <GitHubRepos org="preactjs" />, document.body );
+  - paragraph: Preact Repositories
+  - link "preactjs/preact":
+    - /url: https://github.com/preactjs/preact
+  - text: "-"
+  - strong: ⭐️39,043
+  - paragraph: ⚛️ Fast 3kB React alternative with the same modern API. Components & Virtual DOM.
+  - link "preactjs/wmr":
+    - /url: https://github.com/preactjs/wmr
+  - text: "-"
+  - strong: ⭐️4,903
+  - paragraph: 👩‍🚀 The tiny all-in-one development tool for modern web apps.
+  - link "preactjs/preact-cli":
+    - /url: https://github.com/preactjs/preact-cli
+  - text: "-"
+  - strong: ⭐️4,652
+  - paragraph: 😺 Your next Preact PWA starts in 30 seconds.
+  - link "preactjs/signals":
+    - /url: https://github.com/preactjs/signals
+  - text: "-"
+  - strong: ⭐️4,508
+  - paragraph: Manage state with style in every framework
+  - link "preactjs/preact-router":
+    - /url: https://github.com/preactjs/preact-router
+  - text: "-"
+  - strong: ⭐️1,053
+  - paragraph: ":earth_americas: URL router for Preact."
+  - heading "Ready to dive in?" [level=2]
+  - paragraph: We've got separate guides based on whether you have experience with React. Pick the guide that works best for you!
+  - paragraph:
+    - link "Get Started":
+      - /url: /guide/v11/getting-started
+    - link "Switch to Preact":
+      - /url: /guide/v11/getting-started#aliasing-react-to-preact
+  - paragraph:
+    - text: "Language:"
+    - 'combobox "Language: ?lang=en"':
+      - option "English" [selected]
+      - option "German"
+      - option "Spanish"
+      - option "French"
+      - option "Italian"
+      - option "Japanese"
+      - option "Korean"
+      - option "Brazilian Portuguese"
+      - option "Русский"
+      - option "Turkish"
+      - option "简体中文"
+    - code: "?lang=en"
+  - paragraph:
+    - text: Built by a bunch of
+    - link "lovely people":
+      - /url: https://github.com/preactjs/preact/graphs/contributors
+    - text: like
+    - link "@rosskhanas":
+      - /url: https://github.com/rosskhanas
+    - text: .

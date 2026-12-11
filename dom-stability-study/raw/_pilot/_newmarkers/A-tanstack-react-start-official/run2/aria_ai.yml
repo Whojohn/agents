@@ -1,0 +1,450 @@
+- generic [active] [ref=e1]:
+  - link "Skip to content" [ref=e2] [cursor=pointer]:
+    - /url: "#site-main-content"
+  - generic [ref=e3]:
+    - group "Logo assets" [ref=e5]:
+      - generic [ref=e6]:
+        - link "TanStack home" [ref=e7] [cursor=pointer]:
+          - /url: /
+          - img "TanStack" [ref=e9]
+        - link "Start" [ref=e10] [cursor=pointer]:
+          - /url: /start/latest
+      - button "Logo assets" [ref=e11] [cursor=pointer]
+    - navigation "Primary navigation" [ref=e12]:
+      - button "Libraries" [ref=e14] [cursor=pointer]
+      - link "Blog" [ref=e17] [cursor=pointer]:
+        - /url: /blog
+      - button "Community" [ref=e20] [cursor=pointer]
+      - button "Tools" [ref=e23] [cursor=pointer]
+      - link "Merch" [ref=e26] [cursor=pointer]:
+        - /url: /shop
+      - button "Support" [ref=e29] [cursor=pointer]
+    - button "Search TanStack" [ref=e32] [cursor=pointer]:
+      - generic [ref=e35]: Search
+    - generic [ref=e36]:
+      - button "TanStack social channels" [ref=e38] [cursor=pointer]
+      - 'button "Theme: Auto. Switch to light mode." [ref=e49] [cursor=pointer]'
+      - button "Open AI panel" [ref=e58] [cursor=pointer]:
+        - generic [ref=e61]: Ask AI
+      - link "Log In" [ref=e63] [cursor=pointer]:
+        - /url: /login
+  - generic [ref=e68]:
+    - generic [ref=e69]:
+      - generic [ref=e71]:
+        - navigation "Documentation sections" [ref=e73]:
+          - link "Home" [ref=e74] [cursor=pointer]:
+            - /url: /start/latest
+          - link "Get Started" [ref=e76] [cursor=pointer]:
+            - /url: /start/latest/docs/framework/react/overview
+          - link "Tutorial" [ref=e77] [cursor=pointer]:
+            - /url: /start/latest/docs/framework/react/tutorial/reading-writing-file
+          - link "Guides" [ref=e78] [cursor=pointer]:
+            - /url: /start/latest/docs/framework/react/guide/routing
+          - link "Examples" [ref=e79] [cursor=pointer]:
+            - /url: /start/latest/docs/framework/react/examples/start-basic
+        - generic [ref=e80]:
+          - link "Built in public" [ref=e81] [cursor=pointer]:
+            - /url: https://github.com/tanstack/router
+          - link "Partner-backed" [ref=e84] [cursor=pointer]:
+            - /url: /partners
+          - link "Sponsor-supported" [ref=e85] [cursor=pointer]:
+            - /url: /support
+      - generic [ref=e86]:
+        - generic [ref=e88]:
+          - generic [ref=e89]:
+            - button "React React" [ref=e91] [cursor=pointer]:
+              - img "React" [ref=e93]
+              - generic [ref=e94]: React
+            - button "v1 Latest" [ref=e96] [cursor=pointer]:
+              - generic [ref=e100]: v1
+              - generic [ref=e101]: Latest
+          - generic [ref=e103]:
+            - generic [ref=e104]: Menu
+            - list [ref=e106]:
+              - listitem [ref=e107]:
+                - link "Home" [ref=e108] [cursor=pointer]:
+                  - /url: /start/latest
+              - listitem [ref=e111]:
+                - link "Blog" [ref=e112] [cursor=pointer]:
+                  - /url: /start/latest/docs/blog
+              - listitem [ref=e115]:
+                - link "Frameworks" [ref=e116] [cursor=pointer]:
+                  - /url: /start/latest/docs/framework
+              - listitem [ref=e119]:
+                - link "Contributors" [ref=e120] [cursor=pointer]:
+                  - /url: /start/latest/docs/contributors
+              - listitem [ref=e123]:
+                - link "NPM Stats" [ref=e124] [cursor=pointer]:
+                  - /url: /start/latest/docs/npm-stats
+              - listitem [ref=e127]:
+                - link "GitHub" [ref=e128] [cursor=pointer]:
+                  - /url: https://github.com/tanstack/router
+              - listitem [ref=e133]:
+                - link "Discord" [ref=e134] [cursor=pointer]:
+                  - /url: https://tlinz.com/discord
+        - generic [ref=e140]:
+          - navigation "Breadcrumb" [ref=e144]:
+            - list [ref=e145]:
+              - listitem [ref=e146]:
+                - link "Libraries" [ref=e147] [cursor=pointer]:
+                  - /url: /libraries
+              - listitem [ref=e148]:
+                - generic [aria-hidden] [ref=e149]: /
+                - generic [ref=e150]: TanStack Start
+          - main [ref=e151]:
+            - generic [ref=e153]:
+              - generic [ref=e154]:
+                - generic [ref=e155]:
+                  - generic [ref=e156]:
+                    - generic [ref=e158]:
+                      - img "TanStack" [ref=e159]
+                      - heading "Start" [level=1] [ref=e160]
+                    - paragraph [ref=e162]: A full-stack framework for React and Solid.
+                    - paragraph [ref=e163]: Build with type-safe routing, server-side rendering, streaming, and server functions, powered by TanStack Router.
+                  - navigation "Start guides" [ref=e164]:
+                    - link "Compare with Next.js" [ref=e165] [cursor=pointer]:
+                      - /url: /start/latest/docs/framework/react/comparison
+                    - link "Migrate from Next.js" [ref=e166] [cursor=pointer]:
+                      - /url: /start/latest/docs/framework/react/migrate-from-next-js
+                  - generic [ref=e167]:
+                    - link "Docs" [ref=e168] [cursor=pointer]:
+                      - /url: /start/latest/docs
+                    - button "Copy Start prompt" [ref=e171] [cursor=pointer]
+                - generic [ref=e174]:
+                  - generic [ref=e175]: route execution map
+                  - generic [ref=e181]:
+                    - group "SSR mode" [ref=e182]:
+                      - 'button "Full SSR ssr: true" [pressed] [ref=e183] [cursor=pointer]':
+                        - generic [ref=e184]: Full SSR
+                        - generic [ref=e185]: "ssr: true"
+                      - 'button "Data only ssr: ''data-only''" [ref=e186] [cursor=pointer]':
+                        - generic [ref=e187]: Data only
+                        - generic [ref=e188]: "ssr: 'data-only'"
+                      - 'button "Client only ssr: false" [ref=e189] [cursor=pointer]':
+                        - generic [ref=e190]: Client only
+                        - generic [ref=e191]: "ssr: false"
+                    - generic [ref=e192]:
+                      - generic [ref=e193]:
+                        - paragraph [ref=e197]: server
+                        - list [ref=e198]:
+                          - listitem [ref=e199]:
+                            - generic [ref=e200]: "1"
+                            - generic [ref=e201]: beforeLoad
+                          - listitem [ref=e202]:
+                            - generic [ref=e203]: "2"
+                            - generic [ref=e204]: loader
+                          - listitem [ref=e205]:
+                            - generic [ref=e206]: "3"
+                            - generic [ref=e207]: component
+                          - listitem [ref=e208]:
+                            - generic [ref=e209]: "4"
+                            - generic [ref=e210]: stream HTML
+                      - generic [ref=e214]:
+                        - paragraph [ref=e218]: browser
+                        - list [ref=e219]:
+                          - listitem [ref=e220]:
+                            - generic [ref=e221]: "1"
+                            - generic [ref=e222]: hydrate HTML
+                          - listitem [ref=e223]:
+                            - generic [ref=e224]: "2"
+                            - generic [ref=e225]: client navigation
+                    - generic [ref=e226]:
+                      - paragraph [ref=e227]: Full SSR
+                      - paragraph [ref=e228]: Data and markup arrive ready to hydrate.
+              - generic [ref=e229]:
+                - link "466.6M total downloads" [ref=e230] [cursor=pointer]:
+                  - /url: https://www.npmjs.com/org/tanstack
+                  - generic [ref=e233]:
+                    - generic [ref=e234]: 466.6M
+                    - generic [ref=e235]: total downloads
+                - link "18,388,466 weekly downloads" [ref=e236] [cursor=pointer]:
+                  - /url: https://www.npmjs.com/org/tanstack
+                  - generic [ref=e239]:
+                    - generic [ref=e240]: 18,388,466
+                    - generic [ref=e241]: weekly downloads
+                - link "15,513 GitHub stars" [ref=e242] [cursor=pointer]:
+                  - /url: https://github.com/tanstack/router
+                  - generic [ref=e245]:
+                    - generic [ref=e246]: 15,513
+                    - generic [ref=e247]: GitHub stars
+            - generic [ref=e250]:
+              - generic [ref=e251]:
+                - paragraph [ref=e252]: Router at the core
+                - heading "The framework does not replace the application model." [level=2] [ref=e255]
+                - paragraph [ref=e256]: Routes, params, search schemas, loaders, links, pending states, and boundaries stay TanStack Router. Start adds the server and build layers around that same tree.
+              - generic [ref=e257]:
+                - generic [ref=e263]:
+                  - heading "Start server layer" [level=3] [ref=e264]
+                  - paragraph [ref=e265]: SSR · streaming · server functions · routes · middleware
+                - generic [ref=e271]:
+                  - heading "TanStack Router" [level=3] [ref=e272]
+                  - paragraph [ref=e273]: route tree · URL state · loaders · links · boundaries
+                - generic [ref=e279]:
+                  - heading "Your application" [level=3] [ref=e280]
+                  - paragraph [ref=e281]: components · data clients · product behavior
+            - generic [ref=e284]:
+              - generic [ref=e285]:
+                - paragraph [ref=e286]: Explicit boundaries
+                - heading "Server work is visible in the code that calls it." [level=2] [ref=e289]
+                - paragraph [ref=e290]: Use server functions for type-safe app calls, server routes for outside callers, and composable middleware for authentication, context, logging, and policy.
+              - generic [ref=e291]:
+                - generic [ref=e292]: server boundary
+                - group "Server boundary type" [ref=e299]:
+                  - button "Server function" [pressed] [ref=e300] [cursor=pointer]
+                  - button "Server route" [ref=e301] [cursor=pointer]
+                  - button "Middleware" [ref=e302] [cursor=pointer]
+                - generic [ref=e303]:
+                  - heading "Typed work called from the app" [level=3] [ref=e304]
+                  - code [ref=e306]: "const getProject = createServerFn({ method: 'GET' }) .validator(projectSchema) .handler(({ data }) => db.projects.find(data.id))"
+                  - list [ref=e307]:
+                    - listitem [ref=e308]: component or loader
+                    - listitem [ref=e310]: validated request
+                    - listitem [ref=e312]: server-only handler
+                    - listitem [ref=e314]: typed result
+            - generic [ref=e316]:
+              - generic [ref=e317]:
+                - paragraph [ref=e318]: Portable application model
+                - heading "Keep the routes. Change the output." [level=2] [ref=e321]
+                - paragraph [ref=e322]: Start supports Vite and Rsbuild and is designed for different hosting providers and runtimes. Deployment configuration changes; route authoring and server boundaries do not.
+              - generic [ref=e323]:
+                - group "Deployment target" [ref=e324]:
+                  - button "Lovable" [pressed] [ref=e325] [cursor=pointer]
+                  - button "Netlify" [ref=e329] [cursor=pointer]
+                  - button "Railway" [ref=e333] [cursor=pointer]
+                  - button "Vercel" [ref=e337] [cursor=pointer]
+                  - button "Cloudflare" [ref=e341] [cursor=pointer]
+                  - button "Node.js" [ref=e345] [cursor=pointer]
+                - generic [ref=e349]:
+                  - generic [ref=e350]: deployment output
+                  - generic [ref=e356]:
+                    - generic [ref=e358]:
+                      - paragraph [ref=e359]: selected target
+                      - heading "Lovable" [level=3] [ref=e360]
+                    - generic [ref=e363]:
+                      - generic [ref=e364]:
+                        - term [ref=e365]: output
+                        - definition [ref=e366]: Lovable Cloud
+                      - generic [ref=e367]:
+                        - term [ref=e368]: deploy
+                        - definition [ref=e369]:
+                          - link "Open Lovable" [ref=e370] [cursor=pointer]:
+                            - /url: https://lovable.dev?utm_source=tanstack
+                    - generic [ref=e371]:
+                      - generic [ref=e372]: createFileRoute()
+                      - generic [ref=e375]: createServerFn()
+                      - generic [ref=e378]: middleware()
+                      - generic [ref=e381]: route loaders
+                    - paragraph [ref=e384]: The authoring surface stays the same.
+            - generic [ref=e387]:
+              - generic [ref=e388]:
+                - generic [ref=e389]:
+                  - heading "Gold Partners" [level=2] [ref=e393]
+                  - list [ref=e395]:
+                    - listitem [ref=e396]:
+                      - link [ref=e397] [cursor=pointer]:
+                        - /url: https://www.cloudflare.com?utm_source=tanstack
+                        - img "Cloudflare" [ref=e400]
+                    - listitem [ref=e401]:
+                      - link [ref=e402] [cursor=pointer]:
+                        - /url: https://vercel.com?utm_source=tanstack&utm_medium=referral&utm_campaign=gold-launch
+                        - img "Vercel" [ref=e405]
+                    - listitem [ref=e406]:
+                      - link [ref=e407] [cursor=pointer]:
+                        - /url: https://netlify.com?utm_source=tanstack
+                        - img "Netlify" [ref=e410]
+                    - listitem [ref=e411]:
+                      - link [ref=e412] [cursor=pointer]:
+                        - /url: https://lovable.dev?utm_source=tanstack
+                        - img "Lovable" [ref=e415]
+                    - listitem [ref=e416]:
+                      - link [ref=e417] [cursor=pointer]:
+                        - /url: https://railway.com/?utm_medium=sponsor&utm_source=oss&utm_campaign=tanstack
+                        - img "Railway" [ref=e420]
+                - generic [ref=e421]:
+                  - heading "Silver Partners" [level=2] [ref=e425]
+                  - list [ref=e427]:
+                    - listitem [ref=e428]:
+                      - link [ref=e429] [cursor=pointer]:
+                        - /url: https://go.clerk.com/wOwHtuJ
+                        - img "Clerk" [ref=e432]
+                    - listitem [ref=e433]:
+                      - link [ref=e434] [cursor=pointer]:
+                        - /url: https://openrouter.ai?utm_source=tanstack
+                        - img "OpenRouter" [ref=e437]
+                    - listitem [ref=e438]:
+                      - link [ref=e439] [cursor=pointer]:
+                        - /url: https://workos.com?utm_source=tanstack
+                        - img "WorkOS" [ref=e442]
+                    - listitem [ref=e443]:
+                      - link [ref=e444] [cursor=pointer]:
+                        - /url: https://serpapi.com?utm_source=tanstack
+                        - img "SerpApi" [ref=e447]
+                - generic [ref=e448]:
+                  - heading "Bronze Partners" [level=2] [ref=e452]
+                  - list [ref=e454]:
+                    - listitem [ref=e455]:
+                      - link [ref=e456] [cursor=pointer]:
+                        - /url: https://www.unkey.com/?utm_source=tanstack
+                        - img "Unkey" [ref=e459]
+                    - listitem [ref=e460]:
+                      - link [ref=e461] [cursor=pointer]:
+                        - /url: https://kody.codes/with/tanstack
+                        - img "Kody" [ref=e464]
+                    - listitem [ref=e465]:
+                      - link [ref=e466] [cursor=pointer]:
+                        - /url: https://about.scarf.sh/?utm_source=tanstack
+                        - img "Scarf" [ref=e469]
+                    - listitem [ref=e470]:
+                      - link [ref=e471] [cursor=pointer]:
+                        - /url: https://www.prisma.io/?utm_source=tanstack&via=tanstack
+                        - img "Prisma" [ref=e474]
+                    - listitem [ref=e475]:
+                      - link [ref=e476] [cursor=pointer]:
+                        - /url: https://sentry.io?utm_source=tanstack
+                        - img "Sentry" [ref=e479]
+              - generic [ref=e481]:
+                - heading "OSS Sponsors" [level=2] [ref=e484]
+                - generic [ref=e486]:
+                  - paragraph [ref=e489]:
+                    - link "Learn more about partnerships." [ref=e490] [cursor=pointer]:
+                      - /url: /partners
+                  - link "Become a Sponsor" [ref=e492] [cursor=pointer]:
+                    - /url: https://github.com/sponsors/tannerlinsley
+              - link "View Previous Partners" [ref=e496] [cursor=pointer]:
+                - /url: /partners?status=inactive
+    - contentinfo [ref=e501]:
+      - generic [ref=e502]:
+        - generic [ref=e503]:
+          - generic [ref=e504]:
+            - link "TanStack home" [ref=e505] [cursor=pointer]:
+              - /url: /
+            - paragraph [ref=e507]: The open source application stack for the web.
+          - navigation "Libraries footer links" [ref=e508]:
+            - heading "Libraries" [level=2] [ref=e509]
+            - list [ref=e510]:
+              - listitem [ref=e511]:
+                - link "Browse all" [ref=e512] [cursor=pointer]:
+                  - /url: /libraries
+              - listitem [ref=e513]:
+                - link "Query" [ref=e514] [cursor=pointer]:
+                  - /url: /query/latest
+              - listitem [ref=e515]:
+                - link "Router" [ref=e516] [cursor=pointer]:
+                  - /url: /router/latest
+              - listitem [ref=e517]:
+                - link "Start" [ref=e518] [cursor=pointer]:
+                  - /url: /start/latest
+              - listitem [ref=e519]:
+                - link "Table" [ref=e520] [cursor=pointer]:
+                  - /url: /table/latest
+              - listitem [ref=e521]:
+                - link "Form" [ref=e522] [cursor=pointer]:
+                  - /url: /form/latest
+          - navigation "Blog footer links" [ref=e523]:
+            - heading "Blog" [level=2] [ref=e524]
+            - list [ref=e525]:
+              - listitem [ref=e526]:
+                - link "Latest posts" [ref=e527] [cursor=pointer]:
+                  - /url: /blog
+              - listitem [ref=e528]:
+                - link "Release notes" [ref=e529] [cursor=pointer]:
+                  - /url: /blog
+              - listitem [ref=e530]:
+                - link "YouTube" [ref=e531] [cursor=pointer]:
+                  - /url: https://youtube.com/@tan_stack
+              - listitem [ref=e532]:
+                - link "Workshops" [ref=e533] [cursor=pointer]:
+                  - /url: /workshops
+          - navigation "Community footer links" [ref=e534]:
+            - heading "Community" [level=2] [ref=e535]
+            - list [ref=e536]:
+              - listitem [ref=e537]:
+                - link "Discord" [ref=e538] [cursor=pointer]:
+                  - /url: https://tlinz.com/discord
+              - listitem [ref=e539]:
+                - link "GitHub" [ref=e540] [cursor=pointer]:
+                  - /url: https://github.com/TanStack
+              - listitem [ref=e541]:
+                - link "Maintainers" [ref=e542] [cursor=pointer]:
+                  - /url: /maintainers
+              - listitem [ref=e543]:
+                - link "Showcase" [ref=e544] [cursor=pointer]:
+                  - /url: /showcase
+              - listitem [ref=e545]:
+                - link "Community projects" [ref=e546] [cursor=pointer]:
+                  - /url: /community-projects
+          - navigation "Tools footer links" [ref=e547]:
+            - heading "Tools" [level=2] [ref=e548]
+            - list [ref=e549]:
+              - listitem [ref=e550]:
+                - link "Builder" [ref=e551] [cursor=pointer]:
+                  - /url: /builder
+              - listitem [ref=e552]:
+                - link "Stats" [ref=e553] [cursor=pointer]:
+                  - /url: /stats/npm
+          - navigation "Merch footer links" [ref=e554]:
+            - heading "Merch" [level=2] [ref=e555]
+            - list [ref=e556]:
+              - listitem [ref=e557]:
+                - link "Shop" [ref=e558] [cursor=pointer]:
+                  - /url: /shop
+              - listitem [ref=e559]:
+                - link "Cart" [ref=e560] [cursor=pointer]:
+                  - /url: /shop/cart
+          - navigation "Support footer links" [ref=e561]:
+            - heading "Support" [level=2] [ref=e562]
+            - list [ref=e563]:
+              - listitem [ref=e564]:
+                - link "Support overview" [ref=e565] [cursor=pointer]:
+                  - /url: /support
+              - listitem [ref=e566]:
+                - link "Partners" [ref=e567] [cursor=pointer]:
+                  - /url: /partners
+              - listitem [ref=e568]:
+                - link "OSS sponsors" [ref=e569] [cursor=pointer]:
+                  - /url: /#sponsors
+              - listitem [ref=e570]:
+                - link "Enterprise support" [ref=e571] [cursor=pointer]:
+                  - /url: /paid-support
+              - listitem [ref=e572]:
+                - link "Contact" [ref=e573] [cursor=pointer]:
+                  - /url: mailto:support@tanstack.com
+              - listitem [ref=e574]:
+                - link "Ethos" [ref=e575] [cursor=pointer]:
+                  - /url: /ethos
+              - listitem [ref=e576]:
+                - link "Tenets" [ref=e577] [cursor=pointer]:
+                  - /url: /tenets
+              - listitem [ref=e578]:
+                - link "Design system" [ref=e579] [cursor=pointer]:
+                  - /url: /ds
+        - generic [ref=e580]:
+          - generic [ref=e581]:
+            - paragraph [ref=e582]: © 2026 TanStack LLC
+            - navigation "Legal links" [ref=e583]:
+              - list [ref=e584]:
+                - listitem [ref=e585]:
+                  - link "Privacy" [ref=e586] [cursor=pointer]:
+                    - /url: /privacy
+                - listitem [ref=e587]:
+                  - link "Terms" [ref=e588] [cursor=pointer]:
+                    - /url: /terms
+          - navigation "Social links" [ref=e589]:
+            - list [ref=e590]:
+              - listitem [ref=e591]:
+                - link "TanStack on X" [ref=e592] [cursor=pointer]:
+                  - /url: https://x.com/tan_stack
+              - listitem [ref=e596]:
+                - link "TanStack on Bluesky" [ref=e597] [cursor=pointer]:
+                  - /url: https://bsky.app/profile/tanstack.com
+              - listitem [ref=e600]:
+                - link "TanStack on GitHub" [ref=e601] [cursor=pointer]:
+                  - /url: https://github.com/tanstack
+              - listitem [ref=e604]:
+                - link "TanStack on YouTube" [ref=e605] [cursor=pointer]:
+                  - /url: https://youtube.com/@tan_stack
+              - listitem [ref=e608]:
+                - link "TanStack on LinkedIn" [ref=e609] [cursor=pointer]:
+                  - /url: https://www.linkedin.com/company/tanstack
+  - generic:
+    - region "Notifications"

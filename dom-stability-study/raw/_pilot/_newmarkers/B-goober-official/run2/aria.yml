@@ -1,0 +1,199 @@
+- banner:
+  - link "goober home":
+    - /url: /
+    - img "goober"
+  - navigation "Primary":
+    - link "Peanuts":
+      - /url: /#weigh
+    - link "Play":
+      - /url: /#play
+    - link "Agents":
+      - /url: /#agents
+    - link "Docs":
+      - /url: https://goober.js.org/
+    - link "GitHub":
+      - /url: https://github.com/cristianbote/goober
+- main:
+  - heading "goober, css-in-js at the cost of peanuts" [level=1]
+  - paragraph: css-in-js at the cost of peanuts.
+  - paragraph:
+    - text: The
+    - strong: styled
+    - text: API in 1.2 KB gzipped. Works with React, Preact, Fre and plain JavaScript.
+  - code: npm i goober
+  - button "Copy npm i goober": Copy
+  - link "Read the docs":
+    - /url: https://goober.js.org/
+  - link "Try it live":
+    - /url: "#play"
+  - button "Pause the scrolling list"
+  - heading "Pay in peanuts." [level=2]
+  - paragraph:
+    - text: One peanut is 100 bytes. Each jar holds the gzipped cost of one
+    - code: styled
+    - text: button. goober fits in a handful. Click a jar to shake it.
+  - heading "And it renders faster" [level=3]
+  - paragraph:
+    - text: One lap is one
+    - code: renderToString
+    - text: . Laps per second are drawn to scale.
+  - text: goober 210k/s emotion 93k/s styled-components 32k/s
+  - figure "goober 1,275 B 13 peanuts":
+    - button "13 peanuts in a jar, for goober. Activate to shake them."
+    - text: goober 1,275 B 13 peanuts
+  - figure "emotion 11,236 B 112 peanuts":
+    - button "112 peanuts in a jar, for emotion. Activate to shake them."
+    - text: emotion 11,236 B 112 peanuts
+  - figure "styled-components 11,092 B 111 peanuts":
+    - button "111 peanuts in a jar, for styled-components. Activate to shake them."
+    - text: styled-components 11,092 B 111 peanuts
+  - paragraph:
+    - text: "Measured Nov 28, 2026: 2.2.0, @emotion/styled 11.14.1, styled-components 6.7.0. esbuild, minified, gzip level 9, react external. SSR is the median of five runs on one laptop. Reproduce it from"
+    - link "website/measure":
+      - /url: https://github.com/cristianbote/goober/tree/master/website/measure
+    - text: .
+  - heading "Edit it. It's real." [level=2]:
+    - text: Edit it.
+    - emphasis: It's real.
+  - paragraph: The button is styled by the goober running on this page. Change the css and it updates.
+  - group "Presets":
+    - button "Peanut" [pressed]
+    - button "Neon"
+    - button "Brutal"
+    - button "Sunset"
+  - text: "const Button = styled('button')`"
+  - textbox "CSS for the button": "background: #f5e6c8; color: #2a1608; padding: 0.9em 1.7em; border: 3px solid #2a1608; border-radius: 999px; font: 800 1.125rem 'Bricolage Grotesque', sans-serif; cursor: pointer; transition: transform 160ms cubic-bezier(0.23, 1, 0.32, 1); &:hover { transform: rotate(-3deg) scale(1.04); } &:active { transform: scale(0.96); }"
+  - text: "`;"
+  - button "Click me"
+  - text: Class
+  - code: go1728896010
+  - text: ", generated at runtime. This preview runs the same rules through css()."
+  - heading "The API you already know." [level=2]
+  - paragraph:
+    - text: Built on the shoulders of emotion and styled-components, so the shapes are familiar.
+    - code: as
+    - text: ","
+    - code: forwardRef
+    - text: ", theming and vendor prefixing are in the box."
+  - article:
+    - heading "styled" [level=3]
+    - paragraph: Components with props-driven styles. Pass a tag, or any component that takes a className.
+    - code: "import { styled } from 'goober'; const Button = styled('button')` background: royalblue; color: white; &:hover { background: crimson; } `; // Styles can read props const Dot = styled('span')((props) => ({ opacity: props.dim ? 0.4 : 1 }));"
+    - button "Copy code"
+  - article:
+    - heading "setup" [level=3]
+    - paragraph: Run it once, before the first styled call. goober never imports your framework.
+    - code: "import { setup } from 'goober'; import { createElement } from 'react'; // Preact: setup(h) setup(createElement);"
+    - button "Copy code"
+  - article:
+    - heading "css" [level=3]
+    - paragraph: A class name, with no framework at all.
+    - code: "import { css } from 'goober'; const card = css` border-radius: 12px; padding: 1rem; `; el.classList.add(card);"
+    - button "Copy code"
+  - article:
+    - heading "keyframes" [level=3]
+    - paragraph: Declare once, interpolate anywhere.
+    - code: "import { styled, keyframes } from 'goober'; const spin = keyframes` to { transform: rotate(360deg); } `; const Wheel = styled('div')` animation: ${spin} 1s linear infinite; `;"
+    - button "Copy code"
+  - article:
+    - heading "extractCss" [level=3]
+    - paragraph: Critical css on the server. Hydration picks it up by id.
+    - code: "import { extractCss } from 'goober'; const html = renderToString(<App />); const page = '<style id=\"_goober\">' + extractCss() + '</style>' + html;"
+    - button "Copy code"
+  - text: Also in the box
+  - link "createGlobalStyles":
+    - /url: https://goober.js.org/api/createGlobalStyles
+  - link "shouldForwardProp":
+    - /url: https://goober.js.org/api/shouldForwardProp
+  - link "targets":
+    - /url: https://goober.js.org/api/targets
+  - link "theming":
+    - /url: https://goober.js.org/api/setup#with-theme
+  - link "TypeScript":
+    - /url: https://goober.js.org/features/typescript
+  - link "babel plugin":
+    - /url: https://goober.js.org/integrations/babel-plugin
+  - heading "Your agent can use goober too." [level=2]
+  - paragraph:
+    - text: Coding agents guess at css-in-js APIs and forget to call
+    - code: setup
+    - text: . Give them the docs as plain text, a skill, and a note in your project instructions.
+  - list:
+    - listitem:
+      - heading "Point it at the docs" [level=3]
+      - text: Add goober to this project. Read https://goober.rocks/llms.txt first.
+      - button "Copy the prompt"
+    - listitem:
+      - heading "Install the skill" [level=3]
+      - text: npx skills add cristianbote/goober
+      - button "Copy the skill install command"
+    - listitem:
+      - heading "Pin it in AGENTS.md or CLAUDE.md" [level=3]
+      - text: "## Styling Use goober for css-in-js. Docs for agents: https://goober.rocks/llms.txt Call setup(pragma) once in the entry file, before any styled() call."
+      - button "Copy the AGENTS.md snippet"
+  - heading "goober.rocks, for agents" [level=3]
+  - link "/llms.txt Index of the docs, one link per topic":
+    - /url: /llms.txt
+    - code: /llms.txt
+    - text: Index of the docs, one link per topic
+  - link "/llms-full.txt The whole API in a single file":
+    - /url: /llms-full.txt
+    - code: /llms-full.txt
+    - text: The whole API in a single file
+  - 'link "/skill/SKILL.md Agent Skill: when to use goober and the mistakes to avoid"':
+    - /url: /skill/SKILL.md
+    - code: /skill/SKILL.md
+    - text: "Agent Skill: when to use goober and the mistakes to avoid"
+  - link "/index.md This page as markdown. Every page has a .md twin":
+    - /url: /index.md
+    - code: /index.md
+    - text: This page as markdown. Every page has a .md twin
+  - heading "The Great Shave Off" [level=2]
+  - paragraph:
+    - text: Remove bytes from goober's minified, gzipped output and get paid
+    - strong: $1 for every byte
+    - text: .
+  - link "Join the challenge":
+    - /url: /the-great-shave-off
+  - heading "Take goober for a spin." [level=2]
+  - code: npm i goober
+  - button "Copy npm i goober": Copy
+  - link "Read the docs":
+    - /url: https://goober.js.org/
+- contentinfo:
+  - paragraph: css-in-js at the cost of peanuts.
+  - paragraph: Maintained with love by a bunch of good people.
+  - heading "Learn" [level=3]
+  - list:
+    - listitem:
+      - link "Documentation":
+        - /url: https://goober.js.org/
+    - listitem:
+      - link "README":
+        - /url: https://github.com/cristianbote/goober#readme
+    - listitem:
+      - link "The Great Shave Off":
+        - /url: /the-great-shave-off
+  - heading "Agents" [level=3]
+  - list:
+    - listitem:
+      - link "llms.txt":
+        - /url: /llms.txt
+    - listitem:
+      - link "llms-full.txt":
+        - /url: /llms-full.txt
+    - listitem:
+      - link "SKILL.md":
+        - /url: /skill/SKILL.md
+  - heading "Elsewhere" [level=3]
+  - list:
+    - listitem:
+      - link "GitHub":
+        - /url: https://github.com/cristianbote/goober
+    - listitem:
+      - link "npm":
+        - /url: https://www.npmjs.com/package/goober
+    - listitem:
+      - link "Open Collective":
+        - /url: https://opencollective.com/goober
+  - paragraph: Built with Vite, Preact and goober.
