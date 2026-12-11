@@ -48,6 +48,21 @@ for (const b of ['B0', 'B2', 'B3'])
 for (const b of ['B0', 'B2', 'B3', 'B0cwd', 'B0reloc'])
   check('react-cssmodules-lightningcss', 'prod', b, 'lightningcss: [hash(relpath from projectRoot)]_[local]', `${lcssHash('src/TopNav.module.css')}_topnav`, header(cap('react-cssmodules-lightningcss', 'prod', b)).classes);
 
+// 2b. custom string generateScopedName -> generic-names@4.0.0 + loader-utils@3.3.1 (both bundled in vite 8.4.2):
+//     hash content = hashPrefix + relative(process.cwd(), file) + '\0' + local, [hash:base64:5] (xxhash64).
+//     Optional: needs an unbundled copy of generic-names (npm pack generic-names@4.0.0 loader-utils@3.3.1),
+//     pointed to by GENERIC_NAMES_NODE_MODULES=<dir containing node_modules>.
+if (process.env.GENERIC_NAMES_NODE_MODULES) {
+  const { createRequire } = await import('node:module');
+  const gen = createRequire(path.join(process.env.GENERIC_NAMES_NODE_MODULES, 'x.js'))('generic-names');
+  const root = V('react-cssmodules-pattern', '');
+  const file = path.join(root, 'src/TopNav.module.css');
+  for (const [b, cwd] of [['B0', root], ['B2', root], ['B3', root], ['B0reloc', root], ['B0cwd', EXP]]) {
+    const exp = gen('[name]__[local]___[hash:base64:5]', { context: cwd })('topnav', file);
+    check('react-cssmodules-pattern', 'prod', b, `generic-names: [name]__[local]___[hash(relpath from cwd=${path.relative(EXP, cwd) || '.'} + local)]`, exp, header(cap('react-cssmodules-pattern', 'prod', b)).classes);
+  }
+}
+
 // 3. @vitejs/plugin-vue@6.1.1 createDescriptor: id = sha256(relpath + (isProduction ? source : '')).slice(0,8)
 const sha8 = (t) => crypto.createHash('sha256').update(t).digest('hex').slice(0, 8);
 for (const b of ['B0', 'B2', 'B3']) {

@@ -1,0 +1,19 @@
+site_id,url,group,expected_tech,role,source,sampling,candidate_pool_size,pre_steps,notes
+B-tailwindcss-official,https://tailwindcss.com,B,tailwindcss,official,https://tailwindcss.com,official,,,
+B-tailwindcss-prod-1,https://v0.app,B,tailwindcss,production,https://tailwindcss.com/showcase,"seeded-random(seed=20261211,key=tailwindcss,draw=2)",46,,
+B-tailwindcss-prod-2,https://www.tryprofound.com,B,tailwindcss,production,https://tailwindcss.com/showcase,"seeded-random(seed=20261211,key=tailwindcss,draw=4)",46,,
+B-styled-jsx-official,https://github.com/vercel/styled-jsx,B,styled-jsx,official,https://github.com/vercel/styled-jsx,official,,,无独立官网；用 GitHub README 页面，此页面 DOM 由托管平台(GitHub)生成，不代表该技术
+B-styled-jsx-prod-1,https://legacy.youchu.io,B,styled-jsx,production,https://github.com/topics/styled-jsx,"seeded-random(seed=20261211,key=styled-jsx,draw=1)",20,,候选来自 Next.js 官方 showcase 与 GitHub topic:styled-jsx（按 star 取、规则过滤库/模板）；styled-jsx 是否实际使用以第3步检测为准
+B-styled-jsx-prod-2,https://jessereo.com,B,styled-jsx,production,https://github.com/topics/styled-jsx,"seeded-random(seed=20261211,key=styled-jsx,draw=2)",20,,候选来自 Next.js 官方 showcase 与 GitHub topic:styled-jsx（按 star 取、规则过滤库/模板）；styled-jsx 是否实际使用以第3步检测为准
+B-sass-official,https://sass-lang.com,B,sass,official,https://sass-lang.com,official,,,sass 编译为静态 CSS，运行时 DOM 通常看不出 sass；官网 sass-lang.com
+B-sass-prod-1,https://bemuse.ninja,B,sass,production,https://github.com/topics/sass + /topics/scss,"seeded-random(seed=20261211,key=sass,draw=4)",14,,候选池来自 GitHub topic:sass/scss 的 star 排序前100经描述规则过滤后有 homepage 的仓库；sass 运行时不可见，以第3步为准
+B-sass-prod-2,https://moosync.app,B,sass,production,https://github.com/topics/sass + /topics/scss,"seeded-random(seed=20261211,key=sass,draw=5)",14,,候选池来自 GitHub topic:sass/scss 的 star 排序前100经描述规则过滤后有 homepage 的仓库；sass 运行时不可见，以第3步为准
+B-emotion-react-official,https://emotion.sh,B,@emotion/react,official,https://emotion.sh,official,,,emotion.sh 重定向到 /docs/introduction
+B-emotion-react-prod-1,https://render.com,B,@emotion/react,production,https://github.com/emotion-js/emotion#in-the-wild,"seeded-random(seed=20261211,key=@emotion/react,draw=1)",24,,
+B-emotion-react-prod-2,https://www.rookout.com,B,@emotion/react,production,https://emotion.sh/docs/community,"seeded-random(seed=20261211,key=@emotion/react,draw=3)",24,,rookout.com 重定向到 dynatrace.com 页面
+B-goober-official,https://goober.rocks,B,goober,official,https://goober.rocks,official,,,官网 goober.rocks（来自 README）；goober 下载量主要来自 react-hot-toast 依赖
+B-goober-prod-1,https://www.mit.edu/~puzzle,B,goober,production,"https://github.com/topics/goober + search ""goober css-in-js""","seeded-random(seed=20261211,key=goober,draw=1)",7,,"候选池来自 GitHub topic:goober / ""goober css-in-js"" 搜索，池仅7个；goober 是否实际使用以第3步为准；重定向到 puzzles.mit.edu"
+B-goober-prod-2,https://cicumikuji.codeful.dev,B,goober,production,"https://github.com/topics/goober + search ""goober css-in-js""","seeded-random(seed=20261211,key=goober,draw=2)",7,,"候选池来自 GitHub topic:goober / ""goober css-in-js"" 搜索，池仅7个；goober 是否实际使用以第3步为准"
+B-styled-components-official,https://styled-components.com,B,styled-components,official,https://styled-components.com,official,,,
+B-styled-components-prod-1,https://www.firstnews.co.uk,B,styled-components,production,https://styled-components.com/showcase,"seeded-random(seed=20261211,key=styled-components,draw=2)",28,,
+B-styled-components-prod-2,https://www.northropgrumman.com,B,styled-components,production,https://styled-components.com/showcase,"seeded-random(seed=20261211,key=styled-components,draw=3)",28,,

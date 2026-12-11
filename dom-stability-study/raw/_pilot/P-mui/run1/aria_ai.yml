@@ -1,0 +1,727 @@
+- generic [active] [ref=e1]:
+  - generic [ref=e2]:
+    - link "Skip to content" [ref=e3] [cursor=pointer]:
+      - /url: "#main-content"
+    - paragraph [ref=e4]:
+      - text: 🚀 Material UI and MUI X v9 are out! Check out the
+      - link "announcement blogpost →" [ref=e5] [cursor=pointer]:
+        - /url: /blog/introducing-mui-v9/
+    - banner [ref=e6]:
+      - generic [ref=e7]:
+        - link "Go to the homepage" [ref=e8] [cursor=pointer]:
+          - /url: /
+        - navigation [ref=e13]:
+          - list [ref=e14]:
+            - listitem [ref=e15]:
+              - button "Products" [ref=e16] [cursor=pointer]
+            - listitem [ref=e17]:
+              - button "Docs" [ref=e18] [cursor=pointer]
+            - listitem [ref=e19]:
+              - link "Pricing" [ref=e20] [cursor=pointer]:
+                - /url: /pricing/
+            - listitem [ref=e21]:
+              - link "About us" [ref=e22] [cursor=pointer]:
+                - /url: /about/
+            - listitem [ref=e23]:
+              - link "Blog" [ref=e24] [cursor=pointer]:
+                - /url: /blog/
+        - generic [ref=e25]:
+          - button "Search…" [ref=e26] [cursor=pointer]:
+            - generic [aria-hidden] [ref=e30]: Ctrl+K
+          - link "GitHub repository" [ref=e31] [cursor=pointer]:
+            - /url: https://github.com/mui/material-ui
+          - button "Turn off the light" [ref=e34] [cursor=pointer]
+    - main [ref=e37]:
+      - generic [ref=e40]:
+        - generic [ref=e42]:
+          - paragraph [ref=e43]:
+            - link "MUI Core" [ref=e44] [cursor=pointer]:
+              - /url: /core/
+            - generic [ref=e45]: /
+            - generic [ref=e46]: Material UI
+          - heading "Ready to use Material Design components" [level=1] [ref=e47]: Ready to use Material Designcomponents
+          - paragraph [ref=e48]: Material UI is an open-source React component library that implements Google's Material Design. It's comprehensive and can be used in production out of the box.
+          - generic [ref=e49]:
+            - link [ref=e50] [cursor=pointer]:
+              - /url: /material-ui/getting-started/
+            - link [ref=e54] [cursor=pointer]:
+              - /url: /material-ui/getting-started/templates/
+          - generic [ref=e58]:
+            - code [ref=e59]: $ npm install @mui/material @emotion/react @emotion/styled
+            - button "Copy Material UI installation command" [ref=e60]
+            - status [ref=e64]
+        - generic [aria-hidden] [ref=e66]:
+          - list [ref=e68]:
+            - listitem [ref=e69]:
+              - generic [ref=e70]: Search for React UI libraries
+            - listitem [ref=e76]:
+              - generic [ref=e79]:
+                - img [aria-hidden] [ref=e81]:
+                  - generic [ref=e83]: "2"
+                - generic [ref=e84]: Spot Material UI
+            - listitem [ref=e86]:
+              - generic [ref=e89]:
+                - img [aria-hidden] [ref=e91]:
+                  - generic [ref=e93]: "3"
+                - generic [ref=e94]: Choose Material UI
+          - generic [ref=e96]:
+            - generic [ref=e97]:
+              - generic [ref=e98]:
+                - generic [ref=e99]:
+                  - heading [level=3] [ref=e100]:
+                    - button [expanded] [ref=e101] [cursor=pointer]:
+                      - paragraph [ref=e103]: Usage
+                  - region [ref=e110]:
+                    - paragraph [ref=e112]: Material UI components work in isolation. They are self-contained, and will only inject the styles they need to display.
+                - heading [level=3] [ref=e114]:
+                  - button [ref=e115] [cursor=pointer]:
+                    - paragraph [ref=e117]: Globals
+                - heading [level=3] [ref=e122]:
+                  - button [disabled]:
+                    - generic:
+                      - paragraph: Secret Files
+              - alert [ref=e123]:
+                - generic [ref=e127]: Check Material UI out now!
+              - generic [ref=e128]:
+                - switch [checked] [ref=e131] [cursor=pointer]
+                - switch [ref=e136] [cursor=pointer]
+                - checkbox [checked] [ref=e140] [cursor=pointer]
+                - checkbox [ref=e144] [cursor=pointer]
+                - group [ref=e148]:
+                  - button [pressed] [ref=e149] [cursor=pointer]
+                  - button [ref=e152] [cursor=pointer]
+                  - button [disabled]
+              - tablist [ref=e158]:
+                - tab [selected] [ref=e159] [cursor=pointer]: Cakes
+                - tab [ref=e162] [cursor=pointer]: Party
+                - tab [ref=e165] [cursor=pointer]: Park
+              - list [ref=e170]:
+                - listitem [ref=e171]:
+                  - generic [ref=e175]:
+                    - generic [ref=e176]: Brunch this weekend?
+                    - paragraph [ref=e177]: Michael Scott — I'll be in your neighborhood doing errands this…
+                - separator [ref=e178]
+                - listitem [ref=e179]:
+                  - generic [ref=e183]:
+                    - generic [ref=e184]: Summer BBQ
+                    - paragraph [ref=e185]: to Jim, Pam and Ryan — Wish I could come, but I'm out of town this…
+            - generic [ref=e186]:
+              - generic [ref=e187]:
+                - button [ref=e188] [cursor=pointer]: Install library
+                - button [ref=e192] [cursor=pointer]: Install library
+              - generic [ref=e196]:
+                - generic [ref=e197]: Temperature range
+                - generic [ref=e201] [cursor=pointer]:
+                  - slider [ref=e205]: "30"
+                  - slider [ref=e207]: "60"
+              - generic [ref=e211]:
+                - generic [ref=e212]: Component library
+                - generic [ref=e213]:
+                  - textbox [ref=e214]: Material UI
+                  - group [aria-hidden]:
+                    - generic: Component library
+              - generic [ref=e215]:
+                - generic [ref=e217]:
+                  - generic [aria-hidden] [ref=e221]: "1"
+                  - group [ref=e222]:
+                    - button [ref=e223] [cursor=pointer]
+                    - button [ref=e226] [cursor=pointer]
+                - generic [ref=e230] [cursor=pointer]:
+                  - generic [ref=e231]:
+                    - generic [ref=e232]: 0.5 Stars
+                    - radio [ref=e233]
+                    - generic [ref=e234]: 1 Star
+                    - radio [ref=e236]
+                  - generic [ref=e237]:
+                    - generic [ref=e238]: 1.5 Stars
+                    - radio [ref=e239]
+                    - generic [ref=e240]: 2 Stars
+                    - radio [ref=e242]
+                  - generic [ref=e243]:
+                    - generic [ref=e244]: 2.5 Stars
+                    - radio [checked] [ref=e246]
+                    - generic [ref=e247]: 3 Stars
+                    - radio [ref=e249]
+                  - generic [ref=e250]:
+                    - generic [ref=e251]: 3.5 Stars
+                    - radio [ref=e252]
+                    - generic [ref=e253]: 4 Stars
+                    - radio [ref=e255]
+                  - generic [ref=e256]:
+                    - generic [ref=e257]: 4.5 Stars
+                    - radio [ref=e258]
+                    - generic [ref=e259]: 5 Stars
+                    - radio [ref=e261]
+                  - radio [ref=e262]
+                  - generic [ref=e263]: Empty
+              - generic [ref=e264]:
+                - generic [ref=e265]:
+                  - generic [ref=e266]: YN
+                  - generic [ref=e268]:
+                    - generic [ref=e269]: Yosemite National Park
+                    - generic [ref=e270]: California, United States
+                - paragraph [ref=e272]: Not just a great valley, but a shrine to human foresight, the strength of granite, the power of glaciers, the persistence of life, and the tranquility of the High Sierra.
+                - generic [ref=e273]:
+                  - button [ref=e274] [cursor=pointer]
+                  - button [ref=e277] [cursor=pointer]
+                  - button [ref=e280] [cursor=pointer]
+      - generic [ref=e284]:
+        - generic [ref=e286]:
+          - img "Spotify logo" [ref=e288]
+          - img "Amazon logo" [ref=e290]
+          - img "Nasa logo" [ref=e292]
+          - img "Netflix logo" [ref=e294]
+          - img "Unity logo" [ref=e296]
+          - img "Shutterstock logo" [ref=e298]
+        - paragraph [ref=e299]: The world's best product teams trust MUI to deliver an unrivaled experience for both developers and users.
+      - separator [ref=e300]
+      - generic [ref=e303]:
+        - generic [ref=e304]:
+          - generic [ref=e305]:
+            - generic [ref=e306]: Component library
+            - heading "40+ building block components" [level=2] [ref=e307]
+            - paragraph [ref=e308]: A meticulous implementation of Material Design; every Material UI component meets the highest standards of form and function.
+          - generic [ref=e309]:
+            - button [ref=e310] [cursor=pointer]:
+              - paragraph [ref=e316]: Button
+            - button [ref=e317] [cursor=pointer]:
+              - paragraph [ref=e323]: Text Field
+            - button [ref=e324] [cursor=pointer]:
+              - paragraph [ref=e330]: Table
+            - button [ref=e331] [cursor=pointer]:
+              - paragraph [ref=e337]: Alert
+            - button [ref=e338] [cursor=pointer]:
+              - paragraph [ref=e344]: Tooltip
+            - link "Much more" [ref=e345] [cursor=pointer]:
+              - /url: /material-ui/getting-started/supported-components/
+        - generic [ref=e353]:
+          - generic [ref=e355]:
+            - button [ref=e356] [cursor=pointer]
+            - button [ref=e360] [cursor=pointer]
+            - button [ref=e364] [cursor=pointer]
+          - generic [ref=e368]:
+            - generic [ref=e369]:
+              - button "Material Design" [ref=e370] [cursor=pointer]
+              - button "Custom theme" [ref=e371] [cursor=pointer]
+            - code [ref=e375]:
+              - generic [ref=e376]:
+                - generic [ref=e377]: <Button
+                - text: variant
+                - generic [ref=e378]: ="text"
+                - text: startIcon
+                - generic [ref=e379]:
+                  - text: "={"
+                  - generic [ref=e380]:
+                    - generic [ref=e381]: <ShoppingCartRounded
+                    - text: />
+                  - text: "}"
+                - text: ">"
+              - text: Add item
+              - generic [ref=e382]:
+                - generic [ref=e383]: </Button
+                - text: ">"
+              - generic [ref=e384]:
+                - generic [ref=e385]: <Button
+                - text: variant
+                - generic [ref=e386]: ="contained"
+                - text: startIcon
+                - generic [ref=e387]:
+                  - text: "={"
+                  - generic [ref=e388]:
+                    - generic [ref=e389]: <ShoppingCartRounded
+                    - text: />
+                  - text: "}"
+                - text: ">"
+              - text: Add item
+              - generic [ref=e390]:
+                - generic [ref=e391]: </Button
+                - text: ">"
+              - generic [ref=e392]:
+                - generic [ref=e393]: <Button
+                - text: variant
+                - generic [ref=e394]: ="outlined"
+                - text: startIcon
+                - generic [ref=e395]:
+                  - text: "={"
+                  - generic [ref=e396]:
+                    - generic [ref=e397]: <ShoppingCartRounded
+                    - text: />
+                  - text: "}"
+                - text: ">"
+              - text: Add item
+              - generic [ref=e398]:
+                - generic [ref=e399]: </Button
+                - text: ">"
+      - separator [ref=e400]
+      - generic [ref=e403]:
+        - generic [ref=e404]:
+          - generic [ref=e405]:
+            - generic [ref=e406]: Theming
+            - heading "Build your design system just as you want it to be" [level=2] [ref=e407]
+            - paragraph [ref=e408]: Start quickly with Material Design or use the advanced theming feature to easily tailor the components to your needs.
+          - generic [ref=e409]:
+            - button [ref=e410] [cursor=pointer]:
+              - generic [ref=e415]:
+                - paragraph [ref=e416]: Custom Theme
+                - text: Theming allows you to use your brand's design tokens, easily making the components reflect its look and feel.
+            - button [ref=e417] [cursor=pointer]:
+              - generic [ref=e424]:
+                - paragraph [ref=e425]: Material Design
+                - text: Every component comes with Google's tried and tested design system ready for use.
+        - generic [ref=e427]:
+          - generic [ref=e429]:
+            - img "Contemplative Reptile album cover" [ref=e430]
+            - generic [ref=e431]:
+              - generic [ref=e432]:
+                - paragraph [ref=e433]: Contemplative Reptile
+                - generic [ref=e434]: Sounds of Nature
+              - generic [ref=e435]:
+                - button "Shuffle" [disabled]
+                - button "Fast rewind" [disabled]
+                - button "Play music" [ref=e436] [cursor=pointer]
+                - button "Fast forward" [disabled]
+                - button "Loop music" [disabled]
+          - code [ref=e442]:
+            - generic [ref=e443]:
+              - generic [ref=e444]: <Card
+              - text: variant
+              - generic [ref=e445]: ="outlined"
+              - text: sx
+              - generic [ref=e446]: "={{ p: 2, width: { xs: '100%', sm: 'auto' }, display: 'flex', flexDirection: { xs: 'column', sm: 'row' }, alignItems: 'center', gap: 2, }}"
+              - text: ">"
+            - generic [ref=e447]:
+              - generic [ref=e448]: <CardMedia
+              - text: component
+              - generic [ref=e449]: ="img"
+              - text: width
+              - generic [ref=e450]: ="100"
+              - text: height
+              - generic [ref=e451]: ="100"
+              - text: alt
+              - generic [ref=e452]: ="Contemplative Reptile album cover"
+              - text: src
+              - generic [ref=e453]: ="/images/contemplative-reptile.jpg"
+              - text: sx
+              - generic [ref=e454]: "={{ width: { xs: '100%', sm: 100 }, }}"
+              - text: />
+            - generic [ref=e455]:
+              - generic [ref=e456]: <Stack
+              - text: direction
+              - generic [ref=e457]: ="column"
+              - text: sx
+              - generic [ref=e458]: "={{ alignItems: 'center' }}"
+              - text: spacing
+              - generic [ref=e459]: "={1}"
+              - text: useFlexGap>
+            - generic [ref=e460]:
+              - generic [ref=e461]: <div
+              - text: ">"
+            - generic [ref=e462]:
+              - generic [ref=e463]: <Typography
+              - text: sx
+              - generic [ref=e464]: "={{ color: 'text.primary', fontWeight: 'semiBold' }}"
+              - text: ">"
+            - text: Contemplative Reptile
+            - generic [ref=e465]:
+              - generic [ref=e466]: </Typography
+              - text: ">"
+            - generic [ref=e467]:
+              - generic [ref=e468]: <Typography
+              - text: variant
+              - generic [ref=e469]: ="caption"
+              - text: sx
+              - generic [ref=e470]: "={{ color: 'text.secondary', fontWeight: 'medium', textAlign: 'center', width: '100%' }}"
+              - text: ">"
+            - text: Sounds of Nature
+            - generic [ref=e471]:
+              - generic [ref=e472]: </Typography
+              - text: ">"
+            - generic [ref=e473]:
+              - generic [ref=e474]: </div
+              - text: ">"
+            - generic [ref=e475]:
+              - generic [ref=e476]: <Stack
+              - text: direction
+              - generic [ref=e477]: ="row"
+              - text: sx
+              - generic [ref=e478]: "={{ alignItems: 'center' }}"
+              - text: spacing
+              - generic [ref=e479]: "={1}"
+              - text: useFlexGap>
+            - generic [ref=e480]:
+              - generic [ref=e481]: <IconButton
+              - text: aria-label
+              - generic [ref=e482]: ="Shuffle"
+              - text: disabled size
+              - generic [ref=e483]: ="small"
+              - text: ">"
+            - generic [ref=e484]:
+              - generic [ref=e485]: <ShuffleRoundedIcon
+              - text: fontSize
+              - generic [ref=e486]: ="small"
+              - text: />
+            - generic [ref=e487]:
+              - generic [ref=e488]: </IconButton
+              - text: ">"
+            - generic [ref=e489]:
+              - generic [ref=e490]: <IconButton
+              - text: aria-label
+              - generic [ref=e491]: ="Fast rewind"
+              - text: disabled size
+              - generic [ref=e492]: ="small"
+              - text: ">"
+            - generic [ref=e493]:
+              - generic [ref=e494]: <FastRewindRounded
+              - text: fontSize
+              - generic [ref=e495]: ="small"
+              - text: />
+            - generic [ref=e496]:
+              - generic [ref=e497]: </IconButton
+              - text: ">"
+            - generic [ref=e498]:
+              - generic [ref=e499]: <IconButton
+              - text: aria-label
+              - generic [ref=e500]: "={paused ? 'Play music' : 'Pause music'}"
+              - text: onClick
+              - generic [ref=e501]: "={() => setPaused((val) => !val)}"
+              - text: sx
+              - generic [ref=e502]: "={{ mx: 1 }}"
+              - text: ">"
+            - text: "{paused ?"
+            - generic [ref=e503]:
+              - generic [ref=e504]: <PlayArrowRounded
+              - text: />
+            - text: ":"
+            - generic [ref=e505]:
+              - generic [ref=e506]: <PauseRounded
+              - text: />
+            - text: "}"
+            - generic [ref=e507]:
+              - generic [ref=e508]: </IconButton
+              - text: ">"
+            - generic [ref=e509]:
+              - generic [ref=e510]: <IconButton
+              - text: aria-label
+              - generic [ref=e511]: ="Fast forward"
+              - text: disabled size
+              - generic [ref=e512]: ="small"
+              - text: ">"
+            - generic [ref=e513]:
+              - generic [ref=e514]: <FastForwardRounded
+              - text: fontSize
+              - generic [ref=e515]: ="small"
+              - text: />
+            - generic [ref=e516]:
+              - generic [ref=e517]: </IconButton
+              - text: ">"
+            - generic [ref=e518]:
+              - generic [ref=e519]: <IconButton
+              - text: aria-label
+              - generic [ref=e520]: ="Loop music"
+              - text: disabled size
+              - generic [ref=e521]: ="small"
+              - text: ">"
+            - generic [ref=e522]:
+              - generic [ref=e523]: <LoopRoundedIcon
+              - text: fontSize
+              - generic [ref=e524]: ="small"
+              - text: />
+            - generic [ref=e525]:
+              - generic [ref=e526]: </IconButton
+              - text: ">"
+            - generic [ref=e527]:
+              - generic [ref=e528]: </Stack
+              - text: ">"
+            - generic [ref=e529]:
+              - generic [ref=e530]: </Stack
+              - text: ">"
+            - generic [ref=e531]:
+              - generic [ref=e532]: </Card
+              - text: ">"
+      - separator [ref=e533]
+      - generic [ref=e536]:
+        - generic [ref=e537]:
+          - generic [ref=e538]:
+            - generic [ref=e539]: Styling
+            - heading "Rapidly add and tweak any styles using CSS utilities" [level=2] [ref=e540]
+            - paragraph [ref=e541]: CSS utilities allow you to move faster and make for a smooth developer experience when styling any component.
+          - generic [ref=e542]:
+            - button [ref=e543] [cursor=pointer]:
+              - generic [ref=e548]:
+                - paragraph [ref=e549]: Leverage the tokens from your theme
+                - text: Easily use the design tokens defined in your theme for any CSS property out there.
+            - button [ref=e550] [cursor=pointer]:
+              - generic [ref=e555]:
+                - paragraph [ref=e556]: No context switching
+                - text: The styling and component usage are both in the same place, right where you need them.
+            - button [ref=e557] [cursor=pointer]:
+              - generic [ref=e562]:
+                - paragraph [ref=e563]: Responsive styles right inside system prop
+                - text: An elegant API for writing CSS media queries that match your theme breakpoints.
+        - generic [ref=e565]:
+          - generic [ref=e568]:
+            - img "123 Main St, Phoenix, AZ cover" [ref=e569]
+            - generic [ref=e571]:
+              - generic [ref=e572]: 123 Main St, Phoenix, AZ, USA
+              - paragraph [ref=e573]: $280k - $310k
+              - generic [ref=e574]: "Score: 85%"
+          - code [ref=e582]:
+            - generic [ref=e583]:
+              - generic [ref=e584]: <Card
+              - text: variant
+              - generic [ref=e585]: ="outlined"
+              - text: sx
+              - generic [ref=e586]: "={{ p: 2, display: 'flex', flexWrap: 'wrap', zIndex: 1 }}"
+              - text: ">"
+            - generic [ref=e587]:
+              - generic [ref=e588]: <CardMedia
+              - text: component
+              - generic [ref=e589]: ="img"
+              - text: width
+              - generic [ref=e590]: ="100"
+              - text: height
+              - generic [ref=e591]: ="100"
+              - text: alt
+              - generic [ref=e592]: ="123 Main St, Phoenix, AZ cover"
+              - text: src
+              - generic [ref=e593]: ="/images/real-estate.png"
+              - text: sx
+              - generic [ref=e594]: "={{ borderRadius: '6px', width: { xs: '100%', sm: 100 }, }}"
+              - text: />
+            - generic [ref=e595]:
+              - generic [ref=e596]: <Box
+              - text: sx
+              - generic [ref=e597]: "={{ alignSelf: 'center', ml: 2 }}"
+              - text: ">"
+            - generic [ref=e598]:
+              - generic [ref=e599]: <Typography
+              - text: variant
+              - generic [ref=e600]: ="body2"
+              - text: sx
+              - generic [ref=e601]: "={{ color: 'text.secondary', fontWeight: 'regular' }}"
+              - text: ">"
+            - text: 123 Main St, Phoenix, AZ, USA
+            - generic [ref=e602]:
+              - generic [ref=e603]: </Typography
+              - text: ">"
+            - generic [ref=e604]:
+              - generic [ref=e605]: <Typography
+              - text: sx
+              - generic [ref=e606]: "={{ fontWeight: 'bold' }}"
+              - text: noWrap gutterBottom>
+            - text: $280k - $310k
+            - generic [ref=e607]:
+              - generic [ref=e608]: </Typography
+              - text: ">"
+            - generic [ref=e609]:
+              - generic [ref=e610]: <Chip
+              - text: size
+              - generic [ref=e611]: ="small"
+              - text: variant
+              - generic [ref=e612]: ="outlined"
+              - text: icon
+              - generic [ref=e613]:
+                - text: "={"
+                - generic [ref=e614]:
+                  - generic [ref=e615]: <InfoRounded
+                  - text: />
+                - text: "}"
+              - text: label
+              - generic [ref=e616]: "=\"Confidence score: 85%\""
+              - text: sx
+              - generic [ref=e617]: "={(theme) => ({ '.MuiChip-icon': { fontSize: 16, ml: '4px', color: 'success.500' }, bgcolor: 'success.50', borderColor: 'success.100', color: 'success.900', ...theme.applyDarkStyles({ bgcolor: 'primaryDark.700', color: 'success.200', borderColor: 'success.900', }), })}"
+              - text: />
+            - generic [ref=e618]:
+              - generic [ref=e619]: </Box
+              - text: ">"
+            - generic [ref=e620]:
+              - generic [ref=e621]: </Card
+              - text: ">"
+      - separator [ref=e622]
+      - generic [ref=e624]:
+        - generic [ref=e625]:
+          - generic [ref=e626]: Templates
+          - heading "The right template for your specific use case" [level=2] [ref=e627]
+          - paragraph [ref=e628]: A carefully curated collection of gorgeous, fully functional templates.
+        - generic [ref=e629]:
+          - button [ref=e630] [cursor=pointer]:
+            - paragraph [ref=e636]: Dashboard
+          - button [ref=e637] [cursor=pointer]:
+            - paragraph [ref=e643]: Landing Pages
+          - button [ref=e644] [cursor=pointer]:
+            - paragraph [ref=e650]: E-commerce
+          - link "Much more" [ref=e651] [cursor=pointer]:
+            - /url: https://mui.com/store/?utm_source=marketing&utm_medium=referral&utm_campaign=material-templates-cta2#populars
+        - generic [ref=e659]:
+          - generic [ref=e661]:
+            - generic [ref=e665]:
+              - paragraph [ref=e666]: Developed by Devias
+              - paragraph [ref=e667]: Devias Kit Pro - Client & Admin Dashboard
+              - link [ref=e668] [cursor=pointer]:
+                - /url: https://mui.com/store/items/devias-kit-pro/?utm_source=marketing&utm_medium=referral&utm_campaign=templates-cta2
+                - generic [ref=e669]: Buy now
+            - generic [ref=e675]:
+              - paragraph [ref=e676]: Developed by Minimal
+              - paragraph [ref=e677]: Minimal - Client & Admin Dashboard
+              - link "Buy now" [ref=e678] [cursor=pointer]:
+                - /url: https://mui.com/store/items/minimal-dashboard/?utm_source=marketing&utm_medium=referral&utm_campaign=templates-cta2
+            - generic [ref=e685]:
+              - paragraph [ref=e686]: Developed by CodedThemes
+              - paragraph [ref=e687]: Berry - React Material Admin Dashboard Template
+              - link [ref=e688] [cursor=pointer]:
+                - /url: https://mui.com/store/items/berry-react-material-admin/?utm_source=marketing&utm_medium=referral&utm_campaign=templates-cta2
+                - generic [ref=e689]: Buy now
+            - generic [ref=e695]:
+              - paragraph [ref=e696]: Developed by Bootlab
+              - paragraph [ref=e697]: Mira Pro - React Material Admin Dashboard
+              - link [ref=e698] [cursor=pointer]:
+                - /url: https://mui.com/store/items/mira-pro-react-material-admin-dashboard/?utm_source=marketing&utm_medium=referral&utm_campaign=templates-cta2
+                - generic [ref=e699]: Buy now
+          - button "Previous template" [ref=e702] [cursor=pointer]
+          - button "Next template" [ref=e705] [cursor=pointer]
+      - separator [ref=e708]
+      - generic [ref=e711]:
+        - generic [ref=e712]:
+          - generic [ref=e713]:
+            - generic [ref=e714]: Design resources
+            - heading "Enhance your design workflow" [level=2] [ref=e715]
+            - paragraph [ref=e716]: Reach out for the Figma Design Kit and the Sync plugin to bridge the gap between development and design when using Material UI.
+          - generic [ref=e717]:
+            - button [ref=e718] [cursor=pointer]:
+              - generic [ref=e723]:
+                - paragraph [ref=e724]: Design Kit
+                - text: Get many Material UI components with states, variations, colors, typography, and icons on your preferred design tool.
+            - button [ref=e725] [cursor=pointer]:
+              - generic [ref=e730]:
+                - paragraph [ref=e731]: Sync plugin
+                - text: Quickly generate a Material UI theme file with token and component customizations done on Figma.
+        - generic [ref=e733]:
+          - generic [ref=e735]:
+            - img "Material UI Button component variations in the Figma Design Kit." [ref=e736]
+            - img "Material UI Alert component variations in the Figma Design Kit." [ref=e737]
+            - img "Material UI Slider component variations in the Figma Design Kit." [ref=e738]
+          - generic [ref=e739]:
+            - generic [ref=e740]:
+              - paragraph [ref=e741]: "Available in:"
+              - generic [ref=e742]:
+                - img "Figma logo." [ref=e743]
+                - img "Sketch logo." [ref=e744]
+            - paragraph [ref=e745]: We frequently update them to stay up-to-date with the latest release.
+            - generic [ref=e746]:
+              - link [ref=e747] [cursor=pointer]:
+                - /url: https://mui.com/store/?utm_source=marketing&utm_medium=referral&utm_campaign=design-cta2#design
+              - link "Figma Preview" [ref=e751] [cursor=pointer]:
+                - /url: https://www.figma.com/community/file/912837788133317724/material-ui-for-figma-and-mui-x
+      - separator [ref=e753]
+      - generic [ref=e756]:
+        - generic [ref=e757]:
+          - generic [ref=e758]:
+            - generic [ref=e759]: Community
+            - heading "Join our global community" [level=2] [ref=e760]
+            - paragraph [ref=e761]: Material UI wouldn't be possible without our global community of contributors. Join us today to get help when you need it, and lend a hand when you can.
+          - generic [ref=e762]:
+            - link [ref=e763] [cursor=pointer]:
+              - /url: /material-ui/getting-started/
+            - link [ref=e767] [cursor=pointer]:
+              - /url: /material-ui/getting-started/templates/
+          - generic [ref=e771]:
+            - code [ref=e772]: $ npm install @mui/material @emotion/react @emotion/styled
+            - button "Copy Material UI installation command" [ref=e773]
+            - status [ref=e777]
+        - list [ref=e779]:
+          - listitem [ref=e780]:
+            - generic [ref=e784]:
+              - paragraph [ref=e785]: Does it support Material Design 3?
+              - paragraph [ref=e786]:
+                - text: Material UI currently adopts Material Design 2. You can follow
+                - link "this GitHub issue" [ref=e787] [cursor=pointer]:
+                  - /url: https://github.com/mui/material-ui/issues/29345
+                - text: for future design-related updates.
+      - separator [ref=e788]
+    - contentinfo [ref=e789]:
+      - generic [ref=e790]:
+        - generic [ref=e791]:
+          - link "Go to the homepage" [ref=e792] [cursor=pointer]:
+            - /url: /
+          - paragraph [ref=e797]: Keep up to date
+          - paragraph [ref=e798]: Join our newsletter for regular updates. No spam ever.
+          - generic [ref=e799]:
+            - generic [ref=e800]: Your email
+            - generic [ref=e801]:
+              - textbox "Your email" [ref=e803]:
+                - /placeholder: example@email.com
+              - button "Subscribe" [ref=e804] [cursor=pointer]
+        - generic [ref=e805]:
+          - generic [ref=e806]:
+            - paragraph [ref=e807]: Products
+            - link "Material UI" [ref=e808] [cursor=pointer]:
+              - /url: /material-ui/
+            - link "Base UI" [ref=e809] [cursor=pointer]:
+              - /url: https://base-ui.com
+            - link "MUI X" [ref=e810] [cursor=pointer]:
+              - /url: /x/
+          - generic [ref=e811]:
+            - paragraph [ref=e812]: Resources
+            - link "Material Icons" [ref=e813] [cursor=pointer]:
+              - /url: /material-ui/material-icons/
+            - link "Templates" [ref=e814] [cursor=pointer]:
+              - /url: /material-ui/getting-started/templates/
+            - link "Components" [ref=e815] [cursor=pointer]:
+              - /url: /material-ui/getting-started/supported-components/
+            - link "Customization" [ref=e816] [cursor=pointer]:
+              - /url: /material-ui/customization/how-to-customize/
+            - link "Design Kits" [ref=e817] [cursor=pointer]:
+              - /url: /design-kits/
+          - generic [ref=e818]:
+            - paragraph [ref=e819]: Explore
+            - link "Documentation" [ref=e820] [cursor=pointer]:
+              - /url: /material-ui/getting-started/
+            - link "Store" [ref=e821] [cursor=pointer]:
+              - /url: https://mui.com/store/
+            - link "Blog" [ref=e822] [cursor=pointer]:
+              - /url: /blog/
+            - link "Showcase" [ref=e823] [cursor=pointer]:
+              - /url: /material-ui/discover-more/showcase/
+            - link "Roadmap" [ref=e824] [cursor=pointer]:
+              - /url: /material-ui/discover-more/roadmap/
+          - generic [ref=e825]:
+            - paragraph [ref=e826]: Company
+            - link "About" [ref=e827] [cursor=pointer]:
+              - /url: /about/
+            - link "Vision" [ref=e828] [cursor=pointer]:
+              - /url: /material-ui/discover-more/vision/
+            - generic [ref=e829]:
+              - link "Careers" [ref=e830] [cursor=pointer]:
+                - /url: /careers/
+              - generic [ref=e831]: Hiring
+            - link "Support" [ref=e833] [cursor=pointer]:
+              - /url: /material-ui/getting-started/support/
+            - link "Privacy policy" [ref=e834] [cursor=pointer]:
+              - /url: https://mui.com/legal/privacy/
+            - link "Contact us" [ref=e835] [cursor=pointer]:
+              - /url: mailto:contact@mui.com
+      - separator [ref=e836]
+      - generic [ref=e837]:
+        - generic [ref=e838]: Copyright © 2026 Material UI SAS, trading as MUI.
+        - generic [ref=e839]:
+          - link "github" [ref=e840] [cursor=pointer]:
+            - /url: https://github.com/mui
+          - link "RSS Feed" [ref=e843] [cursor=pointer]:
+            - /url: /feed/blog/rss.xml
+          - link "X/twitter" [ref=e847] [cursor=pointer]:
+            - /url: https://x.com/MUI_hq
+          - link "linkedin" [ref=e850] [cursor=pointer]:
+            - /url: https://www.linkedin.com/company/mui/
+          - link "YouTube" [ref=e853] [cursor=pointer]:
+            - /url: https://www.youtube.com/@MUI_hq
+          - link "Stack Overflow" [ref=e856] [cursor=pointer]:
+            - /url: https://stackoverflow.com/questions/tagged/material-ui
+  - alert [ref=e859]
+  - dialog [ref=e860]:
+    - generic [ref=e861]:
+      - generic [ref=e869]:
+        - heading "Cookie preferences" [level=2] [ref=e870]
+        - paragraph [ref=e871]: We use cookies to understand site usage and improve our content. This includes third-party analytics.
+      - generic [ref=e872]:
+        - button "Allow analytics" [ref=e873] [cursor=pointer]
+        - button "Essential only" [ref=e874] [cursor=pointer]

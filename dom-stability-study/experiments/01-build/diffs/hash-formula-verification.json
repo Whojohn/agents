@@ -1,6 +1,6 @@
 {
-  "checks": 40,
-  "matched": 40,
+  "checks": 45,
+  "matched": 45,
   "rows": [
     {
       "variant": "react-cssmodules",
@@ -121,6 +121,61 @@
       "match": true,
       "actual": [
         "BxYKXW_topnav"
+      ]
+    },
+    {
+      "variant": "react-cssmodules-pattern",
+      "mode": "prod",
+      "build": "B0",
+      "formula": "generic-names: [name]__[local]___[hash(relpath from cwd=variants/react-cssmodules-pattern + local)]",
+      "expected": "TopNav-module__topnav___TXHTd",
+      "match": true,
+      "actual": [
+        "TopNav-module__topnav___TXHTd"
+      ]
+    },
+    {
+      "variant": "react-cssmodules-pattern",
+      "mode": "prod",
+      "build": "B2",
+      "formula": "generic-names: [name]__[local]___[hash(relpath from cwd=variants/react-cssmodules-pattern + local)]",
+      "expected": "TopNav-module__topnav___TXHTd",
+      "match": true,
+      "actual": [
+        "TopNav-module__topnav___TXHTd"
+      ]
+    },
+    {
+      "variant": "react-cssmodules-pattern",
+      "mode": "prod",
+      "build": "B3",
+      "formula": "generic-names: [name]__[local]___[hash(relpath from cwd=variants/react-cssmodules-pattern + local)]",
+      "expected": "TopNav-module__topnav___TXHTd",
+      "match": true,
+      "actual": [
+        "TopNav-module__topnav___TXHTd"
+      ]
+    },
+    {
+      "variant": "react-cssmodules-pattern",
+      "mode": "prod",
+      "build": "B0reloc",
+      "formula": "generic-names: [name]__[local]___[hash(relpath from cwd=variants/react-cssmodules-pattern + local)]",
+      "expected": "TopNav-module__topnav___TXHTd",
+      "match": true,
+      "actual": [
+        "TopNav-module__topnav___TXHTd"
+      ]
+    },
+    {
+      "variant": "react-cssmodules-pattern",
+      "mode": "prod",
+      "build": "B0cwd",
+      "formula": "generic-names: [name]__[local]___[hash(relpath from cwd=. + local)]",
+      "expected": "TopNav-module__topnav___TT5JS",
+      "match": true,
+      "actual": [
+        "TopNav-module__topnav___TT5JS"
       ]
     },
     {

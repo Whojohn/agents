@@ -213,6 +213,13 @@ export function compare(a, b) {
 const pct = (r) => (r === null || r === undefined ? 'n/a' : `${(r * 100).toFixed(1)}%`);
 const cell = (c) => (c.total === 0 && c.added === 0 ? '—' : `${c.changed}/${c.total} (${pct(c.rate)})` + (c.added && c.added !== c.changed ? ` +${c.added}` : ''));
 
+function ariaIdentical(variant, modeA, bA, modeB, bB) {
+  const pa = path.join(CAP, variant, modeA, `${bA}.aria.yml`);
+  const pb = path.join(CAP, variant, modeB, `${bB}.aria.yml`);
+  if (!fs.existsSync(pa) || !fs.existsSync(pb)) return null;
+  return fs.readFileSync(pa, 'utf8') === fs.readFileSync(pb, 'utf8');
+}
+
 function distIdentical(variant, b1, b2) {
   const p = path.join(CAP, variant, 'prod', 'dist-manifests.json');
   if (!fs.existsSync(p)) return null;
@@ -248,6 +255,8 @@ function main() {
         mode: pr.mode,
         comparison: `${pr.a} vs ${pr.b}`,
         build_artifacts_identical: pr.mode === 'prod' ? distIdentical(v, pr.a, pr.b) : null,
+        aria_snapshot_identical:
+          pr.mode === 'dev→prod' ? ariaIdentical(v, 'dev', 'B0', 'prod', 'B0') : ariaIdentical(v, pr.mode, pr.a, pr.mode, pr.b),
         ...r,
       };
       const dir = path.join(OUT, v, pr.mode === 'dev→prod' ? 'cross-mode' : pr.mode);
@@ -266,6 +275,7 @@ function main() {
         elements_class_changed: r.elements_class_changed,
         elements_with_class: r.elements_with_class,
         build_artifacts_identical: res.build_artifacts_identical,
+        aria_snapshot_identical: res.aria_snapshot_identical,
         class_selector_survival: r.class_selector_survival,
         token_selector_survival: r.token_selector_survival,
         reassigned_tokens: r.reassigned_tokens.length,
@@ -274,7 +284,7 @@ function main() {
       });
       // markdown section
       md.push(`## ${pr.mode}: ${pr.a} vs ${pr.b}`, '');
-      md.push(`matched elements: ${r.elements.matched} (unmatched: ${r.elements.only_a.length + r.elements.only_b.length}, text changed: ${r.elements.text_changed})` + (res.build_artifacts_identical !== null ? ` · dist files byte-identical: **${res.build_artifacts_identical}**` : ''), '');
+      md.push(`matched elements: ${r.elements.matched} (unmatched: ${r.elements.only_a.length + r.elements.only_b.length}, text changed: ${r.elements.text_changed})` + (res.build_artifacts_identical !== null ? ` · dist files byte-identical: **${res.build_artifacts_identical}**` : '') + ` · ariaSnapshot(body) identical: **${res.aria_snapshot_identical}**`, '');
       md.push('| scope | class token | elements w/ class change | id | data-v-* | other data-* | aria-* | other attrs |');
       md.push('|---|---|---|---|---|---|---|---|');
       md.push(`| nav region | ${cell(r.counts.class)} | ${r.elements_class_changed}/${r.elements_with_class} (${pct(r.element_class_change_rate)}) | ${cell(r.counts.id)} | ${cell(r.counts.data_v)} | ${cell(r.counts.data_other)} | ${cell(r.counts.aria)} | ${cell(r.counts.attr_other)} |`);
@@ -305,9 +315,9 @@ function main() {
   }
   fs.writeFileSync(path.join(OUT, 'summary.json'), JSON.stringify(summary, null, 2));
   // summary markdown
-  const s = ['# Experiment 01-build — summary of nav-region changes', '', 'Each cell: changed / total signals on B0 side (rate). `—` = signal family absent. B0p = B0\' (rebuild / dev-server restart with no source change).', '', '| variant | mode | comparison | dist identical | class token | elem. class changed | class-list selectors same/broken/changed(wrong-only) | single-token selectors same/broken/changed(wrong-only) | id | data-v-* | other data-* | aria-* | other attrs |', '|---|---|---|---|---|---|---|---|---|---|---|---|---|'];
+  const s = ['# Experiment 01-build — summary of nav-region changes', '', 'Each cell: changed / total signals on B0 side (rate). `—` = signal family absent. B0p = B0\' (rebuild / dev-server restart with no source change).', '', '| variant | mode | comparison | dist identical | aria snapshot identical | class token | elem. class changed | class-list selectors same/broken/changed(wrong-only) | single-token selectors same/broken/changed(wrong-only) | id | data-v-* | other data-* | aria-* | other attrs |', '|---|---|---|---|---|---|---|---|---|---|---|---|---|---|'];
   for (const r of summary) {
-    s.push(`| ${r.variant} | ${r.mode} | ${r.comparison} | ${r.build_artifacts_identical === null ? '' : r.build_artifacts_identical} | ${cell(r.counts.class)} | ${r.elements_class_changed}/${r.elements_with_class} | ${r.class_selector_survival.same_match_set}/${r.class_selector_survival.broken}/${r.class_selector_survival.changed_match_set}(${r.class_selector_survival.wrong_only}) of ${r.class_selector_survival.selectors} | ${r.token_selector_survival.same_match_set}/${r.token_selector_survival.broken}/${r.token_selector_survival.changed_match_set}(${r.token_selector_survival.wrong_only}) of ${r.token_selector_survival.selectors} | ${cell(r.counts.id)} | ${cell(r.counts.data_v)} | ${cell(r.counts.data_other)} | ${cell(r.counts.aria)} | ${cell(r.counts.attr_other)} |`);
+    s.push(`| ${r.variant} | ${r.mode} | ${r.comparison} | ${r.build_artifacts_identical === null ? '' : r.build_artifacts_identical} | ${r.aria_snapshot_identical} | ${cell(r.counts.class)} | ${r.elements_class_changed}/${r.elements_with_class} | ${r.class_selector_survival.same_match_set}/${r.class_selector_survival.broken}/${r.class_selector_survival.changed_match_set}(${r.class_selector_survival.wrong_only}) of ${r.class_selector_survival.selectors} | ${r.token_selector_survival.same_match_set}/${r.token_selector_survival.broken}/${r.token_selector_survival.changed_match_set}(${r.token_selector_survival.wrong_only}) of ${r.token_selector_survival.selectors} | ${cell(r.counts.id)} | ${cell(r.counts.data_v)} | ${cell(r.counts.data_other)} | ${cell(r.counts.aria)} | ${cell(r.counts.attr_other)} |`);
   }
   fs.writeFileSync(path.join(OUT, 'summary.md'), s.join('\n') + '\n');
   console.log(s.join('\n'));

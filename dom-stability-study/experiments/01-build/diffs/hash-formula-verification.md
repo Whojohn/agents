@@ -1,6 +1,6 @@
 # Hash formula verification
 
-Recomputed from source files vs. captured in the browser: **40/40 match**.
+Recomputed from source files vs. captured in the browser: **45/45 match**.
 
 | variant | mode | build | formula | expected token | match |
 |---|---|---|---|---|---|
@@ -15,6 +15,11 @@ Recomputed from source files vs. captured in the browser: **40/40 match**.
 | react-cssmodules-lightningcss | prod | B3 | lightningcss: [hash(relpath from projectRoot)]_[local] | `BxYKXW_topnav` | yes |
 | react-cssmodules-lightningcss | prod | B0cwd | lightningcss: [hash(relpath from projectRoot)]_[local] | `BxYKXW_topnav` | yes |
 | react-cssmodules-lightningcss | prod | B0reloc | lightningcss: [hash(relpath from projectRoot)]_[local] | `BxYKXW_topnav` | yes |
+| react-cssmodules-pattern | prod | B0 | generic-names: [name]__[local]___[hash(relpath from cwd=variants/react-cssmodules-pattern + local)] | `TopNav-module__topnav___TXHTd` | yes |
+| react-cssmodules-pattern | prod | B2 | generic-names: [name]__[local]___[hash(relpath from cwd=variants/react-cssmodules-pattern + local)] | `TopNav-module__topnav___TXHTd` | yes |
+| react-cssmodules-pattern | prod | B3 | generic-names: [name]__[local]___[hash(relpath from cwd=variants/react-cssmodules-pattern + local)] | `TopNav-module__topnav___TXHTd` | yes |
+| react-cssmodules-pattern | prod | B0reloc | generic-names: [name]__[local]___[hash(relpath from cwd=variants/react-cssmodules-pattern + local)] | `TopNav-module__topnav___TXHTd` | yes |
+| react-cssmodules-pattern | prod | B0cwd | generic-names: [name]__[local]___[hash(relpath from cwd=. + local)] | `TopNav-module__topnav___TT5JS` | yes |
 | vue-scoped | prod | B0 | plugin-vue prod: data-v-sha256(relpath + SFC source)[0:8] | `data-v-e91dbdd0` | yes |
 | vue-scoped | dev | B0 | plugin-vue dev: data-v-sha256(relpath)[0:8] | `data-v-204343e1` | yes |
 | vue-scoped | prod | B2 | plugin-vue prod: data-v-sha256(relpath + SFC source)[0:8] | `data-v-e3f4deb0` | yes |
