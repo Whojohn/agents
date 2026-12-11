@@ -1,0 +1,19 @@
+- button "toggle"
+- text: Pre
+- textbox "Pre"
+- text: Fruit
+- combobox "Fruit":
+  - option "a" [selected]
+  - option "b"
+- text: Fruit
+- combobox "Fruit":
+  - option "a" [selected]
+  - option "b"
+- button "Menu" [expanded]
+- menu:
+  - menuitem "One"
+  - menuitem "Two"
+- tablist:
+  - tab "Tab 0" [selected]
+  - tab "Tab 1"
+- tabpanel "Tab 0": Panel 0

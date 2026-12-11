@@ -1,0 +1,143 @@
+<!DOCTYPE html><html lang="en"><head>
+    <script type="module" src="/@vite/client"></script>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Exp01 svelte-scoped</title>
+  <style type="text/css" data-vite-dev-id="/home/user/agents/dom-stability-study/experiments/01-build/variants/svelte-scoped/src/TopNav.svelte?svelte&amp;type=style&amp;lang.css">
+  .topnav.svelte-1x9ejxj {
+    display: flex;
+    align-items: center;
+    gap: 24px;
+    height: 56px;
+    padding: 0 16px;
+    background-color: #1f2937;
+    color: #f9fafb;
+  }
+  .brand.svelte-1x9ejxj {
+    font-weight: 700;
+    color: inherit;
+    text-decoration: none;
+  }
+  .nav.svelte-1x9ejxj {
+    flex: 1;
+  }
+  .list.svelte-1x9ejxj {
+    display: flex;
+    gap: 16px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .item.svelte-1x9ejxj {
+    margin: 0;
+  }
+  .link.svelte-1x9ejxj {
+    color: #d1d5db;
+    text-decoration: none;
+  }
+  .current.svelte-1x9ejxj {
+    color: #ffffff;
+    font-weight: 600;
+    border-bottom: 2px solid #60a5fa;
+  }
+  .button.svelte-1x9ejxj {
+    padding: 6px 12px;
+    border: 0;
+    border-radius: 4px;
+    background-color: #2563eb;
+    color: #ffffff;
+    cursor: pointer;
+  }
+ .svelte-1x9ejxj{}</style><style type="text/css" data-vite-dev-id="/home/user/agents/dom-stability-study/experiments/01-build/variants/svelte-scoped/src/SideMenu.svelte?svelte&amp;type=style&amp;lang.css">
+  .sidemenu.svelte-d9jxc3 {
+    width: 200px;
+    padding: 16px 0;
+    background-color: #f9fafb;
+    border-right: 1px solid #e5e7eb;
+  }
+  .menu.svelte-d9jxc3 {
+    display: block;
+  }
+  .list.svelte-d9jxc3 {
+    margin: 0;
+    padding: 0;
+    list-style: none;
+  }
+  .item.svelte-d9jxc3 {
+    margin: 0;
+  }
+  .link.svelte-d9jxc3 {
+    display: block;
+    padding: 8px 16px;
+    color: #374151;
+    text-decoration: none;
+  }
+  .active.svelte-d9jxc3 {
+    color: #1d4ed8;
+    background-color: #dbeafe;
+    font-weight: 600;
+  }
+ .svelte-d9jxc3{}</style><style type="text/css" data-vite-dev-id="/home/user/agents/dom-stability-study/experiments/01-build/variants/svelte-scoped/src/Content.svelte?svelte&amp;type=style&amp;lang.css">
+  .content.svelte-1e0yglw {
+    flex: 1;
+    padding: 24px;
+  }
+  .title.svelte-1e0yglw {
+    margin: 0 0 16px;
+    font-size: 24px;
+  }
+  .actions.svelte-1e0yglw {
+    display: flex;
+    gap: 8px;
+  }
+  .primary.svelte-1e0yglw {
+    padding: 8px 14px;
+    border: 0;
+    border-radius: 4px;
+    background-color: #2563eb;
+    color: #ffffff;
+  }
+  .secondary.svelte-1e0yglw {
+    padding: 8px 14px;
+    border: 1px solid #d1d5db;
+    border-radius: 4px;
+    background-color: #ffffff;
+    color: #111827;
+  }
+  .danger.svelte-1e0yglw {
+    padding: 8px 14px;
+    border: 0;
+    border-radius: 4px;
+    background-color: #dc2626;
+    color: #ffffff;
+  }
+ .svelte-1e0yglw{}</style><style type="text/css" data-vite-dev-id="/home/user/agents/dom-stability-study/experiments/01-build/variants/svelte-scoped/src/Footer.svelte?svelte&amp;type=style&amp;lang.css">
+  .footer.svelte-16mkr40 {
+    padding: 12px 16px;
+    background-color: #e5e7eb;
+    border-top: 1px solid #e5e7eb;
+  }
+  .text.svelte-16mkr40 {
+    margin: 0;
+    font-size: 12px;
+    color: #6b7280;
+  }
+ .svelte-16mkr40{}</style><style type="text/css" data-vite-dev-id="/home/user/agents/dom-stability-study/experiments/01-build/variants/svelte-scoped/src/App.svelte?svelte&amp;type=style&amp;lang.css">
+  .app.svelte-1n46o8q {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    font-family: system-ui, sans-serif;
+  }
+  .body.svelte-1n46o8q {
+    flex: 1;
+    display: flex;
+  }
+ .svelte-1n46o8q{}</style></head>
+  <body>
+    <div id="root"><div class="app svelte-1n46o8q"><header class="topnav svelte-1x9ejxj"><a class="brand svelte-1x9ejxj" href="#/">Acme</a> <nav class="nav svelte-1x9ejxj" aria-label="Main"><ul class="list svelte-1x9ejxj"><li class="item svelte-1x9ejxj"><a class="link svelte-1x9ejxj current" href="#/" aria-current="page">Home</a></li><li class="item svelte-1x9ejxj"><a class="link svelte-1x9ejxj" href="#/products">Products</a></li><li class="item svelte-1x9ejxj"><a class="link svelte-1x9ejxj" href="#/pricing">Pricing</a></li><li class="item svelte-1x9ejxj"><a class="link svelte-1x9ejxj" href="#/docs">Docs</a></li></ul></nav> <button type="button" class="button svelte-1x9ejxj" data-testid="topnav-signin">Sign in</button></header><!----> <div class="body svelte-1n46o8q"><aside class="sidemenu svelte-d9jxc3"><nav class="menu svelte-d9jxc3" aria-label="Sidebar"><ul class="list svelte-d9jxc3"><li class="item svelte-d9jxc3"><a class="link svelte-d9jxc3" href="#/dashboard">Dashboard</a></li><li class="item svelte-d9jxc3"><a class="link svelte-d9jxc3 active" href="#/orders" aria-current="page">Orders</a></li><li class="item svelte-d9jxc3"><a class="link svelte-d9jxc3" href="#/customers">Customers</a></li><li class="item svelte-d9jxc3"><a class="link svelte-d9jxc3" href="#/reports">Reports</a></li><li class="item svelte-d9jxc3"><a class="link svelte-d9jxc3" href="#/settings">Settings</a></li></ul></nav></aside><!----> <main class="content svelte-1e0yglw"><h1 class="title svelte-1e0yglw">Orders</h1> <div class="actions svelte-1e0yglw"><button type="button" class="primary svelte-1e0yglw" data-testid="btn-new">New order</button> <button type="button" class="secondary svelte-1e0yglw" data-testid="btn-export">Export</button> <button type="button" class="danger svelte-1e0yglw" data-testid="btn-delete">Delete</button></div></main><!----></div> <footer class="footer svelte-16mkr40"><p class="text svelte-16mkr40">© 2026 Acme Inc.</p></footer><!----></div></div>
+    <script type="module" src="/src/main.js"></script>
+  
+
+</body></html>

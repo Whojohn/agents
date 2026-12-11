@@ -1,0 +1,216 @@
+{
+  "experiment": "01-build",
+  "variant": "react-tailwind",
+  "mode": "prod",
+  "comparison": "B0 vs B2",
+  "build_artifacts_identical": false,
+  "elements": {
+    "a": 26,
+    "b": 26,
+    "matched": 26,
+    "only_a": [],
+    "only_b": [],
+    "tag_mismatch": 0,
+    "text_changed": 0
+  },
+  "counts": {
+    "class": {
+      "total": 79,
+      "changed": 1,
+      "added": 1,
+      "rate": 0.012658227848101266
+    },
+    "id": {
+      "total": 0,
+      "changed": 0,
+      "added": 0,
+      "rate": null
+    },
+    "data_v": {
+      "total": 0,
+      "changed": 0,
+      "added": 0,
+      "rate": null
+    },
+    "data_other": {
+      "total": 1,
+      "changed": 0,
+      "added": 0,
+      "rate": 0
+    },
+    "aria": {
+      "total": 4,
+      "changed": 0,
+      "added": 0,
+      "rate": 0
+    },
+    "attr_other": {
+      "total": 11,
+      "changed": 0,
+      "added": 0,
+      "rate": 0
+    }
+  },
+  "by_component": {
+    "TopNav": {
+      "class": {
+        "total": 38,
+        "changed": 1,
+        "added": 1,
+        "rate": 0.02631578947368421
+      },
+      "id": {
+        "total": 0,
+        "changed": 0,
+        "added": 0,
+        "rate": null
+      },
+      "data_v": {
+        "total": 0,
+        "changed": 0,
+        "added": 0,
+        "rate": null
+      },
+      "data_other": {
+        "total": 1,
+        "changed": 0,
+        "added": 0,
+        "rate": 0
+      },
+      "aria": {
+        "total": 2,
+        "changed": 0,
+        "added": 0,
+        "rate": 0
+      },
+      "attr_other": {
+        "total": 6,
+        "changed": 0,
+        "added": 0,
+        "rate": 0
+      }
+    },
+    "SideMenu": {
+      "class": {
+        "total": 41,
+        "changed": 0,
+        "added": 0,
+        "rate": 0
+      },
+      "id": {
+        "total": 0,
+        "changed": 0,
+        "added": 0,
+        "rate": null
+      },
+      "data_v": {
+        "total": 0,
+        "changed": 0,
+        "added": 0,
+        "rate": null
+      },
+      "data_other": {
+        "total": 0,
+        "changed": 0,
+        "added": 0,
+        "rate": null
+      },
+      "aria": {
+        "total": 2,
+        "changed": 0,
+        "added": 0,
+        "rate": 0
+      },
+      "attr_other": {
+        "total": 5,
+        "changed": 0,
+        "added": 0,
+        "rate": 0
+      }
+    }
+  },
+  "elements_with_class": 26,
+  "elements_class_changed": 1,
+  "element_class_change_rate": 0.038461538461538464,
+  "elements_any_change": 1,
+  "element_any_change_rate": 0.038461538461538464,
+  "class_selector_survival": {
+    "selectors": 13,
+    "same_match_set": 12,
+    "broken": 1,
+    "changed_match_set": 0,
+    "wrong_only": 0
+  },
+  "token_selector_survival": {
+    "selectors": 36,
+    "same_match_set": 35,
+    "broken": 1,
+    "changed_match_set": 0,
+    "wrong_only": 0,
+    "wrong_only_tokens": []
+  },
+  "reassigned_tokens": [],
+  "class_token_mappings": [
+    {
+      "from": "bg-gray-800",
+      "to": "bg-gray-900",
+      "elements": 1,
+      "components": [
+        "TopNav"
+      ],
+      "example_path": "body>div:nth-child(1)>div:nth-child(1)>header:nth-child(1)"
+    }
+  ],
+  "data_v_mappings": [],
+  "probes": {
+    "a": {
+      "header.backgroundColor": "oklch(0.278 0.033 256.848)",
+      "header.paddingLeft": "16px",
+      "header a[aria-current].color": "rgb(255, 255, 255)",
+      "aside.backgroundColor": "oklch(0.985 0.002 247.839)",
+      "aside a[aria-current].backgroundColor": "oklch(0.932 0.032 255.585)",
+      "footer.backgroundColor": "oklch(0.967 0.003 264.542)"
+    },
+    "b": {
+      "header.backgroundColor": "oklch(0.21 0.034 264.665)",
+      "header.paddingLeft": "16px",
+      "header a[aria-current].color": "rgb(255, 255, 255)",
+      "aside.backgroundColor": "oklch(0.985 0.002 247.839)",
+      "aside a[aria-current].backgroundColor": "oklch(0.932 0.032 255.585)",
+      "footer.backgroundColor": "oklch(0.967 0.003 264.542)"
+    }
+  },
+  "element_changes": [
+    {
+      "path": "body>div:nth-child(1)>div:nth-child(1)>header:nth-child(1)",
+      "tag": "header",
+      "component": "TopNav",
+      "class": {
+        "before": [
+          "flex",
+          "h-14",
+          "items-center",
+          "gap-6",
+          "bg-gray-800",
+          "px-4",
+          "text-gray-50"
+        ],
+        "after": [
+          "flex",
+          "h-14",
+          "items-center",
+          "gap-6",
+          "bg-gray-900",
+          "px-4",
+          "text-gray-50"
+        ],
+        "removed": [
+          "bg-gray-800"
+        ],
+        "added": [
+          "bg-gray-900"
+        ]
+      }
+    }
+  ]
+}
