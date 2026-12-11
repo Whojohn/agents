@@ -74,6 +74,15 @@ for (const mode of ['prod', 'dev']) {
   check('react-styled', mode, 'B3', 'styled-components componentId, Header = 2nd styled() call (Badge inserted before)', scId(2), header(cap('react-styled', mode, 'B3')).classes);
 }
 
+// 4b. generated class = alpha(phash(phash(hash(SC_VERSION), componentId) [, stylis.hash=''], css) >>> 0)
+const scClass = (componentId, css) => alpha(phash(phash(phash(5381, '6.7.0'), componentId), css) >>> 0);
+for (const [b, n] of [['B0', 1], ['B2', 1], ['B3', 2]])
+  for (const mode of ['prod', 'dev']) {
+    const s = await src('react-styled', 'src/TopNav.jsx', b);
+    const css = s.match(/const Header = styled\.header`([\s\S]*?)`;/)[1];
+    check('react-styled', mode, b, 'styled-components generated class = alpha(djb2(componentId-seeded, Header css))', scClass(scId(n), css), header(cap('react-styled', mode, b)).classes);
+  }
+
 // 5. @emotion/serialize@1.3.3: class = 'css-' + murmur2(serialized style string) (+ labels, none here)
 const { default: murmur2 } = await import(pathToFileURL(path.join(EXP, 'node_modules/.pnpm/@emotion+hash@0.9.2/node_modules/@emotion/hash/dist/emotion-hash.esm.js')).href);
 for (const b of ['B0', 'B2', 'B3'])

@@ -1,6 +1,6 @@
 # Hash formula verification
 
-Recomputed from source files vs. captured in the browser: **34/34 match**.
+Recomputed from source files vs. captured in the browser: **40/40 match**.
 
 | variant | mode | build | formula | expected token | match |
 |---|---|---|---|---|---|
@@ -25,6 +25,12 @@ Recomputed from source files vs. captured in the browser: **34/34 match**.
 | react-styled | prod | B3 | styled-components componentId, Header = 2nd styled() call (Badge inserted before) | `sc-gtstiM` | yes |
 | react-styled | dev | B0 | styled-components componentId, Header = 1st styled() call | `sc-bdnzsD` | yes |
 | react-styled | dev | B3 | styled-components componentId, Header = 2nd styled() call (Badge inserted before) | `sc-gtstiM` | yes |
+| react-styled | prod | B0 | styled-components generated class = alpha(djb2(componentId-seeded, Header css)) | `evkUFC` | yes |
+| react-styled | dev | B0 | styled-components generated class = alpha(djb2(componentId-seeded, Header css)) | `evkUFC` | yes |
+| react-styled | prod | B2 | styled-components generated class = alpha(djb2(componentId-seeded, Header css)) | `hOdahW` | yes |
+| react-styled | dev | B2 | styled-components generated class = alpha(djb2(componentId-seeded, Header css)) | `hOdahW` | yes |
+| react-styled | prod | B3 | styled-components generated class = alpha(djb2(componentId-seeded, Header css)) | `OhTYL` | yes |
+| react-styled | dev | B3 | styled-components generated class = alpha(djb2(componentId-seeded, Header css)) | `OhTYL` | yes |
 | react-emotion | prod | B0 | emotion: css-murmur2(Header template string) | `css-cdha0k` | yes |
 | react-emotion | dev | B0 | emotion: css-murmur2(Header template string) | `css-cdha0k` | yes |
 | react-emotion | prod | B2 | emotion: css-murmur2(Header template string) | `css-lkt015` | yes |

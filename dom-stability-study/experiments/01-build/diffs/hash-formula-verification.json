@@ -1,6 +1,6 @@
 {
-  "checks": 34,
-  "matched": 34,
+  "checks": 40,
+  "matched": 40,
   "rows": [
     {
       "variant": "react-cssmodules",
@@ -237,6 +237,78 @@
       "build": "B3",
       "formula": "styled-components componentId, Header = 2nd styled() call (Badge inserted before)",
       "expected": "sc-gtstiM",
+      "match": true,
+      "actual": [
+        "sc-gtstiM",
+        "OhTYL"
+      ]
+    },
+    {
+      "variant": "react-styled",
+      "mode": "prod",
+      "build": "B0",
+      "formula": "styled-components generated class = alpha(djb2(componentId-seeded, Header css))",
+      "expected": "evkUFC",
+      "match": true,
+      "actual": [
+        "sc-bdnzsD",
+        "evkUFC"
+      ]
+    },
+    {
+      "variant": "react-styled",
+      "mode": "dev",
+      "build": "B0",
+      "formula": "styled-components generated class = alpha(djb2(componentId-seeded, Header css))",
+      "expected": "evkUFC",
+      "match": true,
+      "actual": [
+        "sc-bdnzsD",
+        "evkUFC"
+      ]
+    },
+    {
+      "variant": "react-styled",
+      "mode": "prod",
+      "build": "B2",
+      "formula": "styled-components generated class = alpha(djb2(componentId-seeded, Header css))",
+      "expected": "hOdahW",
+      "match": true,
+      "actual": [
+        "sc-bdnzsD",
+        "hOdahW"
+      ]
+    },
+    {
+      "variant": "react-styled",
+      "mode": "dev",
+      "build": "B2",
+      "formula": "styled-components generated class = alpha(djb2(componentId-seeded, Header css))",
+      "expected": "hOdahW",
+      "match": true,
+      "actual": [
+        "sc-bdnzsD",
+        "hOdahW"
+      ]
+    },
+    {
+      "variant": "react-styled",
+      "mode": "prod",
+      "build": "B3",
+      "formula": "styled-components generated class = alpha(djb2(componentId-seeded, Header css))",
+      "expected": "OhTYL",
+      "match": true,
+      "actual": [
+        "sc-gtstiM",
+        "OhTYL"
+      ]
+    },
+    {
+      "variant": "react-styled",
+      "mode": "dev",
+      "build": "B3",
+      "formula": "styled-components generated class = alpha(djb2(componentId-seeded, Header css))",
+      "expected": "OhTYL",
       "match": true,
       "actual": [
         "sc-gtstiM",
